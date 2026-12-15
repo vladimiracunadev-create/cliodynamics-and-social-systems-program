@@ -1,0 +1,822 @@
+{
+  "blocks": [
+    {
+      "id": "B01",
+      "dir": "B01-fundamentos-y-epistemologia",
+      "title": "Fundamentos y epistemología",
+      "case": "¿Puede explicarse cuantitativamente la crisis general del siglo XVII?"
+    },
+    {
+      "id": "B02",
+      "dir": "B02-fuentes-historia-y-datos",
+      "title": "Fuentes, historia y datos",
+      "case": "Reconstruir la población y el tributo de los Andes centrales entre fuentes coloniales"
+    },
+    {
+      "id": "B03",
+      "dir": "B03-matematicas-para-sistemas-sociales",
+      "title": "Matemáticas para sistemas sociales",
+      "case": "Una ciudad ficticia, Puerto Ejemplo, medida durante dos siglos"
+    },
+    {
+      "id": "B04",
+      "dir": "B04-estadistica-y-causalidad",
+      "title": "Estadística y causalidad",
+      "case": "¿Predice el precio del trigo los motines de subsistencia? (datos sintéticos)"
+    },
+    {
+      "id": "B05",
+      "dir": "B05-demografia-y-condiciones-materiales",
+      "title": "Demografía y condiciones materiales",
+      "case": "La transición demográfica chilena desde el siglo XIX"
+    },
+    {
+      "id": "B06",
+      "dir": "B06-economia-historica-y-fragilidad-fiscal",
+      "title": "Economía histórica y fragilidad fiscal",
+      "case": "El ciclo del salitre y la dependencia fiscal chilena"
+    },
+    {
+      "id": "B07",
+      "dir": "B07-instituciones-cohesion-y-poder",
+      "title": "Instituciones, cohesión y poder",
+      "case": "La construcción del Estado chileno en el siglo XIX en perspectiva comparada"
+    },
+    {
+      "id": "B08",
+      "dir": "B08-teoria-estructural-demografica",
+      "title": "Teoría estructural-demográfica",
+      "case": "Inglaterra y Francia modernas como prueba de la teoría estructural-demográfica"
+    },
+    {
+      "id": "B09",
+      "dir": "B09-dinamica-de-sistemas-y-simulacion",
+      "title": "Dinámica de sistemas y simulación",
+      "case": "Construir, romper y calibrar un modelo de ciclo secular"
+    },
+    {
+      "id": "B10",
+      "dir": "B10-agentes-redes-e-inteligencia-artificial",
+      "title": "Agentes, redes e inteligencia artificial",
+      "case": "Un laboratorio de sociedad artificial auditable"
+    },
+    {
+      "id": "B11",
+      "dir": "B11-historia-comparada-america-latina-y-chile",
+      "title": "Historia comparada, América Latina y Chile",
+      "case": "La misma pregunta (capacidad fiscal y orden) en regiones distintas"
+    },
+    {
+      "id": "B12",
+      "dir": "B12-investigacion-y-proyecto-integrador",
+      "title": "Investigación y proyecto integrador",
+      "case": "Una investigación completa, de la pregunta a la defensa"
+    },
+    {
+      "id": "B13",
+      "dir": "B13-evolucion-cultural-y-seleccion-multinivel",
+      "title": "Evolución cultural y selección multinivel",
+      "case": "¿Por qué cooperan sociedades de millones de personas?"
+    },
+    {
+      "id": "B14",
+      "dir": "B14-guerra-revolucion-y-colapso",
+      "title": "Guerra, revolución y colapso",
+      "case": "Las independencias hispanoamericanas como guerra, revolución y colapso imperial"
+    },
+    {
+      "id": "B15",
+      "dir": "B15-clima-ecologia-y-energia",
+      "title": "Clima, ecología y energía",
+      "case": "La Pequeña Edad de Hielo y las megasequías de Chile central"
+    },
+    {
+      "id": "B16",
+      "dir": "B16-replicaciones-y-controversias",
+      "title": "Replicaciones y controversias",
+      "case": "Auditar cinco resultados famosos como si fuésemos árbitros"
+    }
+  ],
+  "classes": [
+    {
+      "id": "C001",
+      "block": "B01",
+      "title": "Introducción a la cliodinámica",
+      "path": "curriculum/B01-fundamentos-y-epistemologia/C001-introduccion-a-la-cliodinamica.md"
+    },
+    {
+      "id": "C002",
+      "block": "B01",
+      "title": "Historia, cliometría y ciencias sociales",
+      "path": "curriculum/B01-fundamentos-y-epistemologia/C002-historia-cliometria-y-ciencias-sociales.md"
+    },
+    {
+      "id": "C003",
+      "block": "B01",
+      "title": "Periodización y escalas temporales",
+      "path": "curriculum/B01-fundamentos-y-epistemologia/C003-periodizacion-y-escalas-temporales.md"
+    },
+    {
+      "id": "C004",
+      "block": "B01",
+      "title": "Causalidad histórica y mecanismos",
+      "path": "curriculum/B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md"
+    },
+    {
+      "id": "C005",
+      "block": "B01",
+      "title": "Epistemología, falsación y predicción",
+      "path": "curriculum/B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md"
+    },
+    {
+      "id": "C006",
+      "block": "B01",
+      "title": "Ética, enfoque humanista y pluralismo",
+      "path": "curriculum/B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md"
+    },
+    {
+      "id": "C007",
+      "block": "B02",
+      "title": "Fuentes primarias y secundarias",
+      "path": "curriculum/B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md"
+    },
+    {
+      "id": "C008",
+      "block": "B02",
+      "title": "Seshat y codificación histórica",
+      "path": "curriculum/B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md"
+    },
+    {
+      "id": "C009",
+      "block": "B02",
+      "title": "Paneles sociedad-tiempo",
+      "path": "curriculum/B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md"
+    },
+    {
+      "id": "C010",
+      "block": "B02",
+      "title": "Valores faltantes y certeza",
+      "path": "curriculum/B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md"
+    },
+    {
+      "id": "C011",
+      "block": "B02",
+      "title": "Territorios, mapas y fronteras",
+      "path": "curriculum/B02-fuentes-historia-y-datos/C011-territorios-mapas-y-fronteras.md"
+    },
+    {
+      "id": "C012",
+      "block": "B02",
+      "title": "ETL, calidad y licencias",
+      "path": "curriculum/B02-fuentes-historia-y-datos/C012-etl-calidad-y-licencias.md"
+    },
+    {
+      "id": "C013",
+      "block": "B03",
+      "title": "Magnitudes, tasas y unidades",
+      "path": "curriculum/B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md"
+    },
+    {
+      "id": "C014",
+      "block": "B03",
+      "title": "Crecimiento exponencial",
+      "path": "curriculum/B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md"
+    },
+    {
+      "id": "C015",
+      "block": "B03",
+      "title": "Funciones logísticas y límites",
+      "path": "curriculum/B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md"
+    },
+    {
+      "id": "C016",
+      "block": "B03",
+      "title": "Normalización e índices",
+      "path": "curriculum/B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md"
+    },
+    {
+      "id": "C017",
+      "block": "B03",
+      "title": "Desigualdad y concentración",
+      "path": "curriculum/B03-matematicas-para-sistemas-sociales/C017-desigualdad-y-concentracion.md"
+    },
+    {
+      "id": "C018",
+      "block": "B03",
+      "title": "Matrices y redes sociales",
+      "path": "curriculum/B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md"
+    },
+    {
+      "id": "C019",
+      "block": "B04",
+      "title": "Estadística descriptiva",
+      "path": "curriculum/B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md"
+    },
+    {
+      "id": "C020",
+      "block": "B04",
+      "title": "Correlación y covarianza",
+      "path": "curriculum/B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md"
+    },
+    {
+      "id": "C021",
+      "block": "B04",
+      "title": "Regresión lineal y residuos",
+      "path": "curriculum/B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md"
+    },
+    {
+      "id": "C022",
+      "block": "B04",
+      "title": "Probabilidad, inferencia e intervalos",
+      "path": "curriculum/B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md"
+    },
+    {
+      "id": "C023",
+      "block": "B04",
+      "title": "Panel y efectos fijos",
+      "path": "curriculum/B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md"
+    },
+    {
+      "id": "C024",
+      "block": "B04",
+      "title": "Series temporales y validación",
+      "path": "curriculum/B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md"
+    },
+    {
+      "id": "C025",
+      "block": "B05",
+      "title": "Demografía histórica",
+      "path": "curriculum/B05-demografia-y-condiciones-materiales/C025-demografia-historica.md"
+    },
+    {
+      "id": "C026",
+      "block": "B05",
+      "title": "Estructura por edades",
+      "path": "curriculum/B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md"
+    },
+    {
+      "id": "C027",
+      "block": "B05",
+      "title": "Urbanización y movilidad",
+      "path": "curriculum/B05-demografia-y-condiciones-materiales/C027-urbanizacion-y-movilidad.md"
+    },
+    {
+      "id": "C028",
+      "block": "B05",
+      "title": "Salud, epidemias y shocks",
+      "path": "curriculum/B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md"
+    },
+    {
+      "id": "C029",
+      "block": "B05",
+      "title": "Trabajo, capital humano y empleo",
+      "path": "curriculum/B05-demografia-y-condiciones-materiales/C029-trabajo-capital-humano-y-empleo.md"
+    },
+    {
+      "id": "C030",
+      "block": "B05",
+      "title": "Migración, recursos y adaptación",
+      "path": "curriculum/B05-demografia-y-condiciones-materiales/C030-migracion-recursos-y-adaptacion.md"
+    },
+    {
+      "id": "C031",
+      "block": "B06",
+      "title": "PIB, productividad y nivel de vida",
+      "path": "curriculum/B06-economia-historica-y-fragilidad-fiscal/C031-pib-productividad-y-nivel-de-vida.md"
+    },
+    {
+      "id": "C032",
+      "block": "B06",
+      "title": "Inflación y salarios reales",
+      "path": "curriculum/B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md"
+    },
+    {
+      "id": "C033",
+      "block": "B06",
+      "title": "Pobreza, desigualdad y movilidad",
+      "path": "curriculum/B06-economia-historica-y-fragilidad-fiscal/C033-pobreza-desigualdad-y-movilidad.md"
+    },
+    {
+      "id": "C034",
+      "block": "B06",
+      "title": "Producción, recursos y comercio",
+      "path": "curriculum/B06-economia-historica-y-fragilidad-fiscal/C034-produccion-recursos-y-comercio.md"
+    },
+    {
+      "id": "C035",
+      "block": "B06",
+      "title": "Fragilidad fiscal y deuda",
+      "path": "curriculum/B06-economia-historica-y-fragilidad-fiscal/C035-fragilidad-fiscal-y-deuda.md"
+    },
+    {
+      "id": "C036",
+      "block": "B06",
+      "title": "Crisis y ciclos económicos",
+      "path": "curriculum/B06-economia-historica-y-fragilidad-fiscal/C036-crisis-y-ciclos-economicos.md"
+    },
+    {
+      "id": "C037",
+      "block": "B07",
+      "title": "Estado, instituciones y capacidad",
+      "path": "curriculum/B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md"
+    },
+    {
+      "id": "C038",
+      "block": "B07",
+      "title": "Legitimidad, confianza y cohesión",
+      "path": "curriculum/B07-instituciones-cohesion-y-poder/C038-legitimidad-confianza-y-cohesion.md"
+    },
+    {
+      "id": "C039",
+      "block": "B07",
+      "title": "Élites, movilidad y competencia",
+      "path": "curriculum/B07-instituciones-cohesion-y-poder/C039-elites-movilidad-y-competencia.md"
+    },
+    {
+      "id": "C040",
+      "block": "B07",
+      "title": "Distribución de poder y representación",
+      "path": "curriculum/B07-instituciones-cohesion-y-poder/C040-distribucion-de-poder-y-representacion.md"
+    },
+    {
+      "id": "C041",
+      "block": "B07",
+      "title": "Conflicto, cooperación y prevención",
+      "path": "curriculum/B07-instituciones-cohesion-y-poder/C041-conflicto-cooperacion-y-prevencion.md"
+    },
+    {
+      "id": "C042",
+      "block": "B07",
+      "title": "Políticas públicas y evaluación",
+      "path": "curriculum/B07-instituciones-cohesion-y-poder/C042-politicas-publicas-y-evaluacion.md"
+    },
+    {
+      "id": "C043",
+      "block": "B08",
+      "title": "Teoría estructural-demográfica",
+      "path": "curriculum/B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md"
+    },
+    {
+      "id": "C044",
+      "block": "B08",
+      "title": "Potencial de movilización popular",
+      "path": "curriculum/B08-teoria-estructural-demografica/C044-potencial-de-movilizacion-popular.md"
+    },
+    {
+      "id": "C045",
+      "block": "B08",
+      "title": "Sobreproducción de élites",
+      "path": "curriculum/B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md"
+    },
+    {
+      "id": "C046",
+      "block": "B08",
+      "title": "Estrés estatal",
+      "path": "curriculum/B08-teoria-estructural-demografica/C046-estres-estatal.md"
+    },
+    {
+      "id": "C047",
+      "block": "B08",
+      "title": "Índices compuestos y sensibilidad",
+      "path": "curriculum/B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md"
+    },
+    {
+      "id": "C048",
+      "block": "B08",
+      "title": "Críticas y alternativas teóricas",
+      "path": "curriculum/B08-teoria-estructural-demografica/C048-criticas-y-alternativas-teoricas.md"
+    },
+    {
+      "id": "C049",
+      "block": "B09",
+      "title": "Dinámica de sistemas",
+      "path": "curriculum/B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md"
+    },
+    {
+      "id": "C050",
+      "block": "B09",
+      "title": "Ecuaciones diferenciales y Euler",
+      "path": "curriculum/B09-dinamica-de-sistemas-y-simulacion/C050-ecuaciones-diferenciales-y-euler.md"
+    },
+    {
+      "id": "C051",
+      "block": "B09",
+      "title": "Sistemas acoplados y equilibrio",
+      "path": "curriculum/B09-dinamica-de-sistemas-y-simulacion/C051-sistemas-acoplados-y-equilibrio.md"
+    },
+    {
+      "id": "C052",
+      "block": "B09",
+      "title": "No linealidad, bifurcación y caos",
+      "path": "curriculum/B09-dinamica-de-sistemas-y-simulacion/C052-no-linealidad-bifurcacion-y-caos.md"
+    },
+    {
+      "id": "C053",
+      "block": "B09",
+      "title": "Monte Carlo e incertidumbre",
+      "path": "curriculum/B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md"
+    },
+    {
+      "id": "C054",
+      "block": "B09",
+      "title": "Calibración e identificabilidad",
+      "path": "curriculum/B09-dinamica-de-sistemas-y-simulacion/C054-calibracion-e-identificabilidad.md"
+    },
+    {
+      "id": "C055",
+      "block": "B10",
+      "title": "Modelos basados en agentes",
+      "path": "curriculum/B10-agentes-redes-e-inteligencia-artificial/C055-modelos-basados-en-agentes.md"
+    },
+    {
+      "id": "C056",
+      "block": "B10",
+      "title": "Redes y difusión",
+      "path": "curriculum/B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md"
+    },
+    {
+      "id": "C057",
+      "block": "B10",
+      "title": "Teoría de juegos y cooperación",
+      "path": "curriculum/B10-agentes-redes-e-inteligencia-artificial/C057-teoria-de-juegos-y-cooperacion.md"
+    },
+    {
+      "id": "C058",
+      "block": "B10",
+      "title": "Ciencia de datos e IA",
+      "path": "curriculum/B10-agentes-redes-e-inteligencia-artificial/C058-ciencia-de-datos-e-ia.md"
+    },
+    {
+      "id": "C059",
+      "block": "B10",
+      "title": "Procesamiento de textos y evidencia",
+      "path": "curriculum/B10-agentes-redes-e-inteligencia-artificial/C059-procesamiento-de-textos-y-evidencia.md"
+    },
+    {
+      "id": "C060",
+      "block": "B10",
+      "title": "Reproducibilidad, software y auditoría",
+      "path": "curriculum/B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md"
+    },
+    {
+      "id": "C061",
+      "block": "B11",
+      "title": "Civilizaciones antiguas y surgimiento estatal",
+      "path": "curriculum/B11-historia-comparada-america-latina-y-chile/C061-civilizaciones-antiguas-y-surgimiento-estatal.md"
+    },
+    {
+      "id": "C062",
+      "block": "B11",
+      "title": "Imperios, transformaciones y resiliencia",
+      "path": "curriculum/B11-historia-comparada-america-latina-y-chile/C062-imperios-transformaciones-y-resiliencia.md"
+    },
+    {
+      "id": "C063",
+      "block": "B11",
+      "title": "Sociedades medievales y modernas tempranas",
+      "path": "curriculum/B11-historia-comparada-america-latina-y-chile/C063-sociedades-medievales-y-modernas-tempranas.md"
+    },
+    {
+      "id": "C064",
+      "block": "B11",
+      "title": "Industrialización y mundo contemporáneo",
+      "path": "curriculum/B11-historia-comparada-america-latina-y-chile/C064-industrializacion-y-mundo-contemporaneo.md"
+    },
+    {
+      "id": "C065",
+      "block": "B11",
+      "title": "América Latina: desarrollo y fragilidad",
+      "path": "curriculum/B11-historia-comparada-america-latina-y-chile/C065-america-latina-desarrollo-y-fragilidad.md"
+    },
+    {
+      "id": "C066",
+      "block": "B11",
+      "title": "Chile: caso longitudinal",
+      "path": "curriculum/B11-historia-comparada-america-latina-y-chile/C066-chile-caso-longitudinal.md"
+    },
+    {
+      "id": "C067",
+      "block": "B12",
+      "title": "Pregunta, revisión sistemática y protocolo",
+      "path": "curriculum/B12-investigacion-y-proyecto-integrador/C067-pregunta-revision-sistematica-y-protocolo.md"
+    },
+    {
+      "id": "C068",
+      "block": "B12",
+      "title": "Diseño y construcción del dataset",
+      "path": "curriculum/B12-investigacion-y-proyecto-integrador/C068-diseno-y-construccion-del-dataset.md"
+    },
+    {
+      "id": "C069",
+      "block": "B12",
+      "title": "Proyecto comparativo y modelos rivales",
+      "path": "curriculum/B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md"
+    },
+    {
+      "id": "C070",
+      "block": "B12",
+      "title": "Escenarios, incertidumbre y comunicación",
+      "path": "curriculum/B12-investigacion-y-proyecto-integrador/C070-escenarios-incertidumbre-y-comunicacion.md"
+    },
+    {
+      "id": "C071",
+      "block": "B12",
+      "title": "Replicación crítica y publicación",
+      "path": "curriculum/B12-investigacion-y-proyecto-integrador/C071-replicacion-critica-y-publicacion.md"
+    },
+    {
+      "id": "C072",
+      "block": "B12",
+      "title": "Capstone: investigación cliodinámica",
+      "path": "curriculum/B12-investigacion-y-proyecto-integrador/C072-capstone-investigacion-cliodinamica.md"
+    },
+    {
+      "id": "C073",
+      "block": "B01",
+      "title": "De Ibn Jaldún a Turchin: genealogía de las leyes de la historia",
+      "path": "curriculum/B01-fundamentos-y-epistemologia/C073-de-ibn-jaldun-a-turchin.md"
+    },
+    {
+      "id": "C074",
+      "block": "B02",
+      "title": "Proxies arqueológicos y paleodemográficos",
+      "path": "curriculum/B02-fuentes-historia-y-datos/C074-proxies-arqueologicos-y-paleodemograficos.md"
+    },
+    {
+      "id": "C075",
+      "block": "B03",
+      "title": "Leyes de potencia, colas pesadas y escalamiento",
+      "path": "curriculum/B03-matematicas-para-sistemas-sociales/C075-leyes-de-potencia-colas-pesadas-y-escalamiento.md"
+    },
+    {
+      "id": "C076",
+      "block": "B03",
+      "title": "Procesos estocásticos y cadenas de Markov",
+      "path": "curriculum/B03-matematicas-para-sistemas-sociales/C076-procesos-estocasticos-y-cadenas-de-markov.md"
+    },
+    {
+      "id": "C077",
+      "block": "B04",
+      "title": "Inferencia bayesiana para datos históricos escasos",
+      "path": "curriculum/B04-estadistica-y-causalidad/C077-inferencia-bayesiana-para-datos-historicos-escasos.md"
+    },
+    {
+      "id": "C078",
+      "block": "B04",
+      "title": "Diseños cuasiexperimentales y experimentos naturales",
+      "path": "curriculum/B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md"
+    },
+    {
+      "id": "C079",
+      "block": "B04",
+      "title": "Análisis de supervivencia: cuánto duran Estados y regímenes",
+      "path": "curriculum/B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md"
+    },
+    {
+      "id": "C080",
+      "block": "B04",
+      "title": "Autocorrelación espacial y el problema de Galton",
+      "path": "curriculum/B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md"
+    },
+    {
+      "id": "C081",
+      "block": "B06",
+      "title": "Dinero, crédito y defaults soberanos en la larga duración",
+      "path": "curriculum/B06-economia-historica-y-fragilidad-fiscal/C081-dinero-credito-y-defaults-soberanos-en-la-larga-duracion.md"
+    },
+    {
+      "id": "C082",
+      "block": "B08",
+      "title": "Ciclos seculares: fases agrarias de expansión, estanflación y crisis",
+      "path": "curriculum/B08-teoria-estructural-demografica/C082-ciclos-seculares.md"
+    },
+    {
+      "id": "C083",
+      "block": "B08",
+      "title": "La bomba de riqueza y la redistribución del ingreso",
+      "path": "curriculum/B08-teoria-estructural-demografica/C083-la-bomba-de-riqueza-y-la-redistribucion-del-ingreso.md"
+    },
+    {
+      "id": "C084",
+      "block": "B08",
+      "title": "Estados Unidos y el pronóstico de 2010 para la década de 2020",
+      "path": "curriculum/B08-teoria-estructural-demografica/C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md"
+    },
+    {
+      "id": "C085",
+      "block": "B09",
+      "title": "Depredador-presa y modelos de población y Estado",
+      "path": "curriculum/B09-dinamica-de-sistemas-y-simulacion/C085-depredador-presa-y-modelos-de-poblacion-y-estado.md"
+    },
+    {
+      "id": "C086",
+      "block": "B09",
+      "title": "Retardos, oscilaciones y ciclos endógenos",
+      "path": "curriculum/B09-dinamica-de-sistemas-y-simulacion/C086-retardos-oscilaciones-y-ciclos-endogenos.md"
+    },
+    {
+      "id": "C087",
+      "block": "B09",
+      "title": "Señales de alerta temprana y puntos de inflexión",
+      "path": "curriculum/B09-dinamica-de-sistemas-y-simulacion/C087-senales-de-alerta-temprana-y-puntos-de-inflexion.md"
+    },
+    {
+      "id": "C088",
+      "block": "B10",
+      "title": "Aprendizaje automático para conflicto: validación y fuga de información",
+      "path": "curriculum/B10-agentes-redes-e-inteligencia-artificial/C088-aprendizaje-automatico-para-conflicto.md"
+    },
+    {
+      "id": "C089",
+      "block": "B10",
+      "title": "Modelos de lenguaje como asistentes de codificación histórica",
+      "path": "curriculum/B10-agentes-redes-e-inteligencia-artificial/C089-modelos-de-lenguaje-como-asistentes-de-codificacion-historica.md"
+    },
+    {
+      "id": "C090",
+      "block": "B11",
+      "title": "África: Estados, comercio y esclavitud en la larga duración",
+      "path": "curriculum/B11-historia-comparada-america-latina-y-chile/C090-africa.md"
+    },
+    {
+      "id": "C091",
+      "block": "B11",
+      "title": "Asia oriental: ciclos dinásticos y burocracia",
+      "path": "curriculum/B11-historia-comparada-america-latina-y-chile/C091-asia-oriental.md"
+    },
+    {
+      "id": "C092",
+      "block": "B11",
+      "title": "El mundo islámico e Ibn Jaldún puesto a prueba",
+      "path": "curriculum/B11-historia-comparada-america-latina-y-chile/C092-el-mundo-islamico-e-ibn-jaldun-puesto-a-prueba.md"
+    },
+    {
+      "id": "C093",
+      "block": "B11",
+      "title": "Mesoamérica y los Andes antes de la conquista",
+      "path": "curriculum/B11-historia-comparada-america-latina-y-chile/C093-mesoamerica-y-los-andes-antes-de-la-conquista.md"
+    },
+    {
+      "id": "C094",
+      "block": "B11",
+      "title": "Pueblos originarios, Wallmapu y soberanía sobre los datos",
+      "path": "curriculum/B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md"
+    },
+    {
+      "id": "C095",
+      "block": "B13",
+      "title": "Herencia cultural y modelos de transmisión",
+      "path": "curriculum/B13-evolucion-cultural-y-seleccion-multinivel/C095-herencia-cultural-y-modelos-de-transmision.md"
+    },
+    {
+      "id": "C096",
+      "block": "B13",
+      "title": "La ecuación de Price y la selección multinivel",
+      "path": "curriculum/B13-evolucion-cultural-y-seleccion-multinivel/C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md"
+    },
+    {
+      "id": "C097",
+      "block": "B13",
+      "title": "Asabiya y la teoría de la frontera metaétnica",
+      "path": "curriculum/B13-evolucion-cultural-y-seleccion-multinivel/C097-asabiya-y-la-teoria-de-la-frontera-metaetnica.md"
+    },
+    {
+      "id": "C098",
+      "block": "B13",
+      "title": "Religión, rituales y dioses moralizantes",
+      "path": "curriculum/B13-evolucion-cultural-y-seleccion-multinivel/C098-religion-rituales-y-dioses-moralizantes.md"
+    },
+    {
+      "id": "C099",
+      "block": "B13",
+      "title": "Tecnología militar y difusión de innovaciones",
+      "path": "curriculum/B13-evolucion-cultural-y-seleccion-multinivel/C099-tecnologia-militar-y-difusion-de-innovaciones.md"
+    },
+    {
+      "id": "C100",
+      "block": "B13",
+      "title": "Escritura, información y complejidad social",
+      "path": "curriculum/B13-evolucion-cultural-y-seleccion-multinivel/C100-escritura-informacion-y-complejidad-social.md"
+    },
+    {
+      "id": "C101",
+      "block": "B13",
+      "title": "Normas, confianza y colapso de la cooperación",
+      "path": "curriculum/B13-evolucion-cultural-y-seleccion-multinivel/C101-normas-confianza-y-colapso-de-la-cooperacion.md"
+    },
+    {
+      "id": "C102",
+      "block": "B14",
+      "title": "Medir la guerra: bases de datos y conteo de muertes",
+      "path": "curriculum/B14-guerra-revolucion-y-colapso/C102-medir-la-guerra.md"
+    },
+    {
+      "id": "C103",
+      "block": "B14",
+      "title": "La distribución de tamaños de las guerras",
+      "path": "curriculum/B14-guerra-revolucion-y-colapso/C103-la-distribucion-de-tamanos-de-las-guerras.md"
+    },
+    {
+      "id": "C104",
+      "block": "B14",
+      "title": "Guerras civiles: codicia, agravio y oportunidad",
+      "path": "curriculum/B14-guerra-revolucion-y-colapso/C104-guerras-civiles.md"
+    },
+    {
+      "id": "C105",
+      "block": "B14",
+      "title": "Teorías de la revolución en cuatro generaciones",
+      "path": "curriculum/B14-guerra-revolucion-y-colapso/C105-teorias-de-la-revolucion-en-cuatro-generaciones.md"
+    },
+    {
+      "id": "C106",
+      "block": "B14",
+      "title": "Golpes de Estado y quiebre democrático",
+      "path": "curriculum/B14-guerra-revolucion-y-colapso/C106-golpes-de-estado-y-quiebre-democratico.md"
+    },
+    {
+      "id": "C107",
+      "block": "B14",
+      "title": "Colapso: Tainter, el Bronce Final y los mayas",
+      "path": "curriculum/B14-guerra-revolucion-y-colapso/C107-colapso.md"
+    },
+    {
+      "id": "C108",
+      "block": "B14",
+      "title": "Contagio regional y olas de protesta",
+      "path": "curriculum/B14-guerra-revolucion-y-colapso/C108-contagio-regional-y-olas-de-protesta.md"
+    },
+    {
+      "id": "C109",
+      "block": "B14",
+      "title": "Salidas de la crisis: reforma, pactos y paz duradera",
+      "path": "curriculum/B14-guerra-revolucion-y-colapso/C109-salidas-de-la-crisis.md"
+    },
+    {
+      "id": "C110",
+      "block": "B15",
+      "title": "Paleoclima y reconstrucción ambiental",
+      "path": "curriculum/B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md"
+    },
+    {
+      "id": "C111",
+      "block": "B15",
+      "title": "Trampas maltusianas y la respuesta de Boserup",
+      "path": "curriculum/B15-clima-ecologia-y-energia/C111-trampas-maltusianas-y-la-respuesta-de-boserup.md"
+    },
+    {
+      "id": "C112",
+      "block": "B15",
+      "title": "Energía y la escala de las sociedades",
+      "path": "curriculum/B15-clima-ecologia-y-energia/C112-energia-y-la-escala-de-las-sociedades.md"
+    },
+    {
+      "id": "C113",
+      "block": "B15",
+      "title": "Sequías, cosechas y conflicto: qué muestra la evidencia",
+      "path": "curriculum/B15-clima-ecologia-y-energia/C113-sequias-cosechas-y-conflicto.md"
+    },
+    {
+      "id": "C114",
+      "block": "B15",
+      "title": "Pandemias en la larga duración",
+      "path": "curriculum/B15-clima-ecologia-y-energia/C114-pandemias-en-la-larga-duracion.md"
+    },
+    {
+      "id": "C115",
+      "block": "B15",
+      "title": "Desastres, terremotos y capacidad estatal en Chile",
+      "path": "curriculum/B15-clima-ecologia-y-energia/C115-desastres-terremotos-y-capacidad-estatal-en-chile.md"
+    },
+    {
+      "id": "C116",
+      "block": "B16",
+      "title": "Dioses moralizantes: publicación, retractación y debate",
+      "path": "curriculum/B16-replicaciones-y-controversias/C116-dioses-moralizantes.md"
+    },
+    {
+      "id": "C117",
+      "block": "B16",
+      "title": "Orígenes coloniales del desarrollo: Acemoglu, Johnson, Robinson y Albouy",
+      "path": "curriculum/B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md"
+    },
+    {
+      "id": "C118",
+      "block": "B16",
+      "title": "El gran nivelador: ¿solo la catástrofe reduce la desigualdad?",
+      "path": "curriculum/B16-replicaciones-y-controversias/C118-el-gran-nivelador.md"
+    },
+    {
+      "id": "C119",
+      "block": "B16",
+      "title": "¿Ha disminuido la violencia? Pinker, Cirillo y Taleb y sus críticos",
+      "path": "curriculum/B16-replicaciones-y-controversias/C119-ha-disminuido-la-violencia-pinker-cirillo-y-taleb-y-sus-criticos.md"
+    },
+    {
+      "id": "C120",
+      "block": "B16",
+      "title": "Complejidad social en una dimensión: el componente principal de Seshat",
+      "path": "curriculum/B16-replicaciones-y-controversias/C120-complejidad-social-en-una-dimension.md"
+    }
+  ]
+}

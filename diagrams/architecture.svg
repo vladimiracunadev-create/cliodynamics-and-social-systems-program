@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380">
+ <rect width="900" height="380" rx="15" fill="#f4f7fb"/>
+ <style>text{font-family:Arial,sans-serif;fill:#17314b}.head{font-weight:bold;font-size:20px}.sub{font-size:15px}</style>
+ <defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#326786"/></marker></defs>
+ <g fill="#fff" stroke="#8ba6bd" stroke-width="2">
+ <rect x="25" y="25" width="250" height="80" rx="12"/><rect x="325" y="25" width="250" height="80" rx="12"/><rect x="625" y="25" width="250" height="80" rx="12"/>
+ <rect x="25" y="160" width="250" height="80" rx="12"/><rect x="325" y="160" width="250" height="80" rx="12"/><rect x="625" y="160" width="250" height="80" rx="12"/>
+ <rect x="325" y="295" width="250" height="65" rx="12" fill="#dbeef1"/>
+ </g>
+ <g text-anchor="middle">
+ <text class="head" x="150" y="57">Clases y guías</text><text class="sub" x="150" y="80">72 clases · 12 módulos</text>
+ <text class="head" x="450" y="57">Datos ficticios</text><text class="sub" x="450" y="80">480 filas reproducibles</text>
+ <text class="head" x="750" y="57">Fuentes reales</text><text class="sub" x="750" y="80">Licencia y procedencia</text>
+ <text class="head" x="150" y="192">Modelos puros</text><text class="sub" x="150" y="215">Matemática y simulación</text>
+ <text class="head" x="450" y="192">Laboratorios</text><text class="sub" x="450" y="215">Python · R · notebooks</text>
+ <text class="head" x="750" y="192">Evaluación</text><text class="sub" x="750" y="215">Pruebas · métricas · CI</text>
+ <text class="head" x="450" y="321">Investigación</text><text class="sub" x="450" y="344">Informe reproducible</text>
+ </g>
+ <g fill="none" stroke="#326786" stroke-width="2" marker-end="url(#arr)">
+ <path d="M150 105 V160"/><path d="M450 105 V160"/><path d="M750 105 V127 H545 V160"/><path d="M275 200 H325"/><path d="M575 200 H625"/><path d="M450 240 V295"/><path d="M750 240 V270 H560 V295"/>
+ </g>
+</svg>
