@@ -6,7 +6,7 @@
 
 > *Cómo se transmite lo que hace posible cooperar entre desconocidos*
 
-**7 clases** · ✅ publicado · [Laboratorio](../../labs/B13.md) · [Notebook](../../notebooks/B13.ipynb)
+**7 clases** · [Laboratorio](../../labs/B13.md) · [Notebook](../../notebooks/B13.ipynb)
 
 ## 🗺️ Mapa del bloque
 

@@ -52,7 +52,7 @@ for b in M["blocks"]:
 
 > *{D['lema']}*
 
-**{len(cs)} clases** · {'✅ publicado' if pub else '🚧 en desarrollo'} · [Laboratorio](../../labs/{b['id']}.md) · [Notebook](../../notebooks/{b['id']}.ipynb)
+**{len(cs)} clases** · [Laboratorio](../../labs/{b['id']}.md) · [Notebook](../../notebooks/{b['id']}.ipynb)
 
 ## 🗺️ Mapa del bloque
 
@@ -73,7 +73,7 @@ Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_D
 """)
 write("curriculum/INDEX.md", "".join(idx))
 n = sum(c["block"] in PUB for c in M["classes"])
-table = "".join(f"| {b['id']} | [{b['title']}](curriculum/{b['dir']}/README.md) | {sum(c['block']==b['id'] for c in M['classes'])} | {'✅ publicado' if b['id'] in PUB else '🚧 en desarrollo'} |\n" for b in M["blocks"])
+table = "".join(f"| {b['id']} | [{b['title']}](curriculum/{b['dir']}/README.md) | {sum(c['block']==b['id'] for c in M['classes'])} |\n" for b in M["blocks"])
 write("README.md", (ROOT/"scripts/README.plantilla.md").read_text(encoding="utf-8").replace("{{N}}", str(n)).replace("{{B}}", str(len(PUB))).replace("{{TABLA}}", table))
 with (ROOT/"knowledge/corpus.jsonl").open("w", encoding="utf-8") as f:
     for c in M["classes"]:

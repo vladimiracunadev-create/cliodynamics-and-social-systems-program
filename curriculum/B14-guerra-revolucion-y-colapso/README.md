@@ -6,7 +6,7 @@
 
 > *Cómo se rompen los órdenes políticos y cómo se vuelven a armar*
 
-**8 clases** · ✅ publicado · [Laboratorio](../../labs/B14.md) · [Notebook](../../notebooks/B14.ipynb)
+**8 clases** · [Laboratorio](../../labs/B14.md) · [Notebook](../../notebooks/B14.ipynb)
 
 ## 🗺️ Mapa del bloque
 

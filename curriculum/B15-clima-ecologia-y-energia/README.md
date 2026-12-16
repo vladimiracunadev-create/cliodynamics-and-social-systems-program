@@ -6,7 +6,7 @@
 
 > *Las sociedades también ocurren en un lugar físico*
 
-**6 clases** · ✅ publicado · [Laboratorio](../../labs/B15.md) · [Notebook](../../notebooks/B15.ipynb)
+**6 clases** · [Laboratorio](../../labs/B15.md) · [Notebook](../../notebooks/B15.ipynb)
 
 ## 🗺️ Mapa del bloque
 

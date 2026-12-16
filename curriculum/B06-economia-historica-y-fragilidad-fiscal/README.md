@@ -6,7 +6,7 @@
 
 > *De qué vive una sociedad y de qué vive su Estado, que no es lo mismo*
 
-**7 clases** · ✅ publicado · [Laboratorio](../../labs/B06.md) · [Notebook](../../notebooks/B06.ipynb)
+**7 clases** · [Laboratorio](../../labs/B06.md) · [Notebook](../../notebooks/B06.ipynb)
 
 ## 🗺️ Mapa del bloque
 

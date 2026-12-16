@@ -6,7 +6,7 @@
 
 > *Cuántos eran, qué edad tenían, de qué vivían*
 
-**6 clases** · ✅ publicado · [Laboratorio](../../labs/B05.md) · [Notebook](../../notebooks/B05.ipynb)
+**6 clases** · [Laboratorio](../../labs/B05.md) · [Notebook](../../notebooks/B05.ipynb)
 
 ## 🗺️ Mapa del bloque
 

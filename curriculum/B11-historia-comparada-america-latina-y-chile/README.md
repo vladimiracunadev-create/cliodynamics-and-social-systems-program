@@ -6,7 +6,7 @@
 
 > *La misma pregunta hecha en lugares y siglos distintos*
 
-**11 clases** · ✅ publicado · [Laboratorio](../../labs/B11.md) · [Notebook](../../notebooks/B11.ipynb)
+**11 clases** · [Laboratorio](../../labs/B11.md) · [Notebook](../../notebooks/B11.ipynb)
 
 ## 🗺️ Mapa del bloque
 

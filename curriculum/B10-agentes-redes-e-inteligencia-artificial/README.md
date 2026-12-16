@@ -6,7 +6,7 @@
 
 > *Simular sociedades y usar IA sin perder la capacidad de auditar*
 
-**8 clases** · ✅ publicado · [Laboratorio](../../labs/B10.md) · [Notebook](../../notebooks/B10.ipynb)
+**8 clases** · [Laboratorio](../../labs/B10.md) · [Notebook](../../notebooks/B10.ipynb)
 
 ## 🗺️ Mapa del bloque
 

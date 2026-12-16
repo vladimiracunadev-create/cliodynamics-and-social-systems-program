@@ -6,7 +6,7 @@
 
 > *Por qué la gente obedece, coopera o deja de hacerlo*
 
-**6 clases** · ✅ publicado · [Laboratorio](../../labs/B07.md) · [Notebook](../../notebooks/B07.ipynb)
+**6 clases** · [Laboratorio](../../labs/B07.md) · [Notebook](../../notebooks/B07.ipynb)
 
 ## 🗺️ Mapa del bloque
 

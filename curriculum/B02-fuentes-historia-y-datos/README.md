@@ -6,7 +6,7 @@
 
 > *Ningún modelo es mejor que la manera en que se produjo su dato*
 
-**7 clases** · ✅ publicado · [Laboratorio](../../labs/B02.md) · [Notebook](../../notebooks/B02.ipynb)
+**7 clases** · [Laboratorio](../../labs/B02.md) · [Notebook](../../notebooks/B02.ipynb)
 
 ## 🗺️ Mapa del bloque
 

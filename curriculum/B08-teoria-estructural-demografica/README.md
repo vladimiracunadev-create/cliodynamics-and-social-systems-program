@@ -6,7 +6,7 @@
 
 > *La teoría central del campo, explicada en su mejor versión y puesta a prueba*
 
-**9 clases** · ✅ publicado · [Laboratorio](../../labs/B08.md) · [Notebook](../../notebooks/B08.ipynb)
+**9 clases** · [Laboratorio](../../labs/B08.md) · [Notebook](../../notebooks/B08.ipynb)
 
 ## 🗺️ Mapa del bloque
 

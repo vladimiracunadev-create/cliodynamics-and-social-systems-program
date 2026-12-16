@@ -6,7 +6,7 @@
 
 > *Hacer una investigación entera y defenderla*
 
-**6 clases** · ✅ publicado · [Laboratorio](../../labs/B12.md) · [Notebook](../../notebooks/B12.ipynb)
+**6 clases** · [Laboratorio](../../labs/B12.md) · [Notebook](../../notebooks/B12.ipynb)
 
 ## 🗺️ Mapa del bloque
 

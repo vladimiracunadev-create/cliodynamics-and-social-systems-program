@@ -6,7 +6,7 @@
 
 > *Antes de medir el pasado hay que saber qué se le está preguntando*
 
-**7 clases** · ✅ publicado · [Laboratorio](../../labs/B01.md) · [Notebook](../../notebooks/B01.ipynb)
+**7 clases** · [Laboratorio](../../labs/B01.md) · [Notebook](../../notebooks/B01.ipynb)
 
 ## 🗺️ Mapa del bloque
 

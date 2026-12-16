@@ -6,7 +6,7 @@
 
 > *Aprender el oficio auditando resultados famosos*
 
-**5 clases** · ✅ publicado · [Laboratorio](../../labs/B16.md) · [Notebook](../../notebooks/B16.ipynb)
+**5 clases** · [Laboratorio](../../labs/B16.md) · [Notebook](../../notebooks/B16.ipynb)
 
 ## 🗺️ Mapa del bloque
 

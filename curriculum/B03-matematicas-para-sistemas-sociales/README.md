@@ -6,7 +6,7 @@
 
 > *La matemática mínima para no decir disparates con números*
 
-**8 clases** · ✅ publicado · [Laboratorio](../../labs/B03.md) · [Notebook](../../notebooks/B03.ipynb)
+**8 clases** · [Laboratorio](../../labs/B03.md) · [Notebook](../../notebooks/B03.ipynb)
 
 ## 🗺️ Mapa del bloque
 

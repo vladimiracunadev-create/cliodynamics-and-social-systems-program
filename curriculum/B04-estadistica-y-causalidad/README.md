@@ -6,7 +6,7 @@
 
 > *Qué se puede inferir, con cuánta confianza y bajo qué supuestos*
 
-**10 clases** · ✅ publicado · [Laboratorio](../../labs/B04.md) · [Notebook](../../notebooks/B04.ipynb)
+**10 clases** · [Laboratorio](../../labs/B04.md) · [Notebook](../../notebooks/B04.ipynb)
 
 ## 🗺️ Mapa del bloque
 

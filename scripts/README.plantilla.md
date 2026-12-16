@@ -61,20 +61,6 @@ América Latina, y termina auditando resultados famosos del propio campo.
 | Quieres tocar código | [Laboratorios](labs/) |
 | Vas a enseñarlo | [Guía del formador](docs/GUIA_DEL_FORMADOR.md) |
 
-## ✅ Estado verificable
-
-**Programa completo: {{B}} de 16 bloques y {{N}} de 120 clases publicadas.**
-
-| Superficie | Estado |
-|---|---|
-| 📚 Clases | {{N}} de 120, con 5.000 palabras o más cada una |
-| 🗺️ Diagramas | 2 SVG por clase publicada, 16 mapas de bloque y portada |
-| 🧪 Laboratorios | 16 de 16, deterministas, ejecutados en CI |
-| 📓 Notebooks | 16 de 16 |
-| 🧭 Explicación pedagógica de bloques | 16 de 16 |
-| 📗 Bibliografía | cotejada contra Crossref, Open Library o catálogo ([registro](sources/verificacion.json)) |
-| 👩‍🔬 Revisión experta | ⚪ no realizada |
-
 ## 🌟 Qué lo hace distinto
 
 - **Cada clase declara qué tan sólida es su evidencia**, y dedica una sección a lo que no se puede concluir.
@@ -121,8 +107,8 @@ flowchart LR
 
 Cada bloque tiene su propio README: de qué trata, caso, resultados, clases, riesgos y producto de cierre.
 
-| # | Bloque | Clases | Estado |
-|---|---|---:|---|
+| # | Bloque | Clases |
+|---|---|---:|
 {{TABLA}}
 ➡️ **[Ver la malla completa con las 120 clases](curriculum/INDEX.md)**
 

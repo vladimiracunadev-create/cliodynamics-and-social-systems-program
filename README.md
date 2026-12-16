@@ -61,20 +61,6 @@ América Latina, y termina auditando resultados famosos del propio campo.
 | Quieres tocar código | [Laboratorios](labs/) |
 | Vas a enseñarlo | [Guía del formador](docs/GUIA_DEL_FORMADOR.md) |
 
-## ✅ Estado verificable
-
-**Programa completo: 16 de 16 bloques y 120 de 120 clases publicadas.**
-
-| Superficie | Estado |
-|---|---|
-| 📚 Clases | 120 de 120, con 5.000 palabras o más cada una |
-| 🗺️ Diagramas | 2 SVG por clase publicada, 16 mapas de bloque y portada |
-| 🧪 Laboratorios | 16 de 16, deterministas, ejecutados en CI |
-| 📓 Notebooks | 16 de 16 |
-| 🧭 Explicación pedagógica de bloques | 16 de 16 |
-| 📗 Bibliografía | cotejada contra Crossref, Open Library o catálogo ([registro](sources/verificacion.json)) |
-| 👩‍🔬 Revisión experta | ⚪ no realizada |
-
 ## 🌟 Qué lo hace distinto
 
 - **Cada clase declara qué tan sólida es su evidencia**, y dedica una sección a lo que no se puede concluir.
@@ -121,24 +107,24 @@ flowchart LR
 
 Cada bloque tiene su propio README: de qué trata, caso, resultados, clases, riesgos y producto de cierre.
 
-| # | Bloque | Clases | Estado |
-|---|---|---:|---|
-| B01 | [Fundamentos y epistemología](curriculum/B01-fundamentos-y-epistemologia/README.md) | 7 | ✅ publicado |
-| B02 | [Fuentes, historia y datos](curriculum/B02-fuentes-historia-y-datos/README.md) | 7 | ✅ publicado |
-| B03 | [Matemáticas para sistemas sociales](curriculum/B03-matematicas-para-sistemas-sociales/README.md) | 8 | ✅ publicado |
-| B04 | [Estadística y causalidad](curriculum/B04-estadistica-y-causalidad/README.md) | 10 | ✅ publicado |
-| B05 | [Demografía y condiciones materiales](curriculum/B05-demografia-y-condiciones-materiales/README.md) | 6 | ✅ publicado |
-| B06 | [Economía histórica y fragilidad fiscal](curriculum/B06-economia-historica-y-fragilidad-fiscal/README.md) | 7 | ✅ publicado |
-| B07 | [Instituciones, cohesión y poder](curriculum/B07-instituciones-cohesion-y-poder/README.md) | 6 | ✅ publicado |
-| B08 | [Teoría estructural-demográfica](curriculum/B08-teoria-estructural-demografica/README.md) | 9 | ✅ publicado |
-| B09 | [Dinámica de sistemas y simulación](curriculum/B09-dinamica-de-sistemas-y-simulacion/README.md) | 9 | ✅ publicado |
-| B10 | [Agentes, redes e inteligencia artificial](curriculum/B10-agentes-redes-e-inteligencia-artificial/README.md) | 8 | ✅ publicado |
-| B11 | [Historia comparada, América Latina y Chile](curriculum/B11-historia-comparada-america-latina-y-chile/README.md) | 11 | ✅ publicado |
-| B12 | [Investigación y proyecto integrador](curriculum/B12-investigacion-y-proyecto-integrador/README.md) | 6 | ✅ publicado |
-| B13 | [Evolución cultural y selección multinivel](curriculum/B13-evolucion-cultural-y-seleccion-multinivel/README.md) | 7 | ✅ publicado |
-| B14 | [Guerra, revolución y colapso](curriculum/B14-guerra-revolucion-y-colapso/README.md) | 8 | ✅ publicado |
-| B15 | [Clima, ecología y energía](curriculum/B15-clima-ecologia-y-energia/README.md) | 6 | ✅ publicado |
-| B16 | [Replicaciones y controversias](curriculum/B16-replicaciones-y-controversias/README.md) | 5 | ✅ publicado |
+| # | Bloque | Clases |
+|---|---|---:|
+| B01 | [Fundamentos y epistemología](curriculum/B01-fundamentos-y-epistemologia/README.md) | 7 |
+| B02 | [Fuentes, historia y datos](curriculum/B02-fuentes-historia-y-datos/README.md) | 7 |
+| B03 | [Matemáticas para sistemas sociales](curriculum/B03-matematicas-para-sistemas-sociales/README.md) | 8 |
+| B04 | [Estadística y causalidad](curriculum/B04-estadistica-y-causalidad/README.md) | 10 |
+| B05 | [Demografía y condiciones materiales](curriculum/B05-demografia-y-condiciones-materiales/README.md) | 6 |
+| B06 | [Economía histórica y fragilidad fiscal](curriculum/B06-economia-historica-y-fragilidad-fiscal/README.md) | 7 |
+| B07 | [Instituciones, cohesión y poder](curriculum/B07-instituciones-cohesion-y-poder/README.md) | 6 |
+| B08 | [Teoría estructural-demográfica](curriculum/B08-teoria-estructural-demografica/README.md) | 9 |
+| B09 | [Dinámica de sistemas y simulación](curriculum/B09-dinamica-de-sistemas-y-simulacion/README.md) | 9 |
+| B10 | [Agentes, redes e inteligencia artificial](curriculum/B10-agentes-redes-e-inteligencia-artificial/README.md) | 8 |
+| B11 | [Historia comparada, América Latina y Chile](curriculum/B11-historia-comparada-america-latina-y-chile/README.md) | 11 |
+| B12 | [Investigación y proyecto integrador](curriculum/B12-investigacion-y-proyecto-integrador/README.md) | 6 |
+| B13 | [Evolución cultural y selección multinivel](curriculum/B13-evolucion-cultural-y-seleccion-multinivel/README.md) | 7 |
+| B14 | [Guerra, revolución y colapso](curriculum/B14-guerra-revolucion-y-colapso/README.md) | 8 |
+| B15 | [Clima, ecología y energía](curriculum/B15-clima-ecologia-y-energia/README.md) | 6 |
+| B16 | [Replicaciones y controversias](curriculum/B16-replicaciones-y-controversias/README.md) | 5 |
 
 ➡️ **[Ver la malla completa con las 120 clases](curriculum/INDEX.md)**
 

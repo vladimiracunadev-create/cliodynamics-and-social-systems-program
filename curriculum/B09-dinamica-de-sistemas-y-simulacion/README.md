@@ -6,7 +6,7 @@
 
 > *Cómo se comportan los sistemas cuyos efectos vuelven sobre sus causas*
 
-**9 clases** · ✅ publicado · [Laboratorio](../../labs/B09.md) · [Notebook](../../notebooks/B09.ipynb)
+**9 clases** · [Laboratorio](../../labs/B09.md) · [Notebook](../../notebooks/B09.ipynb)
 
 ## 🗺️ Mapa del bloque
 
