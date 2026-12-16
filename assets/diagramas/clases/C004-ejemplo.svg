@@ -1,1 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 580" width="880" height="580" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Ejemplo trabajado de C004</title><defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs><rect x="0.5" y="0.5" width="879" height="579" rx="14" fill="#ffffff" stroke="#d7e0ea"/><rect x="20" y="18" width="840" height="66" rx="10" fill="#6f4bb8" stroke="#6f4bb8" stroke-width="1.5"/><text x="40" y="39" text-anchor="start" font-size="12" font-weight="600" fill="#ffffff">C004 · Ejemplo trabajado</text><text x="440" y="65" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Mecanismo fiscal contra mecanismo climático en una rebelión ficticia</text><rect x="70" y="108" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="136" r="18" fill="#6f4bb8"/><text x="38" y="141" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text><text x="465" y="141" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Partir de probabilidad 0,5 para cada uno de los dos mecanismos</text><path d="M38 155 L38 181" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="182" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="210" r="18" fill="#6f4bb8"/><text x="38" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text><text x="465" y="215" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Razones de verosimilitud: peticiones previas 2, carta de un magnate 10, geografía 3,5</text><path d="M38 229 L38 255" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="256" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="284" r="18" fill="#6f4bb8"/><text x="38" y="289" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text><text x="465" y="289" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Multiplicar: 70 a 1 a favor del mecanismo fiscal, probabilidad 0,986</text><path d="M38 303 L38 329" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="330" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="358" r="18" fill="#6f4bb8"/><text x="38" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text><text x="465" y="363" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Si la carta puede ser falsa, su razón baja a 2 y la probabilidad queda en 0,93</text><path d="M38 377 L38 403" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="404" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="432" r="18" fill="#6f4bb8"/><text x="38" y="437" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">5</text><text x="465" y="437" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Con un escéptico que parte de 0,9 a favor del clima, queda en 0,61</text><rect x="20" y="482" width="840" height="78" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="440" y="506" text-anchor="middle" font-size="11" font-weight="700" fill="#2e8b57">RESULTADO</text><text x="440" y="526" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">La evidencia favorece la vía fiscal para el inicio, con fuerza que depende de autenticar un</text><text x="440" y="544" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">documento</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 595" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Probabilidad del mecanismo fiscal en la rebelión ficticia de Ardesia: 50, 67, 95 y 98,6 por ciento, y 93 o 61 por ciento tras los ataques</title>
+<rect x="0.5" y="0.5" width="879" height="594" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42" font-size="22" fill="#3b2770" text-anchor="middle" font-weight="700" >Cuánto te mueve cada documento</text>
+<text x="440" y="70" font-size="12.5" fill="#667085" text-anchor="middle" >Rebelión ficticia de Ardesia. Probabilidad de que la causa fuera el impuesto, documento a documento.</text>
+<line x1="110.0" y1="118" x2="110.0" y2="470" stroke="#eef1f5" stroke-width="1" />
+<text x="110.0" y="110" font-size="11" fill="#667085" text-anchor="middle" >50 %</text>
+<line x1="245.99999999999997" y1="118" x2="245.99999999999997" y2="470" stroke="#eef1f5" stroke-width="1" />
+<text x="245.99999999999997" y="110" font-size="11" fill="#667085" text-anchor="middle" >60 %</text>
+<line x1="381.99999999999994" y1="118" x2="381.99999999999994" y2="470" stroke="#eef1f5" stroke-width="1" />
+<text x="381.99999999999994" y="110" font-size="11" fill="#667085" text-anchor="middle" >70 %</text>
+<line x1="518.0" y1="118" x2="518.0" y2="470" stroke="#eef1f5" stroke-width="1" />
+<text x="518.0" y="110" font-size="11" fill="#667085" text-anchor="middle" >80 %</text>
+<line x1="654.0" y1="118" x2="654.0" y2="470" stroke="#eef1f5" stroke-width="1" />
+<text x="654.0" y="110" font-size="11" fill="#667085" text-anchor="middle" >90 %</text>
+<line x1="790.0" y1="118" x2="790.0" y2="470" stroke="#eef1f5" stroke-width="1" />
+<text x="790.0" y="110" font-size="11" fill="#667085" text-anchor="middle" >100 %</text>
+<text x="100" y="136" font-size="12.5" fill="#1f2937" text-anchor="start" font-weight="600" >Antes de ir al archivo: empate</text>
+<line x1="110" y1="156" x2="110.0" y2="156" stroke="#c9bde8" stroke-width="6" stroke-linecap="round"/>
+<circle cx="110.0" cy="156" r="11" fill="#3b2770" stroke="none" stroke-width="1.5" />
+<text x="130.0" y="161" font-size="14" fill="#3b2770" text-anchor="start" font-weight="700" >50 %</text>
+<text x="100" y="198" font-size="12.5" fill="#1f2937" text-anchor="start" font-weight="600" >+ peticiones nobiliarias previas (×2)</text>
+<line x1="110" y1="218" x2="336.66666666666663" y2="218" stroke="#c9bde8" stroke-width="6" stroke-linecap="round"/>
+<circle cx="336.66666666666663" cy="218" r="11" fill="#3b2770" stroke="none" stroke-width="1.5" />
+<text x="356.66666666666663" y="223" font-size="14" fill="#3b2770" text-anchor="start" font-weight="700" >67 %</text>
+<text x="100" y="260" font-size="12.5" fill="#1f2937" text-anchor="start" font-weight="600" >+ carta de un magnate que promete hombres armados (×10)</text>
+<line x1="110" y1="280" x2="725.2380952380952" y2="280" stroke="#c9bde8" stroke-width="6" stroke-linecap="round"/>
+<circle cx="725.2380952380952" cy="280" r="11" fill="#3b2770" stroke="none" stroke-width="1.5" />
+<text x="705.2380952380952" y="285" font-size="14" fill="#3b2770" text-anchor="end" font-weight="700" >95 %</text>
+<text x="100" y="322" font-size="12.5" fill="#1f2937" text-anchor="start" font-weight="600" >+ no empezó donde hubo más hambre (×3,5)</text>
+<line x1="110" y1="342" x2="770.8450704225353" y2="342" stroke="#c9bde8" stroke-width="6" stroke-linecap="round"/>
+<circle cx="770.8450704225353" cy="342" r="11" fill="#3b2770" stroke="none" stroke-width="1.5" />
+<text x="750.8450704225353" y="347" font-size="14" fill="#3b2770" text-anchor="end" font-weight="700" >98,6 %</text>
+<line x1="60" y1="372" x2="820" y2="372" stroke="#dde3ea" stroke-width="1.5" />
+<text x="100" y="398" font-size="14" fill="#c0602a" text-anchor="start" font-weight="700" >Ahora atácalo</text>
+<text x="100" y="422" font-size="12.5" fill="#1f2937" text-anchor="start" font-weight="600" >¿Y si la carta es falsa?</text>
+<line x1="110" y1="442" x2="699.3333333333334" y2="442" stroke="#f1cdb8" stroke-width="6" stroke-linecap="round"/>
+<circle cx="699.3333333333334" cy="442" r="11" fill="#c0602a" stroke="none" stroke-width="1.5" />
+<text x="679.3333333333334" y="447" font-size="14" fill="#c0602a" text-anchor="end" font-weight="700" >93 %</text>
+<text x="100" y="476" font-size="12.5" fill="#1f2937" text-anchor="start" font-weight="600" >¿Y si la falsa además la lee un partidario del clima (90 % de partida)?</text>
+<line x1="110" y1="496" x2="257.8260869565218" y2="496" stroke="#f1cdb8" stroke-width="6" stroke-linecap="round"/>
+<circle cx="257.8260869565218" cy="496" r="11" fill="#c0602a" stroke="none" stroke-width="1.5" />
+<text x="277.8260869565218" y="501" font-size="14" fill="#c0602a" text-anchor="start" font-weight="700" >61 %</text>
+<rect x="35" y="525" width="810" height="46" rx="12" fill="#3b2770" stroke="none" />
+<text x="440" y="553" font-size="14" fill="#fff" text-anchor="middle" font-weight="600" >Casi toda la confianza cuelga de un solo documento. Ese es el que hay que revisar.</text>
+</svg>

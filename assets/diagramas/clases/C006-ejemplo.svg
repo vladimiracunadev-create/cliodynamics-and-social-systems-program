@@ -1,1 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 580" width="880" height="580" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Ejemplo trabajado de C006</title><defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs><rect x="0.5" y="0.5" width="879" height="579" rx="14" fill="#ffffff" stroke="#d7e0ea"/><rect x="20" y="18" width="840" height="66" rx="10" fill="#6f4bb8" stroke="#6f4bb8" stroke-width="1.5"/><text x="40" y="39" text-anchor="start" font-size="12" font-weight="600" fill="#ffffff">C006 · Ejemplo trabajado</text><text x="440" y="65" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Cuatro provincias ficticias y una inferencia étnica falsa</text><rect x="70" y="108" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="136" r="18" fill="#6f4bb8"/><text x="38" y="141" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text><text x="465" y="141" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Los agregados muestran más tumultos donde hay más población indígena: de 3,8 % a 16,4 %</text><path d="M38 155 L38 181" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="182" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="210" r="18" fill="#6f4bb8"/><text x="38" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text><text x="465" y="215" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">La recta ecológica extrapola 2,1 % frente a 23,1 %: once veces más</text><path d="M38 229 L38 255" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="256" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="284" r="18" fill="#6f4bb8"/><text x="38" y="289" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text><text x="465" y="289" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Dentro de cada provincia la tasa indígena es menor que la no indígena</text><path d="M38 303 L38 329" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="330" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="358" r="18" fill="#6f4bb8"/><text x="38" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text><text x="465" y="363" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">En el conjunto del reino ambas tasas coinciden en 10,5 %</text><path d="M38 377 L38 403" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="404" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="432" r="18" fill="#6f4bb8"/><text x="38" y="437" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">5</text><text x="465" y="437" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">El contexto, mita y guarnición, eleva la participación de todos los habitantes</text><rect x="20" y="482" width="840" height="78" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="440" y="506" text-anchor="middle" font-size="11" font-weight="700" fill="#2e8b57">RESULTADO</text><text x="440" y="526" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">Los datos no sostienen mayor propensión indígena, y el padrón de procesados mezcla conducta y</text><text x="440" y="544" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">persecución</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 616" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Participación en tumultos por grupo en cuatro provincias ficticias: la tasa indígena es menor en todas aunque el agregado sube con la población indígena</title>
+<rect x="0.5" y="0.5" width="879" height="615" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42" font-size="22" fill="#3b2770" text-anchor="middle" font-weight="700" >Sube en el promedio, baja en cada provincia</text>
+<text x="440" y="70" font-size="12.5" fill="#667085" text-anchor="middle" >La misma tabla puede fabricar un estereotipo o desmentirlo, según a qué nivel la mires.</text>
+<line x1="110" y1="465.0" x2="610" y2="465.0" stroke="#eef1f5" stroke-width="1.5" />
+<text x="100" y="469.0" font-size="11" fill="#667085" text-anchor="end" >0 %</text>
+<line x1="110" y1="398.0" x2="610" y2="398.0" stroke="#eef1f5" stroke-width="1.5" />
+<text x="100" y="402.0" font-size="11" fill="#667085" text-anchor="end" >5 %</text>
+<line x1="110" y1="331.0" x2="610" y2="331.0" stroke="#eef1f5" stroke-width="1.5" />
+<text x="100" y="335.0" font-size="11" fill="#667085" text-anchor="end" >10 %</text>
+<line x1="110" y1="264.0" x2="610" y2="264.0" stroke="#eef1f5" stroke-width="1.5" />
+<text x="100" y="268.0" font-size="11" fill="#667085" text-anchor="end" >15 %</text>
+<line x1="110" y1="197.0" x2="610" y2="197.0" stroke="#eef1f5" stroke-width="1.5" />
+<text x="100" y="201.0" font-size="11" fill="#667085" text-anchor="end" >20 %</text>
+<line x1="110" y1="130.0" x2="610" y2="130.0" stroke="#eef1f5" stroke-width="1.5" />
+<text x="100" y="134.0" font-size="11" fill="#667085" text-anchor="end" >25 %</text>
+<text x="110" y="112" font-size="11" fill="#667085" text-anchor="start" >participación en tumultos</text>
+<path d="M141.25,422.79 L591.25,220.182" stroke="#3b2770" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<line x1="172.5" y1="438.2" x2="172.5" y2="411.4" stroke="#c9d1db" stroke-width="2" />
+<circle cx="172.5" cy="411.4" r="9" fill="#1f6f8b" stroke="none" stroke-width="1.5" />
+<circle cx="172.5" cy="438.2" r="9" fill="#c0602a" stroke="none" stroke-width="1.5" />
+<rect x="165.5" y="407.08" width="14" height="14" rx="2" fill="#3b2770" stroke="none" transform="rotate(45 172.5 414.08)"/>
+<text x="187.5" y="415.4" font-size="12" fill="#1f6f8b" text-anchor="start" font-weight="600" >4 %</text>
+<text x="187.5" y="446.2" font-size="12" fill="#c0602a" text-anchor="start" font-weight="600" >2 %</text>
+<text x="172.5" y="485" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600" >Alta</text>
+<text x="172.5" y="502" font-size="11" fill="#667085" text-anchor="middle" >10 % indígena</text>
+<line x1="297.5" y1="384.6" x2="297.5" y2="331.0" stroke="#c9d1db" stroke-width="2" />
+<circle cx="297.5" cy="331.0" r="9" fill="#1f6f8b" stroke="none" stroke-width="1.5" />
+<circle cx="297.5" cy="384.6" r="9" fill="#c0602a" stroke="none" stroke-width="1.5" />
+<rect x="290.5" y="340.08" width="14" height="14" rx="2" fill="#3b2770" stroke="none" transform="rotate(45 297.5 347.08)"/>
+<text x="312.5" y="335.0" font-size="12" fill="#1f6f8b" text-anchor="start" font-weight="600" >10 %</text>
+<text x="312.5" y="392.6" font-size="12" fill="#c0602a" text-anchor="start" font-weight="600" >6 %</text>
+<text x="297.5" y="485" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600" >Media</text>
+<text x="297.5" y="502" font-size="11" fill="#667085" text-anchor="middle" >30 % indígena</text>
+<line x1="422.5" y1="331.0" x2="422.5" y2="250.6" stroke="#c9d1db" stroke-width="2" />
+<circle cx="422.5" cy="250.6" r="9" fill="#1f6f8b" stroke="none" stroke-width="1.5" />
+<circle cx="422.5" cy="331.0" r="9" fill="#c0602a" stroke="none" stroke-width="1.5" />
+<rect x="415.5" y="283.79999999999995" width="14" height="14" rx="2" fill="#3b2770" stroke="none" transform="rotate(45 422.5 290.79999999999995)"/>
+<text x="437.5" y="254.6" font-size="12" fill="#1f6f8b" text-anchor="start" font-weight="600" >16 %</text>
+<text x="437.5" y="339.0" font-size="12" fill="#c0602a" text-anchor="start" font-weight="600" >10 %</text>
+<text x="422.5" y="485" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600" >Baja</text>
+<text x="422.5" y="502" font-size="11" fill="#667085" text-anchor="middle" >50 % indígena</text>
+<line x1="547.5" y1="277.4" x2="547.5" y2="170.2" stroke="#c9d1db" stroke-width="2" />
+<circle cx="547.5" cy="170.2" r="9" fill="#1f6f8b" stroke="none" stroke-width="1.5" />
+<circle cx="547.5" cy="277.4" r="9" fill="#c0602a" stroke="none" stroke-width="1.5" />
+<rect x="540.5" y="238.24000000000004" width="14" height="14" rx="2" fill="#3b2770" stroke="none" transform="rotate(45 547.5 245.24000000000004)"/>
+<text x="562.5" y="174.2" font-size="12" fill="#1f6f8b" text-anchor="start" font-weight="600" >22 %</text>
+<text x="562.5" y="285.4" font-size="12" fill="#c0602a" text-anchor="start" font-weight="600" >14 %</text>
+<text x="547.5" y="485" font-size="12.5" fill="#1f2937" text-anchor="middle" font-weight="600" >Costa</text>
+<text x="547.5" y="502" font-size="11" fill="#667085" text-anchor="middle" >70 % indígena</text>
+<line x1="110" y1="465" x2="610" y2="465" stroke="#c9d1db" stroke-width="1.5" />
+<circle cx="664" cy="185" r="9" fill="#1f6f8b" stroke="none" stroke-width="1.5" />
+<text x="683" y="190" font-size="13" fill="#1f6f8b" text-anchor="start" font-weight="600" >no indígenas</text>
+<circle cx="664" cy="220" r="9" fill="#c0602a" stroke="none" stroke-width="1.5" />
+<text x="683" y="225" font-size="13" fill="#c0602a" text-anchor="start" font-weight="600" >indígenas</text>
+<rect x="657" y="248" width="14" height="14" rx="2" fill="#3b2770" stroke="none" transform="rotate(45 664 255)"/>
+<text x="683" y="260" font-size="13" fill="#3b2770" text-anchor="start" font-weight="600" >provincia entera</text>
+<text x="655" y="310" font-size="12.5" fill="#1f2937" text-anchor="start" >La línea morada sube:</text>
+<text x="655" y="329" font-size="12.5" fill="#1f2937" text-anchor="start" >«a más indígenas,</text>
+<text x="655" y="348" font-size="12.5" fill="#1f2937" text-anchor="start" >más tumultos».</text>
+<text x="655" y="367" font-size="12.5" fill="#1f2937" text-anchor="start" ></text>
+<text x="655" y="386" font-size="12.5" fill="#1f2937" text-anchor="start" >Pero en cada provincia</text>
+<text x="655" y="405" font-size="12.5" fill="#1f2937" text-anchor="start" >el punto naranja</text>
+<text x="655" y="424" font-size="12.5" fill="#1f2937" text-anchor="start" >está por debajo.</text>
+<text x="655" y="443" font-size="12.5" fill="#1f2937" text-anchor="start" ></text>
+<text x="655" y="462" font-size="12.5" fill="#1f2937" text-anchor="start" >Lo que sube es algo</text>
+<text x="655" y="481" font-size="12.5" fill="#1f2937" text-anchor="start" >del lugar: mita minera</text>
+<text x="655" y="500" font-size="12.5" fill="#1f2937" text-anchor="start" >y guarnición.</text>
+<rect x="35" y="532" width="810" height="62" rx="12" fill="#fff3e0" stroke="none" />
+<text x="440" y="558" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600" >En todo el reino, ambos grupos participaron exactamente igual: 10,5 %.</text>
+<text x="440" y="580" font-size="12" fill="#c0602a" text-anchor="middle" >Cifras ficticias. Además, el padrón cuenta procesados: mide también a los jueces.</text>
+</svg>

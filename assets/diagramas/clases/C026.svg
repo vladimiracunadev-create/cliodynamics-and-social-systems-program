@@ -1,1 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 498" width="880" height="498" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>C026 · Estructura por edades</title><defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs><rect x="0.5" y="0.5" width="879" height="497" rx="14" fill="#ffffff" stroke="#d7e0ea"/><rect x="20" y="18" width="840" height="78" rx="10" fill="#8a5a9e" stroke="#8a5a9e" stroke-width="1.5"/><text x="40" y="42" text-anchor="start" font-size="12" font-weight="600" fill="#ffffff">C026 · Estructura por edades</text><text x="440" y="72" text-anchor="middle" font-size="16" font-weight="600" fill="#ffffff">¿Qué medida de la estructura por edades responde a cada hipótesis?</text><text x="40" y="128" text-anchor="start" font-size="11" font-weight="700" fill="#8a5a9e">CONCEPTOS</text><rect x="20" y="140" width="201" height="58" rx="10" fill="#f7f8fb" stroke="#8a5a9e" stroke-width="1.5"/><text x="120" y="173" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">Cohorte</text><rect x="233" y="140" width="201" height="58" rx="10" fill="#f7f8fb" stroke="#8a5a9e" stroke-width="1.5"/><text x="333" y="173" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">Razón de dependencia</text><rect x="446" y="140" width="201" height="58" rx="10" fill="#f7f8fb" stroke="#8a5a9e" stroke-width="1.5"/><text x="546" y="173" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">Abultamiento juvenil</text><rect x="659" y="140" width="201" height="58" rx="10" fill="#f7f8fb" stroke="#8a5a9e" stroke-width="1.5"/><text x="759" y="173" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">Inercia demográfica</text><text x="40" y="234" text-anchor="start" font-size="11" font-weight="700" fill="#8a5a9e">MECANISMO</text><rect x="20" y="246" width="189" height="106" rx="10" fill="#ffffff" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="42" cy="268" r="12" fill="#8a5a9e"/><text x="42" y="272" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1</text><text x="114" y="307" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">Cae la mortalidad</text><text x="114" y="323" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">infantil</text><path d="M210 299 L236 299" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="237" y="246" width="189" height="106" rx="10" fill="#ffffff" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="259" cy="268" r="12" fill="#8a5a9e"/><text x="259" y="272" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">2</text><text x="331" y="307" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">Se ensancha la base de</text><text x="331" y="323" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">la pirámide</text><path d="M427 299 L453 299" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="454" y="246" width="189" height="106" rx="10" fill="#ffffff" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="476" cy="268" r="12" fill="#8a5a9e"/><text x="476" y="272" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">3</text><text x="548" y="307" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">Crecen después las</text><text x="548" y="323" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">cohortes de jóvenes</text><path d="M644 299 L670 299" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="671" y="246" width="189" height="106" rx="10" fill="#ffffff" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="693" cy="268" r="12" fill="#8a5a9e"/><text x="693" y="272" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">4</text><text x="765" y="307" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">Empleo e instituciones</text><text x="765" y="323" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">modulan el resultado</text><rect x="20" y="378" width="414" height="100" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="227" y="404" text-anchor="middle" font-size="11" font-weight="700" fill="#2e8b57">QUÉ LA SOSTIENE</text><text x="227" y="432" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Aritmética de cohortes y paneles comparados</text><text x="227" y="450" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">(Urdal, 2006; Weber, 2019)</text><rect x="446" y="378" width="414" height="100" rx="10" fill="#fff3df" stroke="#c8811a" stroke-width="1.5"/><text x="653" y="404" text-anchor="middle" font-size="11" font-weight="700" fill="#9a6212">QUÉ NO PERMITE CONCLUIR</text><text x="653" y="432" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Una pirámide joven no permite pronosticar ni</text><text x="653" y="450" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">atribuir un conflicto</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 550" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Tres pirámides de población esquemáticas de Chile: 1920, 1970 y años 2020</title>
+<rect x="0.5" y="0.5" width="879" height="549" rx="16" fill="#ffffff" stroke="#dde3ea" stroke-width="1" />
+<text x="440" y="42" font-size="22" fill="#3b2670" text-anchor="middle" font-weight="700" >El mismo país, tres pirámides, tres problemas distintos</text>
+<text x="440" y="68" font-size="13" fill="#5b6675" text-anchor="middle" >Chile cada medio siglo, más o menos. El total de habitantes no te avisa de nada de esto.</text>
+<text x="165" y="120" font-size="20" fill="#c0612b" text-anchor="middle" font-weight="700" >1920</text>
+<text x="165" y="141" font-size="12" fill="#5b6675" text-anchor="middle" >muchos nacen, muchos mueren</text>
+<rect x="47" y="390" width="117" height="22" rx="3" fill="#c0612b" opacity="1"/>
+<rect x="166" y="390" width="117" height="22" rx="3" fill="#c0612b" opacity="1"/>
+<rect x="68" y="365" width="96" height="22" rx="3" fill="#c0612b" opacity="1"/>
+<rect x="166" y="365" width="96" height="22" rx="3" fill="#c0612b" opacity="1"/>
+<rect x="86" y="340" width="78" height="22" rx="3" fill="#c0612b" opacity="0.55"/>
+<rect x="166" y="340" width="78" height="22" rx="3" fill="#c0612b" opacity="0.55"/>
+<rect x="101" y="315" width="63" height="22" rx="3" fill="#c0612b" opacity="0.55"/>
+<rect x="166" y="315" width="63" height="22" rx="3" fill="#c0612b" opacity="0.55"/>
+<rect x="115" y="290" width="49" height="22" rx="3" fill="#c0612b" opacity="0.55"/>
+<rect x="166" y="290" width="49" height="22" rx="3" fill="#c0612b" opacity="0.55"/>
+<rect x="127" y="265" width="37" height="22" rx="3" fill="#c0612b" opacity="0.55"/>
+<rect x="166" y="265" width="37" height="22" rx="3" fill="#c0612b" opacity="0.55"/>
+<rect x="138" y="240" width="26" height="22" rx="3" fill="#c0612b" opacity="0.55"/>
+<rect x="166" y="240" width="26" height="22" rx="3" fill="#c0612b" opacity="0.55"/>
+<rect x="148" y="215" width="16" height="22" rx="3" fill="#c0612b" opacity="0.55"/>
+<rect x="166" y="215" width="16" height="22" rx="3" fill="#c0612b" opacity="0.55"/>
+<rect x="157" y="190" width="7" height="22" rx="3" fill="#c0612b" opacity="0.55"/>
+<rect x="166" y="190" width="7" height="22" rx="3" fill="#c0612b" opacity="0.55"/>
+<text x="165" y="438" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="700" >escuelas pocas, vidas cortas</text>
+<text x="440" y="120" font-size="20" fill="#3b2670" text-anchor="middle" font-weight="700" >1970</text>
+<text x="440" y="141" font-size="12" fill="#5b6675" text-anchor="middle" >sobreviven los niños</text>
+<rect x="315" y="390" width="124" height="22" rx="3" fill="#3b2670" opacity="1"/>
+<rect x="441" y="390" width="124" height="22" rx="3" fill="#3b2670" opacity="1"/>
+<rect x="323" y="365" width="116" height="22" rx="3" fill="#3b2670" opacity="1"/>
+<rect x="441" y="365" width="116" height="22" rx="3" fill="#3b2670" opacity="1"/>
+<rect x="340" y="340" width="99" height="22" rx="3" fill="#3b2670" opacity="0.55"/>
+<rect x="441" y="340" width="99" height="22" rx="3" fill="#3b2670" opacity="0.55"/>
+<rect x="359" y="315" width="80" height="22" rx="3" fill="#3b2670" opacity="0.55"/>
+<rect x="441" y="315" width="80" height="22" rx="3" fill="#3b2670" opacity="0.55"/>
+<rect x="376" y="290" width="63" height="22" rx="3" fill="#3b2670" opacity="0.55"/>
+<rect x="441" y="290" width="63" height="22" rx="3" fill="#3b2670" opacity="0.55"/>
+<rect x="391" y="265" width="48" height="22" rx="3" fill="#3b2670" opacity="0.55"/>
+<rect x="441" y="265" width="48" height="22" rx="3" fill="#3b2670" opacity="0.55"/>
+<rect x="405" y="240" width="34" height="22" rx="3" fill="#3b2670" opacity="0.55"/>
+<rect x="441" y="240" width="34" height="22" rx="3" fill="#3b2670" opacity="0.55"/>
+<rect x="418" y="215" width="21" height="22" rx="3" fill="#3b2670" opacity="0.55"/>
+<rect x="441" y="215" width="21" height="22" rx="3" fill="#3b2670" opacity="0.55"/>
+<rect x="429" y="190" width="10" height="22" rx="3" fill="#3b2670" opacity="0.55"/>
+<rect x="441" y="190" width="10" height="22" rx="3" fill="#3b2670" opacity="0.55"/>
+<text x="440" y="438" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="700" >4 de cada 10 tienen menos de 15</text>
+<text x="715" y="120" font-size="20" fill="#1f6e8c" text-anchor="middle" font-weight="700" >años 2020</text>
+<text x="715" y="141" font-size="12" fill="#5b6675" text-anchor="middle" >nacen pocos, se vive mucho</text>
+<rect x="653" y="390" width="61" height="22" rx="3" fill="#1f6e8c" opacity="1"/>
+<rect x="716" y="390" width="61" height="22" rx="3" fill="#1f6e8c" opacity="1"/>
+<rect x="644" y="365" width="70" height="22" rx="3" fill="#1f6e8c" opacity="1"/>
+<rect x="716" y="365" width="70" height="22" rx="3" fill="#1f6e8c" opacity="1"/>
+<rect x="631" y="340" width="83" height="22" rx="3" fill="#1f6e8c" opacity="0.55"/>
+<rect x="716" y="340" width="83" height="22" rx="3" fill="#1f6e8c" opacity="0.55"/>
+<rect x="622" y="315" width="92" height="22" rx="3" fill="#1f6e8c" opacity="0.55"/>
+<rect x="716" y="315" width="92" height="22" rx="3" fill="#1f6e8c" opacity="0.55"/>
+<rect x="624" y="290" width="90" height="22" rx="3" fill="#1f6e8c" opacity="0.55"/>
+<rect x="716" y="290" width="90" height="22" rx="3" fill="#1f6e8c" opacity="0.55"/>
+<rect x="632" y="265" width="82" height="22" rx="3" fill="#1f6e8c" opacity="0.55"/>
+<rect x="716" y="265" width="82" height="22" rx="3" fill="#1f6e8c" opacity="0.55"/>
+<rect x="642" y="240" width="72" height="22" rx="3" fill="#1f6e8c" opacity="0.55"/>
+<rect x="716" y="240" width="72" height="22" rx="3" fill="#1f6e8c" opacity="0.55"/>
+<rect x="658" y="215" width="56" height="22" rx="3" fill="#1f6e8c" opacity="0.55"/>
+<rect x="716" y="215" width="56" height="22" rx="3" fill="#1f6e8c" opacity="0.55"/>
+<rect x="681" y="190" width="33" height="22" rx="3" fill="#1f6e8c" opacity="0.55"/>
+<rect x="716" y="190" width="33" height="22" rx="3" fill="#1f6e8c" opacity="0.55"/>
+<text x="715" y="438" font-size="12" fill="#1f2937" text-anchor="middle" font-weight="700" >1 de cada 5 o menos es niño</text>
+<text x="22" y="405" font-size="11" fill="#8a94a3" text-anchor="start" >niños</text>
+<text x="22" y="195" font-size="11" fill="#8a94a3" text-anchor="start" >viejos</text>
+<text x="440" y="464" font-size="11" fill="#8a94a3" text-anchor="middle" >Siluetas esquemáticas, no están a escala. En color fuerte, las edades más jóvenes.</text>
+<rect x="40" y="480" width="800" height="50" rx="12" fill="#3b2670" />
+<text x="440" y="511" font-size="14" fill="#fff" text-anchor="middle" font-weight="700" >La caída de la mortalidad primero rejuvenece; la de la fecundidad, después, envejece.</text>
+</svg>

@@ -6,6 +6,21 @@ M = json.loads((ROOT/"curriculum/manifest.json").read_text(encoding="utf-8"))
 _E = json.loads((ROOT/"curriculum/estado.json").read_text(encoding="utf-8"))
 PUB = _E["publicados"]; GUIAS = _E.get("guias", [])
 def write(p, t): (ROOT/p).write_text(t, encoding="utf-8")
+# Bloques cuyas clases ya tienen dibujos propios: su gráfico se muestra en el capítulo correspondiente.
+CON_DIBUJOS = {f"B{i:02}" for i in range(1, 9)}
+SECCIONES_ILUSTRADAS = {"caso": "## 🏛️ El caso del bloque", "origen": "## 🧭 De dónde viene el problema", "debate": "## ⚖️ Debates abiertos"}
+def ilustrar(bid, texto, clases):
+    """Inserta los SVG propios del bloque bajo su sección y el de cada clase bajo su capítulo."""
+    for clave, titulo in SECCIONES_ILUSTRADAS.items():
+        svg = f"assets/diagramas/bloques/{bid}-{clave}.svg"
+        if (ROOT/svg).exists():
+            alt = re.search(r"<title>(.*?)</title>", (ROOT/svg).read_text(encoding="utf-8"), re.S)
+            texto = texto.replace(titulo + "\n", f"{titulo}\n\n![{alt.group(1) if alt else titulo[3:]}](../../{svg})\n", 1)
+    if bid in CON_DIBUJOS:
+        for c in clases:
+            img = f"\n\n![{c['title']}, en un dibujo](../../assets/diagramas/clases/{c['id']}.svg)\n\n*[Abrir la clase {c['id']} completa →]({Path(c['path']).name})*"
+            texto = re.sub(rf"^(### {c['id']} · .*)$", lambda m: m.group(1) + img, texto, count=1, flags=re.M)
+    return texto
 idx = [f"# Malla del programa\n\n**{len(M['blocks'])} bloques · {len(M['classes'])} clases.** [← README principal](../README.md) · [Rutas de aprendizaje](../docs/RUTAS_DE_APRENDIZAJE.md) · [Guía del estudiante](../docs/GUIA_DEL_ESTUDIANTE.md)\n"]
 for b in M["blocks"]:
     cs = [c for c in M["classes"] if c["block"] == b["id"]]
@@ -45,6 +60,7 @@ for b in M["blocks"]:
 
 - [ ] **Producto:** {D['cierre']}"""
     long_ = (ROOT/f"curriculum/bloques/{b['id']}.md").read_text(encoding="utf-8").strip() if b["id"] in GUIAS else None
+    if long_: long_ = ilustrar(b["id"], long_, cs)
     intro = ""
     if long_:
         m = re.search(r"<!-- intro -->.*?<!-- /intro -->\n\n", long_, re.S)

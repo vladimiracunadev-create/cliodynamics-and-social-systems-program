@@ -93,6 +93,10 @@ Cuarto, la secuencia tiene una cola política. Una fecundidad alta seguida de un
 
 ### C025 · Demografía histórica
 
+![Demografía histórica, en un dibujo](../../assets/diagramas/clases/C025.svg)
+
+*[Abrir la clase C025 completa →](C025-demografia-historica.md)*
+
 La pregunta de la primera clase es la más elemental: ¿por qué cambió el número de personas que viven en un lugar entre dos fechas? La respuesta es una identidad contable, la ecuación compensadora: la población al final del intervalo es igual a la población inicial más nacimientos, menos defunciones, más inmigración, menos emigración. No es una teoría ni puede ser falsa. Su utilidad está en que obliga a que cualquier explicación del cambio pase por una de esas cuatro puertas.
 
 El primer ejercicio de la clase es deliberadamente simple. Una población de 100.000 personas registra 2.000 nacimientos, 1.000 defunciones, 600 llegadas y 400 salidas: termina en 101.200. Si las salidas hubieran sido 1.200, terminaría en 100.400. Con los mismos nacimientos y las mismas muertes, el crecimiento se reduce de 1,2 % a 0,4 %, es decir, a un tercio. Fíjate en la lección escondida: el componente que suele estar peor registrado en el pasado, la migración, puede decidir la historia que se cuenta.
@@ -105,6 +109,10 @@ Esta clase abre el bloque y se apoya en lo que aprendiste en B02 sobre crítica 
 
 ### C026 · Estructura por edades
 
+![Estructura por edades, en un dibujo](../../assets/diagramas/clases/C026.svg)
+
+*[Abrir la clase C026 completa →](C026-estructura-por-edades.md)*
+
 ¿Quiénes componen esa población, en términos de edad, y qué consecuencias tiene? El instrumento básico es la pirámide de población, y el concepto que la vuelve histórica es el de cohorte: el conjunto de personas nacidas en un mismo intervalo, que atraviesa junto la infancia, la entrada al trabajo y la vejez. Una cohorte grande es una ola que se desplaza por la sociedad. Primero presiona sobre las escuelas, veinte años después sobre el empleo y la vivienda, sesenta años después sobre pensiones y cuidados.
 
 El indicador que la clase te enseña a calcular es la razón de dependencia convencional: personas de 0 a 14 años más personas de 65 o más, divididas por la población de 15 a 64. Con 20.000 menores, 10.000 mayores y 50.000 personas en edad activa, la razón es 60 por cada 100. Si la población en edad activa fuera 60.000, sería 50 por cada 100. El cálculo toma un minuto. Lo difícil es no hacerle decir lo que no dice: no mide quién depende económicamente de quién, porque hay niños que trabajan, ancianos que sostienen hogares y adultos en edad activa sin ingreso alguno. En el Chile del siglo XIX, suponer que la vida laboral empezaba a los quince años sería un anacronismo evidente.
@@ -116,6 +124,10 @@ Lo que cuesta aquí es pensar simultáneamente en edad, período y cohorte. Si q
 La clase prolonga la anterior, porque la pirámide es la huella acumulada de nacimientos, muertes y migraciones pasadas. Y prepara la siguiente: como los migrantes suelen ser adultos jóvenes, moverse entre campo y ciudad rejuvenece un lugar y envejece otro. Edad y territorio se explican juntos.
 
 ### C027 · Urbanización y movilidad
+
+![Urbanización y movilidad, en un dibujo](../../assets/diagramas/clases/C027.svg)
+
+*[Abrir la clase C027 completa →](C027-urbanizacion-y-movilidad.md)*
 
 ¿Qué significa que una sociedad se urbanice, y cómo se sabe por qué lo hizo? La medida básica es la fracción urbana, población urbana dividida por población total. Su aparente sencillez descansa sobre la palabra «urbana», que cada oficina estadística define a su manera: por umbral de habitantes, por funciones administrativas, por continuidad de lo construido, por proporción de empleo no agrícola o por decreto.
 
@@ -131,6 +143,10 @@ Esta clase toma de la anterior la selectividad por edad de la migración y entre
 
 ### C028 · Salud, epidemias y shocks
 
+![Salud, epidemias y shocks, en un dibujo](../../assets/diagramas/clases/C028.svg)
+
+*[Abrir la clase C028 completa →](C028-salud-epidemias-y-shocks.md)*
+
 ¿Cómo se mide lo que una epidemia, una hambruna o un desastre le hace a una población, y de qué depende la magnitud del daño? La clase separa tres conceptos que el lenguaje corriente mezcla. La exposición es cuánta gente entra en contacto con la amenaza. La vulnerabilidad es cuán probable es que ese contacto produzca daño, y depende de condiciones previas: nutrición, vivienda, agua, ingreso, acceso a atención. La recuperación es la velocidad y la forma en que la población vuelve, o no, a su trayectoria, y depende de infraestructura e instituciones.
 
 El punto técnico central es la estandarización por edad. La tasa bruta de mortalidad divide todas las defunciones por toda la población, de modo que mezcla dos cosas: el riesgo de morir a cada edad y cuánta gente hay en cada edad. Una población envejecida puede tener una tasa bruta mayor que una población joven aunque en cada grupo de edad su riesgo sea menor. Para compararlas se aplican las tasas específicas de ambas a una misma estructura de referencia. Evelyn Kitagawa formalizó la operación general de descomponer la diferencia entre dos tasas en un componente de composición y otro de tasas propiamente dichas, y vale la pena aprenderla porque sirve mucho más allá de la mortalidad (Kitagawa, 1955).
@@ -145,6 +161,10 @@ Viniendo de la urbanización, esta clase explica por qué crecer como ciudad pud
 
 ### C029 · Trabajo, capital humano y empleo
 
+![Trabajo, capital humano y empleo, en un dibujo](../../assets/diagramas/clases/C029.svg)
+
+*[Abrir la clase C029 completa →](C029-trabajo-capital-humano-y-empleo.md)*
+
 ¿Qué parte de la población participa en la producción, en qué condiciones y con qué capacidades? Toda la clase descansa sobre la disciplina del denominador. La tasa de participación divide la fuerza de trabajo, que suma a quienes trabajan y a quienes buscan trabajo, por la población en edad de trabajar. La tasa de desocupación divide a quienes buscan por la fuerza de trabajo. Son preguntas distintas y pueden moverse en direcciones opuestas.
 
 El ejemplo te lo muestra con números pequeños. Trabajan 80 personas, 20 buscan empleo y 100 no participan. La desocupación es 20 de 100, un 20 %; la participación es 100 de 200, un 50 %. Supón ahora que diez de quienes buscaban se desalientan y dejan de buscar, sin que se haya creado un solo puesto. La desocupación cae a 10 de 90, un 11,11 %, y la participación baja a 45 %. Un titular celebraría una mejora de casi nueve puntos. Si retienes solo una cosa de la clase, que sea esta: ninguna tasa de desempleo se interpreta sin su tasa de participación al lado.
@@ -158,6 +178,10 @@ Lo que cuesta entender es que una cifra pueda estar bien calculada y ser una mal
 Esta clase se conecta con la de salud por la capacidad de trabajar y con la de estructura por edades por el tamaño de la población activa. Abre la última: cuando en un lugar faltan empleo, tierra o seguridad, una de las respuestas disponibles es irse.
 
 ### C030 · Migración, recursos y adaptación
+
+![Migración, recursos y adaptación, en un dibujo](../../assets/diagramas/clases/C030.svg)
+
+*[Abrir la clase C030 completa →](C030-migracion-recursos-y-adaptacion.md)*
 
 ¿Cómo responden las personas y los territorios a un desajuste entre población y recursos, y qué determina que la respuesta termine bien o mal? La clase organiza la pregunta con tres conceptos: presión, resiliencia y restricción. Presión es el desajuste. Resiliencia es la capacidad de absorberlo sin ruptura. Restricción es el conjunto de cosas que limitan las respuestas posibles: falta de tierra, de capital, de derechos, de información o de permiso.
 

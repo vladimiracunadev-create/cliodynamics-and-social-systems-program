@@ -91,6 +91,10 @@ La comparación cumple además una función higiénica: impide convertir a Chile
 
 ### C037 · Estado, instituciones y capacidad
 
+![Estado, instituciones y capacidad, en un dibujo](../../assets/diagramas/clases/C037.svg)
+
+*[Abrir la clase C037 completa →](C037-estado-instituciones-y-capacidad.md)*
+
 ¿Qué significa que un Estado sea capaz, y cómo se sabe sin esperar a ver si sobrevive? La clase define la capacidad estatal como la aptitud de un Estado para ejecutar sus decisiones sobre una población y un territorio, y la separa de las instituciones y de los resultados. Conviene no confundirla tampoco con el tamaño del Estado ni con su calidad democrática. Un aparato grande puede ser incapaz. Una dictadura puede cobrar impuestos con gran eficacia y una democracia puede no conseguir vacunar a su población rural.
 
 La herramienta conceptual más útil es la distinción de Mann entre poder despótico y poder infraestructural (Mann, 1984). Un presidente que puede desterrar a un opositor por decreto exhibe lo primero. Un Estado que sabe cuántos niños hay en una provincia, les envía un maestro y le paga todos los meses exhibe lo segundo. Ambos pueden variar de manera independiente, y muchas descripciones del Chile «fuerte» del siglo XIX suman en silencio evidencia de uno para probar el otro.
@@ -104,6 +108,10 @@ Lo que cuesta entender es que un buen indicador suele ser aburrido: el número d
 La clase abre el bloque recogiendo de B06 la pregunta fiscal y la amplía. Deja pendiente lo que la capacidad por sí sola no responde: por qué la gente coopera con un aparato que no podría vigilarla a toda, todo el tiempo.
 
 ### C038 · Legitimidad, confianza y cohesión
+
+![Legitimidad, confianza y cohesión, en un dibujo](../../assets/diagramas/clases/C038.svg)
+
+*[Abrir la clase C038 completa →](C038-legitimidad-confianza-y-cohesion.md)*
 
 ¿Por qué obedece la gente cuando podría no hacerlo? Hay al menos cuatro respuestas: por coacción, por interés, por un cumplimiento casi voluntario que depende de que otros también cumplan o porque considera que quien manda tiene derecho a mandar. Solo la última es legitimidad en sentido estricto, y la clase consiste en aprender a no atribuírsela a las otras tres.
 
@@ -121,6 +129,10 @@ La clase se conecta con C037 porque la legitimidad reduce el costo de la capacid
 
 ### C039 · Élites, movilidad y competencia
 
+![Élites, movilidad y competencia, en un dibujo](../../assets/diagramas/clases/C039.svg)
+
+*[Abrir la clase C039 completa →](C039-elites-movilidad-y-competencia.md)*
+
 ¿Quién manda, cómo se llega ahí y qué ocurre cuando quieren llegar más personas de las que caben? «Élite» es una de las palabras más elásticas de las ciencias sociales, y la clase empieza por tratarla como lo que debe ser en una investigación: una categoría operacional, definida para un contexto, con un criterio de inclusión que otra persona pueda aplicar.
 
 Se puede definir por posición, quienes ocupan ciertos cargos; por influencia demostrada en decisiones, o por reputación entre los contemporáneos. Cada criterio produce una lista distinta. Un estudio por posiciones encontrará una élite pequeña y muy conectada allí donde uno por reputación puede encontrar otra más amplia y dividida: el diagnóstico depende de cómo se traza el perímetro. Una advertencia adicional: la educación superior no equivale automáticamente a pertenencia a la élite. En el Chile de 1850 un título de abogado y en el de hoy un título universitario significan cosas muy diferentes.
@@ -135,6 +147,10 @@ Esta clase toma de la anterior la pregunta por ante quién se es legítimo, anun
 
 ### C040 · Distribución de poder y representación
 
+![Distribución de poder y representación, en un dibujo](../../assets/diagramas/clases/C040.svg)
+
+*[Abrir la clase C040 completa →](C040-distribucion-de-poder-y-representacion.md)*
+
 ¿Cómo se compara cuánto poder está repartido, y quién está representado, entre países y entre épocas? La clase recorre las caras del poder, los denominadores de la participación y la desproporcionalidad entre votos y escaños, y termina en los índices comparativos como V-Dem. Sobre estos, la tesis es que un índice es un modelo de medición: entre el mundo y la cifra hay definiciones, codificadores, reglas de agregación e incertidumbre.
 
 El origen conceptual está en Dahl. Su descomposición en participación y contestación tiene una virtud inmediata para la historia: permite describir un régimen con elecciones competitivas entre pocos, que puntúa alto en una dimensión y bajo en la otra (Dahl, 1971). Esa es, de hecho, una buena primera descripción de largos tramos del parlamentarismo y la política oligárquica latinoamericana. En Chile, la ampliación del sufragio en 1874 se produjo en medio de la competencia entre partidos, incluido el cálculo conservador de que un electorado mayor les favorecería: un caso de democratización empujada por actores que no eran demócratas en el sentido actual.
@@ -148,6 +164,10 @@ Lo que cuesta entender es la comparabilidad histórica. Que dos observaciones te
 La clase continúa la anterior, porque la representación es una de las tecnologías con que se administra la competencia entre élites, y prepara la siguiente: cuando los canales de representación no absorben una demanda, esta puede aparecer como conflicto, y entonces hay que aprender a contarlo.
 
 ### C041 · Conflicto, cooperación y prevención
+
+![Conflicto, cooperación y prevención, en un dibujo](../../assets/diagramas/clases/C041.svg)
+
+*[Abrir la clase C041 completa →](C041-conflicto-cooperacion-y-prevencion.md)*
 
 ¿Cómo sabemos cuánto conflicto hubo en un lugar y en un tiempo, y qué podemos inferir de ello? La clase distingue tres planos: los datos, que registran episodios fechables de acción colectiva o de violencia; la teoría, que dice qué condiciones deberían alterar su probabilidad, y la inferencia, que decide qué autoriza a concluir lo registrado.
 
@@ -164,6 +184,10 @@ Lo que cuesta es contar los casos en que no pasó nada. Sin ellos no hay manera 
 Si la prevención puede estudiarse, se puede preguntar si una intervención concreta la logró. Esa es la última clase.
 
 ### C042 · Políticas públicas y evaluación
+
+![Políticas públicas y evaluación, en un dibujo](../../assets/diagramas/clases/C042.svg)
+
+*[Abrir la clase C042 completa →](C042-politicas-publicas-y-evaluacion.md)*
 
 ¿Cómo se sabe si una política produjo el resultado que se le atribuye? La clase entrega dos herramientas. La primera es la teoría de cambio: la cadena explícita que liga recursos, actividades, productos y resultados esperados, con los supuestos que conectan cada eslabón y un indicador para cada uno. La segunda es el contrafactual: la estimación de lo que habría ocurrido sin la política.
 

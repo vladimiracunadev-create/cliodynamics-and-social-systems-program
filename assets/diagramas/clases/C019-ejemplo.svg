@@ -1,1 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 580" width="880" height="580" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Ejemplo trabajado de C019</title><defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs><rect x="0.5" y="0.5" width="879" height="579" rx="14" fill="#ffffff" stroke="#d7e0ea"/><rect x="20" y="18" width="840" height="66" rx="10" fill="#b0562f" stroke="#b0562f" stroke-width="1.5"/><text x="40" y="39" text-anchor="start" font-size="12" font-weight="600" fill="#ffffff">C019 · Ejemplo trabajado</text><text x="440" y="65" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Doce años de precios y motines en Trigales (datos ficticios)</text><rect x="70" y="108" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="136" r="18" fill="#b0562f"/><text x="38" y="141" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text><text x="465" y="141" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Ordenar los precios: mediana 20 reales, media 22,67</text><path d="M38 155 L38 181" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="182" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="210" r="18" fill="#b0562f"/><text x="38" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text><text x="465" y="215" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Comparar dispersión: desviación estándar 10,02 frente a MAD 1,5</text><path d="M38 229 L38 255" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="256" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="284" r="18" fill="#b0562f"/><text x="38" y="289" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text><text x="465" y="289" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Recalcular sin el año de 54 reales: media 19,82 y desviación 1,83</text><path d="M38 303 L38 329" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="330" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="358" r="18" fill="#b0562f"/><text x="38" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text><text x="465" y="363" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Contar motines: 4 en 12 años-villa, 3 de ellos en el año caro</text><path d="M38 377 L38 403" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="404" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="432" r="18" fill="#b0562f"/><text x="38" y="437" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">5</text><text x="465" y="437" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Redactar la nota de alcance: un solo episodio de carestía</text><rect x="20" y="482" width="840" height="78" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="440" y="506" text-anchor="middle" font-size="11" font-weight="700" fill="#2e8b57">RESULTADO</text><text x="440" y="526" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">El único año de carestía concentró tres de los cuatro motines; la serie no permite estimar una</text><text x="440" y="544" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">relación</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 530" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>Precios del trigo en doce años ficticios de Trigales, con media 22,67 y mediana 20; tres de los cuatro motines ocurren el año 12</title>
+<rect x=".5" y=".5" width="879" height="529" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42" font-size="22" fill="#3b2670" font-weight="700" text-anchor="middle" >Trigales: once años tranquilos y uno de 54 reales</text>
+<text x="440" y="68" font-size="12.5" fill="#5b6675" font-weight="400" text-anchor="middle" >Villa ficticia. Precio de la fanega en reales y, debajo, motines registrados cada año.</text>
+<rect x="90" y="310" width="38" height="90" rx="5" fill="#9fc3d1" stroke="none" stroke-width="1" />
+<text x="109" y="303" font-size="12" fill="#5b6675" font-weight="600" text-anchor="middle" >18</text>
+<text x="109" y="418" font-size="11" fill="#8a94a3" font-weight="400" text-anchor="middle" >1</text>
+<rect x="150" y="305" width="38" height="95" rx="5" fill="#9fc3d1" stroke="none" stroke-width="1" />
+<text x="169" y="298" font-size="12" fill="#5b6675" font-weight="600" text-anchor="middle" >19</text>
+<text x="169" y="418" font-size="11" fill="#8a94a3" font-weight="400" text-anchor="middle" >2</text>
+<rect x="210" y="315" width="38" height="85" rx="5" fill="#9fc3d1" stroke="none" stroke-width="1" />
+<text x="229" y="308" font-size="12" fill="#5b6675" font-weight="600" text-anchor="middle" >17</text>
+<text x="229" y="418" font-size="11" fill="#8a94a3" font-weight="400" text-anchor="middle" >3</text>
+<rect x="270" y="300" width="38" height="100" rx="5" fill="#9fc3d1" stroke="none" stroke-width="1" />
+<text x="289" y="293" font-size="12" fill="#5b6675" font-weight="600" text-anchor="middle" >20</text>
+<text x="289" y="418" font-size="11" fill="#8a94a3" font-weight="400" text-anchor="middle" >4</text>
+<rect x="330" y="295" width="38" height="105" rx="5" fill="#9fc3d1" stroke="none" stroke-width="1" />
+<text x="349" y="288" font-size="12" fill="#5b6675" font-weight="600" text-anchor="middle" >21</text>
+<text x="349" y="418" font-size="11" fill="#8a94a3" font-weight="400" text-anchor="middle" >5</text>
+<circle cx="349" cy="442" r="7" fill="#a33030" stroke="none" stroke-width="1.5"/>
+<rect x="390" y="305" width="38" height="95" rx="5" fill="#9fc3d1" stroke="none" stroke-width="1" />
+<text x="409" y="298" font-size="12" fill="#5b6675" font-weight="600" text-anchor="middle" >19</text>
+<text x="409" y="418" font-size="11" fill="#8a94a3" font-weight="400" text-anchor="middle" >6</text>
+<rect x="450" y="290" width="38" height="110" rx="5" fill="#9fc3d1" stroke="none" stroke-width="1" />
+<text x="469" y="283" font-size="12" fill="#5b6675" font-weight="600" text-anchor="middle" >22</text>
+<text x="469" y="418" font-size="11" fill="#8a94a3" font-weight="400" text-anchor="middle" >7</text>
+<rect x="510" y="310" width="38" height="90" rx="5" fill="#9fc3d1" stroke="none" stroke-width="1" />
+<text x="529" y="303" font-size="12" fill="#5b6675" font-weight="600" text-anchor="middle" >18</text>
+<text x="529" y="418" font-size="11" fill="#8a94a3" font-weight="400" text-anchor="middle" >8</text>
+<rect x="570" y="300" width="38" height="100" rx="5" fill="#9fc3d1" stroke="none" stroke-width="1" />
+<text x="589" y="293" font-size="12" fill="#5b6675" font-weight="600" text-anchor="middle" >20</text>
+<text x="589" y="418" font-size="11" fill="#8a94a3" font-weight="400" text-anchor="middle" >9</text>
+<rect x="630" y="285" width="38" height="115" rx="5" fill="#9fc3d1" stroke="none" stroke-width="1" />
+<text x="649" y="278" font-size="12" fill="#5b6675" font-weight="600" text-anchor="middle" >23</text>
+<text x="649" y="418" font-size="11" fill="#8a94a3" font-weight="400" text-anchor="middle" >10</text>
+<rect x="690" y="295" width="38" height="105" rx="5" fill="#9fc3d1" stroke="none" stroke-width="1" />
+<text x="709" y="288" font-size="12" fill="#5b6675" font-weight="600" text-anchor="middle" >21</text>
+<text x="709" y="418" font-size="11" fill="#8a94a3" font-weight="400" text-anchor="middle" >11</text>
+<rect x="750" y="130" width="38" height="270" rx="5" fill="#c0602b" stroke="none" stroke-width="1" />
+<text x="769" y="123" font-size="12" fill="#c0602b" font-weight="600" text-anchor="middle" >54</text>
+<text x="769" y="418" font-size="11" fill="#8a94a3" font-weight="400" text-anchor="middle" >12</text>
+<circle cx="769" cy="442" r="7" fill="#a33030" stroke="none" stroke-width="1.5"/>
+<circle cx="769" cy="461" r="7" fill="#a33030" stroke="none" stroke-width="1.5"/>
+<circle cx="769" cy="480" r="7" fill="#a33030" stroke="none" stroke-width="1.5"/>
+<text x="60" y="418" font-size="11" fill="#8a94a3" font-weight="400" text-anchor="middle" >año</text>
+<text x="58" y="446" font-size="11" fill="#a33030" font-weight="400" text-anchor="middle" >motines</text>
+<line x1="78" y1="286.65" x2="805" y2="286.65" stroke="#3b2670" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 4" />
+<text x="868" y="278.65" font-size="12" fill="#3b2670" font-weight="700" text-anchor="end" >media 22,67</text>
+<line x1="78" y1="300" x2="805" y2="300" stroke="#2e7d5b" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="6 4" />
+<text x="868" y="317" font-size="12" fill="#2e7d5b" font-weight="700" text-anchor="end" >mediana 20</text>
+<rect x="100" y="100" width="520" height="66" rx="12" fill="#f4f1fc" stroke="none" stroke-width="1" />
+<text x="360" y="127" font-size="14" fill="#3b2670" font-weight="600" text-anchor="middle" >Sin el año 12: la media cae a 19,82</text>
+<text x="360" y="150" font-size="14" fill="#2e7d5b" font-weight="600" text-anchor="middle" >y la mediana sigue en 20,0.</text>
+<text x="440" y="513" font-size="12.5" fill="#1f2937" font-weight="600" text-anchor="middle" >«Un motín cada tres años» sale de dividir bien y describe mal: 3 de los 4 fueron el mismo año.</text>
+</svg>

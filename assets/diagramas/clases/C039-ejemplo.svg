@@ -1,1 +1,150 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 506" width="880" height="506" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Ejemplo trabajado de C039</title><defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs><rect x="0.5" y="0.5" width="879" height="505" rx="14" fill="#ffffff" stroke="#d7e0ea"/><rect x="20" y="18" width="840" height="66" rx="10" fill="#3b5fa0" stroke="#3b5fa0" stroke-width="1.5"/><text x="40" y="39" text-anchor="start" font-size="12" font-weight="600" fill="#ffffff">C039 · Ejemplo trabajado</text><text x="440" y="65" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Rotación, apertura y competencia en dos legislaturas ficticias</text><rect x="70" y="108" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="136" r="18" fill="#3b5fa0"/><text x="38" y="141" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text><text x="465" y="141" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">La rotación sube de 40 % a 60 %</text><path d="M38 155 L38 181" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="182" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="210" r="18" fill="#3b5fa0"/><text x="38" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text><text x="465" y="215" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">La apertura en la primera está entre 25,0 % y 37,5 %</text><path d="M38 229 L38 255" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="256" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="284" r="18" fill="#3b5fa0"/><text x="38" y="289" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text><text x="465" y="289" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">En la segunda está entre 19,4 % y 44,4 % por los desconocidos</text><path d="M38 303 L38 329" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="330" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="358" r="18" fill="#3b5fa0"/><text x="38" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text><text x="465" y="363" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Los candidatos por escaño pasan de 1,58 a 3,0</text><rect x="20" y="408" width="840" height="78" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="440" y="432" text-anchor="middle" font-size="11" font-weight="700" fill="#2e8b57">RESULTADO</text><text x="440" y="461" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">Aumentan rotación y competencia; con estos datos no puede inferirse un cambio de apertura</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 570" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Diputados nuevos con pariente, sin pariente y sin datos en dos legislaturas ficticias, con los rangos de apertura</title>
+<rect x="0.5" y="0.5" width="879" height="569" rx="16" fill="#ffffff" stroke="#dde3ea" />
+<text x="440" y="42" font-size="23" fill="#3b2670" text-anchor="middle" font-weight="700" >¿Se abrió la élite? Los datos no alcanzan</text>
+<text x="440" y="66" font-size="13" fill="#5c6675" text-anchor="middle" >Dos legislaturas ficticias de 120 escaños, separadas por treinta años. Cada cuadrito es un diputado nuevo.</text>
+<text x="70" y="116" font-size="14" fill="#1f2937" text-anchor="start" font-weight="700" >Legislatura I: 48 diputados nuevos</text>
+<rect x="70" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="95" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="120" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="145" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="170" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="195" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="220" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="245" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="270" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="295" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="320" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="345" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="70" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="95" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="120" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="145" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="170" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="195" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="220" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="245" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="270" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="295" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="320" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="345" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="70" y="180" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="95" y="180" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="120" y="180" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="145" y="180" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="170" y="180" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="195" y="180" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="220" y="180" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="245" y="180" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="270" y="180" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="295" y="180" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="320" y="180" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="345" y="180" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="70" y="205" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="95" y="205" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="120" y="205" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="145" y="205" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="170" y="205" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="195" y="205" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="220" y="205" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="245" y="205" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="270" y="205" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="295" y="205" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="320" y="205" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="345" y="205" width="20" height="20" rx="5" fill="#cfd6de" />
+<text x="510" y="116" font-size="14" fill="#1f2937" text-anchor="start" font-weight="700" >Legislatura II: 72 diputados nuevos</text>
+<rect x="510" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="535" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="560" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="585" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="610" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="635" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="660" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="685" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="710" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="735" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="760" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="785" y="130" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="510" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="535" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="560" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="585" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="610" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="635" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="660" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="685" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="710" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="735" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="760" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="785" y="155" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="510" y="180" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="535" y="180" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="560" y="180" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="585" y="180" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="610" y="180" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="635" y="180" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="660" y="180" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="685" y="180" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="710" y="180" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="735" y="180" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="760" y="180" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="785" y="180" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="510" y="205" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="535" y="205" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="560" y="205" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="585" y="205" width="20" height="20" rx="5" fill="#3b2670" />
+<rect x="610" y="205" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="635" y="205" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="660" y="205" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="685" y="205" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="710" y="205" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="735" y="205" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="760" y="205" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="785" y="205" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="510" y="230" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="535" y="230" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="560" y="230" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="585" y="230" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="610" y="230" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="635" y="230" width="20" height="20" rx="5" fill="#2e7d5b" />
+<rect x="660" y="230" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="685" y="230" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="710" y="230" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="735" y="230" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="760" y="230" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="785" y="230" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="510" y="255" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="535" y="255" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="560" y="255" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="585" y="255" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="610" y="255" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="635" y="255" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="660" y="255" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="685" y="255" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="710" y="255" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="735" y="255" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="760" y="255" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="785" y="255" width="20" height="20" rx="5" fill="#cfd6de" />
+<rect x="105" y="296" width="16" height="16" rx="4" fill="#3b2670" />
+<text x="129" y="309" font-size="12" fill="#1f2937" text-anchor="start" >con pariente en el Congreso</text>
+<rect x="345" y="296" width="16" height="16" rx="4" fill="#2e7d5b" />
+<text x="369" y="309" font-size="12" fill="#1f2937" text-anchor="start" >sin pariente, genealogía completa</text>
+<rect x="645" y="296" width="16" height="16" rx="4" fill="#cfd6de" />
+<text x="669" y="309" font-size="12" fill="#1f2937" text-anchor="start" >no se sabe</text>
+<text x="440" y="354" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="700" >¿Qué parte de los nuevos venía de fuera? Depende de quiénes sean los grises</text>
+<text x="190" y="400" font-size="13" fill="#1f2937" text-anchor="end" font-weight="700" >Legislatura I</text>
+<line x1="230.0" y1="395" x2="807.5" y2="395" stroke="#dde3ea" stroke-width="2" stroke-linecap="round" />
+<rect x="492.5" y="384" width="131.25" height="22" rx="11" fill="#2e7d5b" opacity="0.75"/>
+<text x="484.5" y="400" font-size="12" fill="#2e7d5b" text-anchor="end" font-weight="700" >25 %</text>
+<text x="631.75" y="400" font-size="12" fill="#2e7d5b" text-anchor="start" font-weight="700" >37,5 %</text>
+<text x="190" y="448" font-size="13" fill="#1f2937" text-anchor="end" font-weight="700" >Legislatura II</text>
+<line x1="230.0" y1="443" x2="807.5" y2="443" stroke="#dde3ea" stroke-width="2" stroke-linecap="round" />
+<rect x="433.7" y="432" width="262.50000000000006" height="22" rx="11" fill="#2e7d5b" opacity="0.75"/>
+<text x="425.7" y="448" font-size="12" fill="#2e7d5b" text-anchor="end" font-weight="700" >19,4 %</text>
+<text x="704.2" y="448" font-size="12" fill="#2e7d5b" text-anchor="start" font-weight="700" >44,4 %</text>
+<text x="230.0" y="478" font-size="11" fill="#5c6675" text-anchor="middle" >0 %</text>
+<text x="755.0" y="478" font-size="11" fill="#5c6675" text-anchor="middle" >50 %</text>
+<rect x="30" y="492" width="820" height="62" rx="12" fill="#fff3e0" />
+<text x="440" y="518" font-size="14" fill="#8a4b12" text-anchor="middle" font-weight="700" >Los rangos se pisan: no puedes decir que la élite se abrió ni que se cerró.</text>
+<text x="440" y="540" font-size="13" fill="#8a4b12" text-anchor="middle" >Lo que sí cambió: de 1,6 a 3,0 candidatos por escaño.</text>
+</svg>

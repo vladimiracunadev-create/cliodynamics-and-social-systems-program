@@ -1,1 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 506" width="880" height="506" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Ejemplo trabajado de C011</title><defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs><rect x="0.5" y="0.5" width="879" height="505" rx="14" fill="#ffffff" stroke="#d7e0ea"/><rect x="20" y="18" width="840" height="66" rx="10" fill="#1f6f8b" stroke="#1f6f8b" stroke-width="1.5"/><text x="40" y="39" text-anchor="start" font-size="12" font-weight="600" fill="#ffffff">C011 · Ejemplo trabajado</text><text x="440" y="65" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Tributarios de Valle y Puna entre 1575 y 1690 (ficticio)</text><rect x="70" y="108" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="136" r="18" fill="#1f6f8b"/><text x="38" y="141" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text><text x="465" y="141" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">El total del área cae de 2.000 a 1.200: -40 %, sin interpolar nada</text><path d="M38 155 L38 181" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="182" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="210" r="18" fill="#1f6f8b"/><text x="38" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text><text x="465" y="215" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Con pesos por superficie: Valle +35 % y Puna -66 %</text><path d="M38 229 L38 255" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="256" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="284" r="18" fill="#1f6f8b"/><text x="38" y="289" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text><text x="465" y="289" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Con pesos por asentamientos: Valle -37,5 % y Puna -43 %</text><path d="M38 303 L38 329" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="330" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="358" r="18" fill="#1f6f8b"/><text x="38" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text><text x="465" y="363" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Con pesos solo acotados, Valle queda entre -47 % y +35 %</text><rect x="20" y="408" width="840" height="78" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="440" y="432" text-anchor="middle" font-size="11" font-weight="700" fill="#2e8b57">RESULTADO</text><text x="440" y="452" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">La caída total está identificada; el supuesto auge del valle depende de repartir gente en proporción</text><text x="440" y="470" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">a la tierra</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 565" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>Dos interpolaciones de los mismos tributarios: por superficie el valle crece y por asentamientos caen valle y puna</title>
+<rect x="0.5" y="0.5" width="879" height="564" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42" font-size="23" fill="#3b2670" text-anchor="middle" font-weight="700">Con los mismos cuatro números, un auge o una caída</text>
+<text x="440" y="66" font-size="13" fill="#5b6675" text-anchor="middle">Área ficticia: en 1575 estaba dividida en Norte y Sur; en 1690, en Valle y Puna.</text>
+<rect x="40" y="95" width="390" height="370" rx="14" fill="#f8fafc" stroke="#e3e7ed"/>
+<text x="235" y="128" font-size="16" fill="#c0612b" text-anchor="middle" font-weight="700">Repartes por superficie</text>
+<text x="235" y="150" font-size="12" fill="#5b6675" text-anchor="middle">supones gente pareja sobre el mapa</text>
+<line x1="155" y1="180" x2="155" y2="425" stroke="#e3e7ed" stroke-width="1" stroke-linecap="round"/>
+<text x="155" y="450" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">1575</text>
+<line x1="315" y1="180" x2="315" y2="425" stroke="#e3e7ed" stroke-width="1" stroke-linecap="round"/>
+<text x="315" y="450" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">1690</text>
+<line x1="155" y1="342.0" x2="315" y2="315.0" stroke="#2e7d5b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="155" cy="342.0" r="7" fill="#fff" stroke="#2e7d5b" stroke-width="3"/>
+<circle cx="315" cy="315.0" r="7" fill="#fff" stroke="#2e7d5b" stroke-width="3"/>
+<text x="141" y="347.0" font-size="14" fill="#2e7d5b" text-anchor="end" font-weight="700">520</text>
+<text x="329" y="320.0" font-size="14" fill="#2e7d5b" text-anchor="start" font-weight="700">700</text>
+<text x="329" y="338.0" font-size="12" fill="#2e7d5b" text-anchor="start" font-weight="600">Valle +35 %</text>
+<line x1="155" y1="198.0" x2="315" y2="345.0" stroke="#9a5b0b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="155" cy="198.0" r="7" fill="#fff" stroke="#9a5b0b" stroke-width="3"/>
+<circle cx="315" cy="345.0" r="7" fill="#fff" stroke="#9a5b0b" stroke-width="3"/>
+<text x="141" y="203.0" font-size="14" fill="#9a5b0b" text-anchor="end" font-weight="700">1.480</text>
+<text x="329" y="350.0" font-size="14" fill="#9a5b0b" text-anchor="start" font-weight="700">500</text>
+<text x="329" y="368.0" font-size="12" fill="#9a5b0b" text-anchor="start" font-weight="600">Puna −66 %</text>
+<rect x="450" y="95" width="390" height="370" rx="14" fill="#f8fafc" stroke="#e3e7ed"/>
+<text x="645" y="128" font-size="16" fill="#1f6f8b" text-anchor="middle" font-weight="700">Repartes por pueblos y andenes</text>
+<text x="645" y="150" font-size="12" fill="#5b6675" text-anchor="middle">la gente vivía abajo</text>
+<line x1="565" y1="180" x2="565" y2="425" stroke="#e3e7ed" stroke-width="1" stroke-linecap="round"/>
+<text x="565" y="450" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">1575</text>
+<line x1="725" y1="180" x2="725" y2="425" stroke="#e3e7ed" stroke-width="1" stroke-linecap="round"/>
+<text x="725" y="450" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">1690</text>
+<line x1="565" y1="252.0" x2="725" y2="315.0" stroke="#2e7d5b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="565" cy="252.0" r="7" fill="#fff" stroke="#2e7d5b" stroke-width="3"/>
+<circle cx="725" cy="315.0" r="7" fill="#fff" stroke="#2e7d5b" stroke-width="3"/>
+<text x="551" y="257.0" font-size="14" fill="#2e7d5b" text-anchor="end" font-weight="700">1.120</text>
+<text x="739" y="320.0" font-size="14" fill="#2e7d5b" text-anchor="start" font-weight="700">700</text>
+<text x="739" y="338.0" font-size="12" fill="#2e7d5b" text-anchor="start" font-weight="600">Valle −37,5 %</text>
+<line x1="565" y1="288.0" x2="725" y2="345.0" stroke="#9a5b0b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="565" cy="288.0" r="7" fill="#fff" stroke="#9a5b0b" stroke-width="3"/>
+<circle cx="725" cy="345.0" r="7" fill="#fff" stroke="#9a5b0b" stroke-width="3"/>
+<text x="551" y="293.0" font-size="14" fill="#9a5b0b" text-anchor="end" font-weight="700">880</text>
+<text x="739" y="350.0" font-size="14" fill="#9a5b0b" text-anchor="start" font-weight="700">500</text>
+<text x="739" y="368.0" font-size="12" fill="#9a5b0b" text-anchor="start" font-weight="600">Puna −43 %</text>
+<rect x="40" y="480" width="800" height="64" rx="12" fill="#3b2670"/>
+<text x="440" y="506" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="600">Lo único que no depende de tu truco: el total cayó un 40 % (de 2.000 a 1.200).</text>
+<text x="440" y="529" font-size="13" fill="#ddd3f3" text-anchor="middle">El «auge del valle» de la izquierda lo creó la forma de repartir.</text>
+</svg>

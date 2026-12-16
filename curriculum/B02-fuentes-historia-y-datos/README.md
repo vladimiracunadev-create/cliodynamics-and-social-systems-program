@@ -88,6 +88,10 @@ Hay, por último, una dimensión del caso que no es técnica. Estas cifras descr
 
 ### C007 · Fuentes primarias y secundarias
 
+![Fuentes primarias y secundarias, en un dibujo](../../assets/diagramas/clases/C007.svg)
+
+*[Abrir la clase C007 completa →](C007-fuentes-primarias-y-secundarias.md)*
+
 La pregunta de la clase es qué puede sostener un número que viene del pasado.
 
 La idea central es que esa pregunta se descompone en cuatro: qué contó quien produjo la cifra, a quién dejó fuera, con qué interés lo hizo y por cuántas manos pasó antes de llegar a ti. La distinción entre fuente primaria y secundaria es apenas el comienzo, porque una misma fuente puede ser excelente para una pregunta y pésima para otra. La visita de Chucuito es evidencia muy buena de que en 1567 el tamaño de la población era objeto de negociación fiscal, evidencia buena de las categorías con que se contaba y evidencia débil del número de personas vivas. La fiabilidad se predica de la relación entre un documento y una afirmación.
@@ -101,6 +105,10 @@ El error habitual es tratar la edición como si fuera el documento. Entre ambos 
 Esta clase recoge de C006 la advertencia sobre quién produce el registro y la vuelve procedimiento. Conduce a C008 por una vía natural: ya sabes qué dice una fuente sobre un lugar; ahora quieres hacer que cien fuentes sobre cien lugares contesten la misma pregunta.
 
 ### C008 · Seshat y codificación histórica
+
+![Seshat y codificación histórica, en un dibujo](../../assets/diagramas/clases/C008.svg)
+
+*[Abrir la clase C008 completa →](C008-seshat-y-codificacion-historica.md)*
 
 La pregunta es cómo se convierte una descripción histórica en un valor comparable entre sociedades, y cómo se usa con criterio una base donde otros ya lo hicieron.
 
@@ -116,6 +124,10 @@ La clase toma de C007 la crítica de la fuente individual y la multiplica por ci
 
 ### C009 · Paneles sociedad-tiempo
 
+![Paneles sociedad-tiempo, en un dibujo](../../assets/diagramas/clases/C009.svg)
+
+*[Abrir la clase C009 completa →](C009-paneles-sociedad-tiempo.md)*
+
 La pregunta es cómo diseñar una tabla que permita comparar unidades entre sí y cada unidad consigo misma a lo largo del tiempo.
 
 La idea central es que un panel exige cuatro decisiones antes de llenarse: cuál es la unidad, cuál la resolución temporal, cuál la clave que identifica cada fila y qué se hará cuando las unidades nazcan, mueran, se fusionen, se dividan o no sean observadas. Ninguna es vistosa. Todas tienen la propiedad de que, si se toman mal, el programa corre igual y devuelve coeficientes con tres decimales.
@@ -129,6 +141,10 @@ Lo que cuesta entender es que ninguna celda del informe erróneo era falsa. Esta
 De C008 la clase toma los valores codificados y les da estructura. A C010 le entrega la pregunta que acaba de asomar: por qué faltan los que faltan, y qué se puede decir a pesar de ello.
 
 ### C010 · Valores faltantes y certeza
+
+![Valores faltantes y certeza, en un dibujo](../../assets/diagramas/clases/C010.svg)
+
+*[Abrir la clase C010 completa →](C010-valores-faltantes-y-certeza.md)*
 
 La pregunta es qué hacer con una celda vacía sin inventar y sin paralizarse.
 
@@ -144,6 +160,10 @@ C009 mostró que los ausentes cambian un promedio; esta clase enseña a acotar c
 
 ### C011 · Territorios, mapas y fronteras
 
+![Territorios, mapas y fronteras, en un dibujo](../../assets/diagramas/clases/C011.svg)
+
+*[Abrir la clase C011 completa →](C011-territorios-mapas-y-fronteras.md)*
+
 La pregunta es de qué lugar es una cifra, y cuánto depende el resultado de cómo se conteste.
 
 La idea central es que la unidad espacial se construye. Hay territorios que se definen por un perímetro y otros que se definen por una lista de gente o de lugares sujetos a una autoridad. Proyectar un polígono actual sobre el pasado convierte silenciosamente los segundos en los primeros. Y aun cuando hubiese perímetro, cambiar la zonificación cambia densidades, tasas y correlaciones, que es el problema que Openshaw sistematizó (Openshaw, 1984).
@@ -158,6 +178,10 @@ Con C009 y C010 resolviste quién está en la tabla y quién falta; con esta, d�
 
 ### C012 · ETL, calidad y licencias
 
+![ETL, calidad y licencias, en un dibujo](../../assets/diagramas/clases/C012.svg)
+
+*[Abrir la clase C012 completa →](C012-etl-calidad-y-licencias.md)*
+
 La pregunta es cómo se consigue que cada número de un informe tenga una historia recuperable y un permiso conocido.
 
 La idea central es una arquitectura por capas. Lo recibido se guarda intacto, con una suma de verificación. Las transformaciones se hacen con código, en pasos que pueden rehacerse. Las correcciones manuales viven en un archivo aparte que dice qué se cambió, por qué, quién y cuándo. Y sobre cada capa corren reglas de validación que fallan ruidosamente: rangos plausibles, claves únicas, sumas que deben cuadrar. ETL, la sigla inglesa de extraer, transformar y cargar, es el nombre industrial de algo que un buen editor de fuentes reconocería como aparato crítico.
@@ -171,6 +195,10 @@ Cuesta entender la parte de derechos, porque se quiere que haya una sola respues
 Esta clase recoge las decisiones de las cinco anteriores y les da soporte. C074 cierra el bloque preguntando qué hacemos cuando no hay nada que transcribir.
 
 ### C074 · Proxies arqueológicos y paleodemográficos
+
+![Proxies arqueológicos y paleodemográficos, en un dibujo](../../assets/diagramas/clases/C074.svg)
+
+*[Abrir la clase C074 completa →](C074-proxies-arqueologicos-y-paleodemograficos.md)*
 
 La pregunta es qué afirmación demográfica soporta un resto material.
 

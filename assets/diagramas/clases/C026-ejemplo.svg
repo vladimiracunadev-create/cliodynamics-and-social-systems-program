@@ -1,1 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 580" width="880" height="580" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Ejemplo trabajado de C026</title><defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs><rect x="0.5" y="0.5" width="879" height="579" rx="14" fill="#ffffff" stroke="#d7e0ea"/><rect x="20" y="18" width="840" height="66" rx="10" fill="#8a5a9e" stroke="#8a5a9e" stroke-width="1.5"/><text x="40" y="39" text-anchor="start" font-size="12" font-weight="600" fill="#ffffff">C026 · Ejemplo trabajado</text><text x="440" y="65" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Misma proporción juvenil, dos sociedades: Aurora y Boreal (datos ficticios)</text><rect x="70" y="108" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="136" r="18" fill="#8a5a9e"/><text x="38" y="141" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text><text x="465" y="141" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Jóvenes de 15-24 sobre la población total: 20 % en ambas</text><path d="M38 155 L38 181" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="182" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="210" r="18" fill="#8a5a9e"/><text x="38" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text><text x="465" y="215" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Jóvenes sobre la población de 15 o más: 33,3 % en Aurora y 25,6 % en Boreal</text><path d="M38 229 L38 255" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="256" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="284" r="18" fill="#8a5a9e"/><text x="38" y="289" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text><text x="465" y="289" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Razón de dependencia: 78,6 en Aurora y 40,8 en Boreal</text><path d="M38 303 L38 329" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="330" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="358" r="18" fill="#8a5a9e"/><text x="38" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text><text x="465" y="363" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">A igual empleo y productividad, producto por habitante de 39,2 y 49,7</text><path d="M38 377 L38 403" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="404" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="432" r="18" fill="#8a5a9e"/><text x="38" y="437" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">5</text><text x="465" y="437" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Con 55,2 % de empleo en Boreal, la ventaja por composición desaparece</text><rect x="20" y="482" width="840" height="78" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="440" y="506" text-anchor="middle" font-size="11" font-weight="700" fill="#2e8b57">RESULTADO</text><text x="440" y="526" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">El denominador cambia el diagnóstico y el bono depende del empleo; dos pirámides no identifican un</text><text x="440" y="544" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">efecto</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 568" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Barras de composición por edades de Aurora y Boreal: 20 % de jóvenes sobre el total en ambas, 33 % y 26 % sobre los adultos</title>
+<rect x="0.5" y="0.5" width="879" height="567" rx="16" fill="#ffffff" stroke="#dde3ea" stroke-width="1" />
+<text x="440" y="42" font-size="22" fill="#3b2670" text-anchor="middle" font-weight="700" >Los mismos 200 jóvenes pesan 20 %, 26 % o 33 %</text>
+<text x="440" y="68" font-size="13" fill="#5b6675" text-anchor="middle" >Dos poblaciones ficticias de 1.000 habitantes. En naranja, quienes tienen de 15 a 24 años.</text>
+<text x="40" y="130" font-size="15" fill="#1f2937" text-anchor="start" font-weight="700" >Si divides por toda la población</text>
+<text x="176" y="178" font-size="14" fill="#1f2937" text-anchor="end" font-weight="700" >Aurora</text>
+<rect x="190" y="150" width="246.0" height="44" rx="5" fill="#e5e9f0" />
+<text x="314.0" y="178" font-size="12" fill="#5b6675" text-anchor="middle" font-weight="700" >niños 400</text>
+<rect x="438.0" y="150" width="122.0" height="44" rx="5" fill="#c0612b" />
+<text x="500.0" y="178" font-size="12" fill="#fff" text-anchor="middle" font-weight="700" >jóvenes 20 %</text>
+<rect x="562.0" y="150" width="221.2" height="44" rx="5" fill="#c9bde8" />
+<text x="673.6" y="178" font-size="12" fill="#3b2670" text-anchor="middle" font-weight="700" >25–64</text>
+<rect x="785.2" y="150" width="22.8" height="44" rx="5" fill="#9aa5b5" />
+<text x="176" y="234" font-size="14" fill="#1f2937" text-anchor="end" font-weight="700" >Boreal</text>
+<rect x="190" y="206" width="134.4" height="44" rx="5" fill="#e5e9f0" />
+<text x="258.2" y="234" font-size="12" fill="#5b6675" text-anchor="middle" font-weight="700" >niños 220</text>
+<rect x="326.4" y="206" width="122.0" height="44" rx="5" fill="#c0612b" />
+<text x="388.4" y="234" font-size="12" fill="#fff" text-anchor="middle" font-weight="700" >jóvenes 20 %</text>
+<rect x="450.4" y="206" width="314.2" height="44" rx="5" fill="#c9bde8" />
+<text x="608.5" y="234" font-size="12" fill="#3b2670" text-anchor="middle" font-weight="700" >25–64</text>
+<rect x="766.5999999999999" y="206" width="41.400000000000006" height="44" rx="5" fill="#9aa5b5" />
+<text x="788.3" y="234" font-size="12" fill="#fff" text-anchor="middle" font-weight="700" >65+</text>
+<text x="190" y="276" font-size="13" fill="#5b6675" text-anchor="start" >Parecen igual de jóvenes.</text>
+<text x="40" y="326" font-size="15" fill="#1f2937" text-anchor="start" font-weight="700" >Si sacas a los niños y divides solo por los adultos</text>
+<text x="176" y="374" font-size="14" fill="#1f2937" text-anchor="end" font-weight="700" >Aurora</text>
+<rect x="190" y="346" width="204.66666666666666" height="44" rx="5" fill="#c0612b" />
+<text x="293.3333333333333" y="374" font-size="12" fill="#fff" text-anchor="middle" font-weight="700" >jóvenes 33 %</text>
+<rect x="396.66666666666663" y="346" width="370.0" height="44" rx="5" fill="#c9bde8" />
+<text x="582.6666666666666" y="374" font-size="12" fill="#3b2670" text-anchor="middle" font-weight="700" >25–64</text>
+<rect x="768.6666666666666" y="346" width="39.333333333333336" height="44" rx="5" fill="#9aa5b5" />
+<text x="176" y="430" font-size="14" fill="#1f2937" text-anchor="end" font-weight="700" >Boreal</text>
+<rect x="190" y="402" width="156.97435897435895" height="44" rx="5" fill="#c0612b" />
+<text x="269.48717948717945" y="430" font-size="12" fill="#fff" text-anchor="middle" font-weight="700" >jóvenes 26 %</text>
+<rect x="348.97435897435895" y="402" width="403.3846153846154" height="44" rx="5" fill="#c9bde8" />
+<text x="551.6666666666666" y="430" font-size="12" fill="#3b2670" text-anchor="middle" font-weight="700" >25–64</text>
+<rect x="754.3589743589744" y="402" width="53.64102564102564" height="44" rx="5" fill="#9aa5b5" />
+<text x="782.1794871794872" y="430" font-size="12" fill="#fff" text-anchor="middle" font-weight="700" >65+</text>
+<text x="190" y="472" font-size="13" fill="#5b6675" text-anchor="start" >Aurora está bastante más «abultada»: casi ocho puntos de diferencia.</text>
+<rect x="40" y="494" width="800" height="56" rx="12" fill="#fff3e0" />
+<text x="440" y="518" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="700" >Si tu hipótesis es competencia entre adultos, divide por adultos.</text>
+<text x="440" y="538" font-size="12" fill="#9a5b12" text-anchor="middle" >El denominador lo elige el mecanismo.</text>
+</svg>

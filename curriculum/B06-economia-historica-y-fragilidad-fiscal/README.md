@@ -92,6 +92,10 @@ Y sirve porque admite rivales. Se puede contar el ciclo como maldición de los r
 
 ### C031 · PIB, productividad y nivel de vida
 
+![PIB, productividad y nivel de vida, en un dibujo](../../assets/diagramas/clases/C031.svg)
+
+*[Abrir la clase C031 completa →](C031-pib-productividad-y-nivel-de-vida.md)*
+
 ¿Qué sabemos de una sociedad cuando conocemos su producto por habitante? La respuesta de la clase es precisa: conocemos la producción promedio por persona, ajustada por precios dentro de una metodología determinada. Es mucho, y no incluye el ingreso disponible de nadie en particular, ni su distribución, ni la salud, ni la seguridad, ni el tiempo de trabajo que costó.
 
 El primer aprendizaje técnico es que las tasas de crecimiento se componen. Si el PIB real sube 4 % y la población 2 %, el producto por persona no crece exactamente 2 %: crece 1,04 dividido por 1,02, menos uno, es decir 1,96 %. Si el PIB cae 2 % y la población sube 1 %, el producto por persona cae 2,97 %. Restar tasas funciona como aproximación cuando son pequeñas y falla cuando son grandes, que es justamente el caso de las crisis y de las bonanzas que interesan a un historiador.
@@ -107,6 +111,10 @@ Lo que cuesta entender es que no existe una cifra verdadera esperando detrás de
 Esta clase abre el bloque tomando de B05 el denominador, la población y su estructura. Deja planteada la pregunta por los precios a los que efectivamente compra un hogar.
 
 ### C032 · Inflación y salarios reales
+
+![Inflación y salarios reales, en un dibujo](../../assets/diagramas/clases/C032.svg)
+
+*[Abrir la clase C032 completa →](C032-inflacion-y-salarios-reales.md)*
 
 ¿Cuánto vale un salario? Un salario nominal es una cantidad de moneda; un salario real es una cantidad de cosas. Para pasar del primero al segundo se divide por un índice de precios. Si el salario nominal es 600 y el índice está en 120 con base 100, el salario real es 500 en moneda del año base.
 
@@ -124,6 +132,10 @@ La clase toma de C031 el problema de valorar a precios comparables y lo baja al 
 
 ### C033 · Pobreza, desigualdad y movilidad
 
+![Pobreza, desigualdad y movilidad, en un dibujo](../../assets/diagramas/clases/C033.svg)
+
+*[Abrir la clase C033 completa →](C033-pobreza-desigualdad-y-movilidad.md)*
+
 ¿Cómo les fue a distintas personas dentro de la misma economía? La pregunta se parte en tres, y la clase consiste en no confundirlas. La pobreza pregunta cuántos están bajo un umbral. La desigualdad pregunta cómo se reparte el ingreso o la riqueza entre todos. La movilidad pregunta si quienes estaban en una posición siguen en ella después.
 
 Un ejemplo de cinco personas basta para separarlas. Los ingresos son 2, 4, 6, 8 y 10, y la línea de pobreza está en 5: la tasa de pobreza es 40 %. Duplica todos los ingresos manteniendo la línea y la tasa cae a 20 %, porque solo queda debajo quien ahora gana 4. El coeficiente de Gini, en cambio, no se mueve: todas las proporciones son las mismas. La pobreza se redujo a la mitad y la desigualdad relativa quedó idéntica. Observa además que la brecha absoluta entre el primero y el último se duplicó, de 8 a 16. Tres lecturas verdaderas de un mismo cambio, y un polemista podría elegir la que le convenga.
@@ -138,6 +150,10 @@ Esta clase introduce el conflicto en un bloque que hasta aquí trataba de promed
 
 ### C034 · Producción, recursos y comercio
 
+![Producción, recursos y comercio, en un dibujo](../../assets/diagramas/clases/C034.svg)
+
+*[Abrir la clase C034 completa →](C034-produccion-recursos-y-comercio.md)*
+
 ¿Qué significa que una economía dependa de un recurso? La clase da al verbo un contenido calculable: la exposición a un bien exportable depende de su peso en las exportaciones, en el producto, en el empleo y en la recaudación, y de cómo responden cantidades y precios cuando algo cambia.
 
 Un primer cálculo es estático. Si un bien representa el 40 % de las exportaciones y su precio cae 10 %, con cantidades y demás precios constantes, el valor exportado cae 4 %. Si su peso fuera 20 %, caería 2 %. Luego hay que quitar los supuestos uno por uno. Si la demanda se contrae, también caen las cantidades. Si la moneda se deprecia, el golpe en moneda local puede amortiguarse, al precio de encarecer las importaciones. Si la recaudación depende del mismo bien, la caída llega al presupuesto. Si el empleo de una región depende de él, llega a los hogares. El 4 % inicial puede ser el comienzo de algo mucho mayor.
@@ -151,6 +167,10 @@ Lo que cuesta es separar bonanza de desarrollo. Durante el auge, ingresos, obras
 Viniendo de la distribución, la clase agrega la pregunta por el origen del excedente y por quién lo captura. Y entrega a C035 su problema principal: cuando se derrumba la base de ingresos de un Estado, sus obligaciones no se derrumban con ella.
 
 ### C035 · Fragilidad fiscal y deuda
+
+![Fragilidad fiscal y deuda, en un dibujo](../../assets/diagramas/clases/C035.svg)
+
+*[Abrir la clase C035 completa →](C035-fragilidad-fiscal-y-deuda.md)*
 
 ¿Cuándo es frágil un Estado desde el punto de vista fiscal? La intuición dice que cuando debe mucho. La clase muestra que el nivel de deuda es solo uno de cuatro términos.
 
@@ -168,6 +188,10 @@ Esta clase recibe de C034 el choque a los ingresos y prepara la siguiente, que h
 
 ### C081 · Dinero, crédito y defaults soberanos en la larga duración
 
+![Dinero, crédito y defaults soberanos en la larga duración, en un dibujo](../../assets/diagramas/clases/C081.svg)
+
+*[Abrir la clase C081 completa →](C081-dinero-credito-y-defaults-soberanos-en-la-larga-duracion.md)*
+
 ¿Por qué alguien le presta a quien no puede ser obligado a pagar? Esa es la rareza de la deuda soberana. Un particular moroso enfrenta tribunales y embargos; un rey o una república pueden decidir que no pagan. Que exista crédito público es, por tanto, algo que hay que explicar, y la historia larga ofrece el material.
 
 La clase responde confrontando explicaciones: la reputación ante acreedores futuros, la amenaza de sanciones y los costos internos de no pagar. Conviene ponerlas sobre un hecho más general: un Estado en dificultades dispone de un repertorio, y el impago abierto es solo una de sus opciones. Puede subir impuestos, recortar gastos, vender activos o privilegios, pedir más prestado para pagar lo anterior, alterar el contenido metálico de la moneda, emitir papel y licuar su deuda con inflación, obligar a bancos y ahorrantes locales a financiarlo en condiciones desfavorables, reestructurar plazos o repudiar. Cada opción traslada la pérdida a un grupo distinto. La pregunta política de toda crisis fiscal es quién paga.
@@ -181,6 +205,10 @@ Lo que cuesta entender es la diferencia entre iliquidez, insolvencia y falta de 
 Esta clase pone historia sobre la ecuación de C035 y deja preparada tanto la última del bloque, sobre crisis, como el tratamiento del estrés estatal que encontrarás en B08.
 
 ### C036 · Crisis y ciclos económicos
+
+![Crisis y ciclos económicos, en un dibujo](../../assets/diagramas/clases/C036.svg)
+
+*[Abrir la clase C036 completa →](C036-crisis-y-ciclos-economicos.md)*
 
 ¿Qué es una crisis, qué es un ciclo y cómo se distingue un patrón real de uno fabricado por quien mira? La clase define el ciclo económico como una fluctuación recurrente sin periodicidad fija, y la definición hace trabajo: recurrente quiere decir que hay expansiones y contracciones que se suceden; sin periodicidad fija quiere decir que no puedes fechar la próxima contando años.
 

@@ -1,1 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 498" width="880" height="498" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>C023 · Panel y efectos fijos</title><defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs><rect x="0.5" y="0.5" width="879" height="497" rx="14" fill="#ffffff" stroke="#d7e0ea"/><rect x="20" y="18" width="840" height="78" rx="10" fill="#b0562f" stroke="#b0562f" stroke-width="1.5"/><text x="40" y="42" text-anchor="start" font-size="12" font-weight="600" fill="#ffffff">C023 · Panel y efectos fijos</text><text x="440" y="72" text-anchor="middle" font-size="16" font-weight="600" fill="#ffffff">¿Se amotina más la gente cuando su propio pan se encarece?</text><text x="40" y="128" text-anchor="start" font-size="11" font-weight="700" fill="#b0562f">CONCEPTOS</text><rect x="20" y="140" width="201" height="58" rx="10" fill="#f7f8fb" stroke="#b0562f" stroke-width="1.5"/><text x="120" y="173" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">Variación intra-unidad</text><rect x="233" y="140" width="201" height="58" rx="10" fill="#f7f8fb" stroke="#b0562f" stroke-width="1.5"/><text x="333" y="173" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">Efectos fijos de unidad</text><rect x="446" y="140" width="201" height="58" rx="10" fill="#f7f8fb" stroke="#b0562f" stroke-width="1.5"/><text x="546" y="173" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">Efectos fijos de tiempo</text><rect x="659" y="140" width="201" height="58" rx="10" fill="#f7f8fb" stroke="#b0562f" stroke-width="1.5"/><text x="759" y="173" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">Errores agrupados</text><text x="40" y="234" text-anchor="start" font-size="11" font-weight="700" fill="#b0562f">MECANISMO</text><rect x="20" y="246" width="189" height="106" rx="10" fill="#ffffff" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="42" cy="268" r="12" fill="#b0562f"/><text x="42" y="272" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1</text><text x="114" y="307" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">Cada villa tiene rasgos</text><text x="114" y="323" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">permanentes</text><path d="M210 299 L236 299" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="237" y="246" width="189" height="106" rx="10" fill="#ffffff" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="259" cy="268" r="12" fill="#b0562f"/><text x="259" y="272" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">2</text><text x="331" y="299" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">La regresión agrupada</text><text x="331" y="315" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">los confunde con el</text><text x="331" y="331" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">precio</text><path d="M427 299 L453 299" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="454" y="246" width="189" height="106" rx="10" fill="#ffffff" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="476" cy="268" r="12" fill="#b0562f"/><text x="476" y="272" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">3</text><text x="548" y="307" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">Centrar por villa</text><text x="548" y="323" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">elimina lo constante</text><path d="M644 299 L670 299" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="671" y="246" width="189" height="106" rx="10" fill="#ffffff" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="693" cy="268" r="12" fill="#b0562f"/><text x="693" y="272" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">4</text><text x="765" y="307" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">Lo que varía por villa y</text><text x="765" y="323" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">año sigue vivo</text><rect x="20" y="378" width="414" height="100" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="227" y="404" text-anchor="middle" font-size="11" font-weight="700" fill="#2e8b57">QUÉ LA SOSTIENE</text><text x="227" y="432" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Álgebra del estimador intra-unidad y placebos de</text><text x="227" y="450" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Bertrand, Duflo y Mullainathan (2004)</text><rect x="446" y="378" width="414" height="100" rx="10" fill="#fff3df" stroke="#c8811a" stroke-width="1.5"/><text x="653" y="404" text-anchor="middle" font-size="11" font-weight="700" fill="#9a6212">QUÉ NO PERMITE CONCLUIR</text><text x="653" y="424" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Los efectos fijos no corrigen confusores</text><text x="653" y="441" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">variables, causalidad inversa ni cambios de</text><text x="653" y="458" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">registro</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>Un puerto caro y tranquilo y un pueblo barato y levantisco: comparar entre ellos da una respuesta y comparar cada uno consigo mismo da la contraria</title>
+<rect x=".5" y=".5" width="879" height="519" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42" font-size="22" fill="#3b2670" font-weight="700" text-anchor="middle" >¿Pan caro, más motines? Depende de con quién compares</text>
+<text x="440" y="68" font-size="12.5" fill="#5b6675" font-weight="400" text-anchor="middle" >Dos villas ficticias del caso de apertura.</text>
+<rect x="60" y="100" width="260" height="300" rx="16" fill="#fafbfd" stroke="#1f6e8c" stroke-width="1.5" />
+<text x="190" y="132" font-size="18" fill="#1f6e8c" font-weight="700" text-anchor="middle" >Puerto Albo</text>
+<path d="M135,215 h110 l-22,30 h-66 Z" fill="#1f6e8c" stroke="#1f6e8c" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M190,210 V150 L235,200 Z" fill="#cfe3ec" stroke="#cfe3ec" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M100,258 q20,-12 40,0 t40,0 t40,0 t40,0 t20,0" fill="none" stroke="#1f6e8c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="190" y="292" font-size="13" fill="#1f2937" font-weight="400" text-anchor="middle" >pan de 30 a 34 reales</text>
+<text x="190" y="313" font-size="13" fill="#1f2937" font-weight="400" text-anchor="middle" >1 a 3 motines por década</text>
+<path d="M115,345 c30,45 120,45 150,0" fill="none" stroke="#2e7d5b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="260" y1="353" x2="264.706" y2="344.176" stroke="#2e7d5b" stroke-width="2.5" stroke-linecap="round"  />
+<path d="M268.0,338.0 L267.6,348.0 L259.9,343.9 Z" fill="#2e7d5b" stroke="#2e7d5b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="190" y="434" font-size="12.5" fill="#2e7d5b" font-weight="600" text-anchor="middle" >consigo misma:</text>
+<text x="190" y="452" font-size="12.5" fill="#2e7d5b" font-weight="600" text-anchor="middle" >año caro, más motines</text>
+<rect x="560" y="100" width="260" height="300" rx="16" fill="#fafbfd" stroke="#c0602b" stroke-width="1.5" />
+<text x="690" y="132" font-size="18" fill="#c0602b" font-weight="700" text-anchor="middle" >Santa Hoz</text>
+<line x1="630" y1="255" x2="630" y2="175" stroke="#e0a526" stroke-width="3" stroke-linecap="round"  />
+<circle cx="623" cy="183" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="637" cy="183" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="623" cy="197" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="637" cy="197" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="623" cy="211" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="637" cy="211" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="623" cy="225" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="637" cy="225" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<line x1="655" y1="255" x2="655" y2="175" stroke="#e0a526" stroke-width="3" stroke-linecap="round"  />
+<circle cx="648" cy="183" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="662" cy="183" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="648" cy="197" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="662" cy="197" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="648" cy="211" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="662" cy="211" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="648" cy="225" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="662" cy="225" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<line x1="680" y1="255" x2="680" y2="175" stroke="#e0a526" stroke-width="3" stroke-linecap="round"  />
+<circle cx="673" cy="183" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="687" cy="183" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="673" cy="197" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="687" cy="197" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="673" cy="211" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="687" cy="211" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="673" cy="225" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="687" cy="225" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<line x1="705" y1="255" x2="705" y2="175" stroke="#e0a526" stroke-width="3" stroke-linecap="round"  />
+<circle cx="698" cy="183" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="712" cy="183" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="698" cy="197" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="712" cy="197" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="698" cy="211" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="712" cy="211" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="698" cy="225" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="712" cy="225" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<line x1="730" y1="255" x2="730" y2="175" stroke="#e0a526" stroke-width="3" stroke-linecap="round"  />
+<circle cx="723" cy="183" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="737" cy="183" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="723" cy="197" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="737" cy="197" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="723" cy="211" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="737" cy="211" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="723" cy="225" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="737" cy="225" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<line x1="755" y1="255" x2="755" y2="175" stroke="#e0a526" stroke-width="3" stroke-linecap="round"  />
+<circle cx="748" cy="183" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="762" cy="183" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="748" cy="197" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="762" cy="197" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="748" cy="211" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="762" cy="211" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="748" cy="225" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<circle cx="762" cy="225" r="6" fill="#e0a526" stroke="none" stroke-width="1.5"/>
+<text x="690" y="292" font-size="13" fill="#1f2937" font-weight="400" text-anchor="middle" >pan de 18 a 22 reales</text>
+<text x="690" y="313" font-size="13" fill="#1f2937" font-weight="400" text-anchor="middle" >5 a 7 motines por década</text>
+<path d="M615,345 c30,45 120,45 150,0" fill="none" stroke="#2e7d5b" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="760" y1="353" x2="764.706" y2="344.176" stroke="#2e7d5b" stroke-width="2.5" stroke-linecap="round"  />
+<path d="M768.0,338.0 L767.6,348.0 L759.9,343.9 Z" fill="#2e7d5b" stroke="#2e7d5b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="690" y="434" font-size="12.5" fill="#2e7d5b" font-weight="600" text-anchor="middle" >consigo misma:</text>
+<text x="690" y="452" font-size="12.5" fill="#2e7d5b" font-weight="600" text-anchor="middle" >año caro, más motines</text>
+<line x1="332" y1="210" x2="541" y2="210" stroke="#a33030" stroke-width="2.5" stroke-linecap="round"  />
+<path d="M548.0,210.0 L539.0,214.3 L539.0,205.7 Z" fill="#a33030" stroke="#a33030" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<line x1="548" y1="210" x2="339" y2="210" stroke="#a33030" stroke-width="2.5" stroke-linecap="round"  />
+<path d="M332.0,210.0 L341.0,205.7 L341.0,214.3 Z" fill="#a33030" stroke="#a33030" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="440" y="178" font-size="13" fill="#a33030" font-weight="600" text-anchor="middle" >una contra otra:</text>
+<text x="440" y="238" font-size="13" fill="#a33030" font-weight="600" text-anchor="middle" >la del pan caro</text>
+<text x="440" y="256" font-size="13" fill="#a33030" font-weight="600" text-anchor="middle" >se amotina menos</text>
+<text x="440" y="496" font-size="14" fill="#1f2937" font-weight="600" text-anchor="middle" >Un efecto fijo hace las flechas verdes y deja fuera la roja.</text>
+</svg>

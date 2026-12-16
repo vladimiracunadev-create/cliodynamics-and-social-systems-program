@@ -95,6 +95,10 @@ Fíjate en que «predice» tiene al menos tres sentidos a lo largo del recorrido
 
 ### C019 · Estadística descriptiva
 
+![Estadística descriptiva, en un dibujo](../../assets/diagramas/clases/C019.svg)
+
+*[Abrir la clase C019 completa →](C019-estadistica-descriptiva.md)*
+
 La pregunta es qué aspecto tienen los datos antes de que les impongas un modelo.
 
 La idea central es que todo resumen destaca algo y oculta algo, de modo que conviene mirar varios y mirar además el dibujo. La media usa todas las observaciones y por eso se deja arrastrar por las extremas. La mediana resiste. Con cuatro ingresos de 10, 12, 14 y 100, la media es 34 y la mediana es 13: si alguien te dice que el ingreso «típico» era 34, te ha descrito a una persona que no existía en ese pueblo. La desviación estándar te da la dispersión en las unidades originales, los cuantiles te dan la forma y un gráfico te da lo que no sabías que debías preguntar.
@@ -108,6 +112,10 @@ Lo que cuesta entender es qué hacer con los valores extremos. La reacción de l
 La clase recoge de B03 la sospecha hacia los números únicos. Conduce a C020 por el paso natural: has mirado cada variable por separado y ahora quieres saber si dos de ellas se mueven juntas.
 
 ### C020 · Correlación y covarianza
+
+![Correlación y covarianza, en un dibujo](../../assets/diagramas/clases/C020.svg)
+
+*[Abrir la clase C020 completa →](C020-correlacion-y-covarianza.md)*
 
 La pregunta es cómo se mide que dos variables varíen juntas, y qué se sigue de que lo hagan.
 
@@ -123,6 +131,10 @@ C019 describía variables sueltas; esta clase las empareja. C021 da el paso sigu
 
 ### C021 · Regresión lineal y residuos
 
+![Regresión lineal y residuos, en un dibujo](../../assets/diagramas/clases/C021.svg)
+
+*[Abrir la clase C021 completa →](C021-regresion-lineal-y-residuos.md)*
+
 La pregunta es qué dice un coeficiente de regresión, y qué dicen los errores del modelo.
 
 La idea central es que $y = \beta_0 + \beta_1 x + \varepsilon$ propone resumir la relación con una recta, y que mínimos cuadrados elige la que hace mínima la suma de los residuos al cuadrado. El coeficiente $\beta_1$ se lee con unidades: en cuánto difiere, en promedio y bajo esta especificación, el valor esperado de $y$ entre observaciones que difieren en una unidad de $x$. Si la recta ajustada es $y = 5 + 2x$, en $x = 3$ predice 11, y si allí se observaron 14, el residuo es 3.
@@ -136,6 +148,10 @@ Lo que cuesta entender es la expresión «controlando por». Añadir el salario 
 C020 te dio la asociación; esta clase le da pendiente y diagnóstico. C022 se hace cargo de la pregunta pendiente: esa pendiente se calculó con una muestra, así que ¿cuánto podría haber sido otra?
 
 ### C022 · Probabilidad, inferencia e intervalos
+
+![Probabilidad, inferencia e intervalos, en un dibujo](../../assets/diagramas/clases/C022.svg)
+
+*[Abrir la clase C022 completa →](C022-probabilidad-inferencia-e-intervalos.md)*
 
 La pregunta es cuánta confianza merece una estimación, y qué significa exactamente decirlo.
 
@@ -151,6 +167,10 @@ C021 produjo un coeficiente y esta clase le pone márgenes. C023 ataca un sesgo 
 
 ### C023 · Panel y efectos fijos
 
+![Panel y efectos fijos, en un dibujo](../../assets/diagramas/clases/C023.svg)
+
+*[Abrir la clase C023 completa →](C023-panel-y-efectos-fijos.md)*
+
 La pregunta es qué se gana al observar a las mismas unidades muchas veces.
 
 La idea central es separar la variación entre unidades de la variación dentro de cada unidad. El modelo $y_{it} = \alpha_i + \gamma_t + \beta x_{it} + \varepsilon_{it}$ da a cada provincia su propio nivel, $\alpha_i$, que absorbe todo lo que en ella no cambia durante el periodo, sea observable o no: la montaña, el fuero, una larga memoria de revueltas. Y da a cada año su propio término, $\gamma_t$, que absorbe lo que golpeó a todas por igual: una guerra, una erupción, un cambio de rey. El coeficiente $\beta$ se estima entonces preguntando si una provincia tiene más motines de lo que es habitual *en ella* cuando su precio está más alto de lo que es habitual *en ella*, descontado el año.
@@ -162,6 +182,10 @@ Lo que cuesta entender, primero, es qué no hacen los efectos fijos. No protegen
 C022 dejó abierto el problema de que un intervalo correcto puede rodear una cantidad equivocada; esta clase elimina una familia entera de razones. C024 somete lo que sobreviva a la prueba más simple y más severa: anticipar años que el modelo no ha visto.
 
 ### C024 · Series temporales y validación
+
+![Series temporales y validación, en un dibujo](../../assets/diagramas/clases/C024.svg)
+
+*[Abrir la clase C024 completa →](C024-series-temporales-y-validacion.md)*
 
 La pregunta es si un modelo habría servido para anticipar algo, usando solo la información disponible en su momento.
 
@@ -177,6 +201,10 @@ C023 construyó la mejor estimación disponible y esta clase le bajó los humos.
 
 ### C077 · Inferencia bayesiana para datos históricos escasos
 
+![Inferencia bayesiana para datos históricos escasos, en un dibujo](../../assets/diagramas/clases/C077.svg)
+
+*[Abrir la clase C077 completa →](C077-inferencia-bayesiana-para-datos-historicos-escasos.md)*
+
 La pregunta es cómo se infiere cuando hay muy pocas observaciones y, sin embargo, no se parte de la ignorancia.
 
 La idea central es la actualización. Se expresa lo que se sabe antes de ver los datos como una distribución previa sobre el parámetro, se especifica cómo generaría los datos cada valor posible y se combinan ambas cosas en una distribución posterior. Ya hiciste una versión en C004, con la rebelión de Ardesia y sus documentos. Aquí la haces con parámetros. El resultado permite escribir lo que mucha gente cree que dice un intervalo de confianza: que, dados el modelo, la previa y los datos, hay una probabilidad del 90 % de que el efecto esté en cierto rango. Es un intervalo de credibilidad, y no es intercambiable con el de C022.
@@ -190,6 +218,10 @@ Lo que cuesta entender es que la previa es un supuesto con consecuencias, precis
 C024 mostró los límites de predecir con lo que hay. Esta clase muestra cómo usar lo que se sabe además. Ninguna de las dos ha resuelto la atribución causal, que es el asunto de C078.
 
 ### C078 · Diseños cuasiexperimentales y experimentos naturales
+
+![Diseños cuasiexperimentales y experimentos naturales, en un dibujo](../../assets/diagramas/clases/C078.svg)
+
+*[Abrir la clase C078 completa →](C078-disenos-cuasiexperimentales-y-experimentos-naturales.md)*
 
 La pregunta es cuándo una circunstancia histórica se parece lo bastante a un experimento como para hablar de efecto.
 
@@ -205,6 +237,10 @@ C077 trató la escasez y esta clase, la atribución. C079 cambia la variable de 
 
 ### C079 · Análisis de supervivencia: cuánto duran Estados y regímenes
 
+![Análisis de supervivencia: cuánto duran Estados y regímenes, en un dibujo](../../assets/diagramas/clases/C079.svg)
+
+*[Abrir la clase C079 completa →](C079-analisis-de-supervivencia.md)*
+
 La pregunta es cómo se estudian duraciones cuando algunas todavía no han terminado, o terminaron fuera de la vista.
 
 La idea central tiene dos piezas. La primera es la censura. Si quieres saber cuánto duran los regímenes y promedias solo los que ya cayeron, excluyes a los que siguen en pie, que tienden a ser los largos, y subestimas. Si les asignas como duración la edad que tienen hoy, también. Lo correcto es usar lo que sí sabes de ellos: que duraron *al menos* hasta aquí. La segunda pieza es la función de riesgo, la probabilidad de terminar ahora dado que se ha llegado hasta ahora. Preguntar por su forma es preguntar algo histórico: si crece con la edad, los regímenes envejecen, como quería Ibn Jaldún; si es plana, la edad no informa; si cae, sobrevivir consolida.
@@ -218,6 +254,10 @@ Lo que cuesta entender es el supuesto de que la censura no informa sobre el ries
 C078 preguntó si algo cambia un resultado; esta clase, si cambia un tiempo. C080 cierra el bloque atacando un supuesto compartido por casi todo lo anterior: que los casos son independientes.
 
 ### C080 · Autocorrelación espacial y el problema de Galton
+
+![Autocorrelación espacial y el problema de Galton, en un dibujo](../../assets/diagramas/clases/C080.svg)
+
+*[Abrir la clase C080 completa →](C080-autocorrelacion-espacial-y-el-problema-de-galton.md)*
 
 La pregunta es cuántas observaciones tienes realmente cuando tus casos se tocan.
 

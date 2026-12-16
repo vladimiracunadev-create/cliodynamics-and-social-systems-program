@@ -1,1 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 580" width="880" height="580" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Ejemplo trabajado de C010</title><defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs><rect x="0.5" y="0.5" width="879" height="579" rx="14" fill="#ffffff" stroke="#d7e0ea"/><rect x="20" y="18" width="840" height="66" rx="10" fill="#1f6f8b" stroke="#1f6f8b" stroke-width="1.5"/><text x="40" y="39" text-anchor="start" font-size="12" font-weight="600" fill="#ffffff">C010 · Ejemplo trabajado</text><text x="440" y="65" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Caída tributaria 1575-1610 con 8 de 12 revisitas (ficticio)</text><rect x="70" y="108" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="136" r="18" fill="#1f6f8b"/><text x="38" y="141" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text><text x="465" y="141" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Casos completos: caída media de 20 % en ocho repartimientos</text><path d="M38 155 L38 181" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="182" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="210" r="18" fill="#1f6f8b"/><text x="38" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text><text x="465" y="215" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Sin supuestos (de -50 % a 100 % en ausentes): entre -3,3 % y 46,7 %</text><path d="M38 229 L38 255" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="256" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="284" r="18" fill="#1f6f8b"/><text x="38" y="289" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text><text x="465" y="289" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Si ningún ausente creció: entre 13,3 % y 46,7 %</text><path d="M38 303 L38 329" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="330" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="358" r="18" fill="#1f6f8b"/><text x="38" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text><text x="465" y="363" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Si además ninguno perdió más de 60 %: entre 13,3 % y 33,3 %</text><path d="M38 377 L38 403" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="404" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="432" r="18" fill="#1f6f8b"/><text x="38" y="437" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">5</text><text x="465" y="437" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Superar 25 % exige que los ausentes perdieran en promedio más de 35 %</text><rect x="20" y="482" width="840" height="78" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="440" y="506" text-anchor="middle" font-size="11" font-weight="700" fill="#2e8b57">RESULTADO</text><text x="440" y="526" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">Hubo caída bajo un supuesto declarado; su magnitud depende de cuatro repartimientos de puna no</text><text x="440" y="544" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">observados</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 512" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>Barras de pérdida en ocho repartimientos revisitados y cuatro huecos con el punto de quiebre del 35 %</title>
+<rect x="0.5" y="0.5" width="879" height="511" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42" font-size="23" fill="#3b2670" text-anchor="middle" font-weight="700">¿Cuánto tendría que haber pasado en los huecos?</text>
+<text x="440" y="66" font-size="13" fill="#5b6675" text-anchor="middle">Corregimiento ficticio de doce repartimientos del mismo tamaño inicial.</text>
+<line x1="90" y1="380" x2="640" y2="380" stroke="#eef1f5" stroke-width="1" stroke-linecap="round"/>
+<text x="80" y="384" font-size="12" fill="#8a94a3" text-anchor="end">0 %</text>
+<line x1="90" y1="324.0" x2="640" y2="324.0" stroke="#eef1f5" stroke-width="1" stroke-linecap="round"/>
+<text x="80" y="328.0" font-size="12" fill="#8a94a3" text-anchor="end">10 %</text>
+<line x1="90" y1="268.0" x2="640" y2="268.0" stroke="#eef1f5" stroke-width="1" stroke-linecap="round"/>
+<text x="80" y="272.0" font-size="12" fill="#8a94a3" text-anchor="end">20 %</text>
+<line x1="90" y1="212.0" x2="640" y2="212.0" stroke="#eef1f5" stroke-width="1" stroke-linecap="round"/>
+<text x="80" y="216.0" font-size="12" fill="#8a94a3" text-anchor="end">30 %</text>
+<line x1="90" y1="156.0" x2="640" y2="156.0" stroke="#eef1f5" stroke-width="1" stroke-linecap="round"/>
+<text x="80" y="160.0" font-size="12" fill="#8a94a3" text-anchor="end">40 %</text>
+<rect x="100" y="335.2" width="34" height="44.80000000000001" rx="6" fill="#3b2670"/>
+<text x="117" y="328.2" font-size="12" fill="#3b2670" text-anchor="middle" font-weight="600">8</text>
+<rect x="145" y="312.8" width="34" height="67.19999999999999" rx="6" fill="#3b2670"/>
+<text x="162" y="305.8" font-size="12" fill="#3b2670" text-anchor="middle" font-weight="600">12</text>
+<rect x="190" y="296.0" width="34" height="84.0" rx="6" fill="#3b2670"/>
+<text x="207" y="289.0" font-size="12" fill="#3b2670" text-anchor="middle" font-weight="600">15</text>
+<rect x="235" y="279.2" width="34" height="100.80000000000001" rx="6" fill="#3b2670"/>
+<text x="252" y="272.2" font-size="12" fill="#3b2670" text-anchor="middle" font-weight="600">18</text>
+<rect x="280" y="262.4" width="34" height="117.60000000000002" rx="6" fill="#3b2670"/>
+<text x="297" y="255.39999999999998" font-size="12" fill="#3b2670" text-anchor="middle" font-weight="600">21</text>
+<rect x="325" y="245.6" width="34" height="134.4" rx="6" fill="#3b2670"/>
+<text x="342" y="238.6" font-size="12" fill="#3b2670" text-anchor="middle" font-weight="600">24</text>
+<rect x="370" y="223.2" width="34" height="156.8" rx="6" fill="#3b2670"/>
+<text x="387" y="216.2" font-size="12" fill="#3b2670" text-anchor="middle" font-weight="600">28</text>
+<rect x="415" y="189.6" width="34" height="190.4" rx="6" fill="#3b2670"/>
+<text x="432" y="182.6" font-size="12" fill="#3b2670" text-anchor="middle" font-weight="600">34</text>
+<rect x="465" y="184.0" width="34" height="196.0" rx="6" fill="#fbe9df" stroke="#c0612b" stroke-dasharray="5 4"/>
+<text x="482" y="330" font-size="20" fill="#c0612b" text-anchor="middle" font-weight="700">?</text>
+<rect x="508" y="184.0" width="34" height="196.0" rx="6" fill="#fbe9df" stroke="#c0612b" stroke-dasharray="5 4"/>
+<text x="525" y="330" font-size="20" fill="#c0612b" text-anchor="middle" font-weight="700">?</text>
+<rect x="551" y="184.0" width="34" height="196.0" rx="6" fill="#fbe9df" stroke="#c0612b" stroke-dasharray="5 4"/>
+<text x="568" y="330" font-size="20" fill="#c0612b" text-anchor="middle" font-weight="700">?</text>
+<rect x="594" y="184.0" width="34" height="196.0" rx="6" fill="#fbe9df" stroke="#c0612b" stroke-dasharray="5 4"/>
+<text x="611" y="330" font-size="20" fill="#c0612b" text-anchor="middle" font-weight="700">?</text>
+<line x1="90" y1="268.0" x2="450" y2="268.0" stroke="#2e7d5b" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+<text x="92" y="259.0" font-size="12" fill="#2e7d5b" text-anchor="start" font-weight="700">media 20 %</text>
+<line x1="456" y1="184.0" x2="640" y2="184.0" stroke="#c0612b" stroke-width="2.5" stroke-linecap="round"/>
+<text x="548" y="156.0" font-size="12" fill="#c0612b" text-anchor="middle" font-weight="600">media que tendrían</text>
+<text x="548" y="173.0" font-size="12" fill="#c0612b" text-anchor="middle" font-weight="600">que haber perdido: 35 %</text>
+<text x="277" y="408" font-size="13" fill="#3b2670" text-anchor="middle" font-weight="600">8 con revisita</text>
+<text x="548" y="408" font-size="13" fill="#c0612b" text-anchor="middle" font-weight="600">4 sin revisita</text>
+<text x="360" y="108" font-size="13" fill="#5b6675" text-anchor="middle">Pérdida de tributarios entre 1575 y 1610, por repartimiento</text>
+<text x="755" y="140" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">Caída del</text>
+<text x="755" y="158" font-size="13" fill="#1f2937" text-anchor="middle" font-weight="600">corregimiento</text>
+<rect x="668" y="175" width="174" height="66" rx="12" fill="#f8fafc" stroke="#a03030"/>
+<text x="755" y="197" font-size="12" fill="#5b6675" text-anchor="middle">sin suponer nada</text>
+<text x="755" y="224" font-size="17" fill="#a03030" text-anchor="middle" font-weight="700">−3 % a 47 %</text>
+<rect x="668" y="253" width="174" height="66" rx="12" fill="#f8fafc" stroke="#9a5b0b"/>
+<text x="755" y="275" font-size="12" fill="#5b6675" text-anchor="middle">si no crecieron</text>
+<text x="755" y="302" font-size="17" fill="#9a5b0b" text-anchor="middle" font-weight="700">13 % a 47 %</text>
+<rect x="668" y="331" width="174" height="66" rx="12" fill="#f8fafc" stroke="#2e7d5b"/>
+<text x="755" y="353" font-size="12" fill="#5b6675" text-anchor="middle">y no perdieron &gt; 60 %</text>
+<text x="755" y="380" font-size="17" fill="#2e7d5b" text-anchor="middle" font-weight="700">13 % a 33 %</text>
+<rect x="40" y="432" width="800" height="62" rx="12" fill="#fff3e0"/>
+<text x="440" y="457" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">«La caída superó el 25 %» exige que la puna perdiera más del 35 % en promedio,</text>
+<text x="440" y="479" font-size="14" fill="#1f2937" text-anchor="middle" font-weight="600">o sea, más que el peor de los ocho documentados (34 %). ¿Hay razones para creerlo?</text>
+</svg>

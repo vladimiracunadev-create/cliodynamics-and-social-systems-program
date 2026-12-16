@@ -95,6 +95,10 @@ Cuando termines, haz el movimiento inverso. Elige una ciudad real que conozcas y
 
 ### C013 · Magnitudes, tasas y unidades
 
+![Magnitudes, tasas y unidades, en un dibujo](../../assets/diagramas/clases/C013.svg)
+
+*[Abrir la clase C013 completa →](C013-magnitudes-tasas-y-unidades.md)*
+
 La pregunta es qué clase de número tienes delante, porque de eso depende qué operaciones puedes hacer con él.
 
 La idea central es la distinción entre stock, flujo y tasa. Un stock se mide en un instante: los habitantes de Puerto Ejemplo el 1 de enero, la deuda del cabildo, los barcos en la bahía. Un flujo se mide durante un intervalo: nacimientos en un año, recaudación de un trimestre. Una tasa relaciona un cambio o un conteo con una base y un periodo: defunciones por mil habitantes y año. Las unidades viajan con el número y se operan como él. Si divides pesos por habitante y por año, el resultado tiene esas tres cosas dentro, y si al final de un cálculo las unidades no son las que esperabas, has encontrado un error antes de que te encuentre a ti.
@@ -108,6 +112,10 @@ Cuesta también adquirir el reflejo del orden de magnitud. Antes de creer que el
 La clase recoge de B02 la obsesión por saber qué se contó y la traduce a álgebra elemental. Conduce a C014 con una pregunta inmediata: si ya sabes qué es una tasa de crecimiento anual, ¿qué ocurre cuando la dejas actuar cien años?
 
 ### C014 · Crecimiento exponencial
+
+![Crecimiento exponencial, en un dibujo](../../assets/diagramas/clases/C014.svg)
+
+*[Abrir la clase C014 completa →](C014-crecimiento-exponencial.md)*
 
 La pregunta es qué implica que algo crezca a un porcentaje constante.
 
@@ -125,6 +133,10 @@ C013 te dio la tasa; esta clase le da tiempo. C015 pregunta lo que el ingeniero 
 
 ### C015 · Funciones logísticas y límites
 
+![Funciones logísticas y límites, en un dibujo](../../assets/diagramas/clases/C015.svg)
+
+*[Abrir la clase C015 completa →](C015-funciones-logisticas-y-limites.md)*
+
 La pregunta es cómo se representa un crecimiento que se frena al acercarse a un límite.
 
 La idea central cabe en una ecuación: $dP/dt = rP(1 - P/K)$. El primer factor es la exponencial de la clase anterior. El paréntesis es el freno: vale casi uno cuando la población es pequeña frente a la capacidad $K$, se acerca a cero cuando la población se aproxima a ella y se vuelve negativo si la supera. Con $r = 0{,}1$ anual y $K = 1.000$, una población de 500 crece a 25 personas por año, una de 900 crece a 9 y una de 1.100 decrece a 11. El máximo crecimiento absoluto ocurre en la mitad del techo. Verhulst escribió esta curva pensando en poblaciones humanas (Verhulst, 1838), y la misma forma se ha usado después para difusión de técnicas, alfabetización o adopción de una moneda.
@@ -138,6 +150,10 @@ Esta clase importa mucho para lo que viene. La presión de una población sobre 
 De C014 toma el motor y le añade un freno. Hacia C016 deja una incomodidad: la «presión» era aquí $P/K$, una sola razón. ¿Qué hacemos cuando lo que llamamos presión se compone de cinco cosas medidas en unidades distintas?
 
 ### C016 · Normalización e índices
+
+![Normalización e índices, en un dibujo](../../assets/diagramas/clases/C016.svg)
+
+*[Abrir la clase C016 completa →](C016-normalizacion-e-indices.md)*
 
 La pregunta es cómo se combinan variables que no comparten unidad, y qué se ha decidido sin decirlo cuando se consigue.
 
@@ -153,6 +169,10 @@ C015 resumía la presión en una razón; esta clase la resume en una suma ponder
 
 ### C017 · Desigualdad y concentración
 
+![Desigualdad y concentración, en un dibujo](../../assets/diagramas/clases/C017.svg)
+
+*[Abrir la clase C017 completa →](C017-desigualdad-y-concentracion.md)*
+
 La pregunta es cómo se mide lo desigualmente repartido que está algo, y qué deja fuera cada medida.
 
 La idea central se ve antes de calcularse. Ordena a los hogares de menor a mayor ingreso y dibuja qué porcentaje del ingreso total acumula cada porcentaje acumulado de hogares: tienes la curva de Lorenz (Lorenz, 1905). Si todos ganan igual, es la diagonal. Cuanto más se hunde por debajo, mayor es la concentración. El coeficiente de Gini resume ese hundimiento en un número, y puede calcularse como la suma de las diferencias absolutas entre todos los pares de personas dividida por $2n^2\mu$, donde $\mu$ es la media. Para tres personas con ingresos 10, 10 y 30, vale aproximadamente 0,267. Para 5, 5 y 5, vale cero. Para 0, 0 y 15, vale dos tercios, que es el máximo posible con tres personas.
@@ -165,6 +185,10 @@ Esta clase es un caso especial de C016, con las mismas lecciones sobre lo que un
 
 ### C018 · Matrices y redes sociales
 
+![Matrices y redes sociales, en un dibujo](../../assets/diagramas/clases/C018.svg)
+
+*[Abrir la clase C018 completa →](C018-matrices-y-redes-sociales.md)*
+
 La pregunta es cómo se representan formalmente las relaciones, y qué se puede concluir de la posición de alguien en ellas.
 
 La idea central es que una red cabe en una tabla. La matriz de adyacencia $A$ tiene una fila y una columna por actor, y la celda $A_{ij}$ vale uno si hay un vínculo de $i$ a $j$. Si la casa A presta a B y a C, y B presta a C, sumar la fila de A da su grado de salida, que es dos, y sumar la columna de C da su grado de entrada, que también es dos. A partir de ahí se construyen medidas de posición: cuántos vínculos tienes, cuán cerca estás del resto, en cuántos caminos entre otros dos eres paso obligado, cuán bien conectados están tus contactos. Newman ofrece el tratamiento sistemático de todas ellas (Newman, 2010).
@@ -176,6 +200,10 @@ Lo que cuesta entender es que la red la defines tú. Qué cuenta como vínculo, 
 C017 distribuía cantidades entre personas; esta clase distribuye vínculos. Al contar cuántos vínculos tiene cada actor es frecuente encontrar que unos pocos tienen muchísimos, y esa forma de distribución es el asunto de C075.
 
 ### C075 · Leyes de potencia, colas pesadas y escalamiento
+
+![Leyes de potencia, colas pesadas y escalamiento, en un dibujo](../../assets/diagramas/clases/C075.svg)
+
+*[Abrir la clase C075 completa →](C075-leyes-de-potencia-colas-pesadas-y-escalamiento.md)*
 
 La pregunta es qué cambia cuando los sucesos extremos no son excepcionales.
 
@@ -190,6 +218,10 @@ Lo que cuesta entender es que una recta que se ve bien en un gráfico log-log pr
 C018 sugirió la pregunta con la distribución de vínculos. Esta clase la contesta para tamaños. C076 añade lo que falta: el azar desplegándose en el tiempo.
 
 ### C076 · Procesos estocásticos y cadenas de Markov
+
+![Procesos estocásticos y cadenas de Markov, en un dibujo](../../assets/diagramas/clases/C076.svg)
+
+*[Abrir la clase C076 completa →](C076-procesos-estocasticos-y-cadenas-de-markov.md)*
 
 La pregunta es cómo se modela una historia en la que la misma situación puede continuar de maneras distintas.
 

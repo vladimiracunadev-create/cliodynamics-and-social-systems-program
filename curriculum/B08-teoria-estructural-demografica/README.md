@@ -94,6 +94,10 @@ Volverás a este par de países en cada clase: para medir salarios, contar aspir
 
 ### C043 · Teoría estructural-demográfica
 
+![Teoría estructural-demográfica, en un dibujo](../../assets/diagramas/clases/C043.svg)
+
+*[Abrir la clase C043 completa →](C043-teoria-estructural-demografica.md)*
+
 La pregunta inaugural es cómo distinguir una aplicación contrastable de la teoría de una narración que acomoda cualquier desenlace. Las dos usan las mismas palabras, presiones, élites, crisis fiscal, y solo una puede resultar falsa.
 
 La idea central cabe en seis proposiciones encadenadas. En una economía con tierra y empleo poco elásticos, el crecimiento de la población deprime el ingreso del trabajo y eleva precios y rentas. Esa redistribución favorece al comienzo a propietarios y empleadores, y hace crecer el número de familias con expectativas de élite. Cuando ese número supera los cargos, tierras y patronazgos disponibles, la competencia se vuelve faccional. Los ingresos del Estado se rezagan frente a precios y obligaciones. El Estado que intenta cerrar la brecha afecta a élites ya divididas y a una población ya presionada. Y la coincidencia de todo ello habilita una coalición desafiante que un detonante puede activar. La crisis, a su vez, actúa hacia atrás: mata, depura élites, fuerza reformas o impagos.
@@ -105,6 +109,10 @@ Lo que cuesta entender es la forma de la conjunción. No es una suma de males. S
 Esta clase levanta el plano del edificio. Recoge la capacidad y la legitimidad de B07, la aritmética fiscal de B06 y la demografía de B05, y deja anunciadas las tres clases siguientes, una por intermediario. La primera puerta es la más intuitiva y por eso la más traicionera.
 
 ### C044 · Potencial de movilización popular
+
+![Potencial de movilización popular, en un dibujo](../../assets/diagramas/clases/C044.svg)
+
+*[Abrir la clase C044 completa →](C044-potencial-de-movilizacion-popular.md)*
 
 ¿Cómo se mide la disposición de la población común a actuar contra el orden vigente? El sentido común responde antes de abrir una fuente: la gente se rebela cuando tiene hambre, luego basta con el precio del pan. La clase se dedica a mostrar por qué eso no alcanza.
 
@@ -118,6 +126,10 @@ Esta clase desarrolla el primer intermediario de C043 y deja sin resolver una pr
 
 ### C045 · Sobreproducción de élites
 
+![Sobreproducción de élites, en un dibujo](../../assets/diagramas/clases/C045.svg)
+
+*[Abrir la clase C045 completa →](C045-sobreproduccion-de-elites.md)*
+
 ¿Puede haber demasiada gente en condiciones de mandar, y qué le hace eso a un orden político? Es la idea más citada de la cliodinámica y probablemente la peor usada. Como eslogan no es contrastable: «demasiados» no tiene denominador, «titulados» no equivale a élite y «por eso» se da por probado.
 
 La versión técnica es un problema de existencias y flujos. Hay un número de personas con recursos, credenciales y expectativas para ocupar posiciones de poder, y un número de posiciones. Cuando el primero crece de manera sostenida más rápido que el segundo, la competencia cambia de naturaleza: se encarecen las vías de acceso, se endurecen los criterios de exclusión, se forman facciones y una parte de los perdedores se vuelve contraélite, es decir, oferta de liderazgo para coaliciones desafiantes. El ajuste es lento, porque una generación de aspirantes no desaparece cuando se cierran los cargos.
@@ -129,6 +141,10 @@ Lo que cuesta entender es que la medición exige fijar tres cosas a la vez: la f
 La clase retoma la definición operacional de élite de C039 y la vuelve dinámica. Deja pendientes dos preguntas: con qué se pagó el crecimiento de esa élite, que se responderá en C083, y por qué el Estado no compró su lealtad, que se responde a continuación.
 
 ### C046 · Estrés estatal
+
+![Estrés estatal, en un dibujo](../../assets/diagramas/clases/C046.svg)
+
+*[Abrir la clase C046 completa →](C046-estres-estatal.md)*
 
 ¿Cuándo deja un Estado de poder pagar lo que necesita para sostenerse? La clase empieza con un contraejemplo que ahorra meses de errores: en 1788 la deuda pública británica era, respecto de su economía, bastante mayor que la francesa, y la monarquía que se deshizo fue la francesa. Un indicador de deuda sobre producto se equivoca en el caso más famoso de la disciplina.
 
@@ -144,6 +160,10 @@ Con esta clase los tres intermediarios están construidos. La tentación inmedia
 
 ### C047 · Índices compuestos y sensibilidad
 
+![Índices compuestos y sensibilidad, en un dibujo](../../assets/diagramas/clases/C047.svg)
+
+*[Abrir la clase C047 completa →](C047-indices-compuestos-y-sensibilidad.md)*
+
 ¿Cuánto de una curva de tensión política es un hecho sobre la historia y cuánto es un hecho sobre las decisiones de quien la dibujó? Entre las series originales y el gráfico final hay que elegir indicadores, tratar años faltantes, normalizar, fijar un año base, ponderar, agregar y suavizar. Con siete decisiones y tres opciones defendibles en cada una hay 2.187 índices posibles.
 
 El caso de apertura es un ejercicio construido sobre Inglaterra entre 1580 y 1650. Dos equipos reciben las mismas fuentes. Uno deflacta jornales de la construcción, cuenta admisiones totales, normaliza por el valor inicial, multiplica los factores y suaviza: obtiene una curva que sube casi sin pausa hasta 1640. El otro usa ingreso anual, admisiones por cada mil jóvenes, normaliza por mínimo y máximo, promedia y no suaviza: obtiene un máximo en la década de 1590 y una subida posterior que no lo supera con claridad. El primero informará que la teoría anticipa la guerra civil. El segundo, que produce una falsa alarma medio siglo antes. Ninguno cometió un error de cálculo.
@@ -155,6 +175,10 @@ Lo que cuesta entender es que robustez y validez son propiedades distintas. Un �
 La clase es de método y te servirá fuera del bloque. Prepara directamente la siguiente, porque un índice declarado y reproducible es algo que por fin se puede enfrentar con sus competidores.
 
 ### C048 · Críticas y alternativas teóricas
+
+![Críticas y alternativas teóricas, en un dibujo](../../assets/diagramas/clases/C048.svg)
+
+*[Abrir la clase C048 completa →](C048-criticas-y-alternativas-teoricas.md)*
 
 ¿Qué queda de la teoría después de pasar por cuatro adversarios competentes? La clase los convoca: el historiador de la contingencia, la socióloga del Estado, el especialista en acción colectiva y el estadístico que solo confía en la predicción fuera de muestra.
 
@@ -168,6 +192,10 @@ Esta clase cierra el examen del mecanismo en el plano de un episodio. La siguien
 
 ### C082 · Ciclos seculares: fases agrarias de expansión, estanflación y crisis
 
+![Ciclos seculares: fases agrarias de expansión, estanflación y crisis, en un dibujo](../../assets/diagramas/clases/C082.svg)
+
+*[Abrir la clase C082 completa →](C082-ciclos-seculares.md)*
+
 Si dibujas la población inglesa entre 1100 y 1750 aparecen dos grandes jorobas, una con máximo hacia 1300 y otra que se aplana desde mediados del siglo XVII. ¿Autoriza eso a hablar de un ciclo?
 
 Turchin y Nefedov responden que sí, y proponen un mecanismo endógeno con cuatro fases (Turchin y Nefedov, 2009). En la expansión hay tierra disponible, la población crece y el Estado se consolida. En la estanflación la tierra se agota, caen los salarios, suben rentas y precios y las élites prosperan y se multiplican. En la crisis convergen deterioro popular, conflicto de élites y quiebra fiscal. En la depresión, la población no se recupera aunque haya tierra, porque la inestabilidad y el exceso de élites armadas lo impiden, hasta que estas se reducen lo suficiente para que comience otro ciclo.
@@ -180,6 +208,10 @@ La clase es la versión temporal de C043 y aplica la disciplina de C047 y C048 a
 
 ### C083 · La bomba de riqueza y la redistribución del ingreso
 
+![La bomba de riqueza y la redistribución del ingreso, en un dibujo](../../assets/diagramas/clases/C083.svg)
+
+*[Abrir la clase C083 completa →](C083-la-bomba-de-riqueza-y-la-redistribucion-del-ingreso.md)*
+
 C045 mostró qué ocurre cuando hay demasiados aspirantes y dejó una pregunta: ¿con qué se paga el crecimiento de una élite? Si el producto total crece poco y la porción de la cima crece mucho, alguien está recibiendo una porción menor.
 
 La idea central lleva el nombre que le dio Turchin, bomba de riqueza: un conjunto de condiciones bajo las cuales el ingreso se transfiere de forma sostenida desde quienes viven de su trabajo hacia quienes viven de la propiedad o de posiciones de mando (Turchin, 2023). Su interés teórico es que acopla dos componentes tratados por separado. El mismo flujo deprime el ingreso popular, lo que alimenta C044, y enriquece a la cima, lo que multiplica a los aspirantes de C045.
@@ -191,6 +223,10 @@ Lo que cuesta entender son las identidades. La participación del trabajo puede 
 La clase conecta los ciclos agrarios con las economías industriales, donde la tierra deja el lugar central al salario relativo (Turchin, 2016). Ese traslado es exactamente lo que hizo posible intentar un pronóstico.
 
 ### C084 · Estados Unidos y el pronóstico de 2010 para 2010–2020
+
+![Estados Unidos y el pronóstico de 2010 para 2010–2020, en un dibujo](../../assets/diagramas/clases/C084.svg)
+
+*[Abrir la clase C084 completa →](C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md)*
 
 En febrero de 2010, *Nature* publicó un texto breve de Peter Turchin que advertía que la década siguiente sería probablemente un período de inestabilidad creciente en Estados Unidos y Europa occidental, apoyándose en salarios estancados, brecha de riqueza, sobreproducción de titulados y deuda pública (Turchin, 2010). Diez años después, tras las protestas de 2020 y con el asalto al Capitolio en enero de 2021 a la vista, era la pieza más citada a favor de la cliodinámica. ¿Cuánto prueba?
 

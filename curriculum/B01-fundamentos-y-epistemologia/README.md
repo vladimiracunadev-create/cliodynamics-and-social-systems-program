@@ -94,6 +94,10 @@ No llegarás al final del bloque con una respuesta a la pregunta, y eso es corre
 
 ### C001 · Introducción a la cliodinámica
 
+![Introducción a la cliodinámica, en un dibujo](../../assets/diagramas/clases/C001.svg)
+
+*[Abrir la clase C001 completa →](C001-introduccion-a-la-cliodinamica.md)*
+
 La pregunta de la primera clase es qué se hace cuando se hace cliodinámica, y cuándo vale la pena hacerlo.
 
 La idea central es un ciclo de trabajo. Se parte de una explicación en prosa. Se extraen de ella una unidad de observación, un fenómeno, una causa propuesta y un mecanismo que los una. Se formula al menos una explicación rival que dé cuenta de lo mismo por otro camino. Se decide qué indicadores representarán cada concepto, sabiendo que en ese salto entre el concepto y la celda se pierde algo. Y se compara lo que cada explicación anticipa con datos que no se usaron para construirla. El producto de ese ciclo es una afirmación que arriesga.
@@ -108,6 +112,10 @@ Como es la primera clase, su conexión es hacia adelante. Deja abierta una duda 
 
 ### C002 · Historia, cliometría y ciencias sociales
 
+![Historia, cliometría y ciencias sociales, en un dibujo](../../assets/diagramas/clases/C002.svg)
+
+*[Abrir la clase C002 completa →](C002-historia-cliometria-y-ciencias-sociales.md)*
+
 La pregunta es qué diseño de investigación corresponde a qué tipo de pregunta histórica.
 
 La idea central es que «hacer historia con ciencias sociales» nombra al menos cuatro operaciones distintas, con criterios de éxito distintos. Preguntar cuánto importó el ferrocarril es pedir una magnitud contra un contrafactual, y es el terreno de la cliometría (Fogel, 1964). Preguntar por qué hubo revolución aquí y no allá es pedir una comparación que aísle en qué difieren los casos. Preguntar qué significaba una deuda para un campesino de 1640 es pedir una reconstrucción de sentido, donde el contexto y la crítica de fuentes mandan. Preguntar si existe un patrón recurrente de crisis fiscal en Estados agrarios es pedir un mecanismo dinámico contrastable en varios casos, que es la pregunta cliodinámica típica.
@@ -120,6 +128,10 @@ La clase se apoya en la anterior: el ciclo de C001 sigue valiendo, pero ahora sa
 
 ### C003 · Periodización y escalas temporales
 
+![Periodización y escalas temporales, en un dibujo](../../assets/diagramas/clases/C003.svg)
+
+*[Abrir la clase C003 completa →](C003-periodizacion-y-escalas-temporales.md)*
+
 La pregunta es cómo saber si un periodo, un quiebre o un ciclo pertenece a los datos o a la manera de mirarlos.
 
 La idea central es que elegir dónde empieza y termina lo que estudias, y en qué unidad de tiempo lo miras, es una decisión de modelado. Braudel enseñó que procesos distintos tienen tiempos distintos (Braudel, 1958); la consecuencia operativa es que una ventana de veinte años vuelve invisibles las causas que maduran en cien, y una de cien vuelve irrelevantes los detonantes que actúan en dos. Hay además tres artefactos que conviene conocer por su nombre: el ciclo fabricado por suavizar ruido con una media móvil, la simultaneidad fabricada por una ventana tan ancha que casi cualquier sociedad tiene dentro alguna desgracia, y el quiebre fabricado por un cambio en quién registraba.
@@ -131,6 +143,10 @@ Cuesta aceptar que no existe la periodización neutral a la cual replegarse. Los
 Frente a C002, esta clase añade que la elección de diseño incluye una elección de reloj. Y conduce a C004 por una vía directa: en cuanto dices que una causa lenta produjo un estallido rápido, has hecho una afirmación causal con retardo, y necesitas saber qué contaría como evidencia de ella.
 
 ### C004 · Causalidad histórica y mecanismos
+
+![Causalidad histórica y mecanismos, en un dibujo](../../assets/diagramas/clases/C004.svg)
+
+*[Abrir la clase C004 completa →](C004-causalidad-historica-y-mecanismos.md)*
 
 La pregunta es cómo formular una afirmación causal sobre el pasado de modo que se sepa qué la sostendría y qué la derribaría.
 
@@ -146,6 +162,10 @@ Esta clase hereda de C003 el problema de los retardos y entrega a C005 el proble
 
 ### C005 · Epistemología, falsación y predicción
 
+![Epistemología, falsación y predicción, en un dibujo](../../assets/diagramas/clases/C005.svg)
+
+*[Abrir la clase C005 completa →](C005-epistemologia-falsacion-y-prediccion.md)*
+
 La pregunta es cómo convertir una afirmación teórica en una apuesta evaluable y puntuarla con honestidad.
 
 La idea central parte de una asimetría: explicar después es barato y predecir antes es caro, de modo que un acierto informa en proporción a lo que pudo haber fallado. De ahí salen las exigencias. Hay que fijar de antemano la variable, el lugar, el horizonte y la probabilidad. Hay que comparar contra una línea base, porque acertar que habrá conflictos en un imperio donde siempre los hay no tiene mérito. Y hay que puntuar con una regla que castigue tanto la falsa alarma como la omisión.
@@ -160,6 +180,10 @@ Con C004 sabías qué evidencia discrimina; ahora sabes cuándo esa discriminaci
 
 ### C006 · Ética, enfoque humanista y pluralismo
 
+![Ética, enfoque humanista y pluralismo, en un dibujo](../../assets/diagramas/clases/C006.svg)
+
+*[Abrir la clase C006 completa →](C006-etica-enfoque-humanista-y-pluralismo.md)*
+
 La pregunta es qué puede salir mal con un diseño cliodinámico, y la clase exige contestarla antes de empezar.
 
 La idea central es que hay tres planos de daño, con remedios diferentes. El epistémico: inferir sobre personas lo que solo se sabe sobre agregados, o heredar como medida el sesgo de quien registró. El humano: lo que se pierde cuando una experiencia se vuelve una celda y quiénes quedan sin fila. El de uso: qué puede hacer con tu índice alguien con poder sobre la población descrita. Confundirlos produce ética de fachada, porque anonimizar un conjunto de datos no corrige una falacia ecológica y corregir la falacia no impide que el índice se use para decidir dónde enviar soldados.
@@ -173,6 +197,10 @@ Cuesta entender el pluralismo sin deslizarse hacia el relativismo. La tesis es q
 Después de cinco clases sobre cómo obtener conclusiones, esta pregunta por sus consecuencias. C073 cierra el bloque mirando hacia atrás, porque muchos de estos riesgos tienen una larga historia, incluida la de usar leyes de la historia para justificar lo que se iba a hacer de todos modos.
 
 ### C073 · De Ibn Jaldún a Turchin: genealogía de las leyes de la historia
+
+![De Ibn Jaldún a Turchin: genealogía de las leyes de la historia, en un dibujo](../../assets/diagramas/clases/C073.svg)
+
+*[Abrir la clase C073 completa →](C073-de-ibn-jaldun-a-turchin.md)*
 
 La pregunta es qué se está afirmando exactamente cuando alguien dice que la historia obedece a una regularidad.
 
