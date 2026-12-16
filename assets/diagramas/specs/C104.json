@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Se rebelan por injusticia, por botín o porque el Estado no puede impedirlo?",
+  "conceptos": ["Agravio colectivo", "Codicia o viabilidad", "Debilidad estatal", "Tasa base"],
+  "mecanismo": ["Hay un grupo con motivos para oponerse", "Existen recursos para sostener la lucha", "El Estado no logra detectar ni contener", "Control y organización modelan la violencia"],
+  "evidencia": "Paneles entre países, diseños con precios y lluvias y estudios de caso",
+  "limite": "Los modelos de alerta dan sobre todo falsos positivos y no justifican coerción",
+  "ejemplo": {
+    "titulo": "Qué vale una alarma ficticia de guerra civil con tasa base de 1,5 %",
+    "pasos": ["En 10.000 país-años hay 150 inicios", "Con sensibilidad 70 % y especificidad 90 %: 105 aciertos y 985 falsas alarmas", "Valor predictivo positivo: 9,6 %", "No alertar nunca logra 98,5 % de exactitud", "Una regla basada en conflicto reciente alcanza 9,2 %"],
+    "resultado": "El modelo informa, pero supera por poco a una regla simple y no debe fundar medidas coercitivas"
+  }
+}

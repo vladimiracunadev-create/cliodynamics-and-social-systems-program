@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Se contagian las revueltas o responden al mismo shock?",
+  "conceptos": ["Contagio o difusión", "Shock común", "Contagio complejo", "Ciclo de protesta"],
+  "mecanismo": ["Llega una noticia externa o vecina", "Cambian expectativas sobre riesgo y éxito", "Desafiantes imitan y gobiernos se preparan", "El desafío se difunde más que el resultado"],
+  "evidencia": "Buhaug y Gleditsch (2008), Weyland (2014) y estudios de olas regionales",
+  "limite": "El agrupamiento en el mapa no prueba interdependencia",
+  "ejemplo": {
+    "titulo": "Seis juntas ficticias: la fecha de llegada de la noticia cambia la respuesta",
+    "pasos": ["Se registran llegada de noticia europea, noticia vecina y fecha de junta", "B, C y D forman junta antes de conocer ninguna junta vecina", "E y F forman junta antes de recibir la noticia europea directa", "Cuatro juntas siguen a la noticia europea con 11 o 12 días de retardo"],
+    "resultado": "Leída solo por fechas de junta, la cadena de contagio sería falsa en tres de cinco eslabones"
+  }
+}

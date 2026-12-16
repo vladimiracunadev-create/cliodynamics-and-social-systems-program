@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Qué se derrumba exactamente cuando decimos que una sociedad colapsó?",
+  "conceptos": ["Colapso político", "Complejidad como inversión", "Sincronía", "Persistencia"],
+  "mecanismo": ["Sostener instituciones se vuelve más caro", "Un shock consume reservas escasas", "Élites y campesinos retiran cooperación", "Caen instituciones; persiste mucha población"],
+  "evidencia": "Arqueología, paleoclima y revisiones críticas del Bronce Final y del Clásico maya",
+  "limite": "La coincidencia con una sequía no prueba causa ni autoriza pronósticos actuales",
+  "ejemplo": {
+    "titulo": "¿Precedió la sequía al abandono? Dos fechas inciertas en un valle ficticio",
+    "pasos": ["Sequía en 850 ± 40 y abandono del palacio en 880 ± 30", "La diferencia tiene media 30 y desviación estándar 50", "Probabilidad de que la sequía fuera anterior: 0,73", "Probabilidad de un retardo de 5 a 50 años, el que pide el mecanismo: 0,35", "Refinar la fecha de la sequía a ± 10 sube la precedencia a 0,83"],
+    "resultado": "La precedencia es probable, la ventana causal mucho menos, y ninguna establece causalidad"
+  }
+}

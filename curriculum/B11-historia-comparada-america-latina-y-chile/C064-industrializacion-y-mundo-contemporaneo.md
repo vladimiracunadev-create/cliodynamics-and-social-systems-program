@@ -1,0 +1,345 @@
+<!-- nav -->
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C063 · Sociedades medievales y modernas tempranas](../B11-historia-comparada-america-latina-y-chile/C063-sociedades-medievales-y-modernas-tempranas.md) | [Bloque B11](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C065 · América Latina: desarrollo y fragilidad →](../B11-historia-comparada-america-latina-y-chile/C065-america-latina-desarrollo-y-fragilidad.md) |
+<!-- /nav -->
+
+# C064 · Industrialización y mundo contemporáneo
+
+> **Bloque:** [B11 · Historia comparada, América Latina y Chile](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
+> **Estado de la evidencia:** `MODERADA` — el cambio de escala en producción y en tamaño del Estado está bien documentado; las causas del arranque industrial y de la expansión fiscal admiten explicaciones rivales con apoyo parcial.
+
+![Mapa de la clase C064](../../assets/diagramas/clases/C064.svg)
+
+## 🎯 Propósito
+
+A comienzos del siglo XIX, casi ningún gobierno en tiempos de paz manejaba más de una décima parte del producto de su país, y la mayoría manejaba bastante menos. Dos siglos después, en muchos países de ingreso alto el gasto público ronda o supera el 40 % del producto. En el intervalo, la respuesta a la pregunta del bloque —cómo obtiene recursos quien gobierna y cómo sostiene el orden— cambió de naturaleza: apareció una base productiva que crece de manera sostenida, un aparato capaz de gravar ingresos personales en la fuente y una población que recibe del Estado escuelas, pensiones y atención sanitaria, además de órdenes.
+
+La decisión de investigación que esta clase habilita es **cómo atribuir ese cambio entre sus componentes sin confundir una identidad contable con una explicación**. Que la recaudación se multiplicara puede deberse a que creció la población, a que creció el producto por persona, a que subió la fracción recaudada o a que subieron los precios. Cada componente pide una historia causal distinta. Y aun después de separarlos, la pregunta de por qué subió la fracción —guerra, democracia, urbanización, tecnología administrativa— sigue abierta.
+
+Al terminar, deberías poder descomponer el crecimiento de un agregado fiscal, detectar un efecto trinquete en una serie, comparar explicaciones bélicas, políticas y estructurales con predicciones que puedan fallar y situar una serie latinoamericana sin leerla como copia atrasada de una europea.
+
+## 📋 Resultados de aprendizaje
+
+Al finalizar la clase podrás:
+
+1. **Descomponer** el crecimiento del ingreso público nominal en precios, población, producto por habitante y presión fiscal.
+2. **Comparar** explicaciones del arranque industrial británico basadas en precios de factores, energía, conocimiento útil y vínculos coloniales.
+3. **Contrastar** la ley de Wagner, la hipótesis del desplazamiento bélico y las explicaciones por representación política.
+4. **Detectar** con un procedimiento explícito un posible efecto trinquete y distinguirlo de una tendencia.
+5. **Evaluar** los límites del PIB histórico como denominador y como medida de bienestar.
+6. **Situar** la trayectoria fiscal de Chile y de América Latina en relación con ciclos de exportación.
+7. **Redactar** una conclusión que distinga descomposición, asociación y atribución causal.
+
+**Prerrequisitos:** crecimiento exponencial (C014), PIB, productividad y nivel de vida (C031), políticas públicas y evaluación (C042) y la clase sobre capacidad fiscal preindustrial (C063).
+
+## 🧭 Agenda
+
+| Tramo | Actividad | Minutos |
+|---|---|---|
+| 1 | Caso de apertura: la guerra que no se devolvió | 20 |
+| 2 | Conceptos: crecimiento moderno, presión fiscal, trinquete, atraso | 25 |
+| 3 | Desarrollo: arranque industrial, tres teorías del gasto, medición | 45 |
+| 4 | Ejemplo trabajado: descomponer medio siglo ficticio | 25 |
+| 5 | Balance de evidencia y lectura latinoamericana | 20 |
+| 6 | Cierre: preparación del informe de descomposición | 15 |
+| Práctica | Detector de trinquetes en Python y taller | 120 |
+
+## 🏛️ Caso de apertura
+
+El impuesto británico a la renta nació en 1799 como recurso de guerra contra la Francia revolucionaria, fue abolido después de Waterloo ante una oposición que lo consideraba intolerable en paz, y fue reintroducido por Peel en 1842 con carácter provisional. Antes de 1914 recaía sobre una minoría de la población y con tasas que hoy parecerían mínimas. Durante la Primera Guerra Mundial su tasa básica se multiplicó por cinco, hasta el 30 %, y el número de contribuyentes creció de manera enorme. Terminada la guerra, ni las tasas ni el tamaño del presupuesto volvieron a los niveles de 1913. La Segunda Guerra repitió el movimiento a mayor escala y la retención en la fuente sobre salarios, el sistema PAYE, se generalizó en 1944.
+
+Alan Peacock y Jack Wiseman estudiaron esa serie y formularon la observación que organiza buena parte del debate: el gasto público británico no creció de manera suave, subió en escalones asociados a las guerras y se estabilizó después en niveles superiores a los previos (Peacock y Wiseman, 1961). Su explicación apelaba a la tolerancia fiscal: en paz, la carga que los contribuyentes aceptan es relativamente rígida; la emergencia la eleva, y al pasar la emergencia la sociedad se ha acostumbrado y el aparato de cobro existe.
+
+Hazle a ese relato las preguntas de un árbitro. ¿Habría subido igualmente el gasto, por urbanización, envejecimiento y demanda de educación, con las guerras solo adelantando el calendario? ¿Fue decisiva la ampliación del sufragio de 1918, que ocurrió a la vez? ¿Qué parte del escalón es servicio de la deuda contraída y pensiones a veteranos, es decir, costo diferido de la misma guerra y no un Estado nuevo? ¿Y qué ocurrió en países industrializados que no combatieron?
+
+Cada pregunta define un contraste. La última es especialmente barata: si Suecia o los Países Bajos, neutrales en 1914-1918, muestran escalones similares, la guerra propia no puede ser condición necesaria. Antes de continuar, escribe qué forma tendría que tener la serie de un país neutral para que abandonaras la explicación del desplazamiento, y qué forma te haría reformularla en vez de abandonarla.
+
+## 🧩 Conceptos clave
+
+**Crecimiento económico moderno.** Aumento sostenido del producto por habitante durante generaciones, acompañado de cambio estructural. *Definición operacional:* tasa de crecimiento del producto por persona positiva y persistente a lo largo de varias décadas, que no se revierte con el crecimiento demográfico, junto a la caída de la participación agrícola en el empleo. *Contraejemplo:* un auge de treinta años impulsado por el precio de un mineral, que se deshace cuando el precio cae y deja la estructura productiva como estaba.
+
+**Presión fiscal.** Ingreso público como proporción del producto. *Definición operacional:* recaudación tributaria del nivel de gobierno especificado dividida por el PIB nominal del mismo año, declarando si incluye contribuciones sociales, ingresos de empresas públicas y gobiernos subnacionales. *Contraejemplo:* comparar la recaudación central de un Estado federal con la recaudación general de uno unitario y concluir que el primero es débil.
+
+**Base gravable legible.** Actividad económica que deja registros utilizables por la administración. *Definición operacional:* proporción del ingreso que pasa por nóminas formales, aduanas, sociedades con contabilidad o sistemas de pago trazables. *Contraejemplo:* un país puede tener ingreso por habitante medio y baja base legible si predomina el empleo informal; atribuir su baja recaudación directa a falta de voluntad política omite el problema de información.
+
+**Efecto trinquete.** Elevación persistente del nivel de una variable tras un shock transitorio. *Definición operacional:* la media de la variable en una ventana posterior al shock, excluidos los años de transición, supera la extrapolación de la tendencia previa por más de un margen fijado de antemano. *Contraejemplo:* una serie con tendencia ascendente constante será mayor después de cualquier guerra que antes de ella; comparar medias sin descontar tendencia encuentra trinquetes donde no hay nada.
+
+**Atraso relativo.** Distancia productiva respecto de la frontera tecnológica en el momento de iniciar la industrialización. *Definición operacional:* razón entre el producto por habitante del país y el de las economías líderes en la fecha de arranque, con la fuente declarada. *Contraejemplo:* llamar atrasada a una economía exportadora de alto ingreso por habitante y escasa manufactura confunde nivel de ingreso con estructura productiva.
+
+## 📖 Desarrollo
+
+### Por qué arrancó, y por qué allí
+
+La industrialización británica es el caso sobre el que se han escrito más explicaciones rivales, y conviene conocerlas en su versión fuerte. Robert Allen sostiene que la combinación de salarios altos y carbón barato hizo rentable inventar y adoptar máquinas que ahorraban trabajo y consumían energía; en lugares con otros precios relativos, las mismas máquinas no se pagaban (Allen, 2009). La tesis predice un patrón de adopción ordenado por precios de factores. Sus críticos discuten si los salarios relevantes eran tan altos una vez considerada la productividad o la composición de la fuerza de trabajo.
+
+E. A. Wrigley pone el énfasis en la energía: una economía orgánica depende del flujo anual de fotosíntesis y choca con la tierra disponible, mientras que el carbón permite usar un stock acumulado durante millones de años y levanta esa restricción (Wrigley, 2010). Esta explicación da cuenta muy bien de por qué el crecimiento pudo sostenerse y peor de por qué el proceso se inició cuando se inició, dado que el carbón se conocía desde antes. El tema se amplía en C112.
+
+Joel Mokyr defiende que lo distintivo fue la producción y circulación de conocimiento útil, ligada a la Ilustración, a una cultura de artesanos competentes y a instituciones que no bloquearon la innovación (Mokyr, 2009). Su fortaleza es explicar la continuidad de las invenciones; su dificultad, operacionalizar «cultura del conocimiento» de manera independiente del resultado.
+
+Kenneth Pomeranz cambió el marco comparativo. Argumentó que hacia 1750 el delta del Yangzi e Inglaterra eran más parecidos de lo que suponía la historiografía y que la divergencia se debió en gran medida al carbón bien situado y a los recursos americanos obtenidos en un sistema colonial y esclavista (Pomeranz, 2000). Las reconstrucciones posteriores de cuentas nacionales, entre ellas la de Broadberry y coautores para Gran Bretaña, han tendido a situar la ventaja inglesa en ingreso por habitante antes de 1750, lo que tensiona la versión de una paridad tardía sin cerrar la discusión sobre regiones (Broadberry et al., 2015).
+
+### Llegar después: Gerschenkron y sus herederos
+
+Alexander Gerschenkron formuló una idea comparativa de gran alcance: cuanto más atrasado está un país al comenzar a industrializarse, mayor es el papel de instituciones que sustituyen a los prerrequisitos ausentes, primero la banca de inversión y, en casos de atraso mayor, el Estado (Gerschenkron, 1962). La tesis predice que la forma de la industrialización covaría con la distancia a la frontera. Para la pregunta fiscal tiene una implicación directa: los industrializadores tardíos necesitarían Estados más activos en movilizar y asignar recursos, a menudo antes de tener sistemas representativos capaces de controlarlos.
+
+La formulación se ha criticado por apoyarse en un número pequeño de casos europeos y por la elasticidad de la noción de prerrequisito. Aplicada a América Latina, obliga a distinguir: varias economías de la región tuvieron en torno a 1900 ingresos por habitante respetables y estructuras industriales limitadas, de modo que «atraso» en ingreso y «atraso» manufacturero no coincidían (Bértola y Ocampo, 2012).
+
+### Por qué creció el Estado
+
+Tres familias explican el aumento de la presión fiscal. La primera es **estructural** y suele asociarse a Adolph Wagner: la industrialización y la urbanización elevan la demanda de regulación, infraestructura y servicios, y el gasto público crece más que proporcionalmente con el ingreso. Predice una relación relativamente suave entre producto por habitante y tamaño del gobierno, sin necesidad de guerras.
+
+La segunda es **bélica**: el desplazamiento de Peacock y Wiseman, y su prolongación en el trabajo de Kenneth Scheve y David Stasavage sobre la progresividad. Estos autores argumentan que la movilización masiva para la guerra creó demandas de equidad en el sacrificio —si unos aportan vidas, otros deben aportar riqueza— y que eso explica los grandes saltos en la tributación de los ingresos altos mejor que la democracia por sí sola (Scheve y Stasavage, 2016). La predicción distintiva es que la progresividad salte en países movilizados y no en neutrales comparables.
+
+La tercera es **política**: la ampliación del sufragio y la organización de grupos antes excluidos desplazan el gasto hacia educación y protección social. Peter Lindert ha documentado esa relación con series largas, subrayando que importa quién tiene voz y que el gasto social no parece haber tenido el costo en crecimiento que una teoría simple anticiparía (Lindert, 2004). Timothy Besley y Torsten Persson integran varias de estas piezas en un modelo donde la inversión en capacidad fiscal depende de intereses comunes (como la defensa), de la cohesión de las instituciones políticas y de la estabilidad (Besley y Persson, 2011).
+
+```mermaid
+flowchart TD
+    A[Cambio productivo] --> B[Base gravable mas legible]
+    A --> C[Urbanizacion y riesgos nuevos]
+    D[Guerra de movilizacion masiva] --> E[Emergencia y demanda de sacrificio compartido]
+    F[Ampliacion del sufragio] --> G[Demanda de educacion y proteccion]
+    C --> H[Presion por gasto]
+    G --> H
+    E --> H
+    B --> I{Puede recaudarse}
+    H --> I
+    I -->|Si| J[Sube la presion fiscal]
+    I -->|No| K[Deuda, inflacion o gasto frustrado]
+    J --> L{Persiste tras el shock}
+    L -->|Si| M[Trinquete]
+    L -->|No| N[Retorno a la tendencia]
+```
+
+### Medición: denominadores que se mueven
+
+Toda la discusión usa el PIB como denominador, y el PIB histórico es una reconstrucción. El proyecto Maddison compila y armoniza estimaciones de muchos autores, de calidad muy desigual entre países y periodos (Bolt y van Zanden, 2014). Para el siglo XIX latinoamericano, algunas series dependen de supuestos fuertes sobre agricultura y servicios. Un cociente de recaudación sobre PIB puede moverse diez por ciento por una revisión del denominador sin que ningún gobierno haya hecho nada.
+
+Hay además tres trampas de cobertura. La primera es el nivel de gobierno. La segunda, las empresas públicas y los monopolios fiscales, que pueden sustituir a impuestos. La tercera, los instrumentos que extraen sin llamarse impuestos: inflación, conscripción, tipos de cambio múltiples, controles de precios a productores. En economías con inflación alta, el señoreaje puede ser una fracción relevante de los recursos públicos, y una serie tributaria lo omite.
+
+Finalmente, el PIB no mide bienestar. La primera industrialización convivió en varios lugares con mortalidad urbana alta, trabajo infantil y degradación ambiental. Un análisis que use producto por habitante como resultado debe acompañarlo, cuando existan, de estatura, esperanza de vida, horas trabajadas o distribución.
+
+### La otra mitad de la pregunta: el orden
+
+Hasta aquí hemos seguido los recursos. La industrialización alteró también el modo de sostener el orden, y conviene registrarlo en la misma ficha. Antes, buena parte de la vigilancia cotidiana recaía sobre autoridades locales, milicias, señores, parroquias y comunidades, con el ejército como reserva para la crisis. El siglo XIX multiplicó las policías urbanas profesionales, los registros civiles, los censos regulares, las cédulas de identidad y la conscripción basada en padrones. Esos instrumentos sirven a la vez para cobrar, para reclutar, para prestar servicios y para reprimir, lo que hace engañoso clasificarlos como capacidad «buena» o «mala».
+
+Para una comparación, esto sugiere cuatro indicadores de orden que acompañen a la presión fiscal: personal policial por habitante, con la definición de policía declarada; proporción de nacimientos o defunciones inscritos en el registro civil; uso de fuerzas militares en conflictos laborales o urbanos, con fuente y umbral de inclusión; y presencia de mecanismos de negociación reconocidos, como arbitraje laboral o representación sindical. Los dos primeros miden alcance, el tercero mide recurso a la coerción y el cuarto, la existencia de salidas distintas de ella.
+
+La combinación es informativa. Un Estado cuya recaudación crece junto con la inscripción civil y la negociación está construyendo un arreglo diferente de otro cuya recaudación crece junto con los despliegues militares contra huelguistas, aunque sus presiones fiscales coincidan punto por punto. Chile ofrece ambos rostros en pocas décadas: la expansión administrativa financiada por el salitre convivió con matanzas de trabajadores como la de la Escuela Santa María de Iquique en 1907 y precedió a la legislación social de los años veinte. Cualquier lectura de la serie fiscal que omita esa secuencia describe la mitad del fenómeno.
+
+### Frontera: atribuir con pocos episodios y muchos países
+
+El problema inferencial de esta literatura es que los grandes shocks fueron comunes. Las dos guerras mundiales y la Depresión golpearon a la vez a casi todos los países con buenos datos, de modo que el número de episodios independientes es mucho menor que el número de país-años. Un panel con cuatro mil observaciones puede contener, en lo que respecta a la pregunta, tres experimentos.
+
+Las salidas razonables son de diseño: comparar beligerantes con neutrales similares; explotar diferencias subnacionales en movilización o bajas; usar el calendario de entrada a la guerra cuando fue ajeno a la situación fiscal; y complementar con historia administrativa que documente si el instrumento de cobro nuevo existía antes del shock. Ninguna elimina la confusión por completo. Todas obligan a escribir qué se compara con qué, que es lo que una regresión con efectos fijos de año tiende a ocultar.
+
+## 🧮 Ejemplo trabajado
+
+![Ejemplo trabajado de C064](../../assets/diagramas/clases/C064-ejemplo.svg)
+
+La República **ficticia** de Ferrolandia recaudaba 50 millones de pesos en 1880 y 12.000 millones en 1930. El discurso oficial celebra que el Estado se ha vuelto «240 veces más fuerte». Vamos a descomponer esa cifra.
+
+| Magnitud (ficticia) | 1880 | 1930 | Factor |
+|---|---|---|---|
+| Índice de precios | 100 | 2.000 | 20 |
+| Población (millones) | 2,0 | 4,0 | 2 |
+| Producto real por habitante (pesos de 1880) | 250 | 500 | 2 |
+| Presión fiscal | 10 % | 30 % | 3 |
+
+**Paso 1. Escribir la identidad.** El ingreso nominal es el producto de cuatro factores:
+
+$$
+R = p \times N \times y \times t,
+$$
+
+donde $p$ es el nivel de precios, $N$ la población, $y$ el producto real por habitante y $t$ la presión fiscal. Comprobación para 1880: $1\times2\,000\,000\times250\times0{,}10=50$ millones. Para 1930: $20\times4\,000\,000\times500\times0{,}30=12\,000$ millones.
+
+**Paso 2. Factorizar el cambio.** El multiplicador total es
+
+$$
+\frac{R_{1930}}{R_{1880}}=20\times2\times2\times3=240.
+$$
+
+**Paso 3. Atribuir en logaritmos.** Como los factores se multiplican, sus logaritmos se suman. $\ln 240\approx5{,}48$. Los precios aportan $\ln20\approx3{,}00$, es decir 55 %; la población, $\ln2\approx0{,}69$, un 13 %; el producto por habitante, otro 13 %; la presión fiscal, $\ln3\approx1{,}10$, un 20 %. Más de la mitad del «fortalecimiento» es inflación.
+
+**Paso 4. Elegir la magnitud según la pregunta.** Si la pregunta es cuántos recursos reales controla el gobierno, se quita el factor de precios: el multiplicador es 12. Si es cuántos recursos reales por habitante, se quita también la población: 6. Si es qué parte del esfuerzo de la economía captura, el multiplicador es 3. Las cuatro cifras —240, 12, 6 y 3— son verdaderas y responden preguntas diferentes.
+
+**Paso 5. Someter la presión fiscal a la prueba del denominador.** Supongamos que una revisión de cuentas nacionales eleva el producto de 1880 en 25 %. La presión fiscal de 1880 pasa de 10 % a 8 % y el factor $t$ sube de 3 a 3,75, mientras que el factor $y$ baja de 2 a 1,6. El multiplicador total sigue siendo 240, porque la recaudación no cambió, pero la historia sí: el aporte de la presión fiscal pasa de 20 % a $\ln3{,}75/5{,}48\approx24\,\%$ y el del crecimiento cae de 13 % a cerca de 9 %.
+
+**Paso 6. Redactar.** «Entre 1880 y 1930 la recaudación real por habitante de Ferrolandia se multiplicó por seis. Aproximadamente, esto combina una duplicación del producto por habitante y una triplicación de la presión fiscal; el reparto entre ambas es sensible a la estimación del producto inicial. La descomposición no informa sobre por qué subió la presión fiscal». La última oración es obligatoria: una identidad contable reparte, y repartir no es explicar.
+
+## 💻 Práctica en código
+
+El contraejemplo del concepto de trinquete advertía que comparar medias antes y después de una guerra encuentra escalones en cualquier serie creciente. El programa lo demuestra con tres series **sintéticas** de presión fiscal de 80 años con una guerra entre los años 40 y 45: una con tendencia y sin efecto permanente, una con trinquete verdadero y una plana con trinquete. Para cada una calcula el estimador ingenuo (diferencia de medias) y uno que extrapola la tendencia estimada con los años previos.
+
+```python
+import random
+
+def serie(tendencia, escalon, rng):
+    y = []
+    for t in range(80):
+        v = 8 + tendencia * t + rng.gauss(0, 0.4)
+        if 40 <= t < 46:
+            v += 10                  # emergencia transitoria
+        if t >= 46:
+            v += escalon             # efecto permanente
+        y.append(v)
+    return y
+
+def media(x):
+    return sum(x) / len(x)
+
+def ingenuo(y):
+    return media(y[50:]) - media(y[:40])
+
+def con_tendencia(y):
+    xs = list(range(40))
+    mx, my = media(xs), media(y[:40])
+    b = sum((x - mx) * (v - my) for x, v in zip(xs, y)) / sum((x - mx) ** 2 for x in xs)
+    a = my - b * mx
+    return media([y[t] - (a + b * t) for t in range(50, 80)])
+
+casos = [("tendencia sin trinquete", 0.15, 0),
+         ("tendencia con trinquete", 0.15, 4),
+         ("plana con trinquete",     0.00, 4)]
+print(f"{'serie':26s} {'verdad':>6s} {'ingenuo':>8s} {'ajustado':>9s}")
+for nombre, tend, esc in casos:
+    rng = random.Random(64)
+    ing, aju = [], []
+    for _ in range(500):
+        y = serie(tend, esc, rng)
+        ing.append(ingenuo(y)); aju.append(con_tendencia(y))
+    print(f"{nombre:26s} {esc:6.1f} {media(ing):8.2f} {media(aju):9.2f}")
+```
+
+En la primera fila la verdad es cero y el estimador ingenuo informa un escalón de más de seis puntos de producto: ha contado la tendencia como legado de la guerra. El estimador ajustado devuelve un valor próximo a cero. En la segunda fila el ingenuo suma tendencia y trinquete, y el ajustado recupera aproximadamente los cuatro puntos verdaderos. En la tercera, sin tendencia, ambos coinciden.
+
+El ajuste, sin embargo, compra su resultado con un supuesto: que la tendencia previa habría continuado linealmente durante cuarenta años. Modifica la función `serie` para que la trayectoria contrafáctica sea logística, con un despegue justo en torno al año 40 por urbanización, y verás al estimador ajustado encontrar un trinquete bélico que no existe. Por eso el diseño con países neutrales del caso de apertura aporta algo que ninguna corrección dentro de una sola serie puede dar: una estimación observada de lo que ocurría con la tendencia en esos mismos años.
+
+## ⚖️ Qué sostiene la evidencia y qué no
+
+**Sostiene con firmeza** que entre fines del siglo XVIII y el XX se produjo un aumento sin precedentes del producto por habitante en un conjunto de economías, acompañado de un aumento grande del tamaño del Estado respecto del producto. La magnitud exacta depende de las series; la dirección y el orden de magnitud, no.
+
+**Sostiene con firmeza** que las dos guerras mundiales coinciden con saltos en tasas máximas de impuestos a la renta y a las herencias en muchos beligerantes, y que una parte considerable de esos aumentos persistió durante décadas.
+
+**Sostiene moderadamente** que la movilización masiva tuvo un efecto causal sobre la progresividad y que la ampliación del sufragio contribuyó a expandir la educación pública y el gasto social. Hay evidencia comparada seria para ambas proposiciones, con pocos episodios independientes y covariación entre guerra, sufragio y organización obrera.
+
+**Es materia de debate** el origen de la Revolución Industrial: cuánto pesan precios de factores, carbón, conocimiento, instituciones y coerción colonial, y en qué medida son explicaciones rivales o eslabones de una misma cadena. También se discute la fecha de la divergencia entre Europa noroccidental y las regiones avanzadas de Asia.
+
+**Sostiene débilmente** la ley de Wagner leída como ley. El gasto y el ingreso crecen juntos en el largo plazo en muchos países, pero con escalones, reversiones y diferencias persistentes entre países de ingreso similar que la versión estructural pura no anticipa.
+
+**No sostiene** que exista una secuencia obligatoria de industrialización que los países posteriores deban recorrer; que mayor presión fiscal equivalga a mejor Estado; ni que una descomposición contable identifique causas. Tampoco autoriza a leer la guerra como instrumento de desarrollo: que un conflicto haya dejado capacidad recaudatoria en algunos vencedores no compensa ni describe lo que destruyó.
+
+## 🌎 Desde Chile y América Latina
+
+América Latina se incorporó a la economía industrial mundial sobre todo como exportadora de alimentos y materias primas, y eso dio a sus Estados una respuesta particular a la pregunta del bloque: gravar el comercio exterior. Las aduanas eran administrables con poco personal, los contribuyentes eran pocos y visibles, y una parte de la carga podía trasladarse a compradores extranjeros cuando el país tenía poder de mercado. Luis Bértola y José Antonio Ocampo ordenan la historia económica de la región alrededor de esa dependencia de ciclos externos y de los cambios de modelo que provocaron sus crisis (Bértola y Ocampo, 2012).
+
+Chile es el caso extremo y conductor de B06. Tras la Guerra del Pacífico, el derecho de exportación sobre el salitre llegó a aportar en torno a la mitad de los ingresos fiscales en años altos, lo que permitió expandir obras, ferrocarriles y educación a la vez que se suprimían o debilitaban impuestos internos. Las series largas reunidas por José Díaz, Rolf Lüders y Gert Wagner permiten seguir ingresos, gasto y producto durante dos siglos con definiciones documentadas (Díaz et al., 2016). El derrumbe del salitre y la Gran Depresión mostraron el costo: una presión fiscal que parecía capacidad era en buena parte renta.
+
+Esto matiza la teoría del trinquete. En un Estado rentista, un auge puede producir un escalón de gasto sin escalón de capacidad administrativa, y el gasto queda como compromiso cuando el ingreso desaparece. Para series latinoamericanas conviene por ello reportar siempre dos presiones fiscales: la total y la que excluye ingresos provenientes del principal producto de exportación. La brecha entre ambas es, muchas veces, la variable interesante.
+
+## 🛠️ Taller y ejercicios
+
+**Taller (120 minutos, grupos de tres): informe de descomposición.** Cada grupo elige un país y dos años separados por al menos treinta, para los que existan series publicadas de recaudación, precios, población y PIB. Debe producir: la tabla de cuatro factores con fuente y cobertura de cada serie; la descomposición en logaritmos; una versión alternativa con otra estimación del PIB o con otro nivel de gobierno; y un párrafo que nombre dos explicaciones causales del cambio en la presión fiscal junto con la observación que permitiría preferir una. La última media hora se dedica a defender el informe ante otro grupo, cuyo encargo es hallar una frase en que la identidad contable se haya usado como explicación.
+
+**Ejercicio 1 (básico).** La recaudación nominal de un país ficticio se multiplica por 50, los precios por 10 y la población por 2,5. ¿Por cuánto se multiplicó la recaudación real por habitante?
+
+<details>
+<summary>Solución</summary>
+
+La recaudación real se multiplicó por $50/10=5$ y la recaudación real por habitante por $5/2{,}5=2$. Sin información sobre el producto no puede saberse si esa duplicación refleja mayor presión fiscal o mayor productividad.
+
+</details>
+
+**Ejercicio 2 (básico-intermedio).** Con los datos anteriores, se sabe además que el producto real por habitante se multiplicó por 2,5. ¿Qué ocurrió con la presión fiscal?
+
+<details>
+<summary>Solución</summary>
+
+La identidad exige $2=y\times t$ en factores por habitante, de modo que $t=2/2{,}5=0{,}8$. La presión fiscal **cayó** un 20 %. Un Estado cuya recaudación se multiplicó por 50 en moneda corriente captura hoy una fracción menor de la economía.
+
+</details>
+
+**Ejercicio 3 (intermedio).** La presión fiscal de un país neutral en una gran guerra pasa de 9 % a 15 % entre los mismos años en que la de un beligerante vecino pasa de 10 % a 22 %. Estima el componente atribuible a la beligerancia con una diferencia en diferencias y enumera dos supuestos.
+
+<details>
+<summary>Solución</summary>
+
+El cambio en el beligerante es de 12 puntos y en el neutral de 6, de modo que la diferencia en diferencias es de 6 puntos. Supone, primero, que sin combatir el beligerante habría seguido la misma trayectoria que el neutral (tendencias paralelas, comprobable en parte con años anteriores) y, segundo, que la guerra no afectó al neutral. Este segundo supuesto es muy dudoso: la movilización defensiva, el bloqueo y el contagio de políticas afectan a neutrales, lo que tendería a hacer que 6 puntos subestimen el efecto de la guerra.
+
+</details>
+
+**Ejercicio 4 (intermedio-avanzado).** Un Estado exportador tiene presión fiscal total de 18 %, de la cual 10 puntos provienen de un impuesto al cobre. Cae el precio y ese ingreso se reduce a 3 puntos; el gasto se mantiene en 18. Describe tres cierres posibles de la brecha y qué serie permitiría reconocer cada uno.
+
+<details>
+<summary>Solución</summary>
+
+La brecha es de 7 puntos. Puede cerrarse con nuevos impuestos internos, reconocible en la recaudación no minera; con deuda, reconocible en el stock de pasivos y en el servicio posterior; o con emisión, reconocible en la base monetaria y la inflación. Un cuarto cierre, la venta de activos o el uso de un fondo acumulado, aparece en el balance patrimonial. El mismo nivel de gasto es compatible con consecuencias políticas muy distintas según el cierre.
+
+</details>
+
+**Ejercicio 5 (avanzado).** Explica por qué la contribución en logaritmos de cada factor no puede interpretarse como «lo que habría ocurrido si ese factor no hubiera cambiado». Da un ejemplo con Ferrolandia.
+
+<details>
+<summary>Solución</summary>
+
+La descomposición mantiene los demás factores en sus valores observados, pero en el mundo los factores son interdependientes. Si la presión fiscal no se hubiese triplicado, quizá no se habrían construido ferrocarriles y escuelas y el producto por habitante no se habría duplicado; o, en sentido contrario, habría crecido más por menores distorsiones. También la inflación pudo ser consecuencia de financiar gasto con emisión. El contrafáctico requiere un modelo causal de esas dependencias, que la identidad no contiene.
+
+</details>
+
+## ⚠️ Errores frecuentes
+
+**Celebrar o lamentar cifras nominales.** En periodos con inflación, casi todos los agregados baten récords. Deflactar es el primer paso.
+
+**Confundir reparto contable con causa.** Que la presión fiscal explique un 20 % del logaritmo del cambio no dice por qué cambió la presión fiscal.
+
+**Comparar coberturas distintas.** Gobierno central contra gobierno general, con o sin seguridad social, produce diferencias de muchos puntos de producto.
+
+**Ver trinquetes en tendencias.** Cualquier serie creciente es más alta después que antes. Hay que construir el contrafáctico y, si es posible, observarlo en un caso comparable.
+
+**Leer América Latina como Europa con retraso.** La fiscalidad sobre exportaciones produce secuencias propias, en las que gasto y capacidad pueden separarse.
+
+**Tomar el PIB histórico por dato.** Es una estimación con márgenes. Todo cociente que lo use hereda esos márgenes.
+
+## ✅ Autoevaluación y rúbrica
+
+Responde por escrito, sin consultar la clase:
+
+1. ¿Qué predice la tesis de Allen sobre la adopción de máquinas en una región de salarios bajos y carbón caro?
+2. ¿Qué observación en países neutrales debilitaría la hipótesis del desplazamiento bélico?
+3. ¿Por qué un panel con miles de país-años puede contener muy pocos episodios informativos?
+4. En Ferrolandia, ¿qué cifra responde a la pregunta por la fracción del esfuerzo económico capturada?
+5. ¿Qué significa que en un Estado rentista gasto y capacidad puedan separarse?
+6. ¿Qué dos presiones fiscales conviene reportar para una economía exportadora y por qué?
+
+El informe del taller se evalúa con esta rúbrica:
+
+| Criterio | Peso | Insuficiente | Logrado | Destacado |
+|---|---|---|---|---|
+| Series y cobertura | 25 % | Sin fuente o mezcladas | Fuente y cobertura por serie | Discute rupturas metodológicas |
+| Descomposición | 25 % | Errores de cálculo | Correcta en logaritmos | Muestra sensibilidad al denominador |
+| Explicaciones rivales | 20 % | Una narrativa | Dos con mecanismo | Dos con observación discriminante |
+| Contrafáctico | 15 % | Implícito | Declarado | Apoyado en un caso de comparación |
+| Lenguaje causal | 15 % | Confunde reparto y causa | Los distingue | Ajusta cada verbo a lo que el diseño permite |
+
+## 📗 Lecturas y fuentes
+
+- Allen, R. C. (2009). *The British Industrial Revolution in Global Perspective*. Cambridge University Press. — Explicación por precios de factores. Leer la segunda parte preguntando qué patrón de adopción predice.
+- Bértola, L., Ocampo, J. A. (2012). *The Economic Development of Latin America since Independence*. Oxford University Press. — Historia económica regional organizada por modelos y ciclos. Leer el capítulo sobre la era exportadora.
+- Besley, T., Persson, T. (2011). *Pillars of Prosperity: The Political Economics of Development Clusters*. Princeton University Press. — Modelo de inversión en capacidad fiscal y legal. Empezar por el capítulo introductorio.
+- Bolt, J., van Zanden, J. L. (2014). *The Maddison Project: collaborative research on historical national accounts*. The Economic History Review. — Cómo se construyen los denominadores de larga duración. Leer con atención a las advertencias de calidad.
+- Broadberry, S., Campbell, B. M. S., Klein, A., et al. (2015). *British Economic Growth, 1270–1870*. Cambridge University Press. — Cuentas nacionales británicas de larga duración. Leer el capítulo de comparación internacional.
+- Díaz, J., Lüders, R., Wagner, G. (2016). *Chile 1810-2010: La República en cifras*. Ediciones UC. — Series históricas chilenas. Leer las notas metodológicas fiscales antes de usar ningún cociente.
+- Gerschenkron, A. (1962). *Economic Backwardness in Historical Perspective*. Belknap Press of Harvard University Press. — Tesis sobre industrialización tardía. Leer el ensayo que da título al volumen.
+- Lindert, P. H. (2004). *Growing Public: Social Spending and Economic Growth Since the Eighteenth Century*. Cambridge University Press. — Gasto social, voz política y crecimiento. Leer el primer volumen con la pregunta por la causalidad.
+- Mokyr, J. (2009). *The Enlightened Economy: An Economic History of Britain, 1700–1850*. Yale University Press. — Explicación por conocimiento útil. Leer preguntando cómo mediría uno su variable central.
+- Peacock, A. T., Wiseman, J. (1961). *The Growth of Public Expenditure in the United Kingdom*. Princeton University Press. — Formulación del desplazamiento. Leer el análisis de los periodos bélicos.
+- Pomeranz, K. (2000). *The Great Divergence: China, Europe, and the Making of the Modern World Economy*. Princeton University Press. — Comparación simétrica entre Europa y China. Leer la introducción y la tercera parte.
+- Scheve, K., Stasavage, D. (2016). *Taxing the Rich: A History of Fiscal Fairness in the United States and Europe*. Princeton University Press. — Guerra de masas y progresividad. Leer los capítulos sobre el diseño con países movilizados y no movilizados.
+- Wrigley, E. A. (2010). *Energy and the English Industrial Revolution*. Cambridge University Press. — Paso de la economía orgánica a la mineral. Leer preguntando qué explica sobre la duración y qué sobre la fecha.
+
+## 🔗 Navegación
+
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C063 · Sociedades medievales y modernas tempranas](../B11-historia-comparada-america-latina-y-chile/C063-sociedades-medievales-y-modernas-tempranas.md) | [Bloque B11](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C065 · América Latina: desarrollo y fragilidad →](../B11-historia-comparada-america-latina-y-chile/C065-america-latina-desarrollo-y-fragilidad.md) |

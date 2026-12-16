@@ -16,8 +16,6 @@
 
 **¿Se usó IA para escribirlo?** Sí. Ver [Metodología](METODOLOGIA.md).
 
-**¿Por qué hay bloques marcados 🚧?** Porque el programa se publica bloque a bloque.
-
 **¿Puedo usarlo en mi curso?** Sí, sin fines comerciales, con atribución y bajo la misma licencia. Ver [LICENSE-CONTENT.md](../LICENSE-CONTENT.md).
 
 **¿Puedo usar el código en otro proyecto?** Sí, es [MIT](../LICENSE).

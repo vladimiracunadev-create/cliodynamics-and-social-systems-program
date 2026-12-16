@@ -3,7 +3,7 @@
 [← README principal](README.md)
 
 ## En curso — 0.2
-- [ ] Publicar los 16 bloques y sus 120 clases (avance en el [README](README.md#-estado-verificable))
+- [x] Publicar los 16 bloques y sus 120 clases
 - [x] Explicación pedagógica de los 16 bloques
 - [x] 16 laboratorios y notebooks
 - [x] Licencias separadas para código, contenido, datos y terceros

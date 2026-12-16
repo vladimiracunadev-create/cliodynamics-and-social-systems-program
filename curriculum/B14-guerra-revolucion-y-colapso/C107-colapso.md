@@ -1,0 +1,329 @@
+<!-- nav -->
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C106 · Golpes de Estado y quiebre democrático](../B14-guerra-revolucion-y-colapso/C106-golpes-de-estado-y-quiebre-democratico.md) | [Bloque B14](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C108 · Contagio regional y olas de protesta →](../B14-guerra-revolucion-y-colapso/C108-contagio-regional-y-olas-de-protesta.md) |
+<!-- /nav -->
+
+# C107 · Colapso: Tainter, el Bronce Final y los mayas
+
+> **Bloque:** [B14 · Guerra, revolución y colapso](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
+> **Estado de la evidencia:** `DEBATIDA` — la desintegración de sistemas políticos palaciales y dinásticos está bien documentada; sus causas, su sincronía, el papel del clima y la pertinencia misma de la palabra «colapso» se disputan.
+
+![Mapa de la clase C107](../../assets/diagramas/clases/C107.svg)
+
+## 🎯 Propósito
+
+De todas las formas en que se rompe un orden político, el colapso es la que más fácilmente se cuenta mal. Ciudades abandonadas, palacios quemados y archivos que se interrumpen invitan a un relato total: una civilización llegó a su fin. Después, al mirar de cerca, aparecen personas que siguieron cultivando, aldeas que crecieron, lenguas que se siguieron hablando, ciudades vecinas que prosperaron y descendientes que hoy objetan haber sido declarados extintos. Algo se derrumbó. La tarea es decir qué.
+
+La decisión de investigación que esta clase habilita es **cómo afirmar y explicar un colapso especificando la unidad que se desintegra, la velocidad, la evidencia cronológica y lo que persiste**. Eso incluye una destreza técnica poco intuitiva: razonar sobre sincronía cuando cada fecha tiene un error del orden de décadas, porque casi todos los argumentos causales sobre colapsos antiguos son argumentos sobre qué ocurrió antes y qué ocurrió a la vez.
+
+Al terminar, deberías poder reconstruir la teoría de Tainter y sus puntos débiles, comparar el fin del Bronce Final en el Mediterráneo oriental con la desintegración del Clásico en las tierras bajas mayas, evaluar una afirmación de causalidad climática, calcular qué permite decir sobre el orden de dos eventos una pareja de dataciones inciertas y usar la palabra «colapso» con un sujeto gramatical preciso.
+
+## 📋 Resultados de aprendizaje
+
+Al finalizar la clase podrás:
+
+1. **Definir** colapso político distinguiéndolo de declive demográfico, abandono y transformación.
+2. **Explicar** la teoría de rendimientos marginales decrecientes de Tainter y formular una predicción que pueda fallar.
+3. **Comparar** explicaciones sistémicas, climáticas y políticas del fin del Bronce Final y del Clásico terminal maya.
+4. **Calcular** la probabilidad de un ordenamiento temporal entre eventos con datación incierta.
+5. **Demostrar con simulación** cómo el error de datación puede crear o borrar sincronías.
+6. **Identificar** casos expuestos al mismo estrés que no colapsaron.
+7. **Aplicar** el concepto de colapso imperial a la monarquía hispánica en América sin trasladar el de colapso social.
+
+**Prerrequisitos:** periodización y escalas (C003), probabilidad e intervalos (C022), imperios y resiliencia (C062) y Mesoamérica antes de la conquista (C093). Ayuda conocer paleoclima (C110) y proxies arqueológicos (C074).
+
+## 🧭 Agenda
+
+| Tramo | Actividad | Minutos |
+|---|---|---|
+| 1 | Caso de apertura: un imperio que se derrumba y sociedades que no | 20 |
+| 2 | Conceptos: colapso político, complejidad, sincronía, persistencia | 25 |
+| 3 | Desarrollo: Tainter, Bronce Final, mayas, críticas | 45 |
+| 4 | Ejemplo trabajado: ¿vino antes la sequía? | 25 |
+| 5 | Balance de evidencia y lectura latinoamericana | 20 |
+| 6 | Cierre: la ficha de colapso | 15 |
+| Práctica | Sincronías espurias en Python y taller | 120 |
+
+## 🏛️ Caso de apertura
+
+En 1808, la monarquía hispánica gobernaba desde California hasta Chiloé. En 1826 conservaba en América poco más que Cuba y Puerto Rico. Como estructura de mando continental, con su aparato de virreyes, audiencias, cajas reales, transferencias fiscales entre regiones, monopolios y ascensos, se desintegró en menos de dos décadas. Jeremy Adelman ha insistido en que esa desintegración no puede leerse como el resultado de naciones ya formadas que rompen sus cadenas: la soberanía imperial se deshizo en un proceso en el que las propias alternativas nacionales fueron en gran medida un producto de la crisis (Adelman, 2006).
+
+¿Fue un colapso? Aplica la palabra a distintos sujetos. Del **sistema fiscal imperial** puede decirse con bastante seguridad que colapsó: dejaron de fluir las remesas, se fragmentaron las cajas, los monopolios se perdieron o cambiaron de manos. De la **complejidad política**, la respuesta es menos obvia: en lugar de un centro aparecieron varios Estados con ejércitos, haciendas, constituciones y burocracias, y en algunos lugares el aparato coercitivo creció. De la **economía**, depende de la región: hubo ruina minera severa en algunas zonas y expansión exportadora en otras. De la **sociedad**, en el sentido de la población, su lengua, su religión, sus redes de parentesco, sería absurdo.
+
+Haz ahora el ejercicio inverso. Imagina a un arqueólogo del año 4800 que excavara esa transición sin textos. Encontraría interrupciones en la construcción de ciertos edificios públicos, cambios en la moneda, fortificaciones, niveles de destrucción en algunas ciudades, continuidad rural abrumadora. ¿Qué escribiría? Quizá «colapso». Quizá no notaría nada. Y si tuviera además un núcleo de sedimento con una sequía datada en 1815 más o menos cuarenta años, sentiría una tentación muy fuerte.
+
+Antes de seguir, escribe qué tres evidencias querría tener ese arqueólogo para no atribuir al clima la caída del Imperio español. Son aproximadamente las que habría que exigir a los argumentos sobre el Bronce Final y sobre los mayas.
+
+## 🧩 Conceptos clave
+
+**Colapso político.** Pérdida rápida y sustantiva de un nivel establecido de organización sociopolítica. *Definición operacional:* se documenta, en un lapso corto en relación con la duración previa del sistema, la desaparición o contracción severa de instituciones centrales identificadas, con su cronología; la idea de pérdida rápida de complejidad sigue a Joseph Tainter (Tainter, 1988). *Contraejemplo:* el traslado de la capital a otra ciudad con continuidad de dinastía, administración y tributación no es colapso, aunque la ciudad antigua quede vacía.
+
+**Complejidad como inversión.** Entendimiento de jerarquías, especialistas, registros e infraestructura como soluciones a problemas, que cuestan energía y recursos. *Definición operacional:* se aproxima por costos por habitante de administración, coerción y construcción pública, en relación con indicadores de lo que esos gastos obtienen. *Contraejemplo:* el tamaño de un monumento no mide por sí solo la carga de mantener un sistema, porque pudo erigirse a lo largo de siglos.
+
+**Sincronía.** Ocurrencia de eventos en lugares distintos dentro de una ventana lo bastante estrecha como para sugerir causa o conexión común. *Definición operacional:* la ventana se fija en relación con el mecanismo propuesto y se evalúa frente a la incertidumbre de datación y frente a la frecuencia de coincidencias esperables por azar. *Contraejemplo:* cinco destrucciones asignadas «a alrededor de 1200» por fases cerámicas de ochenta años pueden estar separadas por varias generaciones.
+
+**Abandono.** Cese o reducción drástica de la ocupación de un lugar. *Definición operacional:* se establece con evidencia positiva de desocupación en sectores excavados y prospectados, con estimación de fecha y de destino posible de la población. *Contraejemplo:* la ausencia de cerámica fina en un periodo puede reflejar el fin de su producción y no la ausencia de habitantes.
+
+**Persistencia.** Continuidad de poblaciones, prácticas, asentamientos o instituciones a través de una ruptura. *Definición operacional:* se enumeran explícitamente las dimensiones que continúan con la evidencia de cada una, en la misma ficha que documenta lo que se pierde. *Contraejemplo:* invocar la persistencia de la población para negar que hubiera colapso político confunde los sujetos en sentido opuesto.
+
+## 📖 Desarrollo
+
+### Tainter: la complejidad que deja de pagarse
+
+El libro de Tainter sigue siendo el punto de partida porque ofrece un mecanismo general. Las sociedades resuelven problemas añadiendo complejidad: más funcionarios, más control, más infraestructura, más ejército. Al principio, cada unidad de inversión rinde mucho. Con el tiempo se agotan las soluciones baratas y los rendimientos marginales decrecen. Llega un punto en que sostener o aumentar la complejidad cuesta más de lo que aporta a buena parte de la población, el sistema queda sin reservas ante un shock y la simplificación se vuelve, para muchos actores, una opción económicamente atractiva. Tainter desarrolló el argumento con el Imperio romano occidental, las tierras bajas mayas y el Chaco norteamericano (Tainter, 1988).
+
+La teoría tiene virtudes. Explica por qué shocks que antes se absorbían se vuelven fatales. Da agencia a quienes dejan de colaborar. Y desplaza la pregunta desde «qué golpeó» hacia «por qué esta vez no hubo respuesta». Tiene también tres problemas serios. El primero es de medición: el rendimiento marginal rara vez se observa de manera independiente y corre el riesgo de inferirse del colapso. El segundo es de alcance: en un sistema de Estados en competencia, simplificarse significa ser absorbido por un vecino, de modo que el propio Tainter restringe el colapso a situaciones de vacío de poder o de colapso simultáneo de pares. El tercero es de tiempo: la teoría dice poco sobre cuándo.
+
+Una predicción que puede fallar es la siguiente: en los siglos previos a un colapso atribuido a este mecanismo, el gasto por habitante en administración y coerción debe crecer mientras los indicadores de lo que ese gasto produce se estancan. Si el gasto caía antes de la ruptura, el mecanismo no es el adecuado para ese caso.
+
+### El fin del Bronce Final
+
+Entre aproximadamente fines del siglo XIII y el siglo XII antes de nuestra era, un conjunto de sistemas políticos del Mediterráneo oriental sufrió una crisis severa: desaparecieron el Estado hitita y los palacios micénicos, fueron destruidas ciudades como Ugarit, se interrumpieron redes de intercambio de metales y bienes de prestigio y Egipto perdió su posición en el Levante. Eric Cline sintetizó para un público amplio una interpretación de «tormenta perfecta»: sequía, hambruna, terremotos, revueltas, movimientos de población asociados a los llamados Pueblos del Mar y la propia interdependencia del sistema, que transmitió las fallas de un nodo a otro (Cline, 2014).
+
+La evidencia paleoclimática ha reforzado el componente ambiental. Dafna Langgut, Israel Finkelstein y Thomas Litt presentaron un registro polínico del mar de Galilea con dataciones de resolución relativamente alta que indica un periodo seco en el Levante en torno a esos siglos (Langgut et al., 2013). Por otro lado, A. Bernard Knapp y Sturt Manning revisaron el conjunto y advirtieron contra la narrativa de un único evento: las destrucciones se extienden en el tiempo, sus causas locales difieren, algunas regiones, como partes de Chipre, muestran continuidad o reorganización, y la cronología es menos apretada de lo que sugieren los relatos (Knapp y Manning, 2016).
+
+El desacuerdo puede formularse con precisión. Si hubo un colapso sistémico por contagio entre nodos interdependientes, el orden de caída debería relacionarse con la posición en la red de intercambio. Si hubo un forzamiento climático común, debería relacionarse con la exposición a la sequía y seguirla con un retardo compatible con el agotamiento de reservas. Si hubo una coincidencia de crisis locales, no debería relacionarse sistemáticamente con ninguna de las dos. Las tres predicciones exigen fechas mejores que la diferencia entre ellas.
+
+### Las tierras bajas mayas
+
+Entre aproximadamente 750 y 1000, muchas capitales de las tierras bajas meridionales dejaron de erigir monumentos fechados, sus dinastías desaparecieron del registro y sus centros perdieron la mayor parte de su población. La cronología es escalonada: distintas regiones y ciudades se apagan en momentos diferentes. Al mismo tiempo, o después, centros del norte de la península como Chichén Itzá alcanzaron gran relevancia. James Aimers tituló una revisión con la pregunta adecuada —qué colapso— y mostró cuánto varía el Clásico terminal de una región a otra (Aimers, 2007).
+
+El argumento climático es aquí muy fuerte y muy discutido. Martín Medina-Elizalde y Eelco Rohling estimaron a partir de registros de espeleotemas y lagos que la reducción de precipitación asociada al periodo pudo ser relativamente modesta, del orden de 25 a 40 %, suficiente para afectar la disponibilidad de agua superficial sin requerir una catástrofe absoluta (Medina-Elizalde y Rohling, 2012). Nicholas Evans y coautores cuantificaron la sequía con isótopos en yeso lacustre y obtuvieron reducciones medias considerables, con años mucho más secos (Evans et al., 2018).
+
+Que hubiera sequías está bien apoyado. Que expliquen la desintegración dinástica requiere más: guerra endémica entre reinos, legitimidad real ligada a la capacidad ritual de asegurar lluvias, cambios en rutas comerciales hacia la costa, degradación local y la opción campesina de marcharse aparecen en explicaciones que incluyen al clima sin reducirse a él. La versión de divulgación más influyente, la de Jared Diamond, pone en primer plano daño ambiental y decisiones de élites (Diamond, 2005), y ha sido criticada por especialistas.
+
+### El diagrama de la disputa
+
+```mermaid
+flowchart TD
+    A[Evidencia de ruptura] --> B{Que se desintegro}
+    B -->|Dinastia y palacio| C[Colapso politico]
+    B -->|Poblacion urbana| D[Abandono]
+    B -->|Redes de intercambio| E[Fragmentacion economica]
+    C --> F{Que se propone como causa}
+    D --> F
+    E --> F
+    F -->|Rendimientos decrecientes| G[Predice gasto creciente antes de la ruptura]
+    F -->|Forzamiento climatico| H[Predice orden segun exposicion]
+    F -->|Contagio en red| I[Predice orden segun conexion]
+    G --> J{La cronologia distingue}
+    H --> J
+    I --> J
+    J -->|Si| K[Contraste posible]
+    J -->|No| L[Declarar indecidible con la datacion actual]
+```
+
+### Críticas al concepto
+
+La objeción más profunda no es cronológica. Patricia McAnany y Norman Yoffee coordinaron un volumen en respuesta a Diamond en el que arqueólogos, historiadores y antropólogos argumentan que el marco del colapso sobredimensiona el fracaso, invisibiliza la resiliencia y la agencia y tiene consecuencias políticas para pueblos indígenas vivos, a quienes se narra como herederos de una catástrofe autoinfligida (McAnany y Yoffee, 2010). Guy Middleton ha sistematizado la crítica a las explicaciones ambientales simples a través de muchos casos (Middleton, 2017).
+
+La discusión es anterior a ambos. Norman Yoffee y George Cowgill habían reunido ya un volumen comparado sobre colapso de Estados y civilizaciones en el que se insistía en distinguir ambos sujetos: los Estados caen con frecuencia, las civilizaciones, entendidas como tradiciones culturales, mucho menos (Yoffee y Cowgill, 1988). La regla práctica que se sigue es gramatical: **no escribir «colapsó» sin un sujeto institucional**. «Colapsó la dinastía de Copán» es contrastable. «Colapsaron los mayas» es falso.
+
+### Medición: proxies de población y sus trampas
+
+Para estimar qué ocurrió con la gente se usan conteos de estructuras, superficies ocupadas, cerámica de superficie y, cada vez más, distribuciones sumadas de dataciones radiocarbónicas tratadas como proxy demográfico. Esta última técnica merece cautela. La forma de la curva de calibración introduce picos y valles, el muestreo depende de qué se excavó y por qué, y muestras pequeñas generan fluctuaciones que parecen auges y caídas. Daniel Contreras y John Meadows lo mostraron con simulaciones realistas, en las que colapsos demográficos conocidos podían no detectarse y caídas inexistentes podían aparecer (Contreras y Meadows, 2014).
+
+### Frontera: los que no colapsaron
+
+Como en C061 y en C105, el dato que más falta es el caso negativo. Si sequías de magnitud comparable golpearon las mismas regiones en otros siglos sin desintegración política, la sequía no es suficiente y la pregunta pasa a ser qué había cambiado. Si sistemas vecinos con exposición similar siguieron en pie, la comparación entre ellos vale más que otro núcleo de sedimento. Un programa de investigación sobre colapso que muestree solo colapsos está estudiando la variable dependiente.
+
+Un buen caso negativo se construye con la misma exigencia que el positivo. Requiere documentar que el estrés fue comparable en magnitud, duración y estación del año, que la unidad tenía una organización política del mismo orden y que la continuidad está atestiguada por evidencia positiva, como obras mantenidas, tributo registrado o sucesiones ininterrumpidas. La mera falta de noticias de una ruptura no sirve, porque los sistemas que caen suelen dejar de producir las fuentes que permitirían notarlo y los que no caen pueden simplemente no haber sido excavados con la misma intensidad.
+
+## 🧮 Ejemplo trabajado
+
+![Ejemplo trabajado de C107](../../assets/diagramas/clases/C107-ejemplo.svg)
+
+En un valle **ficticio** se ha datado el comienzo de una sequía en $S=850\pm40$ años (media y desviación estándar, años de nuestra era) y el abandono del palacio en $P=880\pm30$. Alguien escribe: «la sequía precedió al abandono en treinta años y lo causó». Evaluemos la primera mitad de la frase.
+
+**Paso 1. Plantear la diferencia.** Si ambos errores son aproximadamente normales e independientes, la diferencia $D=P-S$ es normal con media $880-850=30$ y varianza $40^2+30^2=2\,500$. Su desviación estándar es 50.
+
+**Paso 2. Probabilidad de que la sequía fuera anterior.** Buscamos $P(D>0)$. Estandarizando,
+
+$$
+P(D>0)=\Phi\!\left(\frac{30}{50}\right)=\Phi(0{,}6)\approx0{,}726.
+$$
+
+Hay alrededor de **27 % de probabilidad de que el abandono precediera a la sequía**. Una frase que afirma la precedencia sin reservas no está respaldada por estas fechas.
+
+**Paso 3. Probabilidad de la ventana que exige el mecanismo.** El mecanismo propuesto dice que las reservas se agotan y el palacio cae entre 5 y 50 años después del inicio de la sequía. Buscamos
+
+$$
+P(5<D<50)=\Phi\!\left(\tfrac{50-30}{50}\right)-\Phi\!\left(\tfrac{5-30}{50}\right)=\Phi(0{,}4)-\Phi(-0{,}5)\approx0{,}655-0{,}309=0{,}347.
+$$
+
+Solo alrededor de **35 %** de la probabilidad cae en la ventana compatible con el mecanismo tal como se enunció.
+
+**Paso 4. ¿Cuánto ayudaría mejorar una fecha?** Supongamos que puede financiarse una serie de dataciones que reduzca el error de la sequía de 40 a 10 años, manteniendo su media. La desviación de $D$ pasa a $\sqrt{100+900}\approx31{,}6$ y $P(D>0)=\Phi(0{,}95)\approx0{,}83$. Si en cambio se redujera a 10 el error del palacio, la desviación sería $\sqrt{1\,600+100}\approx41{,}2$ y $P(D>0)=\Phi(0{,}73)\approx0{,}77$. **Conviene invertir en la fecha más incierta.**
+
+**Paso 5. ¿Y si los errores están correlacionados?** Si ambas fechas se calibraron contra el mismo tramo problemático de la curva, sus errores pueden compartir signo, con correlación, digamos, de 0,6. La varianza de la diferencia es $1\,600+900-2(0{,}6)(40)(30)=1\,060$, la desviación 32,6 y $P(D>0)=\Phi(0{,}92)\approx0{,}82$. El error común se cancela en parte, como ocurría con los salarios en C063.
+
+**Paso 6. Redactar.** «Con las dataciones disponibles, es más probable que la sequía precediera al abandono del palacio (probabilidad aproximada de 0,73 bajo errores normales independientes), pero la probabilidad de que lo precediera dentro de la ventana de 5 a 50 años que exige el mecanismo de agotamiento de reservas es de alrededor de 0,35. La precedencia no establecería por sí sola causalidad. La inversión más informativa sería refinar el inicio de la sequía».
+
+## 💻 Práctica en código
+
+El ejemplo trató dos eventos. Los argumentos sobre el Bronce Final hablan de muchos. El programa genera dos mundos **sintéticos** con ocho destrucciones de ciudades. En el primero, todas ocurren dentro de un lapso de diez años: hubo una crisis sincrónica. En el segundo, se reparten a lo largo de ciento veinte años. Luego observamos cada fecha con error de datación y preguntamos con qué frecuencia un investigador concluiría «al menos seis de ocho cayeron dentro de una ventana de 60 años».
+
+```python
+import random
+
+def max_en_ventana(fechas, ancho):
+    f = sorted(fechas)
+    mejor = i = 0
+    for j in range(len(f)):
+        while f[j] - f[i] > ancho:
+            i += 1
+        mejor = max(mejor, j - i + 1)
+    return mejor
+
+def redondear_a_fase(x, fase):
+    return round(x / fase) * fase
+
+def experimento(lapso, error, fase=None, R=6000, semilla=107):
+    rng = random.Random(semilla)
+    si = 0
+    for _ in range(R):
+        obs = []
+        for _ in range(8):
+            t = rng.uniform(-lapso / 2, lapso / 2) + rng.gauss(0, error)
+            obs.append(redondear_a_fase(t, fase) if fase else t)
+        si += max_en_ventana(obs, 60) >= 6
+    return 100 * si / R
+
+print("error  fases      crisis de 10 anios   proceso de 120 anios")
+for error, fase in [(5, None), (30, None), (60, None), (5, 100), (30, 100)]:
+    etiqueta = f"{fase} anios" if fase else "no"
+    print(f"{error:4d}   {etiqueta:9s}      {experimento(10, error, fase):6.1f} %"
+          f"              {experimento(120, error, fase):6.1f} %")
+```
+
+Con error de cinco años, la crisis verdadera se detecta siempre y el proceso largo se distingue razonablemente. Al subir el error a treinta años, la crisis se detecta aún con frecuencia alta y empieza a parecerse al proceso disperso; con sesenta años, la sincronía verdadera se ha borrado en gran medida. Las dos últimas filas muestran el fenómeno inverso: si las fechas se asignan a fases de cien años, como ocurre con cronologías cerámicas gruesas, **el proceso de 120 años produce «sincronías» con frecuencia alta**, porque el redondeo apila eventos separados en el mismo valor.
+
+La conclusión práctica es que la misma técnica de datación puede borrar una sincronía real y fabricar una falsa, según si el error actúa como ruido o como agrupamiento. Antes de citar coincidencias como evidencia de causa común, hay que preguntar por la resolución con que se asignaron las fechas. Como extensión, añade selección: el investigador puede desplazar la ventana y elegir además cuáles ocho ciudades incluir de una lista de quince. Mide cuánto suben los falsos positivos.
+
+## ⚖️ Qué sostiene la evidencia y qué no
+
+**Sostiene con firmeza** que los sistemas palaciales del Egeo y el Estado hitita se desintegraron hacia el final del Bronce Final y que la mayoría de las dinastías y capitales clásicas de las tierras bajas mayas meridionales dejó de funcionar entre los siglos VIII y X, con pérdidas grandes de población urbana.
+
+**Sostiene moderadamente** que hubo episodios secos relevantes en ambas regiones en intervalos que se solapan con esas crisis. Los registros paleoclimáticos han mejorado mucho, con incertidumbres de datación y de traducción a condiciones agrícolas locales.
+
+**Es materia de debate** la contribución causal de la sequía frente a guerra, dinámicas políticas, reorientación comercial y otros factores; el grado de sincronía real en el Mediterráneo oriental; la magnitud de la caída demográfica total frente a redistribución; y la validez general de la teoría de rendimientos marginales decrecientes.
+
+**Sostiene de manera débil** explicaciones monocausales, ya sean los Pueblos del Mar, la sequía, los terremotos o la deforestación. También sostiene débilmente lecturas de proxies demográficos basados en sumas de radiocarbono cuando no van acompañadas de pruebas contra modelos nulos.
+
+**No sostiene** que «civilizaciones» enteras, entendidas como poblaciones y tradiciones, desaparecieran en estos episodios; los pueblos mayas son hoy millones de personas. No sostiene que de estos casos pueda derivarse un pronóstico de colapso para sociedades industriales contemporáneas, cuya base energética, escala e interdependencia son de otro orden. Y no sostiene que colapso político haya sido siempre peor para la mayoría: para quienes pagaban tributo y trabajaban para un palacio, su desaparición pudo significar cosas muy distintas que para la corte.
+
+## 🌎 Desde Chile y América Latina
+
+América Latina ha sido un territorio privilegiado para los relatos de colapso: mayas, Teotihuacan, Tiwanaku, Wari, Moche. Varios han seguido la misma secuencia historiográfica: explicación ambiental fuerte a partir de un registro paleoclimático nuevo, popularización, y después crítica cronológica y arqueológica que muestra variación regional, continuidad y desajustes de fechas. Conocer esa secuencia es en sí mismo útil, porque permite anticipar qué preguntas hacerle al próximo anuncio.
+
+Para Chile, dos terrenos son especialmente fértiles. El primero es el norte, donde la influencia de Tiwanaku y su desaparición se han discutido en relación con sequías y con la reorganización de redes caravaneras, con poblaciones locales que no desaparecen cuando se apaga el centro altiplánico. El segundo es Chile central en tiempos históricos, con megasequías documentadas por anillos de árboles y fuentes escritas, caso conductor de B15. La pregunta por qué una sociedad atraviesa una sequía larga sin colapso político —incluida la sequía iniciada alrededor de 2010— es el caso negativo que la literatura sobre colapso antiguo necesita.
+
+Y está el caso conductor de este bloque. Tulio Halperin Donghi mostró para el Río de la Plata cómo la guerra de independencia destruyó unos circuitos de poder y de riqueza, militarizó la sociedad y produjo una nueva élite política y nuevos modos de mando (Halperin Donghi, 1972). Leído con las herramientas de esta clase, es un caso ejemplar de ficha completa: colapso de un sistema fiscal y administrativo, contracción de ciertas regiones ligadas a la plata altoperuana, persistencia de gran parte de la sociedad rural y expansión posterior de otra economía. Ninguna de esas cuatro líneas puede borrarse para que las otras cuenten una historia más limpia.
+
+## 🛠️ Taller y ejercicios
+
+**Taller (120 minutos, grupos de tres): la ficha de colapso.** Cada grupo elige un episodio descrito como colapso en la literatura y completa una ficha de tres páginas con: sujeto institucional de cada afirmación; cronología de al menos cuatro eventos con su método de datación y su incertidumbre; lista de persistencias con evidencia; dos explicaciones rivales con una predicción discriminante cada una; un caso de comparación expuesto a estrés parecido que no colapsó; y una reescritura de la oración de apertura de un texto de divulgación sobre el episodio, de no más de sesenta palabras. Se evalúa en particular que ninguna frase use «colapsó» sin sujeto institucional y que ninguna afirmación de precedencia carezca de fechas con error.
+
+**Ejercicio 1 (básico).** Reescribe con sujeto preciso: (a) «los micénicos colapsaron»; (b) «la civilización maya desapareció por la sequía»; (c) «en 1810 colapsó Sudamérica».
+
+<details>
+<summary>Solución</summary>
+
+(a) «Los sistemas administrativos palaciales micénicos dejaron de funcionar entre aproximadamente fines del siglo XIII y el siglo XII antes de nuestra era». (b) «Numerosas dinastías y capitales de las tierras bajas mayas meridionales se desintegraron entre los siglos VIII y X, en un periodo que incluye sequías cuyo peso causal se discute». (c) «A partir de 1810 se desintegró, por etapas y con diferencias regionales, el aparato de gobierno de la monarquía hispánica en Sudamérica». En (b) hay que eliminar además la afirmación falsa de desaparición.
+
+</details>
+
+**Ejercicio 2 (básico-intermedio).** Dos eventos ficticios están datados en $A=1190\pm20$ y $B=1210\pm20$, con errores normales independientes. Calcula la probabilidad de que $A$ precediera a $B$.
+
+<details>
+<summary>Solución</summary>
+
+La diferencia $B-A$ tiene media 20 y desviación $\sqrt{400+400}\approx28{,}3$. Entonces $P(B-A>0)=\Phi(20/28{,}3)=\Phi(0{,}707)\approx0{,}76$. Hay aproximadamente 24 % de probabilidad de que el orden fuera el inverso.
+
+</details>
+
+**Ejercicio 3 (intermedio).** Formula una observación que contradiga la aplicación de la teoría de Tainter a un caso ficticio y otra que la apoye.
+
+<details>
+<summary>Solución</summary>
+
+La contradiría encontrar que, durante el siglo previo a la desintegración, el personal administrativo por habitante, el gasto militar y la construcción pública ya habían caído sustancialmente, de modo que el sistema se rompió siendo más simple y barato que antes. La apoyaría encontrar que esos tres indicadores crecieron de manera sostenida mientras la superficie controlada, la recaudación neta y la frecuencia de crisis de abastecimiento se estancaban o empeoraban, seguido de retiro de cooperación por élites provinciales.
+
+</details>
+
+**Ejercicio 4 (intermedio-avanzado).** Un artículo ficticio identifica cinco colapsos en una región a lo largo de tres mil años y muestra que los cinco coinciden con un intervalo seco. El registro contiene 40 % de su duración clasificada como seca. Calcula la probabilidad de esa coincidencia si no hubiera relación y comenta.
+
+<details>
+<summary>Solución</summary>
+
+Si cada colapso cayera al azar respecto del clima, la probabilidad de que los cinco cayeran en intervalos secos sería $0{,}4^5\approx1\,\%$, lo que parece fuerte. Sin embargo, si la datación permite asignar cada colapso a lo largo de una ventana de un siglo y cuenta como coincidencia cualquier solapamiento, la probabilidad efectiva por evento puede ser, por ejemplo, 75 %, y la de cinco coincidencias, $0{,}75^5\approx24\,\%$. Además habría que saber cuántos intervalos secos no tuvieron colapso y si la lista de colapsos se elaboró conociendo el registro climático.
+
+</details>
+
+**Ejercicio 5 (avanzado).** En el ejemplo trabajado, encuentra la desviación estándar máxima de la diferencia $D$ compatible con afirmar la precedencia con probabilidad de al menos 0,95, manteniendo la media en 30 años, y determina si es alcanzable reduciendo solo el error de la sequía.
+
+<details>
+<summary>Solución</summary>
+
+Se requiere $\Phi(30/\sigma_D)\ge0{,}95$, es decir $30/\sigma_D\ge1{,}645$ y $\sigma_D\le18{,}2$. Con errores independientes y el error del palacio fijo en 30, la desviación de $D$ nunca puede bajar de 30, aun con una fecha de sequía perfecta. Por tanto no es alcanzable mejorando solo una fecha: hay que reducir ambas, por ejemplo a unos 12 y 13 años, o encontrar una relación estratigráfica directa entre los dos eventos.
+
+</details>
+
+## ⚠️ Errores frecuentes
+
+**Colapso sin sujeto.** «Colapsó la civilización» mezcla instituciones, población y cultura, que pueden seguir trayectorias opuestas.
+
+**Coincidencia sin resolución.** Dos eventos «alrededor de la misma fecha» pueden estar separados por tres generaciones. Hay que reportar el error.
+
+**Sequía sin contrafáctico.** Encontrar un periodo seco antes de una crisis informa poco si no se examinan los periodos secos sin crisis.
+
+**Inferir rendimientos decrecientes del final.** Si la única evidencia de que la complejidad ya no rendía es que el sistema cayó, la teoría se ha usado para describir.
+
+**Leer silencio monumental como vacío humano.** El fin de inscripciones reales documenta el fin de reyes que las encargaban.
+
+**Moralizar el pasado.** Narrar un colapso como castigo por imprudencia ambiental suele decir más sobre preocupaciones del presente que sobre el caso.
+
+## ✅ Autoevaluación y rúbrica
+
+Responde por escrito, sin consultar la clase:
+
+1. ¿Qué tres problemas tiene la teoría de Tainter?
+2. ¿Qué predicción distinta hacen el contagio en red y el forzamiento climático sobre el orden de caída de ciudades?
+3. ¿Por qué la pregunta de Aimers por «qué colapso» es metodológica?
+4. ¿Cómo puede el redondeo a fases fabricar sincronía?
+5. En el ejemplo trabajado, ¿por qué la probabilidad de precedencia y la de la ventana causal eran tan diferentes?
+6. ¿En qué sentido colapsó y en qué sentido no colapsó el orden hispanoamericano después de 1808?
+
+La ficha del taller se evalúa con esta rúbrica:
+
+| Criterio | Peso | Insuficiente | Logrado | Destacado |
+|---|---|---|---|---|
+| Sujeto institucional | 20 % | Ausente | En las afirmaciones centrales | En todas, con distinción de dimensiones |
+| Cronología | 25 % | Fechas puntuales | Fechas con error | Probabilidades de ordenamiento |
+| Persistencias | 15 % | Omitidas | Listadas | Con evidencia por dimensión |
+| Explicaciones rivales | 25 % | Una sola | Dos | Con predicción discriminante |
+| Caso de comparación | 15 % | Ausente | Identificado | Con estrés comparable documentado |
+
+## 📗 Lecturas y fuentes
+
+- Adelman, J. (2006). *Sovereignty and Revolution in the Iberian Atlantic*. Princeton University Press. — Desintegración imperial del caso conductor. Leer la introducción.
+- Aimers, J. J. (2007). *What Maya Collapse? Terminal Classic Variation in the Maya Lowlands*. Journal of Archaeological Research. — Revisión de la variación regional. Buena primera lectura sobre el caso maya.
+- Cline, E. H. (2014). *1177 B.C.: The Year Civilization Collapsed*. Princeton University Press. — Síntesis de la interpretación sistémica del Bronce Final. Leer junto con Knapp y Manning.
+- Contreras, D. A., Meadows, J. (2014). *Summed radiocarbon calibrations as a population proxy: a critical evaluation using a realistic simulation approach*. Journal of Archaeological Science. — Límites de un proxy demográfico. Leer las simulaciones.
+- Diamond, J. (2005). *Collapse: How Societies Choose to Fail or Succeed*. Viking. — Versión de divulgación de la explicación ambiental. Leer el capítulo maya junto con sus críticas.
+- Evans, N. P., Bauska, T. K., Gázquez-Sánchez, F., et al. (2018). *Quantification of drought during the collapse of the classic Maya civilization*. Science. — Cuantificación isotópica de la sequía. Leer atendiendo a la datación.
+- Halperin Donghi, T. (1972). *Revolución y guerra: formación de una élite dirigente en la Argentina criolla*. Siglo XXI. — Guerra y recomposición del poder en el Río de la Plata. Leer con la ficha de colapso al lado.
+- Knapp, A. B., Manning, S. W. (2016). *Crisis in Context: The End of the Late Bronze Age in the Eastern Mediterranean*. American Journal of Archaeology. — Revisión crítica de cronología y causas. Lectura central.
+- Langgut, D., Finkelstein, I., Litt, T. (2013). *Climate and the Late Bronze Collapse: New Evidence from the Southern Levant*. Tel Aviv. — Evidencia polínica de un periodo seco. Leer la sección de datación.
+- McAnany, P. A., Yoffee, N. (2010). *Questioning Collapse: Human Resilience, Ecological Vulnerability, and the Aftermath of Empire*. Cambridge University Press. — Crítica colectiva al marco del colapso. Leer la introducción.
+- Medina-Elizalde, M., Rohling, E. J. (2012). *Collapse of Classic Maya Civilization Related to Modest Reduction in Precipitation*. Science. — Estimación de la magnitud de la sequía. Leer el método.
+- Middleton, G. D. (2017). *Understanding Collapse: Ancient History and Modern Myths*. Cambridge University Press. — Panorama crítico por casos. Leer los capítulos egeo y maya.
+- Tainter, J. A. (1988). *The Collapse of Complex Societies*. Cambridge University Press. — Teoría de rendimientos marginales decrecientes. Leer el capítulo teórico.
+- Yoffee, N., Cowgill, G. L. (1988). *The Collapse of Ancient States and Civilizations*. University of Arizona Press. — Volumen comparado que distingue Estados y civilizaciones. Leer los ensayos de apertura.
+
+## 🔗 Navegación
+
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C106 · Golpes de Estado y quiebre democrático](../B14-guerra-revolucion-y-colapso/C106-golpes-de-estado-y-quiebre-democratico.md) | [Bloque B14](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C108 · Contagio regional y olas de protesta →](../B14-guerra-revolucion-y-colapso/C108-contagio-regional-y-olas-de-protesta.md) |

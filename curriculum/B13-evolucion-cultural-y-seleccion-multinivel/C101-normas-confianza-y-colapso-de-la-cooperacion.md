@@ -1,7 +1,7 @@
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← C100 · Escritura, información y complejidad social](../B13-evolucion-cultural-y-seleccion-multinivel/C100-escritura-informacion-y-complejidad-social.md) | [Bloque B13](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C102 · Medir la guerra: bases de datos y conteo de muertes 🚧 →](../B14-guerra-revolucion-y-colapso/README.md) |
+| [← C100 · Escritura, información y complejidad social](../B13-evolucion-cultural-y-seleccion-multinivel/C100-escritura-informacion-y-complejidad-social.md) | [Bloque B13](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C102 · Medir la guerra: bases de datos y conteo de muertes →](../B14-guerra-revolucion-y-colapso/C102-medir-la-guerra.md) |
 <!-- /nav -->
 
 # C101 · Normas, confianza y colapso de la cooperación
@@ -357,4 +357,4 @@ El diagnóstico del taller se evalúa con esta rúbrica:
 
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← C100 · Escritura, información y complejidad social](../B13-evolucion-cultural-y-seleccion-multinivel/C100-escritura-informacion-y-complejidad-social.md) | [Bloque B13](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C102 · Medir la guerra: bases de datos y conteo de muertes 🚧 →](../B14-guerra-revolucion-y-colapso/README.md) |
+| [← C100 · Escritura, información y complejidad social](../B13-evolucion-cultural-y-seleccion-multinivel/C100-escritura-informacion-y-complejidad-social.md) | [Bloque B13](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C102 · Medir la guerra: bases de datos y conteo de muertes →](../B14-guerra-revolucion-y-colapso/C102-medir-la-guerra.md) |

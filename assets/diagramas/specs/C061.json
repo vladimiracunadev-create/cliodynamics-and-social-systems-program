@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Cómo comparar Estados antiguos sin que la definición decida el resultado?",
+  "conceptos": ["Equivalencia funcional", "Capacidad extractiva", "Apropiabilidad", "Convergencia"],
+  "mecanismo": ["Se concentra producción que puede medirse", "Un centro la extrae de forma recurrente", "Huir o negarse se vuelve costoso", "La extracción financia coerción y registro"],
+  "evidencia": "Secuencias arqueológicas independientes y contrastes como Mayshar et al. (2022)",
+  "limite": "No existe una secuencia universal ni identificación causal fuerte del origen",
+  "ejemplo": {
+    "titulo": "Qué población rural exige sostener a 5.000 no productores (datos ficticios)",
+    "pasos": ["Demanda: 1.100 t de cereal, 1.294 t con 15 % de pérdidas", "Hogar tipo: 2.800 kg brutos, 2.240 kg tras reservar semilla", "Con tributo del 10 % se requieren unos 4.621 hogares", "En un año 35 % peor, la misma cuota fija deja al hogar en 980 kg, bajo subsistencia", "La huella rural es de unos 185 km² en cultivo, el doble con barbecho"],
+    "resultado": "La cuenta no decide qué ocurrió: convierte una cifra urbana en predicciones rurales contrastables"
+  }
+}

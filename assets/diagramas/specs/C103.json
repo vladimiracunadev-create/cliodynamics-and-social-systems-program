@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Qué puede decir medio siglo de calma sobre el riesgo de una gran guerra?",
+  "conceptos": ["Cola pesada", "Exponente de cola", "Inicio y escalada", "Estacionariedad"],
+  "mecanismo": ["Falla la negociación y empieza una guerra", "Entran terceros o se traba su término", "La escalada crece de forma multiplicativa", "Pocas guerras concentran casi todos los muertos"],
+  "evidencia": "Richardson (1960), Clauset (2018) y estimadores de cola sobre bases de guerras",
+  "limite": "No pronostica la próxima guerra ni prueba que nada haya cambiado",
+  "ejemplo": {
+    "titulo": "Estimar a mano el exponente de cola de ocho guerras ficticias",
+    "pasos": ["La mayor guerra aporta 89 % de los muertos; la media es 15 veces la mediana", "Suma de logaritmos sobre el umbral: 15,787; exponente de Hill 0,507", "Intervalo aproximado de 95 %: de 0,16 a 0,86", "Si la guerra mayor baja de 420 a 140 mil, el exponente pasa a 0,545", "La media, en cambio, cae de 59,2 a 24,2 mil"],
+    "resultado": "La cola muy pesada es estable; el promedio no lo es y no debe usarse para resumir el riesgo"
+  }
+}

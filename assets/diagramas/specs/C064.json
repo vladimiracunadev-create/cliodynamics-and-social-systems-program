@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Por qué el Estado pasó a capturar una fracción mucho mayor del producto?",
+  "conceptos": ["Crecimiento moderno", "Presión fiscal", "Efecto trinquete", "Atraso relativo"],
+  "mecanismo": ["La industria vuelve legible la base gravable", "Guerra y sufragio elevan la presión por gasto", "Se crean instrumentos de cobro nuevos", "El nivel persiste tras pasar la emergencia"],
+  "evidencia": "Series fiscales largas y comparaciones entre beligerantes, neutrales y regímenes",
+  "limite": "Una descomposición contable reparte el cambio, pero no identifica sus causas",
+  "ejemplo": {
+    "titulo": "Descomponer una recaudación que se multiplicó por 240 (datos ficticios)",
+    "pasos": ["Identidad: precios × población × producto por habitante × presión fiscal", "Factores observados: 20 × 2 × 2 × 3 = 240", "En logaritmos, los precios aportan 55 % y la presión fiscal 20 %", "La recaudación real por habitante se multiplicó por 6", "Si el PIB inicial sube 25 %, el factor fiscal pasa de 3 a 3,75"],
+    "resultado": "El mismo episodio admite multiplicadores de 240, 12, 6 o 3 según la pregunta; ninguno es una explicación"
+  }
+}

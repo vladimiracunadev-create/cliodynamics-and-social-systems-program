@@ -6,7 +6,7 @@
 
 > *La misma pregunta hecha en lugares y siglos distintos*
 
-**11 clases** · 🚧 en desarrollo · [Laboratorio](../../labs/B11.md) · [Notebook](../../notebooks/B11.ipynb)
+**11 clases** · ✅ publicado · [Laboratorio](../../labs/B11.md) · [Notebook](../../notebooks/B11.ipynb)
 
 ## 🗺️ Mapa del bloque
 
@@ -16,17 +16,17 @@
 
 | ID | Clase | Evidencia |
 |---|---|---|
-| C061 | Civilizaciones antiguas y surgimiento estatal | 🚧 en desarrollo |
-| C062 | Imperios, transformaciones y resiliencia | 🚧 en desarrollo |
-| C063 | Sociedades medievales y modernas tempranas | 🚧 en desarrollo |
-| C064 | Industrialización y mundo contemporáneo | 🚧 en desarrollo |
-| C065 | América Latina: desarrollo y fragilidad | 🚧 en desarrollo |
-| C066 | Chile: caso longitudinal | 🚧 en desarrollo |
-| C090 | África: Estados, comercio y esclavitud en la larga duración | 🚧 en desarrollo |
-| C091 | Asia oriental: ciclos dinásticos y burocracia | 🚧 en desarrollo |
-| C092 | El mundo islámico e Ibn Jaldún puesto a prueba | 🚧 en desarrollo |
-| C093 | Mesoamérica y los Andes antes de la conquista | 🚧 en desarrollo |
-| C094 | Pueblos originarios, Wallmapu y soberanía sobre los datos | 🚧 en desarrollo |
+| C061 | [Civilizaciones antiguas y surgimiento estatal](C061-civilizaciones-antiguas-y-surgimiento-estatal.md) | `DEBATIDA` |
+| C062 | [Imperios, transformaciones y resiliencia](C062-imperios-transformaciones-y-resiliencia.md) | `DEBATIDA` |
+| C063 | [Sociedades medievales y modernas tempranas](C063-sociedades-medievales-y-modernas-tempranas.md) | `MODERADA` |
+| C064 | [Industrialización y mundo contemporáneo](C064-industrializacion-y-mundo-contemporaneo.md) | `MODERADA` |
+| C065 | [América Latina: desarrollo y fragilidad](C065-america-latina-desarrollo-y-fragilidad.md) | `DEBATIDA` |
+| C066 | [Chile: caso longitudinal](C066-chile-caso-longitudinal.md) | `MODERADA` |
+| C090 | [África: Estados, comercio y esclavitud en la larga duración](C090-africa.md) | `DEBATIDA` |
+| C091 | [Asia oriental: ciclos dinásticos y burocracia](C091-asia-oriental.md) | `DEBATIDA` |
+| C092 | [El mundo islámico e Ibn Jaldún puesto a prueba](C092-el-mundo-islamico-e-ibn-jaldun-puesto-a-prueba.md) | `DEBATIDA` |
+| C093 | [Mesoamérica y los Andes antes de la conquista](C093-mesoamerica-y-los-andes-antes-de-la-conquista.md) | `MODERADA` |
+| C094 | [Pueblos originarios, Wallmapu y soberanía sobre los datos](C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md) | `MODERADA` |
 
 Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_DE_EVIDENCIA.md). Práctica del bloque: [laboratorio B11](../../labs/B11.md).
 

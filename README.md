@@ -63,11 +63,11 @@ América Latina, y termina auditando resultados famosos del propio campo.
 
 ## ✅ Estado verificable
 
-El programa se está publicando bloque a bloque. **Hoy: 14 de 16 bloques y 101 de 120 clases.**
+**Programa completo: 16 de 16 bloques y 120 de 120 clases publicadas.**
 
 | Superficie | Estado |
 |---|---|
-| 📚 Clases | 101 de 120 publicadas; el resto en desarrollo |
+| 📚 Clases | 120 de 120, con 5.000 palabras o más cada una |
 | 🗺️ Diagramas | 2 SVG por clase publicada, 16 mapas de bloque y portada |
 | 🧪 Laboratorios | 16 de 16, deterministas, ejecutados en CI |
 | 📓 Notebooks | 16 de 16 |
@@ -133,10 +133,10 @@ Cada bloque tiene su propio README: de qué trata, caso, resultados, clases, rie
 | B08 | [Teoría estructural-demográfica](curriculum/B08-teoria-estructural-demografica/README.md) | 9 | ✅ publicado |
 | B09 | [Dinámica de sistemas y simulación](curriculum/B09-dinamica-de-sistemas-y-simulacion/README.md) | 9 | ✅ publicado |
 | B10 | [Agentes, redes e inteligencia artificial](curriculum/B10-agentes-redes-e-inteligencia-artificial/README.md) | 8 | ✅ publicado |
-| B11 | [Historia comparada, América Latina y Chile](curriculum/B11-historia-comparada-america-latina-y-chile/README.md) | 11 | 🚧 en desarrollo |
+| B11 | [Historia comparada, América Latina y Chile](curriculum/B11-historia-comparada-america-latina-y-chile/README.md) | 11 | ✅ publicado |
 | B12 | [Investigación y proyecto integrador](curriculum/B12-investigacion-y-proyecto-integrador/README.md) | 6 | ✅ publicado |
 | B13 | [Evolución cultural y selección multinivel](curriculum/B13-evolucion-cultural-y-seleccion-multinivel/README.md) | 7 | ✅ publicado |
-| B14 | [Guerra, revolución y colapso](curriculum/B14-guerra-revolucion-y-colapso/README.md) | 8 | 🚧 en desarrollo |
+| B14 | [Guerra, revolución y colapso](curriculum/B14-guerra-revolucion-y-colapso/README.md) | 8 | ✅ publicado |
 | B15 | [Clima, ecología y energía](curriculum/B15-clima-ecologia-y-energia/README.md) | 6 | ✅ publicado |
 | B16 | [Replicaciones y controversias](curriculum/B16-replicaciones-y-controversias/README.md) | 5 | ✅ publicado |
 

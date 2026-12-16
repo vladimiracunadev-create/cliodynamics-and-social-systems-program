@@ -63,11 +63,11 @@ América Latina, y termina auditando resultados famosos del propio campo.
 
 ## ✅ Estado verificable
 
-El programa se está publicando bloque a bloque. **Hoy: {{B}} de 16 bloques y {{N}} de 120 clases.**
+**Programa completo: {{B}} de 16 bloques y {{N}} de 120 clases publicadas.**
 
 | Superficie | Estado |
 |---|---|
-| 📚 Clases | {{N}} de 120 publicadas; el resto en desarrollo |
+| 📚 Clases | {{N}} de 120, con 5.000 palabras o más cada una |
 | 🗺️ Diagramas | 2 SVG por clase publicada, 16 mapas de bloque y portada |
 | 🧪 Laboratorios | 16 de 16, deterministas, ejecutados en CI |
 | 📓 Notebooks | 16 de 16 |

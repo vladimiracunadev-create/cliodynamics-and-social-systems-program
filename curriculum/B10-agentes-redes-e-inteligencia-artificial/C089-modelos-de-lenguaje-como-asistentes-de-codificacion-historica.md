@@ -1,7 +1,7 @@
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← C088 · Aprendizaje automático para conflicto: validación y fuga de información](../B10-agentes-redes-e-inteligencia-artificial/C088-aprendizaje-automatico-para-conflicto.md) | [Bloque B10](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C061 · Civilizaciones antiguas y surgimiento estatal 🚧 →](../B11-historia-comparada-america-latina-y-chile/README.md) |
+| [← C088 · Aprendizaje automático para conflicto: validación y fuga de información](../B10-agentes-redes-e-inteligencia-artificial/C088-aprendizaje-automatico-para-conflicto.md) | [Bloque B10](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C061 · Civilizaciones antiguas y surgimiento estatal →](../B11-historia-comparada-america-latina-y-chile/C061-civilizaciones-antiguas-y-surgimiento-estatal.md) |
 <!-- /nav -->
 
 # C089 · Modelos de lenguaje como asistentes de codificación histórica
@@ -377,4 +377,4 @@ La sección de métodos del taller se evalúa con esta rúbrica:
 
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← C088 · Aprendizaje automático para conflicto: validación y fuga de información](../B10-agentes-redes-e-inteligencia-artificial/C088-aprendizaje-automatico-para-conflicto.md) | [Bloque B10](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C061 · Civilizaciones antiguas y surgimiento estatal 🚧 →](../B11-historia-comparada-america-latina-y-chile/README.md) |
+| [← C088 · Aprendizaje automático para conflicto: validación y fuga de información](../B10-agentes-redes-e-inteligencia-artificial/C088-aprendizaje-automatico-para-conflicto.md) | [Bloque B10](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C061 · Civilizaciones antiguas y surgimiento estatal →](../B11-historia-comparada-america-latina-y-chile/C061-civilizaciones-antiguas-y-surgimiento-estatal.md) |

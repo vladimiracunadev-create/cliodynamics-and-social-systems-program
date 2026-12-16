@@ -1,7 +1,7 @@
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← C094 · Pueblos originarios, Wallmapu y soberanía sobre los datos 🚧](../B11-historia-comparada-america-latina-y-chile/README.md) | [Bloque B12](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C068 · Diseño y construcción del dataset →](../B12-investigacion-y-proyecto-integrador/C068-diseno-y-construccion-del-dataset.md) |
+| [← C094 · Pueblos originarios, Wallmapu y soberanía sobre los datos](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md) | [Bloque B12](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C068 · Diseño y construcción del dataset →](../B12-investigacion-y-proyecto-integrador/C068-diseno-y-construccion-del-dataset.md) |
 <!-- /nav -->
 
 # C067 · Pregunta, revisión sistemática y protocolo
@@ -377,4 +377,4 @@ El protocolo se evalúa con esta rúbrica:
 
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← C094 · Pueblos originarios, Wallmapu y soberanía sobre los datos 🚧](../B11-historia-comparada-america-latina-y-chile/README.md) | [Bloque B12](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C068 · Diseño y construcción del dataset →](../B12-investigacion-y-proyecto-integrador/C068-diseno-y-construccion-del-dataset.md) |
+| [← C094 · Pueblos originarios, Wallmapu y soberanía sobre los datos](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md) | [Bloque B12](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C068 · Diseño y construcción del dataset →](../B12-investigacion-y-proyecto-integrador/C068-diseno-y-construccion-del-dataset.md) |

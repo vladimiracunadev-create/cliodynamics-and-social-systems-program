@@ -26,5 +26,9 @@ MIT para el software y CC BY-NC-SA 4.0 para la expresión pedagógica original. 
 - Las dependencias no están vendorizadas.
 - El historial Git público comienza con este esquema de licencias; ver [historial](docs/LICENSING_HISTORY.md).
 
+## Alcance medido
+- 120 clases y 16 explicaciones de bloque.
+- Registro bibliográfico: 1041 obras consultadas; 993 encontradas en Crossref u Open Library, 34 confirmadas a mano y 14 sin respuesta del servicio al momento del corte.
+
 ## Límites
 El cotejo bibliográfico verifica la existencia de las obras, no constituye un análisis de similitud textual frente a ellas.

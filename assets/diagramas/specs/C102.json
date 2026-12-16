@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Qué se está contando cuando se dice cuántos murieron en una guerra?",
+  "conceptos": ["Muertes en batalla", "Exceso de mortalidad", "Umbral de inclusión", "Sistemas múltiples"],
+  "mecanismo": ["Una muerte es sabida o queda invisible", "Algunas entran en una o más listas", "Se enlazan registros de la misma persona", "El solapamiento estima a las no registradas"],
+  "evidencia": "Bases UCDP y COW, comisiones de verdad y estimación por sistemas múltiples",
+  "limite": "Un conteo documentado no es el total y un intervalo estrecho no incluye el sesgo",
+  "ejemplo": {
+    "titulo": "Estimar muertes violentas con dos listas ficticias",
+    "pasos": ["Listas de 240 y 180 nombres con 72 coincidencias: 348 personas documentadas", "Bajo independencia, el total estimado es 600", "El intervalo muestral aproximado va de 509 a 684", "Con razón de momios 2 entre listas, el total sube a 852", "Con razón de momios 3, llega a 1.104"],
+    "resultado": "La dependencia entre fuentes mueve la cifra mucho más que el error muestral y debe reportarse"
+  }
+}

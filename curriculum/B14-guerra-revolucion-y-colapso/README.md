@@ -6,7 +6,7 @@
 
 > *Cómo se rompen los órdenes políticos y cómo se vuelven a armar*
 
-**8 clases** · 🚧 en desarrollo · [Laboratorio](../../labs/B14.md) · [Notebook](../../notebooks/B14.ipynb)
+**8 clases** · ✅ publicado · [Laboratorio](../../labs/B14.md) · [Notebook](../../notebooks/B14.ipynb)
 
 ## 🗺️ Mapa del bloque
 
@@ -16,14 +16,14 @@
 
 | ID | Clase | Evidencia |
 |---|---|---|
-| C102 | Medir la guerra: bases de datos y conteo de muertes | 🚧 en desarrollo |
-| C103 | La distribución de tamaños de las guerras | 🚧 en desarrollo |
-| C104 | Guerras civiles: codicia, agravio y oportunidad | 🚧 en desarrollo |
-| C105 | Teorías de la revolución en cuatro generaciones | 🚧 en desarrollo |
-| C106 | Golpes de Estado y quiebre democrático | 🚧 en desarrollo |
-| C107 | Colapso: Tainter, el Bronce Final y los mayas | 🚧 en desarrollo |
-| C108 | Contagio regional y olas de protesta | 🚧 en desarrollo |
-| C109 | Salidas de la crisis: reforma, pactos y paz duradera | 🚧 en desarrollo |
+| C102 | [Medir la guerra: bases de datos y conteo de muertes](C102-medir-la-guerra.md) | `METODO` |
+| C103 | [La distribución de tamaños de las guerras](C103-la-distribucion-de-tamanos-de-las-guerras.md) | `MODERADA` |
+| C104 | [Guerras civiles: codicia, agravio y oportunidad](C104-guerras-civiles.md) | `DEBATIDA` |
+| C105 | [Teorías de la revolución en cuatro generaciones](C105-teorias-de-la-revolucion-en-cuatro-generaciones.md) | `DEBATIDA` |
+| C106 | [Golpes de Estado y quiebre democrático](C106-golpes-de-estado-y-quiebre-democratico.md) | `MODERADA` |
+| C107 | [Colapso: Tainter, el Bronce Final y los mayas](C107-colapso.md) | `DEBATIDA` |
+| C108 | [Contagio regional y olas de protesta](C108-contagio-regional-y-olas-de-protesta.md) | `DEBATIDA` |
+| C109 | [Salidas de la crisis: reforma, pactos y paz duradera](C109-salidas-de-la-crisis.md) | `MODERADA` |
 
 Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_DE_EVIDENCIA.md). Práctica del bloque: [laboratorio B14](../../labs/B14.md).
 

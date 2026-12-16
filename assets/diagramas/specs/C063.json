@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Cómo se compara lo que recaudaban Estados con monedas y precios distintos?",
+  "conceptos": ["Carga fiscal en jornales", "Extracción total", "Deflactor", "Fragmentación"],
+  "mecanismo": ["La guerra eleva la demanda de ingreso", "Representación o integración la hacen posible", "Impuestos y deuda amplían la capacidad central", "La capacidad financia nuevas guerras"],
+  "evidencia": "Series fiscales y salariales comparadas, como Karaman y Pamuk (2010)",
+  "limite": "El ingreso central no mide cuánto pagaba la población ni su bienestar",
+  "ejemplo": {
+    "titulo": "Ordenar la carga fiscal de dos reinos ficticios",
+    "pasos": ["En plata total, Almara recauda 75 t y Borealia 36 t", "Por habitante el orden se invierte: 15 g frente a 18 g", "En jornales se invierte otra vez: 5,0 frente a 4,0 días", "Con error de ±20 % en población y ±15 % en salario: 3,6 a 7,4 frente a 2,9 a 5,9"],
+    "resultado": "Los intervalos se solapan: con esta incertidumbre la evidencia no permite ordenar ambos reinos"
+  }
+}

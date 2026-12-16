@@ -1,0 +1,313 @@
+<!-- nav -->
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C066 · Chile: caso longitudinal](../B11-historia-comparada-america-latina-y-chile/C066-chile-caso-longitudinal.md) | [Bloque B11](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C091 · Asia oriental: ciclos dinásticos y burocracia →](../B11-historia-comparada-america-latina-y-chile/C091-asia-oriental.md) |
+<!-- /nav -->
+
+# C090 · África: Estados, comercio y esclavitud en la larga duración
+
+> **Bloque:** [B11 · Historia comparada, América Latina y Chile](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
+> **Estado de la evidencia:** `DEBATIDA` — el orden de magnitud de la trata atlántica está sólidamente establecido; sus efectos sobre la formación estatal, la demografía interior y el desarrollo de largo plazo se disputan.
+
+![Mapa de la clase C090](../../assets/diagramas/clases/C090.svg)
+
+## 🎯 Propósito
+
+Durante mucho tiempo, África entró en la historia comparada del Estado como respuesta a la pregunta «qué faltó». Esta clase la trata como lo que es: un continente con una variedad de soluciones al problema del bloque —imperios sahelianos sostenidos por el control de rutas, reinos de sabana y de bosque, ciudades-Estado costeras, sociedades densas sin gobierno central— y sometido, además, durante siglos a una economía de captura y venta de personas que alteró el valor relativo de cada solución.
+
+La pregunta fiscal adopta aquí una forma específica. En gran parte de Europa y de Asia oriental, el recurso escaso fue la tierra, y gobernar consistía en buena medida en gravarla. En muchas regiones africanas, con densidades bajas y tierra disponible, el recurso escaso fue la gente. **Obtener recursos significaba controlar personas o los puntos por donde pasaban los bienes, y sostener el orden significaba impedir que se marcharan.** La esclavitud y la trata llevan esa lógica a su forma más destructiva.
+
+La decisión de investigación que la clase habilita es cómo formular y contrastar hipótesis sobre formación estatal y efectos de la trata con fuentes producidas en gran parte por quienes compraban, con denominadores demográficos reconstruidos y con una responsabilidad moral que no admite tratar millones de vidas como un regresor. Al terminar, deberías poder auditar un estudio de efectos de largo plazo de la trata, calcular cómo cambia un ordenamiento con el denominador elegido y redactar con precisión y sin eufemismos.
+
+## 📋 Resultados de aprendizaje
+
+Al finalizar la clase podrás:
+
+1. **Explicar** la hipótesis de la abundancia de tierra y la proyección de poder, con sus predicciones y contraejemplos.
+2. **Distinguir** formas de obtener recursos: peajes y rutas, tributo, trabajo cautivo, monopolio comercial y gravamen territorial.
+3. **Situar** la trata transatlántica, transahariana, del mar Rojo y del océano Índico en órdenes de magnitud y con su distinta calidad documental.
+4. **Calcular** indicadores de exposición a la trata con distintos denominadores y evaluar su sensibilidad.
+5. **Simular** efectos demográficos de una extracción selectiva por sexo.
+6. **Evaluar** críticamente la evidencia econométrica sobre persistencia y la objeción de compresión de la historia.
+7. **Conectar** el caso africano con la historia afrolatinoamericana, incluida la chilena.
+
+**Prerrequisitos:** fuentes primarias y secundarias (C007), demografía histórica (C025), migración, recursos y adaptación (C030) y el marco comparativo de C061 y C065. Ayuda conocer los diseños cuasiexperimentales (C078).
+
+## 🧭 Agenda
+
+| Tramo | Actividad | Minutos |
+|---|---|---|
+| 1 | Caso de apertura: Asante y la pregunta por los ingresos | 20 |
+| 2 | Conceptos: riqueza en personas, proyección de poder, Estado portero | 25 |
+| 3 | Desarrollo: repertorios estatales, trata, efectos y fuentes | 45 |
+| 4 | Ejemplo trabajado: el denominador de la exposición | 25 |
+| 5 | Balance de evidencia y lectura afrolatinoamericana | 20 |
+| 6 | Cierre: asignación de la auditoría | 15 |
+| Práctica | Simulación demográfica y taller de lectura crítica | 120 |
+
+## 🏛️ Caso de apertura
+
+A comienzos del siglo XIX, el Asantehene gobernaba desde Kumasi uno de los Estados más poderosos de África occidental, en el actual Ghana. Ivor Wilks reconstruyó, combinando tradiciones orales, archivos europeos y documentos en árabe, un aparato con oficinas especializadas, una red de caminos irradiando desde la capital, sistemas de mensajería, tributos de territorios sometidos, impuestos a la muerte y a la herencia, ingresos del oro y del comercio de nuez de cola y regulación de quién podía comerciar y dónde (Wilks, 1975).
+
+Hazle la pregunta del bloque. ¿Cómo obtenía recursos quien gobernaba? Por tributo de provincias conquistadas, que en parte se pagaba en personas; por el control del oro, incluida su minería; por peajes y por el comercio de Estado; por gravámenes sobre la riqueza de los notables al morir. ¿Cómo sostenía el orden? Con fuerza militar, con una jerarquía de jefes cuyos cargos se vinculaban al centro, con justicia, con ritual y con la incorporación de linajes. Y en la expansión del siglo XVIII, con guerras que produjeron cautivos, de los cuales muchos fueron vendidos hacia la costa atlántica y otros incorporados como trabajadores dependientes dentro del propio Estado.
+
+Este caso desarma de inmediato dos simplificaciones opuestas. La primera sostiene que la trata fue algo que se le hizo a sociedades africanas pasivas: Asante fue un actor que hizo la guerra, negoció precios y decidió. La segunda sostiene que, puesto que hubo actores africanos, la demanda externa fue secundaria: el volumen atlántico, los bienes recibidos a cambio, incluidas armas de fuego, y la disponibilidad de compradores modificaron de modo profundo la rentabilidad de la guerra y del secuestro.
+
+Un estudio comparado tiene que poder sostener ambas cosas a la vez. Antes de seguir, escribe dos predicciones: qué debería observarse en la relación entre precios atlánticos de personas cautivas y guerra si la demanda externa importaba, y qué debería observarse si las guerras respondían solo a lógicas internas. Volveremos sobre ellas.
+
+## 🧩 Conceptos clave
+
+**Riqueza en personas.** Configuración en la que el poder y la riqueza se acumulan sobre todo como derechos sobre seres humanos: parientes, clientes, dependientes, cautivos. *Definición operacional:* se observa si el estatus de los notables, la sucesión y la capacidad militar o productiva se expresan principalmente en número y tipo de dependientes, y si la tierra se transa poco en relación con los derechos sobre personas. *Contraejemplo:* valles densamente poblados con tierra escasa, herencia territorial disputada y renta de la tierra significativa, que también existieron en África, no encajan bien en el concepto.
+
+**Costo de proyección de poder.** Recursos necesarios para hacer obedecer una decisión a una distancia dada. *Definición operacional:* se aproxima por tiempo de viaje, densidad de población a lo largo de la ruta, disponibilidad de animales de transporte y de vías navegables, y entorno sanitario. *Contraejemplo:* la distancia euclidiana en un mapa no mide este costo; mil kilómetros por el Níger navegable y doscientos por bosque con tripanosomiasis animal son problemas distintos.
+
+**Estado portero.** Organización que obtiene sus recursos principalmente controlando la articulación entre una economía interior y un circuito externo. *Definición operacional:* la mayor parte del ingreso central proviene de aduanas, peajes, licencias o monopolios sobre bienes de intercambio externo, y la administración se concentra en los nodos. La expresión está asociada al análisis de Frederick Cooper de los Estados coloniales tardíos y poscoloniales (Cooper, 2002). *Contraejemplo:* un reino cuyo ingreso principal proviene de tributo agrario interior.
+
+**Exposición a la trata.** Intensidad con que una región perdió personas por captura y venta. *Definición operacional:* personas estimadas como extraídas desde una zona, divididas por un denominador declarado (superficie o población de base) y acotadas por un intervalo que refleje la atribución de origen. *Contraejemplo:* contar embarques en un puerto como exposición de su hinterland inmediato ignora que muchas personas fueron capturadas a cientos de kilómetros.
+
+**Compresión de la historia.** Error de diseño que trata siglos heterogéneos como un único tratamiento o un único intervalo. *Definición operacional:* el modelo relaciona una variable remota con un resultado actual sin representar episodios intermedios capaces de revertir o generar la asociación; la formulación es de Gareth Austin (Austin, 2008). *Contraejemplo:* usar la distancia temporal como tal no es compresión si el diseño observa puntos intermedios y contrasta el mecanismo en ellos.
+
+## 📖 Desarrollo
+
+### El argumento de la tierra abundante
+
+La formulación más influyente en ciencia política es la de Jeffrey Herbst. Su tesis: en gran parte del África precolonial la densidad era baja, la tierra abundante y el costo de proyectar poder sobre el interior alto; controlar territorio rendía poco, porque la población podía desplazarse fuera del alcance del gobernante, de modo que los Estados tendieron a concentrar autoridad en núcleos y a ejercer un dominio decreciente con la distancia. El sistema colonial y luego el sistema de fronteras poscoloniales habrían permitido mantener Estados territoriales sin resolver ese problema (Herbst, 2000).
+
+El argumento es el reverso de la circunscripción vista en C061: donde huir es barato, la extracción intensiva es difícil. Predice que los Estados más centralizados aparezcan en zonas de mayor densidad o con nodos comerciales capturables, y que las técnicas de gobierno se orienten a retener personas. Encuentra apoyo en muchos casos y tiene dificultades serias. Trata un continente muy diverso con densidades estimadas que son ellas mismas inciertas; subestima la capacidad de algunos Estados de administrar espacios extensos; y puede leerse como una nueva versión de la pregunta por la carencia, con Europa como patrón implícito de lo que un Estado debería ser.
+
+### Un repertorio de soluciones
+
+Conviene ordenar por fuente de recursos. En el **Sahel**, Ghana, Malí y Songhay articularon durante siglos el comercio transahariano de oro, sal, textiles, caballos y personas; el ingreso dependía en alto grado del control de rutas y ciudades, combinado con tributo agrario y servicio. En **Etiopía**, una agricultura de arado en tierras altas sostuvo formas de gravamen ligadas a derechos sobre la tierra que se parecen más a modelos euroasiáticos. En la **región de los Grandes Lagos**, reinos como Buganda combinaron una base agrícola productiva, trabajo movilizado y redes de jefes. En la **cuenca del Congo y sus márgenes**, el reino del Kongo integró tributo, control de bienes de prestigio y, desde el siglo XVI, una relación cada vez más destructiva con la trata atlántica. En la **costa suajili**, ciudades mercantiles vivieron del océano Índico. Y en zonas como parte del actual sudeste de Nigeria, poblaciones considerables sostuvieron comercio, justicia y resolución de conflictos sin un Estado centralizado.
+
+Toby Green ha mostrado, para África occidental y centro-occidental, la importancia de las monedas —conchas, telas, cobre, oro— y argumenta que un intercambio prolongado en el que se exportaban bienes que conservaban valor mundial y se importaban monedas que se depreciaban contribuyó a debilitar la posición fiscal de Estados africanos (Green, 2019). Es una hipótesis con una virtud para esta clase: traslada la pregunta a la hacienda y hace predicciones sobre precios y capacidad de pagar.
+
+### La trata: magnitudes
+
+Para la trata transatlántica existe una base documental excepcional, la compilación de decenas de miles de viajes conocida como *Slave Voyages*. A partir de ella, David Eltis y David Richardson estiman que alrededor de 12,5 millones de personas fueron embarcadas en África entre comienzos del siglo XVI y la década de 1860, y que unos 10,7 millones llegaron con vida al otro lado; la diferencia, cercana a 1,8 millones, corresponde en su mayor parte a muertes durante la travesía (Eltis y Richardson, 2010). Esas cifras no incluyen a quienes murieron en la guerra, la captura, la marcha hacia la costa o la espera, ni a quienes fueron esclavizados dentro de África.
+
+Para las tratas transahariana, del mar Rojo y del océano Índico, las estimaciones son mucho más inciertas, abarcan más siglos y se apoyan en fuentes fragmentarias; los órdenes de magnitud propuestos suman también varios millones de personas. Comparar una cifra atlántica con una sahariana sin decir que la primera descansa en registros de viajes y la segunda en gran parte en extrapolaciones es comparar objetos de naturaleza distinta.
+
+Dentro de África, la esclavitud se transformó con esos circuitos. Paul Lovejoy argumentó que la demanda externa y la propia expansión de Estados esclavizadores hicieron pasar la esclavitud en muchas regiones de una institución marginal a un modo de producción y de gobierno, con un crecimiento notable en el siglo XIX, incluso mientras se cerraba la trata atlántica (Lovejoy, 1983). John Thornton, en una posición influyente y discutida, subraya en cambio que la esclavitud y un comercio de personas existían antes del contacto y que las élites africanas participaron en el intercambio atlántico con considerable capacidad de decisión (Thornton, 1998). Ambas obras deben leerse juntas.
+
+### Mecanismos y efectos
+
+Una cadena causal mínima tiene al menos cuatro ramas: la demanda externa eleva el precio de los cautivos; el precio eleva la rentabilidad de guerra, secuestro y abuso judicial; la inseguridad altera asentamientos, cultivos y confianza; y la extracción selectiva altera la estructura por sexo y edad de las poblaciones que quedan.
+
+```mermaid
+flowchart TD
+    A[Demanda externa de personas cautivas] --> B[Sube el valor de capturar]
+    B --> C[Guerras y razias]
+    B --> D[Secuestro y abuso de la justicia]
+    C --> E[Estados esclavizadores mas fuertes]
+    C --> F[Estados victima desarticulados]
+    D --> G[Erosion de la confianza entre vecinos]
+    C --> H[Huida a zonas defendibles]
+    E --> I[Mas esclavitud interna]
+    F --> J[Fragmentacion politica]
+    A --> K[Extraccion selectiva por sexo y edad]
+    K --> L[Desequilibrio demografico y cambio en el trabajo]
+    E -->|Compra de armas| C
+```
+
+La flecha de retorno es la parte más conocida del argumento: armas obtenidas vendiendo cautivos permiten capturar más, y un Estado que se abstiene queda expuesto frente a uno que no lo hace. Patrick Manning modeló los efectos demográficos de ese sistema y sostuvo que, en las regiones más afectadas, la población se estancó o disminuyó durante periodos largos y la proporción entre mujeres y hombres se alteró de manera marcada (Manning, 1990). Walter Rodney había formulado antes la tesis política más amplia, que situaba la trata y luego el colonialismo en el centro del subdesarrollo africano (Rodney, 1972).
+
+### Persistencia y sus problemas
+
+Nathan Nunn dio a esa discusión una forma econométrica. Combinó estimaciones de exportación de personas por puerto con muestras sobre origen étnico para asignar extracciones a países actuales, normalizó por superficie y encontró una relación negativa robusta entre exposición a las cuatro tratas e ingreso por habitante en 2000, que reforzó usando distancias a los mercados de demanda como instrumento (Nunn, 2008). Es uno de los trabajos más citados de la historia económica reciente.
+
+Una auditoría debe preguntar al menos cuatro cosas. Cuánto error introduce la asignación de personas a fronteras actuales. Si el instrumento afecta al ingreso actual solo por la trata o también por otras vías comerciales. Qué hace la normalización elegida con el ordenamiento de países, que es el tema del ejemplo trabajado. Y qué ocurrió entre el final de la trata y 2000: colonización, trabajo forzado, guerras, políticas. Austin formuló esta última objeción con fuerza, mostrando además que parte de la historia económica africana precolonial y colonial no encaja con relatos de estancamiento continuo (Austin, 2008).
+
+A todo ello se suma la fragilidad del lado derecho de la ecuación. Morten Jerven ha documentado cuán débiles pueden ser las cuentas nacionales de muchos países africanos, con revisiones de base capaces de alterar el PIB de manera drástica (Jerven, 2013). Una regresión sobre ingreso actual hereda ese ruido.
+
+### Fuentes: quién escribió
+
+Gran parte del archivo cuantitativo fue producido por compradores, aseguradores, aduanas y gobiernos europeos; cuenta personas como carga. Hay además crónicas en árabe y en lenguas africanas escritas con grafía árabe, escritura en ge'ez, correspondencia de gobernantes africanos, tradiciones orales, arqueología, lingüística histórica y testimonios de personas esclavizadas. Cada corpus ve cosas distintas. Un diseño que solo use lo tabulable tenderá a sobrerrepresentar el momento de la venta y a subrepresentar la captura, la resistencia y la vida posterior.
+
+Sobre el lenguaje: esta clase habla de personas esclavizadas y de personas cautivas. «Exportación» y «oferta» aparecen en la literatura económica y describen un flujo contable. Conviene que el texto de un informe no deje que ese vocabulario decida quién es sujeto de la frase.
+
+## 🧮 Ejemplo trabajado
+
+![Ejemplo trabajado de C090](../../assets/diagramas/clases/C090-ejemplo.svg)
+
+Queremos ordenar cuatro regiones **ficticias** según su exposición a la trata durante dos siglos. Los números son inventados para mostrar un problema de método.
+
+| Región (ficticia) | Personas extraídas | Superficie (miles de km²) | Población inicial (millones) |
+|---|---|---|---|
+| Costa Alta | 400.000 | 50 | 2,0 |
+| Sabana | 900.000 | 600 | 3,0 |
+| Bosque | 300.000 | 300 | 0,6 |
+| Río | 600.000 | 150 | 4,0 |
+
+**Paso 1. Ordenar por cifra absoluta.** Sabana (900.000), Río (600.000), Costa Alta (400.000), Bosque (300.000).
+
+**Paso 2. Normalizar por superficie.** Personas por mil km²: Costa Alta, $400\,000/50=8\,000$; Río, 4.000; Sabana, 1.500; Bosque, 1.000. La región con mayor cifra absoluta pasa al tercer lugar.
+
+**Paso 3. Normalizar por población inicial.** Proporción extraída: Bosque, $300\,000/600\,000=50\,\%$; Sabana, 30 %; Costa Alta, 20 %; Río, 15 %. **Bosque, última en las dos medidas anteriores, es ahora la región más devastada.**
+
+**Paso 4. Elegir por el mecanismo.** Si la hipótesis es que la trata destruyó comunidades y confianza, la proporción de población es la medida pertinente. Si es que alteró el control del territorio, la densidad por superficie puede serlo. Si se trata de la riqueza obtenida por Estados esclavizadores, ninguna de las tres sirve: haría falta saber quién capturó y cobró. La elección del denominador es una decisión teórica.
+
+**Paso 5. Propagar la incertidumbre del denominador.** La población inicial es la magnitud peor conocida. Supongamos que la de Bosque podría estar entre 0,4 y 1,5 millones. Su exposición queda entonces entre
+
+$$
+\frac{300\,000}{1\,500\,000}=20\,\% \qquad\text{y}\qquad \frac{300\,000}{400\,000}=75\,\%.
+$$
+
+En el extremo inferior empata con Costa Alta en el tercer puesto; en el superior, supera a todas con amplitud. Obsérvese además que la cifra alta debe leerse con cuidado: el flujo se acumula a lo largo de dos siglos, durante los cuales nacieron personas, de modo que «75 % de la población inicial» no significa que tres de cada cuatro habitantes vivos en algún momento fueran capturados.
+
+**Paso 6. Redactar.** «El ordenamiento de las cuatro regiones por exposición a la trata no es robusto a la normalización: la región con mayor número absoluto de personas extraídas es tercera por superficie y segunda por población inicial. Para hipótesis sobre destrucción comunitaria usamos la proporción respecto de la población inicial y reportamos el ordenamiento bajo los extremos de las estimaciones demográficas. Cualquier coeficiente estimado con una sola normalización debe acompañarse de las otras dos».
+
+## 💻 Práctica en código
+
+El programa siguiente es un **modelo didáctico** inspirado en la clase de preguntas que abordó la demografía de Manning, sin reproducir su modelo. Simula una población dividida por sexo que crece lentamente en ausencia de extracción. Cada año se extrae una fracción de la población, con una proporción dada de hombres entre las personas capturadas, y los nacimientos dependen sobre todo del número de mujeres. Informa la población y la razón de mujeres por cien hombres después de 150 años.
+
+```python
+def simular(tasa_extraccion, prop_hombres, anios=150):
+    m, h = 500_000.0, 500_000.0
+    fecundidad, mortalidad = 0.0345, 0.030
+    for _ in range(anios):
+        parejas_efectivas = min(m, 2.0 * h)      # techo si faltan muchos hombres
+        nacimientos = 2 * fecundidad * parejas_efectivas
+        total = m + h
+        densidad = max(0.0, 1 - total / 4_000_000)
+        nacimientos *= 0.88 + 0.12 * densidad
+        extraidos = tasa_extraccion * total
+        m += nacimientos / 2 - mortalidad * m - extraidos * (1 - prop_hombres)
+        h += nacimientos / 2 - mortalidad * h - extraidos * prop_hombres
+        m, h = max(m, 0.0), max(h, 0.0)
+    return (m + h) / 1e6, 100 * m / h
+
+print("extraccion anual  % hombres   poblacion (M)   mujeres por 100 hombres")
+for tasa in [0.000, 0.002, 0.004, 0.006]:
+    for ph in [0.50, 0.65]:
+        pob, razon = simular(tasa, ph)
+        print(f"   {100*tasa:4.1f} %        {100*ph:3.0f} %      {pob:6.2f}            {razon:6.1f}")
+```
+
+La primera pareja de filas es la referencia sin extracción: la población crece y la razón entre sexos se mantiene en cien. Al introducir una extracción anual de unas pocas personas por mil, la trayectoria cambia de modo cualitativo, porque el margen entre nacimientos y muertes en una población preindustrial es estrecho. Tasas que parecen pequeñas en un año se vuelven estancamiento o declive en un siglo y medio.
+
+Compara ahora, para una misma tasa, las filas con 50 % y con 65 % de hombres. La extracción sesgada hacia hombres eleva la razón de mujeres por cien hombres y, en este modelo, reduce menos la población total que una extracción equilibrada, porque preserva capacidad reproductiva. Esa es una propiedad de los supuestos, en particular del techo de parejas efectivas, y no un hallazgo histórico. Cambia el factor `2.0` por `1.2` y observa cómo se modifica la conclusión. Después, añade mortalidad por guerra proporcional a la extracción —por ejemplo, una muerte por cada persona capturada— y comprueba cuánto subestima el daño un análisis que solo cuente embarques.
+
+## ⚖️ Qué sostiene la evidencia y qué no
+
+**Sostiene con firmeza** el orden de magnitud de la trata transatlántica: en torno a 12,5 millones de personas embarcadas y cerca de 10,7 millones desembarcadas, con una mortalidad en la travesía enorme. También sostiene con firmeza la existencia, antes y después del contacto atlántico, de una gran variedad de formaciones políticas africanas, centralizadas y no centralizadas.
+
+**Sostiene moderadamente** que la demanda atlántica aumentó la violencia orientada a la captura en muchas regiones, que contribuyó al fortalecimiento de algunos Estados y a la desarticulación de otros y que tuvo efectos demográficos severos en las zonas más expuestas. La dirección está bien apoyada; las magnitudes regionales dependen de poblaciones de base muy inciertas.
+
+**Es materia de debate** el efecto causal de la trata sobre el ingreso actual. La asociación estimada por Nunn es robusta a muchas especificaciones y su interpretación está expuesta a error de asignación, a dudas sobre la restricción de exclusión y a la compresión de siglos intermedios. También se discute cuánta capacidad de decisión tuvieron las élites africanas en distintos momentos y cuál fue el efecto neto de los términos de intercambio.
+
+**Sostiene de manera desigual** la tesis de la tierra abundante. Ilumina muchos casos, explica mal otros y depende de densidades reconstruidas.
+
+**No sostiene** que la esclavitud interna previa reduzca la responsabilidad de quienes organizaron y financiaron la trata atlántica, ni que la demanda externa anule la de los gobernantes y comerciantes africanos que capturaron y vendieron. No sostiene que África careciera de Estados, de mercados o de historia antes de la colonización. Y no sostiene que los resultados actuales de un país estén fijados por lo ocurrido hace tres siglos: una correlación de persistencia describe una parte de la varianza y deja mucha sin explicar.
+
+## 🌎 Desde Chile y América Latina
+
+América Latina es parte de esta historia en sentido literal. Brasil recibió por sí solo cerca de la mitad de las personas desembarcadas, algo menos de cinco millones según las estimaciones habituales, y la América hispánica, más de un millón. La esclavitud sostuvo plantaciones, minería, servicio doméstico, oficios urbanos y fortunas. Cualquier serie latinoamericana sobre capacidad fiscal, desigualdad u orden en los siglos XVI a XIX que omita el trabajo esclavizado está omitiendo una parte de la base extractiva.
+
+Chile no fue una economía de plantación, lo que ha alimentado durante mucho tiempo la idea de que la esclavitud africana fue marginal o ajena a su historia. La investigación histórica ha mostrado presencia africana y afrodescendiente desde la conquista, rutas de ingreso por tierra desde Buenos Aires y por mar hacia el Pacífico, trabajo esclavizado en haciendas, casas y conventos, y un proceso de abolición que incluyó la libertad de vientres en 1811 y la abolición en 1823. En Arica y los valles vecinos, incorporados al país tras la Guerra del Pacífico, comunidades afrodescendientes han sostenido una lucha por reconocimiento que logró una ley específica en 2019.
+
+Para el trabajo cuantitativo, esto plantea un problema de categorías censales. Las clasificaciones de «casta» coloniales respondían a fines fiscales y de estatus y podían cambiar a lo largo de la vida de una persona; los censos republicanos dejaron en gran medida de preguntar. Una serie que muestre la «desaparición» de la población afrodescendiente puede estar registrando la desaparición de la categoría. Es la misma advertencia de C066 sobre empalmes, con consecuencias políticas directas para personas vivas.
+
+## 🛠️ Taller y ejercicios
+
+**Taller (120 minutos, grupos de tres): auditoría de un estudio de persistencia.** Cada grupo lee el artículo de Nunn (2008) y el de Austin (2008) y produce un informe de arbitraje de dos páginas. Debe contener: la cadena de medición desde un registro de puerto hasta una observación país; la identificación de tres decisiones que podrían cambiar el coeficiente; para cada una, el análisis de sensibilidad que pediría; una evaluación de la restricción de exclusión con al menos una vía alternativa concreta; y un párrafo final de no más de cien palabras que diga qué se puede afirmar en un manual escolar y qué no. Los últimos veinte minutos se dedican a leer en voz alta esos párrafos y a corregir verbos causales.
+
+**Ejercicio 1 (básico).** Con las cifras atlánticas citadas en la clase, calcula la proporción aproximada de personas embarcadas que no llegaron con vida o no desembarcaron, y explica por qué ese porcentaje no es la mortalidad total causada por la trata.
+
+<details>
+<summary>Solución</summary>
+
+$(12{,}5-10{,}7)/12{,}5\approx14\,\%$. No es la mortalidad total porque excluye las muertes en guerras y razias, durante la marcha hacia la costa, en los lugares de encierro antes del embarque y en los primeros años tras el desembarco, además de los efectos demográficos indirectos.
+
+</details>
+
+**Ejercicio 2 (básico-intermedio).** Dos regiones ficticias pierden 200.000 personas cada una. La primera tiene 100.000 km² y 500.000 habitantes; la segunda, 400.000 km² y 4 millones de habitantes. Calcula ambas normalizaciones y la razón de exposición entre ellas.
+
+<details>
+<summary>Solución</summary>
+
+Por superficie: 2.000 y 500 personas por mil km², razón de 4 a 1. Por población: 40 % y 5 %, razón de 8 a 1. El ordenamiento coincide, pero la distancia entre regiones se duplica según el denominador, de modo que un coeficiente estimado sobre la variable también cambiaría.
+
+</details>
+
+**Ejercicio 3 (intermedio).** Retoma las dos predicciones del caso de apertura. Escribe una predicción observable que distinga guerras impulsadas por la demanda externa de guerras con lógica interna, y nombra un confusor.
+
+<details>
+<summary>Solución</summary>
+
+Si la demanda importa, la frecuencia de conflictos con producción de cautivos en el hinterland de un puerto debería aumentar tras alzas de precio originadas en los mercados americanos, con un retardo compatible con la organización de campañas, y hacerlo más en zonas conectadas que en zonas aisladas. Si mandan lógicas internas, el calendario debería seguir crisis de sucesión u otras variables locales sin relación con esos precios. Un confusor es la causalidad inversa: una guerra inunda el puerto de cautivos y baja el precio local, de modo que conviene usar precios de destino o shocks de demanda en América.
+
+</details>
+
+**Ejercicio 4 (intermedio-avanzado).** Un autor usa distancia desde la costa como instrumento de la exposición a la trata atlántica. Enumera dos vías por las que la distancia a la costa puede afectar al ingreso actual sin pasar por la trata y propone una prueba placebo.
+
+<details>
+<summary>Solución</summary>
+
+Puede afectar por costos de transporte para todo el comercio posterior y por la geografía de la colonización, la infraestructura colonial y el ambiente sanitario. Una prueba placebo consiste en estimar la misma forma reducida en regiones del mundo con costas comparables que no fueron zonas de origen de la trata: si la distancia a la costa predice el ingreso allí con magnitud similar, la restricción de exclusión es poco creíble. Un resultado nulo tampoco la demuestra, pero elimina la versión más simple de la objeción.
+
+</details>
+
+**Ejercicio 5 (avanzado).** Explica con un ejemplo numérico cómo el error de medición en la población inicial puede generar una correlación espuria entre exposición per cápita y un resultado actual correlacionado con esa población.
+
+<details>
+<summary>Solución</summary>
+
+Supón dos regiones con la misma extracción verdadera, 100.000 personas, y la misma población verdadera, 1 millón: exposición 10 % en ambas. En la primera la población se subestima a la mitad y la exposición medida es 20 %; en la segunda se sobrestima al doble y la medida es 5 %. Si la calidad de la estimación histórica se relaciona con la densidad actual o con el ingreso actual —por ejemplo, porque las regiones hoy pobres reciben estimaciones retrospectivas más bajas—, la exposición medida resultará mayor en las regiones hoy pobres sin que exista efecto alguno. El problema, conocido como sesgo por denominador compartido o por error no clásico, se atiende reportando normalizaciones que no usen esa población y acotando el error.
+
+</details>
+
+## ⚠️ Errores frecuentes
+
+**Hablar de África como un caso.** Sahel, tierras altas etíopes, bosque atlántico y costa suajili plantean problemas fiscales distintos.
+
+**Buscar solo lo que faltó.** Preguntar por qué no hubo un Estado de tipo europeo impide ver qué problemas resolvieron las organizaciones que sí hubo.
+
+**Sumar tratas con calidades documentales distintas.** Una cifra basada en viajes registrados y otra basada en extrapolación no tienen el mismo intervalo.
+
+**Elegir el denominador después.** Con tres normalizaciones disponibles, escoger la que da el coeficiente preferido es búsqueda de resultados.
+
+**Comprimir los siglos.** Entre la trata y el presente hubo colonización, trabajo forzado, independencias y guerras. Un diseño que no los mira no puede atribuirles cero.
+
+**Dejar que la fuente ponga el sujeto.** Copiar el vocabulario de los libros de carga convierte personas en mercancía en el texto del analista.
+
+## ✅ Autoevaluación y rúbrica
+
+Responde por escrito, sin consultar la clase:
+
+1. ¿Por qué la abundancia de tierra cambia la técnica de gobierno en el argumento de Herbst?
+2. ¿Qué órdenes de magnitud puedes afirmar sobre la trata atlántica y qué excluyen esas cifras?
+3. ¿En qué difieren los énfasis de Lovejoy y de Thornton?
+4. ¿Qué es la compresión de la historia y qué diseño ayudaría a evitarla?
+5. En el ejemplo trabajado, ¿qué región era la más afectada y por qué la respuesta depende de la pregunta?
+6. ¿Qué puede estar registrando una serie que muestra la desaparición de la población afrodescendiente en un país latinoamericano?
+
+El informe de auditoría se evalúa con esta rúbrica:
+
+| Criterio | Peso | Insuficiente | Logrado | Destacado |
+|---|---|---|---|---|
+| Cadena de medición | 25 % | Resume el artículo | Identifica fuente, asignación y normalización | Localiza dónde entra el mayor error |
+| Sensibilidad | 25 % | Objeciones genéricas | Tres análisis concretos | Declara qué resultado cambiaría su juicio |
+| Identificación | 20 % | No la discute | Evalúa la exclusión | Propone placebo ejecutable |
+| Uso de historiografía africana | 15 % | Ausente | Incorpora Austin u otra | Contrasta corpus de fuentes distintos |
+| Lenguaje y calibración | 15 % | Eufemismos o causalidad fuerte | Preciso | Párrafo final utilizable en docencia |
+
+## 📗 Lecturas y fuentes
+
+- Austin, G. (2008). *The 'reversal of fortune' thesis and the compression of history: Perspectives from African and comparative economic history*. Journal of International Development. — Crítica central a la compresión. Leer antes o junto con cualquier estudio de persistencia.
+- Cooper, F. (2002). *Africa since 1940: The Past of the Present*. Cambridge University Press. — Fuente del concepto de Estado portero. Leer el capítulo que lo desarrolla.
+- Eltis, D., Richardson, D. (2010). *Atlas of the Transatlantic Slave Trade*. Yale University Press. — Síntesis cartográfica y cuantitativa de la trata atlántica. Leer los mapas con sus notas sobre estimación.
+- Green, T. (2019). *A Fistful of Shells: West Africa from the Rise of the Slave Trade to the Age of Revolution*. Allen Lane. — Monedas, comercio y capacidad estatal. Leer la primera parte preguntando por la hacienda.
+- Herbst, J. (2000). *States and Power in Africa: Comparative Lessons in Authority and Control*. Princeton University Press. — Tesis de la tierra abundante. Leer los capítulos iniciales y contrastarlos con un caso denso.
+- Jerven, M. (2013). *Poor Numbers: How We Are Misled by African Development Statistics and What to Do about It*. Cornell University Press. — Calidad de las cuentas nacionales. Leer antes de usar PIB africano como resultado.
+- Lovejoy, P. E. (1983). *Transformations in Slavery: A History of Slavery in Africa*. Cambridge University Press. — Transformación de la esclavitud interna bajo la demanda externa. Leer el argumento general y el capítulo sobre el siglo XIX.
+- Manning, P. (1990). *Slavery and African Life: Occidental, Oriental, and African Slave Trades*. Cambridge University Press. — Demografía y modelización de las tratas. Leer con atención a los supuestos.
+- Nunn, N. (2008). *The Long-Term Effects of Africa's Slave Trades*. The Quarterly Journal of Economics. — Estudio econométrico de referencia. Leer la construcción de los datos antes que las regresiones.
+- Rodney, W. (1972). *How Europe Underdeveloped Africa*. Bogle-L'Ouverture Publications. — Tesis política y económica clásica. Leer preguntando qué mecanismos pueden contrastarse por separado.
+- Thornton, J. (1998). *Africa and Africans in the Making of the Atlantic World, 1400–1800*. Cambridge University Press. — Énfasis en la agencia africana. Leer la primera parte junto con Lovejoy.
+- Wilks, I. (1975). *Asante in the Nineteenth Century: The Structure and Evolution of a Political Order*. Cambridge University Press. — Reconstrucción detallada de un Estado africano. Leer los capítulos sobre comunicaciones y administración.
+
+## 🔗 Navegación
+
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C066 · Chile: caso longitudinal](../B11-historia-comparada-america-latina-y-chile/C066-chile-caso-longitudinal.md) | [Bloque B11](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C091 · Asia oriental: ciclos dinásticos y burocracia →](../B11-historia-comparada-america-latina-y-chile/C091-asia-oriental.md) |

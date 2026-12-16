@@ -133,17 +133,17 @@
 
 **Caso del bloque:** La misma pregunta (capacidad fiscal y orden) en regiones distintas
 
-- C061 · Civilizaciones antiguas y surgimiento estatal — 🚧 en desarrollo
-- C062 · Imperios, transformaciones y resiliencia — 🚧 en desarrollo
-- C063 · Sociedades medievales y modernas tempranas — 🚧 en desarrollo
-- C064 · Industrialización y mundo contemporáneo — 🚧 en desarrollo
-- C065 · América Latina: desarrollo y fragilidad — 🚧 en desarrollo
-- C066 · Chile: caso longitudinal — 🚧 en desarrollo
-- C090 · África: Estados, comercio y esclavitud en la larga duración — 🚧 en desarrollo
-- C091 · Asia oriental: ciclos dinásticos y burocracia — 🚧 en desarrollo
-- C092 · El mundo islámico e Ibn Jaldún puesto a prueba — 🚧 en desarrollo
-- C093 · Mesoamérica y los Andes antes de la conquista — 🚧 en desarrollo
-- C094 · Pueblos originarios, Wallmapu y soberanía sobre los datos — 🚧 en desarrollo
+- [C061 · Civilizaciones antiguas y surgimiento estatal](B11-historia-comparada-america-latina-y-chile/C061-civilizaciones-antiguas-y-surgimiento-estatal.md)
+- [C062 · Imperios, transformaciones y resiliencia](B11-historia-comparada-america-latina-y-chile/C062-imperios-transformaciones-y-resiliencia.md)
+- [C063 · Sociedades medievales y modernas tempranas](B11-historia-comparada-america-latina-y-chile/C063-sociedades-medievales-y-modernas-tempranas.md)
+- [C064 · Industrialización y mundo contemporáneo](B11-historia-comparada-america-latina-y-chile/C064-industrializacion-y-mundo-contemporaneo.md)
+- [C065 · América Latina: desarrollo y fragilidad](B11-historia-comparada-america-latina-y-chile/C065-america-latina-desarrollo-y-fragilidad.md)
+- [C066 · Chile: caso longitudinal](B11-historia-comparada-america-latina-y-chile/C066-chile-caso-longitudinal.md)
+- [C090 · África: Estados, comercio y esclavitud en la larga duración](B11-historia-comparada-america-latina-y-chile/C090-africa.md)
+- [C091 · Asia oriental: ciclos dinásticos y burocracia](B11-historia-comparada-america-latina-y-chile/C091-asia-oriental.md)
+- [C092 · El mundo islámico e Ibn Jaldún puesto a prueba](B11-historia-comparada-america-latina-y-chile/C092-el-mundo-islamico-e-ibn-jaldun-puesto-a-prueba.md)
+- [C093 · Mesoamérica y los Andes antes de la conquista](B11-historia-comparada-america-latina-y-chile/C093-mesoamerica-y-los-andes-antes-de-la-conquista.md)
+- [C094 · Pueblos originarios, Wallmapu y soberanía sobre los datos](B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md)
 
 ## [B12 · Investigación y proyecto integrador](B12-investigacion-y-proyecto-integrador/README.md)
 
@@ -172,14 +172,14 @@
 
 **Caso del bloque:** Las independencias hispanoamericanas como guerra, revolución y colapso imperial
 
-- C102 · Medir la guerra: bases de datos y conteo de muertes — 🚧 en desarrollo
-- C103 · La distribución de tamaños de las guerras — 🚧 en desarrollo
-- C104 · Guerras civiles: codicia, agravio y oportunidad — 🚧 en desarrollo
-- C105 · Teorías de la revolución en cuatro generaciones — 🚧 en desarrollo
-- C106 · Golpes de Estado y quiebre democrático — 🚧 en desarrollo
-- C107 · Colapso: Tainter, el Bronce Final y los mayas — 🚧 en desarrollo
-- C108 · Contagio regional y olas de protesta — 🚧 en desarrollo
-- C109 · Salidas de la crisis: reforma, pactos y paz duradera — 🚧 en desarrollo
+- [C102 · Medir la guerra: bases de datos y conteo de muertes](B14-guerra-revolucion-y-colapso/C102-medir-la-guerra.md)
+- [C103 · La distribución de tamaños de las guerras](B14-guerra-revolucion-y-colapso/C103-la-distribucion-de-tamanos-de-las-guerras.md)
+- [C104 · Guerras civiles: codicia, agravio y oportunidad](B14-guerra-revolucion-y-colapso/C104-guerras-civiles.md)
+- [C105 · Teorías de la revolución en cuatro generaciones](B14-guerra-revolucion-y-colapso/C105-teorias-de-la-revolucion-en-cuatro-generaciones.md)
+- [C106 · Golpes de Estado y quiebre democrático](B14-guerra-revolucion-y-colapso/C106-golpes-de-estado-y-quiebre-democratico.md)
+- [C107 · Colapso: Tainter, el Bronce Final y los mayas](B14-guerra-revolucion-y-colapso/C107-colapso.md)
+- [C108 · Contagio regional y olas de protesta](B14-guerra-revolucion-y-colapso/C108-contagio-regional-y-olas-de-protesta.md)
+- [C109 · Salidas de la crisis: reforma, pactos y paz duradera](B14-guerra-revolucion-y-colapso/C109-salidas-de-la-crisis.md)
 
 ## [B15 · Clima, ecología y energía](B15-clima-ecologia-y-energia/README.md)
 
