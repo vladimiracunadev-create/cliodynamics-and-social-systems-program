@@ -219,18 +219,32 @@ Cada clase trae además sus propias lecturas, con qué leer primero. Ver [Fuente
 
 ## 🎯 Qué es y qué no es este programa
 
+<table>
+<tr>
+<td valign="top" width="50%">
+
 ### ✅ Lo que sí es
 
-- Un recorrido de autoformación y un banco de material docente
-- Una introducción seria a un campo interdisciplinario, con sus críticos dentro
-- Un entorno para practicar modelado con datos sintéticos
+- 📚 un currículo **secuencial y completo** de 120 clases, de la fuente histórica a la investigación propia;
+- 📐 un método donde **cada clase declara qué tan sólida es su evidencia** y qué no permite concluir;
+- 🧪 práctica **verificable**: código en cada clase y 16 laboratorios deterministas que el CI ejecuta;
+- 🇨🇱 historia comparada **leída desde Chile y América Latina**, no con ellos como apéndice;
+- 🌐 material **abierto, en español y offline-friendly**, con los críticos del campo adentro.
+
+</td>
+<td valign="top" width="50%">
 
 ### ❌ Lo que no es
 
-- No es un sistema de alerta ni de predicción de crisis políticas
-- No es asesoría financiera, política ni de seguridad
-- No es un título, diploma ni certificación
-- No es una herramienta para perfilar personas, comunidades o pueblos
+- 🚫 un sistema de alerta ni de predicción de crisis, golpes o guerras;
+- 🚫 asesoría financiera, política ni de seguridad;
+- 🚫 una fuente de conclusiones sobre países reales a partir de simulaciones: los datos de laboratorio son **sintéticos**;
+- 🚫 una herramienta para perfilar personas, comunidades o pueblos;
+- 🚫 un título, un diploma, una certificación ni material con revisión por pares.
+
+</td>
+</tr>
+</table>
 
 ## ⚖️ Límites honestos
 
@@ -322,8 +336,24 @@ Alcance completo en la [auditoría de licencias](LICENSING_AUDIT.md) y el [histo
 
 <div align="center">
 
-**Hecho en Chile, para quien quiere discutir la historia con argumentos que se puedan comprobar.**
+**Pregunta · mide · modela · contrasta · corrige**
 
 [⬆️ Empezar por el bloque 01](curriculum/B01-fundamentos-y-epistemologia/README.md) · [🧭 ¿No sabes por dónde entrar?](docs/RUTAS_DE_APRENDIZAJE.md)
+
+**[Malla](curriculum/INDEX.md)** · **[Rutas](docs/RUTAS_DE_APRENDIZAJE.md)** ·
+**[Glosario](docs/GLOSARIO.md)** · **[Fuentes](docs/FUENTES.md)** ·
+**[Roadmap](ROADMAP.md)** · **[Cambios](CHANGELOG.md)** ·
+**[Contribuir](CONTRIBUTING.md)** · **[Seguridad](SECURITY.md)** ·
+**[Soporte](SUPPORT.md)**
+
+<br>
+
+**¿Te resulta útil? ⭐ Dale una estrella al repo.**
+
+[![GitHub stars](https://img.shields.io/github/stars/vladimiracunadev-create/cliodynamics-and-social-systems-program?style=social)](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/vladimiracunadev-create/cliodynamics-and-social-systems-program?style=social)](https://github.com/vladimiracunadev-create/cliodynamics-and-social-systems-program/network/members)
+[![Follow](https://img.shields.io/github/followers/vladimiracunadev-create?style=social&label=Follow)](https://github.com/vladimiracunadev-create)
+
+Hecho con 🏛️ y ☕ por [Vladimir Acuña](https://github.com/vladimiracunadev-create)
 
 </div>
