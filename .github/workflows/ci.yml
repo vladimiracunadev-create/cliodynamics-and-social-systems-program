@@ -17,3 +17,4 @@ jobs:
       - run: uv run python scripts/check_class.py
       - run: uv run python scripts/check_blocks.py
       - run: uv run python labs/python/run.py all
+      - run: uv run python scripts/check_practice.py

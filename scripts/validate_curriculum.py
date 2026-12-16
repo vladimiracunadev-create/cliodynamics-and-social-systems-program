@@ -24,7 +24,7 @@ with (ROOT/"data/synthetic/panel.csv").open(encoding="utf-8") as f: data = list(
 assert len(data) == 480 and all(r["origin"] == "SYNTHETIC" for r in data)
 import re
 broken = []
-for md in [*ROOT.glob("*.md"), *ROOT.glob("docs/*.md"), *ROOT.glob("curriculum/**/*.md"), *ROOT.glob("labs/*.md"), *ROOT.glob("projects/*.md")]:
+for md in [*ROOT.glob("*.md"), *ROOT.glob("docs/*.md"), *ROOT.glob("curriculum/**/*.md"), *ROOT.glob("labs/*.md"), *ROOT.glob("notebooks/*.md"), *ROOT.glob("projects/*.md")]:
     if md.name in ("PROMPT-MAESTRO.md", "PROGRAMA-ACADEMICO.md", "ESTANDAR_DE_CLASE.md"): continue
     if md.parent.parent.name == "curriculum" and md.name.startswith("C") and not any(str(md).endswith(c["path"]) for c in done): continue
     prose = re.sub(r"```.*?```", "", md.read_text(encoding="utf-8"), flags=re.S)
