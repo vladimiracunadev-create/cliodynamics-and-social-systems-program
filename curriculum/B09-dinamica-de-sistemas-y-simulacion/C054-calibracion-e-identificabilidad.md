@@ -23,6 +23,20 @@
 > **Al terminar vas a poder** ajustar un modelo pequeño, comprobar si sus parámetros se podían conocer con esos datos y decir qué se puede afirmar cuando no se podían.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Tienes una serie **ficticia** de población para una región agraria: diez mediciones, una cada veinte años, a lo largo de la fase de expansión de un ciclo secular. La población se duplicó con creces y la tasa de crecimiento comenzó a declinar hacia el final. Tres investigadores te envían modelos.
+
+La primera sostiene que la región se acercaba a su **capacidad de carga agraria**. Ajusta una logística con tasa intrínseca $r$ y techo $K$, y la curva pasa casi por encima de los diez puntos. Informa que la tierra podía sostener a unos 1,3 millones de personas y concluye que la crisis posterior fue maltusiana.
+
+El segundo sostiene que el freno fue **fiscal**: la presión tributaria creció con la población y redujo la fecundidad. Ajusta un modelo en que la tasa de crecimiento cae linealmente con la carga impositiva por habitante, que a su vez crece linealmente con la población. Su curva pasa por encima de los mismos diez puntos, con el mismo error hasta el tercer decimal. Informa la elasticidad de la fecundidad al impuesto y concluye que la crisis fue de origen estatal.
+
+La tercera sostiene que el freno fue **epidémico**: la mortalidad por enfermedades de densidad aumentó en proporción a la población. Su curva es la misma. Informa un coeficiente de transmisión y concluye que la crisis fue sanitaria.
+
+Antes de seguir, escribe las tres ecuaciones. El primer modelo es $dN/dt=rN(1-N/K)$. El segundo es $dN/dt=N(b-\beta\tau N)$, con $\tau$ la carga por habitante adicional. El tercero es $dN/dt=N(a-\kappa N)$. **Son la misma ecuación**, con los coeficientes rebautizados: todos tienen la forma $dN/dt=c_1N-c_2N^2$. Los datos de población pueden fijar $c_1$ y $c_2$, y no contienen absolutamente ninguna información sobre si $c_2$ es tierra, impuestos o microbios.
+
+Peor aún, el segundo investigador no puede separar $\beta$ de $\tau$: solo su producto aparece en la ecuación. Su «elasticidad al impuesto» depende enteramente del valor de $\tau$ que haya fijado, y podría haber obtenido cualquier otra cifra con el mismo ajuste. Tres historias, tres conclusiones históricas incompatibles, tres gráficos idénticos. Esta clase enseña a ver eso antes de publicar.
+
 ## 🎯 Propósito
 
 Llega el momento que todos esperaban: poner el modelo junto a los datos y ajustar sus parámetros hasta que la curva simulada se parezca a la serie observada. A esa operación se la llama calibración. Cuando sale bien produce uno de los gráficos más persuasivos de la ciencia social cuantitativa, y ese es exactamente el problema.
@@ -45,33 +59,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** un modelo calibrado fuera de muestra y contra un rival más simple.
 7. **Redactar** conclusiones sobre combinaciones identificadas y parámetros no identificados.
 
-**Prerrequisitos:** regresión y residuos (C021), series temporales y validación (C024), integración numérica (C050), Monte Carlo (C053). Es afín la inferencia bayesiana para datos escasos (C077).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: tres historias, una curva | 20 |
-| 2 | Conceptos: pérdida, identificabilidad, equifinalidad, perfil | 25 |
-| 3 | Desarrollo: diagnósticos, discrepancia, validación fuera de muestra | 45 |
-| 4 | Ejemplo trabajado: un saldo fiscal con dos parámetros inseparables | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación de la prueba de recuperación | 15 |
-| Práctica | Calibración en Python y taller de arbitraje | 120 |
-
-## 🏛️ Caso de apertura
-
-Tienes una serie **ficticia** de población para una región agraria: diez mediciones, una cada veinte años, a lo largo de la fase de expansión de un ciclo secular. La población se duplicó con creces y la tasa de crecimiento comenzó a declinar hacia el final. Tres investigadores te envían modelos.
-
-La primera sostiene que la región se acercaba a su **capacidad de carga agraria**. Ajusta una logística con tasa intrínseca $r$ y techo $K$, y la curva pasa casi por encima de los diez puntos. Informa que la tierra podía sostener a unos 1,3 millones de personas y concluye que la crisis posterior fue maltusiana.
-
-El segundo sostiene que el freno fue **fiscal**: la presión tributaria creció con la población y redujo la fecundidad. Ajusta un modelo en que la tasa de crecimiento cae linealmente con la carga impositiva por habitante, que a su vez crece linealmente con la población. Su curva pasa por encima de los mismos diez puntos, con el mismo error hasta el tercer decimal. Informa la elasticidad de la fecundidad al impuesto y concluye que la crisis fue de origen estatal.
-
-La tercera sostiene que el freno fue **epidémico**: la mortalidad por enfermedades de densidad aumentó en proporción a la población. Su curva es la misma. Informa un coeficiente de transmisión y concluye que la crisis fue sanitaria.
-
-Antes de seguir, escribe las tres ecuaciones. El primer modelo es $dN/dt=rN(1-N/K)$. El segundo es $dN/dt=N(b-\beta\tau N)$, con $\tau$ la carga por habitante adicional. El tercero es $dN/dt=N(a-\kappa N)$. **Son la misma ecuación**, con los coeficientes rebautizados: todos tienen la forma $dN/dt=c_1N-c_2N^2$. Los datos de población pueden fijar $c_1$ y $c_2$, y no contienen absolutamente ninguna información sobre si $c_2$ es tierra, impuestos o microbios.
-
-Peor aún, el segundo investigador no puede separar $\beta$ de $\tau$: solo su producto aparece en la ecuación. Su «elasticidad al impuesto» depende enteramente del valor de $\tau$ que haya fijado, y podría haber obtenido cualquier otra cifra con el mismo ajuste. Tres historias, tres conclusiones históricas incompatibles, tres gráficos idénticos. Esta clase enseña a ver eso antes de publicar.
+**Prerrequisitos:** regresión y residuos ([C021](../B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md)), series temporales y validación ([C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)), integración numérica ([C050](../B09-dinamica-de-sistemas-y-simulacion/C050-ecuaciones-diferenciales-y-euler.md)), Monte Carlo ([C053](../B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md)). Es afín la inferencia bayesiana para datos escasos ([C077](../B04-estadistica-y-causalidad/C077-inferencia-bayesiana-para-datos-historicos-escasos.md)).
 
 ## 🧩 Conceptos clave
 
@@ -97,7 +85,7 @@ $$
 L(\theta)=\sum_{t=1}^{T}w_t\,\big(y_t-f(t;\theta)\big)^2,
 $$
 
-donde los pesos $w_t$ expresan cuánto se confía en cada observación. Tres decisiones se esconden en esa línea. La primera es la **escala**: minimizar errores en habitantes da todo el peso a los siglos populosos, y minimizar errores en el logaritmo de los habitantes trata por igual errores porcentuales. La segunda son los **pesos**: una cifra de un padrón minucioso y una reconstrucción a partir de cerámica no merecen lo mismo (C074). La tercera es la **variable observada**: un modelo de dos variables calibrado solo contra una de ellas deja la otra libre para hacer lo que sea necesario, incluido lo absurdo.
+donde los pesos $w_t$ expresan cuánto se confía en cada observación. Tres decisiones se esconden en esa línea. La primera es la **escala**: minimizar errores en habitantes da todo el peso a los siglos populosos, y minimizar errores en el logaritmo de los habitantes trata por igual errores porcentuales. La segunda son los **pesos**: una cifra de un padrón minucioso y una reconstrucción a partir de cerámica no merecen lo mismo ([C074](../B02-fuentes-historia-y-datos/C074-proxies-arqueologicos-y-paleodemograficos.md)). La tercera es la **variable observada**: un modelo de dos variables calibrado solo contra una de ellas deja la otra libre para hacer lo que sea necesario, incluido lo absurdo.
 
 El algoritmo de minimización es el menor de los problemas. Con dos o tres parámetros, una búsqueda en grilla seguida de refinamiento es suficiente, transparente y tiene la ventaja de mostrar la superficie entera. Los optimizadores sofisticados son útiles con más dimensiones y peligrosos cuando entregan un punto sin mostrar el valle en que está.
 
@@ -280,7 +268,7 @@ Extensiones. Primera: cuadruplica el número de observaciones en la ventana temp
 
 La historia fiscal y demográfica latinoamericana está llena de situaciones que reproducen el ejemplo trabajado. Las cajas reales coloniales llevaron contabilidad de cargo y data que permite reconstruir ingresos y gastos por ramos, mientras que la base imponible —cuántas personas tributaban efectivamente, cuánta plata se extraía de verdad— se conoce mucho peor. La consecuencia es estructural: **la recaudación puede estar razonablemente identificada y la presión fiscal no**. Cualquier argumento que pase de «la recaudación subió» a «la presión subió» ha cruzado, sin decirlo, el paso 4 del ejemplo.
 
-El caso de B02, la reconstrucción de población y tributo en los Andes centrales entre fuentes coloniales, es el ejemplo mayor. Una caída en el número de tributarios registrados puede reflejar mortalidad, huida hacia categorías exentas, migración o negociación local de los padrones. Un modelo demográfico calibrado contra el número de tributarios atribuirá a la mortalidad todo lo que no tenga otro lugar adonde ir. La respuesta es la de las múltiples salidas: registros parroquiales donde existan, visitas, composición por edad y sexo de los padrones, pleitos por categoría tributaria.
+El caso de [B02](../B02-fuentes-historia-y-datos/README.md), la reconstrucción de población y tributo en los Andes centrales entre fuentes coloniales, es el ejemplo mayor. Una caída en el número de tributarios registrados puede reflejar mortalidad, huida hacia categorías exentas, migración o negociación local de los padrones. Un modelo demográfico calibrado contra el número de tributarios atribuirá a la mortalidad todo lo que no tenga otro lugar adonde ir. La respuesta es la de las múltiples salidas: registros parroquiales donde existan, visitas, composición por edad y sexo de los padrones, pleitos por categoría tributaria.
 
 En Chile hay un caso de manual para la discrepancia. La población registrada por los censos del siglo XIX y comienzos del XX combina crecimiento demográfico, cambios de cobertura y **cambios de territorio**: la incorporación de Tarapacá y Antofagasta tras la Guerra del Pacífico y la ocupación de la Araucanía. Calibrar una logística contra la serie nacional sin tratar esos saltos produce una tasa de crecimiento inflada y un techo sin significado. Las series de Díaz, Lüders y Wagner documentan criterios que permiten empezar a separar esos componentes (Díaz et al., 2016).
 
@@ -288,7 +276,7 @@ Hay, por último, una cuestión de economía de la investigación. Con presupues
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): recuperar antes de calibrar.** Cada pareja toma el modelo de dos variables trabajado en C049 o C051 y una descripción **ficticia** de la fuente disponible: doce observaciones de una sola variable, una cada diez años, con error del 10 %. Debe entregar: la reducción del modelo a combinaciones mínimas de parámetros; una prueba de recuperación con veinte realizaciones del ruido; el perfil del parámetro que más les interese históricamente; la identificación de la observación adicional que más estrecharía ese perfil, comprobada con una segunda simulación; y un párrafo de conclusiones escrito con las cuatro formas legítimas del desarrollo. Otra pareja actúa como árbitro y debe encontrar una frase que afirme más de lo que el perfil permite.
+**Taller (120 minutos, en parejas): recuperar antes de calibrar.** Cada pareja toma el modelo de dos variables trabajado en [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md) o [C051](../B09-dinamica-de-sistemas-y-simulacion/C051-sistemas-acoplados-y-equilibrio.md) y una descripción **ficticia** de la fuente disponible: doce observaciones de una sola variable, una cada diez años, con error del 10 %. Debe entregar: la reducción del modelo a combinaciones mínimas de parámetros; una prueba de recuperación con veinte realizaciones del ruido; el perfil del parámetro que más les interese históricamente; la identificación de la observación adicional que más estrecharía ese perfil, comprobada con una segunda simulación; y un párrafo de conclusiones escrito con las cuatro formas legítimas del desarrollo. Otra pareja actúa como árbitro y debe encontrar una frase que afirme más de lo que el perfil permite.
 
 **Ejercicio 1 (básico).** En el modelo $dx/dt=-(a+b)x$ con $x$ observado sin error, ¿qué es identificable? ¿Cambia algo si además se observa, por separado, el flujo de salida $ax$?
 

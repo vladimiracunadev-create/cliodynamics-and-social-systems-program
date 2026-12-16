@@ -23,6 +23,20 @@
 > **Al terminar vas a poder** reconocer si tienes delante un stock, un flujo o una tasa, y decidir cuándo dos cifras se pueden comparar.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Puerto Ejemplo es la ciudad **ficticia** que acompañará todo este bloque. Es un puerto del Pacífico sur, inventado, observado durante dos siglos: tenía unos 8.000 habitantes en 1825 y unos 272.000 en 2025. Todos sus datos son didácticos. La ventaja de una ciudad inventada es que conocemos la verdad y podemos comprobar cuándo un cálculo impecable conduce a una conclusión falsa, algo que con una ciudad real casi nunca se puede hacer.
+
+Estamos en 1876. El intendente debe decidir dónde instalar el único dispensario que el presupuesto permite, y pide un informe sobre la mortalidad del año anterior. La ciudad tiene 24.500 habitantes repartidos, para lo que aquí importa, en dos barrios de tamaño parecido. El Barrio del Puerto, junto a los muelles, tiene 12.000 habitantes y registró 285 defunciones. El Barrio Alto, sobre los cerros, tiene 12.500 habitantes y registró 415.
+
+El secretario hace la cuenta correcta: divide muertes por habitantes. El Puerto tuvo 23,75 defunciones por cada mil habitantes y el Alto 33,20. La diferencia es de casi diez puntos por mil, un 40 % más. El informe recomienda poner el dispensario en el Alto y añade, con la seguridad que dan los números, que el aire de los cerros parece menos sano que el del muelle.
+
+Un médico de la ciudad pide ver los libros parroquiales desagregados por edad. Entre los menores de quince años, murieron 50 de cada mil en el Puerto y 46 de cada mil en el Alto. Entre las personas de quince años o más, murieron 15 de cada mil en el Puerto y 14 de cada mil en el Alto. **En los dos grupos de edad, el Barrio Alto tuvo menos mortalidad que el Puerto.** Y sin embargo su tasa total es mucho mayor.
+
+Ninguna cifra está mal copiada ni mal dividida. El Barrio Alto es un barrio de familias jóvenes donde el 60 % de la población tiene menos de quince años; el Puerto es un barrio de estibadores, marineros y pensiones donde solo la cuarta parte es menor de esa edad. Como los niños mueren más que los adultos, un barrio con muchos niños tendrá más muertes por habitante aunque cada niño y cada adulto corran allí menos riesgo.
+
+Antes de seguir, responde por escrito dos preguntas. Si fueras el intendente y tu objetivo fuese reducir el número de muertes evitables, ¿dónde pondrías el dispensario? Si fueras el médico y tu objetivo fuese averiguar si hay algo insalubre en alguno de los dos barrios, ¿qué cifra usarías? Las dos preguntas tienen respuestas distintas, y esa es la lección central de la clase: **la tasa correcta depende de la pregunta, y ninguna tasa trae la pregunta escrita encima**.
+
 ## 🎯 Propósito
 
 Esta es la primera clase de matemáticas del programa y trata de una decisión que se toma antes de cualquier modelo: **qué número se puede comparar con qué otro**. Parece una cuestión escolar. No lo es. Una proporción muy grande de los errores cuantitativos en historia y en ciencias sociales ocurre antes de la primera regresión, en el momento en que alguien pone dos cifras una junto a otra: muertes de una ciudad grande contra muertes de una ciudad pequeña, recaudación en pesos de 1850 contra recaudación en pesos de 1920, protestas de un decenio contra protestas de un año, la tasa de un barrio lleno de niños contra la de un barrio lleno de adultos.
@@ -43,33 +57,7 @@ Al finalizar la clase podrás:
 6. **Verificar** una serie demográfica con la identidad de balance entre stocks y flujos.
 7. **Documentar** cada cifra de manera que un tercero pueda recalcularla a mano.
 
-**Prerrequisitos:** aritmética con fracciones y porcentajes. Conviene haber visto la crítica de fuentes (C007) y la construcción de paneles sociedad-tiempo (C009), porque aquí se supone que sabes de dónde sale una celda. No se requiere cálculo diferencial.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el informe del intendente de Puerto Ejemplo | 20 |
-| 2 | Conceptos: stock, flujo, tasa, denominador, estandarización | 25 |
-| 3 | Desarrollo: unidades, exposición, promedios, órdenes de magnitud | 45 |
-| 4 | Ejemplo trabajado: dos barrios, dos tasas, una paradoja | 30 |
-| 5 | Balance de evidencia y lectura chilena | 15 |
-| 6 | Cierre: protocolo de cinco preguntas | 15 |
-| Práctica | Auditoría en Python y taller de tablas | 120 |
-
-## 🏛️ Caso de apertura
-
-Puerto Ejemplo es la ciudad **ficticia** que acompañará todo este bloque. Es un puerto del Pacífico sur, inventado, observado durante dos siglos: tenía unos 8.000 habitantes en 1825 y unos 272.000 en 2025. Todos sus datos son didácticos. La ventaja de una ciudad inventada es que conocemos la verdad y podemos comprobar cuándo un cálculo impecable conduce a una conclusión falsa, algo que con una ciudad real casi nunca se puede hacer.
-
-Estamos en 1876. El intendente debe decidir dónde instalar el único dispensario que el presupuesto permite, y pide un informe sobre la mortalidad del año anterior. La ciudad tiene 24.500 habitantes repartidos, para lo que aquí importa, en dos barrios de tamaño parecido. El Barrio del Puerto, junto a los muelles, tiene 12.000 habitantes y registró 285 defunciones. El Barrio Alto, sobre los cerros, tiene 12.500 habitantes y registró 415.
-
-El secretario hace la cuenta correcta: divide muertes por habitantes. El Puerto tuvo 23,75 defunciones por cada mil habitantes y el Alto 33,20. La diferencia es de casi diez puntos por mil, un 40 % más. El informe recomienda poner el dispensario en el Alto y añade, con la seguridad que dan los números, que el aire de los cerros parece menos sano que el del muelle.
-
-Un médico de la ciudad pide ver los libros parroquiales desagregados por edad. Entre los menores de quince años, murieron 50 de cada mil en el Puerto y 46 de cada mil en el Alto. Entre las personas de quince años o más, murieron 15 de cada mil en el Puerto y 14 de cada mil en el Alto. **En los dos grupos de edad, el Barrio Alto tuvo menos mortalidad que el Puerto.** Y sin embargo su tasa total es mucho mayor.
-
-Ninguna cifra está mal copiada ni mal dividida. El Barrio Alto es un barrio de familias jóvenes donde el 60 % de la población tiene menos de quince años; el Puerto es un barrio de estibadores, marineros y pensiones donde solo la cuarta parte es menor de esa edad. Como los niños mueren más que los adultos, un barrio con muchos niños tendrá más muertes por habitante aunque cada niño y cada adulto corran allí menos riesgo.
-
-Antes de seguir, responde por escrito dos preguntas. Si fueras el intendente y tu objetivo fuese reducir el número de muertes evitables, ¿dónde pondrías el dispensario? Si fueras el médico y tu objetivo fuese averiguar si hay algo insalubre en alguno de los dos barrios, ¿qué cifra usarías? Las dos preguntas tienen respuestas distintas, y esa es la lección central de la clase: **la tasa correcta depende de la pregunta, y ninguna tasa trae la pregunta escrita encima**.
+**Prerrequisitos:** aritmética con fracciones y porcentajes. Conviene haber visto la crítica de fuentes ([C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md)) y la construcción de paneles sociedad-tiempo ([C009](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md)), porque aquí se supone que sabes de dónde sale una celda. No se requiere cálculo diferencial.
 
 ## 🧩 Conceptos clave
 
@@ -79,7 +67,7 @@ Antes de seguir, responde por escrito dos preguntas. Si fueras el intendente y t
 
 **Tasa de ocurrencia.** El cociente entre un número de eventos y la exposición que pudo producirlos, medida en personas-año u otra unidad de oportunidad. *Definición operacional:* toda persona que contribuye al numerador debe haber contribuido al denominador mientras estaba expuesta. *Contraejemplo:* dividir las muertes en el hospital del puerto por la población del puerto infla la tasa si buena parte de los fallecidos eran marineros de paso que nunca fueron contados como habitantes.
 
-**Unidad y dimensión.** La unidad es la vara con que se mide (varas, metros, pesos, habitantes); la dimensión es el tipo de cosa medida (longitud, dinero, personas, tiempo). *Definición operacional:* dos términos pueden sumarse o compararse solo si tienen la misma dimensión, y pueden hacerlo sin conversión solo si tienen además la misma unidad. *Contraejemplo:* un «índice de presión» que suma precio del pan en centavos y número de desertores no tiene dimensión definida; para combinarlos hay que normalizar primero, con los problemas que se estudian en C016.
+**Unidad y dimensión.** La unidad es la vara con que se mide (varas, metros, pesos, habitantes); la dimensión es el tipo de cosa medida (longitud, dinero, personas, tiempo). *Definición operacional:* dos términos pueden sumarse o compararse solo si tienen la misma dimensión, y pueden hacerlo sin conversión solo si tienen además la misma unidad. *Contraejemplo:* un «índice de presión» que suma precio del pan en centavos y número de desertores no tiene dimensión definida; para combinarlos hay que normalizar primero, con los problemas que se estudian en [C016](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md).
 
 **Efecto de composición.** La parte de la diferencia entre dos tasas agregadas que se debe a que los grupos tienen distinta mezcla interna, y no a que las tasas específicas difieran. *Definición operacional:* es la diferencia que persistiría si se asignaran a ambos grupos las mismas tasas por subgrupo y se conservara la mezcla de cada uno. *Contraejemplo:* si dos barrios tienen exactamente la misma estructura de edades, la diferencia entre sus tasas brutas no contiene efecto de composición por edad, aunque puede contenerlo por sexo, oficio o cualquier otra variable.
 
@@ -143,13 +131,13 @@ Conviene distinguir además tres cocientes que el lenguaje corriente llama «tas
 
 Las tasas no se suman ni se promedian como si fueran cantidades. Supón que en Puerto Ejemplo la mortalidad de un barrio es de 40 por mil y la de otro de 20 por mil. La mortalidad del conjunto es 30 por mil solo si ambos barrios tienen la misma población. Si el primero tiene 1.000 habitantes y el segundo 9.000, hubo 40 y 180 muertes, 220 sobre 10.000 personas: 22 por mil. La tasa de un agregado es el promedio de las tasas de sus partes **ponderado por los denominadores**. El promedio simple responde a otra pregunta, la de cuál es la tasa del barrio típico, que puede ser legítima si se declara.
 
-Tampoco se suman tasas de cambio sucesivas. Si la recaudación cae 50 % y luego sube 50 %, no ha vuelto al punto de partida: ha pasado de 100 a 50 y de 50 a 75. Las variaciones porcentuales se componen multiplicando factores, tema que se desarrolla en C014.
+Tampoco se suman tasas de cambio sucesivas. Si la recaudación cae 50 % y luego sube 50 %, no ha vuelto al punto de partida: ha pasado de 100 a 50 y de 50 a 75. Las variaciones porcentuales se componen multiplicando factores, tema que se desarrolla en [C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md).
 
 La tercera trampa es la confusión entre puntos porcentuales y cambio relativo. Si la proporción de hogares con agua potable pasa del 8 % al 12 %, aumentó 4 puntos porcentuales y aumentó 50 % en términos relativos. Las dos frases son verdaderas y transmiten impresiones opuestas. Una regla de redacción útil es dar siempre los dos niveles, inicial y final, antes de dar cualquier diferencia: «pasó de 8 % a 12 %» no puede ser malinterpretado.
 
 Por último, está el cambio de base. Una serie fiscal expresada como porcentaje del producto puede subir porque sube la recaudación o porque cae el producto. Una serie de protestas por cada cien mil habitantes puede bajar porque hay menos protestas o porque se amplió la definición de la ciudad e ingresaron suburbios tranquilos. Cuando una razón se mueve, la primera pregunta es cuál de sus dos términos se movió, y la manera de contestarla es graficar numerador y denominador por separado.
 
-Con el dinero ocurre lo mismo con un nivel adicional. Un salario de dos pesos diarios en 1850 y otro de dos pesos diarios en 1920 comparten número y nombre de la unidad, pero no poder de compra. La conversión requiere un deflactor, y el deflactor contiene decisiones sobre qué canasta se compra y a qué precios; ese problema se trabaja en C032. Aquí basta la regla: una serie monetaria sin indicación de si es nominal o real, y en qué año base, no está lista para usarse.
+Con el dinero ocurre lo mismo con un nivel adicional. Un salario de dos pesos diarios en 1850 y otro de dos pesos diarios en 1920 comparten número y nombre de la unidad, pero no poder de compra. La conversión requiere un deflactor, y el deflactor contiene decisiones sobre qué canasta se compra y a qué precios; ese problema se trabaja en [C032](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md). Aquí basta la regla: una serie monetaria sin indicación de si es nominal o real, y en qué año base, no está lista para usarse.
 
 ### Variantes: comparar poblaciones con distinta mezcla
 
@@ -171,7 +159,7 @@ La identidad es exacta con dos grupos y una variable de clasificación. Cada té
 
 Existe también la estandarización indirecta, que aplica tasas específicas de referencia a la mezcla de cada grupo para obtener un número de eventos esperado y lo compara con el observado. Es la opción habitual cuando los subgrupos son tan pequeños que sus tasas propias resultan inestables, algo frecuente en datos parroquiales. Tiene un costo: dos razones indirectas calculadas para dos grupos distintos no son estrictamente comparables entre sí, porque cada una usa la mezcla propia.
 
-Ninguna de estas técnicas decide por qué variable estandarizar. Ajustar por edad parece obvio en mortalidad. Ajustar por oficio puede borrar precisamente el mecanismo de interés, si la hipótesis es que el trabajo portuario mata. La elección de la variable de ajuste es una decisión causal, y se estudia como tal en B04.
+Ninguna de estas técnicas decide por qué variable estandarizar. Ajustar por edad parece obvio en mortalidad. Ajustar por oficio puede borrar precisamente el mecanismo de interés, si la hipótesis es que el trabajo portuario mata. La elección de la variable de ajuste es una decisión causal, y se estudia como tal en [B04](../B04-estadistica-y-causalidad/README.md).
 
 ### Órdenes de magnitud: el control que cuesta un minuto
 
@@ -187,7 +175,7 @@ Hasta aquí el denominador ha sido algo que existe y que hay que encontrar. En m
 
 Pat Hudson insiste, en su introducción a los métodos cuantitativos para historiadores, en que las categorías con que se cuenta son parte del objeto estudiado y no un preliminar neutro (Hudson, 2000). La consecuencia práctica es que conviene reportar el resultado con al menos dos denominadores defendibles. Si la frase «la violencia política aumentó» es verdadera por habitante y falsa por persona urbana adulta, el lector tiene derecho a saberlo. Si es verdadera con ambos, la conclusión gana fuerza a un costo mínimo.
 
-Cuando el denominador se conoce con error grande, el error se propaga al cociente de forma asimétrica. Si las muertes son 700 y la población está entre 20.000 y 30.000, la tasa está entre 23,3 y 35 por mil: el intervalo se extiende más hacia arriba que hacia abajo respecto del valor central de 28. Reportar un solo número con dos decimales en esas condiciones es atribuir al dato una precisión que no tiene. El tratamiento sistemático de esa incertidumbre llegará con los intervalos de C022 y con la simulación de C053.
+Cuando el denominador se conoce con error grande, el error se propaga al cociente de forma asimétrica. Si las muertes son 700 y la población está entre 20.000 y 30.000, la tasa está entre 23,3 y 35 por mil: el intervalo se extiende más hacia arriba que hacia abajo respecto del valor central de 28. Reportar un solo número con dos decimales en esas condiciones es atribuir al dato una precisión que no tiene. El tratamiento sistemático de esa incertidumbre llegará con los intervalos de [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md) y con la simulación de [C053](../B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md).
 
 ## 🧮 Ejemplo trabajado
 

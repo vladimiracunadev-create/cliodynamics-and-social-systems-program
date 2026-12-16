@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** diseñar una prueba de si una sequía aumenta el conflicto y reconocer cuándo alguien solo alineó fechas a ojo.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Entre aproximadamente 2007 y 2010, Siria sufrió una sequía muy severa, que golpeó con fuerza la agricultura del noreste. En marzo de 2011 comenzaron las protestas que derivaron en una de las guerras civiles más destructivas de este siglo. En 2015, Colin Kelley y coautores publicaron un artículo que conectaba las dos cosas: argumentaron que el cambio climático de origen humano había hecho más probable una sequía de esa severidad, y que la sequía, sumada a políticas agrarias y de agua deficientes, había contribuido a la pérdida de medios de vida y a una migración interna hacia las ciudades que alimentó el descontento (Kelley et al., 2015).
+
+El relato tuvo una difusión enorme. Y fue sometido a un examen detallado. Jan Selby, Omar Dahi, Christiane Fröhlich y Mike Hulme revisaron la evidencia eslabón por eslabón y concluyeron que era débil en puntos decisivos: cuestionaron la solidez de la atribución para la zona relevante, el tamaño de la migración inducida por la sequía, con cifras muy repetidas que tenían respaldo frágil, y sobre todo el papel de esos migrantes en el comienzo de las protestas (Selby et al., 2017). La discusión incluyó réplicas, y los autores cuestionados defendieron su argumento en una versión de factor contribuyente.
+
+Este caso es la mejor entrada posible a la clase porque contiene todo. Hay un shock ambiental real y medido. Hay un conflicto real. Hay mecanismos plausibles. Hay políticas públicas que mediaron, incluida la reducción de subsidios. Hay un régimen cuya respuesta a las protestas fue una variable causal de primer orden. Y hay un problema de diseño: se trata de **un caso elegido porque terminó en guerra**. Otros países de la región sufrieron sequías en años cercanos con desenlaces distintos.
+
+El conductor del bloque nos ofrece el contraste natural. Chile central vive desde 2010 una megasequía excepcional. Hubo conflictos por el agua, algunos muy duros, y en 2019 un estallido social de gran magnitud. No hubo guerra civil. ¿Qué frase sobre sequía y conflicto es compatible con ambos casos a la vez? Esa es la pregunta que organiza las tres horas.
+
 ## 🎯 Propósito
 
 Pocas cadenas causales son tan fáciles de narrar. No llueve, se pierde la cosecha, sube el pan, la gente se amotina, cae el gobierno. Cada eslabón es plausible y la secuencia ha ocurrido. De ahí a decir que la sequía *causó* la rebelión hay varios pasos que casi nunca se dan: contar las sequías que no produjeron rebelión, contar las rebeliones sin sequía, distinguir el efecto del clima del de las instituciones que mediaron y establecer que la fecha de la crisis no fue elegida porque sabíamos que había sido seca.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Resumir** con equidad la controversia contemporánea sobre clima y conflicto.
 7. **Diseñar** un estudio de sequía en Chile con un caso comparable sin crisis.
 
-**Prerrequisitos:** panel y efectos fijos (C023), diseños cuasiexperimentales (C078) y paleoclima y reconstrucción ambiental (C110). Se apoya en trampas maltusianas (C111) y dialoga con guerras civiles (C104) y con la predicción de conflicto (C088).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: Siria y la sequía que se volvió explicación | 20 |
-| 2 | Conceptos: selección, shock, placebo, mecanismo, magnitud | 25 |
-| 3 | Desarrollo: genealogía, diseños, controversia, mecanismos, historia | 45 |
-| 4 | Ejemplo trabajado: cien años de sequías y motines en papel | 25 |
-| 5 | Balance de evidencia y lectura chilena | 20 |
-| 6 | Cierre: elección del caso sin crisis | 15 |
-| Práctica | Panel sintético con placebo y taller de diseño | 120 |
-
-## 🏛️ Caso de apertura
-
-Entre aproximadamente 2007 y 2010, Siria sufrió una sequía muy severa, que golpeó con fuerza la agricultura del noreste. En marzo de 2011 comenzaron las protestas que derivaron en una de las guerras civiles más destructivas de este siglo. En 2015, Colin Kelley y coautores publicaron un artículo que conectaba las dos cosas: argumentaron que el cambio climático de origen humano había hecho más probable una sequía de esa severidad, y que la sequía, sumada a políticas agrarias y de agua deficientes, había contribuido a la pérdida de medios de vida y a una migración interna hacia las ciudades que alimentó el descontento (Kelley et al., 2015).
-
-El relato tuvo una difusión enorme. Y fue sometido a un examen detallado. Jan Selby, Omar Dahi, Christiane Fröhlich y Mike Hulme revisaron la evidencia eslabón por eslabón y concluyeron que era débil en puntos decisivos: cuestionaron la solidez de la atribución para la zona relevante, el tamaño de la migración inducida por la sequía, con cifras muy repetidas que tenían respaldo frágil, y sobre todo el papel de esos migrantes en el comienzo de las protestas (Selby et al., 2017). La discusión incluyó réplicas, y los autores cuestionados defendieron su argumento en una versión de factor contribuyente.
-
-Este caso es la mejor entrada posible a la clase porque contiene todo. Hay un shock ambiental real y medido. Hay un conflicto real. Hay mecanismos plausibles. Hay políticas públicas que mediaron, incluida la reducción de subsidios. Hay un régimen cuya respuesta a las protestas fue una variable causal de primer orden. Y hay un problema de diseño: se trata de **un caso elegido porque terminó en guerra**. Otros países de la región sufrieron sequías en años cercanos con desenlaces distintos.
-
-El conductor del bloque nos ofrece el contraste natural. Chile central vive desde 2010 una megasequía excepcional. Hubo conflictos por el agua, algunos muy duros, y en 2019 un estallido social de gran magnitud. No hubo guerra civil. ¿Qué frase sobre sequía y conflicto es compatible con ambos casos a la vez? Esa es la pregunta que organiza las tres horas.
+**Prerrequisitos:** panel y efectos fijos ([C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md)), diseños cuasiexperimentales ([C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md)) y paleoclima y reconstrucción ambiental ([C110](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md)). Se apoya en trampas maltusianas ([C111](../B15-clima-ecologia-y-energia/C111-trampas-maltusianas-y-la-respuesta-de-boserup.md)) y dialoga con guerras civiles ([C104](../B14-guerra-revolucion-y-colapso/C104-guerras-civiles.md)) y con la predicción de conflicto ([C088](../B10-agentes-redes-e-inteligencia-artificial/C088-aprendizaje-automatico-para-conflicto.md)).
 
 ## 🧩 Conceptos clave
 
@@ -141,13 +129,13 @@ El diseño merece atención porque contrasta el mecanismo. Una correlación entr
 
 Quien construya un estudio propio tomará, lo quiera o no, seis decisiones. La **unidad espacial**: provincias grandes diluyen sequías locales y municipios pequeños multiplican errores de asignación. La **estación**: la lluvia anual puede ser normal y haber fallado el mes decisivo. El **umbral o la forma funcional**: déficit continuo, decil seco, duración acumulada. El **rezago**: conflicto en el mismo año, en el siguiente o tras varios años. El **desenlace**: motín, pleito por agua, bandolerismo y guerra civil no son intensidades de una misma cosa. Y la **fuente del desenlace**: actas judiciales, prensa o correspondencia militar registran violencias distintas y con distinta probabilidad.
 
-Con seis decisiones y tres opciones razonables en cada una hay 729 especificaciones posibles. Un investigador que pruebe veinte y publique la mejor encontrará un efecto del clima en datos sin ninguno. Las defensas son las de C060 y C116: registro de decisiones con fecha, especificación principal fijada antes de ver el desenlace y multiverso reportado.
+Con seis decisiones y tres opciones razonables en cada una hay 729 especificaciones posibles. Un investigador que pruebe veinte y publique la mejor encontrará un efecto del clima en datos sin ninguno. Las defensas son las de [C060](../B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md) y [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md): registro de decisiones con fecha, especificación principal fijada antes de ver el desenlace y multiverso reportado.
 
 ### Frontera: duración, adaptación y lo que no ocurrió
 
 Tres preguntas abiertas interesan especialmente a la cliodinámica. La primera es la **duración**. La mayor parte de los diseños de panel identifica efectos de años anómalos. Una megasequía de diez o quince años es otro tratamiento: agota amortiguadores, induce adaptación, cambia la propiedad y puede seleccionar quién se queda. No es obvio que su efecto sea la suma de diez efectos anuales, ni siquiera que tenga el mismo signo.
 
-La segunda es la **interacción con ciclos seculares**. Una hipótesis estructural-demográfica diría que la misma sequía tiene consecuencias distintas en una fase de expansión y en una fase de presión alta con élites en competencia y fisco débil (C082). Es contrastable en principio con un moderador medido antes del shock, y muy fácil de arruinar clasificando la fase después de conocer el desenlace.
+La segunda es la **interacción con ciclos seculares**. Una hipótesis estructural-demográfica diría que la misma sequía tiene consecuencias distintas en una fase de expansión y en una fase de presión alta con élites en competencia y fisco débil ([C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md)). Es contrastable en principio con un moderador medido antes del shock, y muy fácil de arruinar clasificando la fase después de conocer el desenlace.
 
 La tercera es el **archivo de los no eventos**. Las sequías sin crisis dejan menos literatura que las sequías con crisis. Encontrarlas exige partir de la reconstrucción climática y después ir a preguntar qué pasó, en ese orden. Buena parte del valor de un historiador en este campo está ahí: documentar cómo se evitó algo.
 

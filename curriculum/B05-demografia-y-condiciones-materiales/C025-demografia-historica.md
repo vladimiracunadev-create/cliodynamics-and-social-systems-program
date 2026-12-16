@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** usar la cuenta demográfica básica entre dos censos y distinguir lo que se observó de lo que se dedujo restando.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Supón que estás escribiendo sobre la conflictividad obrera chilena de las primeras décadas del siglo XX y encuentras dos cifras. El censo de 1907 contó algo más de 3,2 millones de habitantes; el de 1920, alrededor de 3,7 millones. Ambas figuran, con ajustes y variantes según la compilación, en las series históricas disponibles (Díaz, Lüders y Wagner, 2016). Tu primer borrador dice: «Entre 1907 y 1920 la población chilena creció lentamente, lo que refleja la altísima mortalidad de la época».
+
+La frase parece inocente. Examinémosla. Un aumento de aproximadamente medio millón de personas en trece años equivale a una tasa media anual de poco más de 1 %. Calificarla de lenta ya supone un punto de comparación que no se ha declarado: es lenta frente al crecimiento chileno de mediados del siglo XX, que superó el 2 % anual en varios periodos, y no es lenta frente al de muchas sociedades preindustriales, que durante siglos promediaron tasas cercanas a cero (Livi-Bacci, 2017).
+
+Pero el problema mayor está en la segunda mitad de la frase. «Refleja la altísima mortalidad» atribuye el resultado a uno de los cuatro componentes de la ecuación. La mortalidad era, en efecto, muy alta: la mortalidad infantil se movía en valores del orden de 250 a 300 defunciones de menores de un año por cada mil nacidos vivos. La natalidad también era muy alta, en torno a 40 por mil habitantes o por encima. El crecimiento es la diferencia entre dos números grandes, y una diferencia pequeña puede producirse con natalidad moderada y mortalidad moderada, con ambas altísimas, o con un crecimiento natural vigoroso compensado por emigración. Dos censos, por sí solos, no distinguen entre esas historias.
+
+Añadamos ahora las complicaciones. Entre ambos censos ocurrieron la expansión y los sobresaltos de la industria salitrera, con desplazamientos masivos hacia el norte y de regreso; la epidemia de gripe de 1918 y sus oleadas posteriores, que estudiaremos en [C028](../B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md); flujos de salida hacia la Argentina desde el sur, y un registro civil que funcionaba desde 1885 pero cuya cobertura era desigual entre ciudades y campos. Además, los dos censos no tienen por qué haber omitido a la misma proporción de personas. Si el de 1920 hubiese dejado fuera a una fracción mayor que el de 1907, parte de la «lentitud» sería un artefacto.
+
+Antes de continuar, escribe en una hoja qué documentos pedirías para poder sostener la frase original. La lista razonable incluye nacimientos registrados por año, defunciones registradas por año, alguna estimación de la cobertura de ambos registros, evidencia sobre la cobertura de ambos censos y algún rastro independiente de la migración. El resto de la clase enseña qué hacer con esa lista cuando llega incompleta, que es como llega siempre.
+
 ## 🎯 Propósito
 
 Casi toda explicación histórica de una crisis contiene, en alguna parte, una frase demográfica. Se dice que había demasiada gente para la tierra disponible, que la población se derrumbó, que los campos se vaciaron, que el norte absorbió a los trabajadores del centro, que la caída de la mortalidad desató un crecimiento que las instituciones no pudieron acomodar. Esas frases suelen llegar con la autoridad de lo evidente, y sin embargo cada una es una afirmación cuantitativa sobre nacimientos, muertes o desplazamientos que alguien tuvo que registrar, que alguien pudo registrar mal y que, con frecuencia, nadie registró.
@@ -43,31 +55,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** una fuente demográfica chilena por su universo, su fecha de referencia, su cobertura y sus cambios de definición.
 7. **Redactar** una conclusión demográfica que separe lo contado, lo ajustado y lo inferido.
 
-**Prerrequisitos:** magnitudes, tasas y unidades (C013), crecimiento exponencial (C014) y valores faltantes y certeza (C010). Ayuda haber visto fuentes primarias y secundarias (C007) y paneles sociedad-tiempo (C009).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: dos censos chilenos y una pregunta mal formulada | 20 |
-| 2 | Conceptos: stock, flujo, tasas, período y cohorte, cobertura | 25 |
-| 3 | Desarrollo: origen, transición, medición, variantes y frontera | 45 |
-| 4 | Ejemplo trabajado: un saldo migratorio que no tiene signo | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación de la ficha demográfica | 15 |
-| Práctica | Programa en Python, taller y ejercicios | 120 |
-
-## 🏛️ Caso de apertura
-
-Supón que estás escribiendo sobre la conflictividad obrera chilena de las primeras décadas del siglo XX y encuentras dos cifras. El censo de 1907 contó algo más de 3,2 millones de habitantes; el de 1920, alrededor de 3,7 millones. Ambas figuran, con ajustes y variantes según la compilación, en las series históricas disponibles (Díaz, Lüders y Wagner, 2016). Tu primer borrador dice: «Entre 1907 y 1920 la población chilena creció lentamente, lo que refleja la altísima mortalidad de la época».
-
-La frase parece inocente. Examinémosla. Un aumento de aproximadamente medio millón de personas en trece años equivale a una tasa media anual de poco más de 1 %. Calificarla de lenta ya supone un punto de comparación que no se ha declarado: es lenta frente al crecimiento chileno de mediados del siglo XX, que superó el 2 % anual en varios periodos, y no es lenta frente al de muchas sociedades preindustriales, que durante siglos promediaron tasas cercanas a cero (Livi-Bacci, 2017).
-
-Pero el problema mayor está en la segunda mitad de la frase. «Refleja la altísima mortalidad» atribuye el resultado a uno de los cuatro componentes de la ecuación. La mortalidad era, en efecto, muy alta: la mortalidad infantil se movía en valores del orden de 250 a 300 defunciones de menores de un año por cada mil nacidos vivos. La natalidad también era muy alta, en torno a 40 por mil habitantes o por encima. El crecimiento es la diferencia entre dos números grandes, y una diferencia pequeña puede producirse con natalidad moderada y mortalidad moderada, con ambas altísimas, o con un crecimiento natural vigoroso compensado por emigración. Dos censos, por sí solos, no distinguen entre esas historias.
-
-Añadamos ahora las complicaciones. Entre ambos censos ocurrieron la expansión y los sobresaltos de la industria salitrera, con desplazamientos masivos hacia el norte y de regreso; la epidemia de gripe de 1918 y sus oleadas posteriores, que estudiaremos en C028; flujos de salida hacia la Argentina desde el sur, y un registro civil que funcionaba desde 1885 pero cuya cobertura era desigual entre ciudades y campos. Además, los dos censos no tienen por qué haber omitido a la misma proporción de personas. Si el de 1920 hubiese dejado fuera a una fracción mayor que el de 1907, parte de la «lentitud» sería un artefacto.
-
-Antes de continuar, escribe en una hoja qué documentos pedirías para poder sostener la frase original. La lista razonable incluye nacimientos registrados por año, defunciones registradas por año, alguna estimación de la cobertura de ambos registros, evidencia sobre la cobertura de ambos censos y algún rastro independiente de la migración. El resto de la clase enseña qué hacer con esa lista cuando llega incompleta, que es como llega siempre.
+**Prerrequisitos:** magnitudes, tasas y unidades ([C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md)), crecimiento exponencial ([C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md)) y valores faltantes y certeza ([C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md)). Ayuda haber visto fuentes primarias y secundarias ([C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md)) y paneles sociedad-tiempo ([C009](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md)).
 
 ## 🧩 Conceptos clave
 
@@ -93,7 +81,7 @@ donde $B$ son nacimientos, $D$ defunciones, $I$ inmigración y $E$ emigración, 
 
 ### Origen intelectual: contar para gobernar, contar para explicar
 
-La demografía nació pegada a las necesidades del poder. Los padrones contaban tributarios, soldados o fieles, y esa función de origen decide quién aparece en ellos. Un padrón fiscal subestima a quienes pueden esconderse del cobro; uno militar sobrerrepresenta a hombres adultos aptos o, por el contrario, los pierde cuando huyen de la leva; un registro parroquial anota bautismos y entierros, que no son lo mismo que nacimientos y muertes. La crítica de fuentes de C007 es, en este terreno, la primera operación demográfica.
+La demografía nació pegada a las necesidades del poder. Los padrones contaban tributarios, soldados o fieles, y esa función de origen decide quién aparece en ellos. Un padrón fiscal subestima a quienes pueden esconderse del cobro; uno militar sobrerrepresenta a hombres adultos aptos o, por el contrario, los pierde cuando huyen de la leva; un registro parroquial anota bautismos y entierros, que no son lo mismo que nacimientos y muertes. La crítica de fuentes de [C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md) es, en este terreno, la primera operación demográfica.
 
 La demografía histórica como disciplina se consolidó después de la Segunda Guerra Mundial, con dos técnicas que explotaron los registros parroquiales europeos. La primera fue la reconstitución de familias, que enlaza bautismos, matrimonios y entierros de una misma pareja para medir edad al casarse, intervalos entre partos y mortalidad infantil. La segunda fue el trabajo con series agregadas de muchas parroquias, cuya realización más influyente es la historia de la población inglesa de Wrigley y Schofield (Wrigley y Schofield, 1981). A partir de recuentos de bautismos y entierros, corregidos por no conformismo religioso y por fallas de registro, y mediante un procedimiento de proyección hacia atrás desde censos posteriores, reconstruyeron más de tres siglos de población, natalidad, mortalidad y nupcialidad.
 
@@ -156,11 +144,11 @@ Para la mortalidad, la medida que más conviene conocer es la esperanza de vida 
 
 ### Variantes: cuando no hay censos ni registros
 
-Antes del siglo XIX, y en muchas regiones mucho después, la ecuación compensadora no puede llenarse con datos directos. Hay entonces una escala de sustitutos. En un peldaño están los padrones y visitas, que dan stocks parciales de grupos definidos fiscal o eclesiásticamente. Más abajo, los registros parroquiales dan flujos de eventos religiosos sin un stock confiable. Más abajo aún, los indicadores arqueológicos (superficie ocupada, número de sitios, densidad de fechas radiocarbónicas) dan índices de actividad humana cuya relación con el número de personas es ella misma un supuesto, asunto que ocupa C074.
+Antes del siglo XIX, y en muchas regiones mucho después, la ecuación compensadora no puede llenarse con datos directos. Hay entonces una escala de sustitutos. En un peldaño están los padrones y visitas, que dan stocks parciales de grupos definidos fiscal o eclesiásticamente. Más abajo, los registros parroquiales dan flujos de eventos religiosos sin un stock confiable. Más abajo aún, los indicadores arqueológicos (superficie ocupada, número de sitios, densidad de fechas radiocarbónicas) dan índices de actividad humana cuya relación con el número de personas es ella misma un supuesto, asunto que ocupa [C074](../B02-fuentes-historia-y-datos/C074-proxies-arqueologicos-y-paleodemograficos.md).
 
 Cada peldaño cambia lo que puede afirmarse. Con dos padrones tributarios se puede hablar del cambio en la población tributaria registrada, que puede moverse porque murió gente, porque huyó, porque cambió de categoría o porque cambió el visitador. Con bautismos se puede hablar de la tendencia de los bautismos. Con fechas radiocarbónicas se puede hablar de la forma de una curva de evidencia datable. La regla es nombrar el objeto medido antes de nombrar el objeto de interés, y escribir en una frase separada el supuesto que permite pasar de uno a otro.
 
-Los modelos cliodinámicos que veremos en B08 y B09 usan con frecuencia la población como variable de estado. Para ellos esta distinción es decisiva, porque un modelo calibrado contra una curva de población que fue reconstruida suponiendo ciclos malthusianos encontrará ciclos malthusianos. La procedencia de la serie forma parte del modelo.
+Los modelos cliodinámicos que veremos en [B08](../B08-teoria-estructural-demografica/README.md) y [B09](../B09-dinamica-de-sistemas-y-simulacion/README.md) usan con frecuencia la población como variable de estado. Para ellos esta distinción es decisiva, porque un modelo calibrado contra una curva de población que fue reconstruida suponiendo ciclos malthusianos encontrará ciclos malthusianos. La procedencia de la serie forma parte del modelo.
 
 ### Frontera: enlace de registros, grandes microdatos y sus sesgos
 
@@ -279,9 +267,9 @@ El criterio general para este bloque es graduar la confianza según la distancia
 
 Chile dispone de una secuencia censal larga para los estándares regionales, con levantamientos nacionales desde la primera mitad del siglo XIX y una serie más regular desde el censo de 1854, además de registro civil desde 1885 y anuarios estadísticos. Eso lo convierte en un buen laboratorio, con tres advertencias propias.
 
-La primera es territorial. El Chile de 1875 y el de 1895 no ocupan el mismo espacio: entre ambos están la incorporación de Tarapacá y Antofagasta tras la Guerra del Pacífico y la ocupación militar de la Araucanía. Calcular una tasa de crecimiento nacional entre esos censos sin separar la población incorporada por anexión confunde conquista con demografía. Para cualquier serie provincial hay que reconstruir además las divisiones administrativas, que cambiaron muchas veces; las herramientas son las de C011.
+La primera es territorial. El Chile de 1875 y el de 1895 no ocupan el mismo espacio: entre ambos están la incorporación de Tarapacá y Antofagasta tras la Guerra del Pacífico y la ocupación militar de la Araucanía. Calcular una tasa de crecimiento nacional entre esos censos sin separar la población incorporada por anexión confunde conquista con demografía. Para cualquier serie provincial hay que reconstruir además las divisiones administrativas, que cambiaron muchas veces; las herramientas son las de [C011](../B02-fuentes-historia-y-datos/C011-territorios-mapas-y-fronteras.md).
 
-La segunda es el universo. La población indígena fue contada de manera parcial, estimada o registrada con criterios que cambiaron entre censos. En América Latina entera la pregunta por quién es indígena en un censo mezcla lengua, autoidentificación, residencia y decisiones estatales, de modo que un «derrumbe» o una «recuperación» estadística pueden ser en parte reclasificación. Las preguntas sobre quién decide esas categorías y quién controla los datos resultantes se tratan en C094.
+La segunda es el universo. La población indígena fue contada de manera parcial, estimada o registrada con criterios que cambiaron entre censos. En América Latina entera la pregunta por quién es indígena en un censo mezcla lengua, autoidentificación, residencia y decisiones estatales, de modo que un «derrumbe» o una «recuperación» estadística pueden ser en parte reclasificación. Las preguntas sobre quién decide esas categorías y quién controla los datos resultantes se tratan en [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md).
 
 La tercera es la omisión diferencial de la primera infancia. En poblaciones con mortalidad infantil muy alta, un niño que nace y muere a los pocos días puede no ser inscrito ni como nacimiento ni como defunción. Ese doble olvido apenas altera el crecimiento natural, porque se cancela en la resta, pero deprime a la vez la natalidad y la mortalidad infantil medidas. Cuando la cobertura mejora, ambas pueden subir en el papel mientras las condiciones reales mejoran.
 
@@ -356,7 +344,7 @@ porque $c$ se cancela. El cambio absoluto verdadero, en cambio, es $(P_{t+n}-P_t
 
 **Usar la transición demográfica como causa.** La expresión nombra un patrón. Decir que algo ocurrió «por la transición» es decir que ocurrió por un cambio conjunto de natalidad y mortalidad cuyo propio origen queda sin explicar.
 
-**Hablar de la población como si fuera un fluido.** Términos como presión, excedente o desborde son metáforas útiles en un modelo y peligrosas en una conclusión. Detrás de cada unidad del stock hay una persona con razones, y detrás de varias políticas coercitivas del siglo XX hubo diagnósticos de «sobrepoblación» que trataron a personas concretas como el problema. Las preguntas de C006 valen aquí.
+**Hablar de la población como si fuera un fluido.** Términos como presión, excedente o desborde son metáforas útiles en un modelo y peligrosas en una conclusión. Detrás de cada unidad del stock hay una persona con razones, y detrás de varias políticas coercitivas del siglo XX hubo diagnósticos de «sobrepoblación» que trataron a personas concretas como el problema. Las preguntas de [C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md) valen aquí.
 
 ## ✅ Autoevaluación y rúbrica
 

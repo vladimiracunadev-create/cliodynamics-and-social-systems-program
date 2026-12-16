@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** estimar la mortalidad en exceso con una línea de base explícita y evitar comparaciones engañosas entre poblaciones de distinta edad.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+La pandemia de influenza que asociamos a 1918 tuvo en Chile una cronología propia. Gerardo Chowell y colaboradores reconstruyeron su impacto a partir de registros mensuales de defunciones por provincia, comparando las muertes observadas con una línea de base estacional de las muertes esperadas en ausencia de pandemia. Estimaron un exceso acumulado del orden de 0,9 % de la población del país a lo largo de varias oleadas, con diferencias muy grandes entre provincias, y situaron el pico principal en el invierno de 1919 (Chowell et al., 2014).
+
+Detente en tres rasgos de ese resultado. El primero es la fecha. Quien buscara «la gripe de 1918» mirando solo el año calendario 1918 perdería una parte sustantiva de la mortalidad chilena. La ventana del episodio es una decisión, y aquí la decisión ingenua es mala.
+
+El segundo es la heterogeneidad. Una cifra nacional cercana al 1 % resume provincias donde el exceso medido fue muchas veces mayor o menor. Esa variación puede deberse a diferencias reales de exposición y de condiciones de vida, a diferencias en la calidad del registro o a ambas cosas. Una provincia que aparece casi indemne obliga a preguntar primero si allí se estaban anotando los muertos.
+
+El tercero es el método. Los autores no contaron certificados que dijeran «influenza». Contaron muertes por encima de lo esperado. La diferencia es fundamental, porque en 1919 no existía diagnóstico virológico y porque una epidemia respiratoria mata también a personas cuyo certificado dirá neumonía, bronquitis, tuberculosis o nada. La mortalidad en exceso esquiva el problema de la causa a cambio de crear otro: depende enteramente de qué se suponga que habría ocurrido.
+
+Ahora considera un manuscrito que afirma: «La pandemia agudizó la cuestión social y contribuyó a la crisis política de comienzos de los años veinte». Puede ser cierto. Para sostenerlo haría falta más que la magnitud del golpe: por ejemplo, evidencia de que las provincias más afectadas cambiaron más su conducta política o laboral que provincias comparables menos afectadas, con atención a que esas provincias podían diferir de antemano en pobreza y organización. Antes de seguir, escribe cuál sería el grupo de comparación que propondrías y qué podría arruinarlo.
+
 ## 🎯 Propósito
 
 Cuando una epidemia, una hambruna o un desastre golpea a una sociedad, la primera pregunta es cuánta gente murió, y casi nunca tiene una respuesta directa. Los certificados de defunción atribuyen causas con el conocimiento y los incentivos de su momento; muchos muertos no reciben certificado; otros mueren de algo distinto de la enfermedad nombrada pero a causa de la crisis, porque no hubo cama, comida o quien cuidara; y algunos de los que mueren durante el episodio habrían muerto pocas semanas después. La cifra que entra en los libros de historia es el resultado de decisiones sobre todo eso.
@@ -43,31 +55,7 @@ Al finalizar la clase podrás:
 6. **Separar** exposición, susceptibilidad y capacidad de respuesta en la explicación de un shock sanitario.
 7. **Redactar** una estimación de mortalidad histórica con su contrafactual, su rango y sus exclusiones.
 
-**Prerrequisitos:** demografía histórica (C025), estructura por edades (C026), estadística descriptiva (C019) y series temporales y validación (C024). Las pandemias en la larga duración se estudian con más amplitud en C114.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: la gripe de 1918 en Chile | 20 |
-| 2 | Conceptos: exceso, línea de base, desplazamiento, estandarización, vulnerabilidad | 25 |
-| 3 | Desarrollo: origen, transición epidemiológica, medición, causas y frontera | 45 |
-| 4 | Ejemplo trabajado: exceso en una ciudad ficticia | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: instrucciones del taller | 15 |
-| Práctica | Líneas de base en Python, taller y ejercicios | 120 |
-
-## 🏛️ Caso de apertura
-
-La pandemia de influenza que asociamos a 1918 tuvo en Chile una cronología propia. Gerardo Chowell y colaboradores reconstruyeron su impacto a partir de registros mensuales de defunciones por provincia, comparando las muertes observadas con una línea de base estacional de las muertes esperadas en ausencia de pandemia. Estimaron un exceso acumulado del orden de 0,9 % de la población del país a lo largo de varias oleadas, con diferencias muy grandes entre provincias, y situaron el pico principal en el invierno de 1919 (Chowell et al., 2014).
-
-Detente en tres rasgos de ese resultado. El primero es la fecha. Quien buscara «la gripe de 1918» mirando solo el año calendario 1918 perdería una parte sustantiva de la mortalidad chilena. La ventana del episodio es una decisión, y aquí la decisión ingenua es mala.
-
-El segundo es la heterogeneidad. Una cifra nacional cercana al 1 % resume provincias donde el exceso medido fue muchas veces mayor o menor. Esa variación puede deberse a diferencias reales de exposición y de condiciones de vida, a diferencias en la calidad del registro o a ambas cosas. Una provincia que aparece casi indemne obliga a preguntar primero si allí se estaban anotando los muertos.
-
-El tercero es el método. Los autores no contaron certificados que dijeran «influenza». Contaron muertes por encima de lo esperado. La diferencia es fundamental, porque en 1919 no existía diagnóstico virológico y porque una epidemia respiratoria mata también a personas cuyo certificado dirá neumonía, bronquitis, tuberculosis o nada. La mortalidad en exceso esquiva el problema de la causa a cambio de crear otro: depende enteramente de qué se suponga que habría ocurrido.
-
-Ahora considera un manuscrito que afirma: «La pandemia agudizó la cuestión social y contribuyó a la crisis política de comienzos de los años veinte». Puede ser cierto. Para sostenerlo haría falta más que la magnitud del golpe: por ejemplo, evidencia de que las provincias más afectadas cambiaron más su conducta política o laboral que provincias comparables menos afectadas, con atención a que esas provincias podían diferir de antemano en pobreza y organización. Antes de seguir, escribe cuál sería el grupo de comparación que propondrías y qué podría arruinarlo.
+**Prerrequisitos:** demografía histórica ([C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md)), estructura por edades ([C026](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md)), estadística descriptiva ([C019](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md)) y series temporales y validación ([C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)). Las pandemias en la larga duración se estudian con más amplitud en [C114](../B15-clima-ecologia-y-energia/C114-pandemias-en-la-larga-duracion.md).
 
 ## 🧩 Conceptos clave
 
@@ -154,7 +142,7 @@ Para la cliodinámica, los shocks sanitarios interesan también por lo que hacen
 
 La historia de la salud ofrece un diseño particularmente fértil: estudiar el mismo lugar ante episodios sucesivos. Charles Rosenberg lo hizo con las epidemias de cólera de 1832, 1849 y 1866 en Estados Unidos, usando la repetición del mismo agente para observar cómo cambiaban las explicaciones, desde el castigo moral hacia la higiene pública, y con ellas las instituciones (Rosenberg, 1962). El agente se mantiene aproximadamente constante y varía la sociedad que responde.
 
-La frontera metodológica actual combina reconstrucción de series vitales a escala fina, modelos de línea de base con incertidumbre explícita y diseños cuasiexperimentales del tipo visto en C078. El riesgo correspondiente es la sobreinterpretación de la variación geográfica en la severidad como si fuera asignada al azar, cuando suele estar correlacionada con pobreza, conectividad y calidad del registro.
+La frontera metodológica actual combina reconstrucción de series vitales a escala fina, modelos de línea de base con incertidumbre explícita y diseños cuasiexperimentales del tipo visto en [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md). El riesgo correspondiente es la sobreinterpretación de la variación geográfica en la severidad como si fuera asignada al azar, cuando suele estar correlacionada con pobreza, conectividad y calidad del registro.
 
 ## 🧮 Ejemplo trabajado
 
@@ -262,7 +250,7 @@ for nombre, b in bases.items():
 
 La mortalidad de fondo desciende cada año, de modo que el promedio de los nueve años previos está anclado en un pasado en que moría más gente: su línea de base es demasiado alta y subestima con claridad el exceso, además de cargar con la epidemia del quinto año. La mediana resiste mejor el año epidémico incluido y no corrige la tendencia. El promedio de los tres años más recientes reduce el problema de la tendencia a cambio de más ruido. La regresión con tendencia, excluido el año anómalo, se acerca más a la verdad porque su estructura coincide con la del proceso que generó los datos.
 
-Esa última frase contiene la advertencia principal. En un archivo real no sabes cuál es el proceso generador. Lo que puedes hacer es reportar varias líneas de base defendibles y mostrar el abanico, y validar cada una prediciendo años normales que no se usaron para ajustarla, con la lógica de C024.
+Esa última frase contiene la advertencia principal. En un archivo real no sabes cuál es el proceso generador. Lo que puedes hacer es reportar varias líneas de base defendibles y mostrar el abanico, y validar cada una prediciendo años normales que no se usaron para ajustarla, con la lógica de [C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md).
 
 Como extensión, haz que la cobertura del registro mejore de 70 % en el primer año a 95 % en el último. La tendencia observada puede volverse plana o ascendente aunque la mortalidad real caiga. Comprueba qué le ocurre a cada línea de base y redacta la advertencia que pondrías en un informe.
 
@@ -284,15 +272,15 @@ Como extensión, haz que la cobertura del registro mejore de 70 % en el primer a
 
 ## 🌎 Desde Chile y América Latina
 
-América Latina obliga a empezar la historia epidemiológica antes del registro. El derrumbe de la población indígena tras la invasión europea combinó epidemias de agentes introducidos con guerra, trabajo forzado, desplazamiento, hambre y destrucción de formas de vida. Su magnitud es objeto de estimaciones muy dispares, según se trate la población inicial, que no fue contada. Presentarlo como un fenómeno solo microbiano borra la parte de la mortalidad que pasó por decisiones humanas, es decir, por los eslabones de susceptibilidad y respuesta del diagrama. Los problemas de reconstrucción demográfica andina se tratan en B02 y C093.
+América Latina obliga a empezar la historia epidemiológica antes del registro. El derrumbe de la población indígena tras la invasión europea combinó epidemias de agentes introducidos con guerra, trabajo forzado, desplazamiento, hambre y destrucción de formas de vida. Su magnitud es objeto de estimaciones muy dispares, según se trate la población inicial, que no fue contada. Presentarlo como un fenómeno solo microbiano borra la parte de la mortalidad que pasó por decisiones humanas, es decir, por los eslabones de susceptibilidad y respuesta del diagrama. Los problemas de reconstrucción demográfica andina se tratan en [B02](../B02-fuentes-historia-y-datos/README.md) y [C093](../B11-historia-comparada-america-latina-y-chile/C093-mesoamerica-y-los-andes-antes-de-la-conquista.md).
 
 En el Chile republicano, las grandes crisis epidémicas fueron también episodios de construcción y de disputa estatal. El cólera de 1886–1888 motivó cordones sanitarios, juntas y polémicas sobre su eficacia y sobre a quién recaían sus costos; la viruela sostuvo una larga discusión sobre vacunación obligatoria; y la mortalidad infantil fue uno de los argumentos centrales de médicos, organizaciones obreras y reformadores en torno a la cuestión social. La historia de Santiago que ofrece De Ramón permite situar esas crisis en la geografía de conventillos, acequias y arrabales (De Ramón, 1992), y el estudio de Romero muestra cómo la élite asoció enfermedad, pobreza y amenaza moral (Romero, 1997). Esa asociación está inscrita en las fuentes sanitarias: un informe higienista es evidencia sobre muertes y es, a la vez, evidencia sobre la mirada de quien lo escribió.
 
-Para quien quiera trabajar con datos chilenos, el registro civil desde 1885 y los anuarios estadísticos hacen posibles series de defunciones por provincia, y el estudio de Chowell y colaboradores es un modelo de lo que puede hacerse con ellas. Tres precauciones locales: reconstruir los límites provinciales antes de calcular tasas; verificar si las defunciones están asignadas por lugar de ocurrencia, por los hospitales; y recordar que Chile es también un país de terremotos, de modo que una línea de base puede contener desastres de otra naturaleza, tema de C115.
+Para quien quiera trabajar con datos chilenos, el registro civil desde 1885 y los anuarios estadísticos hacen posibles series de defunciones por provincia, y el estudio de Chowell y colaboradores es un modelo de lo que puede hacerse con ellas. Tres precauciones locales: reconstruir los límites provinciales antes de calcular tasas; verificar si las defunciones están asignadas por lugar de ocurrencia, por los hospitales; y recordar que Chile es también un país de terremotos, de modo que una línea de base puede contener desastres de otra naturaleza, tema de [C115](../B15-clima-ecologia-y-energia/C115-desastres-terremotos-y-capacidad-estatal-en-chile.md).
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): la cifra y su abanico.** Cada grupo recibe o construye una serie mensual de defunciones de una localidad en torno a un episodio de crisis; si usan datos inventados, deben rotularlos como ficticios. El producto es una nota de dos páginas con: ventana de crisis fijada con información externa a la serie; tres líneas de base alternativas y el exceso que produce cada una; un ajuste por población; un escenario de subregistro diferencial; un gráfico o tabla con el abanico completo; y una frase final que comunique la magnitud sin esconder el rango. Agreguen a la ficha demográfica de C025 un apartado sobre la mayor crisis de mortalidad conocida entre sus dos fechas censales, o la constancia de que no la pudieron documentar.
+**Taller (120 minutos, en grupos de tres): la cifra y su abanico.** Cada grupo recibe o construye una serie mensual de defunciones de una localidad en torno a un episodio de crisis; si usan datos inventados, deben rotularlos como ficticios. El producto es una nota de dos páginas con: ventana de crisis fijada con información externa a la serie; tres líneas de base alternativas y el exceso que produce cada una; un ajuste por población; un escenario de subregistro diferencial; un gráfico o tabla con el abanico completo; y una frase final que comunique la magnitud sin esconder el rango. Agreguen a la ficha demográfica de [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) un apartado sobre la mayor crisis de mortalidad conocida entre sus dos fechas censales, o la constancia de que no la pudieron documentar.
 
 **Ejercicio 1 (básico).** En una villa ficticia se esperaban 40, 42 y 45 defunciones en tres meses y se observaron 70, 95 y 58. En los dos meses siguientes se esperaban 41 y 39 y se observaron 33 y 35. Calcula exceso bruto, déficit posterior y exceso neto.
 

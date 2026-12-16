@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** armar un paquete que otra persona pueda ejecutar, rehacer un análisis ajeno y escribir un informe que diga con precisión qué falló, si algo falló.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Raphael Silberzahn, Eric Uhlmann y un grupo grande de colegas hicieron un experimento sobre los propios investigadores. Entregaron **el mismo conjunto de datos y la misma pregunta** a 29 equipos independientes. La pregunta era sencilla de enunciar: ¿los árbitros de fútbol sacan más tarjetas rojas a jugadores de piel oscura que a jugadores de piel clara? Los datos cubrían jugadores de ligas europeas y sus interacciones con árbitros.
+
+Los equipos eligieron modelos distintos, covariables distintas y maneras distintas de tratar la dependencia entre observaciones. Los resultados publicados muestran la consecuencia: las razones de probabilidades estimadas fueron desde **0,89 hasta 2,93**. Veinte equipos encontraron un efecto positivo estadísticamente significativo y nueve no. Las diferencias no se explicaban bien por la experiencia de los analistas ni por sus expectativas previas, y la revisión por pares entre equipos no las eliminó (Silberzahn et al., 2018).
+
+Piensa en qué habría ocurrido en el curso normal de las cosas. Uno de esos equipos, cualquiera, habría escrito el artículo. Si le tocaba estar en un extremo, tendríamos en la literatura «los árbitros triplican las tarjetas contra jugadores de piel oscura» o «no hay evidencia de sesgo arbitral». Ambos textos habrían sido honestos. Ambos habrían tenido código que corre. **Una reproducción computacional perfecta de cualquiera de los dos habría tenido éxito y no habría revelado nada del problema.**
+
+El caso ordena la clase. Hay una pregunta barata —¿salen los números?— y una cara —¿depende la conclusión de decisiones que otra persona razonable tomaría distinto?—. Antes de seguir, anota tres decisiones de tu propio proyecto en las que un colega competente podría haber hecho otra cosa. Esas tres serán las primeras variaciones que le pidas a tu replicador.
+
 ## 🎯 Propósito
 
 Tienes un protocolo, un dataset, un torneo de modelos y una página para público general. Todo eso ha pasado por una sola cabeza, o por una cabeza y algunos compañeros benévolos. Antes de publicar falta la prueba que más enseña: que otra persona, sin tu ayuda, intente obtener lo que dices haber obtenido.
@@ -31,7 +41,7 @@ Esta clase te pone en ambos lados. Como autor, aprenderás a preparar un paquete
 
 La decisión de investigación que esta clase habilita es: **dictaminar qué significa un intento de replicación —exitoso o fallido— sobre la credibilidad de un resultado, y decidir qué debe cambiar en el texto antes de publicarlo**. Al terminar deberías haber replicado el proyecto de un compañero, haber recibido la réplica del tuyo y haber respondido por escrito a ella.
 
-C116 estudió un caso público de principio a fin, con retractación incluida. Aquí el objeto es más doméstico: tu trabajo.
+[C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) estudió un caso público de principio a fin, con retractación incluida. Aquí el objeto es más doméstico: tu trabajo.
 
 ## 📋 Resultados de aprendizaje
 
@@ -45,29 +55,7 @@ Al finalizar la clase podrás:
 6. **Redactar** un informe de replicación y una respuesta de autor.
 7. **Planificar** la publicación: declaraciones, depósito, licencia, preimpresión y procedimiento de corrección.
 
-**Prerrequisitos:** protocolo (C067), dataset (C068), modelos rivales (C069), comunicación (C070) y reproducibilidad de software (C060). Muy recomendable: C116 y C117 como casos.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: veintinueve equipos, una pregunta | 20 |
-| 2 | Conceptos: tipos de replicación, paquete, curva de especificaciones | 25 |
-| 3 | Desarrollo: evidencia, paquete, protocolo del replicador, publicación, corrección | 45 |
-| 4 | Ejemplo trabajado: clasificar una discrepancia | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del intercambio | 15 |
-| Práctica | Curva de especificaciones en Python y réplica cruzada | 120 |
-
-## 🏛️ Caso de apertura
-
-Raphael Silberzahn, Eric Uhlmann y un grupo grande de colegas hicieron un experimento sobre los propios investigadores. Entregaron **el mismo conjunto de datos y la misma pregunta** a 29 equipos independientes. La pregunta era sencilla de enunciar: ¿los árbitros de fútbol sacan más tarjetas rojas a jugadores de piel oscura que a jugadores de piel clara? Los datos cubrían jugadores de ligas europeas y sus interacciones con árbitros.
-
-Los equipos eligieron modelos distintos, covariables distintas y maneras distintas de tratar la dependencia entre observaciones. Los resultados publicados muestran la consecuencia: las razones de probabilidades estimadas fueron desde **0,89 hasta 2,93**. Veinte equipos encontraron un efecto positivo estadísticamente significativo y nueve no. Las diferencias no se explicaban bien por la experiencia de los analistas ni por sus expectativas previas, y la revisión por pares entre equipos no las eliminó (Silberzahn et al., 2018).
-
-Piensa en qué habría ocurrido en el curso normal de las cosas. Uno de esos equipos, cualquiera, habría escrito el artículo. Si le tocaba estar en un extremo, tendríamos en la literatura «los árbitros triplican las tarjetas contra jugadores de piel oscura» o «no hay evidencia de sesgo arbitral». Ambos textos habrían sido honestos. Ambos habrían tenido código que corre. **Una reproducción computacional perfecta de cualquiera de los dos habría tenido éxito y no habría revelado nada del problema.**
-
-El caso ordena la clase. Hay una pregunta barata —¿salen los números?— y una cara —¿depende la conclusión de decisiones que otra persona razonable tomaría distinto?—. Antes de seguir, anota tres decisiones de tu propio proyecto en las que un colega competente podría haber hecho otra cosa. Esas tres serán las primeras variaciones que le pidas a tu replicador.
+**Prerrequisitos:** protocolo ([C067](../B12-investigacion-y-proyecto-integrador/C067-pregunta-revision-sistematica-y-protocolo.md)), dataset ([C068](../B12-investigacion-y-proyecto-integrador/C068-diseno-y-construccion-del-dataset.md)), modelos rivales ([C069](../B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md)), comunicación ([C070](../B12-investigacion-y-proyecto-integrador/C070-escenarios-incertidumbre-y-comunicacion.md)) y reproducibilidad de software ([C060](../B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md)). Muy recomendable: [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) y [C117](../B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md) como casos.
 
 ## 🧩 Conceptos clave
 
@@ -89,13 +77,13 @@ El caso ordena la clase. Hay una pregunta barata —¿salen los números?— y u
 
 La referencia más conocida es el proyecto de la Open Science Collaboration, que intentó replicar 100 estudios publicados en revistas de psicología: 97 % de los originales había informado resultados significativos, y solo alrededor del 36 % de las replicaciones lo hizo, con tamaños de efecto en promedio cercanos a la mitad de los originales (Open Science Collaboration, 2015). Colin Camerer y colaboradores hicieron un ejercicio similar con 21 experimentos de ciencias sociales publicados en *Nature* y *Science* entre 2010 y 2015: 13 se replicaron en la misma dirección con resultado significativo (Camerer et al., 2018).
 
-Esos números se refieren sobre todo a experimentos, donde es posible recolectar datos nuevos. La historia cuantitativa suele estar en otra situación: hay un solo siglo XIX. Sus formas disponibles de replicación son la reproducción, la verificación, el reanálisis, la reconstrucción independiente de variables desde las fuentes y el contraste en otra región o período. Los casos auditados en B16 —dioses moralizantes en C116, orígenes coloniales del desarrollo en C117— muestran que esas formas pueden cambiar sustancialmente el estado de una afirmación.
+Esos números se refieren sobre todo a experimentos, donde es posible recolectar datos nuevos. La historia cuantitativa suele estar en otra situación: hay un solo siglo XIX. Sus formas disponibles de replicación son la reproducción, la verificación, el reanálisis, la reconstrucción independiente de variables desde las fuentes y el contraste en otra región o período. Los casos auditados en [B16](../B16-replicaciones-y-controversias/README.md) —dioses moralizantes en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md), orígenes coloniales del desarrollo en [C117](../B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md)— muestran que esas formas pueden cambiar sustancialmente el estado de una afirmación.
 
 ### Vocabulario: qué cuenta como replicar
 
 Existe un desorden terminológico considerable, con consecuencias. Michael Clemens propuso distinguir con cuidado entre pruebas que reestiman sobre la misma población con las mismas especificaciones, que pueden establecer que el original contenía un error, y pruebas de robustez que cambian población o especificación, cuyo resultado distinto **no demuestra que el original estuviera mal hecho** (Clemens, 2017). Llamar «replicación fallida» a lo segundo atribuye un defecto donde puede haber solo un límite de generalidad.
 
-Brian Nosek y Timothy Errington ofrecieron después una formulación que desplaza el foco: una replicación es un estudio cuyo resultado, cualquiera que sea, se consideraría diagnóstico de la afirmación original (Nosek y Errington, 2020). La pregunta útil pasa a ser qué habría aceptado el autor, antes de conocer el resultado, como prueba en contra. Es la misma pregunta del criterio de abandono de C067.
+Brian Nosek y Timothy Errington ofrecieron después una formulación que desplaza el foco: una replicación es un estudio cuyo resultado, cualquiera que sea, se consideraría diagnóstico de la afirmación original (Nosek y Errington, 2020). La pregunta útil pasa a ser qué habría aceptado el autor, antes de conocer el resultado, como prueba en contra. Es la misma pregunta del criterio de abandono de [C067](../B12-investigacion-y-proyecto-integrador/C067-pregunta-revision-sistematica-y-protocolo.md).
 
 ### El paquete
 
@@ -103,7 +91,7 @@ Un paquete de replicación mínimo tiene siete piezas:
 
 1. Un archivo `LEEME` con el orden de ejecución, el tiempo esperado y la versión del lenguaje.
 2. Los datos analíticos congelados, con su huella, o el procedimiento exacto para obtenerlos si no pueden redistribuirse.
-3. El diccionario y la ficha de C068.
+3. El diccionario y la ficha de [C068](../B12-investigacion-y-proyecto-integrador/C068-diseno-y-construccion-del-dataset.md).
 4. El código completo, desde la capa de transcripción o desde los datos congelados hasta cada tabla y figura, ejecutable con un comando.
 5. La especificación del entorno: versiones de dependencias, semillas aleatorias.
 6. Una **tabla de correspondencia** que diga qué archivo de salida sostiene qué frase del texto.
@@ -144,7 +132,7 @@ Cuando los números no coinciden, la causa suele caer en una de cinco categoría
 - **Entorno**: versiones distintas, orden de filas no determinista, semilla no fijada. Se corrige el paquete.
 - **Transcripción al texto**: el código da 0,14 y el manuscrito dice 0,41. Se corrige el texto.
 - **Descripción incompleta**: el código hace algo que los métodos no mencionan, como excluir observaciones. Se corrige el texto y se evalúa la decisión.
-- **Error de implementación**: el código no hace lo que sus autores querían, como en la planilla de C068. Se corrige, se reestima y se revisan las conclusiones.
+- **Error de implementación**: el código no hace lo que sus autores querían, como en la planilla de [C068](../B12-investigacion-y-proyecto-integrador/C068-diseno-y-construccion-del-dataset.md). Se corrige, se reestima y se revisan las conclusiones.
 - **Error de concepto**: el código hace lo que se quería y lo que se quería no estima la cantidad que el texto dice estimar. Puede exigir reescribir el artículo.
 
 ### La curva de especificaciones
@@ -179,7 +167,7 @@ Lo que decide cómo se vive ese proceso es, en buena medida, lo hecho antes. Con
 
 ![Ejemplo trabajado de C071](../../assets/diagramas/clases/C071-ejemplo.svg)
 
-Diego replica el proyecto de Valentina, de C069. Ambos son **ficticios**, como todas las cifras. El manuscrito afirma: «una caída fiscal de 15 % o más se asocia con un aumento de 9 puntos porcentuales en la probabilidad de golpe en los dos años siguientes».
+Diego replica el proyecto de Valentina, de [C069](../B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md). Ambos son **ficticios**, como todas las cifras. El manuscrito afirma: «una caída fiscal de 15 % o más se asocia con un aumento de 9 puntos porcentuales en la probabilidad de golpe en los dos años siguientes».
 
 **Paso 1. Declaración previa.** Diego escribe antes de abrir nada: consideraré reproducido el resultado si obtengo entre 8,9 y 9,1 puntos. Haré después doce variaciones: tres umbrales (10, 15 y 20 %), dos horizontes (uno y dos años) y dos definiciones de golpe (intentados o consumados; solo consumados).
 

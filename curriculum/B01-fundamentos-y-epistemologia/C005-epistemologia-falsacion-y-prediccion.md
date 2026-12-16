@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** escribir una predicción que pueda salir mal, fijar de antemano cómo se va a juzgar y compararla con una apuesta simple.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En febrero de 2010, *Nature* publicó una carta breve de Peter Turchin. En el contexto de una serie de textos sobre lo que podría deparar la década siguiente, Turchin escribió que la inestabilidad política en Estados Unidos y Europa occidental probablemente aumentaría, con un pico esperable alrededor de 2020, y apoyó la afirmación en la teoría estructural-demográfica y en indicadores como el estancamiento de salarios, la sobreproducción de titulados con aspiraciones de élite y la deuda pública (Turchin, 2010).
+
+Diez años después, Turchin y Andrey Korotayev publicaron una evaluación retrospectiva y concluyeron que la predicción se había cumplido: varias series de manifestaciones antigubernamentales y disturbios mostraban un aumento marcado hacia el final de la década en Estados Unidos y en países europeos (Turchin y Korotayev, 2020). Para muchos lectores, 2020 había sido la confirmación espectacular de una teoría de la historia.
+
+Ponte ahora en el lugar de un epistemólogo poco impresionable y haz la lista de preguntas. ¿Qué se predijo exactamente: el nivel de qué variable, medida por quién? ¿Qué se habría considerado un fallo? Si el pico hubiese llegado en 2016 o en 2027, ¿cuenta? ¿Qué probabilidad se asignaba? ¿Qué habría pronosticado alguien sin teoría alguna, por ejemplo mirando que la polarización ya venía subiendo? ¿Quién eligió, en 2020, las series con las que se evaluó? ¿Cuántos pronósticos sobre la década se publicaron, y cuántos de los fallidos recordamos?
+
+Ninguna de estas preguntas acusa a nadie, y el pronóstico tiene un mérito real y poco común: **se publicó antes, con dirección, lugar, horizonte aproximado y mecanismo**. La mayoría de las teorías de la historia jamás se ha expuesto de esa manera. Al mismo tiempo, un acierto de este tipo puede ser evidencia modesta o fuerte según cómo se contesten las preguntas anteriores. Al final de la clase deberías poder decir cuánto debería moverte, y qué diseño lo habría hecho moverte más. El análisis sustantivo del caso ocupa [C084](../B08-teoria-estructural-demografica/C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md).
+
 ## 🎯 Propósito
 
 Después de una crisis, casi todo el mundo sabe por qué ocurrió. Antes de ella, casi nadie la había anunciado en términos que pudiesen salir mal. Esa asimetría es el problema epistemológico central de cualquier ciencia que trabaje con el pasado: **la capacidad de explicar lo ocurrido es muy barata y, por tanto, informa poco sobre la calidad de la teoría con la que se explica**.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** críticamente un pronóstico cliodinámico publicado, incluidos sus grados de libertad en la resolución.
 7. **Redactar** un preregistro breve para un análisis histórico.
 
-**Prerrequisitos:** C001 a C004. Aritmética con fracciones y decimales. La validación temporal se profundiza en C024 y la fuga de información en C088.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: un pronóstico para 2020 | 20 |
-| 2 | Conceptos: falsabilidad, auxiliares, retrodicción, regla de puntuación | 25 |
-| 3 | Desarrollo: Hempel, Popper, Lakatos, medición, predicción y explicación | 45 |
-| 4 | Ejemplo trabajado: puntuar a tres pronosticadores | 30 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: instrucciones del preregistro | 10 |
-| Práctica | Selección de predictores en Python, taller y ejercicios | 120 |
-
-## 🏛️ Caso de apertura
-
-En febrero de 2010, *Nature* publicó una carta breve de Peter Turchin. En el contexto de una serie de textos sobre lo que podría deparar la década siguiente, Turchin escribió que la inestabilidad política en Estados Unidos y Europa occidental probablemente aumentaría, con un pico esperable alrededor de 2020, y apoyó la afirmación en la teoría estructural-demográfica y en indicadores como el estancamiento de salarios, la sobreproducción de titulados con aspiraciones de élite y la deuda pública (Turchin, 2010).
-
-Diez años después, Turchin y Andrey Korotayev publicaron una evaluación retrospectiva y concluyeron que la predicción se había cumplido: varias series de manifestaciones antigubernamentales y disturbios mostraban un aumento marcado hacia el final de la década en Estados Unidos y en países europeos (Turchin y Korotayev, 2020). Para muchos lectores, 2020 había sido la confirmación espectacular de una teoría de la historia.
-
-Ponte ahora en el lugar de un epistemólogo poco impresionable y haz la lista de preguntas. ¿Qué se predijo exactamente: el nivel de qué variable, medida por quién? ¿Qué se habría considerado un fallo? Si el pico hubiese llegado en 2016 o en 2027, ¿cuenta? ¿Qué probabilidad se asignaba? ¿Qué habría pronosticado alguien sin teoría alguna, por ejemplo mirando que la polarización ya venía subiendo? ¿Quién eligió, en 2020, las series con las que se evaluó? ¿Cuántos pronósticos sobre la década se publicaron, y cuántos de los fallidos recordamos?
-
-Ninguna de estas preguntas acusa a nadie, y el pronóstico tiene un mérito real y poco común: **se publicó antes, con dirección, lugar, horizonte aproximado y mecanismo**. La mayoría de las teorías de la historia jamás se ha expuesto de esa manera. Al mismo tiempo, un acierto de este tipo puede ser evidencia modesta o fuerte según cómo se contesten las preguntas anteriores. Al final de la clase deberías poder decir cuánto debería moverte, y qué diseño lo habría hecho moverte más. El análisis sustantivo del caso ocupa C084.
+**Prerrequisitos:** [C001](../B01-fundamentos-y-epistemologia/C001-introduccion-a-la-cliodinamica.md) a [C004](../B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md). Aritmética con fracciones y decimales. La validación temporal se profundiza en [C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md) y la fuga de información en [C088](../B10-agentes-redes-e-inteligencia-artificial/C088-aprendizaje-automatico-para-conflicto.md).
 
 ## 🧩 Conceptos clave
 

@@ -23,6 +23,20 @@
 > **Al terminar vas a poder** elegir entre medidas de pobreza, desigualdad y movilidad según lo que quieras averiguar, y saber qué datos exige cada una.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Imagina tres informes sobre Chile entre 1885 y 1920, escritos por tres investigadores competentes.
+
+La primera investigadora sigue el consumo de la mitad inferior de la población urbana. Encuentra que en varios rubros, como tejidos baratos o transporte, el acceso mejoró, mientras que la vivienda siguió siendo miserable y la mortalidad muy alta. Su informe se titula «Pobreza persistente con mejoras parciales».
+
+El segundo estudia la parte alta. Documenta fortunas vinculadas a la banca, la tierra, el comercio y los negocios asociados al nitrato, una arquitectura residencial nueva en Santiago y un tren de vida orientado hacia París. Su informe se titula «Una época de concentración».
+
+La tercera sigue carreras. Encuentra preceptores, empleados de ferrocarriles, funcionarios de aduana, oficiales, profesionales salidos de los liceos públicos y de la Universidad de Chile, muchos de ellos hijos de artesanos o de pequeños propietarios. Su informe se titula «La apertura de la estructura social».
+
+Los tres informes pueden ser verdaderos a la vez. La historia social chilena ha trabajado cada uno de esos planos. Gabriel Salazar reconstruyó para el siglo XIX la experiencia de labradores, peones y trabajadores populares, con una tesis fuerte sobre la destrucción de sus proyectos autónomos (Salazar, 1985). Javier Rodríguez Weber estimó la desigualdad de ingresos en el largo plazo mediante tablas sociales dinámicas y argumentó que su trayectoria no sigue una curva simple asociada al desarrollo, sino fases de aumento y de reducción vinculadas a la economía política (Rodríguez Weber, 2017). Y la sociología ha mostrado, para el Chile del cambio de siglo XX al XXI, una combinación que resulta iluminadora también hacia atrás: desigualdad muy alta con fluidez social considerable fuera del tramo superior (Torche, 2005).
+
+Antes de seguir, haz el siguiente ejercicio. Para cada informe, escribe el título que habría recibido si los datos hubiesen salido al revés. Después pregúntate si la versión invertida de un informe es incompatible con los títulos originales de los otros dos. Descubrirás que casi nunca lo es. Esa independencia lógica es la razón por la que la frase «la situación social empeoró» no puede funcionar como variable explicativa en un modelo hasta que se diga cuál de las tres cosas empeoró.
+
 ## 🎯 Propósito
 
 Pobreza, desigualdad y movilidad se usan como si fueran grados de una misma cosa. Son tres preguntas distintas. La pobreza pregunta cuántas personas están por debajo de un umbral y a qué distancia. La desigualdad pregunta cómo se reparte el total. La movilidad pregunta si quienes ocupan una posición en un momento, o sus hijos, ocupan la misma después. Una sociedad puede reducir su pobreza mientras aumenta su desigualdad, mantener constante su desigualdad con mucha rotación interna o exhibir alta movilidad relativa con una distancia enorme entre peldaños.
@@ -42,33 +56,7 @@ Al finalizar la clase podrás:
 5. **Explicar** por qué dos cortes transversales idénticos son compatibles con movilidades opuestas.
 6. **Seleccionar** la medida pertinente para una hipótesis cliodinámica dada y declarar qué dejaría fuera.
 
-**Prerrequisitos:** desigualdad y concentración (C017), inflación y salarios reales (C032). Es útil haber visto matrices y redes sociales (C018) para la parte de transiciones.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: tres lecturas de una misma década | 20 |
-| 2 | Conceptos: umbral, índices, tablas sociales, matrices de transición | 25 |
-| 3 | Desarrollo: axiomas, reconstrucción histórica, movilidad | 45 |
-| 4 | Ejemplo trabajado: una tabla social ficticia | 25 |
-| 5 | Balance de evidencia y lectura chilena y latinoamericana | 20 |
-| 6 | Cierre: asignación de la nota de medición | 15 |
-| Práctica | Simulación de movilidad en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-Imagina tres informes sobre Chile entre 1885 y 1920, escritos por tres investigadores competentes.
-
-La primera investigadora sigue el consumo de la mitad inferior de la población urbana. Encuentra que en varios rubros, como tejidos baratos o transporte, el acceso mejoró, mientras que la vivienda siguió siendo miserable y la mortalidad muy alta. Su informe se titula «Pobreza persistente con mejoras parciales».
-
-El segundo estudia la parte alta. Documenta fortunas vinculadas a la banca, la tierra, el comercio y los negocios asociados al nitrato, una arquitectura residencial nueva en Santiago y un tren de vida orientado hacia París. Su informe se titula «Una época de concentración».
-
-La tercera sigue carreras. Encuentra preceptores, empleados de ferrocarriles, funcionarios de aduana, oficiales, profesionales salidos de los liceos públicos y de la Universidad de Chile, muchos de ellos hijos de artesanos o de pequeños propietarios. Su informe se titula «La apertura de la estructura social».
-
-Los tres informes pueden ser verdaderos a la vez. La historia social chilena ha trabajado cada uno de esos planos. Gabriel Salazar reconstruyó para el siglo XIX la experiencia de labradores, peones y trabajadores populares, con una tesis fuerte sobre la destrucción de sus proyectos autónomos (Salazar, 1985). Javier Rodríguez Weber estimó la desigualdad de ingresos en el largo plazo mediante tablas sociales dinámicas y argumentó que su trayectoria no sigue una curva simple asociada al desarrollo, sino fases de aumento y de reducción vinculadas a la economía política (Rodríguez Weber, 2017). Y la sociología ha mostrado, para el Chile del cambio de siglo XX al XXI, una combinación que resulta iluminadora también hacia atrás: desigualdad muy alta con fluidez social considerable fuera del tramo superior (Torche, 2005).
-
-Antes de seguir, haz el siguiente ejercicio. Para cada informe, escribe el título que habría recibido si los datos hubiesen salido al revés. Después pregúntate si la versión invertida de un informe es incompatible con los títulos originales de los otros dos. Descubrirás que casi nunca lo es. Esa independencia lógica es la razón por la que la frase «la situación social empeoró» no puede funcionar como variable explicativa en un modelo hasta que se diga cuál de las tres cosas empeoró.
+**Prerrequisitos:** desigualdad y concentración ([C017](../B03-matematicas-para-sistemas-sociales/C017-desigualdad-y-concentracion.md)), inflación y salarios reales ([C032](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md)). Es útil haber visto matrices y redes sociales ([C018](../B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md)) para la parte de transiciones.
 
 ## 🧩 Conceptos clave
 
@@ -98,7 +86,7 @@ La idea intuitiva detrás de ambos desarrollos es la misma: un número que resum
 
 Para una economía primario-exportadora en bonanza se pueden enumerar al menos cuatro mecanismos, con huellas diferentes.
 
-El primero es la **renta del recurso**. Si un factor escaso y de propiedad concentrada se revaloriza, sube la participación de sus dueños. La huella está en la cola superior y en la razón entre renta de la propiedad y salarios. El segundo es la **demanda de trabajo por sector**. Si el sector en expansión paga más que la agricultura y absorbe migrantes, algunos ingresos bajos suben, con efecto ambiguo sobre el Gini: depende de cuántos se muevan y de dónde partan. Es el razonamiento asociado a la curva de Kuznets. El tercero es **fiscal**. Un Estado que grava la exportación, reduce impuestos internos y gasta en empleo público, educación urbana y obras redistribuye hacia algunos grupos, a menudo capas medias y propietarios cuyos tributos se alivian. El cuarto es **monetario**, visto en C032: inflación y depreciación mueven ingresos entre deudores, exportadores y asalariados.
+El primero es la **renta del recurso**. Si un factor escaso y de propiedad concentrada se revaloriza, sube la participación de sus dueños. La huella está en la cola superior y en la razón entre renta de la propiedad y salarios. El segundo es la **demanda de trabajo por sector**. Si el sector en expansión paga más que la agricultura y absorbe migrantes, algunos ingresos bajos suben, con efecto ambiguo sobre el Gini: depende de cuántos se muevan y de dónde partan. Es el razonamiento asociado a la curva de Kuznets. El tercero es **fiscal**. Un Estado que grava la exportación, reduce impuestos internos y gasta en empleo público, educación urbana y obras redistribuye hacia algunos grupos, a menudo capas medias y propietarios cuyos tributos se alivian. El cuarto es **monetario**, visto en [C032](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md): inflación y depreciación mueven ingresos entre deudores, exportadores y asalariados.
 
 La investigación comparada sobre sociedades preindustriales añade una idea útil. Branko Milanovic, Peter Lindert y Jeffrey Williamson observaron que la desigualdad posible depende del excedente por encima de la subsistencia: en una sociedad muy pobre, el Gini no puede ser alto sin que una parte de la población muera de hambre. Propusieron por ello comparar la desigualdad observada con la máxima factible, una razón de extracción, sobre un conjunto de tablas sociales de distintas épocas (Milanovic, Lindert y Williamson, 2011). Un mismo Gini de 0,45 significa cosas muy diferentes en una economía apenas por encima de la subsistencia y en otra cinco veces más rica.
 
@@ -141,13 +129,13 @@ flowchart TD
 
 Conviene traducir algunas hipótesis frecuentes en cliodinámica a la medida que les corresponde.
 
-La hipótesis de **inmiseración popular** predice deterioro en el ingreso o consumo de grupos amplios no privilegiados. Le corresponden salario relativo al producto por trabajador, brecha de pobreza o razón de bienestar. El Gini le sirve poco, porque puede subir por movimientos que solo ocurren arriba. La hipótesis de **bomba de riqueza**, que se desarrolla en C083, predice transferencia sostenida hacia el tramo superior: le corresponden participaciones de ingreso o riqueza de ese tramo. La hipótesis de **sobreproducción de élites** de C045 predice bloqueo del acceso a posiciones altas para una población creciente de aspirantes: le corresponden razones de aspirantes por cargo y tasas de acceso por cohorte, que son medidas de movilidad hacia arriba. Y la hipótesis de **privación relativa** predice que importa la distancia entre lo esperado y lo obtenido: le corresponden trayectorias de cohortes y, cuando existen, fuentes sobre expectativas.
+La hipótesis de **inmiseración popular** predice deterioro en el ingreso o consumo de grupos amplios no privilegiados. Le corresponden salario relativo al producto por trabajador, brecha de pobreza o razón de bienestar. El Gini le sirve poco, porque puede subir por movimientos que solo ocurren arriba. La hipótesis de **bomba de riqueza**, que se desarrolla en [C083](../B08-teoria-estructural-demografica/C083-la-bomba-de-riqueza-y-la-redistribucion-del-ingreso.md), predice transferencia sostenida hacia el tramo superior: le corresponden participaciones de ingreso o riqueza de ese tramo. La hipótesis de **sobreproducción de élites** de [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md) predice bloqueo del acceso a posiciones altas para una población creciente de aspirantes: le corresponden razones de aspirantes por cargo y tasas de acceso por cohorte, que son medidas de movilidad hacia arriba. Y la hipótesis de **privación relativa** predice que importa la distancia entre lo esperado y lo obtenido: le corresponden trayectorias de cohortes y, cuando existen, fuentes sobre expectativas.
 
 Esta correspondencia debe fijarse antes del análisis. De lo contrario, con seis o siete medidas disponibles, alguna habrá empeorado en la década anterior a cualquier crisis.
 
 ### Frontera: dimensiones que el ingreso no ve
 
-La literatura reciente empuja en tres direcciones. La primera es la **riqueza**, que está mucho más concentrada que el ingreso y que responde a precios de activos, incluida la tierra. La segunda es la **desigualdad categórica**: por género, etnicidad o estatuto jurídico. En una sociedad con trabajo coactivo, el hecho decisivo puede ser quién puede marcharse, algo que ninguna distribución de ingresos registra. La tercera es la **desigualdad en la muerte**: diferencias de mortalidad entre grupos pueden alterar la propia distribución observada, porque si los más pobres mueren más, la desigualdad medida entre supervivientes disminuye. Esa paradoja conecta con la discusión sobre nivelación por catástrofe que se audita en C118.
+La literatura reciente empuja en tres direcciones. La primera es la **riqueza**, que está mucho más concentrada que el ingreso y que responde a precios de activos, incluida la tierra. La segunda es la **desigualdad categórica**: por género, etnicidad o estatuto jurídico. En una sociedad con trabajo coactivo, el hecho decisivo puede ser quién puede marcharse, algo que ninguna distribución de ingresos registra. La tercera es la **desigualdad en la muerte**: diferencias de mortalidad entre grupos pueden alterar la propia distribución observada, porque si los más pobres mueren más, la desigualdad medida entre supervivientes disminuye. Esa paradoja conecta con la discusión sobre nivelación por catástrofe que se audita en [C118](../B16-replicaciones-y-controversias/C118-el-gran-nivelador.md).
 
 Queda abierta, además, la pregunta por la agregación temporal. Una tasa de pobreza anual de 30 % puede corresponder a un 30 % de personas permanentemente pobres o a un 70 % que pasa parte de su vida bajo la línea. En una economía de ciclos salitreros, con paralizaciones masivas y recontrataciones, la segunda situación es muy plausible y sus consecuencias políticas pueden ser distintas.
 

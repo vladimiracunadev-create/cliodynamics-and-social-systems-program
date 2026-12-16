@@ -23,13 +23,23 @@
 > **Al terminar vas a poder** distinguir la adopción empujada desde afuera de la que ocurre por contacto y discutir cuánto de un resultado militar se le puede atribuir a la técnica.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En América no había caballos a la llegada de los europeos. En las campañas españolas del siglo XVI el caballo fue un arma táctica y psicológica de primer orden en terreno abierto, y la expedición de Pedro de Valdivia llegó a Chile con él. Un observador de 1550 que razonara por dotación tecnológica habría hecho un pronóstico sencillo: una sociedad sin hierro, sin armas de fuego y sin caballos sería sometida en poco tiempo por una que tenía las tres cosas.
+
+Antes de terminar el siglo XVI, grupos mapuches criaban caballos, los montaban en combate y habían desarrollado una caballería ligera con lanzas largas. Incorporaron hierro obtenido por captura, rescate y comercio, adaptaron formaciones, escogieron terreno y convirtieron la movilidad en una ventaja. La frontera se mantuvo durante unos tres siglos. Jara estudió esa guerra como un fenómeno que transformó a ambas sociedades (Jara, 1971), y la apropiación de elementos europeos formó parte de una reorganización mapuche más amplia, estudiada en [C097](../B13-evolucion-cultural-y-seleccion-multinivel/C097-asabiya-y-la-teoria-de-la-frontera-metaetnica.md).
+
+El caso contiene casi todos los problemas de la clase. **¿Qué se difundió?** No solo animales: cría, doma, monta, arreos, tácticas y una economía capaz de sostener caballadas. **¿Por qué canal?** Robo, captura, comercio, fugitivos, personas que habían servido a españoles: transmisión horizontal y hostil a la vez. **¿Por qué se adoptó el caballo con tanta rapidez y las armas de fuego mucho menos?** Un caballo se reproduce en el territorio propio; la pólvora, el plomo y la reparación de arcabuces exigen cadenas de suministro que controlaba el adversario. **¿Y por qué otras sociedades americanas con acceso comparable siguieron trayectorias diferentes?**
+
+Quien responda «porque la tecnología militar se difunde hacia quien la necesita» no ha explicado nada: todos la necesitaban. La pregunta productiva es qué propiedades de la innovación, del receptor y de la red de contacto determinan velocidad y profundidad de adopción. Eso es lo que se puede modelar, codificar y contrastar.
+
 ## 🎯 Propósito
 
 Entre las respuestas a la pregunta por la cooperación a gran escala hay una incómoda: millones de personas cooperan, en parte, porque alguna vez no hacerlo significaba ser conquistado por quienes sí lo hacían. Si la competencia militar es un motor de selección entre sociedades, entonces **la tecnología con que se compite y la velocidad con que se difunde** pasan a ser variables centrales de la evolución cultural. Esta clase las estudia.
 
 La decisión de investigación que habilita es doble. La primera parte es técnica: dada una serie de fechas de adopción de un arma o de una técnica militar, saber modelar su difusión, distinguir entre adopción impulsada por una fuente externa y adopción impulsada por contacto, y reconocer qué datos hacen falta para no confundirlas. La segunda es sustantiva: ante la frase «tal tecnología hizo posible tal imperio», saber preguntar qué se difundió exactamente, porque **un artefacto puede cruzar una frontera en una temporada y el sistema organizativo que lo vuelve decisivo puede tardar generaciones o no cruzarla nunca**.
 
-La clase enlaza con C095, de donde toma las reglas de transmisión; con C096, porque la guerra es el candidato principal a producir selección entre grupos; y con C097, porque los modelos que explican la geografía de los imperios cargan una parte grande del peso sobre la difusión de la guerra a caballo. Terminará en un caso que ningún determinismo tecnológico digiere bien: la adopción mapuche del caballo.
+La clase enlaza con [C095](../B13-evolucion-cultural-y-seleccion-multinivel/C095-herencia-cultural-y-modelos-de-transmision.md), de donde toma las reglas de transmisión; con [C096](../B13-evolucion-cultural-y-seleccion-multinivel/C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md), porque la guerra es el candidato principal a producir selección entre grupos; y con [C097](../B13-evolucion-cultural-y-seleccion-multinivel/C097-asabiya-y-la-teoria-de-la-frontera-metaetnica.md), porque los modelos que explican la geografía de los imperios cargan una parte grande del peso sobre la difusión de la guerra a caballo. Terminará en un caso que ningún determinismo tecnológico digiere bien: la adopción mapuche del caballo.
 
 ## 📋 Resultados de aprendizaje
 
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Diseñar** una codificación de adopción que distinga posesión, uso regular y organización.
 7. **Evaluar** explicaciones de la conquista y de la resistencia en América sin caer en determinismo tecnológico.
 
-**Prerrequisitos:** funciones logísticas (C015), ecuaciones diferenciales y Euler (C050), redes y difusión (C056) y herencia cultural (C095).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el caballo al sur del Biobío | 20 |
-| 2 | Conceptos: difusión, complejo, capacidad de adopción | 25 |
-| 3 | Desarrollo: del maíz híbrido a la pólvora | 50 |
-| 4 | Ejemplo trabajado: Bass a mano | 25 |
-| 5 | Balance y lectura americana | 20 |
-| 6 | Cierre: encargo del taller | 10 |
-| Práctica | Simulación en Python y codificación | 120 |
-
-## 🏛️ Caso de apertura
-
-En América no había caballos a la llegada de los europeos. En las campañas españolas del siglo XVI el caballo fue un arma táctica y psicológica de primer orden en terreno abierto, y la expedición de Pedro de Valdivia llegó a Chile con él. Un observador de 1550 que razonara por dotación tecnológica habría hecho un pronóstico sencillo: una sociedad sin hierro, sin armas de fuego y sin caballos sería sometida en poco tiempo por una que tenía las tres cosas.
-
-Antes de terminar el siglo XVI, grupos mapuches criaban caballos, los montaban en combate y habían desarrollado una caballería ligera con lanzas largas. Incorporaron hierro obtenido por captura, rescate y comercio, adaptaron formaciones, escogieron terreno y convirtieron la movilidad en una ventaja. La frontera se mantuvo durante unos tres siglos. Jara estudió esa guerra como un fenómeno que transformó a ambas sociedades (Jara, 1971), y la apropiación de elementos europeos formó parte de una reorganización mapuche más amplia, estudiada en C097.
-
-El caso contiene casi todos los problemas de la clase. **¿Qué se difundió?** No solo animales: cría, doma, monta, arreos, tácticas y una economía capaz de sostener caballadas. **¿Por qué canal?** Robo, captura, comercio, fugitivos, personas que habían servido a españoles: transmisión horizontal y hostil a la vez. **¿Por qué se adoptó el caballo con tanta rapidez y las armas de fuego mucho menos?** Un caballo se reproduce en el territorio propio; la pólvora, el plomo y la reparación de arcabuces exigen cadenas de suministro que controlaba el adversario. **¿Y por qué otras sociedades americanas con acceso comparable siguieron trayectorias diferentes?**
-
-Quien responda «porque la tecnología militar se difunde hacia quien la necesita» no ha explicado nada: todos la necesitaban. La pregunta productiva es qué propiedades de la innovación, del receptor y de la red de contacto determinan velocidad y profundidad de adopción. Eso es lo que se puede modelar, codificar y contrastar.
+**Prerrequisitos:** funciones logísticas ([C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md)), ecuaciones diferenciales y Euler ([C050](../B09-dinamica-de-sistemas-y-simulacion/C050-ecuaciones-diferenciales-y-euler.md)), redes y difusión ([C056](../B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md)) y herencia cultural ([C095](../B13-evolucion-cultural-y-seleccion-multinivel/C095-herencia-cultural-y-modelos-de-transmision.md)).
 
 ## 🧩 Conceptos clave
 
@@ -136,7 +124,7 @@ La variable «fecha de adopción» es menos inocente de lo que parece. Entre la 
 
 Hay tres sesgos específicos que un proyecto debe anticipar. El primero es de **conservación**: el metal se conserva mejor que la madera, el cuero o la fibra, de modo que arcos compuestos, escudos textiles o arreos aparecen tarde en el registro material por razones ajenas a su historia. El segundo es de **visibilidad narrativa**: los cronistas registran la tecnología que les sorprende o que explica una derrota propia, y callan la rutinaria. El tercero es de **selección por éxito**: conocemos mejor las adopciones que terminaron en Estados duraderos, y eso infla la asociación entre adopción y escalamiento.
 
-A ellos se suma la dependencia espacial. Si veinte polidades vecinas adoptaron el estribo o la pólvora por contacto entre sí, no son veinte observaciones independientes de la relación entre adopción y tamaño estatal. El problema de Galton, visto en C080, aquí es el fenómeno mismo, y los errores estándar ingenuos serán absurdamente pequeños.
+A ellos se suma la dependencia espacial. Si veinte polidades vecinas adoptaron el estribo o la pólvora por contacto entre sí, no son veinte observaciones independientes de la relación entre adopción y tamaño estatal. El problema de Galton, visto en [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md), aquí es el fenómeno mismo, y los errores estándar ingenuos serán absurdamente pequeños.
 
 ### Variantes: por qué no todos adoptan
 
@@ -160,9 +148,9 @@ La cuarta objeción viene de América. En la conquista, las armas de fuego eran 
 
 ### Frontera: de la difusión a la selección
 
-El paso final es el más difícil. Difundir una técnica es una cosa y que la competencia militar seleccione sociedades más grandes y cooperativas es otra. El modelo espacial discutido en C097 une ambas: la tecnología ecuestre se difunde desde la estepa, eleva la intensidad de la guerra y esa intensidad favorece rasgos institucionales que permiten integrar poblaciones mayores (Turchin et al., 2013). Es un argumento coherente y con ajuste notable a la geografía de los imperios afroeurasiáticos.
+El paso final es el más difícil. Difundir una técnica es una cosa y que la competencia militar seleccione sociedades más grandes y cooperativas es otra. El modelo espacial discutido en [C097](../B13-evolucion-cultural-y-seleccion-multinivel/C097-asabiya-y-la-teoria-de-la-frontera-metaetnica.md) une ambas: la tecnología ecuestre se difunde desde la estepa, eleva la intensidad de la guerra y esa intensidad favorece rasgos institucionales que permiten integrar poblaciones mayores (Turchin et al., 2013). Es un argumento coherente y con ajuste notable a la geografía de los imperios afroeurasiáticos.
 
-Para que pase de coherente a establecido faltan cosas identificables. Hace falta mostrar variación en la llegada de la tecnología que no dependa de que ya hubiera Estados capaces de atraerla. Hace falta medir los rasgos institucionales antes del aumento de escala. Y hace falta explicar los casos en que la misma presión produjo quiebra, fragmentación o confederaciones flexibles. El término «posible crisis por costo» en el diagrama no es un adorno: la misma innovación que construye un Estado puede arruinar a otro, asunto que se retoma en B14 con la guerra y el colapso y que C035 trató desde la fragilidad fiscal.
+Para que pase de coherente a establecido faltan cosas identificables. Hace falta mostrar variación en la llegada de la tecnología que no dependa de que ya hubiera Estados capaces de atraerla. Hace falta medir los rasgos institucionales antes del aumento de escala. Y hace falta explicar los casos en que la misma presión produjo quiebra, fragmentación o confederaciones flexibles. El término «posible crisis por costo» en el diagrama no es un adorno: la misma innovación que construye un Estado puede arruinar a otro, asunto que se retoma en [B14](../B14-guerra-revolucion-y-colapso/README.md) con la guerra y el colapso y que [C035](../B06-economia-historica-y-fragilidad-fiscal/C035-fragilidad-fiscal-y-deuda.md) trató desde la fragilidad fiscal.
 
 ## 🧮 Ejemplo trabajado
 
@@ -286,7 +274,7 @@ La trayectoria del Biobío admite una lectura precisa con las herramientas de la
 
 Hacia el final del proceso cambia la naturaleza de la brecha. En la segunda mitad del siglo XIX, el Estado chileno dispuso de fusiles de retrocarga, telégrafo, barcos a vapor, ferrocarril en avance y un ejército que volvía o se articulaba con la Guerra del Pacífico. Lo que se volvió decisivo fue un **complejo entero**, de financiamiento, comunicaciones y abastecimiento, que no podía adoptarse por captura. El paralelo con la campaña argentina al otro lado de la cordillera es evidente y permite comparación.
 
-Hay otros materiales regionales con gran potencial. Las guerras de independencia difundieron doctrina y personal a través de veteranos europeos y de ejércitos que cruzaban fronteras, tema que conecta con B14. La Guerra del Pacífico y la del Paraguay permiten estudiar compras de armamento en el mercado internacional, con contratos, precios y plazos. Y la literatura sobre guerra y fiscalidad discutida en C097 ofrece la advertencia general para la región: adquirir medios militares con deuda o con rentas de exportación puede desacoplar la modernización militar de la construcción de capacidad fiscal interna, de modo que la flecha «adopción, luego escalamiento estatal» se corta.
+Hay otros materiales regionales con gran potencial. Las guerras de independencia difundieron doctrina y personal a través de veteranos europeos y de ejércitos que cruzaban fronteras, tema que conecta con [B14](../B14-guerra-revolucion-y-colapso/README.md). La Guerra del Pacífico y la del Paraguay permiten estudiar compras de armamento en el mercado internacional, con contratos, precios y plazos. Y la literatura sobre guerra y fiscalidad discutida en [C097](../B13-evolucion-cultural-y-seleccion-multinivel/C097-asabiya-y-la-teoria-de-la-frontera-metaetnica.md) ofrece la advertencia general para la región: adquirir medios militares con deuda o con rentas de exportación puede desacoplar la modernización militar de la construcción de capacidad fiscal interna, de modo que la flecha «adopción, luego escalamiento estatal» se corta.
 
 ## 🛠️ Taller y ejercicios
 

@@ -23,9 +23,21 @@
 > **Al terminar vas a poder** ajustar una recta, leer su pendiente con sus unidades y usar los errores del modelo para descubrir qué se te está quedando fuera.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Un investigador ficticio reúne datos de cuarenta villas de una provincia sintética. Para cada villa conoce el número de motines de subsistencia por década y si había o no guarnición militar. Ajusta una regresión y obtiene un coeficiente positivo y considerable: las villas con guarnición registran, en promedio, dos motines más por década. Su borrador sostiene que la presencia de soldados irrita a la población y provoca desórdenes.
+
+El coeficiente es correcto como descripción. La frase puede ser exactamente lo contrario de la verdad.
+
+Piensa en cómo llegan los soldados a una villa. Si la Corona destina guarniciones a los lugares que ya se habían amotinado, la causalidad va de los motines a los soldados. Si las destina a las villas grandes, y las villas grandes se amotinan más porque tienen más compradores de pan, el tamaño es una variable omitida que se cuela en el coeficiente. Si, además, los oficiales de la guarnición escriben partes cada vez que hay un tumulto, la guarnición aumenta la probabilidad de que el motín quede *registrado*. Y es perfectamente posible que, con todo eso operando, el efecto propio de tener soldados sea disuasorio, es decir, negativo.
+
+Supón que el investigador, advertido, añade la población como control y el coeficiente baja de 2,0 a 0,6. Añade después el número de arrestos por desorden público y el coeficiente se vuelve −0,8. ¿Debe concluir ahora que los soldados disuaden? Tampoco. Los arrestos son en parte consecuencia de los motines y en parte consecuencia de que haya soldados que arresten. Controlar por ellos puede fabricar un coeficiente de cualquier signo.
+
+Tres regresiones, tres historias, los mismos datos. Ninguna cantidad de estrellas de significación decide entre ellas. Lo que decide es un argumento sobre cómo se generaron los datos, y la disciplina de esta clase consiste en escribir ese argumento antes de elegir las columnas.
+
 ## 🎯 Propósito
 
-La correlación de C020 nos dijo si precio y motines se mueven juntos. No nos dijo *cuánto*. Si un alcalde de Trigales preguntara qué puede esperar cuando la fanega suba diez reales, un coeficiente de 0,45 no le serviría de nada. La regresión lineal contesta esa pregunta: estima una pendiente, con unidades, y deja a la vista lo que la pendiente no logra reproducir.
+La correlación de [C020](../B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md) nos dijo si precio y motines se mueven juntos. No nos dijo *cuánto*. Si un alcalde de Trigales preguntara qué puede esperar cuando la fanega suba diez reales, un coeficiente de 0,45 no le serviría de nada. La regresión lineal contesta esa pregunta: estima una pendiente, con unidades, y deja a la vista lo que la pendiente no logra reproducir.
 
 Esa segunda parte, los residuos, es la razón de ser de esta clase. La mayoría de los cursos enseña a leer la tabla de coeficientes y trata los residuos como un apéndice de diagnóstico. En trabajo histórico conviene invertir el orden. Los residuos son los años que el modelo no entiende: la carestía sin motín, el motín sin carestía, la década entera en que todo queda por encima de la recta. Ahí suele estar la historia, y ahí están las señales de que el modelo está mal.
 
@@ -45,31 +57,7 @@ Al finalizar la clase podrás:
 6. **Programar** una regresión con dos variables explicativas sin bibliotecas externas y comprobar el sesgo en datos sintéticos.
 7. **Redactar** la sección de resultados de una regresión histórica sin atribuir a un coeficiente más de lo que su diseño permite.
 
-**Prerrequisitos:** estadística descriptiva (C019), correlación y covarianza (C020) y matrices en el nivel introductorio de C018. Para la interpretación causal es útil haber cursado C004.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: la guarnición que «provoca» motines | 20 |
-| 2 | Conceptos: pendiente, residuo, apalancamiento, variable omitida | 25 |
-| 3 | Desarrollo: origen, estimación, diagnóstico, controles | 45 |
-| 4 | Ejemplo trabajado: cinco años, una recta y un punto que manda | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del informe de residuos | 15 |
-| Práctica | Regresión en Python y taller de diagnóstico | 120 |
-
-## 🏛️ Caso de apertura
-
-Un investigador ficticio reúne datos de cuarenta villas de una provincia sintética. Para cada villa conoce el número de motines de subsistencia por década y si había o no guarnición militar. Ajusta una regresión y obtiene un coeficiente positivo y considerable: las villas con guarnición registran, en promedio, dos motines más por década. Su borrador sostiene que la presencia de soldados irrita a la población y provoca desórdenes.
-
-El coeficiente es correcto como descripción. La frase puede ser exactamente lo contrario de la verdad.
-
-Piensa en cómo llegan los soldados a una villa. Si la Corona destina guarniciones a los lugares que ya se habían amotinado, la causalidad va de los motines a los soldados. Si las destina a las villas grandes, y las villas grandes se amotinan más porque tienen más compradores de pan, el tamaño es una variable omitida que se cuela en el coeficiente. Si, además, los oficiales de la guarnición escriben partes cada vez que hay un tumulto, la guarnición aumenta la probabilidad de que el motín quede *registrado*. Y es perfectamente posible que, con todo eso operando, el efecto propio de tener soldados sea disuasorio, es decir, negativo.
-
-Supón que el investigador, advertido, añade la población como control y el coeficiente baja de 2,0 a 0,6. Añade después el número de arrestos por desorden público y el coeficiente se vuelve −0,8. ¿Debe concluir ahora que los soldados disuaden? Tampoco. Los arrestos son en parte consecuencia de los motines y en parte consecuencia de que haya soldados que arresten. Controlar por ellos puede fabricar un coeficiente de cualquier signo.
-
-Tres regresiones, tres historias, los mismos datos. Ninguna cantidad de estrellas de significación decide entre ellas. Lo que decide es un argumento sobre cómo se generaron los datos, y la disciplina de esta clase consiste en escribir ese argumento antes de elegir las columnas.
+**Prerrequisitos:** estadística descriptiva ([C019](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md)), correlación y covarianza ([C020](../B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md)) y matrices en el nivel introductorio de [C018](../B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md). Para la interpretación causal es útil haber cursado [C004](../B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md).
 
 ## 🧩 Conceptos clave
 
@@ -77,7 +65,7 @@ Tres regresiones, tres historias, los mismos datos. Ninguna cantidad de estrella
 
 **Residuo.** Es la diferencia entre lo observado y lo ajustado. *Definición operacional:* $e_i=y_i-\hat{y}_i$, con signo. *Contraejemplo:* el residuo no es el término de error $\varepsilon_i$ del modelo teórico; el error no se observa, y los residuos están forzados por el ajuste a sumar cero cuando hay intercepto, algo que nada obliga a cumplir a los errores.
 
-**Coeficiente de determinación.** Es la fracción de la variación muestral de $y$ que los valores ajustados reproducen. *Definición operacional:* $R^2=1-\sum e_i^2/\sum (y_i-\bar{y})^2$. *Contraejemplo:* un $R^2$ de 0,95 entre dos series con tendencia puede acompañar a un modelo sin contenido alguno, como se vio en C020.
+**Coeficiente de determinación.** Es la fracción de la variación muestral de $y$ que los valores ajustados reproducen. *Definición operacional:* $R^2=1-\sum e_i^2/\sum (y_i-\bar{y})^2$. *Contraejemplo:* un $R^2$ de 0,95 entre dos series con tendencia puede acompañar a un modelo sin contenido alguno, como se vio en [C020](../B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md).
 
 **Apalancamiento.** Es la capacidad potencial de una observación para mover la recta por lo inusual de su valor de $x$. *Definición operacional:* en regresión simple, $h_i=1/n+(x_i-\bar{x})^2/\sum_j(x_j-\bar{x})^2$, un número entre $1/n$ y 1. *Contraejemplo:* un año con un número de motines extraordinario pero con precio promedio tiene un residuo grande y poco apalancamiento; no es lo mismo ser raro en $y$ que ser raro en $x$.
 
@@ -109,7 +97,7 @@ $$
 b_1=\frac{\sum_i(x_i-\bar{x})(y_i-\bar{y})}{\sum_i(x_i-\bar{x})^2}=\frac{\operatorname{cov}(x,y)}{\operatorname{Var}(x)}.
 $$
 
-La pendiente es la covarianza dividida por la varianza de la variable explicativa. De ahí se sigue la relación con C020: $b_1=r\,s_y/s_x$. La correlación y la pendiente tienen siempre el mismo signo, y difieren en que la segunda conserva las unidades.
+La pendiente es la covarianza dividida por la varianza de la variable explicativa. De ahí se sigue la relación con [C020](../B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md): $b_1=r\,s_y/s_x$. La correlación y la pendiente tienen siempre el mismo signo, y difieren en que la segunda conserva las unidades.
 
 Elevar al cuadrado los residuos es una elección con consecuencias. Un residuo de 6 pesa treinta y seis veces más que uno de 1, de modo que la recta hará grandes concesiones para acercarse a un año excepcional. Minimizar valores absolutos produce otra recta, menos sensible. No hay una opción neutral: hay que saber cuál se está usando.
 
@@ -144,7 +132,7 @@ que ronda 2 cuando no hay autocorrelación de primer orden y se acerca a 0 cuand
 
 **Puntos influyentes.** Si eliminar una observación cambia sustancialmente la pendiente, esa observación debe aparecer en el texto con nombre y fecha. El procedimiento es elemental: reajustar $n$ veces dejando fuera cada punto e informar el rango de pendientes.
 
-**Estructura por grupos.** Si todos los residuos de una comarca tienen el mismo signo, falta algo de esa comarca. Es la antesala de los efectos fijos de C023 y, cuando los grupos son espaciales, del problema de Galton de C080.
+**Estructura por grupos.** Si todos los residuos de una comarca tienen el mismo signo, falta algo de esa comarca. Es la antesala de los efectos fijos de [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md) y, cuando los grupos son espaciales, del problema de Galton de [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md).
 
 ### La variable omitida, con fórmula
 
@@ -195,7 +183,7 @@ La regla breve es: **se controla por lo que ocurrió antes y afecta a ambas vari
 
 ### Qué significa «explicar» con una regresión
 
-Angrist y Pischke organizan la econometría aplicada alrededor de una pregunta previa a toda estimación: cuál sería el experimento ideal que contestaría lo que se quiere saber (Angrist y Pischke, 2009). La pregunta es sana incluso cuando el experimento es imposible. Para «¿aumenta la carestía la probabilidad de motín?», el experimento ideal asignaría malas cosechas al azar a villas comparables. Eso sugiere buscar variación en el precio provocada por algo ajeno a la conflictividad, como el clima, idea que se desarrolla en C078. Para «¿reducen las guarniciones los motines?», el experimento ideal asignaría tropas al azar, y la distancia entre eso y el comportamiento de cualquier Corona indica cuán poco puede decir una regresión transversal.
+Angrist y Pischke organizan la econometría aplicada alrededor de una pregunta previa a toda estimación: cuál sería el experimento ideal que contestaría lo que se quiere saber (Angrist y Pischke, 2009). La pregunta es sana incluso cuando el experimento es imposible. Para «¿aumenta la carestía la probabilidad de motín?», el experimento ideal asignaría malas cosechas al azar a villas comparables. Eso sugiere buscar variación en el precio provocada por algo ajeno a la conflictividad, como el clima, idea que se desarrolla en [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md). Para «¿reducen las guarniciones los motines?», el experimento ideal asignaría tropas al azar, y la distancia entre eso y el comportamiento de cualquier Corona indica cuán poco puede decir una regresión transversal.
 
 Cuando no hay diseño, la regresión sigue siendo útil como **descripción condicional**: resume cómo difiere el promedio de $y$ entre observaciones con distinto $x$ y valores parecidos de otras variables. Es un uso legítimo y debe llamarse por su nombre.
 
@@ -317,7 +305,7 @@ Tres extensiones. Pon en cero el efecto del abasto sobre el precio (cambia el 3 
 
 **Sostiene moderadamente** que la regresión es útil en historia como herramienta de descripción condicional y de disciplina argumental: obliga a declarar unidades, comparaciones y omisiones. Su utilidad depende de la calidad de la medición tanto o más que de la especificación.
 
-**Es materia de debate** cuánto puede avanzarse hacia conclusiones causales con regresiones sobre controles observados. Hay una tradición que confía en el ajuste cuidadoso acompañado de análisis de sensibilidad y otra que, siguiendo argumentos como los de Freedman, sostiene que sin una fuente de variación creíble el ajuste aporta poco. El bloque toma en serio la segunda objeción y por eso dedica C078 a los diseños.
+**Es materia de debate** cuánto puede avanzarse hacia conclusiones causales con regresiones sobre controles observados. Hay una tradición que confía en el ajuste cuidadoso acompañado de análisis de sensibilidad y otra que, siguiendo argumentos como los de Freedman, sostiene que sin una fuente de variación creíble el ajuste aporta poco. El bloque toma en serio la segunda objeción y por eso dedica [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md) a los diseños.
 
 **No sostiene** que un $R^2$ alto valide un modelo ni que uno bajo lo refute. Un efecto causal real puede explicar una fracción pequeña de la varianza, y una relación vacía puede explicar casi toda.
 
@@ -329,7 +317,7 @@ La historia económica latinoamericana ha usado la comparación cuantitativa par
 
 Para la pregunta del bloque, el material colonial plantea una variable omitida de libro: la **política de abasto**. Cabildos, alhóndigas y pósitos intervinieron en los mercados de grano de muchas ciudades hispanoamericanas, y lo hicieron en parte para evitar desórdenes. Esto crea los dos problemas a la vez. La intervención reduce la protesta (variable omitida) y responde al temor de protesta (causalidad inversa). Una regresión ingenua puede encontrar que precios altos se asocian con poca protesta precisamente en las ciudades mejor gobernadas. Las series reunidas por Johnson y Tandeter (Johnson y Tandeter, 1990) y el trabajo de Florescano sobre el maíz (Florescano, 1969) permiten empezar la parte de precios; la parte de intervención exige actas.
 
-En Chile, una pregunta análoga de fines del siglo XIX y comienzos del XX vincula costo de la vida y protesta urbana. Cualquier regresión de movilizaciones sobre precios en ese período debe considerar al menos tres omisiones con signo discutible: la capacidad organizativa de sociedades obreras, la respuesta represiva y el ciclo del salitre, que movía a la vez empleo, ingresos fiscales y precios (el caso fiscal se estudia en B06). El ejercicio recomendable es llenar la tabla de signos para cada una antes de estimar, con un historiador del período al lado. Si dos omisiones empujan en direcciones opuestas, la conclusión honesta puede ser que el signo del sesgo total es desconocido.
+En Chile, una pregunta análoga de fines del siglo XIX y comienzos del XX vincula costo de la vida y protesta urbana. Cualquier regresión de movilizaciones sobre precios en ese período debe considerar al menos tres omisiones con signo discutible: la capacidad organizativa de sociedades obreras, la respuesta represiva y el ciclo del salitre, que movía a la vez empleo, ingresos fiscales y precios (el caso fiscal se estudia en [B06](../B06-economia-historica-y-fragilidad-fiscal/README.md)). El ejercicio recomendable es llenar la tabla de signos para cada una antes de estimar, con un historiador del período al lado. Si dos omisiones empujan en direcciones opuestas, la conclusión honesta puede ser que el signo del sesgo total es desconocido.
 
 ## 🛠️ Taller y ejercicios
 
@@ -376,7 +364,7 @@ La pendiente tiende a $\beta+\gamma\delta=0{,}3+(-2)(-0{,}05)=0{,}4$: sobreestim
 <details>
 <summary>Solución</summary>
 
-Primera: tomar un año anterior sin envío de tropas, por ejemplo 1740, seleccionar las diez villas más conflictivas entonces y medir cuánto bajaron hacia 1750. Esa caída estima la regresión a la media sin tratamiento. Segunda: comparar, dentro de 1760, las villas situadas justo por encima y justo por debajo del corte de selección; su regresión esperada es parecida y solo unas recibieron tropas, lo que anticipa la lógica de discontinuidad de C078. En ambos casos hay que comprobar además que la presencia de tropas no cambió la probabilidad de registrar motines.
+Primera: tomar un año anterior sin envío de tropas, por ejemplo 1740, seleccionar las diez villas más conflictivas entonces y medir cuánto bajaron hacia 1750. Esa caída estima la regresión a la media sin tratamiento. Segunda: comparar, dentro de 1760, las villas situadas justo por encima y justo por debajo del corte de selección; su regresión esperada es parecida y solo unas recibieron tropas, lo que anticipa la lógica de discontinuidad de [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md). En ambos casos hay que comprobar además que la presencia de tropas no cambió la probabilidad de registrar motines.
 
 </details>
 

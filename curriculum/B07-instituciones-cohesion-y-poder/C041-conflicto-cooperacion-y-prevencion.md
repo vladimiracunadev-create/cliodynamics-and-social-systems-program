@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** armar un registro histórico de conflictos, comparar explicaciones de por qué escalan o se contienen y evaluar con cuidado una afirmación sobre prevención.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Durante más de dos siglos, la frontera del Biobío combinó violencia e instituciones de negociación. Hubo malocas, campañas militares y alzamientos, y hubo también parlamentos: reuniones solemnes entre autoridades hispanas, y después republicanas, y representantes mapuches, con discursos, intérpretes, regalos y acuerdos sobre paso, comercio, cautivos y misiones. Alrededor de ellas existieron intermediarios, capitanes de amigos, comisarios de naciones y un comercio denso. La frontera fue, por largos periodos, un sistema que administraba el conflicto sin eliminarlo.
+
+Ese arreglo terminó con la ocupación estatal chilena de la Araucanía, desarrollada por etapas desde comienzos de la década de 1860 y completada hacia 1883, en coordinación temporal con la campaña argentina al otro lado de la cordillera. José Bengoa reconstruyó ese proceso dando lugar central a la historia y a la memoria mapuches, y mostró lo que la palabra «pacificación» ocultaba: guerra, destrucción de ganados y sementeras, hambre, epidemias y reducción a una fracción pequeña de las tierras (Bengoa, 1985).
+
+El caso plantea preguntas que ordenan la clase. Primera: ¿por qué fue posible durante tanto tiempo negociar, y por qué dejó de serlo? Una respuesta mira el equilibrio de fuerzas: ferrocarril, telégrafo, fusiles de repetición y un Estado con recursos cambiaron lo que cada parte podía esperar de una guerra. Otra mira los compromisos: un acuerdo con una sociedad políticamente descentralizada era difícil de sostener para ambos lados, y una promesa estatal de respetar tierras cada vez más valiosas era poco creíble. Una tercera mira el valor del objeto en disputa: cuando la tierra cerealera se volvió un negocio, lo que se ganaba conquistándola aumentó.
+
+Segunda pregunta: ¿qué contaríamos? Si construyes una base de «eventos violentos en la frontera, 1800-1900» con documentos estatales y prensa, obtendrás muchos malones y pocas quemas de sementeras por columnas del ejército descritas como tales. El vocabulario de la fuente clasifica antes que tú. Antes de seguir, escribe la definición de episodio que usarías para este caso, de manera que la violencia de cualquiera de las partes entre con la misma regla. Comprobarás que la definición es ya la mitad de la investigación.
+
 ## 🎯 Propósito
 
 El conflicto es visible y la cooperación, no. Una huelga general deja prensa, partes policiales y memoria; diez mil disputas por agua resueltas entre vecinos no dejan casi nada. Si se estudia el orden social solo a partir de sus rupturas, se termina con una teoría de por qué hay conflicto que ignora la pregunta simétrica: por qué la mayor parte de los conflictos posibles no llega a ser violenta.
@@ -42,29 +52,7 @@ Al finalizar la clase podrás:
 5. **Evaluar** un modelo de predicción de eventos raros con métricas adecuadas y tasa base.
 6. **Formular** una afirmación de prevención con contrafactual explícito y resultado observable.
 
-**Prerrequisitos:** series temporales y validación (C024), legitimidad, confianza y cohesión (C038) y distribución de poder y representación (C040).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: parlamentos y guerras en la frontera | 20 |
-| 2 | Conceptos: episodio, escalada, compromiso, tasa base | 25 |
-| 3 | Desarrollo: teorías, cooperación, datos de eventos, predicción | 45 |
-| 4 | Ejemplo trabajado: construir un conteo desde recortes ficticios | 25 |
-| 5 | Balance de evidencia y lectura chilena y regional | 20 |
-| 6 | Cierre: asignación del registro de episodios | 15 |
-| Práctica | Sesgo de cobertura en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-Durante más de dos siglos, la frontera del Biobío combinó violencia e instituciones de negociación. Hubo malocas, campañas militares y alzamientos, y hubo también parlamentos: reuniones solemnes entre autoridades hispanas, y después republicanas, y representantes mapuches, con discursos, intérpretes, regalos y acuerdos sobre paso, comercio, cautivos y misiones. Alrededor de ellas existieron intermediarios, capitanes de amigos, comisarios de naciones y un comercio denso. La frontera fue, por largos periodos, un sistema que administraba el conflicto sin eliminarlo.
-
-Ese arreglo terminó con la ocupación estatal chilena de la Araucanía, desarrollada por etapas desde comienzos de la década de 1860 y completada hacia 1883, en coordinación temporal con la campaña argentina al otro lado de la cordillera. José Bengoa reconstruyó ese proceso dando lugar central a la historia y a la memoria mapuches, y mostró lo que la palabra «pacificación» ocultaba: guerra, destrucción de ganados y sementeras, hambre, epidemias y reducción a una fracción pequeña de las tierras (Bengoa, 1985).
-
-El caso plantea preguntas que ordenan la clase. Primera: ¿por qué fue posible durante tanto tiempo negociar, y por qué dejó de serlo? Una respuesta mira el equilibrio de fuerzas: ferrocarril, telégrafo, fusiles de repetición y un Estado con recursos cambiaron lo que cada parte podía esperar de una guerra. Otra mira los compromisos: un acuerdo con una sociedad políticamente descentralizada era difícil de sostener para ambos lados, y una promesa estatal de respetar tierras cada vez más valiosas era poco creíble. Una tercera mira el valor del objeto en disputa: cuando la tierra cerealera se volvió un negocio, lo que se ganaba conquistándola aumentó.
-
-Segunda pregunta: ¿qué contaríamos? Si construyes una base de «eventos violentos en la frontera, 1800-1900» con documentos estatales y prensa, obtendrás muchos malones y pocas quemas de sementeras por columnas del ejército descritas como tales. El vocabulario de la fuente clasifica antes que tú. Antes de seguir, escribe la definición de episodio que usarías para este caso, de manera que la violencia de cualquiera de las partes entre con la misma regla. Comprobarás que la definición es ya la mitad de la investigación.
+**Prerrequisitos:** series temporales y validación ([C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)), legitimidad, confianza y cohesión ([C038](../B07-instituciones-cohesion-y-poder/C038-legitimidad-confianza-y-cohesion.md)) y distribución de poder y representación ([C040](../B07-instituciones-cohesion-y-poder/C040-distribucion-de-poder-y-representacion.md)).
 
 ## 🧩 Conceptos clave
 
@@ -96,7 +84,7 @@ La pregunta inversa tiene su propia tradición. Robert Axelrod mostró, con torn
 
 Elinor Ostrom estudió cómo comunidades reales resuelven esos problemas en torno a bosques, pesquerías, pastos y sistemas de riego, algunos durante siglos, sin privatización ni mando estatal directo. De los casos duraderos extrajo principios de diseño: límites claros, correspondencia entre reglas y condiciones locales, participación en la modificación de las reglas, vigilancia responsable ante los usuarios, sanciones graduadas, instancias baratas de resolución de conflictos, reconocimiento externo del derecho a organizarse y anidamiento en sistemas mayores (Ostrom, 1990). Su trabajo convirtió la cooperación en un objeto empírico.
 
-Ambas tradiciones sugieren dónde puede romperse el orden: cuando se acorta el horizonte temporal, cuando entran actores que no volverán, cuando cae la capacidad de observar o cuando una autoridad externa anula las reglas locales sin reemplazar sus funciones. Los modelos formales de cooperación se desarrollan en C057 y su erosión, en C101.
+Ambas tradiciones sugieren dónde puede romperse el orden: cuando se acorta el horizonte temporal, cuando entran actores que no volverán, cuando cae la capacidad de observar o cuando una autoridad externa anula las reglas locales sin reemplazar sus funciones. Los modelos formales de cooperación se desarrollan en [C057](../B10-agentes-redes-e-inteligencia-artificial/C057-teoria-de-juegos-y-cooperacion.md) y su erosión, en [C101](../B13-evolucion-cultural-y-seleccion-multinivel/C101-normas-confianza-y-colapso-de-la-cooperacion.md).
 
 ```mermaid
 flowchart TD
@@ -130,13 +118,13 @@ Los episodios graves son raros, y eso cambia la estadística. Gary King y Langch
 
 Más fundamental es la diferencia entre significación y capacidad predictiva. Michael Ward, Brian Greenhill y Kristin Bakke tomaron modelos influyentes de inicio de guerra civil y mostraron que variables estadísticamente significativas aportaban muy poco a la predicción fuera de muestra, con consecuencias serias si esos coeficientes se usaban para orientar políticas (Ward, Greenhill y Bakke, 2010). Para la cliodinámica, que aspira a identificar condiciones de inestabilidad, la lección es directa: toda variable propuesta debe evaluarse por cuánto mejora la anticipación sobre la tasa base y sobre modelos triviales, como «habrá conflicto donde hubo conflicto reciente».
 
-Las métricas acompañan. Con eventos raros se reportan sensibilidad (qué fracción de los episodios se anticipó), precisión (qué fracción de las alarmas acertó) y calibración (si donde se dijo 10 % ocurrió alrededor de una de cada diez veces). La exactitud global no informa. Estos temas se amplían en C088.
+Las métricas acompañan. Con eventos raros se reportan sensibilidad (qué fracción de los episodios se anticipó), precisión (qué fracción de las alarmas acertó) y calibración (si donde se dijo 10 % ocurrió alrededor de una de cada diez veces). La exactitud global no informa. Estos temas se amplían en [C088](../B10-agentes-redes-e-inteligencia-artificial/C088-aprendizaje-automatico-para-conflicto.md).
 
 ### Frontera: prevención, uso y límites
 
 Evaluar prevención es especialmente difícil porque el éxito produce una ausencia. Tres diseños ayudan. Comparar lugares que adoptaron una institución de mediación en fechas distintas, con sus tendencias previas. Estudiar resultados intermedios que la teoría predice, como disputas llevadas a arbitraje o duración de los episodios ya iniciados. Y examinar la severidad condicional: quizá la institución no reduce el número de huelgas y sí la proporción que termina con muertos.
 
-Hay además una cuestión de uso. Los modelos de riesgo de conflicto pueden servir para asignar mediadores, ayuda o atención sanitaria, y pueden servir a gobiernos para anticiparse a una protesta legítima y sofocarla. El mismo mapa de calor es compatible con ambos destinos. La práctica responsable trabaja con unidades agregadas, evita cualquier producto que puntúe personas o identifique organizadores, publica métodos y errores y discute quién tendrá acceso a los resultados. Esta discusión continúa la de ética de C006.
+Hay además una cuestión de uso. Los modelos de riesgo de conflicto pueden servir para asignar mediadores, ayuda o atención sanitaria, y pueden servir a gobiernos para anticiparse a una protesta legítima y sofocarla. El mismo mapa de calor es compatible con ambos destinos. La práctica responsable trabaja con unidades agregadas, evita cualquier producto que puntúe personas o identifique organizadores, publica métodos y errores y discute quién tendrá acceso a los resultados. Esta discusión continúa la de ética de [C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md).
 
 Un último límite afecta a la forma misma de las bases. Un registro de episodios organiza el pasado en filas con fecha de inicio y de término, y esa estructura favorece conflictos que estallan y se cierran. Las formas lentas, como la pérdida gradual de tierras por deudas, litigios y cercos, o el hostigamiento sostenido a una organización, pueden producir más daño que muchos motines y no generar ninguna fila. Quien use datos de eventos para hablar del nivel de conflicto de una sociedad debería añadir, al menos, una fuente sensible a procesos: expedientes judiciales por tierras, series de desalojos, peticiones reiteradas ante una misma autoridad.
 

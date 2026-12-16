@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** leer una red básica, explicar por qué un rumor y una protesta no se propagan igual y pedir la evidencia que falta antes de aceptar la palabra «contagio».
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En la Florencia de comienzos del siglo XV una familia sin el linaje más antiguo ni, al principio, la mayor riqueza acabó organizando el partido dominante de la ciudad. John Padgett y Christopher Ansell reconstruyeron a partir de fuentes y de historiografía los matrimonios, créditos, sociedades comerciales, patronazgos y amistades entre las familias de la élite florentina, y propusieron que la fuerza de los Médici residía en la forma de esas relaciones: conectaban entre sí grupos que no se conectaban de otra manera, de modo que sus aliados dependían de ellos para coordinarse (Padgett y Ansell, 1993).
+
+El grafo de matrimonios de ese estudio se ha convertido en uno de los ejemplos canónicos de los cursos de redes, porque la lección se ve. Los Médici no solo tienen muchos lazos; están en una proporción muy alta de los caminos más cortos entre otras familias. Sus rivales oligárquicos, más densamente entrelazados entre sí, eran individualmente redundantes. La medida llamada intermediación parece explicar un hecho político.
+
+Antes de aceptar esa lectura, conviene notar lo que el propio artículo cuida y lo que la versión de manual suele perder. Padgett y Ansell no sostienen que una medida de centralidad produjera el ascenso. Argumentan que distintos tipos de lazo vinculaban a los Médici con grupos sociales distintos, que esos grupos no se reconocían entre sí como aliados y que Cosme actuaba de manera deliberadamente ambigua frente a cada uno. El mecanismo combina estructura, tipo de relación y conducta. Si se colapsan todos los lazos en un solo grafo, el hallazgo se empobrece; si se toma solo el grafo matrimonial, se elige la capa que mejor conviene a la historia.
+
+Hay además una pregunta de fuentes. Sabemos mucho de los Médici porque ganaron. Sus archivos se conservaron, sus corresponsales fueron estudiados y generaciones de historiadores rastrearon sus relaciones. Parte de la centralidad medida podría ser centralidad documental.
+
+Para el laboratorio de sociedad artificial que construimos en este bloque, el caso plantea la tarea de esta clase. En [C055](../B10-agentes-redes-e-inteligencia-artificial/C055-modelos-basados-en-agentes.md) los agentes interactuaban con sus vecinos de cuadrícula. Ahora les daremos una red, y comprobaremos que la misma regla de conducta produce desenlaces opuestos según cómo esté cableada la sociedad.
+
 ## 🎯 Propósito
 
 Una noticia de la caída de una junta, una técnica de amalgamación de plata, una consigna de huelga, una cepa de viruela y una manera de redactar constituciones tienen poco en común salvo esto: llegaron a unos lugares antes que a otros, y el orden de llegada dependió en parte de quién estaba conectado con quién. El lenguaje de redes permite convertir esa intuición en objetos que se miden y en predicciones que pueden fallar.
@@ -43,31 +55,7 @@ Al finalizar la clase podrás:
 6. **Aplicar** una prueba de permutación para evaluar si el orden de adopción está alineado con la red.
 7. **Evaluar** cómo la supervivencia selectiva de fuentes puede fabricar centralidad.
 
-**Prerrequisitos:** matrices y redes sociales (C018), probabilidad e intervalos (C022) y modelos basados en agentes (C055). Es útil haber visto autocorrelación espacial y el problema de Galton (C080). El contagio regional de protestas tiene tratamiento sustantivo propio en C108.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: la familia que estaba en el medio | 20 |
-| 2 | Conceptos: lazo, centralidad, mundo pequeño, contagios, homofilia | 25 |
-| 3 | Desarrollo: genealogía, topologías, mecanismos, identificación, fuentes | 45 |
-| 4 | Ejemplo trabajado: ocho pueblos y un atajo | 25 |
-| 5 | Balance de evidencia y lectura desde Chile | 20 |
-| 6 | Cierre: la red dentro del laboratorio del bloque | 15 |
-| Práctica | Simulación de dos contagios y taller de reconstrucción | 120 |
-
-## 🏛️ Caso de apertura
-
-En la Florencia de comienzos del siglo XV una familia sin el linaje más antiguo ni, al principio, la mayor riqueza acabó organizando el partido dominante de la ciudad. John Padgett y Christopher Ansell reconstruyeron a partir de fuentes y de historiografía los matrimonios, créditos, sociedades comerciales, patronazgos y amistades entre las familias de la élite florentina, y propusieron que la fuerza de los Médici residía en la forma de esas relaciones: conectaban entre sí grupos que no se conectaban de otra manera, de modo que sus aliados dependían de ellos para coordinarse (Padgett y Ansell, 1993).
-
-El grafo de matrimonios de ese estudio se ha convertido en uno de los ejemplos canónicos de los cursos de redes, porque la lección se ve. Los Médici no solo tienen muchos lazos; están en una proporción muy alta de los caminos más cortos entre otras familias. Sus rivales oligárquicos, más densamente entrelazados entre sí, eran individualmente redundantes. La medida llamada intermediación parece explicar un hecho político.
-
-Antes de aceptar esa lectura, conviene notar lo que el propio artículo cuida y lo que la versión de manual suele perder. Padgett y Ansell no sostienen que una medida de centralidad produjera el ascenso. Argumentan que distintos tipos de lazo vinculaban a los Médici con grupos sociales distintos, que esos grupos no se reconocían entre sí como aliados y que Cosme actuaba de manera deliberadamente ambigua frente a cada uno. El mecanismo combina estructura, tipo de relación y conducta. Si se colapsan todos los lazos en un solo grafo, el hallazgo se empobrece; si se toma solo el grafo matrimonial, se elige la capa que mejor conviene a la historia.
-
-Hay además una pregunta de fuentes. Sabemos mucho de los Médici porque ganaron. Sus archivos se conservaron, sus corresponsales fueron estudiados y generaciones de historiadores rastrearon sus relaciones. Parte de la centralidad medida podría ser centralidad documental.
-
-Para el laboratorio de sociedad artificial que construimos en este bloque, el caso plantea la tarea de esta clase. En C055 los agentes interactuaban con sus vecinos de cuadrícula. Ahora les daremos una red, y comprobaremos que la misma regla de conducta produce desenlaces opuestos según cómo esté cableada la sociedad.
+**Prerrequisitos:** matrices y redes sociales ([C018](../B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md)), probabilidad e intervalos ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)) y modelos basados en agentes ([C055](../B10-agentes-redes-e-inteligencia-artificial/C055-modelos-basados-en-agentes.md)). Es útil haber visto autocorrelación espacial y el problema de Galton ([C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md)). El contagio regional de protestas tiene tratamiento sustantivo propio en [C108](../B14-guerra-revolucion-y-colapso/C108-contagio-regional-y-olas-de-protesta.md).
 
 ## 🧩 Conceptos clave
 
@@ -93,7 +81,7 @@ La segunda, del mismo autor, se refiere a la acción y ya no a la información. 
 
 La tercera idea es de Duncan Watts y Steven Strogatz. Partiendo de un anillo en que cada nodo se conecta con sus vecinos más próximos, mostraron que reconectar al azar una fracción muy pequeña de lazos desploma la distancia media entre nodos mientras el agrupamiento local apenas cambia (Watts y Strogatz, 1998). Basta un puñado de atajos para que un mundo de aldeas se vuelva, en cuanto a distancias, un mundo pequeño. La analogía histórica inmediata es el telégrafo, la línea de vapores o el ferrocarril.
 
-A estas tres se suele añadir la de Albert-László Barabási y Réka Albert sobre redes que crecen por conexión preferencial: si los nodos nuevos se enlazan con mayor probabilidad a los que ya tienen muchos lazos, emerge una distribución de grados muy desigual, con unos pocos centros (Barabási y Albert, 1999). La idea ha sido enormemente influyente y también sobreaplicada; un examen de cerca de un millar de redes empíricas encontró que la estructura libre de escala en sentido estricto es poco común, y que las redes sociales en particular la exhiben débilmente en el mejor de los casos (Broido y Clauset, 2019). Para un historiador, la moraleja es no presumir una ley de potencias porque haya una capital y muchos pueblos, asunto que se trata con detalle en C075.
+A estas tres se suele añadir la de Albert-László Barabási y Réka Albert sobre redes que crecen por conexión preferencial: si los nodos nuevos se enlazan con mayor probabilidad a los que ya tienen muchos lazos, emerge una distribución de grados muy desigual, con unos pocos centros (Barabási y Albert, 1999). La idea ha sido enormemente influyente y también sobreaplicada; un examen de cerca de un millar de redes empíricas encontró que la estructura libre de escala en sentido estricto es poco común, y que las redes sociales en particular la exhiben débilmente en el mejor de los casos (Broido y Clauset, 2019). Para un historiador, la moraleja es no presumir una ley de potencias porque haya una capital y muchos pueblos, asunto que se trata con detalle en [C075](../B03-matematicas-para-sistemas-sociales/C075-leyes-de-potencia-colas-pesadas-y-escalamiento.md).
 
 ### De la fuente al grafo: cinco decisiones que ya son teoría
 
@@ -153,7 +141,7 @@ Cosma Shalizi y Andrew Thomas mostraron que, con datos observacionales de redes,
 
 ### Frontera: redes parciales, temporales y de orden superior
 
-Tres líneas activas merecen mención. La primera es la reconstrucción de redes incompletas con modelos probabilísticos que tratan cada lazo como incierto y propagan esa incertidumbre a las medidas; obliga a declarar un modelo de por qué faltan lazos, problema hermano del de los valores faltantes en C010.
+Tres líneas activas merecen mención. La primera es la reconstrucción de redes incompletas con modelos probabilísticos que tratan cada lazo como incierto y propagan esa incertidumbre a las medidas; obliga a declarar un modelo de por qué faltan lazos, problema hermano del de los valores faltantes en [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md).
 
 La segunda son las redes temporales, donde la unidad es el contacto fechado. Sobre ellas, la distancia se redefine como tiempo mínimo de llegada respetando el orden de eventos, y dos nodos vecinos en el grafo agregado pueden ser mutuamente inalcanzables.
 
@@ -255,7 +243,7 @@ Lee primero las columnas del contagio simple. El alcance se mantiene cerca de un
 
 Lee después el contagio complejo. En el anillo intacto, cuatro focos contiguos bastan para recorrerlo entero, paso a paso. Con apenas un 1 % de reconexión ya solo se completa en una minoría de las réplicas, y con un 5 % deja de completarse. Cuando $p$ crece hasta destruir el agrupamiento local, el alcance medio y el porcentaje de réplicas completas se desploman: la red está «más conectada» en el sentido de tener distancias cortas y es peor para difundir algo que necesita confirmación. La columna de semanas de esta mitad debe leerse junto con la de alcance, porque un proceso que muere pronto también termina pronto.
 
-La aserción dentro del bucle es un invariante: reconectar no debe crear ni destruir lazos. Es el equivalente en redes de la conservación del censo en C055. Para extender la práctica, cambia el umbral a 2, coloca los cuatro focos en nodos aleatorios o elimina al azar el 20 % de los lazos *después* de correr la difusión y recalcula qué nodo parece más central, que es una manera de simular lo que hace un archivo incompleto.
+La aserción dentro del bucle es un invariante: reconectar no debe crear ni destruir lazos. Es el equivalente en redes de la conservación del censo en [C055](../B10-agentes-redes-e-inteligencia-artificial/C055-modelos-basados-en-agentes.md). Para extender la práctica, cambia el umbral a 2, coloca los cuatro focos en nodos aleatorios o elimina al azar el 20 % de los lazos *después* de correr la difusión y recalcula qué nodo parece más central, que es una manera de simular lo que hace un archivo incompleto.
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
@@ -275,7 +263,7 @@ La geografía chilena es un experimento de topología. Durante siglos el territo
 
 El ejercicio tiene trampas locales que ilustran bien la clase. Las oficinas unidas por una misma línea férrea solían pertenecer a distritos con condiciones laborales parecidas, de modo que la red está contaminada por homofilia. Las huelgas solían coincidir con caídas del precio del salitre, un golpe común. Y la fuente principal sobre muchos conflictos es la prensa o la correspondencia de autoridades, que registraba con más detalle lo ocurrido cerca de ciudades con imprenta y guarnición. Las tres rivales del diagrama están presentes a la vez.
 
-A escala continental, la circulación de noticias durante la crisis de 1808 a 1810 ofrece otro caso natural: juntas formadas en distintas capitales con meses de diferencia, conectadas por barcos, correos y corresponsales. La correspondencia permite a veces fechar la llegada de la noticia por separado de la fecha de la acción, que es exactamente la separación que el ejemplo trabajado mostró como decisiva. El caso de las independencias como guerra y colapso se desarrolla en B14.
+A escala continental, la circulación de noticias durante la crisis de 1808 a 1810 ofrece otro caso natural: juntas formadas en distintas capitales con meses de diferencia, conectadas por barcos, correos y corresponsales. La correspondencia permite a veces fechar la llegada de la noticia por separado de la fecha de la acción, que es exactamente la separación que el ejemplo trabajado mostró como decisiva. El caso de las independencias como guerra y colapso se desarrolla en [B14](../B14-guerra-revolucion-y-colapso/README.md).
 
 ## 🛠️ Taller y ejercicios
 

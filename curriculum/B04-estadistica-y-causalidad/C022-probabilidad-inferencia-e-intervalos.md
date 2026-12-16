@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** leer un intervalo de confianza sin atribuirle cosas que no dice, y notar cuándo está demasiado angosto porque los datos se parecen entre sí.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Una estudiante quiere saber si los años caros tienen más motines en una villa sintética de la que dispone de sesenta años de registros. Empieza por definir «año caro» como aquel cuyo precio supera la mediana. No encuentra gran cosa. Prueba con el cuartil superior. Mejor. Prueba con «precio 20 % por encima del promedio de los tres años anteriores». Peor. Con el promedio de los cinco anteriores. Mejor. Descubre después que si cuenta los motines del año siguiente en lugar de los del mismo año, la diferencia crece. Y que si excluye la década en que hubo guerra, porque la guerra es un caso aparte, el valor p baja a 0,03.
+
+Al cabo de una tarde tiene un resultado: «Los años en que el precio superó en 20 % el promedio de los cinco anteriores fueron seguidos de significativamente más motines ($p=0{,}03$), excluido el período bélico». Cada decisión fue razonable cuando la tomó. Ninguna fue deshonesta. Y el valor p que informa es falso.
+
+Es falso en un sentido preciso. Un valor p de 0,03 significa que, *si no hubiera relación y se hubiera realizado exactamente este análisis, fijado de antemano*, un resultado al menos tan extremo aparecería tres veces de cada cien. Pero el análisis no estaba fijado. La estudiante habría informado cualquiera de varias decenas de combinaciones si alguna hubiese dado por debajo de 0,05. La probabilidad relevante es la de que **alguna** de esas combinaciones dé 0,03 o menos cuando no hay nada, y esa probabilidad puede ser diez veces mayor.
+
+Simmons, Nelson y Simonsohn mostraron este mecanismo con datos experimentales: un puñado de grados de libertad de apariencia inocente permite presentar como significativa casi cualquier cosa (Simmons, Nelson y Simonsohn, 2011). Gelman y Loken añadieron que ni siquiera hace falta probar muchas cosas: basta con que la elección del análisis dependa de los datos, de modo que con otros datos se hubiera elegido otro, lo que llamaron el jardín de los senderos que se bifurcan (Gelman y Loken, 2014).
+
+La historia cuantitativa es especialmente vulnerable. Los datos existen antes que la pregunta, el investigador suele conocer los episodios de memoria antes de codificarlos y casi toda exclusión tiene una justificación historiográfica disponible. Esta clase termina, por eso, con un preregistro.
+
 ## 🎯 Propósito
 
 En las tres clases anteriores describimos, correlacionamos y ajustamos una recta. En todas quedó flotando la misma pregunta: **¿podría este resultado haber salido por casualidad?** Diez años de carestía con seis motines suena a mucho. Pero con diez años, ¿cuánto es mucho?
@@ -45,37 +57,13 @@ Al finalizar la clase podrás:
 6. **Distinguir** incertidumbre muestral, incertidumbre de medición e incertidumbre de modelo en un resultado concreto.
 7. **Redactar** un preregistro de media página para la pregunta del trigo.
 
-**Prerrequisitos:** estadística descriptiva (C019), correlación y covarianza (C020), regresión lineal y residuos (C021). La noción de proceso estocástico se introdujo en C076 y la de valores faltantes en C010.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: veinte formas de definir un año caro | 20 |
-| 2 | Conceptos: intervalo, valor p, dependencia, multiplicidad | 25 |
-| 3 | Desarrollo: origen, cobertura, permutación, bootstrap, búsqueda | 45 |
-| 4 | Ejemplo trabajado: cuarenta años de Trigales | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del preregistro | 15 |
-| Práctica | Cobertura simulada en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-Una estudiante quiere saber si los años caros tienen más motines en una villa sintética de la que dispone de sesenta años de registros. Empieza por definir «año caro» como aquel cuyo precio supera la mediana. No encuentra gran cosa. Prueba con el cuartil superior. Mejor. Prueba con «precio 20 % por encima del promedio de los tres años anteriores». Peor. Con el promedio de los cinco anteriores. Mejor. Descubre después que si cuenta los motines del año siguiente en lugar de los del mismo año, la diferencia crece. Y que si excluye la década en que hubo guerra, porque la guerra es un caso aparte, el valor p baja a 0,03.
-
-Al cabo de una tarde tiene un resultado: «Los años en que el precio superó en 20 % el promedio de los cinco anteriores fueron seguidos de significativamente más motines ($p=0{,}03$), excluido el período bélico». Cada decisión fue razonable cuando la tomó. Ninguna fue deshonesta. Y el valor p que informa es falso.
-
-Es falso en un sentido preciso. Un valor p de 0,03 significa que, *si no hubiera relación y se hubiera realizado exactamente este análisis, fijado de antemano*, un resultado al menos tan extremo aparecería tres veces de cada cien. Pero el análisis no estaba fijado. La estudiante habría informado cualquiera de varias decenas de combinaciones si alguna hubiese dado por debajo de 0,05. La probabilidad relevante es la de que **alguna** de esas combinaciones dé 0,03 o menos cuando no hay nada, y esa probabilidad puede ser diez veces mayor.
-
-Simmons, Nelson y Simonsohn mostraron este mecanismo con datos experimentales: un puñado de grados de libertad de apariencia inocente permite presentar como significativa casi cualquier cosa (Simmons, Nelson y Simonsohn, 2011). Gelman y Loken añadieron que ni siquiera hace falta probar muchas cosas: basta con que la elección del análisis dependa de los datos, de modo que con otros datos se hubiera elegido otro, lo que llamaron el jardín de los senderos que se bifurcan (Gelman y Loken, 2014).
-
-La historia cuantitativa es especialmente vulnerable. Los datos existen antes que la pregunta, el investigador suele conocer los episodios de memoria antes de codificarlos y casi toda exclusión tiene una justificación historiográfica disponible. Esta clase termina, por eso, con un preregistro.
+**Prerrequisitos:** estadística descriptiva ([C019](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md)), correlación y covarianza ([C020](../B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md)), regresión lineal y residuos ([C021](../B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md)). La noción de proceso estocástico se introdujo en [C076](../B03-matematicas-para-sistemas-sociales/C076-procesos-estocasticos-y-cadenas-de-markov.md) y la de valores faltantes en [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md).
 
 ## 🧩 Conceptos clave
 
 **Modelo de probabilidad.** Es la descripción de cómo podrían variar los datos si el proceso que los generó se repitiera. *Definición operacional:* una regla explícita, en fórmulas o en código, que produce conjuntos de datos sintéticos comparables con el observado. *Contraejemplo:* decir «los motines tienen un componente aleatorio» sin especificar si los años son independientes no es un modelo de probabilidad, y de esa especificación dependerá el intervalo.
 
-**Intervalo de confianza.** Es un rango calculado con un procedimiento que contiene el valor verdadero en una fracción fijada de las repeticiones. *Definición operacional:* un procedimiento tiene cobertura del 95 % si, aplicado a muchas muestras generadas por el modelo, el 95 % de los intervalos resultantes contiene el parámetro (Neyman, 1937). *Contraejemplo:* «hay un 95 % de probabilidad de que el efecto esté entre 0,06 y 0,74» no es lo que afirma un intervalo de confianza; esa frase requiere un análisis bayesiano, materia de C077.
+**Intervalo de confianza.** Es un rango calculado con un procedimiento que contiene el valor verdadero en una fracción fijada de las repeticiones. *Definición operacional:* un procedimiento tiene cobertura del 95 % si, aplicado a muchas muestras generadas por el modelo, el 95 % de los intervalos resultantes contiene el parámetro (Neyman, 1937). *Contraejemplo:* «hay un 95 % de probabilidad de que el efecto esté entre 0,06 y 0,74» no es lo que afirma un intervalo de confianza; esa frase requiere un análisis bayesiano, materia de [C077](../B04-estadistica-y-causalidad/C077-inferencia-bayesiana-para-datos-historicos-escasos.md).
 
 **Valor p.** Es la probabilidad, calculada bajo una hipótesis nula y un análisis dados, de obtener un estadístico al menos tan extremo como el observado. *Definición operacional:* se especifican la nula, el estadístico y la dirección, y se computa la fracción de realizaciones nulas que igualan o superan lo observado. *Contraejemplo:* $p=0{,}03$ no significa que haya 3 % de probabilidad de que la nula sea cierta (Wasserstein y Lazar, 2016).
 
@@ -137,7 +125,7 @@ donde $\sigma^2$ es la varianza de $y_t$. Con $\rho=0$ recuperamos la fórmula h
 
 Para construir intervalos en esta situación, Efron había propuesto el bootstrap para observaciones independientes (Efron, 1979) y Künsch lo extendió a series estacionarias remuestreando **bloques** de observaciones consecutivas (Künsch, 1989). Cada bloque conserva la dependencia de corto plazo en su interior. La longitud del bloque es una decisión: demasiado corta se parece al bootstrap ingenuo, demasiado larga deja muy pocos bloques distintos. Lo razonable es informar el resultado para dos o tres longitudes.
 
-La misma enfermedad tiene una versión espacial, villas vecinas que se amotinan juntas, que se trata en C080, y una versión de panel, unidades observadas repetidamente, que se trata en C023.
+La misma enfermedad tiene una versión espacial, villas vecinas que se amotinan juntas, que se trata en [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md), y una versión de panel, unidades observadas repetidamente, que se trata en [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md).
 
 ### Multiplicidad y preregistro
 
@@ -321,7 +309,7 @@ Para Chile, la dependencia temporal es el problema dominante en casi cualquier s
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): el preregistro del trigo.** Modifica el generador de C019 para producir ciento veinte años de precios y motines. Divide la serie en dos tramos de sesenta años. Tienes cuarenta y cinco minutos para explorar el primer tramo con total libertad. Después escribe un preregistro de media página: definición de año caro, rezago, exclusiones, estadístico, tipo de intervalo, predicción y resultado que considerarías contrario a la hipótesis. Entrégalo a tu pareja, que ejecuta tu plan sobre el segundo tramo sin modificarlo. Comparen la estimación exploratoria con la confirmatoria y discutan la diferencia. Guarda el documento: se ampliará en las clases siguientes del bloque.
+**Taller (120 minutos, en parejas): el preregistro del trigo.** Modifica el generador de [C019](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md) para producir ciento veinte años de precios y motines. Divide la serie en dos tramos de sesenta años. Tienes cuarenta y cinco minutos para explorar el primer tramo con total libertad. Después escribe un preregistro de media página: definición de año caro, rezago, exclusiones, estadístico, tipo de intervalo, predicción y resultado que considerarías contrario a la hipótesis. Entrégalo a tu pareja, que ejecuta tu plan sobre el segundo tramo sin modificarlo. Comparen la estimación exploratoria con la confirmatoria y discutan la diferencia. Guarda el documento: se ampliará en las clases siguientes del bloque.
 
 **Ejercicio 1 (básico).** En 25 años caros hubo motín en 10 y en 75 años corrientes en 15. Calcula la diferencia de proporciones y su intervalo aproximado al 95 % bajo independencia.
 
@@ -370,7 +358,7 @@ Observará $0{,}40\cdot 0{,}90=0{,}36$ en años caros y $0{,}20\cdot 0{,}60=0{,}
 
 ## ⚠️ Errores frecuentes
 
-**Leer el intervalo de confianza como probabilidad sobre el parámetro.** La garantía es del procedimiento en repeticiones. Para afirmar probabilidades sobre el efecto hace falta otro marco, el de C077.
+**Leer el intervalo de confianza como probabilidad sobre el parámetro.** La garantía es del procedimiento en repeticiones. Para afirmar probabilidades sobre el efecto hace falta otro marco, el de [C077](../B04-estadistica-y-causalidad/C077-inferencia-bayesiana-para-datos-historicos-escasos.md).
 
 **Tratar años consecutivos como independientes.** Es el error con mayor impacto en historia cuantitativa. Antes de informar un error estándar, calcula la autocorrelación de los residuos.
 

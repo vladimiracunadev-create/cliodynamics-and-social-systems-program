@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** elegir la medida de edades que corresponde a una pregunta y distinguir entre un grupo de edad y una generación.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Imagina tres fotografías de Chile tomadas con medio siglo de separación aproximada. En la de 1920, la pirámide de población tiene la forma que le da nombre: una base ancha de niños, escalones que se estrechan con rapidez por la mortalidad y una punta delgada de personas mayores. En la de 1970, la base sigue siendo muy ancha, incluso más: la mortalidad infantil ha caído, sobreviven muchos más niños y la fecundidad apenas está comenzando su descenso fuerte. [Alrededor de cuatro de cada diez chilenos tienen menos de quince años](https://en.wikipedia.org/wiki/Demographics_of_Chile). En la de comienzos de la década de 2020, la figura se parece más a una columna con la base contraída: los menores de quince años rondan la quinta parte o menos, y los mayores de sesenta y cinco se acercan a una séptima parte de la población.
+
+Ahora lee tres frases que podrían aparecer en tres libros de historia. La primera: «La movilización estudiantil y campesina de los años sesenta y setenta fue la expresión política de una sociedad extraordinariamente joven». La segunda: «El crecimiento económico de fines del siglo XX se benefició de un bono demográfico». La tercera: «Las protestas de 2011 y de 2019 fueron protagonizadas por jóvenes».
+
+Las tres invocan la edad, y las tres hacen cosas diferentes con ella. La primera propone que la *composición* de la población contribuyó a causar un nivel de movilización. La segunda propone que la *proporción en edad de trabajar* amplió una posibilidad económica cuyo aprovechamiento dependió de otras condiciones. La tercera describe *quiénes participaron*, y puede ser verdadera sin que la estructura por edades tenga ningún papel explicativo: en 2019 la proporción de jóvenes en Chile era considerablemente menor que en 1970. Si la abundancia de jóvenes fuese una condición necesaria de la protesta masiva, la tercera frase sería una dificultad seria para la primera.
+
+Antes de seguir, intenta escribir para cada frase qué comparación la pondría a prueba. Para la primera necesitarías otras décadas u otros países con estructuras similares y niveles distintos de movilización. Para la segunda, una descomposición del crecimiento que separe cuánto se debe a que hubo más trabajadores por habitante. Para la tercera, datos de participación por edad comparados con la composición de la población adulta. Esta clase entrega las medidas para hacer esas comparaciones y los motivos para desconfiar de los atajos.
+
 ## 🎯 Propósito
 
 Dos sociedades con el mismo número de habitantes pueden ser mundos distintos. En una, cuatro de cada diez personas no han cumplido quince años, las escuelas se desbordan y cada año llega al mercado de trabajo una generación mayor que la anterior. En la otra, menos de dos de cada diez son niños, las pensiones dominan la discusión fiscal y cada generación que se jubila es más grande que la que la reemplaza. La población total no informa de nada de esto. La estructura por edades sí.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** la hipótesis del abultamiento juvenil en su versión fuerte, con sus mecanismos, su evidencia y sus rivales.
 7. **Escribir** una conclusión sobre edades y conflicto que declare denominador, horizonte y condiciones intermedias.
 
-**Prerrequisitos:** demografía histórica (C025), magnitudes, tasas y unidades (C013) y correlación y covarianza (C020). Conviene haber visto panel y efectos fijos (C023) para seguir la discusión de diseños.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: la pirámide chilena antes y después | 20 |
-| 2 | Conceptos: cohorte, dependencia, abultamiento, inercia, atracción por dígitos | 25 |
-| 3 | Desarrollo: origen, mecanismos, medición, hipótesis juvenil y frontera | 45 |
-| 4 | Ejemplo trabajado: la misma proporción juvenil, dos sociedades | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: instrucciones del taller | 15 |
-| Práctica | Proyección e índice de Whipple en Python, taller y ejercicios | 120 |
-
-## 🏛️ Caso de apertura
-
-Imagina tres fotografías de Chile tomadas con medio siglo de separación aproximada. En la de 1920, la pirámide de población tiene la forma que le da nombre: una base ancha de niños, escalones que se estrechan con rapidez por la mortalidad y una punta delgada de personas mayores. En la de 1970, la base sigue siendo muy ancha, incluso más: la mortalidad infantil ha caído, sobreviven muchos más niños y la fecundidad apenas está comenzando su descenso fuerte. [Alrededor de cuatro de cada diez chilenos tienen menos de quince años](https://en.wikipedia.org/wiki/Demographics_of_Chile). En la de comienzos de la década de 2020, la figura se parece más a una columna con la base contraída: los menores de quince años rondan la quinta parte o menos, y los mayores de sesenta y cinco se acercan a una séptima parte de la población.
-
-Ahora lee tres frases que podrían aparecer en tres libros de historia. La primera: «La movilización estudiantil y campesina de los años sesenta y setenta fue la expresión política de una sociedad extraordinariamente joven». La segunda: «El crecimiento económico de fines del siglo XX se benefició de un bono demográfico». La tercera: «Las protestas de 2011 y de 2019 fueron protagonizadas por jóvenes».
-
-Las tres invocan la edad, y las tres hacen cosas diferentes con ella. La primera propone que la *composición* de la población contribuyó a causar un nivel de movilización. La segunda propone que la *proporción en edad de trabajar* amplió una posibilidad económica cuyo aprovechamiento dependió de otras condiciones. La tercera describe *quiénes participaron*, y puede ser verdadera sin que la estructura por edades tenga ningún papel explicativo: en 2019 la proporción de jóvenes en Chile era considerablemente menor que en 1970. Si la abundancia de jóvenes fuese una condición necesaria de la protesta masiva, la tercera frase sería una dificultad seria para la primera.
-
-Antes de seguir, intenta escribir para cada frase qué comparación la pondría a prueba. Para la primera necesitarías otras décadas u otros países con estructuras similares y niveles distintos de movilización. Para la segunda, una descomposición del crecimiento que separe cuánto se debe a que hubo más trabajadores por habitante. Para la tercera, datos de participación por edad comparados con la composición de la población adulta. Esta clase entrega las medidas para hacer esas comparaciones y los motivos para desconfiar de los atajos.
+**Prerrequisitos:** demografía histórica ([C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md)), magnitudes, tasas y unidades ([C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md)) y correlación y covarianza ([C020](../B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md)). Conviene haber visto panel y efectos fijos ([C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md)) para seguir la discusión de diseños.
 
 ## 🧩 Conceptos clave
 
@@ -87,7 +75,7 @@ Antes de seguir, intenta escribir para cada frase qué comparación la pondría 
 
 La idea de que la composición por edades tiene consecuencias propias llegó a la demografía por dos caminos. El primero es matemático. La teoría de poblaciones estables mostró que una población cerrada sometida durante suficiente tiempo a tasas de fecundidad y mortalidad constantes converge a una estructura por edades que depende de esas tasas y olvida la estructura inicial. De ese resultado salieron las tablas modelo, como las de Coale y Demeny, que permiten a los historiadores inferir niveles de mortalidad o de fecundidad a partir de información fragmentaria suponiendo una familia de patrones (Coale y Demeny, 1966). Es un recurso poderoso y circular si se olvida: la población reconstruida tendrá la forma que el modelo le presta.
 
-El segundo camino es sociológico e histórico. Si las personas se forman políticamente en la juventud y si los puestos, las tierras y los matrimonios se reparten por turnos generacionales, entonces el tamaño relativo de una cohorte importa para lo que esa cohorte puede conseguir. Jack Goldstone incorporó esta intuición a su teoría estructural-demográfica de las revoluciones modernas tempranas: el crecimiento de la población elevaba la proporción de jóvenes, deprimía salarios reales, llenaba las ciudades y multiplicaba a los aspirantes a posiciones de élite, de manera que la juventud era uno de los canales por los cuales la demografía llegaba a la crisis estatal (Goldstone, 1991). El desarrollo completo de esa teoría ocupa B08.
+El segundo camino es sociológico e histórico. Si las personas se forman políticamente en la juventud y si los puestos, las tierras y los matrimonios se reparten por turnos generacionales, entonces el tamaño relativo de una cohorte importa para lo que esa cohorte puede conseguir. Jack Goldstone incorporó esta intuición a su teoría estructural-demográfica de las revoluciones modernas tempranas: el crecimiento de la población elevaba la proporción de jóvenes, deprimía salarios reales, llenaba las ciudades y multiplicaba a los aspirantes a posiciones de élite, de manera que la juventud era uno de los canales por los cuales la demografía llegaba a la crisis estatal (Goldstone, 1991). El desarrollo completo de esa teoría ocupa [B08](../B08-teoria-estructural-demografica/README.md).
 
 Es importante notar la arquitectura del argumento de Goldstone, porque sus versiones populares la pierden. La proporción de jóvenes no actúa sola: forma parte de una conjunción con crisis fiscal y división de las élites. Extraer un solo término de una hipótesis conjuntiva y contrastarlo aisladamente es una manera común de confirmar o refutar algo que nadie dijo.
 
@@ -123,7 +111,7 @@ El tercer problema es la omisión diferencial por edad y sexo. Los hombres jóve
 
 ### La hipótesis del abultamiento juvenil y sus rivales
 
-En su versión fuerte, la hipótesis dice lo siguiente. Los jóvenes adultos tienen costos de oportunidad bajos para participar en acciones de riesgo, menos ataduras familiares y laborales y mayor disponibilidad para la movilización. Cuando son muchos en relación con los puestos disponibles, se acumulan agravios; cuando son muchos en términos absolutos, a cualquier organización le resulta más barato reclutar. Urdal encuentra, en un panel de países de la segunda mitad del siglo XX, una asociación positiva entre su medida de abultamiento y el inicio de conflictos armados internos, así como con otras formas de violencia política (Urdal, 2006). El argumento une agravio y oportunidad, dos familias de explicación que C104 estudia para las guerras civiles.
+En su versión fuerte, la hipótesis dice lo siguiente. Los jóvenes adultos tienen costos de oportunidad bajos para participar en acciones de riesgo, menos ataduras familiares y laborales y mayor disponibilidad para la movilización. Cuando son muchos en relación con los puestos disponibles, se acumulan agravios; cuando son muchos en términos absolutos, a cualquier organización le resulta más barato reclutar. Urdal encuentra, en un panel de países de la segunda mitad del siglo XX, una asociación positiva entre su medida de abultamiento y el inicio de conflictos armados internos, así como con otras formas de violencia política (Urdal, 2006). El argumento une agravio y oportunidad, dos familias de explicación que [C104](../B14-guerra-revolucion-y-colapso/C104-guerras-civiles.md) estudia para las guerras civiles.
 
 Las objeciones serias son cuatro. Primera, **confusión**: los países con poblaciones muy jóvenes tienden a ser pobres, con mortalidad alta hasta hace poco y con Estados débiles, y cada uno de esos rasgos se asocia por sí mismo con conflicto. Los controles ayudan y no resuelven, porque la medición de capacidad estatal es mala precisamente donde más importa.
 
@@ -195,7 +183,7 @@ $$
 100\times e_B\times 0{,}710=39{,}2\;\Rightarrow\; e_B\approx 0{,}552.
 $$
 
-Si en Boreal trabajara el 55 % en vez del 70 %, su producto por habitante sería el de Aurora. Esta es la forma cuantitativa de la frase «el bono es condicional»: unos quince puntos de empleo lo consumen entero. La medición de esa tasa, con sus propios problemas de denominador, es materia de C029.
+Si en Boreal trabajara el 55 % en vez del 70 %, su producto por habitante sería el de Aurora. Esta es la forma cuantitativa de la frase «el bono es condicional»: unos quince puntos de empleo lo consumen entero. La medición de esa tasa, con sus propios problemas de denominador, es materia de [C029](../B05-demografia-y-condiciones-materiales/C029-trabajo-capital-humano-y-empleo.md).
 
 **Paso 6. La inferencia sobre conflicto.** Supón que en Aurora hubo un levantamiento y en Boreal no. ¿Confirma la hipótesis? Con dos casos que difieren en la proporción juvenil adulta, en la dependencia, en el ingreso por habitante y presumiblemente en muchas otras cosas, la comparación es compatible con la hipótesis y con al menos tres rivales: pobreza, carga fiscal de la dependencia e instituciones. **Dos pirámides no identifican un efecto.**
 
@@ -266,11 +254,11 @@ La transición latinoamericana fue rápida. En muchos países de la región la m
 
 Chile ofrece una secuencia particularmente legible. Los censos de 1952, 1960 y 1970 registran la fase joven, y los de 1992, 2002 y 2017 la contracción de la base. Eso permite preguntas históricas concretas: qué tamaño tenían las cohortes que llegaron a la educación secundaria y universitaria durante la expansión de los años sesenta, qué tamaño tenían las que entraron al mercado laboral durante la recesión de 1982 y qué parte de la presión posterior sobre pensiones estaba inscrita en la pirámide de 1970. Para series nacionales de población y sus componentes, la compilación de Díaz, Lüders y Wagner es un punto de partida documentado (Díaz, Lüders y Wagner, 2016).
 
-Hay tres precauciones regionales. La primera es la heterogeneidad interna: la pirámide nacional promedia territorios con calendarios distintos, y la de una comuna mapuche rural, la de un campamento minero del norte y la de una comuna acomodada de Santiago pueden diferir más que las de dos países. La segunda es la migración, que modifica la estructura por edades en plazos cortos porque quienes se mueven son desproporcionadamente jóvenes adultos, tema de C030. La tercera es la violencia estatal: en una región con dictaduras que persiguieron con especial intensidad a militantes jóvenes, plantear la juventud solo como factor de riesgo de desorden invierte a veces la relación histórica entre quién ejerció la fuerza y quién la sufrió. La variable de resultado debe distinguir violencia desde el Estado, contra el Estado y entre civiles.
+Hay tres precauciones regionales. La primera es la heterogeneidad interna: la pirámide nacional promedia territorios con calendarios distintos, y la de una comuna mapuche rural, la de un campamento minero del norte y la de una comuna acomodada de Santiago pueden diferir más que las de dos países. La segunda es la migración, que modifica la estructura por edades en plazos cortos porque quienes se mueven son desproporcionadamente jóvenes adultos, tema de [C030](../B05-demografia-y-condiciones-materiales/C030-migracion-recursos-y-adaptacion.md). La tercera es la violencia estatal: en una región con dictaduras que persiguieron con especial intensidad a militantes jóvenes, plantear la juventud solo como factor de riesgo de desorden invierte a veces la relación histórica entre quién ejerció la fuerza y quién la sufrió. La variable de resultado debe distinguir violencia desde el Estado, contra el Estado y entre civiles.
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): auditar una frase generacional.** Cada grupo elige una afirmación publicada o construida sobre un episodio chileno o latinoamericano que invoque la juventud o el envejecimiento como causa. El producto es un informe de dos páginas con: la afirmación reescrita como hipótesis con unidad, horizonte y resultado; la medida de estructura por edades que corresponde a su mecanismo, con denominador justificado; el cálculo de esa medida en dos censos; un caso de comparación con pirámide parecida y resultado distinto; la explicación rival más fuerte, y una frase final que diga qué se puede sostener. Agreguen a la ficha demográfica iniciada en C025 la pirámide de su provincia en ambas fechas.
+**Taller (120 minutos, en grupos de tres): auditar una frase generacional.** Cada grupo elige una afirmación publicada o construida sobre un episodio chileno o latinoamericano que invoque la juventud o el envejecimiento como causa. El producto es un informe de dos páginas con: la afirmación reescrita como hipótesis con unidad, horizonte y resultado; la medida de estructura por edades que corresponde a su mecanismo, con denominador justificado; el cálculo de esa medida en dos censos; un caso de comparación con pirámide parecida y resultado distinto; la explicación rival más fuerte, y una frase final que diga qué se puede sostener. Agreguen a la ficha demográfica iniciada en [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) la pirámide de su provincia en ambas fechas.
 
 **Ejercicio 1 (básico).** Una población ficticia tiene 20.000 menores de 15 años, 50.000 personas de 15 a 64 y 10.000 de 65 o más. Calcula la razón de dependencia total y sus dos componentes. Repite con 60.000 personas de 15 a 64.
 

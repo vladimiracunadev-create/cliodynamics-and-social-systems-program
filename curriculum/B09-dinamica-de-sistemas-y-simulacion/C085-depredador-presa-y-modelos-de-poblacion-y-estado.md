@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** evaluar si un argumento de ciclos entre población y Estado calza con un modelo depredador-presa y qué evidencia lo distinguiría de otras explicaciones.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Después de la Primera Guerra Mundial, el biólogo italiano Umberto D'Ancona reparó en una anomalía en las estadísticas de los mercados pesqueros del Adriático. Durante la guerra la pesca se había reducido mucho. Lo razonable era esperar que, al pescarse menos, abundaran los peces de interés comercial. Sin embargo, lo que había aumentado de manera llamativa en las capturas era la proporción de peces depredadores, tiburones y afines. D'Ancona le llevó el problema a su suegro, el matemático Vito Volterra.
+
+Volterra escribió dos ecuaciones (Volterra, 1926). Los peces presa crecen por sí solos y mueren al encontrarse con depredadores; los depredadores se reproducen en proporción a esos encuentros y mueren por sí solos. Alfred Lotka había llegado de manera independiente a la misma estructura y la había expuesto poco antes en *Elements of Physical Biology* (Lotka, 1925). El sistema oscila: muchos peces presa permiten que crezcan los depredadores, los depredadores reducen a las presas, la escasez de presas hunde a los depredadores y la recuperación de las presas reinicia el ciclo.
+
+Lo notable fue la respuesta a D'Ancona. La pesca actúa como una mortalidad adicional sobre **ambas** especies. El modelo implica que esa mortalidad adicional **aumenta el promedio de presas y reduce el promedio de depredadores**. Suspender la pesca durante la guerra debía, por tanto, favorecer a los depredadores. Un efecto contraintuitivo quedaba explicado sin ninguna hipótesis hecha a medida: bastaba seguir la retroalimentación.
+
+El caso es un buen modelo de lo que se le puede pedir a esta clase de teoría. Volterra no se limitó a producir curvas que oscilan. Derivó una **predicción sobre una intervención**, que podía haber salido al revés.
+
+Ahora traslada la pregunta. Supón que alguien sostiene que campesinos y Estado forman un sistema depredador-presa: la población tributante es la presa y el aparato fiscal-militar, el depredador. Antes de seguir leyendo, escribe qué predice esa hipótesis para una intervención externa que mate por igual a campesinos y a funcionarios, por ejemplo una epidemia grande, y qué fuente mirarías. Si la hipótesis no predice nada distinto de su negación, todavía no es un modelo.
+
 ## 🎯 Propósito
 
 Dos ecuaciones escritas hace un siglo para explicar fluctuaciones de poblaciones animales se han convertido en la plantilla de una parte considerable de la modelación cliodinámica. La idea es atractiva: una variable crece por sí sola, otra crece a costa de la primera, y de esa dependencia asimétrica salen oscilaciones en las que cada auge prepara la caída siguiente. Cámbiense conejos por campesinos y zorros por recaudadores, o población por inestabilidad, y aparece un candidato a teoría de los ciclos políticos de larga duración.
@@ -31,7 +43,7 @@ La analogía es fértil y resbaladiza. Es fértil porque genera predicciones pre
 
 La decisión de investigación que esta clase habilita es: **evaluar si un argumento de interacción cíclica entre población y Estado, o entre población e inestabilidad, está bien especificado como modelo depredador-presa, qué predicciones distintivas hace y qué evidencia lo separaría de sus rivales**. Al terminar deberías poder derivar el equilibrio y el desfase de Lotka-Volterra, mostrar por qué sus órbitas son estructuralmente frágiles, construir una variante población-Estado con supuestos defendibles, simularla y redactar un diseño de contraste que no se conforme con que dos curvas suban y bajen.
 
-Dentro del caso del bloque, esta clase ofrece la segunda familia de modelos de ciclo secular, para que el de C049 tenga competencia.
+Dentro del caso del bloque, esta clase ofrece la segunda familia de modelos de ciclo secular, para que el de [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md) tenga competencia.
 
 ## 📋 Resultados de aprendizaje
 
@@ -45,31 +57,7 @@ Al finalizar la clase podrás:
 6. **Criticar** la inferencia de interacción a partir de correlación cruzada con retraso entre dos series.
 7. **Diseñar** un contraste con predicciones auxiliares que discrimine entre interacción endógena y choques comunes.
 
-**Prerrequisitos:** equilibrios y estabilidad (C051), integración numérica (C050) y calibración e identificabilidad (C054). Sustantivamente, teoría estructural-demográfica (C043) y ciclos seculares (C082).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: peces del Adriático | 20 |
-| 2 | Conceptos: desfase, centro, ciclo límite, respuesta funcional | 25 |
-| 3 | Desarrollo: modelo clásico, fragilidad, variantes políticas, contraste | 45 |
-| 4 | Ejemplo trabajado: campesinos y recaudadores | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del diseño discriminante | 15 |
-| Práctica | Tres modelos en Python y taller de rivales | 120 |
-
-## 🏛️ Caso de apertura
-
-Después de la Primera Guerra Mundial, el biólogo italiano Umberto D'Ancona reparó en una anomalía en las estadísticas de los mercados pesqueros del Adriático. Durante la guerra la pesca se había reducido mucho. Lo razonable era esperar que, al pescarse menos, abundaran los peces de interés comercial. Sin embargo, lo que había aumentado de manera llamativa en las capturas era la proporción de peces depredadores, tiburones y afines. D'Ancona le llevó el problema a su suegro, el matemático Vito Volterra.
-
-Volterra escribió dos ecuaciones (Volterra, 1926). Los peces presa crecen por sí solos y mueren al encontrarse con depredadores; los depredadores se reproducen en proporción a esos encuentros y mueren por sí solos. Alfred Lotka había llegado de manera independiente a la misma estructura y la había expuesto poco antes en *Elements of Physical Biology* (Lotka, 1925). El sistema oscila: muchos peces presa permiten que crezcan los depredadores, los depredadores reducen a las presas, la escasez de presas hunde a los depredadores y la recuperación de las presas reinicia el ciclo.
-
-Lo notable fue la respuesta a D'Ancona. La pesca actúa como una mortalidad adicional sobre **ambas** especies. El modelo implica que esa mortalidad adicional **aumenta el promedio de presas y reduce el promedio de depredadores**. Suspender la pesca durante la guerra debía, por tanto, favorecer a los depredadores. Un efecto contraintuitivo quedaba explicado sin ninguna hipótesis hecha a medida: bastaba seguir la retroalimentación.
-
-El caso es un buen modelo de lo que se le puede pedir a esta clase de teoría. Volterra no se limitó a producir curvas que oscilan. Derivó una **predicción sobre una intervención**, que podía haber salido al revés.
-
-Ahora traslada la pregunta. Supón que alguien sostiene que campesinos y Estado forman un sistema depredador-presa: la población tributante es la presa y el aparato fiscal-militar, el depredador. Antes de seguir leyendo, escribe qué predice esa hipótesis para una intervención externa que mate por igual a campesinos y a funcionarios, por ejemplo una epidemia grande, y qué fuente mirarías. Si la hipótesis no predice nada distinto de su negación, todavía no es un modelo.
+**Prerrequisitos:** equilibrios y estabilidad ([C051](../B09-dinamica-de-sistemas-y-simulacion/C051-sistemas-acoplados-y-equilibrio.md)), integración numérica ([C050](../B09-dinamica-de-sistemas-y-simulacion/C050-ecuaciones-diferenciales-y-euler.md)) y calibración e identificabilidad ([C054](../B09-dinamica-de-sistemas-y-simulacion/C054-calibracion-e-identificabilidad.md)). Sustantivamente, teoría estructural-demográfica ([C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md)) y ciclos seculares ([C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md)).
 
 ## 🧩 Conceptos clave
 
@@ -105,13 +93,13 @@ $$
 
 Hay algo curioso en esas fórmulas: **el nivel de presa de equilibrio depende solo de parámetros del depredador, y el de depredador solo de parámetros de la presa**. Si mejora la productividad de la presa (sube $a$), lo que aumenta en el equilibrio es el depredador. Trasladado: en un mundo puramente extractivo, una innovación agrícola no enriquece en promedio a los campesinos, engorda al recaudador.
 
-El jacobiano en el equilibrio tiene traza cero y determinante $ad>0$. Según la clasificación de C051, es un centro lineal. En este caso particular puede demostrarse, encontrando una cantidad conservada, que también es un centro del sistema no lineal: cada condición inicial define una órbita cerrada. El período de las oscilaciones pequeñas es $2\pi/\sqrt{ad}$. Y el promedio de cada variable a lo largo de cualquier órbita es exactamente su valor de equilibrio, que es lo que permitió a Volterra contestar a D'Ancona: una mortalidad adicional $h$ sobre ambas especies cambia $a$ por $a-h$ y $d$ por $d+h$, de modo que el promedio de presas sube a $(d+h)/c$ y el de depredadores baja a $(a-h)/b$.
+El jacobiano en el equilibrio tiene traza cero y determinante $ad>0$. Según la clasificación de [C051](../B09-dinamica-de-sistemas-y-simulacion/C051-sistemas-acoplados-y-equilibrio.md), es un centro lineal. En este caso particular puede demostrarse, encontrando una cantidad conservada, que también es un centro del sistema no lineal: cada condición inicial define una órbita cerrada. El período de las oscilaciones pequeñas es $2\pi/\sqrt{ad}$. Y el promedio de cada variable a lo largo de cualquier órbita es exactamente su valor de equilibrio, que es lo que permitió a Volterra contestar a D'Ancona: una mortalidad adicional $h$ sobre ambas especies cambia $a$ por $a-h$ y $d$ por $d+h$, de modo que el promedio de presas sube a $(d+h)/c$ y el de depredadores baja a $(a-h)/b$.
 
 ### Fragilidad estructural
 
 Las órbitas cerradas del modelo clásico son un accidente de su forma exacta. Si se añade la más mínima autolimitación a la presa —un término $-ex^2$, porque la tierra es finita—, el centro se convierte en un foco estable y las oscilaciones se amortiguan hasta desaparecer. Si se añade saturación a la respuesta funcional, el equilibrio puede desestabilizarse y aparecer un ciclo límite. Michael Rosenzweig y Robert MacArthur analizaron gráficamente las condiciones de estabilidad de esta familia (Rosenzweig y MacArthur, 1963), y James Murray ofrece un tratamiento de manual (Murray, 2002).
 
-Para la modelación histórica esto tiene una consecuencia precisa. **No se puede invocar Lotka-Volterra como explicación de ciclos seculares**, porque en cuanto se le añade el hecho más seguro de una economía agraria, que la tierra es limitada, deja de ciclar por sí solo. Quien quiera oscilaciones persistentes debe mostrar qué las sostiene: saturación, retrasos (C086), un tercer stock o choques repetidos. Cada opción es una hipótesis sustantiva distinta.
+Para la modelación histórica esto tiene una consecuencia precisa. **No se puede invocar Lotka-Volterra como explicación de ciclos seculares**, porque en cuanto se le añade el hecho más seguro de una economía agraria, que la tierra es limitada, deja de ciclar por sí solo. Quien quiera oscilaciones persistentes debe mostrar qué las sostiene: saturación, retrasos ([C086](../B09-dinamica-de-sistemas-y-simulacion/C086-retardos-oscilaciones-y-ciclos-endogenos.md)), un tercer stock o choques repetidos. Cada opción es una hipótesis sustantiva distinta.
 
 ### Tres traducciones políticas
 
@@ -119,7 +107,7 @@ La frase «población y Estado forman un sistema depredador-presa» admite al me
 
 **Estado extractivo.** El aparato fiscal crece con lo que puede sacar a los productores y su extracción reduce la población productiva. Es la traducción literal. Se emparenta con la imagen del gobernante como bandido que Mancur Olson usó para pensar el paso del saqueo itinerante a la tributación estable (Olson, 1993), aunque el argumento de Olson añade algo que el modelo clásico no tiene: un bandido estacionario internaliza el efecto de su extracción y la modera.
 
-**Estado protector.** El aparato extrae y a la vez reduce pérdidas por guerra y desorden. Los términos cruzados ya no tienen signos fijos: con poco Estado, más Estado es bueno para la población, y con mucho, es malo. Esta variante conecta con la literatura sobre coerción, guerra y formación estatal que Charles Tilly sintetizó en *Coercion, Capital, and European States* (Tilly, 1990). Es la base de modelos de ciclo fiscal-demográfico como los que Turchin desarrolla en *Historical Dynamics* (Turchin, 2003), y es pariente directa del modelo construido en C049.
+**Estado protector.** El aparato extrae y a la vez reduce pérdidas por guerra y desorden. Los términos cruzados ya no tienen signos fijos: con poco Estado, más Estado es bueno para la población, y con mucho, es malo. Esta variante conecta con la literatura sobre coerción, guerra y formación estatal que Charles Tilly sintetizó en *Coercion, Capital, and European States* (Tilly, 1990). Es la base de modelos de ciclo fiscal-demográfico como los que Turchin desarrolla en *Historical Dynamics* (Turchin, 2003), y es pariente directa del modelo construido en [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md).
 
 **Población e inestabilidad.** Aquí el depredador no es el Estado sino la violencia interna: el crecimiento demográfico produce, tras deteriorar las condiciones, inestabilidad, y la inestabilidad reduce la población o su capacidad productiva. Peter Turchin y Andrey Korotayev examinaron esta versión con datos de varias sociedades agrarias y argumentaron que la relación solo se ve bien cuando se la busca como relación dinámica, entre el nivel de una variable y la tasa de cambio de la otra, porque el desfase destruye la correlación contemporánea simple (Turchin y Korotayev, 2006).
 
@@ -148,19 +136,19 @@ Ambos trabajos son útiles para aprender y ambos ilustran un riesgo. El relato d
 
 ### Por qué las poblaciones humanas no son conejos
 
-Ronald Lee revisó de manera sistemática qué tienen en común la dinámica de poblaciones humanas y la de otras especies, y qué no (Lee, 1987). Tres diferencias importan para esta clase. La primera es la **escala generacional**: la estructura por edades introduce retrasos de quince o veinte años entre nacer y producir, tributar o rebelarse, y esos retrasos pueden generar ciclos por sí mismos. La segunda es la **tecnología y las instituciones**, que desplazan la capacidad de carga, en parte en respuesta a la propia presión (C111). La tercera es que los choques exógenos de mortalidad y de clima pueden dominar la dinámica dependiente de la densidad durante períodos largos.
+Ronald Lee revisó de manera sistemática qué tienen en común la dinámica de poblaciones humanas y la de otras especies, y qué no (Lee, 1987). Tres diferencias importan para esta clase. La primera es la **escala generacional**: la estructura por edades introduce retrasos de quince o veinte años entre nacer y producir, tributar o rebelarse, y esos retrasos pueden generar ciclos por sí mismos. La segunda es la **tecnología y las instituciones**, que desplazan la capacidad de carga, en parte en respuesta a la propia presión ([C111](../B15-clima-ecologia-y-energia/C111-trampas-maltusianas-y-la-respuesta-de-boserup.md)). La tercera es que los choques exógenos de mortalidad y de clima pueden dominar la dinámica dependiente de la densidad durante períodos largos.
 
 A esas tres se añade una que es propia del depredador estatal: **anticipa**. Un fisco puede moderar la extracción porque conoce el modelo, endeudarse para alisar, conquistar otra presa. Un recaudador con archivo no se comporta como un zorro.
 
 ### Qué cuenta como evidencia
 
-La evidencia que suele ofrecerse es una correlación cruzada: la segunda serie correlaciona fuertemente con la primera retrasada $k$ años. Es un argumento débil por cuatro razones. Primero, dos series cíclicas cualesquiera con períodos parecidos tendrán algún retraso en el que correlacionan mucho. Segundo, elegir $k$ después de mirar infla la correlación. Tercero, las series autocorrelacionadas producen correlaciones espurias con facilidad (C024). Cuarto, un factor común que actúe con velocidades distintas sobre ambas produce exactamente el mismo patrón.
+La evidencia que suele ofrecerse es una correlación cruzada: la segunda serie correlaciona fuertemente con la primera retrasada $k$ años. Es un argumento débil por cuatro razones. Primero, dos series cíclicas cualesquiera con períodos parecidos tendrán algún retraso en el que correlacionan mucho. Segundo, elegir $k$ después de mirar infla la correlación. Tercero, las series autocorrelacionadas producen correlaciones espurias con facilidad ([C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)). Cuarto, un factor común que actúe con velocidades distintas sobre ambas produce exactamente el mismo patrón.
 
 Una evidencia más exigente combina cuatro elementos. **Predicción fuera de muestra**: ¿mejora la predicción de la tasa de cambio de una variable al conocer el nivel de la otra, respecto de su propia historia? **Intervenciones**: ¿responde el sistema a un choque externo sobre una variable como predice el jacobiano del modelo? **Series auxiliares**: ¿se mueven como deben los eslabones intermedios, por ejemplo salarios reales, gasto militar, tamaño del aparato? Y **rivales explícitos**: ¿predice mejor que un modelo con clima o precios internacionales como causa común?
 
 ### Frontera: sistemas con más de dos actores
 
-La teoría estructural-demográfica contemporánea no es un modelo depredador-presa de dos variables: incluye élites, Estado, población e inestabilidad, con la sobreproducción de élites como motor (C045, C082). Añadir un tercer y un cuarto actor hace posibles ciclos más realistas y agrava todos los problemas de identificabilidad vistos en C054. La pregunta abierta es metodológica tanto como histórica: qué combinación de series largas permitiría distinguir un modelo de cuatro stocks de uno de dos con retraso. Hasta que esa pregunta tenga respuesta para un caso concreto, lo prudente es presentar estos modelos como generadores de hipótesis.
+La teoría estructural-demográfica contemporánea no es un modelo depredador-presa de dos variables: incluye élites, Estado, población e inestabilidad, con la sobreproducción de élites como motor ([C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md), [C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md)). Añadir un tercer y un cuarto actor hace posibles ciclos más realistas y agrava todos los problemas de identificabilidad vistos en [C054](../B09-dinamica-de-sistemas-y-simulacion/C054-calibracion-e-identificabilidad.md). La pregunta abierta es metodológica tanto como histórica: qué combinación de series largas permitiría distinguir un modelo de cuatro stocks de uno de dos con retraso. Hasta que esa pregunta tenga respuesta para un caso concreto, lo prudente es presentar estos modelos como generadores de hipótesis.
 
 ## 🧮 Ejemplo trabajado
 
@@ -264,7 +252,7 @@ Extensiones. Primera: sustituye la peste sostenida por un golpe único que reduz
 
 **Es materia de debate** la interpretación de ese patrón como interacción endógena de tipo depredador-presa. Clima, epidemias, guerras de origen externo y ciclos sucesorios son rivales con apoyo propio, y para muchos casos las series disponibles no permiten excluirlos.
 
-**Es débil** la identificación cuantitativa de parámetros de extracción o de respuesta funcional de Estados históricos. Se combinan series cortas, variables latentes y los problemas de equifinalidad de C054.
+**Es débil** la identificación cuantitativa de parámetros de extracción o de respuesta funcional de Estados históricos. Se combinan series cortas, variables latentes y los problemas de equifinalidad de [C054](../B09-dinamica-de-sistemas-y-simulacion/C054-calibracion-e-identificabilidad.md).
 
 **No sostiene** que los Estados «sean» depredadores ni que la población «sea» presa: esas son etiquetas de posiciones en un sistema de ecuaciones. Tampoco sostiene que los colapsos de sociedades concretas, Rapa Nui incluida, hayan sido producto de la dinámica interna porque un modelo interno los reproduzca.
 
@@ -276,7 +264,7 @@ El supuesto central de la variante extractiva es que el aparato estatal vive de 
 
 Para el período colonial, el acoplamiento interno es más plausible, al menos en los Andes, donde el tributo indígena y las obligaciones laborales vinculaban ingresos a población. Y allí aparece otra dificultad: la catástrofe demográfica posterior a la conquista fue en gran parte epidémica, un choque de origen externo al sistema fiscal y de magnitud enorme. Un modelo depredador-presa calibrado sobre el siglo XVI atribuiría a la extracción una mortalidad que tiene varias causas, o bien absolvería a la extracción cargándolo todo a los patógenos. Ambas salidas serían artefactos de la especificación, y la historiografía ha insistido en que enfermedad, guerra y explotación actuaron entrelazadas.
 
-El caso de Rapa Nui, territorio bajo soberanía chilena desde 1888, merece una mención directa. El relato del ecocidio ha circulado como parábola mundial y ha alimentado modelos de recursos y población. La investigación arqueológica reciente lo ha cuestionado seriamente, y la historia documentada del siglo XIX incluye incursiones esclavistas, epidemias y despojo de tierras. Un estudiante chileno que modele la isla debería empezar por esa historiografía, por lo que la propia comunidad rapanui sostiene sobre su pasado y por los criterios de gobernanza de datos indígenas que se discuten en C094. El modelo viene después.
+El caso de Rapa Nui, territorio bajo soberanía chilena desde 1888, merece una mención directa. El relato del ecocidio ha circulado como parábola mundial y ha alimentado modelos de recursos y población. La investigación arqueológica reciente lo ha cuestionado seriamente, y la historia documentada del siglo XIX incluye incursiones esclavistas, epidemias y despojo de tierras. Un estudiante chileno que modele la isla debería empezar por esa historiografía, por lo que la propia comunidad rapanui sostiene sobre su pasado y por los criterios de gobernanza de datos indígenas que se discuten en [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md). El modelo viene después.
 
 Un proyecto viable para este programa sería modesto y verificable: elegir una provincia con serie tributaria colonial razonable, construir una serie independiente de tamaño del aparato o de gasto en administración y preguntar, antes de ajustar nada, si la segunda responde a la primera o a precios mineros. Es la pregunta por el acoplamiento, y contestarla en negativo sería un resultado.
 
@@ -325,7 +313,7 @@ La ecuación es $dx/dt=x\,[0{,}05-0{,}01y-0{,}06/(1+y)]$. Crece cuando el corche
 <details>
 <summary>Solución</summary>
 
-El extractivo clásico predice que la población crecerá más deprisa (o caerá más despacio) inmediatamente después, porque disminuye $bxy$, y que el sistema pasará a otra órbita. El protector con aparato inicialmente pequeño predice lo contrario: menos protección, más pérdidas, caída de la población. El de causa común climática predice que la supresión no tendrá efecto sobre la trayectoria demográfica, que seguirá al clima igual que en la región vecina. La comparación entre ambas regiones antes y después es un diseño de diferencias en diferencias (C078), con la condición de que la supresión no haya sido respuesta a la propia trayectoria demográfica.
+El extractivo clásico predice que la población crecerá más deprisa (o caerá más despacio) inmediatamente después, porque disminuye $bxy$, y que el sistema pasará a otra órbita. El protector con aparato inicialmente pequeño predice lo contrario: menos protección, más pérdidas, caída de la población. El de causa común climática predice que la supresión no tendrá efecto sobre la trayectoria demográfica, que seguirá al clima igual que en la región vecina. La comparación entre ambas regiones antes y después es un diseño de diferencias en diferencias ([C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md)), con la condición de que la supresión no haya sido respuesta a la propia trayectoria demográfica.
 
 </details>
 
@@ -339,7 +327,7 @@ El extractivo clásico predice que la población crecerá más deprisa (o caerá
 
 **Acoplar variables que no estaban acopladas.** Si el fisco vive de la aduana, escribir su crecimiento como función de la población campesina introduce por decreto la relación que se quería contrastar.
 
-**Calibrar antes de preguntar por la identificabilidad.** Con dos series cortas y cuatro parámetros, un ajuste excelente es casi garantizable. Haz primero la prueba de recuperación de C054.
+**Calibrar antes de preguntar por la identificabilidad.** Con dos series cortas y cuatro parámetros, un ajuste excelente es casi garantizable. Haz primero la prueba de recuperación de [C054](../B09-dinamica-de-sistemas-y-simulacion/C054-calibracion-e-identificabilidad.md).
 
 **Naturalizar la violencia.** Escribir la mortalidad de una población como término de depredación puede convertir decisiones de actores identificables en una ley de la naturaleza. Nombra a los actores en el texto aunque no aparezcan en la ecuación.
 
@@ -382,7 +370,7 @@ El diseño discriminante se evalúa con esta rúbrica:
 
 - Lotka, A. J. (1925). *Elements of Physical Biology*. Williams & Wilkins. — Una de las dos formulaciones originales. Lectura selectiva de los capítulos sobre interacción entre especies.
 - Volterra, V. (1926). *Fluctuations in the abundance of a species considered mathematically*. Nature. — Versión breve en inglés del argumento de Volterra. Leer entera.
-- Rosenzweig, M. L., MacArthur, R. H. (1963). *Graphical representation and stability conditions of predator-prey interactions*. The American Naturalist. — Análisis de estabilidad con nulclinas curvas. Leer con C051 al lado.
+- Rosenzweig, M. L., MacArthur, R. H. (1963). *Graphical representation and stability conditions of predator-prey interactions*. The American Naturalist. — Análisis de estabilidad con nulclinas curvas. Leer con [C051](../B09-dinamica-de-sistemas-y-simulacion/C051-sistemas-acoplados-y-equilibrio.md) al lado.
 - Murray, J. D. (2002). *Mathematical Biology I: An Introduction*. Springer. — Tratamiento de manual de los modelos de interacción. Consultar el capítulo correspondiente.
 - Turchin, P. (2003). *Historical Dynamics: Why States Rise and Fall*. Princeton University Press. — Modelos de población y Estado formulados para historia. Leer el capítulo sobre ciclos fiscal-demográficos.
 - Turchin, P., Korotayev, A. (2006). *Population dynamics and internal warfare: A reconsideration*. Social Evolution & History. — La relación dinámica entre población e inestabilidad. Leer preguntando cómo se construyen las series.

@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** formular hipótesis sobre formación estatal y efectos de la trata, cuidando de dónde vienen las fuentes, con qué denominador se calcula y con qué palabras se escribe.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+A comienzos del siglo XIX, el Asantehene gobernaba desde Kumasi uno de los Estados más poderosos de África occidental, en el actual Ghana. Ivor Wilks reconstruyó, combinando tradiciones orales, archivos europeos y documentos en árabe, un aparato con oficinas especializadas, una red de caminos irradiando desde la capital, sistemas de mensajería, tributos de territorios sometidos, impuestos a la muerte y a la herencia, ingresos del oro y del comercio de nuez de cola y regulación de quién podía comerciar y dónde (Wilks, 1975).
+
+Hazle la pregunta del bloque. ¿Cómo obtenía recursos quien gobernaba? Por tributo de provincias conquistadas, que en parte se pagaba en personas; por el control del oro, incluida su minería; por peajes y por el comercio de Estado; por gravámenes sobre la riqueza de los notables al morir. ¿Cómo sostenía el orden? Con fuerza militar, con una jerarquía de jefes cuyos cargos se vinculaban al centro, con justicia, con ritual y con la incorporación de linajes. Y en la expansión del siglo XVIII, con guerras que produjeron cautivos, de los cuales muchos fueron vendidos hacia la costa atlántica y otros incorporados como trabajadores dependientes dentro del propio Estado.
+
+Este caso desarma de inmediato dos simplificaciones opuestas. La primera sostiene que la trata fue algo que se le hizo a sociedades africanas pasivas: Asante fue un actor que hizo la guerra, negoció precios y decidió. La segunda sostiene que, puesto que hubo actores africanos, la demanda externa fue secundaria: el volumen atlántico, los bienes recibidos a cambio, incluidas armas de fuego, y la disponibilidad de compradores modificaron de modo profundo la rentabilidad de la guerra y del secuestro.
+
+Un estudio comparado tiene que poder sostener ambas cosas a la vez. Antes de seguir, escribe dos predicciones: qué debería observarse en la relación entre precios atlánticos de personas cautivas y guerra si la demanda externa importaba, y qué debería observarse si las guerras respondían solo a lógicas internas. Volveremos sobre ellas.
+
 ## 🎯 Propósito
 
 Durante mucho tiempo, África entró en la historia comparada del Estado como respuesta a la pregunta «qué faltó». Esta clase la trata como lo que es: un continente con una variedad de soluciones al problema del bloque —imperios sahelianos sostenidos por el control de rutas, reinos de sabana y de bosque, ciudades-Estado costeras, sociedades densas sin gobierno central— y sometido, además, durante siglos a una economía de captura y venta de personas que alteró el valor relativo de cada solución.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** críticamente la evidencia econométrica sobre persistencia y la objeción de compresión de la historia.
 7. **Conectar** el caso africano con la historia afrolatinoamericana, incluida la chilena.
 
-**Prerrequisitos:** fuentes primarias y secundarias (C007), demografía histórica (C025), migración, recursos y adaptación (C030) y el marco comparativo de C061 y C065. Ayuda conocer los diseños cuasiexperimentales (C078).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: Asante y la pregunta por los ingresos | 20 |
-| 2 | Conceptos: riqueza en personas, proyección de poder, Estado portero | 25 |
-| 3 | Desarrollo: repertorios estatales, trata, efectos y fuentes | 45 |
-| 4 | Ejemplo trabajado: el denominador de la exposición | 25 |
-| 5 | Balance de evidencia y lectura afrolatinoamericana | 20 |
-| 6 | Cierre: asignación de la auditoría | 15 |
-| Práctica | Simulación demográfica y taller de lectura crítica | 120 |
-
-## 🏛️ Caso de apertura
-
-A comienzos del siglo XIX, el Asantehene gobernaba desde Kumasi uno de los Estados más poderosos de África occidental, en el actual Ghana. Ivor Wilks reconstruyó, combinando tradiciones orales, archivos europeos y documentos en árabe, un aparato con oficinas especializadas, una red de caminos irradiando desde la capital, sistemas de mensajería, tributos de territorios sometidos, impuestos a la muerte y a la herencia, ingresos del oro y del comercio de nuez de cola y regulación de quién podía comerciar y dónde (Wilks, 1975).
-
-Hazle la pregunta del bloque. ¿Cómo obtenía recursos quien gobernaba? Por tributo de provincias conquistadas, que en parte se pagaba en personas; por el control del oro, incluida su minería; por peajes y por el comercio de Estado; por gravámenes sobre la riqueza de los notables al morir. ¿Cómo sostenía el orden? Con fuerza militar, con una jerarquía de jefes cuyos cargos se vinculaban al centro, con justicia, con ritual y con la incorporación de linajes. Y en la expansión del siglo XVIII, con guerras que produjeron cautivos, de los cuales muchos fueron vendidos hacia la costa atlántica y otros incorporados como trabajadores dependientes dentro del propio Estado.
-
-Este caso desarma de inmediato dos simplificaciones opuestas. La primera sostiene que la trata fue algo que se le hizo a sociedades africanas pasivas: Asante fue un actor que hizo la guerra, negoció precios y decidió. La segunda sostiene que, puesto que hubo actores africanos, la demanda externa fue secundaria: el volumen atlántico, los bienes recibidos a cambio, incluidas armas de fuego, y la disponibilidad de compradores modificaron de modo profundo la rentabilidad de la guerra y del secuestro.
-
-Un estudio comparado tiene que poder sostener ambas cosas a la vez. Antes de seguir, escribe dos predicciones: qué debería observarse en la relación entre precios atlánticos de personas cautivas y guerra si la demanda externa importaba, y qué debería observarse si las guerras respondían solo a lógicas internas. Volveremos sobre ellas.
+**Prerrequisitos:** fuentes primarias y secundarias ([C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md)), demografía histórica ([C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md)), migración, recursos y adaptación ([C030](../B05-demografia-y-condiciones-materiales/C030-migracion-recursos-y-adaptacion.md)) y el marco comparativo de [C061](../B11-historia-comparada-america-latina-y-chile/C061-civilizaciones-antiguas-y-surgimiento-estatal.md) y [C065](../B11-historia-comparada-america-latina-y-chile/C065-america-latina-desarrollo-y-fragilidad.md). Ayuda conocer los diseños cuasiexperimentales ([C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md)).
 
 ## 🧩 Conceptos clave
 
@@ -85,7 +73,7 @@ Un estudio comparado tiene que poder sostener ambas cosas a la vez. Antes de seg
 
 La formulación más influyente en ciencia política es la de Jeffrey Herbst. Su tesis: en gran parte del África precolonial la densidad era baja, la tierra abundante y el costo de proyectar poder sobre el interior alto; controlar territorio rendía poco, porque la población podía desplazarse fuera del alcance del gobernante, de modo que los Estados tendieron a concentrar autoridad en núcleos y a ejercer un dominio decreciente con la distancia. El sistema colonial y luego el sistema de fronteras poscoloniales habrían permitido mantener Estados territoriales sin resolver ese problema (Herbst, 2000).
 
-El argumento es el reverso de la circunscripción vista en C061: donde huir es barato, la extracción intensiva es difícil. Predice que los Estados más centralizados aparezcan en zonas de mayor densidad o con nodos comerciales capturables, y que las técnicas de gobierno se orienten a retener personas. Encuentra apoyo en muchos casos y tiene dificultades serias. Trata un continente muy diverso con densidades estimadas que son ellas mismas inciertas; subestima la capacidad de algunos Estados de administrar espacios extensos; y puede leerse como una nueva versión de la pregunta por la carencia, con Europa como patrón implícito de lo que un Estado debería ser.
+El argumento es el reverso de la circunscripción vista en [C061](../B11-historia-comparada-america-latina-y-chile/C061-civilizaciones-antiguas-y-surgimiento-estatal.md): donde huir es barato, la extracción intensiva es difícil. Predice que los Estados más centralizados aparezcan en zonas de mayor densidad o con nodos comerciales capturables, y que las técnicas de gobierno se orienten a retener personas. Encuentra apoyo en muchos casos y tiene dificultades serias. Trata un continente muy diverso con densidades estimadas que son ellas mismas inciertas; subestima la capacidad de algunos Estados de administrar espacios extensos; y puede leerse como una nueva versión de la pregunta por la carencia, con Europa como patrón implícito de lo que un Estado debería ser.
 
 ### Un repertorio de soluciones
 
@@ -217,7 +205,7 @@ América Latina es parte de esta historia en sentido literal. Brasil recibió po
 
 Chile no fue una economía de plantación, lo que ha alimentado durante mucho tiempo la idea de que la esclavitud africana fue marginal o ajena a su historia. La investigación histórica ha mostrado presencia africana y afrodescendiente desde la conquista, rutas de ingreso por tierra desde Buenos Aires y por mar hacia el Pacífico, trabajo esclavizado en haciendas, casas y conventos, y un proceso de abolición que incluyó la libertad de vientres en 1811 y la abolición en 1823. En Arica y los valles vecinos, incorporados al país tras la Guerra del Pacífico, comunidades afrodescendientes han sostenido una lucha por reconocimiento que logró una ley específica en 2019.
 
-Para el trabajo cuantitativo, esto plantea un problema de categorías censales. Las clasificaciones de «casta» coloniales respondían a fines fiscales y de estatus y podían cambiar a lo largo de la vida de una persona; los censos republicanos dejaron en gran medida de preguntar. Una serie que muestre la «desaparición» de la población afrodescendiente puede estar registrando la desaparición de la categoría. Es la misma advertencia de C066 sobre empalmes, con consecuencias políticas directas para personas vivas.
+Para el trabajo cuantitativo, esto plantea un problema de categorías censales. Las clasificaciones de «casta» coloniales respondían a fines fiscales y de estatus y podían cambiar a lo largo de la vida de una persona; los censos republicanos dejaron en gran medida de preguntar. Una serie que muestre la «desaparición» de la población afrodescendiente puede estar registrando la desaparición de la categoría. Es la misma advertencia de [C066](../B11-historia-comparada-america-latina-y-chile/C066-chile-caso-longitudinal.md) sobre empalmes, con consecuencias políticas directas para personas vivas.
 
 ## 🛠️ Taller y ejercicios
 

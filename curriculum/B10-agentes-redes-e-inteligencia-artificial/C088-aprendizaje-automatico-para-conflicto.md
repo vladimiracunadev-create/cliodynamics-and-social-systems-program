@@ -23,11 +23,21 @@
 > **Al terminar vas a poder** revisar un estudio que promete alerta temprana de conflictos y armar la lista de comprobaciones que dicen cuánto de su resultado te puedes creer.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En 2016 la revista *Political Analysis* publicó una comparación que parecía zanjar un asunto. David Muchlinski y coautores tomaron datos anuales de países usados habitualmente para estudiar el inicio de guerras civiles y compararon un bosque aleatorio con varias regresiones logísticas de la literatura. El bosque aleatorio aparecía como enormemente superior, capaz de identificar inicios que los modelos logísticos no veían (Muchlinski et al., 2016). La lectura natural era que décadas de modelos lineales habían dejado sobre la mesa estructura predictiva abundante.
+
+Otros investigadores intentaron entender de dónde venía la diferencia. Marcel Neunhoeffer y Sebastian Sternberg mostraron que el procedimiento de validación cruzada estaba mal ejecutado, de manera que el desempeño reportado del algoritmo flexible resultaba inflado (Neunhoeffer y Sternberg, 2019). Años después, Sayash Kapoor y Arvind Narayanan revisaron este y otros artículos de predicción de guerras civiles como caso central de su estudio sobre fuga de información: entre los problemas encontrados estaban formas de imputación y de partición que permitían que información de los datos de prueba llegara al entrenamiento, y al corregirlas la ventaja de los modelos complejos sobre una regresión logística convencional dejaba de ser sustantiva (Kapoor y Narayanan, 2023).
+
+El episodio tiene la estructura moral de [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md): materiales disponibles permitieron detectar el problema, y nadie necesita suponer mala fe para explicarlo. Los errores eran de una clase que cualquiera de nosotros puede cometer un viernes por la tarde, imputar antes de partir es lo que hace por defecto un flujo de trabajo ingenuo, y un resultado espectacular reduce las ganas de buscarle defectos.
+
+Para el laboratorio de sociedad artificial del bloque, el caso sugiere el experimento de esta semana. Fabricaremos un mundo de países sintéticos cuya guerra civil es persistente y cuyos inicios son casi impredecibles *por construcción*. Luego evaluaremos un modelo de dos maneras. Si la evaluación descuidada nos dice que hemos aprendido a anticipar guerras en un mundo donde eso es imposible, habremos aprendido algo sobre la evaluación.
+
 ## 🎯 Propósito
 
 Pocas promesas de la ciencia social computacional son tan atractivas como anticipar una guerra civil. Si se pudiera señalar con dos años de ventaja qué países tienen riesgo alto, cambiarían la diplomacia preventiva, la asignación de ayuda humanitaria y la preparación de sistemas de refugio. Y pocas tareas son tan propicias al autoengaño: el evento es raro, persiste en el tiempo una vez que comienza, se contagia en el espacio, se registra con retraso y se codifica por personas que conocen cómo terminó la historia.
 
-La decisión de investigación que esta clase habilita es **diseñar la validación de un modelo predictivo de conflicto de manera que su desempeño reportado sea el que habría tenido en uso real, y arbitrar estudios ajenos con ese estándar**. La clase C058 entregó los principios generales. Aquí se aplican a un dominio donde cada uno de ellos tiene una forma específica de fallar: la línea base trivial es extraordinariamente fuerte, la partición aleatoria es casi siempre inválida, la imputación puede transportar el futuro y la definición misma de la variable de resultado puede contener la respuesta.
+La decisión de investigación que esta clase habilita es **diseñar la validación de un modelo predictivo de conflicto de manera que su desempeño reportado sea el que habría tenido en uso real, y arbitrar estudios ajenos con ese estándar**. La clase [C058](../B10-agentes-redes-e-inteligencia-artificial/C058-ciencia-de-datos-e-ia.md) entregó los principios generales. Aquí se aplican a un dominio donde cada uno de ellos tiene una forma específica de fallar: la línea base trivial es extraordinariamente fuerte, la partición aleatoria es casi siempre inválida, la imputación puede transportar el futuro y la definición misma de la variable de resultado puede contener la respuesta.
 
 Al terminar deberías poder tomar un artículo que anuncia un área bajo la curva de 0,95 y producir en una hora la lista de comprobaciones que decidirían cuánto de esa cifra es real. También deberías poder decir, sin cinismo y sin entusiasmo, qué se puede pronosticar hoy sobre violencia política y qué no.
 
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Redactar** un informe de auditoría de un estudio predictivo de conflicto.
 7. **Argumentar** sobre los riesgos de uso de sistemas de alerta temprana y proponer salvaguardas.
 
-**Prerrequisitos:** series temporales y validación (C024), ciencia de datos e IA (C058) y reproducibilidad (C060). Conviene haber visto medición de la guerra (C102); las teorías sustantivas de la guerra civil se discuten en C104.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el bosque que veía el futuro | 20 |
-| 2 | Conceptos: inicio, persistencia, origen móvil, fuga, utilidad | 25 |
-| 3 | Desarrollo: genealogía, resultado, validación, fugas, sistemas en operación | 45 |
-| 4 | Ejemplo trabajado: un AUC alto que no anticipa nada | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: la evaluación predictiva en el laboratorio | 15 |
-| Práctica | Persistencia contra anticipación en datos sintéticos y taller de arbitraje | 120 |
-
-## 🏛️ Caso de apertura
-
-En 2016 la revista *Political Analysis* publicó una comparación que parecía zanjar un asunto. David Muchlinski y coautores tomaron datos anuales de países usados habitualmente para estudiar el inicio de guerras civiles y compararon un bosque aleatorio con varias regresiones logísticas de la literatura. El bosque aleatorio aparecía como enormemente superior, capaz de identificar inicios que los modelos logísticos no veían (Muchlinski et al., 2016). La lectura natural era que décadas de modelos lineales habían dejado sobre la mesa estructura predictiva abundante.
-
-Otros investigadores intentaron entender de dónde venía la diferencia. Marcel Neunhoeffer y Sebastian Sternberg mostraron que el procedimiento de validación cruzada estaba mal ejecutado, de manera que el desempeño reportado del algoritmo flexible resultaba inflado (Neunhoeffer y Sternberg, 2019). Años después, Sayash Kapoor y Arvind Narayanan revisaron este y otros artículos de predicción de guerras civiles como caso central de su estudio sobre fuga de información: entre los problemas encontrados estaban formas de imputación y de partición que permitían que información de los datos de prueba llegara al entrenamiento, y al corregirlas la ventaja de los modelos complejos sobre una regresión logística convencional dejaba de ser sustantiva (Kapoor y Narayanan, 2023).
-
-El episodio tiene la estructura moral de C116: materiales disponibles permitieron detectar el problema, y nadie necesita suponer mala fe para explicarlo. Los errores eran de una clase que cualquiera de nosotros puede cometer un viernes por la tarde, imputar antes de partir es lo que hace por defecto un flujo de trabajo ingenuo, y un resultado espectacular reduce las ganas de buscarle defectos.
-
-Para el laboratorio de sociedad artificial del bloque, el caso sugiere el experimento de esta semana. Fabricaremos un mundo de países sintéticos cuya guerra civil es persistente y cuyos inicios son casi impredecibles *por construcción*. Luego evaluaremos un modelo de dos maneras. Si la evaluación descuidada nos dice que hemos aprendido a anticipar guerras en un mundo donde eso es imposible, habremos aprendido algo sobre la evaluación.
+**Prerrequisitos:** series temporales y validación ([C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)), ciencia de datos e IA ([C058](../B10-agentes-redes-e-inteligencia-artificial/C058-ciencia-de-datos-e-ia.md)) y reproducibilidad ([C060](../B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md)). Conviene haber visto medición de la guerra ([C102](../B14-guerra-revolucion-y-colapso/C102-medir-la-guerra.md)); las teorías sustantivas de la guerra civil se discuten en [C104](../B14-guerra-revolucion-y-colapso/C104-guerras-civiles.md).
 
 ## 🧩 Conceptos clave
 
@@ -150,7 +138,7 @@ Tres problemas abiertos cierran el desarrollo. El primero es la **reflexividad**
 
 El segundo es el **uso**. Un modelo de riesgo de protesta o de rebelión es una herramienta de doble filo en manos de un gobierno que quiera anticiparse a sus opositores. Las salvaguardas razonables incluyen resolución espacial y temporal que no permita identificar personas o grupos pequeños, exclusión de variables de afiliación étnica o política a nivel individual, documentación de usos desaconsejados y gobernanza externa. En este programa no se construyen modelos sobre individuos.
 
-El tercero es el **pasado profundo**, que es el terreno de la cliodinámica. Aplicar estas técnicas a revueltas de la era moderna temprana o a guerras civiles del siglo XIX añade a todo lo anterior la supervivencia selectiva de registros. El uso más defendible allí es retrodictivo y teórico: preguntar si las variables que una teoría estructural-demográfica considera centrales (C043) mejoran la predicción fuera de muestra respecto de la persistencia, con bloques temporales completos reservados. Es una prueba de la teoría, y debe presentarse como tal.
+El tercero es el **pasado profundo**, que es el terreno de la cliodinámica. Aplicar estas técnicas a revueltas de la era moderna temprana o a guerras civiles del siglo XIX añade a todo lo anterior la supervivencia selectiva de registros. El uso más defendible allí es retrodictivo y teórico: preguntar si las variables que una teoría estructural-demográfica considera centrales ([C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md)) mejoran la predicción fuera de muestra respecto de la persistencia, con bloques temporales completos reservados. Es una prueba de la teoría, y debe presentarse como tal.
 
 ## 🧮 Ejemplo trabajado
 
@@ -297,7 +285,7 @@ Hay, por último, una memoria institucional que debe pesar en el diseño. Las do
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): arbitrar un 0,97.** Recibirás el resumen de un manuscrito ficticio: «Con un modelo de potenciación de gradiente sobre 180 países entre 1960 y 2015 predecimos guerra civil con AUC de 0,97 en validación cruzada de diez pliegues; faltantes imputados con un bosque aleatorio antes de la partición; la variable más importante es el número de refugiados originados en el país». En 40 minutos escribe la lista de problemas potenciales, ordenada por el tamaño esperado del sesgo. En 50 minutos reproduce los dos más importantes modificando el programa de la práctica. En los 30 finales redacta un informe de dos páginas con recomendación, incluyendo qué resultado te haría aceptar el artículo. El guion modificado se archiva en el laboratorio del bloque con sus pruebas, según C060.
+**Taller (120 minutos, en parejas): arbitrar un 0,97.** Recibirás el resumen de un manuscrito ficticio: «Con un modelo de potenciación de gradiente sobre 180 países entre 1960 y 2015 predecimos guerra civil con AUC de 0,97 en validación cruzada de diez pliegues; faltantes imputados con un bosque aleatorio antes de la partición; la variable más importante es el número de refugiados originados en el país». En 40 minutos escribe la lista de problemas potenciales, ordenada por el tamaño esperado del sesgo. En 50 minutos reproduce los dos más importantes modificando el programa de la práctica. En los 30 finales redacta un informe de dos páginas con recomendación, incluyendo qué resultado te haría aceptar el artículo. El guion modificado se archiva en el laboratorio del bloque con sus pruebas, según [C060](../B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md).
 
 **Ejercicio 1 (básico).** Un país está en paz de 1960 a 1974, en guerra de 1975 a 1979, en paz de 1980 a 1989 y en guerra de 1990 a 1991. Con una regla que exige dos años de paz para considerar nuevo un episodio, ¿cuántos unos tiene la variable de incidencia y cuántos la de inicio entre 1960 y 1991?
 

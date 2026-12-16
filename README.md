@@ -76,8 +76,8 @@ Todas las clases siguen la misma anatomía, para que sepas siempre dónde está 
 
 | Momento | Sección | Qué obtienes |
 |---|---|---|
-| Antes | 🎯 Propósito · 📋 Resultados · 🧭 Agenda | Para qué sirve la clase y cuánto toma |
-| Entrar | 🏛️ Caso de apertura · 🧩 Conceptos clave | Un problema concreto y el vocabulario mínimo |
+| Antes | 👋 Introducción · 🏛️ Caso de apertura · 🎯 Propósito | De qué va, con una historia concreta |
+| Entrar | 🧩 Conceptos clave | El vocabulario mínimo |
 | Entender | 📖 Desarrollo · 🧮 Ejemplo trabajado | La teoría y su aplicación paso a paso, con diagrama |
 | Hacer | 💻 Práctica en código · 🛠️ Taller y ejercicios | Código ejecutable y cinco ejercicios con solución |
 | Criticar | ⚖️ Qué sostiene la evidencia · 🌎 Desde Chile y América Latina · ⚠️ Errores frecuentes | Los límites y el contexto |
@@ -264,10 +264,6 @@ src/ tests/   modelos en Python y sus pruebas
 ```
 
 ## 🔁 Cómo se regenera
-
-```bash
-python3 scripts/generate_diagrams.py
-```
 
 ```bash
 python3 scripts/build_nav.py

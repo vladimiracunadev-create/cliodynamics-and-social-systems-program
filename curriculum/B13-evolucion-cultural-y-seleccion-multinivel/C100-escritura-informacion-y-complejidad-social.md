@@ -23,13 +23,23 @@
 > **Al terminar vas a poder** distinguir escritura, notación y registro, y evaluar con cuidado la afirmación de que la escritura hizo posible la complejidad.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Hacia comienzos del siglo XVI, el Tawantinsuyu coordinaba poblaciones que las estimaciones sitúan en varios millones de personas, con un margen de incertidumbre amplio, a lo largo de un territorio que iba desde el actual sur de Colombia hasta Chile central. Organizaba turnos de trabajo, mantenía caminos y puentes, abastecía depósitos, movilizaba ejércitos y trasladaba poblaciones enteras. Lo hacía sin moneda general, sin vehículos de rueda y **sin un sistema de escritura sobre superficie del tipo que conocían Europa, China o Mesoamérica**.
+
+Lo que tenía era el *khipu*: cordeles anudados en que la posición, el tipo de nudo, el color, la torsión y la relación jerárquica entre cuerdas codificaban información. Que muchos *khipus* registran cantidades en una notación decimal posicional está establecido. Cuánto más registraban, y si algunos codificaban lenguaje, es materia de investigación activa; Gary Urton ha defendido que el sistema contenía oposiciones binarias capaces de sostener una codificación más rica que la numérica (Urton, 2003). Los especialistas en esos registros, los *khipukamayuq*, siguieron siendo consultados por autoridades coloniales, y Frank Salomon documentó en una comunidad de Huarochirí la conservación de cuerdas ligadas al gobierno local hasta tiempos muy recientes (Salomon, 2004).
+
+El caso rompe dos argumentos a la vez. Si la tesis es «sin escritura no hay Estado grande», el Tawantinsuyu es un contraejemplo, salvo que se amplíe la definición de escritura hasta incluirlo, movimiento que hay que hacer abiertamente. Y si la tesis es «la escritura es irrelevante, porque los incas no la tenían», el caso tampoco la sostiene, porque tenían **una tecnología de registro sofisticada, con especialistas, formación y auditoría**.
+
+Lo que el caso sugiere es cambiar la pregunta. En lugar de «¿tenían escritura?», preguntar qué funciones informacionales necesitaba resolver esa escala de cooperación, con qué combinación de soportes, personas y rutinas se resolvieron y a qué costo. Esa reformulación organiza toda la clase.
+
 ## 🎯 Propósito
 
 Cooperar entre millones exige recordar quién debe qué a quién. Exige saber cuántos contribuyentes hay, qué parcela es de quién, qué se prometió hace veinte años, cuánto grano queda en un depósito a cientos de kilómetros y qué ordenó alguien que ya murió. Ninguna memoria individual sostiene eso. De ahí una tesis antigua y plausible: **la escala de la cooperación está limitada por la capacidad de almacenar, transmitir y procesar información**, y la escritura fue la tecnología que levantó ese límite.
 
 Esta clase somete la tesis a examen. Su decisión de investigación es doble. Por un lado, cómo medir capacidad informacional de una sociedad sin reducirla a la presencia de un alfabeto, algo que dejaría fuera al Estado inca y sobrevaloraría a sociedades con escritura confinada a unos pocos usos. Por otro, cómo razonar cuando **la variable explicativa es también el instrumento de observación**: sabemos más de las sociedades que escribieron, y sabemos más sobre su complejidad precisamente porque escribieron.
 
-La clase aporta herramientas concretas: una descomposición de la capacidad informacional en funciones, un cálculo elemental de cómo crecen los costos de coordinación con el tamaño y con la jerarquía, y una simulación que muestra cómo un índice de complejidad puede inflarse por mera observabilidad. Es el complemento informacional de C008 sobre codificación histórica y el antecedente de C120 sobre la medida sintética de complejidad.
+La clase aporta herramientas concretas: una descomposición de la capacidad informacional en funciones, un cálculo elemental de cómo crecen los costos de coordinación con el tamaño y con la jerarquía, y una simulación que muestra cómo un índice de complejidad puede inflarse por mera observabilidad. Es el complemento informacional de [C008](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md) sobre codificación histórica y el antecedente de [C120](../B16-replicaciones-y-controversias/C120-complejidad-social-en-una-dimension.md) sobre la medida sintética de complejidad.
 
 ## 📋 Resultados de aprendizaje
 
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Criticar** la lectura de umbrales informacionales en series de complejidad a gran escala.
 7. **Diseñar** una codificación de capacidad informacional para un Estado latinoamericano.
 
-**Prerrequisitos:** Seshat y codificación histórica (C008), valores faltantes y certeza (C010), matrices y redes (C018) y Estado, instituciones y capacidad (C037).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: un imperio de cuerdas | 20 |
-| 2 | Conceptos: funciones informacionales y legibilidad | 25 |
-| 3 | Desarrollo: orígenes, mecanismo, medición, umbrales | 50 |
-| 4 | Ejemplo trabajado: el costo de coordinar | 25 |
-| 5 | Balance y lectura latinoamericana | 20 |
-| 6 | Cierre: encargo del taller | 10 |
-| Práctica | Simulación en Python y codificación | 120 |
-
-## 🏛️ Caso de apertura
-
-Hacia comienzos del siglo XVI, el Tawantinsuyu coordinaba poblaciones que las estimaciones sitúan en varios millones de personas, con un margen de incertidumbre amplio, a lo largo de un territorio que iba desde el actual sur de Colombia hasta Chile central. Organizaba turnos de trabajo, mantenía caminos y puentes, abastecía depósitos, movilizaba ejércitos y trasladaba poblaciones enteras. Lo hacía sin moneda general, sin vehículos de rueda y **sin un sistema de escritura sobre superficie del tipo que conocían Europa, China o Mesoamérica**.
-
-Lo que tenía era el *khipu*: cordeles anudados en que la posición, el tipo de nudo, el color, la torsión y la relación jerárquica entre cuerdas codificaban información. Que muchos *khipus* registran cantidades en una notación decimal posicional está establecido. Cuánto más registraban, y si algunos codificaban lenguaje, es materia de investigación activa; Gary Urton ha defendido que el sistema contenía oposiciones binarias capaces de sostener una codificación más rica que la numérica (Urton, 2003). Los especialistas en esos registros, los *khipukamayuq*, siguieron siendo consultados por autoridades coloniales, y Frank Salomon documentó en una comunidad de Huarochirí la conservación de cuerdas ligadas al gobierno local hasta tiempos muy recientes (Salomon, 2004).
-
-El caso rompe dos argumentos a la vez. Si la tesis es «sin escritura no hay Estado grande», el Tawantinsuyu es un contraejemplo, salvo que se amplíe la definición de escritura hasta incluirlo, movimiento que hay que hacer abiertamente. Y si la tesis es «la escritura es irrelevante, porque los incas no la tenían», el caso tampoco la sostiene, porque tenían **una tecnología de registro sofisticada, con especialistas, formación y auditoría**.
-
-Lo que el caso sugiere es cambiar la pregunta. En lugar de «¿tenían escritura?», preguntar qué funciones informacionales necesitaba resolver esa escala de cooperación, con qué combinación de soportes, personas y rutinas se resolvieron y a qué costo. Esa reformulación organiza toda la clase.
+**Prerrequisitos:** Seshat y codificación histórica ([C008](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md)), valores faltantes y certeza ([C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md)), matrices y redes ([C018](../B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md)) y Estado, instituciones y capacidad ([C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md)).
 
 ## 🧩 Conceptos clave
 
@@ -145,11 +133,11 @@ Las tres pueden ser ciertas en tramos distintos de una misma trayectoria. Por es
 
 ### Frontera: umbrales informacionales en la larga duración
 
-La versión cuantitativa más ambiciosa del argumento usa bases de datos globales. Turchin y colaboradores mostraron que un conjunto amplio de variables de organización social, que incluye sistemas de información, textos y dinero junto con población, territorio y jerarquías, se deja resumir en buena parte por un solo componente principal (Turchin et al., 2018). La interpretación y la construcción de esa medida son objeto de C120.
+La versión cuantitativa más ambiciosa del argumento usa bases de datos globales. Turchin y colaboradores mostraron que un conjunto amplio de variables de organización social, que incluye sistemas de información, textos y dinero junto con población, territorio y jerarquías, se deja resumir en buena parte por un solo componente principal (Turchin et al., 2018). La interpretación y la construcción de esa medida son objeto de [C120](../B16-replicaciones-y-controversias/C120-complejidad-social-en-una-dimension.md).
 
 Sobre esa línea, Shin y colaboradores propusieron que la evolución social del Holoceno muestra umbrales de escala y de procesamiento de información: en su lectura, hay tramos en que las sociedades crecen principalmente en tamaño hasta alcanzar un punto donde seguir requiere desarrollar capacidades informacionales, y otros en que predominan estas últimas (Shin et al., 2020). Es una hipótesis fértil porque predice una **secuencia alternante**, más precisa que una correlación.
 
-Las cautelas son tres. Primera, las variables informacionales forman parte del índice y son a la vez condición de que otras variables se observen, de modo que la estructura encontrada puede reflejar en parte la historia de la documentación. Segunda, los faltantes no son aleatorios, problema cuya gravedad en otra pregunta se estudia en C116. Tercera, las sociedades de la base no son independientes: los alfabetos, las cancillerías y los modelos administrativos se copiaron entre ellas. La frontera del campo consiste en construir modelos de observación explícitos que separen lo que una sociedad podía hacer de lo que nosotros podemos saber que hacía.
+Las cautelas son tres. Primera, las variables informacionales forman parte del índice y son a la vez condición de que otras variables se observen, de modo que la estructura encontrada puede reflejar en parte la historia de la documentación. Segunda, los faltantes no son aleatorios, problema cuya gravedad en otra pregunta se estudia en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md). Tercera, las sociedades de la base no son independientes: los alfabetos, las cancillerías y los modelos administrativos se copiaron entre ellas. La frontera del campo consiste en construir modelos de observación explícitos que separen lo que una sociedad podía hacer de lo que nosotros podemos saber que hacía.
 
 ## 🧮 Ejemplo trabajado
 
@@ -237,7 +225,7 @@ La mejor posición rival merece una formulación limpia. Un historiador de orien
 
 ## 🌎 Desde Chile y América Latina
 
-América Latina permite estudiar algo infrecuente: **el encuentro entre tecnologías de registro distintas dentro de un mismo aparato de gobierno**. Durante parte del periodo colonial temprano, declaraciones basadas en *khipus* fueron leídas ante funcionarios y vertidas a documentos alfabéticos en pleitos, visitas y tasaciones. Esos expedientes son a la vez fuente sobre el registro andino y producto de su traducción. Para un proyecto como el de B02 sobre población y tributo andinos, la cadena cuerda, lector, intérprete, escribano es parte del modelo de medición.
+América Latina permite estudiar algo infrecuente: **el encuentro entre tecnologías de registro distintas dentro de un mismo aparato de gobierno**. Durante parte del periodo colonial temprano, declaraciones basadas en *khipus* fueron leídas ante funcionarios y vertidas a documentos alfabéticos en pleitos, visitas y tasaciones. Esos expedientes son a la vez fuente sobre el registro andino y producto de su traducción. Para un proyecto como el de [B02](../B02-fuentes-historia-y-datos/README.md) sobre población y tributo andinos, la cadena cuerda, lector, intérprete, escribano es parte del modelo de medición.
 
 El orden colonial e hispanoamericano hizo de la escritura una forma de poder con carácter propio. Ángel Rama describió una ciudad letrada: un grupo de administradores, juristas, clérigos y escritores cuyo control de la escritura los situaba como intermediarios indispensables entre la autoridad y una sociedad mayoritariamente no letrada (Rama, 1984). La tesis es un correctivo directo a la lectura puramente funcional, porque sugiere que un grupo puede tener interés en que la capacidad informacional sea alta **y esté mal distribuida**.
 

@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** organizar un flujo de datos con originales intactos, correcciones documentadas, controles automáticos y licencias revisadas.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Un equipo **ficticio** transcribe retasas andinas para un panel de tributo. Una asistente escribe los montos tal como aparecen en la edición que usa, con punto para los miles: `1.250` pesos. Otro asistente escribe `1250`. El archivo combinado se abre con un programa configurado en inglés, que interpreta `1.250` como uno coma veinticinco. Nadie recibe un mensaje de error. Tres semanas después, el modelo encuentra que la presión fiscal por tributario «se desplomó» en los repartimientos transcritos por la primera persona. Como esos repartimientos resultan ser los de una misma región, el hallazgo tiene una geografía, y como tiene una geografía alguien le encuentra una explicación histórica bastante buena.
+
+El error es de un factor mil y sobrevivió porque ninguna etapa estaba obligada a mirarlo. Una regla de rango («ningún repartimiento tiene una tasa inferior a 50 pesos») lo habría detenido el primer día. Una regla contable («la suma de los renglones debe igualar el total que declara el documento») también. Y una regla de linaje («cada valor conserva la cadena de texto original») habría permitido repararlo en diez minutos en lugar de retranscribir.
+
+Situaciones de esta familia tienen antecedentes reales y públicos. Cuando Thomas Herndon, Michael Ash y Robert Pollin reanalizaron un influyente trabajo de Carmen Reinhart y Kenneth Rogoff sobre deuda pública y crecimiento, encontraron una combinación de exclusión selectiva de datos, una ponderación discutible y un error de rango en una hoja de cálculo, que en conjunto alteraban de manera sustancial la cifra más citada (Herndon et al., 2014). En biología, una revisión de archivos suplementarios halló que alrededor de una quinta parte de los artículos examinados con listas de genes en hojas de cálculo contenía nombres de genes convertidos automáticamente en fechas u otros valores erróneos (Ziemann et al., 2016).
+
+La moraleja de ambos casos es la misma. Personas competentes cometen errores triviales, los errores triviales pueden tener consecuencias que no lo son, y la defensa eficaz es un procedimiento que los haga visibles. Pedir más atención no es un procedimiento.
+
 ## 🎯 Propósito
 
 En las cinco clases anteriores del bloque se tomaron decisiones: qué cuenta una fuente, cómo se codifica un rasgo, qué es una fila, qué se hace con un vacío, por dónde pasa un límite. Esta clase se ocupa de que esas decisiones sobrevivan. Sobrevivir significa tres cosas: que otra persona pueda rehacer el camino desde la transcripción hasta la tabla final, que un error introducido el martes se detecte antes de que llegue a una figura el viernes y que el resultado pueda publicarse sin apropiarse de lo que pertenece a otros.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Contrastar** los principios FAIR y CARE e identificar cuándo entran en tensión.
 7. **Auditar** un conjunto ajeno y decidir si puede incorporarse a un proyecto y republicarse.
 
-**Prerrequisitos:** C007 a C011. Se requiere leer Python básico; no se usan bibliotecas externas. La reproducibilidad de software en sentido amplio se profundiza en C060.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el punto que valía mil | 20 |
-| 2 | Conceptos: capas, idempotencia, validación, linaje, licencia | 25 |
-| 3 | Desarrollo: errores famosos, arquitectura, calidad, derechos, FAIR y CARE | 45 |
-| 4 | Ejemplo trabajado: cuadrar una retasa | 25 |
-| 5 | Balance de evidencia y marco chileno y latinoamericano | 20 |
-| 6 | Cierre: instrucciones de la auditoría cruzada | 15 |
-| Práctica | Tubería mínima en Python y taller de publicación | 120 |
-
-## 🏛️ Caso de apertura
-
-Un equipo **ficticio** transcribe retasas andinas para un panel de tributo. Una asistente escribe los montos tal como aparecen en la edición que usa, con punto para los miles: `1.250` pesos. Otro asistente escribe `1250`. El archivo combinado se abre con un programa configurado en inglés, que interpreta `1.250` como uno coma veinticinco. Nadie recibe un mensaje de error. Tres semanas después, el modelo encuentra que la presión fiscal por tributario «se desplomó» en los repartimientos transcritos por la primera persona. Como esos repartimientos resultan ser los de una misma región, el hallazgo tiene una geografía, y como tiene una geografía alguien le encuentra una explicación histórica bastante buena.
-
-El error es de un factor mil y sobrevivió porque ninguna etapa estaba obligada a mirarlo. Una regla de rango («ningún repartimiento tiene una tasa inferior a 50 pesos») lo habría detenido el primer día. Una regla contable («la suma de los renglones debe igualar el total que declara el documento») también. Y una regla de linaje («cada valor conserva la cadena de texto original») habría permitido repararlo en diez minutos en lugar de retranscribir.
-
-Situaciones de esta familia tienen antecedentes reales y públicos. Cuando Thomas Herndon, Michael Ash y Robert Pollin reanalizaron un influyente trabajo de Carmen Reinhart y Kenneth Rogoff sobre deuda pública y crecimiento, encontraron una combinación de exclusión selectiva de datos, una ponderación discutible y un error de rango en una hoja de cálculo, que en conjunto alteraban de manera sustancial la cifra más citada (Herndon et al., 2014). En biología, una revisión de archivos suplementarios halló que alrededor de una quinta parte de los artículos examinados con listas de genes en hojas de cálculo contenía nombres de genes convertidos automáticamente en fechas u otros valores erróneos (Ziemann et al., 2016).
-
-La moraleja de ambos casos es la misma. Personas competentes cometen errores triviales, los errores triviales pueden tener consecuencias que no lo son, y la defensa eficaz es un procedimiento que los haga visibles. Pedir más atención no es un procedimiento.
+**Prerrequisitos:** [C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md) a [C011](../B02-fuentes-historia-y-datos/C011-territorios-mapas-y-fronteras.md). Se requiere leer Python básico; no se usan bibliotecas externas. La reproducibilidad de software en sentido amplio se profundiza en [C060](../B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md).
 
 ## 🧩 Conceptos clave
 
@@ -87,7 +75,7 @@ La moraleja de ambos casos es la misma. Personas competentes cometen errores tri
 
 Durante mucho tiempo la reproducibilidad fue tratada como una virtud personal: el investigador ordenado llevaba un buen cuaderno. A medida que el análisis se trasladó al computador, se hizo evidente que el cuaderno tenía que ser ejecutable. Geir Kjetil Sandve y coautores condensaron la práctica en diez reglas que siguen siendo un buen punto de partida, entre ellas registrar cómo se produjo cada resultado, evitar la manipulación manual de datos y controlar versiones (Sandve et al., 2013). Poco después, Greg Wilson y coautores propusieron un conjunto de prácticas «suficientemente buenas», pensado para investigadores sin formación en ingeniería de software, que cubre gestión de datos, código, colaboración y organización de proyectos (Wilson et al., 2017).
 
-Para la tabla misma hay dos referencias que ahorran discusiones. Hadley Wickham formuló la idea de datos ordenados, con variables en columnas y observaciones en filas (Wickham, 2014), ya usada en C009. Y Karl Broman y Kara Woo escribieron una guía breve para organizar datos en hojas de cálculo, con recomendaciones tan concretas como escribir fechas en formato año-mes-día, no dejar celdas vacías con significado implícito, poner un solo dato por celda y no codificar información con colores (Broman y Woo, 2018). La última es especialmente pertinente en historia, donde «las celdas amarillas son dudosas» es una convención que muere en la primera exportación a CSV.
+Para la tabla misma hay dos referencias que ahorran discusiones. Hadley Wickham formuló la idea de datos ordenados, con variables en columnas y observaciones en filas (Wickham, 2014), ya usada en [C009](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md). Y Karl Broman y Kara Woo escribieron una guía breve para organizar datos en hojas de cálculo, con recomendaciones tan concretas como escribir fechas en formato año-mes-día, no dejar celdas vacías con significado implícito, poner un solo dato por celda y no codificar información con colores (Broman y Woo, 2018). La última es especialmente pertinente en historia, donde «las celdas amarillas son dudosas» es una convención que muere en la primera exportación a CSV.
 
 ### Arquitectura: cuatro capas
 
@@ -97,7 +85,7 @@ La **capa 0** contiene lo recibido: transcripciones, descargas, fotografías de 
 
 La **capa 1** contiene la extracción: tablas en un formato común, con los valores todavía como texto y en el vocabulario de la fuente. Aquí `1.250` sigue siendo la cadena `1.250` y «indios de tasa» sigue siendo «indios de tasa». El propósito es separar el problema de leer del problema de interpretar.
 
-La **capa 2** contiene la armonización: tipos numéricos, unidades convertidas, categorías mapeadas mediante tablas explícitas, identificadores de lugar asignados desde la gaceta de C011, estados de certeza de C010. Cada decisión historiográfica vive en esta capa, en archivos de correspondencias que un historiador puede leer y discutir sin abrir el código.
+La **capa 2** contiene la armonización: tipos numéricos, unidades convertidas, categorías mapeadas mediante tablas explícitas, identificadores de lugar asignados desde la gaceta de [C011](../B02-fuentes-historia-y-datos/C011-territorios-mapas-y-fronteras.md), estados de certeza de [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md). Cada decisión historiográfica vive en esta capa, en archivos de correspondencias que un historiador puede leer y discutir sin abrir el código.
 
 La **capa 3** contiene los productos de análisis: el panel en la forma que consumen los modelos, con cotas o imputaciones etiquetadas como tales. Se regenera por completo a partir de las anteriores y no se edita jamás a mano.
 
@@ -127,11 +115,11 @@ Dos rasgos del diagrama merecen atención. La cuarentena tiene salida: una fila 
 
 «Calidad de datos» es una expresión demasiado amplia para ser operativa. Conviene descomponerla en cinco clases de regla, ordenadas de la más barata a la más informativa.
 
-Las reglas de **esquema** comprueban que existan las columnas esperadas y que los tipos se puedan interpretar. Las de **unicidad** comprueban la clave primaria, como en C009. Las de **rango** comprueban que los valores caigan en un intervalo históricamente posible: un repartimiento con tres millones de tributarios o con menos uno debe detener el proceso. Las de **integridad referencial** comprueban que todo identificador de lugar o de fuente exista en su tabla maestra.
+Las reglas de **esquema** comprueban que existan las columnas esperadas y que los tipos se puedan interpretar. Las de **unicidad** comprueban la clave primaria, como en [C009](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md). Las de **rango** comprueban que los valores caigan en un intervalo históricamente posible: un repartimiento con tres millones de tributarios o con menos uno debe detener el proceso. Las de **integridad referencial** comprueban que todo identificador de lugar o de fuente exista en su tabla maestra.
 
 Las quintas, las de **cuadre**, son las más valiosas y las menos usadas. Explotan la redundancia interna de los documentos fiscales. Una retasa suele declarar el número de tributarios, la tasa por cabeza y el total; un resumen provincial declara renglones y suma. Esas identidades contables permiten detectar errores de transcripción, de edición e incluso del escribano original. Cuando el cuadre falla hay que distinguir quién se equivocó: si el folio dice un total que no corresponde a sus renglones, el dato correcto para la capa 1 es el erróneo, con una bandera. Corregir en silencio al escribano borra evidencia.
 
-A las reglas se añade un indicador de proceso: la **tasa de error de transcripción**, estimada con doble digitación de una muestra aleatoria de filas y comparación. Es el análogo, para números, de la doble codificación de C008.
+A las reglas se añade un indicador de proceso: la **tasa de error de transcripción**, estimada con doble digitación de una muestra aleatoria de filas y comparación. Es el análogo, para números, de la doble codificación de [C008](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md).
 
 ### Variantes: derechos sobre cinco cosas distintas
 

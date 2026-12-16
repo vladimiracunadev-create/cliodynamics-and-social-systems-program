@@ -23,6 +23,20 @@
 > **Al terminar vas a poder** evaluar si una supuesta señal de alerta temprana pasó las pruebas que se le deben exigir a una alarma, incluidas sus falsas alarmas.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Una consultora **ficticia** ofrece a un ministerio un sistema de alerta de estallidos urbanos. La presentación es impecable. Tomaron doce ciudades que tuvieron disturbios graves en las últimas décadas, calcularon la autocorrelación de la conflictividad semanal en los dos años previos a cada episodio y encontraron que **en diez de los doce casos la autocorrelación había subido**. Citan la literatura sobre enlentecimiento crítico. Proponen monitorear cien ciudades y avisar cuando el indicador suba.
+
+El funcionario a cargo te pide una opinión en una página. ¿Qué preguntas?
+
+La primera debería ser: **¿en cuántos períodos de dos años sin disturbios también subió la autocorrelación?** La consultora no lo calculó, porque solo miró las vísperas de episodios conocidos. Cuando se le pide, resulta que el indicador sube en el 30 % de los períodos tranquilos. Ya no suena igual, pero todavía parece útil: 83 % de aciertos contra 30 % de falsas alarmas.
+
+La segunda pregunta: **¿con qué frecuencia hay disturbios graves?** Supón que, en un bienio cualquiera, los sufre el 4 % de las ciudades. Entonces, de cien ciudades monitoreadas, cuatro tendrán un episodio y el indicador avisará en algo más de tres. Las otras noventa y seis estarán tranquilas y el indicador avisará en unas veintinueve. El ministerio recibirá alrededor de treinta y dos alarmas, **de las cuales unas tres serán verdaderas**. Nueve de cada diez veces que suene, no pasará nada.
+
+La tercera pregunta es la menos técnica: **¿qué hará el ministerio cuando suene?** Si la respuesta es reforzar la presencia policial en treinta ciudades, el sistema producirá treinta intervenciones coercitivas, casi todas sobre poblaciones que no iban a estallar, y algunas capaces de provocar lo que pretendían evitar. Si la respuesta es adelantar la apertura de mesas de diálogo, el costo de una falsa alarma es otro.
+
+El caso contiene la clase entera: un mecanismo real, una evidencia seleccionada por el resultado, una tasa base ignorada y una decisión cuyo valor depende de errores que nadie había contado.
+
 ## 🎯 Propósito
 
 Pocas promesas de la ciencia de sistemas complejos son tan atractivas como esta: que antes de un colapso, sea de un lago, de un clima o de un régimen, la serie de tiempo contiene señales genéricas de que se acerca, detectables sin conocer los detalles del sistema. La varianza sube, la autocorrelación sube, la recuperación tras golpes pequeños se hace más lenta. Si fuera así de simple, tendríamos un sismógrafo para crisis políticas.
@@ -45,33 +59,7 @@ Al finalizar la clase podrás:
 6. **Calcular** el valor predictivo positivo de una alarma con la regla de Bayes y una tasa base.
 7. **Detectar** la falacia del fiscal en estudios retrospectivos de alerta temprana.
 
-**Prerrequisitos:** equilibrios y estabilidad (C051), bifurcaciones (C052), Monte Carlo (C053), probabilidad e inferencia (C022) y series temporales con validación (C024).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: cien ciudades y una alarma excelente | 20 |
-| 2 | Conceptos: enlentecimiento crítico, ventana, modelo nulo, tasa base | 25 |
-| 3 | Desarrollo: teoría, indicadores, evidencia, modos de fallo | 45 |
-| 4 | Ejemplo trabajado: el valor de una alarma | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del dictamen | 15 |
-| Práctica | Indicadores y falsas alarmas en Python | 120 |
-
-## 🏛️ Caso de apertura
-
-Una consultora **ficticia** ofrece a un ministerio un sistema de alerta de estallidos urbanos. La presentación es impecable. Tomaron doce ciudades que tuvieron disturbios graves en las últimas décadas, calcularon la autocorrelación de la conflictividad semanal en los dos años previos a cada episodio y encontraron que **en diez de los doce casos la autocorrelación había subido**. Citan la literatura sobre enlentecimiento crítico. Proponen monitorear cien ciudades y avisar cuando el indicador suba.
-
-El funcionario a cargo te pide una opinión en una página. ¿Qué preguntas?
-
-La primera debería ser: **¿en cuántos períodos de dos años sin disturbios también subió la autocorrelación?** La consultora no lo calculó, porque solo miró las vísperas de episodios conocidos. Cuando se le pide, resulta que el indicador sube en el 30 % de los períodos tranquilos. Ya no suena igual, pero todavía parece útil: 83 % de aciertos contra 30 % de falsas alarmas.
-
-La segunda pregunta: **¿con qué frecuencia hay disturbios graves?** Supón que, en un bienio cualquiera, los sufre el 4 % de las ciudades. Entonces, de cien ciudades monitoreadas, cuatro tendrán un episodio y el indicador avisará en algo más de tres. Las otras noventa y seis estarán tranquilas y el indicador avisará en unas veintinueve. El ministerio recibirá alrededor de treinta y dos alarmas, **de las cuales unas tres serán verdaderas**. Nueve de cada diez veces que suene, no pasará nada.
-
-La tercera pregunta es la menos técnica: **¿qué hará el ministerio cuando suene?** Si la respuesta es reforzar la presencia policial en treinta ciudades, el sistema producirá treinta intervenciones coercitivas, casi todas sobre poblaciones que no iban a estallar, y algunas capaces de provocar lo que pretendían evitar. Si la respuesta es adelantar la apertura de mesas de diálogo, el costo de una falsa alarma es otro.
-
-El caso contiene la clase entera: un mecanismo real, una evidencia seleccionada por el resultado, una tasa base ignorada y una decisión cuyo valor depende de errores que nadie había contado.
+**Prerrequisitos:** equilibrios y estabilidad ([C051](../B09-dinamica-de-sistemas-y-simulacion/C051-sistemas-acoplados-y-equilibrio.md)), bifurcaciones ([C052](../B09-dinamica-de-sistemas-y-simulacion/C052-no-linealidad-bifurcacion-y-caos.md)), Monte Carlo ([C053](../B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md)), probabilidad e inferencia ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)) y series temporales con validación ([C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)).
 
 ## 🧩 Conceptos clave
 
@@ -103,7 +91,7 @@ $$
 \mathrm{Var}(z)=\frac{\sigma^2}{1-\phi^2}.
 $$
 
-Ahora deja que un parámetro lento acerque el sistema a una bifurcación silla-nodo. Como se vio en C052, en el pliegue $\lambda\to 0$. Entonces $\phi\to 1$: **la autocorrelación sube hacia uno y la varianza crece sin cota**. Ese es todo el argumento. Christian Wissel había señalado el alargamiento del tiempo de retorno cerca de umbrales como propiedad general en ecología (Wissel, 1984), y Marten Scheffer y un grupo amplio de coautores sintetizaron en 2009 la propuesta de usar estos síntomas como señales de alerta en ecosistemas, clima, mercados y medicina (Scheffer et al., 2009). El propio Scheffer había desarrollado el marco, incluidas sus aplicaciones sociales, en un libro del mismo año (Scheffer, 2009).
+Ahora deja que un parámetro lento acerque el sistema a una bifurcación silla-nodo. Como se vio en [C052](../B09-dinamica-de-sistemas-y-simulacion/C052-no-linealidad-bifurcacion-y-caos.md), en el pliegue $\lambda\to 0$. Entonces $\phi\to 1$: **la autocorrelación sube hacia uno y la varianza crece sin cota**. Ese es todo el argumento. Christian Wissel había señalado el alargamiento del tiempo de retorno cerca de umbrales como propiedad general en ecología (Wissel, 1984), y Marten Scheffer y un grupo amplio de coautores sintetizaron en 2009 la propuesta de usar estos síntomas como señales de alerta en ecosistemas, clima, mercados y medicina (Scheffer et al., 2009). El propio Scheffer había desarrollado el marco, incluidas sus aplicaciones sociales, en un libro del mismo año (Scheffer, 2009).
 
 Fíjate en los supuestos, porque cada uno es un modo de fallo: hay un equilibrio; el acercamiento es lento comparado con la dinámica; la transición ocurre por pérdida de estabilidad de ese equilibrio; el ruido es pequeño y de intensidad constante; y la variable observada se mueve en la dirección que se debilita.
 
@@ -279,7 +267,7 @@ Ambas observaciones son compatibles y señalan el punto técnico. Los diagnósti
 
 La región impone además un problema de medición específico. Las bases de eventos de protesta y violencia dependen en gran medida de prensa y de organizaciones que registran; la cobertura cambia con la concentración de medios, la censura, la llegada de redes sociales y la propia atención que genera una crisis en ciernes. **Un aumento de la varianza o de la persistencia de los eventos registrados puede ser un aumento de la varianza o de la persistencia del registro.** Cualquier sistema de alerta latinoamericano debe incluir una serie de control sobre capacidad de registro.
 
-Hay, por último, una historia que obliga a pensar el uso. En buena parte de América Latina, la anticipación estatal del «desorden» sirvió durante el siglo XX para justificar vigilancia política, listas de personas y represión preventiva; en el Cono Sur de los años setenta y ochenta, con consecuencias atroces documentadas por comisiones de verdad. El paso 6 del ejemplo trabajado tiene ese trasfondo. Un estudiante que diseñe indicadores de inestabilidad debe especificar quién recibirá la alarma, qué respuestas quedan excluidas y qué ocurre con los datos, con los criterios de C006.
+Hay, por último, una historia que obliga a pensar el uso. En buena parte de América Latina, la anticipación estatal del «desorden» sirvió durante el siglo XX para justificar vigilancia política, listas de personas y represión preventiva; en el Cono Sur de los años setenta y ochenta, con consecuencias atroces documentadas por comisiones de verdad. El paso 6 del ejemplo trabajado tiene ese trasfondo. Un estudiante que diseñe indicadores de inestabilidad debe especificar quién recibirá la alarma, qué respuestas quedan excluidas y qué ocurre con los datos, con los criterios de [C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md).
 
 ## 🛠️ Taller y ejercicios
 

@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** diseñar la evaluación de una política: qué debía producir, con qué se compara y qué cosas tu análisis no puede asegurar.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En 1854, alrededor de uno de cada siete habitantes de Chile sabía leer, según el censo de ese año, con todas las cautelas que merece la pregunta censal. Hacia 1920, sabía leer aproximadamente la mitad de la población. Entre ambas fechas, el Estado había creado escuelas normales, dictado una ley que declaraba gratuita la instrucción primaria, organizado cuerpos de visitadores e invertido, en particular durante la bonanza salitrera, en locales y preceptores.
+
+María Loreto Egaña estudió la educación primaria popular del siglo XIX chileno como una práctica de política estatal y mostró la distancia entre la norma y la escuela realmente existente: locales precarios, preceptores mal pagados, asistencia irregular, familias que necesitaban el trabajo de los niños y concepciones de élite sobre qué convenía enseñar a los pobres (Egaña Baraona, 2000). Sol Serrano, Macarena Ponce de León y Francisca Rengifo coordinaron después una historia amplia de la educación en Chile que sitúa la expansión escolar dentro de la construcción del Estado nacional y de sus desigualdades territoriales, sociales y de género (Serrano, Ponce de León y Rengifo, 2012).
+
+Ahora ponte en el lugar de un diputado de 1930 que quiere saber si la ley de obligatoriedad de 1920 funcionó. Un asesor le muestra que la matrícula subió en la década. Otro le recuerda que la matrícula ya subía antes. Un tercero observa que la asistencia efectiva creció menos que la matrícula. Un cuarto, que en esos años hubo migración hacia las ciudades, donde siempre fue más fácil ir a la escuela. Y una inspectora rural le escribe que en su departamento aumentaron los matriculados porque se ordenó a los preceptores inscribir a todos los niños del distrito, asistieran o no.
+
+Los cinco tienen razón, y cada uno ha nombrado un problema distinto de evaluación: el antes-después, la tendencia previa, la diferencia entre producto y resultado, el factor confundente y la corrupción del indicador. Antes de seguir leyendo, escribe qué dato le pedirías a cada uno. Al terminar la clase, compara tu lista con el plan de evaluación que podrías redactar entonces.
+
 ## 🎯 Propósito
 
 Las clases anteriores del bloque separaron capacidad, legitimidad, élites, representación y conflicto. Esta los pone a trabajar juntos en la pregunta donde las ideas sobre el Estado se vuelven contrastables: un gobierno hizo algo, después ocurrió algo, ¿lo causó?
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Detectar** la corrupción de un indicador usado como meta y proponer una medición independiente.
 7. **Redactar** un plan de evaluación que fije de antemano resultados, comparación y condiciones de fracaso.
 
-**Prerrequisitos:** causalidad histórica y mecanismos (C004), panel y efectos fijos (C023) y Estado, instituciones y capacidad (C037). Es muy recomendable haber visto diseños cuasiexperimentales (C078).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: escuelas y lectores | 20 |
-| 2 | Conceptos: teoría de cambio, contrafactual, tendencias paralelas | 25 |
-| 3 | Desarrollo: origen, diseños, mediciones que se corrompen, traslado | 45 |
-| 4 | Ejemplo trabajado: una ley escolar ficticia | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del plan de evaluación | 15 |
-| Práctica | Cuatro estimadores en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-En 1854, alrededor de uno de cada siete habitantes de Chile sabía leer, según el censo de ese año, con todas las cautelas que merece la pregunta censal. Hacia 1920, sabía leer aproximadamente la mitad de la población. Entre ambas fechas, el Estado había creado escuelas normales, dictado una ley que declaraba gratuita la instrucción primaria, organizado cuerpos de visitadores e invertido, en particular durante la bonanza salitrera, en locales y preceptores.
-
-María Loreto Egaña estudió la educación primaria popular del siglo XIX chileno como una práctica de política estatal y mostró la distancia entre la norma y la escuela realmente existente: locales precarios, preceptores mal pagados, asistencia irregular, familias que necesitaban el trabajo de los niños y concepciones de élite sobre qué convenía enseñar a los pobres (Egaña Baraona, 2000). Sol Serrano, Macarena Ponce de León y Francisca Rengifo coordinaron después una historia amplia de la educación en Chile que sitúa la expansión escolar dentro de la construcción del Estado nacional y de sus desigualdades territoriales, sociales y de género (Serrano, Ponce de León y Rengifo, 2012).
-
-Ahora ponte en el lugar de un diputado de 1930 que quiere saber si la ley de obligatoriedad de 1920 funcionó. Un asesor le muestra que la matrícula subió en la década. Otro le recuerda que la matrícula ya subía antes. Un tercero observa que la asistencia efectiva creció menos que la matrícula. Un cuarto, que en esos años hubo migración hacia las ciudades, donde siempre fue más fácil ir a la escuela. Y una inspectora rural le escribe que en su departamento aumentaron los matriculados porque se ordenó a los preceptores inscribir a todos los niños del distrito, asistieran o no.
-
-Los cinco tienen razón, y cada uno ha nombrado un problema distinto de evaluación: el antes-después, la tendencia previa, la diferencia entre producto y resultado, el factor confundente y la corrupción del indicador. Antes de seguir leyendo, escribe qué dato le pedirías a cada uno. Al terminar la clase, compara tu lista con el plan de evaluación que podrías redactar entonces.
+**Prerrequisitos:** causalidad histórica y mecanismos ([C004](../B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md)), panel y efectos fijos ([C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md)) y Estado, instituciones y capacidad ([C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md)). Es muy recomendable haber visto diseños cuasiexperimentales ([C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md)).
 
 ## 🧩 Conceptos clave
 
@@ -112,7 +100,7 @@ flowchart TD
     J --> I
 ```
 
-La figura hace tres trabajos. Muestra qué indicadores intermedios hay que buscar. Muestra que capacidad estatal (C037) y condiciones materiales (bloques B05 y B06) son moderadores del efecto, de modo que se debería esperar heterogeneidad territorial. Y muestra un confundente, `J`, que mueve el resultado sin pasar por la política.
+La figura hace tres trabajos. Muestra qué indicadores intermedios hay que buscar. Muestra que capacidad estatal ([C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md)) y condiciones materiales (bloques [B05](../B05-demografia-y-condiciones-materiales/README.md) y [B06](../B06-economia-historica-y-fragilidad-fiscal/README.md)) son moderadores del efecto, de modo que se debería esperar heterogeneidad territorial. Y muestra un confundente, `J`, que mueve el resultado sin pasar por la política.
 
 ### Diseños: cuatro maneras de reemplazar el dato que falta
 
@@ -134,7 +122,7 @@ Esta última idea es de las más productivas. Comparar, dentro de un mismo censo
 
 ### Frontera: efectos políticos de las políticas
 
-Las políticas públicas modifican también las condiciones bajo las que se decide la política siguiente, y aquí la evaluación se une con el resto del bloque. Una expansión escolar crea un cuerpo de maestros con intereses y organización, amplía el electorado cuando el sufragio exige saber leer, produce aspirantes a posiciones medias y altas (C039) y puede alterar la legitimidad atribuida al Estado (C038). Algunos de esos efectos pueden ser mayores que el resultado buscado y aparecer veinte años después.
+Las políticas públicas modifican también las condiciones bajo las que se decide la política siguiente, y aquí la evaluación se une con el resto del bloque. Una expansión escolar crea un cuerpo de maestros con intereses y organización, amplía el electorado cuando el sufragio exige saber leer, produce aspirantes a posiciones medias y altas ([C039](../B07-instituciones-cohesion-y-poder/C039-elites-movilidad-y-competencia.md)) y puede alterar la legitimidad atribuida al Estado ([C038](../B07-instituciones-cohesion-y-poder/C038-legitimidad-confianza-y-cohesion.md)). Algunos de esos efectos pueden ser mayores que el resultado buscado y aparecer veinte años después.
 
 Para la cliodinámica esto plantea un problema de horizonte. Los diseños más creíbles identifican efectos locales y de plazo corto o medio. Las preguntas más interesantes son sistémicas y de plazo largo, cuando ya no quedan unidades de comparación que no hayan sido afectadas por la propia política. No hay una solución general. Lo que sí hay es una regla de honestidad: decir en qué parte de la afirmación se está identificando un efecto con un diseño y en qué parte se está argumentando un mecanismo con evidencia histórica de otro tipo.
 
@@ -281,7 +269,7 @@ Primera: comparar con una serie producida por un organismo sin premio asociado, 
 <details>
 <summary>Solución</summary>
 
-Primero, adopción escalonada con efectos que pueden crecer en el tiempo: la regresión estándar con efectos fijos usaría departamentos ya conectados como control, de modo que conviene comparar solo con los aún no conectados y estimar efectos por tiempo desde la llegada, atendiendo a Goodman-Bacon (2021). Segundo, ubicación endógena: la línea fue a donde había carga o problemas de orden; puede restringirse a departamentos conectados solo por estar en la ruta entre dos terminales elegidos por otras razones. Tercero, medición: el ferrocarril trae prensa y telégrafo, que aumentan la probabilidad de registrar episodios, como se vio en C041; conviene usar episodios grandes o una fuente de cobertura estable.
+Primero, adopción escalonada con efectos que pueden crecer en el tiempo: la regresión estándar con efectos fijos usaría departamentos ya conectados como control, de modo que conviene comparar solo con los aún no conectados y estimar efectos por tiempo desde la llegada, atendiendo a Goodman-Bacon (2021). Segundo, ubicación endógena: la línea fue a donde había carga o problemas de orden; puede restringirse a departamentos conectados solo por estar en la ruta entre dos terminales elegidos por otras razones. Tercero, medición: el ferrocarril trae prensa y telégrafo, que aumentan la probabilidad de registrar episodios, como se vio en [C041](../B07-instituciones-cohesion-y-poder/C041-conflicto-cooperacion-y-prevencion.md); conviene usar episodios grandes o una fuente de cobertura estable.
 
 </details>
 

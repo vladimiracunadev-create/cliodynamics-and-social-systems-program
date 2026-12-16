@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** convertir una teoría clásica en hipótesis que puedan fallar, decir a qué casos se aplica y distinguir una confirmación de un acomodo después de los hechos.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En enero de 1401, según su propio relato, Ibn Jaldún fue descolgado con cuerdas por la muralla de Damasco sitiada para entrevistarse con Timur, Tamerlán. Tenía casi setenta años. Había servido a gobernantes en Túnez, Fez, Granada y Bugía, conocido la prisión, perdido a su familia en un naufragio y ejercido como juez en El Cairo mameluco. Allan Fromherz y Robert Irwin han reconstruido esa vida con atención a cuánto de la teoría es elaboración de una experiencia política muy concreta (Fromherz, 2010; Irwin, 2018).
+
+La escena sirve como caso de prueba. Delante del teórico está un conquistador surgido del mundo de la estepa, con un ejército formado en márgenes duros y ligado por lealtades personales y tribales: el caso parece escrito por él. Detrás está el sultanato mameluco, gobernado por soldados comprados de niños o jóvenes en tierras lejanas, convertidos, entrenados y manumitidos, que excluían en gran medida de la élite militar a sus propios hijos. Es un Estado cuya solución al problema de la decadencia jalduniana consiste en **fabricar de manera continua la solidaridad de margen**, importándola. Duró más de dos siglos y medio. Y al noroeste se recompone un principado, el otomano, que será derrotado por Timur en Ankara al año siguiente, sobrevivirá a esa catástrofe y gobernará durante cinco siglos más.
+
+Haz la pregunta del bloque a los tres. ¿Cómo obtiene recursos quien gobierna? Timur, sobre todo por conquista y saqueo más tributo; los mamelucos, por asignaciones de ingresos agrarios a oficiales, monopolios y comercio; los otomanos, por una combinación cambiante de asignaciones a jinetes provinciales, impuestos centrales y arrendamiento fiscal. ¿Cómo sostiene el orden? Con cohesión de séquito, con una casta militar reproducida por compra y con una dinastía que combinó tropas de origen servil, burocracia, justicia y ley religiosa y sultánica.
+
+El modelo jalduniano predice algo sobre cada uno. Antes de seguir, escribe qué duración esperarías para los tres si la teoría fuese verdadera sin añadidos, y qué añadido necesitarías para el caso otomano. Guarda ese añadido: al final de la clase decidiremos si es una condición de alcance legítima o un rescate.
+
 ## 🎯 Propósito
 
 A fines del siglo XIV, un jurista y funcionario nacido en Túnez escribió la respuesta premoderna más articulada a la pregunta de este bloque. Ibn Jaldún sostuvo que el poder nace en grupos de fuerte solidaridad situados en márgenes pobres, que conquistan ciudades ricas y poco belicosas; que la vida sedentaria y el lujo disuelven esa solidaridad en unas pocas generaciones; que la dinastía sustituye entonces a sus parientes por mercenarios y clientes, a los que debe pagar; que para pagarles sube los impuestos; que los impuestos altos deprimen la actividad y, con ella, la recaudación; y que un Estado así debilitado cae ante un nuevo grupo cohesionado (Ibn Jaldún, 1958).
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Distinguir** predicción previa, ajuste retrospectivo y rescate ad hoc.
 7. **Evaluar** el uso del modelo fuera del mundo islámico, incluida América Latina.
 
-**Prerrequisitos:** epistemología y falsación (C005), dinámica de sistemas (C049), genealogía de las leyes de la historia (C073) y la clase sobre imperios (C062). La noción de asabiya se desarrolla en su versión contemporánea en C097.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: un teórico frente a Tamerlán | 20 |
-| 2 | Conceptos: asabiya, umran, alcance, soldado esclavo, acomodación | 25 |
-| 3 | Desarrollo: el modelo, sus casos, sus rivales y sus fallos | 45 |
-| 4 | Ejemplo trabajado: duración de gobernantes con censura | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: la tabla de proposiciones | 15 |
-| Práctica | Modelo de ciclo en Python y taller de falsación | 120 |
-
-## 🏛️ Caso de apertura
-
-En enero de 1401, según su propio relato, Ibn Jaldún fue descolgado con cuerdas por la muralla de Damasco sitiada para entrevistarse con Timur, Tamerlán. Tenía casi setenta años. Había servido a gobernantes en Túnez, Fez, Granada y Bugía, conocido la prisión, perdido a su familia en un naufragio y ejercido como juez en El Cairo mameluco. Allan Fromherz y Robert Irwin han reconstruido esa vida con atención a cuánto de la teoría es elaboración de una experiencia política muy concreta (Fromherz, 2010; Irwin, 2018).
-
-La escena sirve como caso de prueba. Delante del teórico está un conquistador surgido del mundo de la estepa, con un ejército formado en márgenes duros y ligado por lealtades personales y tribales: el caso parece escrito por él. Detrás está el sultanato mameluco, gobernado por soldados comprados de niños o jóvenes en tierras lejanas, convertidos, entrenados y manumitidos, que excluían en gran medida de la élite militar a sus propios hijos. Es un Estado cuya solución al problema de la decadencia jalduniana consiste en **fabricar de manera continua la solidaridad de margen**, importándola. Duró más de dos siglos y medio. Y al noroeste se recompone un principado, el otomano, que será derrotado por Timur en Ankara al año siguiente, sobrevivirá a esa catástrofe y gobernará durante cinco siglos más.
-
-Haz la pregunta del bloque a los tres. ¿Cómo obtiene recursos quien gobierna? Timur, sobre todo por conquista y saqueo más tributo; los mamelucos, por asignaciones de ingresos agrarios a oficiales, monopolios y comercio; los otomanos, por una combinación cambiante de asignaciones a jinetes provinciales, impuestos centrales y arrendamiento fiscal. ¿Cómo sostiene el orden? Con cohesión de séquito, con una casta militar reproducida por compra y con una dinastía que combinó tropas de origen servil, burocracia, justicia y ley religiosa y sultánica.
-
-El modelo jalduniano predice algo sobre cada uno. Antes de seguir, escribe qué duración esperarías para los tres si la teoría fuese verdadera sin añadidos, y qué añadido necesitarías para el caso otomano. Guarda ese añadido: al final de la clase decidiremos si es una condición de alcance legítima o un rescate.
+**Prerrequisitos:** epistemología y falsación ([C005](../B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md)), dinámica de sistemas ([C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md)), genealogía de las leyes de la historia ([C073](../B01-fundamentos-y-epistemologia/C073-de-ibn-jaldun-a-turchin.md)) y la clase sobre imperios ([C062](../B11-historia-comparada-america-latina-y-chile/C062-imperios-transformaciones-y-resiliencia.md)). La noción de asabiya se desarrolla en su versión contemporánea en [C097](../B13-evolucion-cultural-y-seleccion-multinivel/C097-asabiya-y-la-teoria-de-la-frontera-metaetnica.md).
 
 ## 🧩 Conceptos clave
 
@@ -116,7 +104,7 @@ El caso otomano es el contraejemplo evidente para P3 leída con su escala: una s
 
 P5 también se complica. Linda Darling revisó la recaudación otomana entre 1560 y 1660, un periodo narrado durante mucho tiempo como decadencia fiscal, y argumentó que la administración se adaptó, transformó sus impuestos y mantuvo una relación con los contribuyentes en la que la justicia y la posibilidad de petición eran parte de la legitimidad del cobro (Darling, 1996). Parte de lo que los propios autores otomanos describieron como declive, a veces con vocabulario jalduniano, era cambio institucional.
 
-Esto introduce un problema de fuentes análogo al de C091: cuando los cronistas leen a Ibn Jaldún, sus descripciones dejan de ser evidencia independiente de Ibn Jaldún.
+Esto introduce un problema de fuentes análogo al de [C091](../B11-historia-comparada-america-latina-y-chile/C091-asia-oriental.md): cuando los cronistas leen a Ibn Jaldún, sus descripciones dejan de ser evidencia independiente de Ibn Jaldún.
 
 ### Rivales
 
@@ -234,9 +222,9 @@ La enseñanza es doble. Primero, el mismo conjunto de mecanismos genera ciclos o
 
 Ibn Jaldún ha tentado a más de un lector latinoamericano, porque el esquema de jinetes de la campaña que irrumpen sobre ciudades letradas evoca de inmediato el siglo XIX rioplatense. Domingo Faustino Sarmiento, exiliado en Chile, publicó en Santiago en 1845 su *Facundo*, organizado alrededor de la oposición entre un campo que produce caudillos y una ciudad que produce instituciones (Sarmiento, 1845). El paralelo estructural es real y el signo valorativo está invertido en parte: donde Ibn Jaldún ve en el margen una fuente de virtud política, Sarmiento ve barbarie.
 
-Es un buen caso para practicar la condición de alcance. ¿Se cumplen en el Río de la Plata posterior a 1810 los requisitos de P1 y P2? Había poblaciones rurales armadas y móviles, y un centro débil. Pero los caudillos eran con frecuencia grandes propietarios, sus recursos estaban ligados a la exportación y a la aduana disputada, y la militarización provenía en buena medida de la guerra de independencia. Un análisis por coaliciones y rentas, como los de C065, puede explicar la secuencia sin necesidad de erosión generacional de la solidaridad. La pregunta útil es qué predice cada lectura de manera diferente.
+Es un buen caso para practicar la condición de alcance. ¿Se cumplen en el Río de la Plata posterior a 1810 los requisitos de P1 y P2? Había poblaciones rurales armadas y móviles, y un centro débil. Pero los caudillos eran con frecuencia grandes propietarios, sus recursos estaban ligados a la exportación y a la aduana disputada, y la militarización provenía en buena medida de la guerra de independencia. Un análisis por coaliciones y rentas, como los de [C065](../B11-historia-comparada-america-latina-y-chile/C065-america-latina-desarrollo-y-fragilidad.md), puede explicar la secuencia sin necesidad de erosión generacional de la solidaridad. La pregunta útil es qué predice cada lectura de manera diferente.
 
-En Chile, el caso es aún menos jalduniano: un centro que se consolidó relativamente pronto, desafíos provinciales derrotados en 1851 y 1859 y una frontera mapuche de alta cohesión que no conquistó el valle central. Este último punto merece atención teórica: un grupo que cumple varias condiciones de P1 y que durante siglos no se convirtió en dinastía gobernante de las ciudades vecinas es exactamente el tipo de caso negativo que falta en la mayoría de las pruebas del modelo, y debe estudiarse con los resguardos de C094.
+En Chile, el caso es aún menos jalduniano: un centro que se consolidó relativamente pronto, desafíos provinciales derrotados en 1851 y 1859 y una frontera mapuche de alta cohesión que no conquistó el valle central. Este último punto merece atención teórica: un grupo que cumple varias condiciones de P1 y que durante siglos no se convirtió en dinastía gobernante de las ciudades vecinas es exactamente el tipo de caso negativo que falta en la mayoría de las pruebas del modelo, y debe estudiarse con los resguardos de [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md).
 
 ## 🛠️ Taller y ejercicios
 

@@ -23,6 +23,20 @@
 > **Al terminar vas a poder** tomar un argumento histórico con retroalimentación y decidir si se puede convertir en un modelo de cantidades acumuladas y flujos.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Lee este párrafo. Es **ficticio**, escrito para la clase, pero está construido con el tipo de frases que aparecen en cualquier síntesis de historia fiscal:
+
+> Durante el largo auge, la población de la provincia creció y con ella la base tributaria, de modo que la Corona pudo acumular reservas y mantener el orden. Cuando la tierra disponible se agotó, el excedente por habitante cayó, los ingresos dejaron de cubrir los gastos, las reservas se consumieron y la autoridad perdió la capacidad de sofocar las revueltas, que a su vez destruyeron parte de la capacidad productiva.
+
+El párrafo se entiende sin dificultad y parece contener una teoría completa. Intenta ahora contestar, solo con lo que dice, cinco preguntas. Primera: si la población se hubiese estabilizado antes de agotar la tierra, ¿habría crisis? Segunda: si la Corona hubiese tenido el doble de reservas, ¿la crisis se evita o solo se retrasa? Tercera: después de la destrucción causada por las revueltas, ¿el sistema vuelve a crecer, se queda abajo o sigue cayendo? Cuarta: ¿puede repetirse el ciclo sin ninguna causa nueva? Quinta: ¿qué observación haría falsa la explicación?
+
+No es posible contestar ninguna. El párrafo no dice de qué depende el gasto, ni si el orden es proporcional a las reservas o solo cae cuando se acaban, ni a qué velocidad se recupera la producción. Cada manera de completar esos huecos da una historia distinta, y algunas son opuestas entre sí. Con un gasto proporcional a la población, duplicar las reservas retrasa la crisis. Con un gasto que incluye intereses sobre deuda, puede que las reservas iniciales sean irrelevantes. Con revueltas que reducen la población más que la producción, el excedente por habitante *sube* tras la crisis y el ciclo puede reiniciarse solo.
+
+Peter Turchin abre *Historical Dynamics* (Turchin, 2003) con una preocupación de este tipo: las teorías verbales sobre el auge y la caída de los Estados contienen mecanismos plausibles, pero mientras no se escriben formalmente no se sabe si implican lo que sus autores creen que implican. El ejercicio de formalizar no garantiza acertar. Garantiza algo más modesto y muy útil: que los huecos queden a la vista.
+
+Guarda tus cinco respuestas, o tu imposibilidad de darlas. Al final de la clase tendrás un modelo que contesta las cuatro primeras *condicionalmente a sus supuestos*, y sabrás por qué la quinta sigue siendo la difícil.
+
 ## 🎯 Propósito
 
 Buena parte de las explicaciones históricas interesantes tienen forma circular. El Estado recauda para pagar un ejército que le permite recaudar. Una élite que crece presiona por cargos, los cargos cuestan impuestos, los impuestos empobrecen a quienes producen y el empobrecimiento alimenta la clientela de las élites descontentas. Una ciudad atrae migrantes porque ofrece salarios altos y deja de ofrecerlos porque atrajo migrantes. En cada caso el efecto vuelve sobre la causa, y esa vuelta hace que el razonamiento verbal, que es lineal por construcción, se quede corto.
@@ -45,33 +59,7 @@ Al finalizar la clase podrás:
 6. **Contrastar** dos estructuras causales que producen trayectorias agregadas parecidas e identificar la observación que las separaría.
 7. **Documentar** un modelo con una ficha de supuestos que separe lo afirmado por la fuente, lo tomado de evidencia independiente y lo inventado para poder simular.
 
-**Prerrequisitos:** magnitudes, tasas y unidades (C013), crecimiento exponencial (C014) y funciones logísticas (C015). Ayuda haber visto la teoría estructural-demográfica (C043) y los ciclos seculares (C082), de donde proviene el argumento sustantivo del caso. No se requieren ecuaciones diferenciales: llegan en C050.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: un párrafo que parece un modelo y todavía no lo es | 20 |
-| 2 | Conceptos: stock, flujo, auxiliar, parámetro, bucle, frontera | 25 |
-| 3 | Desarrollo: origen, gramática, comportamientos típicos, validación | 45 |
-| 4 | Ejemplo trabajado: el tesoro de Puerto Ejemplo, a mano | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación de la ficha de supuestos | 15 |
-| Práctica | Simulación en Python y taller de traducción | 120 |
-
-## 🏛️ Caso de apertura
-
-Lee este párrafo. Es **ficticio**, escrito para la clase, pero está construido con el tipo de frases que aparecen en cualquier síntesis de historia fiscal:
-
-> Durante el largo auge, la población de la provincia creció y con ella la base tributaria, de modo que la Corona pudo acumular reservas y mantener el orden. Cuando la tierra disponible se agotó, el excedente por habitante cayó, los ingresos dejaron de cubrir los gastos, las reservas se consumieron y la autoridad perdió la capacidad de sofocar las revueltas, que a su vez destruyeron parte de la capacidad productiva.
-
-El párrafo se entiende sin dificultad y parece contener una teoría completa. Intenta ahora contestar, solo con lo que dice, cinco preguntas. Primera: si la población se hubiese estabilizado antes de agotar la tierra, ¿habría crisis? Segunda: si la Corona hubiese tenido el doble de reservas, ¿la crisis se evita o solo se retrasa? Tercera: después de la destrucción causada por las revueltas, ¿el sistema vuelve a crecer, se queda abajo o sigue cayendo? Cuarta: ¿puede repetirse el ciclo sin ninguna causa nueva? Quinta: ¿qué observación haría falsa la explicación?
-
-No es posible contestar ninguna. El párrafo no dice de qué depende el gasto, ni si el orden es proporcional a las reservas o solo cae cuando se acaban, ni a qué velocidad se recupera la producción. Cada manera de completar esos huecos da una historia distinta, y algunas son opuestas entre sí. Con un gasto proporcional a la población, duplicar las reservas retrasa la crisis. Con un gasto que incluye intereses sobre deuda, puede que las reservas iniciales sean irrelevantes. Con revueltas que reducen la población más que la producción, el excedente por habitante *sube* tras la crisis y el ciclo puede reiniciarse solo.
-
-Peter Turchin abre *Historical Dynamics* (Turchin, 2003) con una preocupación de este tipo: las teorías verbales sobre el auge y la caída de los Estados contienen mecanismos plausibles, pero mientras no se escriben formalmente no se sabe si implican lo que sus autores creen que implican. El ejercicio de formalizar no garantiza acertar. Garantiza algo más modesto y muy útil: que los huecos queden a la vista.
-
-Guarda tus cinco respuestas, o tu imposibilidad de darlas. Al final de la clase tendrás un modelo que contesta las cuatro primeras *condicionalmente a sus supuestos*, y sabrás por qué la quinta sigue siendo la difícil.
+**Prerrequisitos:** magnitudes, tasas y unidades ([C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md)), crecimiento exponencial ([C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md)) y funciones logísticas ([C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md)). Ayuda haber visto la teoría estructural-demográfica ([C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md)) y los ciclos seculares ([C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md)), de donde proviene el argumento sustantivo del caso. No se requieren ecuaciones diferenciales: llegan en [C050](../B09-dinamica-de-sistemas-y-simulacion/C050-ecuaciones-diferenciales-y-euler.md).
 
 ## 🧩 Conceptos clave
 
@@ -115,7 +103,7 @@ La segunda es de **signo y dominio**: los stocks que representan cosas contables
 
 La tercera es de **conservación**: cuando una cantidad pasa de un stock a otro, la misma expresión debe restarse en el primero y sumarse en el segundo. Esta regla regala una prueba automática. Si tu modelo mueve personas entre campo y ciudad sin nacimientos ni muertes, la suma de ambos stocks debe permanecer constante hasta el error de redondeo; si no lo hace, hay un error de programación, y lo has encontrado antes de interpretar nada.
 
-Lo que la sintaxis no permite decir con comodidad es igual de importante. No representa bien la heterogeneidad (dos regiones con historias distintas requieren duplicar stocks), ni las redes de relaciones (quién conoce a quién), ni las decisiones estratégicas de actores que anticipan el modelo, ni los eventos únicos con nombre propio. Para lo primero hay paneles, para lo segundo C056, para lo tercero C057 y para lo cuarto, con frecuencia, historia narrativa.
+Lo que la sintaxis no permite decir con comodidad es igual de importante. No representa bien la heterogeneidad (dos regiones con historias distintas requieren duplicar stocks), ni las redes de relaciones (quién conoce a quién), ni las decisiones estratégicas de actores que anticipan el modelo, ni los eventos únicos con nombre propio. Para lo primero hay paneles, para lo segundo [C056](../B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md), para lo tercero [C057](../B10-agentes-redes-e-inteligencia-artificial/C057-teoria-de-juegos-y-cooperacion.md) y para lo cuarto, con frecuencia, historia narrativa.
 
 ### Cuatro comportamientos que conviene reconocer
 
@@ -125,9 +113,9 @@ Con muy pocos bucles se obtiene un repertorio de trayectorias. Donella Meadows l
 
 **Búsqueda de meta.** Un solo bucle compensador sin retraso apreciable. Una guarnición que recluta una fracción fija de la diferencia entre su dotación objetivo y su dotación actual se acerca al objetivo cada vez más despacio, sin sobrepasarlo.
 
-**Crecimiento con saturación.** Un bucle reforzador que domina al comienzo y uno compensador que gana peso a medida que el stock crece. Es la curva logística de C015, y la forma clásica de una población que llena un territorio.
+**Crecimiento con saturación.** Un bucle reforzador que domina al comienzo y uno compensador que gana peso a medida que el stock crece. Es la curva logística de [C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md), y la forma clásica de una población que llena un territorio.
 
-**Sobrepaso, colapso u oscilación.** Aparece cuando el bucle compensador actúa con retraso, o cuando depende de un segundo stock que se deteriora. La población sigue creciendo mientras hay reservas acumuladas, aunque el flujo de alimentos ya no alcance; cuando las reservas se agotan, el ajuste llega tarde y es brusco. Esta es la familia de los ciclos seculares, y C086 se dedica a ella.
+**Sobrepaso, colapso u oscilación.** Aparece cuando el bucle compensador actúa con retraso, o cuando depende de un segundo stock que se deteriora. La población sigue creciendo mientras hay reservas acumuladas, aunque el flujo de alimentos ya no alcance; cuando las reservas se agotan, el ajuste llega tarde y es brusco. Esta es la familia de los ciclos seculares, y [C086](../B09-dinamica-de-sistemas-y-simulacion/C086-retardos-oscilaciones-y-ciclos-endogenos.md) se dedica a ella.
 
 Reconocer el repertorio sirve para generar hipótesis y es peligroso para confirmarlas. Que una serie de precios oscile no indica que haya un retraso endógeno: puede oscilar porque el clima oscila. La correspondencia va de la estructura a la conducta con relativa seguridad y de la conducta a la estructura con muy poca, porque muchas estructuras comparten conducta.
 
@@ -167,7 +155,7 @@ El tercero es que **los diagramas causales sin stocks engañan**. Si se dibujan 
 
 ### Medición: qué series corresponden a qué símbolos
 
-Traducir a un modelo obliga a preguntar qué serie histórica podría ocupar cada lugar, y la respuesta suele ser incómoda. Para $N$ hay recuentos fiscales, padrones, registros parroquiales y proxies arqueológicos, cada uno con su propio sesgo (C025, C074). Para $S$ puede haber libros de caja, pero la «capacidad de gasto movilizable» incluye crédito, prestaciones en trabajo y bienes en poder de intermediarios que no figuran en ellos. Para el orden no hay serie alguna: hay conteos de revueltas, que miden a la vez el desorden y la atención de quien escribe.
+Traducir a un modelo obliga a preguntar qué serie histórica podría ocupar cada lugar, y la respuesta suele ser incómoda. Para $N$ hay recuentos fiscales, padrones, registros parroquiales y proxies arqueológicos, cada uno con su propio sesgo ([C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md), [C074](../B02-fuentes-historia-y-datos/C074-proxies-arqueologicos-y-paleodemograficos.md)). Para $S$ puede haber libros de caja, pero la «capacidad de gasto movilizable» incluye crédito, prestaciones en trabajo y bienes en poder de intermediarios que no figuran en ellos. Para el orden no hay serie alguna: hay conteos de revueltas, que miden a la vez el desorden y la atención de quien escribe.
 
 De ahí una práctica que conviene adoptar desde la primera clase: distinguir en la ficha de supuestos entre **variables observables**, **variables observables con modelo de medición** y **variables latentes**. Un modelo cuyo mecanismo central pasa por una variable latente sin modelo de medición puede ser valioso para pensar, pero no puede contrastarse, y el texto debe decirlo.
 
@@ -175,7 +163,7 @@ De ahí una práctica que conviene adoptar desde la primera clase: distinguir en
 
 Yaman Barlas ordenó las pruebas de validez de los modelos de dinámica de sistemas en una secuencia que sigue siendo referencia (Barlas, 1996). Primero vienen las pruebas de estructura: ¿corresponden las ecuaciones a relaciones conocidas?, ¿son consistentes las unidades?, ¿se comporta el modelo de manera sensata en condiciones extremas? Después, las pruebas de conducta orientadas a la estructura: ¿responde a perturbaciones como la teoría dice que debe responder? Solo al final tiene sentido comparar trayectorias simuladas con series observadas.
 
-El orden importa porque la última prueba es la menos informativa y la más persuasiva. Un gráfico donde la línea simulada acompaña a la línea histórica convence a casi cualquier audiencia, y puede obtenerse ajustando parámetros de un modelo estructuralmente absurdo. C054 lo demostrará con código.
+El orden importa porque la última prueba es la menos informativa y la más persuasiva. Un gráfico donde la línea simulada acompaña a la línea histórica convence a casi cualquier audiencia, y puede obtenerse ajustando parámetros de un modelo estructuralmente absurdo. [C054](../B09-dinamica-de-sistemas-y-simulacion/C054-calibracion-e-identificabilidad.md) lo demostrará con código.
 
 Las **pruebas de condiciones extremas** merecen atención especial porque no cuestan nada. Pon la población en cero: ¿la recaudación es cero? Pon las reservas en cero: ¿el gasto se detiene, o sigue drenando un tesoro vacío? Pon la tasa de mortalidad por conflicto en cero: ¿reaparece la curva logística que debería? Cada respuesta inesperada es un error o un supuesto que no sabías haber hecho.
 
@@ -183,13 +171,13 @@ Las **pruebas de condiciones extremas** merecen atención especial porque no cue
 
 Los modelos cliodinámicos contemporáneos rara vez se presentan con la parafernalia de la dinámica de sistemas clásica; se escriben como ecuaciones diferenciales o en diferencias de dos a cinco variables. Esa parquedad es una reacción deliberada contra los modelos mundiales de cientos de ecuaciones. Con tres variables es posible analizar el sistema entero, barrer sus parámetros y saber qué supuesto produce qué conducta. Con trescientas, el modelo se vuelve tan difícil de entender como el mundo que pretendía aclarar.
 
-La tensión no está resuelta. Un modelo pequeño puede omitir justamente el bucle que importaba. Graham Turner comparó treinta años de series observadas con los escenarios de *The Limits to Growth* y encontró que varias se parecían a la trayectoria de referencia (Turner, 2008); para sus defensores es una señal a favor del modelo, y para sus críticos ilustra que acertar tramos de crecimiento no valida los supuestos que producen el colapso posterior, que es la parte distintiva. Ambas lecturas te serán útiles cuando, en C084, revises un pronóstico cliodinámico con fecha.
+La tensión no está resuelta. Un modelo pequeño puede omitir justamente el bucle que importaba. Graham Turner comparó treinta años de series observadas con los escenarios de *The Limits to Growth* y encontró que varias se parecían a la trayectoria de referencia (Turner, 2008); para sus defensores es una señal a favor del modelo, y para sus críticos ilustra que acertar tramos de crecimiento no valida los supuestos que producen el colapso posterior, que es la parte distintiva. Ambas lecturas te serán útiles cuando, en [C084](../B08-teoria-estructural-demografica/C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md), revises un pronóstico cliodinámico con fecha.
 
 ## 🧮 Ejemplo trabajado
 
 ![Ejemplo trabajado de C049](../../assets/diagramas/clases/C049-ejemplo.svg)
 
-Vamos a simular a mano el tesoro de Puerto Ejemplo, la ciudad **ficticia** que ya conoces de B03. Todos los números de esta sección son inventados para que la aritmética sea transparente.
+Vamos a simular a mano el tesoro de Puerto Ejemplo, la ciudad **ficticia** que ya conoces de [B03](../B03-matematicas-para-sistemas-sociales/README.md). Todos los números de esta sección son inventados para que la aritmética sea transparente.
 
 Hay dos stocks: población $N$ en miles de habitantes y reservas $S$ en miles de pesos. El paso es de una década. Las reglas son:
 
@@ -301,11 +289,11 @@ Tres modificaciones valen la pena. Primera: elimina la cota `R + S / dt` del gas
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que sistemas con acumulación y retroalimentación pueden generar conductas no monótonas —sobrepaso, contracción, oscilación— a partir de reglas simples y sin perturbaciones externas. Esto es un resultado matemático y computacional, verificable por cualquiera, y el ejemplo trabajado es una demostración completa. También sostiene con firmeza que la intuición humana es poco fiable para anticipar esas conductas; la literatura experimental de la propia dinámica de sistemas, que verás en C086, lo documenta.
+**Sostiene con firmeza** que sistemas con acumulación y retroalimentación pueden generar conductas no monótonas —sobrepaso, contracción, oscilación— a partir de reglas simples y sin perturbaciones externas. Esto es un resultado matemático y computacional, verificable por cualquiera, y el ejemplo trabajado es una demostración completa. También sostiene con firmeza que la intuición humana es poco fiable para anticipar esas conductas; la literatura experimental de la propia dinámica de sistemas, que verás en [C086](../B09-dinamica-de-sistemas-y-simulacion/C086-retardos-oscilaciones-y-ciclos-endogenos.md), lo documenta.
 
 **Sostiene moderadamente** que escribir un argumento histórico en forma de stocks y flujos mejora la calidad de la discusión sobre él. El apoyo es sobre todo la experiencia acumulada en varios campos: la formalización hace explícitos supuestos, permite detectar inconsistencias y genera predicciones auxiliares. No existe, en cambio, una evaluación controlada que muestre que los historiadores que modelan acierten más.
 
-**Es materia de debate** cuánto puede inferirse sobre el pasado a partir de modelos agregados de este tipo. Sus defensores señalan que patrones recurrentes de larga duración piden mecanismos endógenos. Sus críticos responden que la recurrencia misma se establece con periodizaciones discutibles (C003) y que un modelo con suficientes funciones libres reproduce casi cualquier curva. El debate sobre *The Limits to Growth* es la versión más documentada de esta disputa y no terminó con la victoria limpia de nadie.
+**Es materia de debate** cuánto puede inferirse sobre el pasado a partir de modelos agregados de este tipo. Sus defensores señalan que patrones recurrentes de larga duración piden mecanismos endógenos. Sus críticos responden que la recurrencia misma se establece con periodizaciones discutibles ([C003](../B01-fundamentos-y-epistemologia/C003-periodizacion-y-escalas-temporales.md)) y que un modelo con suficientes funciones libres reproduce casi cualquier curva. El debate sobre *The Limits to Growth* es la versión más documentada de esta disputa y no terminó con la victoria limpia de nadie.
 
 **Es débil** la afirmación de que un modelo de stocks y flujos pueda, por sí solo, pronosticar crisis sociales con fecha. Los modelos pequeños son sensibles a supuestos estructurales, las variables centrales suelen ser latentes y las series disponibles son cortas respecto de los períodos que se quieren explicar.
 
@@ -321,7 +309,7 @@ El segundo es chileno. Entre 1971 y 1973, el gobierno de Salvador Allende desarr
 
 Para un proyecto de modelación sobre Chile hoy hay un punto de partida material: la compilación de estadísticas históricas de José Díaz, Rolf Lüders y Gert Wagner, *Chile 1810-2010: la República en cifras* (Díaz et al., 2016), reúne series largas de población, producción, comercio, precios y cuentas fiscales. Antes de conectar cualquiera de ellas a un stock, revisa tres cosas: si la serie es un stock o un flujo, si está en unidades nominales o reales y si el territorio al que se refiere cambió en el período. La incorporación de las provincias salitreras tras la Guerra del Pacífico y la ocupación de la Araucanía alteran a la vez población, tierra y base fiscal; un modelo con «tierra fija» aplicado sin más al Chile del siglo XIX tendría un supuesto falso en su primera línea.
 
-Hay además una cuestión de vocabulario. En un modelo, la ocupación de la Araucanía podría aparecer como un aumento exógeno del parámetro de tierra disponible. Esa línea de código describiría como dotación lo que fue un proceso de conquista y despojo de territorio mapuche. La ficha de supuestos es el lugar para decirlo, y C094 discute por qué no es un asunto de estilo.
+Hay además una cuestión de vocabulario. En un modelo, la ocupación de la Araucanía podría aparecer como un aumento exógeno del parámetro de tierra disponible. Esa línea de código describiría como dotación lo que fue un proceso de conquista y despojo de territorio mapuche. La ficha de supuestos es el lugar para decirlo, y [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md) discute por qué no es un asunto de estilo.
 
 ## 🛠️ Taller y ejercicios
 
@@ -380,11 +368,11 @@ Primera observación: la trayectoria de la población; A exige que crezca antes 
 
 **Ampliar el modelo ante cada objeción.** Cada vez que alguien señala un factor omitido es tentador añadir un stock. El resultado es un modelo que nadie puede analizar. La respuesta disciplinada es preguntar si el factor cambia la conducta cualitativa; si no la cambia, se anota en la frontera y se deja fuera.
 
-**Confundir el paso de tiempo con un detalle.** En el ejemplo a mano el paso era una década, y parte de la brusquedad de la caída viene de ahí. Con pasos grandes, un modelo puede oscilar por razones puramente aritméticas. C050 muestra cómo comprobarlo.
+**Confundir el paso de tiempo con un detalle.** En el ejemplo a mano el paso era una década, y parte de la brusquedad de la caída viene de ahí. Con pasos grandes, un modelo puede oscilar por razones puramente aritméticas. [C050](../B09-dinamica-de-sistemas-y-simulacion/C050-ecuaciones-diferenciales-y-euler.md) muestra cómo comprobarlo.
 
 **Tratar variables latentes como observadas.** Escribir `orden` en el código no crea una medición del orden. Si el argumento depende de esa variable, el texto debe decir con qué se la contrastaría o admitir que no se la contrasta.
 
-**Presentar la corrida favorita.** Un modelo con seis parámetros produce conductas distintas en distintas regiones. Mostrar solo la combinación que da el ciclo esperado es seleccionar resultados. Lo mínimo es informar en qué fracción del rango razonable aparece esa conducta, algo que se aprende a hacer en C053.
+**Presentar la corrida favorita.** Un modelo con seis parámetros produce conductas distintas en distintas regiones. Mostrar solo la combinación que da el ciclo esperado es seleccionar resultados. Lo mínimo es informar en qué fracción del rango razonable aparece esa conducta, algo que se aprende a hacer en [C053](../B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md).
 
 ## ✅ Autoevaluación y rúbrica
 

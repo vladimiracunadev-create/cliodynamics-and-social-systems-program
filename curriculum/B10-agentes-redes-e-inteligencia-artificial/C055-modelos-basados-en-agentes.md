@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** explicar qué es un modelo basado en agentes, distinguir entre comprobar que el programa está bien hecho y comprobar que se parece a la realidad, y desconfiar de una simulación que se ve demasiado bonita.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+El caso conductor de este bloque es un encargo: construir un laboratorio de sociedad artificial que otra persona pueda ejecutar, entender y contradecir. Lo iremos armando durante ocho clases. Esta pone la primera pieza, el modelo mismo; las siguientes le añadirán redes, interacción estratégica, aprendizaje estadístico, textos, disciplina de software, evaluación predictiva y asistencia de modelos de lenguaje.
+
+Antes de construir nada conviene mirar el ejemplo más citado del género aplicado a un pasado real. En Long House Valley, en el noreste de Arizona, vivió durante siglos una población agrícola de tradición ancestral pueblo que abandonó el valle hacia el año 1300. La región es excepcional para un modelador porque existen reconstrucciones anuales de condiciones hídricas, apoyadas en anillos de árboles y geomorfología, y un registro arqueológico relativamente denso de asentamientos. Un equipo encabezado por Robert Axtell, Joshua Epstein, Jeffrey Dean y George Gumerman construyó sobre esa base un ABM en que los hogares cultivan maíz, almacenan, se reproducen, se mudan cuando la cosecha esperada no alcanza y desaparecen cuando no encuentran tierra suficiente (Axtell et al., 2002).
+
+El resultado es visualmente extraordinario. La curva simulada de hogares sube, baja y vuelve a subir en momentos parecidos a los de la curva reconstruida por los arqueólogos, a lo largo de unos quinientos años. Quien ve ambas líneas superpuestas tiene la sensación de haber visto funcionar el pasado.
+
+Ahora hay que hacer las preguntas incómodas. ¿Cuántos parámetros podían moverse hasta que las curvas coincidieran? ¿La coincidencia se debe a las reglas de decisión de los hogares o a la serie ambiental que se introduce desde fuera? ¿Un modelo sin agentes, que simplemente hiciera la población proporcional a la capacidad de carga anual, se ajustaría igual? Cuando Marco Janssen reimplementó y examinó el modelo años después, mostró que buena parte del ajuste agregado dependía de la capacidad de carga reconstruida y de la calibración de unos pocos parámetros, de modo que la coincidencia de la curva decía bastante menos sobre el comportamiento de los hogares de lo que la imagen sugería (Janssen, 2009). Y los propios autores originales habían señalado que el ambiente, por sí solo, no daba cuenta del abandono total: en la simulación el valle todavía podía sostener a una población reducida.
+
+Esa última observación es la parte más valiosa del ejercicio. El modelo fue útil donde falló, porque su fracaso en vaciar el valle convirtió en pregunta explícita algo que la narración climática daba por resuelto. Toda la clase puede leerse como la respuesta a cómo se diseña una simulación para que sea capaz de fallar de manera informativa.
+
 ## 🎯 Propósito
 
 Muchas explicaciones históricas tienen la misma forma verbal: miles de personas, cada una decidiendo con información local, produjeron entre todas un resultado que ninguna se propuso. Una ciudad se segrega, una frontera agraria se vacía, una moneda deja de aceptarse, un valle se despuebla. La frase suena razonable y ese es justamente su peligro, porque el paso desde las reglas individuales hasta el patrón colectivo casi nunca se puede hacer de cabeza. Un modelo basado en agentes (en adelante, ABM, por su sigla en inglés) es una manera de hacer ese paso a la vista: se escriben los individuos, lo que saben, lo que hacen y el lugar en que lo hacen, se deja correr el sistema y se observa qué sale.
@@ -43,31 +55,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** el problema de equifinalidad mediante patrones múltiples y predicciones fuera de la serie calibrada.
 7. **Redactar** la frase de alcance de un resultado simulado, separando suficiencia generativa de explicación histórica.
 
-**Prerrequisitos:** dinámica de sistemas (C049), Monte Carlo e incertidumbre (C053) y calibración e identificabilidad (C054). Conviene recordar la discusión sobre causalidad y mecanismos de C004. Se requiere Python elemental: listas, diccionarios, bucles y funciones.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: un valle artificial que se parece demasiado | 20 |
-| 2 | Conceptos: agente, emergencia, verificación, validación, equifinalidad | 25 |
-| 3 | Desarrollo: genealogía, anatomía, experimento, validación y frontera | 45 |
-| 4 | Ejemplo trabajado: un intercambio de grano en cuatro hogares | 25 |
-| 5 | Balance de evidencia y lectura desde Chile | 20 |
-| 6 | Cierre: apertura del laboratorio del bloque | 15 |
-| Práctica | Modelo de Schelling con modelo nulo y taller de especificación | 120 |
-
-## 🏛️ Caso de apertura
-
-El caso conductor de este bloque es un encargo: construir un laboratorio de sociedad artificial que otra persona pueda ejecutar, entender y contradecir. Lo iremos armando durante ocho clases. Esta pone la primera pieza, el modelo mismo; las siguientes le añadirán redes, interacción estratégica, aprendizaje estadístico, textos, disciplina de software, evaluación predictiva y asistencia de modelos de lenguaje.
-
-Antes de construir nada conviene mirar el ejemplo más citado del género aplicado a un pasado real. En Long House Valley, en el noreste de Arizona, vivió durante siglos una población agrícola de tradición ancestral pueblo que abandonó el valle hacia el año 1300. La región es excepcional para un modelador porque existen reconstrucciones anuales de condiciones hídricas, apoyadas en anillos de árboles y geomorfología, y un registro arqueológico relativamente denso de asentamientos. Un equipo encabezado por Robert Axtell, Joshua Epstein, Jeffrey Dean y George Gumerman construyó sobre esa base un ABM en que los hogares cultivan maíz, almacenan, se reproducen, se mudan cuando la cosecha esperada no alcanza y desaparecen cuando no encuentran tierra suficiente (Axtell et al., 2002).
-
-El resultado es visualmente extraordinario. La curva simulada de hogares sube, baja y vuelve a subir en momentos parecidos a los de la curva reconstruida por los arqueólogos, a lo largo de unos quinientos años. Quien ve ambas líneas superpuestas tiene la sensación de haber visto funcionar el pasado.
-
-Ahora hay que hacer las preguntas incómodas. ¿Cuántos parámetros podían moverse hasta que las curvas coincidieran? ¿La coincidencia se debe a las reglas de decisión de los hogares o a la serie ambiental que se introduce desde fuera? ¿Un modelo sin agentes, que simplemente hiciera la población proporcional a la capacidad de carga anual, se ajustaría igual? Cuando Marco Janssen reimplementó y examinó el modelo años después, mostró que buena parte del ajuste agregado dependía de la capacidad de carga reconstruida y de la calibración de unos pocos parámetros, de modo que la coincidencia de la curva decía bastante menos sobre el comportamiento de los hogares de lo que la imagen sugería (Janssen, 2009). Y los propios autores originales habían señalado que el ambiente, por sí solo, no daba cuenta del abandono total: en la simulación el valle todavía podía sostener a una población reducida.
-
-Esa última observación es la parte más valiosa del ejercicio. El modelo fue útil donde falló, porque su fracaso en vaciar el valle convirtió en pregunta explícita algo que la narración climática daba por resuelto. Toda la clase puede leerse como la respuesta a cómo se diseña una simulación para que sea capaz de fallar de manera informativa.
+**Prerrequisitos:** dinámica de sistemas ([C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md)), Monte Carlo e incertidumbre ([C053](../B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md)) y calibración e identificabilidad ([C054](../B09-dinamica-de-sistemas-y-simulacion/C054-calibracion-e-identificabilidad.md)). Conviene recordar la discusión sobre causalidad y mecanismos de [C004](../B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md). Se requiere Python elemental: listas, diccionarios, bucles y funciones.
 
 ## 🧩 Conceptos clave
 
@@ -105,7 +93,7 @@ La segunda es **qué estado tienen y qué perciben**. Un hogar que conoce la cos
 
 La tercera es **cómo deciden**. Las opciones van desde reglas de umbral («si mi reserva cae bajo un año de consumo, emigro») hasta optimización con previsión, pasando por imitación y aprendizaje por refuerzo. No existe una regla neutral. Una regla de optimización importa supuestos sobre racionalidad; una de imitación importa supuestos sobre a quién se observa.
 
-La cuarta es **en qué entorno actúan**: una cuadrícula, un mapa, una red social, un mercado. La clase siguiente, C056, muestra que cambiar solo la topología de contacto puede invertir conclusiones sobre difusión.
+La cuarta es **en qué entorno actúan**: una cuadrícula, un mapa, una red social, un mercado. La clase siguiente, [C056](../B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md), muestra que cambiar solo la topología de contacto puede invertir conclusiones sobre difusión.
 
 La quinta es **en qué orden ocurren las cosas**. Si todos los agentes actualizan a la vez usando el estado del paso anterior (actualización sincrónica), o uno por uno en orden aleatorio (asincrónica), o siempre en el mismo orden, los resultados pueden diferir cualitativamente. Un orden fijo concede una ventaja sistemática a quien va primero, por ejemplo al hogar que siempre elige parcela antes que los demás, y esa ventaja puede terminar publicada como un hallazgo sobre desigualdad.
 
@@ -142,7 +130,7 @@ Hay un beneficio lateral para quien viene de la historia. La sección de datos e
 
 Una corrida de un modelo estocástico es una anécdota. La unidad de evidencia es la distribución de resultados sobre muchas réplicas, cada una con una semilla distinta y registrada. Cuántas réplicas hagan falta depende de la varianza del estadístico que interesa: una regla práctica es aumentarlas hasta que el intervalo de la media o de la mediana sea estrecho comparado con la diferencia que se quiere interpretar. Cuando la distribución es bimodal (la mitad de los valles se vacía y la otra mitad prospera), la media es un resumen engañoso y hay que mostrar ambas modas.
 
-El segundo componente es el **barrido de parámetros**. Un resultado que solo aparece cuando la tasa de fecundidad está entre 0,031 y 0,033 es una afirmación sobre esa ventana. Conviene mostrar el mapa completo en dos o tres parámetros importantes y decir qué región es históricamente plausible. Cuando hay muchos parámetros, los métodos de diseño muestral y de análisis de sensibilidad vistos en C047 y C053 se aplican sin cambios.
+El segundo componente es el **barrido de parámetros**. Un resultado que solo aparece cuando la tasa de fecundidad está entre 0,031 y 0,033 es una afirmación sobre esa ventana. Conviene mostrar el mapa completo en dos o tres parámetros importantes y decir qué región es históricamente plausible. Cuando hay muchos parámetros, los métodos de diseño muestral y de análisis de sensibilidad vistos en [C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md) y [C053](../B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md) se aplican sin cambios.
 
 El tercer componente, el más descuidado, es el **modelo nulo**. Un nulo conserva todo lo que no es el mecanismo de interés y elimina el mecanismo. En Schelling, el nulo natural coloca a los mismos agentes al azar y no los deja moverse: mide cuánta «segregación» produce el puro azar en una grilla finita, que no es cero. En el valle de Arizona, el nulo natural hace que la población siga a la capacidad de carga con algún retardo, sin decisiones de hogares. Si el nulo se ajusta casi tan bien como el modelo completo, el ajuste no es evidencia a favor de los agentes.
 
@@ -152,7 +140,7 @@ La respuesta más influyente al problema de la validación en ABM también viene
 
 Traducido a práctica histórica, esto sugiere un procedimiento. Antes de calibrar, se listan cuatro o cinco regularidades que la literatura considera establecidas para el caso. Se asigna cada una a uno de dos grupos: patrones de calibración y patrones de prueba. Se ajustan los parámetros solo contra el primer grupo, se congela el modelo y se evalúa contra el segundo. El informe dice cuántos patrones de prueba pasaron, incluidos los que no.
 
-Esta disciplina es el equivalente, para simulaciones, de separar entrenamiento y prueba en aprendizaje automático, tema de C058 y C088. Y tiene el mismo modo de fallar: si se prueban veinte versiones del modelo contra los patrones de prueba y se publica la que pasa, los patrones de prueba se han convertido en patrones de calibración sin que nadie lo anote.
+Esta disciplina es el equivalente, para simulaciones, de separar entrenamiento y prueba en aprendizaje automático, tema de [C058](../B10-agentes-redes-e-inteligencia-artificial/C058-ciencia-de-datos-e-ia.md) y [C088](../B10-agentes-redes-e-inteligencia-artificial/C088-aprendizaje-automatico-para-conflicto.md). Y tiene el mismo modo de fallar: si se prueban veinte versiones del modelo contra los patrones de prueba y se publica la que pasa, los patrones de prueba se han convertido en patrones de calibración sin que nadie lo anote.
 
 El problema que ninguna cantidad de patrones elimina es la equifinalidad. Lo más que puede hacer un estudio es construir de buena fe el mejor rival disponible y buscar la observación en que discrepan. Si el modelo A dice que el valle se vació por agotamiento de suelos y el modelo B dice que se vació por atracción de centros ceremoniales al sur, ambos pueden ajustar la población; difieren en qué parcelas deberían abandonarse primero. Esa discrepancia es una instrucción para el arqueólogo.
 
@@ -162,7 +150,7 @@ La potencia de cálculo permite hoy simular millones de agentes con decenas de a
 
 Existe una posición rival que merece su versión fuerte. Para preguntas de política o para reconstrucciones con datos ricos, los modelos minimalistas omiten heterogeneidades que son decisivas, y la elegancia puede ser una manera de decidir de antemano qué causas cuentan. Un modelo de poblamiento del valle central de Chile que ignore la propiedad de la tierra y los derechos de agua sería simple y sería, probablemente, inútil. La síntesis razonable es que la complejidad debe venir acompañada de ablaciones: por cada componente añadido, una corrida sin él.
 
-La novedad reciente es poblar simulaciones con agentes cuyas decisiones genera un modelo de lenguaje. El resultado puede ser muy verosímil a la lectura, y ahí está el riesgo: esos modelos se entrenaron con textos que incluyen la historiografía sobre el caso, de modo que un «campesino» simulado de 1780 puede comportarse como dice un manual escrito dos siglos después. La coincidencia con el relato conocido deja de ser evidencia independiente. Volveremos sobre ello en C089.
+La novedad reciente es poblar simulaciones con agentes cuyas decisiones genera un modelo de lenguaje. El resultado puede ser muy verosímil a la lectura, y ahí está el riesgo: esos modelos se entrenaron con textos que incluyen la historiografía sobre el caso, de modo que un «campesino» simulado de 1780 puede comportarse como dice un manual escrito dos siglos después. La coincidencia con el relato conocido deja de ser evidencia independiente. Volveremos sobre ello en [C089](../B10-agentes-redes-e-inteligencia-artificial/C089-modelos-de-lenguaje-como-asistentes-de-codificacion-historica.md).
 
 ## 🧮 Ejemplo trabajado
 
@@ -267,17 +255,17 @@ Tres extensiones para el taller. Sustituye la mudanza aleatoria por una mudanza 
 
 **Es materia de debate** cuánto peso debe tener la suficiencia generativa como criterio de explicación. Sus defensores sostienen que una explicación social que nadie puede hacer funcionar es incompleta en un sentido grave. Sus críticos, incluidos muchos historiadores y científicos sociales de orientación empírica, responden que la facilidad para generar un patrón con reglas plausibles es tan grande que la suficiencia discrimina poco, y que la carga debería estar en la evidencia directa sobre las reglas. Ambos puntos pueden sostenerse a la vez: la suficiencia es un filtro útil y un filtro débil.
 
-**Permanece abierto** si los modelos grandes, muy parametrizados, pueden validarse en sentido estricto con datos históricos escasos. Con diez patrones disponibles y treinta parámetros libres, el problema de identificabilidad de C054 reaparece en toda su fuerza.
+**Permanece abierto** si los modelos grandes, muy parametrizados, pueden validarse en sentido estricto con datos históricos escasos. Con diez patrones disponibles y treinta parámetros libres, el problema de identificabilidad de [C054](../B09-dinamica-de-sistemas-y-simulacion/C054-calibracion-e-identificabilidad.md) reaparece en toda su fuerza.
 
 **No sostiene** ninguna de estas inferencias, frecuentes en la divulgación: que un patrón emergente en la simulación tenga la misma causa en el mundo; que un buen ajuste de la serie agregada valide las reglas de decisión; que los agentes describan la psicología de personas reales; o que un modelo calibrado para un valle permita predecir otro. Tampoco sostiene la inferencia inversa, que porque un modelo simple sea insuficiente su mecanismo sea irrelevante: podría ser necesario en combinación con otros.
 
 ## 🌎 Desde Chile y América Latina
 
-El valle central chileno y los valles transversales del Norte Chico son candidatos naturales para esta herramienta, porque combinan agua escasa y variable, redes de riego, propiedad desigual y episodios de sequía documentados. Una pregunta modelable sería: ¿bajo qué reglas de reparto de turnos de agua una sequía de varios años produce concentración de tierra por venta forzada de pequeños regantes? Los agentes serían predios, el entorno un canal con orden de tomas, el dato externo una serie de caudales o de precipitación reconstruida (materia de C110) y los patrones de prueba podrían salir de registros notariales o de conservadores de bienes raíces.
+El valle central chileno y los valles transversales del Norte Chico son candidatos naturales para esta herramienta, porque combinan agua escasa y variable, redes de riego, propiedad desigual y episodios de sequía documentados. Una pregunta modelable sería: ¿bajo qué reglas de reparto de turnos de agua una sequía de varios años produce concentración de tierra por venta forzada de pequeños regantes? Los agentes serían predios, el entorno un canal con orden de tomas, el dato externo una serie de caudales o de precipitación reconstruida (materia de [C110](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md)) y los patrones de prueba podrían salir de registros notariales o de conservadores de bienes raíces.
 
 El ejercicio obliga a tomar en serio algo que los modelos importados suelen omitir: las reglas de interacción aquí son jurídicas y políticas. Quién puede moverse, quién puede pedir ayuda y a quién se le puede negar el agua dependieron en distintos momentos de la encomienda, la hacienda, el inquilinaje, la reforma agraria o el Código de Aguas de 1981. Un agente «hogar campesino» con movilidad libre, copiado de un modelo de otro continente, contrabandea un supuesto institucional falso para buena parte de la historia rural chilena.
 
-Hay una segunda advertencia para modelos sobre poblaciones indígenas. Representar comunidades mapuche, aymara o diaguitas como agentes que optimizan calorías puede reproducir, con apariencia de neutralidad técnica, viejas descripciones coloniales de esas sociedades como reacciones a la escasez. Cuando el modelo trata de un pueblo vivo, la elección de variables de estado es también una decisión sobre qué se considera su historia, y los principios de soberanía de datos discutidos en C094 aplican al diseño tanto como a las fuentes.
+Hay una segunda advertencia para modelos sobre poblaciones indígenas. Representar comunidades mapuche, aymara o diaguitas como agentes que optimizan calorías puede reproducir, con apariencia de neutralidad técnica, viejas descripciones coloniales de esas sociedades como reacciones a la escasez. Cuando el modelo trata de un pueblo vivo, la elección de variables de estado es también una decisión sobre qué se considera su historia, y los principios de soberanía de datos discutidos en [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md) aplican al diseño tanto como a las fuentes.
 
 ## 🛠️ Taller y ejercicios
 

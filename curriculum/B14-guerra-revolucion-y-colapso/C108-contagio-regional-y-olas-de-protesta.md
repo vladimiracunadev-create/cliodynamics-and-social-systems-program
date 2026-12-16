@@ -23,11 +23,21 @@
 > **Al terminar vas a poder** distinguir difusión, golpe común y semejanza previa, y decir qué evidencia haría falta para hablar de contagio.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+La secuencia de 1810 en Hispanoamérica es casi una ilustración de manual. Caracas forma junta el 19 de abril. Buenos Aires, el 25 de mayo. Bogotá, el 20 de julio. En México, el levantamiento encabezado por Miguel Hidalgo comienza el 16 de septiembre. Santiago forma junta el 18 de septiembre. Quito había tenido ya una junta en agosto de 1809 y volvió a formar una en 1810; Chuquisaca y La Paz se habían movido en 1809. En poco más de un año, la autoridad establecida fue desafiada en puntos separados por miles de kilómetros.
+
+Hay al menos cuatro relatos para la misma secuencia. **Contagio:** las noticias de lo hecho en una ciudad llegaron a otra y le mostraron que podía hacerse, cómo hacerse y con qué fórmulas. **Shock común:** todas reaccionaron a la misma información desde Europa —las abdicaciones de 1808 y, sobre todo, la caída de Andalucía y la disolución de la Junta Central a comienzos de 1810—, con retardos que reflejan la distancia marítima. **Semejanza previa:** eran capitales con cabildos, élites criollas, tradición jurídica compartida y agravios parecidos, y ciudades parecidas responden parecido. **Aprendizaje de la represión:** lo ocurrido en La Paz y en Quito en 1809, seguido de represión, enseñó tanto a insurgentes como a autoridades qué esperar.
+
+Lee ahora con cuidado algunas fechas. Caracas actúa en abril poco después de recibir noticias de Andalucía por barco. Buenos Aires actúa en mayo, días después de conocer noticias análogas llegadas por mar. Esa parte de la secuencia es muy compatible con un shock común filtrado por la geografía de la navegación. Santiago, en cambio, supo de lo ocurrido en Buenos Aires antes de formar su junta y mantenía con esa ciudad comunicación por la cordillera. Aquí el contagio tiene mejores credenciales. Y Lima recibió las mismas noticias europeas, y también las americanas, y no formó una junta autónoma.
+
+Antes de seguir, escribe qué dato necesitarías para cada uno de los cuatro relatos. Fíjate en que la fecha del evento, que es lo que casi todas las bases registran, no basta para ninguno: hace falta la **fecha en que la noticia llegó**, y de qué era noticia.
+
 ## 🎯 Propósito
 
 1810, 1830, 1848, 1968, 1989, 2011, 2019. Hay años en los que la protesta o la ruptura parecen saltar de ciudad en ciudad y de país en país, y el vocabulario disponible para describirlo viene de la epidemiología: contagio, foco, propagación, ola. La metáfora es poderosa y contiene una afirmación causal fuerte, a saber, que lo que ocurrió en un lugar **cambió la probabilidad** de que ocurriera en otro. Esa afirmación puede ser falsa aunque el mapa sea impecable.
 
-La decisión de investigación que esta clase habilita es **cómo distinguir difusión, shock común y semejanza previa entre unidades que se parecen y están cerca**. Es una de las formas del problema de Galton visto en C080, con una complicación adicional: en la protesta, los actores saben que existe la idea de contagio, miran lo que ocurre en otros lugares y los gobiernos también, de modo que la propia expectativa puede propagar o frenar el fenómeno.
+La decisión de investigación que esta clase habilita es **cómo distinguir difusión, shock común y semejanza previa entre unidades que se parecen y están cerca**. Es una de las formas del problema de Galton visto en [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md), con una complicación adicional: en la protesta, los actores saben que existe la idea de contagio, miran lo que ocurre en otros lugares y los gobiernos también, de modo que la propia expectativa puede propagar o frenar el fenómeno.
 
 Al terminar, deberías poder formular mecanismos de difusión con predicciones distintas, construir un diseño que ponga a prueba la interdependencia frente a sus alternativas, programar una prueba de permutación espacial, reconocer los sesgos de los datos de eventos de protesta y analizar tanto las juntas de 1810 como el ciclo chileno de 2019 sin convertir una secuencia en una causa.
 
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Identificar** sesgos en bases de eventos de protesta.
 7. **Diseñar** un estudio de difusión para las juntas de 1808-1810 o para una ola contemporánea.
 
-**Prerrequisitos:** redes y difusión (C056), el problema de Galton (C080), movilización popular (C044), teorías de la revolución y modelo de umbrales (C105). Es útil la clase sobre análisis espacial (C078).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: juntas en cadena, 1810 | 20 |
-| 2 | Conceptos: contagio, shock común, contagio complejo, ciclo, aprendizaje | 25 |
-| 3 | Desarrollo: mecanismos, evidencia, datos, respuesta estatal | 45 |
-| 4 | Ejemplo trabajado: seis ciudades y una noticia | 25 |
-| 5 | Balance de evidencia y lectura desde Chile | 20 |
-| 6 | Cierre: protocolo para afirmar contagio | 15 |
-| Práctica | Permutaciones en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-La secuencia de 1810 en Hispanoamérica es casi una ilustración de manual. Caracas forma junta el 19 de abril. Buenos Aires, el 25 de mayo. Bogotá, el 20 de julio. En México, el levantamiento encabezado por Miguel Hidalgo comienza el 16 de septiembre. Santiago forma junta el 18 de septiembre. Quito había tenido ya una junta en agosto de 1809 y volvió a formar una en 1810; Chuquisaca y La Paz se habían movido en 1809. En poco más de un año, la autoridad establecida fue desafiada en puntos separados por miles de kilómetros.
-
-Hay al menos cuatro relatos para la misma secuencia. **Contagio:** las noticias de lo hecho en una ciudad llegaron a otra y le mostraron que podía hacerse, cómo hacerse y con qué fórmulas. **Shock común:** todas reaccionaron a la misma información desde Europa —las abdicaciones de 1808 y, sobre todo, la caída de Andalucía y la disolución de la Junta Central a comienzos de 1810—, con retardos que reflejan la distancia marítima. **Semejanza previa:** eran capitales con cabildos, élites criollas, tradición jurídica compartida y agravios parecidos, y ciudades parecidas responden parecido. **Aprendizaje de la represión:** lo ocurrido en La Paz y en Quito en 1809, seguido de represión, enseñó tanto a insurgentes como a autoridades qué esperar.
-
-Lee ahora con cuidado algunas fechas. Caracas actúa en abril poco después de recibir noticias de Andalucía por barco. Buenos Aires actúa en mayo, días después de conocer noticias análogas llegadas por mar. Esa parte de la secuencia es muy compatible con un shock común filtrado por la geografía de la navegación. Santiago, en cambio, supo de lo ocurrido en Buenos Aires antes de formar su junta y mantenía con esa ciudad comunicación por la cordillera. Aquí el contagio tiene mejores credenciales. Y Lima recibió las mismas noticias europeas, y también las americanas, y no formó una junta autónoma.
-
-Antes de seguir, escribe qué dato necesitarías para cada uno de los cuatro relatos. Fíjate en que la fecha del evento, que es lo que casi todas las bases registran, no basta para ninguno: hace falta la **fecha en que la noticia llegó**, y de qué era noticia.
+**Prerrequisitos:** redes y difusión ([C056](../B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md)), el problema de Galton ([C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md)), movilización popular ([C044](../B08-teoria-estructural-demografica/C044-potencial-de-movilizacion-popular.md)), teorías de la revolución y modelo de umbrales ([C105](../B14-guerra-revolucion-y-colapso/C105-teorias-de-la-revolucion-en-cuatro-generaciones.md)). Es útil la clase sobre análisis espacial ([C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md)).
 
 ## 🧩 Conceptos clave
 
@@ -83,7 +71,7 @@ Antes de seguir, escribe qué dato necesitarías para cada uno de los cuatro rel
 
 ### Por qué miraría alguien lo que hacen otros
 
-El fundamento micro ya apareció en C105. Si la decisión de protestar depende de cuántos otros lo harán, cualquier información que cambie esa expectativa puede desencadenar participación (Granovetter, 1978). Susanne Lohmann desarrolló la idea como cascada informacional y la aplicó a las manifestaciones de los lunes en Leipzig entre 1989 y 1991: cada manifestación revelaba información sobre la impopularidad del régimen y sobre los costos de salir a la calle, y el tamaño de la siguiente respondía a ella (Lohmann, 1994).
+El fundamento micro ya apareció en [C105](../B14-guerra-revolucion-y-colapso/C105-teorias-de-la-revolucion-en-cuatro-generaciones.md). Si la decisión de protestar depende de cuántos otros lo harán, cualquier información que cambie esa expectativa puede desencadenar participación (Granovetter, 1978). Susanne Lohmann desarrolló la idea como cascada informacional y la aplicó a las manifestaciones de los lunes en Leipzig entre 1989 y 1991: cada manifestación revelaba información sobre la impopularidad del régimen y sobre los costos de salir a la calle, y el tamaño de la siguiente respondía a ella (Lohmann, 1994).
 
 Del nivel individual al internacional hay un salto. Que una persona en Leipzig actualice al ver a sus conciudadanos es plausible porque comparten régimen: lo que la multitud revela es información sobre **su** gobierno. Que actualice al ver a ciudadanos de otro país exige creer que ambos gobiernos se parecen en lo relevante. De ahí una predicción: el contagio debería ser más fuerte entre unidades que sus propios habitantes consideran comparables, lo cual no coincide necesariamente con la cercanía geográfica.
 

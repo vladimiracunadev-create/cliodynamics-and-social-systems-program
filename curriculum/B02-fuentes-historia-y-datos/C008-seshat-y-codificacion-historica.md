@@ -23,13 +23,25 @@
 > **Al terminar vas a poder** escribir una regla de codificación que otra persona pueda aplicar sin preguntarte, y distinguir lo ausente de lo desconocido.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Dos estudiantes reciben el mismo encargo: completar, para el dominio inca hacia 1500, la celda de una variable llamada «impuestos». Ambos leen bibliografía seria. La primera revisa a John Murra, que describió cómo el Estado obtenía trabajo por turnos de las unidades domésticas, lo aplicaba a tierras y rebaños separados para el Estado y el culto, y almacenaba el producto, mientras la gente conservaba el acceso a sus propios recursos (Murra, 1980). Lee también la síntesis arqueológica e histórica de Terence D'Altroy sobre la organización imperial (D'Altroy, 2015). Codifica: **presente**.
+
+El segundo estudiante lee la definición de la variable en el cuestionario que les entregaron, que dice: «extracción regular de dinero o bienes de la propiedad o el ingreso de los súbditos». Razona así: el núcleo de la exacción inca era trabajo, y lo que se depositaba en los almacenes se había producido en tierras que no eran de los tributarios. Si la definición exige que se extraiga de la propiedad o el ingreso del súbdito, y si el trabajo corvée tiene su propia variable en otra parte del cuestionario, la respuesta es **ausente**, o como mínimo marginal. Codifica: **ausente**.
+
+Ninguno cometió un error de lectura. Comparten casi todos los hechos. Discrepan sobre la correspondencia entre esos hechos y una categoría. Si a cada uno se le encargase la mitad de una base de trescientas sociedades, el resultado contendría una variable cuyo significado depende de quién codificó cada región, y cualquier regresión posterior encontraría «efectos regionales» que serían en parte efectos de codificador.
+
+El caso se complica cuando avanzamos en el tiempo. Para 1575, bajo el régimen fiscal reorganizado por Francisco de Toledo, los tributarios debían una tasa en plata y en especies, además de la mita. La celda «impuestos» sería ahora «presente» para ambos estudiantes. Un análisis que use la variable del segundo estudiante detectará, por tanto, la *aparición* de la tributación en los Andes en el siglo XVI. Esa aparición es un producto de la definición. Lo que cambió históricamente fue la forma, la base y el beneficiario de una exacción que existía antes.
+
+La solución no consiste en decidir cuál estudiante tiene razón. Consiste en reescribir el libro de códigos para que la pregunta no admita ambas respuestas: separar extracción en trabajo, en especie y en moneda; declarar el beneficiario; fijar la ventana; y prever un valor para el caso dudoso con obligación de justificarlo. Esa reescritura es el oficio que la clase enseña.
+
 ## 🎯 Propósito
 
 Para comparar cien sociedades hay que hacerles a todas la misma pregunta. Esa frase parece trivial y contiene casi todos los problemas de esta clase. ¿Tenía el Estado inca funcionarios de tiempo completo? Para responder «presente» o «ausente» hay que haber decidido qué es un funcionario, qué cuenta como tiempo completo en una economía sin salarios, qué territorio y qué décadas abarca «el Estado inca», qué evidencia basta y qué se anota cuando dos especialistas competentes no están de acuerdo. Codificar es tomar esas decisiones de manera explícita, repetible y revisable.
 
 La decisión de investigación que la clase habilita es doble. Por un lado, **diseñar una variable histórica codificable**: escribir su definición, sus valores admisibles, su regla de evidencia y su prueba de acuerdo entre codificadores antes de mirar si confirma la hipótesis. Por otro, **usar con criterio una base codificada por terceros**, en particular Seshat: Global History Databank, que es la infraestructura de referencia en cliodinámica para comparaciones de larga duración. Usarla con criterio significa saber qué es una fila, qué significa cada código, qué versión se descargó y qué parte del resultado final pertenece a la base y qué parte a las decisiones del analista.
 
-El hilo conductor sigue siendo el de los Andes centrales. En C007 aprendimos a interrogar una visita colonial. Aquí damos el paso siguiente: traducir lo que visitas, arqueología e historiografía permiten decir sobre población y tributo a variables comparables con las de otras sociedades. Al terminar deberías poder escribir la ficha de codificación de «sistema de tributación en trabajo» para tres ventanas temporales andinas, incluida la celda en la que la respuesta honesta es que no se sabe.
+El hilo conductor sigue siendo el de los Andes centrales. En [C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md) aprendimos a interrogar una visita colonial. Aquí damos el paso siguiente: traducir lo que visitas, arqueología e historiografía permiten decir sobre población y tributo a variables comparables con las de otras sociedades. Al terminar deberías poder escribir la ficha de codificación de «sistema de tributación en trabajo» para tres ventanas temporales andinas, incluida la celda en la que la respuesta honesta es que no se sabe.
 
 ## 📋 Resultados de aprendizaje
 
@@ -43,31 +55,7 @@ Al finalizar la clase podrás:
 6. **Separar** problemas de fiabilidad de problemas de validez, con un ejemplo andino de cada uno.
 7. **Redactar** la sección de datos de un artículo que use Seshat, con versión, reglas de recodificación y análisis de sensibilidad.
 
-**Prerrequisitos:** fuentes primarias y secundarias (C007). Es útil recordar la discusión sobre periodización y escalas temporales (C003). No se requiere estadística previa: la kappa se construye desde cero.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: ¿tributaba el Estado inca? | 20 |
-| 2 | Conceptos: polidad, libro de códigos, códigos de incertidumbre | 25 |
-| 3 | Desarrollo: genealogía, arquitectura, acuerdo, validez, frontera | 45 |
-| 4 | Ejemplo trabajado: kappa para veinte celdas | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: instrucciones del taller de doble codificación | 15 |
-| Práctica | Validador en Python y doble codificación ciega | 120 |
-
-## 🏛️ Caso de apertura
-
-Dos estudiantes reciben el mismo encargo: completar, para el dominio inca hacia 1500, la celda de una variable llamada «impuestos». Ambos leen bibliografía seria. La primera revisa a John Murra, que describió cómo el Estado obtenía trabajo por turnos de las unidades domésticas, lo aplicaba a tierras y rebaños separados para el Estado y el culto, y almacenaba el producto, mientras la gente conservaba el acceso a sus propios recursos (Murra, 1980). Lee también la síntesis arqueológica e histórica de Terence D'Altroy sobre la organización imperial (D'Altroy, 2015). Codifica: **presente**.
-
-El segundo estudiante lee la definición de la variable en el cuestionario que les entregaron, que dice: «extracción regular de dinero o bienes de la propiedad o el ingreso de los súbditos». Razona así: el núcleo de la exacción inca era trabajo, y lo que se depositaba en los almacenes se había producido en tierras que no eran de los tributarios. Si la definición exige que se extraiga de la propiedad o el ingreso del súbdito, y si el trabajo corvée tiene su propia variable en otra parte del cuestionario, la respuesta es **ausente**, o como mínimo marginal. Codifica: **ausente**.
-
-Ninguno cometió un error de lectura. Comparten casi todos los hechos. Discrepan sobre la correspondencia entre esos hechos y una categoría. Si a cada uno se le encargase la mitad de una base de trescientas sociedades, el resultado contendría una variable cuyo significado depende de quién codificó cada región, y cualquier regresión posterior encontraría «efectos regionales» que serían en parte efectos de codificador.
-
-El caso se complica cuando avanzamos en el tiempo. Para 1575, bajo el régimen fiscal reorganizado por Francisco de Toledo, los tributarios debían una tasa en plata y en especies, además de la mita. La celda «impuestos» sería ahora «presente» para ambos estudiantes. Un análisis que use la variable del segundo estudiante detectará, por tanto, la *aparición* de la tributación en los Andes en el siglo XVI. Esa aparición es un producto de la definición. Lo que cambió históricamente fue la forma, la base y el beneficiario de una exacción que existía antes.
-
-La solución no consiste en decidir cuál estudiante tiene razón. Consiste en reescribir el libro de códigos para que la pregunta no admita ambas respuestas: separar extracción en trabajo, en especie y en moneda; declarar el beneficiario; fijar la ventana; y prever un valor para el caso dudoso con obligación de justificarlo. Esa reescritura es el oficio que la clase enseña.
+**Prerrequisitos:** fuentes primarias y secundarias ([C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md)). Es útil recordar la discusión sobre periodización y escalas temporales ([C003](../B01-fundamentos-y-epistemologia/C003-periodizacion-y-escalas-temporales.md)). No se requiere estadística previa: la kappa se construye desde cero.
 
 ## 🧩 Conceptos clave
 
@@ -87,7 +75,7 @@ La solución no consiste en decidir cuál estudiante tiene razón. Consiste en r
 
 ### Origen intelectual: de los archivos etnográficos al banco histórico
 
-La idea de convertir descripciones de sociedades en variables comparables es anterior a Seshat en más de medio siglo. La antropología comparada estadounidense construyó grandes ficheros temáticos y, a partir de ellos, atlas y muestras codificadas. Un hito fue la Muestra Transcultural Estándar de George Murdock y Douglas White, un conjunto de 186 sociedades seleccionadas para representar la variación conocida reduciendo la proximidad histórica entre casos (Murdock y White, 1969). Aquella tradición descubrió pronto los tres problemas que siguen vivos: la calidad desigual de las descripciones, la no independencia de sociedades emparentadas o vecinas (materia de C080) y la sensibilidad de los resultados a las decisiones de codificación.
+La idea de convertir descripciones de sociedades en variables comparables es anterior a Seshat en más de medio siglo. La antropología comparada estadounidense construyó grandes ficheros temáticos y, a partir de ellos, atlas y muestras codificadas. Un hito fue la Muestra Transcultural Estándar de George Murdock y Douglas White, un conjunto de 186 sociedades seleccionadas para representar la variación conocida reduciendo la proximidad histórica entre casos (Murdock y White, 1969). Aquella tradición descubrió pronto los tres problemas que siguen vivos: la calidad desigual de las descripciones, la no independencia de sociedades emparentadas o vecinas (materia de [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md)) y la sensibilidad de los resultados a las decisiones de codificación.
 
 Su limitación principal para la cliodinámica es que esas muestras son, en lo esencial, transversales: cada sociedad aparece en un «presente etnográfico». Una teoría sobre ciclos, crisis o crecimiento de la complejidad necesita ver a la misma región en momentos distintos. Seshat nació para proporcionar ese eje temporal. Peter Turchin y un equipo de historiadores, arqueólogos, antropólogos y científicos de sistemas presentaron el proyecto como un banco de datos global de historia diseñado para contrastar hipótesis rivales (Turchin et al., 2015), y poco después publicaron una descripción metodológica de su flujo de trabajo (François et al., 2016).
 
@@ -145,7 +133,7 @@ Vale 1 con acuerdo perfecto, 0 cuando el acuerdo observado iguala al esperado po
 
 ### Variantes: consenso, pluralidad y codificación asistida
 
-Hay al menos tres maneras de organizar la codificación. En el **modelo de consenso**, los desacuerdos se discuten hasta producir un valor único; gana usabilidad y pierde información sobre la incertidumbre. En el **modelo pluralista**, se conservan las codificaciones rivales como capas separadas y los análisis se repiten con cada capa; gana transparencia y multiplica el trabajo. En el **modelo asistido**, una herramienta propone valores con citas y una persona los acepta, corrige o rechaza; gana escala y corre el riesgo de que la propuesta ancle el juicio humano, además de los problemas que se estudian en C089.
+Hay al menos tres maneras de organizar la codificación. En el **modelo de consenso**, los desacuerdos se discuten hasta producir un valor único; gana usabilidad y pierde información sobre la incertidumbre. En el **modelo pluralista**, se conservan las codificaciones rivales como capas separadas y los análisis se repiten con cada capa; gana transparencia y multiplica el trabajo. En el **modelo asistido**, una herramienta propone valores con citas y una persona los acepta, corrige o rechaza; gana escala y corre el riesgo de que la propuesta ancle el juicio humano, además de los problemas que se estudian en [C089](../B10-agentes-redes-e-inteligencia-artificial/C089-modelos-de-lenguaje-como-asistentes-de-codificacion-historica.md).
 
 Seshat combina elementos de los dos primeros: tiene códigos explícitos para desacuerdo e incertidumbre y somete las codificaciones a revisión experta. Cuánto de esa riqueza sobrevive en un análisis concreto depende de lo que haga el analista con ella.
 
@@ -153,9 +141,9 @@ Seshat combina elementos de los dos primeros: tiene códigos explícitos para de
 
 Tres críticas merecen conocerse en su mejor versión. La primera es **historiográfica**. Un grupo de historiadores y especialistas en religión, respondiendo a un artículo de 2019 basado en Seshat (retractado por *Nature* en julio de 2021), objetó codificaciones concretas y, de modo más general, el procedimiento por el que un conocimiento especializado y argumentativo se convierte en valores puntuales, así como el grado real de participación experta en esa conversión (Slingerland et al., 2020). La objeción no se responde diciendo que toda medición simplifica: exige mostrar, celda por celda, quién decidió y con qué.
 
-La segunda es sobre **faltantes**. La crítica de Beheim y coautores mostró que convertir en ausencias una masa de valores desconocidos podía determinar la conclusión sustantiva de aquel artículo (Beheim et al., 2021). El caso completo se estudia en C116 y la técnica en C010. Para esta clase basta la moraleja arquitectónica: los códigos de incertidumbre de una base no protegen de nada si el primer paso del análisis los colapsa.
+La segunda es sobre **faltantes**. La crítica de Beheim y coautores mostró que convertir en ausencias una masa de valores desconocidos podía determinar la conclusión sustantiva de aquel artículo (Beheim et al., 2021). El caso completo se estudia en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) y la técnica en [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md). Para esta clase basta la moraleja arquitectónica: los códigos de incertidumbre de una base no protegen de nada si el primer paso del análisis los colapsa.
 
-La tercera es sobre **agregación**. Uno de los resultados más citados del programa es que un conjunto amplio de medidas de organización social se resume en gran parte por un solo componente principal (Turchin et al., 2018). Se discute cuánto de esa unidimensionalidad refleja la historia y cuánto la selección de variables, la imputación y la correlación que introduce la propia disponibilidad de evidencia. C120 está dedicada a esa controversia.
+La tercera es sobre **agregación**. Uno de los resultados más citados del programa es que un conjunto amplio de medidas de organización social se resume en gran parte por un solo componente principal (Turchin et al., 2018). Se discute cuánto de esa unidimensionalidad refleja la historia y cuánto la selección de variables, la imputación y la correlación que introduce la propia disponibilidad de evidencia. [C120](../B16-replicaciones-y-controversias/C120-complejidad-social-en-una-dimension.md) está dedicada a esa controversia.
 
 Ninguna de las tres implica abandonar la codificación. La alternativa a codificar explícitamente suele ser comparar con categorías implícitas, que tienen los mismos problemas y ningún registro de ellos.
 
@@ -347,7 +335,7 @@ Una respuesta adecuada incluye: nombre de la base, versión o fecha de descarga 
 
 **Citar «Seshat» sin versión.** Una base viva cambia. Dos análisis que dicen usar Seshat pueden estar usando archivos distintos, y sin versión la discrepancia entre ellos es imposible de diagnosticar.
 
-**Tratar polidades sucesivas como réplicas independientes.** Cinco ventanas de un mismo Estado comparten instituciones, fuentes y a menudo codificador. El número de filas sobrestima la información; C009 y C080 desarrollan por qué.
+**Tratar polidades sucesivas como réplicas independientes.** Cinco ventanas de un mismo Estado comparten instituciones, fuentes y a menudo codificador. El número de filas sobrestima la información; [C009](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md) y [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md) desarrollan por qué.
 
 ## ✅ Autoevaluación y rúbrica
 

@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** evaluar un pronóstico que ya venció y redactar uno nuevo de manera que después se pueda saber, sin discusión, si se cumplió.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Haz el esfuerzo de situarte en enero de 2010. La crisis financiera ha producido la recesión más profunda desde la Gran Depresión, el desempleo estadounidense ronda el 10 %, el movimiento Tea Party crece y no han ocurrido todavía Occupy Wall Street, Ferguson, la elección de 2016, la pandemia ni las protestas tras la muerte de George Floyd. Te muestran la frase central del pronóstico: la década siguiente será probablemente un periodo de inestabilidad creciente en Estados Unidos y Europa occidental.
+
+Antes de seguir, contesta tres preguntas por escrito. Primera: ¿qué probabilidad le asignas tú, en enero de 2010, a que esa frase resulte verdadera? Segunda: ¿qué tendría que ocurrir para que, en enero de 2021, la declararas falsa? Tercera: ¿cuánto de tu probabilidad proviene de la teoría y cuánto de saber que acaba de haber una crisis financiera grave?
+
+El ejercicio es difícil porque ya conoces el final, pero deja ver la estructura del problema. El pronóstico tiene una **dirección** clara, al alza. Tiene un **horizonte** razonablemente definido, una década. Tiene una **población** amplia: Estados Unidos y Europa occidental. No tiene una **magnitud** precisa ni una **probabilidad** numérica; «probablemente» es compatible con 55 % y con 90 %. Y la **variable**, inestabilidad política, admite varias mediciones.
+
+El trasfondo de la afirmación era un trabajo más largo. Turchin había reunido una base de datos de episodios de violencia política en Estados Unidos entre 1780 y 2010, en la que identificaba máximos alrededor de 1870, 1920 y 1970, con un componente oscilatorio de unos cincuenta años superpuesto a un movimiento secular más largo; el estudio se publicó en 2012 (Turchin, 2012). Una extrapolación mecánica del componente de cincuenta años situaba el siguiente máximo en torno a 2020. El argumento estructural añadía una razón: los indicadores de presión llevaban décadas subiendo.
+
+El contraste con el caso conductor del bloque es instructivo. Sobre Inglaterra en 1640 y Francia en 1789 la teoría solo puede hablar después. Sobre Estados Unidos en 2020 habló antes. Esa diferencia vale mucho. La clase trata de averiguar exactamente cuánto.
+
 ## 🎯 Propósito
 
 En febrero de 2010, *Nature* publicó una carta breve de Peter Turchin titulada «Political instability may be a contributor in the coming decade». Advertía que la década siguiente sería probablemente un periodo de inestabilidad creciente en Estados Unidos y Europa occidental, y apoyaba la advertencia en indicadores estructural-demográficos: salarios estancados, brecha creciente de riqueza, sobreproducción de jóvenes con títulos avanzados y deuda pública en aumento (Turchin, 2010). Diez años más tarde, con protestas masivas en 2020 y el asalto al Capitolio el 6 de enero de 2021, la carta se había convertido en la pieza de evidencia más citada a favor de la cliodinámica.
@@ -43,31 +55,7 @@ Al finalizar la clase podrás:
 6. **Distinguir** acierto del pronóstico, validación del índice y confirmación del mecanismo.
 7. **Redactar** un pronóstico prerregistrable con criterio de resolución.
 
-**Prerrequisitos:** C043 a C048, C083; probabilidad e intervalos (C022); series temporales y validación (C024). Se conecta con escenarios e incertidumbre (C070) y con aprendizaje automático para conflicto (C088).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: leer el pronóstico con los ojos de 2010 | 20 |
-| 2 | Conceptos: resolución, línea de base, calibración, profecía y diagnóstico | 25 |
-| 3 | Desarrollo: antecedentes, modelo, evaluación, objeciones, frontera | 45 |
-| 4 | Ejemplo trabajado: puntuar cuatro pronosticadores | 25 |
-| 5 | Balance de evidencia y lectura chilena | 20 |
-| 6 | Cierre: prerregistro | 15 |
-| Práctica | Simulación en Python y taller de redacción de pronósticos | 120 |
-
-## 🏛️ Caso de apertura
-
-Haz el esfuerzo de situarte en enero de 2010. La crisis financiera ha producido la recesión más profunda desde la Gran Depresión, el desempleo estadounidense ronda el 10 %, el movimiento Tea Party crece y no han ocurrido todavía Occupy Wall Street, Ferguson, la elección de 2016, la pandemia ni las protestas tras la muerte de George Floyd. Te muestran la frase central del pronóstico: la década siguiente será probablemente un periodo de inestabilidad creciente en Estados Unidos y Europa occidental.
-
-Antes de seguir, contesta tres preguntas por escrito. Primera: ¿qué probabilidad le asignas tú, en enero de 2010, a que esa frase resulte verdadera? Segunda: ¿qué tendría que ocurrir para que, en enero de 2021, la declararas falsa? Tercera: ¿cuánto de tu probabilidad proviene de la teoría y cuánto de saber que acaba de haber una crisis financiera grave?
-
-El ejercicio es difícil porque ya conoces el final, pero deja ver la estructura del problema. El pronóstico tiene una **dirección** clara, al alza. Tiene un **horizonte** razonablemente definido, una década. Tiene una **población** amplia: Estados Unidos y Europa occidental. No tiene una **magnitud** precisa ni una **probabilidad** numérica; «probablemente» es compatible con 55 % y con 90 %. Y la **variable**, inestabilidad política, admite varias mediciones.
-
-El trasfondo de la afirmación era un trabajo más largo. Turchin había reunido una base de datos de episodios de violencia política en Estados Unidos entre 1780 y 2010, en la que identificaba máximos alrededor de 1870, 1920 y 1970, con un componente oscilatorio de unos cincuenta años superpuesto a un movimiento secular más largo; el estudio se publicó en 2012 (Turchin, 2012). Una extrapolación mecánica del componente de cincuenta años situaba el siguiente máximo en torno a 2020. El argumento estructural añadía una razón: los indicadores de presión llevaban décadas subiendo.
-
-El contraste con el caso conductor del bloque es instructivo. Sobre Inglaterra en 1640 y Francia en 1789 la teoría solo puede hablar después. Sobre Estados Unidos en 2020 habló antes. Esa diferencia vale mucho. La clase trata de averiguar exactamente cuánto.
+**Prerrequisitos:** [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md) a [C048](../B08-teoria-estructural-demografica/C048-criticas-y-alternativas-teoricas.md), [C083](../B08-teoria-estructural-demografica/C083-la-bomba-de-riqueza-y-la-redistribucion-del-ingreso.md); probabilidad e intervalos ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)); series temporales y validación ([C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)). Se conecta con escenarios e incertidumbre ([C070](../B12-investigacion-y-proyecto-integrador/C070-escenarios-incertidumbre-y-comunicacion.md)) y con aprendizaje automático para conflicto ([C088](../B10-agentes-redes-e-inteligencia-artificial/C088-aprendizaje-automatico-para-conflicto.md)).
 
 ## 🧩 Conceptos clave
 
@@ -79,7 +67,7 @@ El contraste con el caso conductor del bloque es instructivo. Sobre Inglaterra e
 
 **Acierto direccional.** Es la coincidencia entre el signo anunciado del cambio y el signo observado. *Definición operacional:* valor de la variable en la ventana final mayor que en la ventana de referencia, ambas definidas antes. *Contraejemplo:* si la ventana de referencia se elige después, por ejemplo el año más tranquilo disponible, el acierto puede ser un producto de la elección.
 
-**Indicador de tensión política.** Es el índice compuesto que combina potencial de movilización popular, competencia de élites y estrés fiscal. *Definición operacional:* la función, series y normalización con que se calcula, suficientes para que un tercero lo reproduzca; véase C047. *Contraejemplo:* una curva publicada sin datos ni código puede mirarse y no puede auditarse.
+**Indicador de tensión política.** Es el índice compuesto que combina potencial de movilización popular, competencia de élites y estrés fiscal. *Definición operacional:* la función, series y normalización con que se calcula, suficientes para que un tercero lo reproduzca; véase [C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md). *Contraejemplo:* una curva publicada sin datos ni código puede mirarse y no puede auditarse.
 
 **Confirmación del mecanismo.** Es el apoyo que recibe la explicación causal, distinto del que recibe la predicción. *Definición operacional:* los componentes se movieron como la teoría decía, con el orden temporal predicho, y las rivales asignaban menor probabilidad a lo observado. *Contraejemplo:* que haya subido la protesta por un choque sanitario sin precedente puede cumplir la predicción y aportar poco al mecanismo.
 
@@ -93,7 +81,7 @@ En paralelo, la ciencia política desarrolló sistemas de alerta. El modelo glob
 
 ### Mecanismo: la teoría trasladada a una economía industrial
 
-La versión estadounidense de la TED, desarrollada por extenso en *Ages of Discord*, conserva la arquitectura de tres componentes y cambia sus materiales (Turchin, 2016). El potencial popular se apoya en el salario relativo, la urbanización y el peso de los adultos jóvenes. La competencia de élites se apoya en la relación entre el ingreso de la cima, el tamaño del estrato superior y la producción de credenciales avanzadas. El estrés estatal combina deuda pública y desconfianza en el gobierno. La bomba de riqueza de C083 es el flujo que conecta los dos primeros.
+La versión estadounidense de la TED, desarrollada por extenso en *Ages of Discord*, conserva la arquitectura de tres componentes y cambia sus materiales (Turchin, 2016). El potencial popular se apoya en el salario relativo, la urbanización y el peso de los adultos jóvenes. La competencia de élites se apoya en la relación entre el ingreso de la cima, el tamaño del estrato superior y la producción de credenciales avanzadas. El estrés estatal combina deuda pública y desconfianza en el gobierno. La bomba de riqueza de [C083](../B08-teoria-estructural-demografica/C083-la-bomba-de-riqueza-y-la-redistribucion-del-ingreso.md) es el flujo que conecta los dos primeros.
 
 ```mermaid
 flowchart TD
@@ -242,7 +230,7 @@ Como extensión, sustituye el proceso por una sinusoide de periodo cinco década
 
 **Es materia de debate** que el acierto valide la teoría estructural-demográfica. La versión fuerte de la objeción: se evaluó una proposición direccional, amplia, en una década que resultó ser de movilización elevada en buena parte del mundo, incluidos países con perfiles estructurales muy distintos. Una predicción que muchas teorías habrían hecho, o que un choque global habría cumplido por ellas, discrimina poco. La versión fuerte de la defensa: la teoría dio *razones* específicas antes de los hechos, y los componentes que señaló continuaron deteriorándose.
 
-**Es materia de debate asimismo** la localización de un máximo en torno a 2020 y la existencia de un componente regular de cincuenta años. La serie estadounidense contiene muy pocas oscilaciones de esa longitud, con los problemas estadísticos discutidos en C082.
+**Es materia de debate asimismo** la localización de un máximo en torno a 2020 y la existencia de un componente regular de cincuenta años. La serie estadounidense contiene muy pocas oscilaciones de esa longitud, con los problemas estadísticos discutidos en [C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md).
 
 **No sostiene** que la violencia política siga un calendario, que el indicador de tensión permita estimar la probabilidad de una guerra civil en Estados Unidos, ni que el episodio autorice pronósticos de fecha para otros países. Tampoco sostiene que el pronóstico haya fracasado porque su autor lo evaluó o porque fuera poco preciso: la falta de precisión reduce cuánto puede aprenderse de él, lo que es distinto de mostrar que era falso.
 
@@ -357,7 +345,7 @@ El pronóstico del taller se evalúa con esta rúbrica:
 
 - Turchin, P. (2010). *Political instability may be a contributor in the coming decade*. Nature. — El pronóstico original, de una página. Leer antes que cualquier comentario y subrayar qué está afirmado y qué no.
 - Turchin, P. (2012). *Dynamics of political instability in the United States, 1780–2010*. Journal of Peace Research. — La base histórica y el componente de cincuenta años. Leer la construcción de la base de episodios antes que el análisis espectral.
-- Turchin, P. (2016). *Ages of Discord: A Structural-Demographic Analysis of American History*. Beresta Books. — Operacionalización completa para Estados Unidos. Leer los capítulos sobre el indicador de tensión con la plantilla de C047.
+- Turchin, P. (2016). *Ages of Discord: A Structural-Demographic Analysis of American History*. Beresta Books. — Operacionalización completa para Estados Unidos. Leer los capítulos sobre el indicador de tensión con la plantilla de [C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md).
 - Turchin, P., Korotayev, A. (2020). *The 2010 structural-demographic forecast for the 2010–2020 decade: A retrospective assessment*. PLoS ONE. — La evaluación principal. Leer los métodos preguntando cuándo se eligió cada variable y cada ventana.
 - Turchin, P., Gavrilets, S., Goldstone, J. A. (2017). *Linking "micro" to "macro" models of state breakdown to improve methods for political forecasting*. Cliodynamics. — Distinción de escalas temporales en la predicción. Leer para ubicar qué parte del problema aborda cada modelo.
 - Turchin, P. (2023). *End Times: Elites, Counter-Elites, and the Path of Political Disintegration*. Penguin Press. — La lectura del autor después de los hechos. Leer separando afirmaciones anteriores y posteriores a 2020.

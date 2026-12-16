@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** describir una crisis por profundidad, duración y recuperación, y pedirle pruebas a quien asegure haber encontrado un ciclo.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En los años finales de la década de 1920, la economía chilena parecía haber encontrado una salida. Una misión encabezada por Edwin Kemmerer había asesorado la creación del Banco Central en 1925, el país volvió al patrón oro a una paridad fija, el crédito externo fluía y el gobierno de Carlos Ibáñez desplegaba un programa de obras públicas. El cobre, explotado por grandes compañías estadounidenses, había tomado parte del lugar que el salitre iba cediendo.
+
+Entre 1929 y 1932, ese arreglo se deshizo. Los precios del cobre y del nitrato se hundieron, los volúmenes exportados se desplomaron y el financiamiento externo desapareció. El valor de las exportaciones chilenas cayó en más de 80 %, y el país figura habitualmente entre los más golpeados del mundo en las comparaciones de la Depresión (Bulmer-Thomas, 2003). La defensa de la paridad drenó reservas y contrajo el dinero; en 1931 se suspendió el servicio de la deuda externa y se introdujeron controles, y en 1932 la convertibilidad era cosa del pasado. Decenas de miles de trabajadores del norte fueron trasladados hacia el centro y alimentados en albergues y ollas comunes. En el plano político, Ibáñez cayó en julio de 1931, hubo un motín de la marinería en septiembre de ese año, una «República Socialista» en junio de 1932 y una sucesión de gobiernos antes de la normalización institucional de fines de ese año.
+
+Paul Ellsworth escribió poco después un estudio de esa economía en transición, atento a la combinación de dependencia exportadora, política monetaria y controles (Ellsworth, 1945). Charles Kindleberger situó después episodios como este dentro de una interpretación mundial de la Depresión en la que la caída de precios de productos primarios, la interrupción del crédito y la ausencia de un prestamista internacional de última instancia se refuerzan (Kindleberger, 1973).
+
+Antes de avanzar, haz dos ejercicios. Primero, escribe qué fecha pondrías como comienzo de la crisis chilena y qué fecha como final, y con qué variable. Verás que la respuesta cambia si miras exportaciones, empleo, precios o gobiernos. Segundo, anota la frase «Chile sufre una crisis cada ocho o diez años» y pregúntate qué observación te haría rechazarla. Si no se te ocurre ninguna, ya has identificado el segundo problema de la clase.
+
 ## 🎯 Propósito
 
 La cliodinámica convive con una tentación específica: encontrar ciclos. Si una serie de precios, de conflictos o de producto se suaviza lo suficiente y se le resta una tendencia, aparecen ondas, y las ondas invitan a proyectar la siguiente. Al mismo tiempo, el campo tiene razones legítimas para estudiar dinámicas recurrentes, desde los ciclos agrarios hasta los seculares. Hace falta un criterio para distinguir una regularidad que existe de una que fabrica el procedimiento.
@@ -42,29 +52,7 @@ Al finalizar la clase podrás:
 5. **Clasificar** episodios por origen dominante (externo, financiero, fiscal, productivo) con la evidencia que respaldaría cada etiqueta.
 6. **Diseñar** la prueba fuera de muestra de una afirmación de periodicidad.
 
-**Prerrequisitos:** series temporales y validación (C024), producción, recursos y comercio (C034) y fragilidad fiscal y deuda (C035).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: Chile entre 1929 y 1932 | 20 |
-| 2 | Conceptos: punto de giro, tendencia, histéresis, modelo nulo | 25 |
-| 3 | Desarrollo: tradiciones, artefactos, anatomía de una crisis, clasificación | 45 |
-| 4 | Ejemplo trabajado: medir una crisis ficticia | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del dictamen sobre un ciclo | 15 |
-| Práctica | El efecto Slutzky en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-En los años finales de la década de 1920, la economía chilena parecía haber encontrado una salida. Una misión encabezada por Edwin Kemmerer había asesorado la creación del Banco Central en 1925, el país volvió al patrón oro a una paridad fija, el crédito externo fluía y el gobierno de Carlos Ibáñez desplegaba un programa de obras públicas. El cobre, explotado por grandes compañías estadounidenses, había tomado parte del lugar que el salitre iba cediendo.
-
-Entre 1929 y 1932, ese arreglo se deshizo. Los precios del cobre y del nitrato se hundieron, los volúmenes exportados se desplomaron y el financiamiento externo desapareció. El valor de las exportaciones chilenas cayó en más de 80 %, y el país figura habitualmente entre los más golpeados del mundo en las comparaciones de la Depresión (Bulmer-Thomas, 2003). La defensa de la paridad drenó reservas y contrajo el dinero; en 1931 se suspendió el servicio de la deuda externa y se introdujeron controles, y en 1932 la convertibilidad era cosa del pasado. Decenas de miles de trabajadores del norte fueron trasladados hacia el centro y alimentados en albergues y ollas comunes. En el plano político, Ibáñez cayó en julio de 1931, hubo un motín de la marinería en septiembre de ese año, una «República Socialista» en junio de 1932 y una sucesión de gobiernos antes de la normalización institucional de fines de ese año.
-
-Paul Ellsworth escribió poco después un estudio de esa economía en transición, atento a la combinación de dependencia exportadora, política monetaria y controles (Ellsworth, 1945). Charles Kindleberger situó después episodios como este dentro de una interpretación mundial de la Depresión en la que la caída de precios de productos primarios, la interrupción del crédito y la ausencia de un prestamista internacional de última instancia se refuerzan (Kindleberger, 1973).
-
-Antes de avanzar, haz dos ejercicios. Primero, escribe qué fecha pondrías como comienzo de la crisis chilena y qué fecha como final, y con qué variable. Verás que la respuesta cambia si miras exportaciones, empleo, precios o gobiernos. Segundo, anota la frase «Chile sufre una crisis cada ocho o diez años» y pregúntate qué observación te haría rechazarla. Si no se te ocurre ninguna, ya has identificado el segundo problema de la clase.
+**Prerrequisitos:** series temporales y validación ([C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)), producción, recursos y comercio ([C034](../B06-economia-historica-y-fragilidad-fiscal/C034-produccion-recursos-y-comercio.md)) y fragilidad fiscal y deuda ([C035](../B06-economia-historica-y-fragilidad-fiscal/C035-fragilidad-fiscal-y-deuda.md)).
 
 ## 🧩 Conceptos clave
 
@@ -90,11 +78,11 @@ La tradición empírica más disciplinada fue la del National Bureau of Economic
 
 La advertencia más profunda llegó de Eugen Slutzky, en un trabajo cuya versión inglesa apareció en 1937: sumar o promediar perturbaciones puramente aleatorias genera series que oscilan con una regularidad visual notable (Slutzky, 1937). Si la economía acumula shocks, o si el investigador suaviza los datos, habrá ondas aunque no exista ningún mecanismo oscilatorio. Desde entonces, toda afirmación de ciclicidad tiene la carga de mostrar que dice más que Slutzky.
 
-La versión fuerte de la posición cíclica merece respeto. Existen mecanismos capaces de generar oscilaciones endógenas, con retardos entre decisión y resultado, y modelos de ese tipo se estudian en C086. La cuestión empírica es si los datos históricos disponibles permiten distinguirlos de shocks propagados, y con series de cien o ciento cincuenta años el número de ciclos largos observables es muy pequeño.
+La versión fuerte de la posición cíclica merece respeto. Existen mecanismos capaces de generar oscilaciones endógenas, con retardos entre decisión y resultado, y modelos de ese tipo se estudian en [C086](../B09-dinamica-de-sistemas-y-simulacion/C086-retardos-oscilaciones-y-ciclos-endogenos.md). La cuestión empírica es si los datos históricos disponibles permiten distinguirlos de shocks propagados, y con series de cien o ciento cincuenta años el número de ciclos largos observables es muy pequeño.
 
 ### Mecanismo: anatomía de una crisis exportadora
 
-Para una economía como la chilena de 1929 puede escribirse una secuencia con eslabones observables. Primero, **shock externo**: caen la demanda y los precios de los bienes exportados. Segundo, **cierre del financiamiento**: los acreedores dejan de renovar, justo cuando más se los necesita. Tercero, **amplificación monetaria**: bajo patrón oro, la salida de reservas obliga a contraer dinero y crédito, lo que profundiza la recesión interna. Cuarto, **amplificación fiscal**: cae la recaudación ligada al comercio y el gobierno recorta o se endeuda, como se vio en C035. Quinto, **cambio de régimen**: se abandona la paridad, se suspenden pagos, se imponen controles. Sexto, **recomposición**: con precios relativos nuevos se expanden actividades que sustituyen importaciones.
+Para una economía como la chilena de 1929 puede escribirse una secuencia con eslabones observables. Primero, **shock externo**: caen la demanda y los precios de los bienes exportados. Segundo, **cierre del financiamiento**: los acreedores dejan de renovar, justo cuando más se los necesita. Tercero, **amplificación monetaria**: bajo patrón oro, la salida de reservas obliga a contraer dinero y crédito, lo que profundiza la recesión interna. Cuarto, **amplificación fiscal**: cae la recaudación ligada al comercio y el gobierno recorta o se endeuda, como se vio en [C035](../B06-economia-historica-y-fragilidad-fiscal/C035-fragilidad-fiscal-y-deuda.md). Quinto, **cambio de régimen**: se abandona la paridad, se suspenden pagos, se imponen controles. Sexto, **recomposición**: con precios relativos nuevos se expanden actividades que sustituyen importaciones.
 
 ```mermaid
 flowchart TD
@@ -140,7 +128,7 @@ Para un modelo de inestabilidad resulta más informativa una clasificación por 
 
 El eslabón que más interesa a la cliodinámica es también el menos establecido. Es fácil encontrar crisis políticas precedidas de crisis económicas, 1931-1932 en Chile entre ellas. Es igualmente fácil encontrar contracciones severas absorbidas sin ruptura institucional y rupturas en años de crecimiento. La pregunta productiva es condicional: bajo qué configuración de coalición, capacidad fiscal, organización de los afectados y alternativas disponibles un shock de cierto tamaño se traduce en caída de gobierno.
 
-Formularla así exige una muestra que incluya los no eventos, una medida de la crisis económica construida sin mirar el desenlace político y atención a la causalidad inversa, porque la expectativa de inestabilidad provoca fuga de capitales y caída de la inversión. Esos problemas se retoman en C046 para el estrés estatal y en C106 para golpes de Estado. Aquí basta con fijar la disciplina: la variable económica se fecha y se mide primero, con sus propias reglas.
+Formularla así exige una muestra que incluya los no eventos, una medida de la crisis económica construida sin mirar el desenlace político y atención a la causalidad inversa, porque la expectativa de inestabilidad provoca fuga de capitales y caída de la inversión. Esos problemas se retoman en [C046](../B08-teoria-estructural-demografica/C046-estres-estatal.md) para el estrés estatal y en [C106](../B14-guerra-revolucion-y-colapso/C106-golpes-de-estado-y-quiebre-democratico.md) para golpes de Estado. Aquí basta con fijar la disciplina: la variable económica se fecha y se mide primero, con sus propias reglas.
 
 ## 🧮 Ejemplo trabajado
 
@@ -232,7 +220,7 @@ La secuencia chilena de 1914 a 1932 contiene varias crisis de naturaleza distint
 
 La salida también es parte del caso. Con controles cambiarios, depreciación y protección, la producción manufacturera para el mercado interno se expandió durante la década de 1930, y en 1939 se creó la Corporación de Fomento de la Producción, en un contexto marcado además por el terremoto de Chillán. La industrialización dirigida por el Estado fue, entre otras cosas, una respuesta institucional a la experiencia de la Depresión (Bértola y Ocampo, 2012).
 
-En perspectiva regional, la crisis de 1929 golpeó de modo desigual según producto exportado, régimen monetario, endeudamiento previo y capacidad de respuesta. Varios países suspendieron pagos; Argentina mantuvo el servicio de gran parte de su deuda nacional. Brasil sostuvo demanda en parte mediante su política cafetalera. Esa variación permite preguntas comparativas, con la cautela del problema de Galton (C080), porque los gobiernos se observaban y compartían acreedores y asesores, la misión Kemmerer entre ellos.
+En perspectiva regional, la crisis de 1929 golpeó de modo desigual según producto exportado, régimen monetario, endeudamiento previo y capacidad de respuesta. Varios países suspendieron pagos; Argentina mantuvo el servicio de gran parte de su deuda nacional. Brasil sostuvo demanda en parte mediante su política cafetalera. Esa variación permite preguntas comparativas, con la cautela del problema de Galton ([C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md)), porque los gobiernos se observaban y compartían acreedores y asesores, la misión Kemmerer entre ellos.
 
 La década de 1980 ofrece un segundo laboratorio regional, con la crisis de la deuda, y Chile volvió a figurar entre los países con contracciones más fuertes, en 1982. Comparar 1931 y 1982 es un buen ejercicio de humildad cíclica: se parecen en el canal externo y financiero, difieren en régimen político, estructura exportadora e instituciones de rescate, y el intervalo entre ambos no autoriza a inferir periodo alguno.
 

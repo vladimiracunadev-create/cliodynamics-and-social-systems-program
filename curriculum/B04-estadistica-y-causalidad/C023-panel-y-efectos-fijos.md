@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** explicar qué hacen los efectos fijos, qué problemas resuelven y qué problemas dejan exactamente igual.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Dos villas ficticias. La primera, Puerto Albo, es un puerto caro: la fanega de trigo se cotiza allí entre 30 y 34 reales, porque casi todo el grano llega por mar. Es también una villa tranquila, con un cabildo rico, un pósito grande y una guarnición: entre uno y tres motines por década. La segunda, Santa Hoz, está en el interior cerealero. El trigo es barato, entre 18 y 22 reales, y la villa es levantisca, con un cabildo pobre y una tradición de salir a la calle cuando pasan las carretas cargadas hacia la costa: entre cinco y siete motines por década.
+
+Observamos tres décadas en cada una. En ambas villas, la década en que el trigo estuvo más caro fue la década con más motines, y la más barata fue la que menos tuvo. Dentro de cada villa, la relación es positiva y perfectamente regular.
+
+Ahora entrega las seis observaciones a alguien que las junte en una sola regresión. La pendiente sale **negativa**. Los precios altos corresponden sobre todo a Puerto Albo, que se amotina poco, y los bajos a Santa Hoz, que se amotina mucho. El resumen del artículo resultante dirá que, contra la intuición de la economía moral, el encarecimiento del pan se asocia con menor conflictividad. Alguien propondrá un mecanismo: los precios altos atraen grano, o enriquecen a los productores, o indican prosperidad comercial. Cualquiera de esos mecanismos puede existir. Ninguno produjo este coeficiente.
+
+El coeficiente lo produjeron las diferencias permanentes entre dos lugares. La pregunta «¿se amotina más la gente cuando su pan se encarece?» es una pregunta sobre cambios dentro de un lugar. La regresión agrupada contestó otra: «¿se amotina más la gente en los lugares donde el pan es más caro?». Ambas son preguntas legítimas, con respuestas distintas. El error fue contestar la segunda y publicar la respuesta como si fuera de la primera.
+
 ## 🎯 Propósito
 
 Hasta ahora hemos tratado la pregunta del trigo con una sola villa o con villas amontonadas. Pero el material típico de la cliodinámica tiene dos dimensiones: **muchas unidades observadas muchas veces**. Treinta villas durante ochenta años. Cuarenta polidades en ventanas de un siglo. Diecinueve repúblicas durante dos siglos. Esa estructura, el panel, permite hacer algo que ninguna de las dos dimensiones permite por separado: comparar cada unidad consigo misma.
@@ -45,29 +55,7 @@ Al finalizar la clase podrás:
 6. **Programar** el estimador de dos vías en Python y ejecutar una prueba placebo sobre un panel persistente.
 7. **Redactar** la tabla y el párrafo de resultados de un análisis de panel con su sección de amenazas.
 
-**Prerrequisitos:** paneles sociedad-tiempo (C009), regresión lineal y residuos (C021), probabilidad, inferencia e intervalos (C022).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el pan caro que apacigua | 20 |
-| 2 | Conceptos: variación intra y entre, efectos fijos, agrupamiento | 25 |
-| 3 | Desarrollo: origen, estimación, límites, inferencia | 45 |
-| 4 | Ejemplo trabajado: dos villas y tres años | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación de la tabla de cuatro columnas | 15 |
-| Práctica | Panel sintético en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-Dos villas ficticias. La primera, Puerto Albo, es un puerto caro: la fanega de trigo se cotiza allí entre 30 y 34 reales, porque casi todo el grano llega por mar. Es también una villa tranquila, con un cabildo rico, un pósito grande y una guarnición: entre uno y tres motines por década. La segunda, Santa Hoz, está en el interior cerealero. El trigo es barato, entre 18 y 22 reales, y la villa es levantisca, con un cabildo pobre y una tradición de salir a la calle cuando pasan las carretas cargadas hacia la costa: entre cinco y siete motines por década.
-
-Observamos tres décadas en cada una. En ambas villas, la década en que el trigo estuvo más caro fue la década con más motines, y la más barata fue la que menos tuvo. Dentro de cada villa, la relación es positiva y perfectamente regular.
-
-Ahora entrega las seis observaciones a alguien que las junte en una sola regresión. La pendiente sale **negativa**. Los precios altos corresponden sobre todo a Puerto Albo, que se amotina poco, y los bajos a Santa Hoz, que se amotina mucho. El resumen del artículo resultante dirá que, contra la intuición de la economía moral, el encarecimiento del pan se asocia con menor conflictividad. Alguien propondrá un mecanismo: los precios altos atraen grano, o enriquecen a los productores, o indican prosperidad comercial. Cualquiera de esos mecanismos puede existir. Ninguno produjo este coeficiente.
-
-El coeficiente lo produjeron las diferencias permanentes entre dos lugares. La pregunta «¿se amotina más la gente cuando su pan se encarece?» es una pregunta sobre cambios dentro de un lugar. La regresión agrupada contestó otra: «¿se amotina más la gente en los lugares donde el pan es más caro?». Ambas son preguntas legítimas, con respuestas distintas. El error fue contestar la segunda y publicar la respuesta como si fuera de la primera.
+**Prerrequisitos:** paneles sociedad-tiempo ([C009](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md)), regresión lineal y residuos ([C021](../B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md)), probabilidad, inferencia e intervalos ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)).
 
 ## 🧩 Conceptos clave
 
@@ -153,7 +141,7 @@ Tres de las cinco ramas merecen detalle.
 
 **Causalidad inversa.** Un motín puede vaciar el mercado durante meses y encarecer el grano. O puede forzar una tasa que lo abarate. Los efectos fijos no dicen nada sobre la dirección de la flecha.
 
-**Cambios de registro.** Si a mitad del período la villa cambia de escribano y el nuevo anota motines con más celo, hay un salto intra-unidad en el resultado. Si ese cambio coincide con años caros, se atribuirá al precio. La crítica de fuentes de C007 no queda dispensada por ninguna transformación algebraica.
+**Cambios de registro.** Si a mitad del período la villa cambia de escribano y el nuevo anota motines con más celo, hay un salto intra-unidad en el resultado. Si ese cambio coincide con años caros, se atribuirá al precio. La crítica de fuentes de [C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md) no queda dispensada por ninguna transformación algebraica.
 
 ### Qué pregunta contesta el coeficiente
 
@@ -171,7 +159,7 @@ Es natural querer incluir el resultado del período anterior como regresor: la p
 
 ### Incertidumbre: agrupar
 
-Los residuos de una misma villa en años distintos se parecen. Si se calculan errores estándar como si cada fila fuera independiente, salen demasiado pequeños, por la razón de C022. Bertrand, Duflo y Mullainathan hicieron la demostración más influyente: inventaron leyes placebo con fechas aleatorias, las aplicaron a estados estadounidenses elegidos al azar en datos reales de salarios y encontraron efectos «significativos» al 5 % en hasta cerca del 45 % de los casos (Bertrand, Duflo y Mullainathan, 2004).
+Los residuos de una misma villa en años distintos se parecen. Si se calculan errores estándar como si cada fila fuera independiente, salen demasiado pequeños, por la razón de [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md). Bertrand, Duflo y Mullainathan hicieron la demostración más influyente: inventaron leyes placebo con fechas aleatorias, las aplicaron a estados estadounidenses elegidos al azar en datos reales de salarios y encontraron efectos «significativos» al 5 % en hasta cerca del 45 % de los casos (Bertrand, Duflo y Mullainathan, 2004).
 
 La respuesta habitual es agrupar los errores por unidad. Con un regresor y variables ya centradas, la varianza agrupada de la pendiente es
 
@@ -183,7 +171,7 @@ habitualmente con una corrección por número finito de grupos. La suma interior
 
 La fórmula se apoya en que $G$, el número de grupos, sea grande. Con ocho o doce villas puede rechazar en exceso de todos modos. Cameron, Gelbach y Miller estudiaron alternativas basadas en bootstrap por grupos para esa situación (Cameron, Gelbach y Miller, 2008). La regla práctica: informa siempre cuántos grupos hay, al lado de cuántas observaciones.
 
-Queda otra dependencia, la que corre entre unidades en un mismo año, villas vecinas que se contagian. Agrupar por villa no la trata. Es materia de C080.
+Queda otra dependencia, la que corre entre unidades en un mismo año, villas vecinas que se contagian. Agrupar por villa no la trata. Es materia de [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md).
 
 ### La tabla de cuatro columnas
 
@@ -341,7 +329,7 @@ América Latina parece hecha para el análisis de panel: unas veinte repúblicas
 
 La primera es que **los choques comunes son enormes**. Crisis de precios de exportación, guerras mundiales, la depresión de los años treinta o la crisis de la deuda de 1982 golpearon a muchos países a la vez. Los efectos de año absorberán gran parte de la variación interesante, y lo que quede identificará efectos a partir de diferencias en exposición. Ese es un diseño posible, pero hay que decir que es ese: comparar cómo respondieron países o regiones con distinta dependencia de un producto ante el mismo choque. Dube y Vargas lo hacen a escala municipal para Colombia con precios internacionales del café y del petróleo, y encuentran respuestas de la violencia de signo opuesto según el tipo de producto (Dube y Vargas, 2013).
 
-La segunda es que **la unidad cambia**. Las fronteras se movieron, hubo federaciones que se disolvieron, provincias que se anexaron tras guerras. Un efecto fijo para «Chile» antes y después de incorporar Tarapacá y Antofagasta absorbe la media de dos economías distintas. Cuando la unidad no es la misma cosa a lo largo del panel, compararla consigo misma pierde sentido; C011 trata el problema territorial.
+La segunda es que **la unidad cambia**. Las fronteras se movieron, hubo federaciones que se disolvieron, provincias que se anexaron tras guerras. Un efecto fijo para «Chile» antes y después de incorporar Tarapacá y Antofagasta absorbe la media de dos economías distintas. Cuando la unidad no es la misma cosa a lo largo del panel, compararla consigo misma pierde sentido; [C011](../B02-fuentes-historia-y-datos/C011-territorios-mapas-y-fronteras.md) trata el problema territorial.
 
 La tercera es que **el registro cambia con el régimen**. Las estadísticas de huelgas, detenciones o muertes por violencia política no se produjeron igual bajo democracia que bajo dictadura. En un panel que incluya el Chile de 1973 a 1990, un efecto fijo de país no corrige nada de eso, porque el cambio es intra-unidad y coincide con casi todas las variables de interés.
 
@@ -349,7 +337,7 @@ Para la pregunta del bloque en versión regional, un diseño razonable usaría c
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la tabla de cuatro columnas.** Retoma el preregistro que escribiste en C022 y amplíalo a panel. Con el generador de la práctica, produce tu propio mundo cambiando los parámetros, incluido al menos un confusor por villa y año que elijas en secreto. Entrega los datos a otra pareja. Con los datos recibidos, produce la tabla de cuatro columnas con errores agrupados, el porcentaje de variación del precio que es intra-villa y un párrafo de doscientas palabras que termine con la frase «Este resultado sería engañoso si...». Al final, las parejas revelan sus confusores y evalúan si esa frase los anticipó.
+**Taller (120 minutos, en parejas): la tabla de cuatro columnas.** Retoma el preregistro que escribiste en [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md) y amplíalo a panel. Con el generador de la práctica, produce tu propio mundo cambiando los parámetros, incluido al menos un confusor por villa y año que elijas en secreto. Entrega los datos a otra pareja. Con los datos recibidos, produce la tabla de cuatro columnas con errores agrupados, el porcentaje de variación del precio que es intra-villa y un párrafo de doscientas palabras que termine con la frase «Este resultado sería engañoso si...». Al final, las parejas revelan sus confusores y evalúan si esa frase los anticipó.
 
 **Ejercicio 1 (básico).** Dos villas ficticias, dos años. Villa A: $(x,y)=(10,4)$ y $(14,6)$. Villa B: $(20,1)$ y $(26,4)$. Calcula el estimador intra-villa.
 

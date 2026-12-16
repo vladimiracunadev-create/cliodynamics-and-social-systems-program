@@ -23,13 +23,23 @@
 > **Al terminar vas a poder** evaluar qué afirmación sobre la población del pasado aguanta un indicador arqueológico y cuáles se pasan de listas.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En 1987 John Rick publicó un artículo con un título que terminó nombrando a un campo entero: *Dates as data*. Su material era el registro radiocarbónico del periodo precerámico del Perú. Su idea, que las fechas de radiocarbono acumuladas por años de investigación podían tratarse ellas mismas como datos sobre la ocupación humana: si en una región y un intervalo hay muchas fechas, es razonable pensar que hubo más actividad que dejó materia orgánica datable, y si hay pocas, menos. Rick no presentó la relación como directa. Buena parte de su argumento consistió en enumerar los procesos que se interponen entre la gente del pasado y el número de fechas disponibles hoy (Rick, 1987).
+
+Décadas después, esa idea se aplica a bases con miles de fechas. Uno de los usos más interesantes para nosotros está en el área centro-sur andina, que incluye el norte de Chile, el sur del Perú y el occidente boliviano. Eugenia Gayo, Claudio Latorre y Calogero Santoro analizaron con métodos de series temporales una base de fechas arqueológicas de esa región, entre los 16° y los 25° de latitud sur, para estudiar cronología de la ocupación y patrones de asentamiento (Gayo et al., 2015). Es un territorio donde la pregunta tiene una tensión particular: uno de los desiertos más áridos del mundo, con cambios importantes en la disponibilidad de agua a escala de milenios, y donde durante mucho tiempo se discutió la existencia de un prolongado «silencio arqueológico» en el Holoceno medio.
+
+Plantea el problema como lo tendría que plantear un analista. Hay un tramo de tiempo con pocas fechas. Al menos cuatro historias lo producen. Uno: la gente se fue o disminuyó, por aridez. Dos: la gente se concentró en pocos refugios con agua, que la investigación ha muestreado poco. Tres: la gente estaba, pero sus sitios fueron enterrados por aluviones o destruidos por erosión, procesos que dependen ellos mismos del clima. Cuatro: se excavaron y dataron preferentemente sitios de otros periodos, porque eran más visibles o porque las preguntas de los proyectos eran otras.
+
+Las cuatro predicen menos puntos en el gráfico. Solo la primera es una caída regional de población. El caso de apertura es, así, el problema de [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md) en versión arqueológica: un mecanismo de faltantes que puede estar correlacionado con la variable de interés. Lo que la clase añade es el repertorio de herramientas con que se intenta separar esas historias.
+
 ## 🎯 Propósito
 
 Todo lo que hemos aprendido en el bloque supone que alguien escribió, o anudó, o declaró ante alguien que escribía. Para la mayor parte de la historia humana, y para muchas regiones hasta fechas recientes, no hay padrón que criticar. Quedan basurales, casas, andenes, entierros, carbones de fogones y granos de polen. Con esos materiales la arqueología y la paleodemografía construyen **proxies**: magnitudes observables que se espera covaríen con la población y que se usan en su lugar.
 
 La decisión de investigación que esta clase habilita es **juzgar qué afirmación demográfica soporta un proxy determinado**. Entre «hubo gente aquí», «hubo más actividad registrable aquí en este siglo que en el anterior», «la población creció» y «la población pasó de 40.000 a 90.000 personas» hay una escalera de compromisos inferenciales. Cada peldaño exige supuestos adicionales sobre producción de restos, conservación, muestreo y datación. Un cliodinamista suele recibir el resultado ya subido al último peldaño, en forma de una columna llamada `población`, y necesita saber bajarlo.
 
-El caso conductor del bloque da la motivación. Todas las estimaciones de la caída demográfica andina tienen un problema de denominador: cuánta gente había *antes* del primer conteo colonial. Las fuentes escritas trabajan hacia atrás con factores supuestos (C007). La arqueología ofrece, en principio, un camino independiente que trabaja hacia adelante, con asentamientos, superficies ocupadas y fechas. Esta clase examina cuánto puede cumplir esa promesa, con especial atención al proxy que más se ha extendido en los últimos años, la distribución sumada de probabilidades de fechas de radiocarbono, y a la región andina, incluida su parte chilena, que ha sido protagonista de ese debate desde sus comienzos.
+El caso conductor del bloque da la motivación. Todas las estimaciones de la caída demográfica andina tienen un problema de denominador: cuánta gente había *antes* del primer conteo colonial. Las fuentes escritas trabajan hacia atrás con factores supuestos ([C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md)). La arqueología ofrece, en principio, un camino independiente que trabaja hacia adelante, con asentamientos, superficies ocupadas y fechas. Esta clase examina cuánto puede cumplir esa promesa, con especial atención al proxy que más se ha extendido en los últimos años, la distribución sumada de probabilidades de fechas de radiocarbono, y a la región andina, incluida su parte chilena, que ha sido protagonista de ese debate desde sus comienzos.
 
 ## 📋 Resultados de aprendizaje
 
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Aplicar** la lógica de líneas independientes de evidencia a un caso andino, combinando proxies con sesgos distintos.
 7. **Redactar** la frase de resultados que corresponde a cada peldaño inferencial, sin prometer el siguiente.
 
-**Prerrequisitos:** C007, C010 y C011. Se usan logaritmos y exponenciales de forma elemental (repasables en C014). No se requiere formación arqueológica.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el silencio de Atacama | 20 |
-| 2 | Conceptos: proxy, tafonomía, SPD, muestreo, equifinalidad | 25 |
-| 3 | Desarrollo: fechas como datos, cadena de sesgos, familias de proxies, crítica, frontera | 45 |
-| 4 | Ejemplo trabajado: ¿creció la población de un valle? | 25 |
-| 5 | Balance de evidencia y arqueología del Cono Sur | 20 |
-| 6 | Cierre: informe de peldaños | 15 |
-| Práctica | Simulación en Python y taller de triangulación | 120 |
-
-## 🏛️ Caso de apertura
-
-En 1987 John Rick publicó un artículo con un título que terminó nombrando a un campo entero: *Dates as data*. Su material era el registro radiocarbónico del periodo precerámico del Perú. Su idea, que las fechas de radiocarbono acumuladas por años de investigación podían tratarse ellas mismas como datos sobre la ocupación humana: si en una región y un intervalo hay muchas fechas, es razonable pensar que hubo más actividad que dejó materia orgánica datable, y si hay pocas, menos. Rick no presentó la relación como directa. Buena parte de su argumento consistió en enumerar los procesos que se interponen entre la gente del pasado y el número de fechas disponibles hoy (Rick, 1987).
-
-Décadas después, esa idea se aplica a bases con miles de fechas. Uno de los usos más interesantes para nosotros está en el área centro-sur andina, que incluye el norte de Chile, el sur del Perú y el occidente boliviano. Eugenia Gayo, Claudio Latorre y Calogero Santoro analizaron con métodos de series temporales una base de fechas arqueológicas de esa región, entre los 16° y los 25° de latitud sur, para estudiar cronología de la ocupación y patrones de asentamiento (Gayo et al., 2015). Es un territorio donde la pregunta tiene una tensión particular: uno de los desiertos más áridos del mundo, con cambios importantes en la disponibilidad de agua a escala de milenios, y donde durante mucho tiempo se discutió la existencia de un prolongado «silencio arqueológico» en el Holoceno medio.
-
-Plantea el problema como lo tendría que plantear un analista. Hay un tramo de tiempo con pocas fechas. Al menos cuatro historias lo producen. Uno: la gente se fue o disminuyó, por aridez. Dos: la gente se concentró en pocos refugios con agua, que la investigación ha muestreado poco. Tres: la gente estaba, pero sus sitios fueron enterrados por aluviones o destruidos por erosión, procesos que dependen ellos mismos del clima. Cuatro: se excavaron y dataron preferentemente sitios de otros periodos, porque eran más visibles o porque las preguntas de los proyectos eran otras.
-
-Las cuatro predicen menos puntos en el gráfico. Solo la primera es una caída regional de población. El caso de apertura es, así, el problema de C010 en versión arqueológica: un mecanismo de faltantes que puede estar correlacionado con la variable de interés. Lo que la clase añade es el repertorio de herramientas con que se intenta separar esas historias.
+**Prerrequisitos:** [C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md), [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md) y [C011](../B02-fuentes-historia-y-datos/C011-territorios-mapas-y-fronteras.md). Se usan logaritmos y exponenciales de forma elemental (repasables en [C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md)). No se requiere formación arqueológica.
 
 ## 🧩 Conceptos clave
 
@@ -137,7 +125,7 @@ La respuesta del campo ha sido en gran parte construir pruebas. Un procedimiento
 
 ### Variantes: otras familias de proxies y sus sesgos propios
 
-Ningún proxy está solo, y la utilidad de tener varios es que fallan por razones distintas. Los **recuentos de sitios y la superficie ocupada** dependen de la resolución cronológica de la cerámica: una fase de cuatrocientos años acumula sitios que quizá nunca estuvieron habitados a la vez. La **arquitectura doméstica** se acerca más a personas, a cambio de supuestos sobre contemporaneidad y ocupantes por casa. La **infraestructura agraria**, como andenes y canales, informa sobre inversión de trabajo y capacidad productiva, y es difícil de fechar. Los **cementerios** informan sobre composición de los muertos, con la paradoja osteológica de por medio. Los **registros paleoambientales**, como polen, carbón en sedimentos u hongos coprófilos, informan sobre desmonte, fuego o ganado, y comparten señales con el clima; C110 trata esas reconstrucciones.
+Ningún proxy está solo, y la utilidad de tener varios es que fallan por razones distintas. Los **recuentos de sitios y la superficie ocupada** dependen de la resolución cronológica de la cerámica: una fase de cuatrocientos años acumula sitios que quizá nunca estuvieron habitados a la vez. La **arquitectura doméstica** se acerca más a personas, a cambio de supuestos sobre contemporaneidad y ocupantes por casa. La **infraestructura agraria**, como andenes y canales, informa sobre inversión de trabajo y capacidad productiva, y es difícil de fechar. Los **cementerios** informan sobre composición de los muertos, con la paradoja osteológica de por medio. Los **registros paleoambientales**, como polen, carbón en sedimentos u hongos coprófilos, informan sobre desmonte, fuego o ganado, y comparten señales con el clima; [C110](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md) trata esas reconstrucciones.
 
 Para el periodo que interesa al caso conductor hay además un proxy que funciona como puente: los **asentamientos visibles en la transición colonial**, donde se puede comparar qué dice la superficie ocupada de un valle con lo que dice su primera visita. Esos solapamientos son especialmente valiosos, porque permiten estimar factores de conversión en lugar de suponerlos.
 
@@ -147,7 +135,7 @@ La frontera actual tiene tres direcciones. La primera consiste en abandonar la s
 
 La segunda consiste en usar estas series a escala continental para contrastar teorías dinámicas. Amy Goldberg, Alexis Mychajliw y Elizabeth Hadly, por ejemplo, analizaron una compilación de fechas sudamericanas y propusieron una secuencia de colonización rápida, un largo periodo de tamaño relativamente estable compatible con límites ambientales y un crecimiento posterior asociado a economías sedentarias (Goldberg et al., 2016). Es exactamente el tipo de resultado que interesa a la cliodinámica, y exactamente el tipo de resultado cuya lectura depende de cómo se hayan tratado pérdida tafonómica, cobertura espacial y heterogeneidad del muestreo entre regiones.
 
-La tercera es la integración con bases históricas codificadas como la estudiada en C008. Ahí aparece un riesgo de circularidad que conviene nombrar: si la población de una polidad se codificó a partir de estimaciones arqueológicas basadas en tamaño de asentamientos, y el índice de complejidad incluye el tamaño del mayor asentamiento, una correlación entre población y complejidad está parcialmente construida. Antes de correlacionar dos columnas hay que preguntar de qué restos salió cada una.
+La tercera es la integración con bases históricas codificadas como la estudiada en [C008](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md). Ahí aparece un riesgo de circularidad que conviene nombrar: si la población de una polidad se codificó a partir de estimaciones arqueológicas basadas en tamaño de asentamientos, y el índice de complejidad incluye el tamaño del mayor asentamiento, una correlación entre población y complejidad está parcialmente construida. Antes de correlacionar dos columnas hay que preguntar de qué restos salió cada una.
 
 ## 🧮 Ejemplo trabajado
 
@@ -265,7 +253,7 @@ Chile es un lugar privilegiado para aprender este tema porque recorre casi todo 
 
 De ahí una regla regional: estratificar por zona de conservación antes de agregar, y publicar las curvas por estrato. Una segunda regla concierne a la costa. El uso intensivo de recursos marinos hace que conchas, huesos humanos y huesos de animales marinos puedan arrojar edades afectadas por el efecto reservorio, que en el Pacífico sudoriental varía en el espacio y en el tiempo a causa de la surgencia. Mezclar materiales terrestres y marinos sin tratamiento diferenciado desplaza fechas en siglos.
 
-Hay por último una dimensión ética que forma parte del método. Los cementerios con los que se hace paleodemografía contienen antepasados de pueblos vivos, atacameños, aymaras, mapuche y otros, que han planteado demandas sobre excavación, custodia, análisis destructivos y repatriación. La datación consume material y el análisis de restos humanos requiere autorización y, crecientemente, diálogo con las comunidades. Las coordenadas de sitios, además, pueden facilitar el saqueo y están sujetas a la legislación de monumentos. Los principios CARE discutidos en C012 y las cuestiones de soberanía de C094 se aplican aquí de lleno: una base de fechas pública puede y a veces debe publicarse con ubicaciones degradadas.
+Hay por último una dimensión ética que forma parte del método. Los cementerios con los que se hace paleodemografía contienen antepasados de pueblos vivos, atacameños, aymaras, mapuche y otros, que han planteado demandas sobre excavación, custodia, análisis destructivos y repatriación. La datación consume material y el análisis de restos humanos requiere autorización y, crecientemente, diálogo con las comunidades. Las coordenadas de sitios, además, pueden facilitar el saqueo y están sujetas a la legislación de monumentos. Los principios CARE discutidos en [C012](../B02-fuentes-historia-y-datos/C012-etl-calidad-y-licencias.md) y las cuestiones de soberanía de [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md) se aplican aquí de lleno: una base de fechas pública puede y a veces debe publicarse con ubicaciones degradadas.
 
 ## 🛠️ Taller y ejercicios
 

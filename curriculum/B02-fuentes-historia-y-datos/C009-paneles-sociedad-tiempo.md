@@ -23,13 +23,23 @@
 > **Al terminar vas a poder** diseñar una tabla de lugares y fechas antes de llenarla, con una forma segura de identificar cada fila y atención a quién entra y quién sale.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Un equipo ficticio reúne conteos de tributarios para un corregimiento andino en tres cortes: 1575, 1600 y 1625. Calcula el promedio de tributarios por repartimiento en cada corte y obtiene 1.000, 820 y 910. El titular del informe se escribe solo: tras un cuarto de siglo de caída, la población tributaria inició una recuperación de alrededor del 11 % entre 1600 y 1625.
+
+Una integrante del equipo pide ver cuántos repartimientos entran en cada promedio. Son cinco en 1575, cinco en 1600 y tres en 1625. Pide ver cuáles faltan en 1625. Faltan los dos más pequeños. Pide ver por qué faltan. La respuesta, en este caso construido, es la más natural del mundo: se habían reducido tanto que fueron agregados administrativamente a un vecino o dejaron de justificar una revisita propia. Cuando se calcula el promedio de 1600 solo con los tres repartimientos que sí aparecen en 1625, resulta mayor que 910. Esos tres siguieron cayendo. La «recuperación» consistió en que las unidades pequeñas abandonaron el denominador.
+
+El caso es ficticio y el mecanismo no lo es. Quien trabaja con la tasa de la visita general toledana y con documentación posterior se enfrenta exactamente a esto: la cobertura cambia entre cortes, la edición disponible cubre unas regiones y no otras (Cook, 1975), y la probabilidad de que un lugar vuelva a ser contado no es independiente de lo que le ocurrió a ese lugar. Noble David Cook construyó sus estimaciones regionales teniendo que resolver, región por región, qué conteos eran enlazables entre sí (Cook, 1981).
+
+Lo instructivo es que ninguna celda del informe original era falsa. Cada conteo estaba bien transcrito, cada promedio bien calculado. El error vivía en una operación que nadie escribió explícitamente: tratar tres promedios sobre tres conjuntos de unidades como si fueran la historia de un mismo conjunto. La clase consiste en hacer visible esa operación y en aprender qué poner en su lugar.
+
 ## 🎯 Propósito
 
 Una pregunta cliodinámica casi siempre tiene dos ejes. Queremos saber si las provincias que soportaban más presión tributaria perdieron más gente, si la población cayó antes en la costa que en la sierra, si la recuperación fue más lenta donde había mita. Cada una de esas frases compara unidades entre sí y compara cada unidad consigo misma en otro momento. La estructura de datos que permite hacer ambas cosas es el panel: una tabla en la que cada fila corresponde a una unidad en un momento.
 
 La decisión de investigación que esta clase habilita es **diseñar la tabla antes de llenarla**: elegir la unidad, la resolución temporal y la clave que identifica cada fila, y prever qué se hará cuando las unidades nazcan, mueran, se fusionen, se dividan o simplemente no hayan sido observadas. Es un trabajo poco vistoso y sus errores se cuentan entre los más caros de la investigación cuantitativa, porque no producen mensajes de error. Un panel mal construido corre perfectamente y devuelve coeficientes con tres decimales.
 
-En el caso conductor del bloque, el problema es inmediato. Disponemos de conteos de tributarios para repartimientos andinos en fechas irregulares: una visita en 1562, otra en 1567, la tasa de la década de 1570, revisitas dispersas después, numeraciones más tarde. Con eso se quiere dibujar una curva. Esta clase muestra que la curva obtenida puede depender menos de lo que les ocurrió a los pueblos que de cuáles pueblos tienen dato en cada fecha, y enseña a detectar la diferencia. La estimación econométrica con efectos fijos viene después, en C023; aquí el objeto es la construcción y la auditoría de la tabla.
+En el caso conductor del bloque, el problema es inmediato. Disponemos de conteos de tributarios para repartimientos andinos en fechas irregulares: una visita en 1562, otra en 1567, la tasa de la década de 1570, revisitas dispersas después, numeraciones más tarde. Con eso se quiere dibujar una curva. Esta clase muestra que la curva obtenida puede depender menos de lo que les ocurrió a los pueblos que de cuáles pueblos tienen dato en cada fecha, y enseña a detectar la diferencia. La estimación econométrica con efectos fijos viene después, en [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md); aquí el objeto es la construcción y la auditoría de la tabla.
 
 ## 📋 Resultados de aprendizaje
 
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Identificar** situaciones de selección por supervivencia y de inferencia ecológica en datos coloniales.
 7. **Redactar** la ficha de diseño de un panel, con la población a la que sus conclusiones pueden y no pueden extenderse.
 
-**Prerrequisitos:** fuentes primarias y secundarias (C007) y Seshat y codificación histórica (C008). Se usa aritmética de porcentajes y medias; no se requiere regresión.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: una recuperación que no ocurrió | 20 |
-| 2 | Conceptos: clave, balance, composición, correspondencia | 25 |
-| 3 | Desarrollo: origen, diseño, mecanismos de sesgo, variantes, frontera | 45 |
-| 4 | Ejemplo trabajado: descomposición con cinco repartimientos | 25 |
-| 5 | Balance de evidencia y paneles latinoamericanos | 20 |
-| 6 | Cierre: ficha de diseño | 15 |
-| Práctica | Auditoría de un panel en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-Un equipo ficticio reúne conteos de tributarios para un corregimiento andino en tres cortes: 1575, 1600 y 1625. Calcula el promedio de tributarios por repartimiento en cada corte y obtiene 1.000, 820 y 910. El titular del informe se escribe solo: tras un cuarto de siglo de caída, la población tributaria inició una recuperación de alrededor del 11 % entre 1600 y 1625.
-
-Una integrante del equipo pide ver cuántos repartimientos entran en cada promedio. Son cinco en 1575, cinco en 1600 y tres en 1625. Pide ver cuáles faltan en 1625. Faltan los dos más pequeños. Pide ver por qué faltan. La respuesta, en este caso construido, es la más natural del mundo: se habían reducido tanto que fueron agregados administrativamente a un vecino o dejaron de justificar una revisita propia. Cuando se calcula el promedio de 1600 solo con los tres repartimientos que sí aparecen en 1625, resulta mayor que 910. Esos tres siguieron cayendo. La «recuperación» consistió en que las unidades pequeñas abandonaron el denominador.
-
-El caso es ficticio y el mecanismo no lo es. Quien trabaja con la tasa de la visita general toledana y con documentación posterior se enfrenta exactamente a esto: la cobertura cambia entre cortes, la edición disponible cubre unas regiones y no otras (Cook, 1975), y la probabilidad de que un lugar vuelva a ser contado no es independiente de lo que le ocurrió a ese lugar. Noble David Cook construyó sus estimaciones regionales teniendo que resolver, región por región, qué conteos eran enlazables entre sí (Cook, 1981).
-
-Lo instructivo es que ninguna celda del informe original era falsa. Cada conteo estaba bien transcrito, cada promedio bien calculado. El error vivía en una operación que nadie escribió explícitamente: tratar tres promedios sobre tres conjuntos de unidades como si fueran la historia de un mismo conjunto. La clase consiste en hacer visible esa operación y en aprender qué poner en su lugar.
+**Prerrequisitos:** fuentes primarias y secundarias ([C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md)) y Seshat y codificación histórica ([C008](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md)). Se usa aritmética de porcentajes y medias; no se requiere regresión.
 
 ## 🧩 Conceptos clave
 
@@ -142,7 +130,7 @@ El nivel de agregación condiciona, además, qué se puede inferir. William Robi
 
 ### Variantes: paneles densos, ralos y de eventos
 
-Los paneles históricos se presentan en tres tipos con problemas diferentes. Los **densos** tienen muchas fechas por unidad: series de diezmos, de producción minera o de recaudación en cajas reales. En ellos dominan la autocorrelación y los cambios de definición a mitad de serie. Los **ralos** tienen pocas fechas por unidad, como los conteos de tributarios. En ellos dominan la composición y la tentación de interpolar. Los **de eventos** registran cuándo ocurre algo, como el abandono de un pueblo o una rebelión, y su forma natural es la de duración hasta el evento, con censura, que se trata en C079.
+Los paneles históricos se presentan en tres tipos con problemas diferentes. Los **densos** tienen muchas fechas por unidad: series de diezmos, de producción minera o de recaudación en cajas reales. En ellos dominan la autocorrelación y los cambios de definición a mitad de serie. Los **ralos** tienen pocas fechas por unidad, como los conteos de tributarios. En ellos dominan la composición y la tentación de interpolar. Los **de eventos** registran cuándo ocurre algo, como el abandono de un pueblo o una rebelión, y su forma natural es la de duración hasta el evento, con censura, que se trata en [C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md).
 
 Hay también paneles cuyo eje transversal no es territorial sino de polidades, como los que se derivan de Seshat. Ahí las unidades se suceden unas a otras sobre el mismo suelo, y la pregunta de si la unidad de 1400 y la de 1500 en la región del Cuzco son «la misma» se vuelve sustantiva: la respuesta decide si una expansión imperial aparece como crecimiento de una unidad o como reemplazo de muchas.
 
@@ -194,7 +182,7 @@ Si, por el contrario, R04 y R05 simplemente no fueron revisitados y su gente no 
 
 **Paso 5. Acotar cuando no se sabe cuál es el caso.** Si no sabemos si hubo agregación, el total de 1625 está entre 2.730 (todo incluido ya) y 2.730 más lo que R04 y R05 pudieran tener por separado. Con el supuesto declarado de que no crecieron, su aporte está entre 0 y $500+350=850$. El total de 1625 queda en $[2.730;\ 3.580]$ y la variación regional en $[-33{,}4\,\%;\ -12{,}7\,\%]$.
 
-**Paso 6. Redactar.** «Entre 1600 y 1625 los tributarios registrados en la región disminuyeron entre un 13 % y un 33 %, según se trate la ausencia de dos repartimientos como falta de revisita o como agregación a sus vecinos. La media por repartimiento observado aumenta en el periodo por un efecto de composición y no debe usarse como indicador de recuperación». Obsérvese que la frase habla de tributarios registrados. Pasar a habitantes exige, además, lo aprendido en C007.
+**Paso 6. Redactar.** «Entre 1600 y 1625 los tributarios registrados en la región disminuyeron entre un 13 % y un 33 %, según se trate la ausencia de dos repartimientos como falta de revisita o como agregación a sus vecinos. La media por repartimiento observado aumenta en el periodo por un efecto de composición y no debe usarse como indicador de recuperación». Obsérvese que la frase habla de tributarios registrados. Pasar a habitantes exige, además, lo aprendido en [C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md).
 
 ## 💻 Práctica en código
 
@@ -260,13 +248,13 @@ La tabla central pone una junto a otra las dos series. En la columna ingenua se 
 
 **Sostiene moderadamente** que la restricción a unidades observadas en todos los cortes es una buena primera aproximación. Elimina el efecto mecánico de composición, pero selecciona a los supervivientes, que pueden ser sistemáticamente los lugares más grandes, mejor situados o más valiosos para el fisco. Su trayectoria puede ser mejor o peor que la regional, y el signo del sesgo no puede fijarse sin información sobre por qué salieron los demás.
 
-**Es materia de debate** cuánto puede concluirse de diseños que enlazan instituciones coloniales con resultados contemporáneos. La posición a favor sostiene que una discontinuidad bien argumentada, con controles geográficos y evidencia de mecanismos, identifica efectos persistentes que ninguna otra estrategia alcanza. La posición escéptica subraya la continuidad incierta de las unidades, la migración selectiva, la elección del límite y la dependencia espacial de los errores, que C011 y C080 retoman. Un lector puede considerar convincente el resultado central de un estudio y dudosa la lista de mecanismos, o al revés.
+**Es materia de debate** cuánto puede concluirse de diseños que enlazan instituciones coloniales con resultados contemporáneos. La posición a favor sostiene que una discontinuidad bien argumentada, con controles geográficos y evidencia de mecanismos, identifica efectos persistentes que ninguna otra estrategia alcanza. La posición escéptica subraya la continuidad incierta de las unidades, la migración selectiva, la elección del límite y la dependencia espacial de los errores, que [C011](../B02-fuentes-historia-y-datos/C011-territorios-mapas-y-fronteras.md) y [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md) retoman. Un lector puede considerar convincente el resultado central de un estudio y dudosa la lista de mecanismos, o al revés.
 
 **No sostiene** que un panel, por el hecho de serlo, entregue inferencia causal. La estructura longitudinal elimina la confusión por características constantes de las unidades y deja intactos los confusores que cambian en el tiempo: una epidemia que golpea más a los pueblos con mita es indistinguible, sin más información, de un efecto de la mita. Tampoco sostiene que interpolar entre visitas aporte observaciones. Y no sostiene conclusiones sobre hogares o personas cuando las unidades son repartimientos.
 
 ## 🌎 Desde Chile y América Latina
 
-Chile ofrece un laboratorio excelente para aprender estos problemas con datos modernos antes de enfrentarlos con datos coloniales. Los censos republicanos existen desde el siglo XIX y cualquier intento de seguir departamentos, provincias o comunas a lo largo de ellos tropieza con anexiones, creación de provincias, la incorporación de Tarapacá y Antofagasta tras la Guerra del Pacífico, la ocupación de la Araucanía y la regionalización de los años setenta del siglo XX. Un panel provincial de población chilena sin tabla de correspondencias atribuirá a crecimiento demográfico lo que fue conquista o redibujo administrativo. La transición demográfica chilena, caso conductor de B05, depende en parte de resolver esto bien.
+Chile ofrece un laboratorio excelente para aprender estos problemas con datos modernos antes de enfrentarlos con datos coloniales. Los censos republicanos existen desde el siglo XIX y cualquier intento de seguir departamentos, provincias o comunas a lo largo de ellos tropieza con anexiones, creación de provincias, la incorporación de Tarapacá y Antofagasta tras la Guerra del Pacífico, la ocupación de la Araucanía y la regionalización de los años setenta del siglo XX. Un panel provincial de población chilena sin tabla de correspondencias atribuirá a crecimiento demográfico lo que fue conquista o redibujo administrativo. La transición demográfica chilena, caso conductor de [B05](../B05-demografia-y-condiciones-materiales/README.md), depende en parte de resolver esto bien.
 
 El caso de la Araucanía es especialmente instructivo en clave de composición. Antes de la ocupación militar, buena parte de su población no entraba en el universo censal efectivo. Un total nacional que la incorpora en un censo posterior suma personas que ya vivían allí. En el lenguaje de la clase, es una entrada de unidades, y la serie nacional necesita el término correspondiente.
 
@@ -380,7 +368,7 @@ La ficha de diseño del taller se evalúa con esta rúbrica:
 
 - Cook, N. D. (1975). *Tasa de la visita general de Francisco de Toledo*. Universidad Nacional Mayor de San Marcos. — Material primario editado para el corte de la década de 1570. Leer la introducción preguntando qué unidades incluye y cuáles faltan.
 - Cook, N. D. (1981). *Demographic Collapse: Indian Peru, 1520–1620*. Cambridge University Press. — Construcción de series regionales con conteos irregulares. Leer un capítulo regional y reconstruir qué observaciones se enlazan entre sí.
-- Wooldridge, J. M. (2010). *Econometric Analysis of Cross Section and Panel Data*. MIT Press. — Referencia técnica sobre paneles. Leer primero la introducción a modelos con efectos no observados; el resto acompaña a C023.
+- Wooldridge, J. M. (2010). *Econometric Analysis of Cross Section and Panel Data*. MIT Press. — Referencia técnica sobre paneles. Leer primero la introducción a modelos con efectos no observados; el resto acompaña a [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md).
 - Singer, J. D., Willett, J. B. (2003). *Applied Longitudinal Data Analysis: Modeling Change and Event Occurrence*. Oxford University Press. — Exposición accesible de datos longitudinales. Empezar por los capítulos sobre estructura de los datos y exploración del cambio.
 - Wickham, H. (2014). *Tidy data*. Journal of Statistical Software. — Criterio para formato largo y ancho. Leer los ejemplos de tablas desordenadas y buscar cuál se parece a la tuya.
 - Simpson, E. H. (1951). *The interpretation of interaction in contingency tables*. Journal of the Royal Statistical Society: Series B. — Origen de la discusión sobre reversión al agregar. Leer preguntando qué información externa decide qué tabla es la relevante.

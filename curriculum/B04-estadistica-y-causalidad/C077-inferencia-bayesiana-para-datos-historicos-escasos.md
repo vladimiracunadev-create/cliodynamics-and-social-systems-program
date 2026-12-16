@@ -23,9 +23,23 @@
 > **Al terminar vas a poder** combinar conocimiento previo con pocos datos de forma explícita, y mostrar cuánto cambia la conclusión si partes de otro supuesto.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En el archivo sintético de Trigales se conservan los libros de cabildo de unos pocos tramos del siglo XVIII. En esos tramos hay exactamente tres años que califican como de carestía según la definición preregistrada. En los tres hubo motín.
+
+¿Cuál es la probabilidad de que haya motín en Trigales en un año de carestía?
+
+La respuesta que da la frecuencia observada es 3 de 3, es decir, 100 %. Nadie la cree. Si mañana apareciera un cuarto libro con un año caro, no apostaríamos la casa a que también hubo tumulto. El intervalo de confianza aproximado de [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md) es inservible aquí: con proporción 1, la fórmula del error estándar da cero.
+
+La respuesta del escéptico es: con tres años no se puede decir nada. Tampoco es cierto. Tres de tres es informativo. Si alguien sostenía antes de abrir los libros que en Trigales la carestía casi nunca producía desórdenes, digamos con probabilidad 0,05, ahora tiene un problema serio: bajo su hipótesis, lo observado tenía una probabilidad de uno en ocho mil.
+
+La respuesta del historiador del período suena así: «En villas cerealeras de ese tipo, la mayoría de las carestías pasaba sin motín; quizá una de cada cuatro terminaba en desorden abierto, con mucha variación entre lugares. Tres de tres me hace pensar que Trigales era de las levantiscas, pero no me haría pensar que se amotinaba siempre. Diría que alrededor de la mitad, y no me sorprendería que fuera bastante menos o bastante más».
+
+Ese razonamiento tiene una estructura precisa: un punto de partida con su incertidumbre, unos datos, una revisión proporcional a la fuerza de los datos y un punto de llegada con su incertidumbre. La clase consiste en escribirlo con números. Veremos que, con una traducción razonable de «una de cada cuatro, con mucha variación», la cuenta da 45 %, con un rango ancho. Es decir, da aproximadamente lo que el historiador dijo, y además deja a la vista cada supuesto para que otro pueda discutirlo.
+
 ## 🎯 Propósito
 
-La clase C024 nos dejó en una situación incómoda. Tenemos un método de evaluación exigente y muy pocos episodios con qué alimentarlo. Este es el estado normal de la investigación histórica: una villa con tres años de carestía documentados, una dinastía con cinco sucesiones, un yacimiento con nueve fechas de radiocarbono. Las herramientas de C022, pensadas alrededor de lo que ocurriría en muchas repeticiones, tienen poco que ofrecer ahí.
+La clase [C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md) nos dejó en una situación incómoda. Tenemos un método de evaluación exigente y muy pocos episodios con qué alimentarlo. Este es el estado normal de la investigación histórica: una villa con tres años de carestía documentados, una dinastía con cinco sucesiones, un yacimiento con nueve fechas de radiocarbono. Las herramientas de [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md), pensadas alrededor de lo que ocurriría en muchas repeticiones, tienen poco que ofrecer ahí.
 
 A la vez, casi nunca estamos en blanco. Sabemos algo sobre otras villas parecidas, sobre la frecuencia general de los motines, sobre cuánto puede durar un reinado o sobre la estratigrafía del sitio. Un historiador competente usa ese saber todo el tiempo, informalmente. La inferencia bayesiana ofrece una manera de usarlo formalmente: se escribe lo que se creía antes de ver los datos como una distribución de probabilidad, se escribe cómo se generan los datos, y la regla de Bayes devuelve lo que es razonable creer después.
 
@@ -45,33 +59,7 @@ Al finalizar la clase podrás:
 6. **Reconocer** el uso bayesiano en cronologías de radiocarbono y sus supuestos.
 7. **Programar** en Python una comparación entre estimación por separado, agrupamiento completo y agrupamiento parcial sobre datos sintéticos.
 
-**Prerrequisitos:** probabilidad, inferencia e intervalos (C022), panel y efectos fijos (C023), series temporales y validación (C024). Es útil haber visto valores faltantes y certeza (C010) y proxies arqueológicos (C074).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: tres carestías, tres motines | 20 |
-| 2 | Conceptos: previa, verosimilitud, posterior, credibilidad, agrupamiento | 25 |
-| 3 | Desarrollo: origen, actualización, previas, jerarquías, cronologías | 45 |
-| 4 | Ejemplo trabajado: Trigales con dos previas | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación de la tabla de sensibilidad | 15 |
-| Práctica | Agrupamiento parcial en Python y taller de elicitación | 120 |
-
-## 🏛️ Caso de apertura
-
-En el archivo sintético de Trigales se conservan los libros de cabildo de unos pocos tramos del siglo XVIII. En esos tramos hay exactamente tres años que califican como de carestía según la definición preregistrada. En los tres hubo motín.
-
-¿Cuál es la probabilidad de que haya motín en Trigales en un año de carestía?
-
-La respuesta que da la frecuencia observada es 3 de 3, es decir, 100 %. Nadie la cree. Si mañana apareciera un cuarto libro con un año caro, no apostaríamos la casa a que también hubo tumulto. El intervalo de confianza aproximado de C022 es inservible aquí: con proporción 1, la fórmula del error estándar da cero.
-
-La respuesta del escéptico es: con tres años no se puede decir nada. Tampoco es cierto. Tres de tres es informativo. Si alguien sostenía antes de abrir los libros que en Trigales la carestía casi nunca producía desórdenes, digamos con probabilidad 0,05, ahora tiene un problema serio: bajo su hipótesis, lo observado tenía una probabilidad de uno en ocho mil.
-
-La respuesta del historiador del período suena así: «En villas cerealeras de ese tipo, la mayoría de las carestías pasaba sin motín; quizá una de cada cuatro terminaba en desorden abierto, con mucha variación entre lugares. Tres de tres me hace pensar que Trigales era de las levantiscas, pero no me haría pensar que se amotinaba siempre. Diría que alrededor de la mitad, y no me sorprendería que fuera bastante menos o bastante más».
-
-Ese razonamiento tiene una estructura precisa: un punto de partida con su incertidumbre, unos datos, una revisión proporcional a la fuerza de los datos y un punto de llegada con su incertidumbre. La clase consiste en escribirlo con números. Veremos que, con una traducción razonable de «una de cada cuatro, con mucha variación», la cuenta da 45 %, con un rango ancho. Es decir, da aproximadamente lo que el historiador dijo, y además deja a la vista cada supuesto para que otro pueda discutirlo.
+**Prerrequisitos:** probabilidad, inferencia e intervalos ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)), panel y efectos fijos ([C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md)), series temporales y validación ([C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)). Es útil haber visto valores faltantes y certeza ([C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md)) y proxies arqueológicos ([C074](../B02-fuentes-historia-y-datos/C074-proxies-arqueologicos-y-paleodemograficos.md)).
 
 ## 🧩 Conceptos clave
 
@@ -165,7 +153,7 @@ El supuesto central del agrupamiento es que las villas sean **intercambiables**:
 
 ### Qué añade y qué no añade al pronóstico y a la causalidad
 
-Para la validación de C024, el enfoque bayesiano aporta probabilidades predictivas que incorporan la incertidumbre sobre los parámetros: con pocos datos, anunciará probabilidades menos extremas que un modelo que toma la frecuencia observada por verdadera, y eso suele mejorar el puntaje de Brier. No exime de evaluar con origen móvil. Una posterior calculada con la serie completa y luego usada para «pronosticar» un año intermedio es una fuga como cualquier otra.
+Para la validación de [C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md), el enfoque bayesiano aporta probabilidades predictivas que incorporan la incertidumbre sobre los parámetros: con pocos datos, anunciará probabilidades menos extremas que un modelo que toma la frecuencia observada por verdadera, y eso suele mejorar el puntaje de Brier. No exime de evaluar con origen móvil. Una posterior calculada con la serie completa y luego usada para «pronosticar» un año intermedio es una fuga como cualquier otra.
 
 Para la identificación causal, no aporta nada por sí solo. La probabilidad posterior de que el coeficiente del precio sea positivo es condicional al modelo, incluidos sus supuestos sobre variables omitidas. Un confusor sigue siendo un confusor en cualquier filosofía de la probabilidad.
 
@@ -312,11 +300,11 @@ Para trabajar con fechas de la región hay un detalle técnico que no es menor: 
 
 En historia colonial y republicana, el agrupamiento parcial tiene un uso natural y poco explotado: partidos, corregimientos o departamentos con registros muy desiguales. Un ranking de provincias chilenas del siglo XIX por tasa de algún delito, de bandolerismo o de protestas, calculado con frecuencias crudas, estará dominado en sus extremos por las provincias con menos población o peor documentadas. Antes de explicar por qué cierta provincia era excepcionalmente violenta conviene estimar si lo era.
 
-Hay, por último, una pregunta de autoridad. Cuando se elicita una previa sobre sociedades indígenas, quién cuenta como especialista no es obvio: la historiografía académica y el conocimiento de las propias comunidades pueden partir de lugares distintos. Presentar dos previas, con su procedencia, puede ser más honesto que fundirlas. C094 trata la cuestión más amplia de la soberanía sobre los datos.
+Hay, por último, una pregunta de autoridad. Cuando se elicita una previa sobre sociedades indígenas, quién cuenta como especialista no es obvio: la historiografía académica y el conocimiento de las propias comunidades pueden partir de lugares distintos. Presentar dos previas, con su procedencia, puede ser más honesto que fundirlas. [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md) trata la cuestión más amplia de la soberanía sobre los datos.
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): elicitar y romper.** Primera media hora: elige una cantidad histórica que puedas formular como proporción (por ejemplo, la fracción de sucesiones disputadas en una monarquía que conozcas) y elicita a tu pareja una previa beta con el procedimiento de cuatro pasos, incluida la comprobación predictiva. Segunda media hora: tu pareja te entrega entre tres y ocho observaciones inventadas y rotuladas como ficticias; calcula la posterior. Tercera: construye la tabla de sensibilidad con tres previas, una de ellas la que propondría tu crítico más severo. Última media hora: escribe el párrafo de resultados con los seis elementos y añade al protocolo de C024 una sección sobre qué hacer con las villas que tengan menos de cinco carestías.
+**Taller (120 minutos, en parejas): elicitar y romper.** Primera media hora: elige una cantidad histórica que puedas formular como proporción (por ejemplo, la fracción de sucesiones disputadas en una monarquía que conozcas) y elicita a tu pareja una previa beta con el procedimiento de cuatro pasos, incluida la comprobación predictiva. Segunda media hora: tu pareja te entrega entre tres y ocho observaciones inventadas y rotuladas como ficticias; calcula la posterior. Tercera: construye la tabla de sensibilidad con tres previas, una de ellas la que propondría tu crítico más severo. Última media hora: escribe el párrafo de resultados con los seis elementos y añade al protocolo de [C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md) una sección sobre qué hacer con las villas que tengan menos de cinco carestías.
 
 **Ejercicio 1 (básico).** Con previa Beta(3, 7) y 4 motines en 10 carestías, calcula la posterior, su media y el peso de los datos en esa media.
 

@@ -23,6 +23,22 @@
 > **Al terminar vas a poder** evaluar un pronóstico en orden temporal, compararlo con una regla simple y detectar cuándo se coló información del futuro.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Un equipo ficticio presenta un sistema de alerta temprana de motines para una provincia sintética. Ha reunido ciento veinte años de datos de treinta villas, con precios, población, clima y registros de protesta, y ha entrenado un clasificador. El resumen anuncia un 91 % de acierto en datos de prueba.
+
+Haz cuatro preguntas antes de impresionarte.
+
+Primera: ¿con qué frecuencia hay motín? Si en el 90 % de los años-villa no lo hay, la regla «nunca habrá motín» acierta el 90 %. El sistema mejora en un punto a quien no hace nada.
+
+Segunda: ¿cómo se separaron los datos de prueba? Resulta que se sortearon al azar el 20 % de los años-villa. Eso significa que para «predecir» Trigales en 1764, el modelo se entrenó con Trigales en 1763 y en 1765, y con la villa de al lado en 1764. Conocía el futuro y conocía el mismo episodio.
+
+Tercera: ¿qué variables entraron? Una de ellas es el precio máximo del año agrícola. Pero el máximo se alcanzó, en varios casos, *después* del motín. Otra es un índice de «tensión social» codificado por asistentes a partir de crónicas; los asistentes leyeron crónicas escritas por gente que sabía que hubo motín.
+
+Cuarta: ¿cómo se normalizaron los precios? Restando la media del período completo. La media del período completo contiene el siglo entero, incluido lo que aún no había pasado.
+
+Ninguna de las cuatro cosas requiere mala fe, y cada una infla el resultado. Ward, Greenhill y Bakke hicieron un diagnóstico relacionado para una literatura real, la de los determinantes de la guerra civil: modelos con variables estadísticamente muy significativas resultaban ser malos pronosticadores fuera de muestra (Ward, Greenhill y Bakke, 2010). Y Kapoor y Narayanan documentaron que la fuga de información ha afectado a cientos de artículos de ciencia basada en aprendizaje automático, en numerosas disciplinas (Kapoor y Narayanan, 2023).
+
 ## 🎯 Propósito
 
 Relee la pregunta del bloque: ¿*anticipa* el precio del trigo los motines de subsistencia? El verbo es anticipar. Hasta ahora hemos medido asociaciones dentro de una muestra ya cerrada, con todos los años a la vista. Anticipar es otra cosa: significa que alguien situado en otoño de 1764, con la información disponible en otoño de 1764 y ninguna otra, habría podido decir algo útil sobre la primavera de 1765.
@@ -45,35 +61,7 @@ Al finalizar la clase podrás:
 6. **Explicar** qué afirma y qué no afirma un contraste de causalidad de Granger.
 7. **Programar** una validación con ventana expansiva y medir cuánto exagera una validación mal hecha.
 
-**Prerrequisitos:** correlación y covarianza (C020), probabilidad, inferencia e intervalos (C022), panel y efectos fijos (C023). La distinción entre explicar y predecir se introdujo en C005.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: un 91 % de acierto | 20 |
-| 2 | Conceptos: persistencia, origen móvil, línea de base, fuga | 25 |
-| 3 | Desarrollo: origen, dinámica, validación, métricas, fugas, Granger | 45 |
-| 4 | Ejemplo trabajado: seis pronósticos y un año que lo decide todo | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del protocolo del bloque | 15 |
-| Práctica | Validación en Python y taller de auditoría de fugas | 120 |
-
-## 🏛️ Caso de apertura
-
-Un equipo ficticio presenta un sistema de alerta temprana de motines para una provincia sintética. Ha reunido ciento veinte años de datos de treinta villas, con precios, población, clima y registros de protesta, y ha entrenado un clasificador. El resumen anuncia un 91 % de acierto en datos de prueba.
-
-Haz cuatro preguntas antes de impresionarte.
-
-Primera: ¿con qué frecuencia hay motín? Si en el 90 % de los años-villa no lo hay, la regla «nunca habrá motín» acierta el 90 %. El sistema mejora en un punto a quien no hace nada.
-
-Segunda: ¿cómo se separaron los datos de prueba? Resulta que se sortearon al azar el 20 % de los años-villa. Eso significa que para «predecir» Trigales en 1764, el modelo se entrenó con Trigales en 1763 y en 1765, y con la villa de al lado en 1764. Conocía el futuro y conocía el mismo episodio.
-
-Tercera: ¿qué variables entraron? Una de ellas es el precio máximo del año agrícola. Pero el máximo se alcanzó, en varios casos, *después* del motín. Otra es un índice de «tensión social» codificado por asistentes a partir de crónicas; los asistentes leyeron crónicas escritas por gente que sabía que hubo motín.
-
-Cuarta: ¿cómo se normalizaron los precios? Restando la media del período completo. La media del período completo contiene el siglo entero, incluido lo que aún no había pasado.
-
-Ninguna de las cuatro cosas requiere mala fe, y cada una infla el resultado. Ward, Greenhill y Bakke hicieron un diagnóstico relacionado para una literatura real, la de los determinantes de la guerra civil: modelos con variables estadísticamente muy significativas resultaban ser malos pronosticadores fuera de muestra (Ward, Greenhill y Bakke, 2010). Y Kapoor y Narayanan documentaron que la fuga de información ha afectado a cientos de artículos de ciencia basada en aprendizaje automático, en numerosas disciplinas (Kapoor y Narayanan, 2023).
+**Prerrequisitos:** correlación y covarianza ([C020](../B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md)), probabilidad, inferencia e intervalos ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)), panel y efectos fijos ([C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md)). La distinción entre explicar y predecir se introdujo en [C005](../B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md).
 
 ## 🧩 Conceptos clave
 
@@ -182,7 +170,7 @@ Para cada predictor se puede aplicar una prueba simple: *¿qué persona, en qué
 
 La econometría tiene un contraste cuyo nombre promete más de lo que da. Clive Granger definió que $x$ «causa» $y$ si el pasado de $x$ mejora el pronóstico de $y$ una vez que se ha usado el pasado de $y$ (Granger, 1969). Es exactamente una afirmación de **contenido predictivo incremental**, y es una buena formalización del verbo de nuestra pregunta.
 
-No es causalidad en el sentido de intervención. Si los comerciantes acaparan porque temen desórdenes, el precio anticipará los motines y pasará el contraste, aunque bajar el precio por decreto no hubiese evitado nada. Y si una tercera variable, como una mala cosecha observada antes en el campo que en el mercado, mueve ambas series con distinto rezago, también. La manera sana de usarlo es llamarlo por lo que es y reservar el lenguaje causal para diseños como los de C078.
+No es causalidad en el sentido de intervención. Si los comerciantes acaparan porque temen desórdenes, el precio anticipará los motines y pasará el contraste, aunque bajar el precio por decreto no hubiese evitado nada. Y si una tercera variable, como una mala cosecha observada antes en el campo que en el mercado, mueve ambas series con distinto rezago, también. La manera sana de usarlo es llamarlo por lo que es y reservar el lenguaje causal para diseños como los de [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md).
 
 ### Pocos episodios, mucha varianza
 
@@ -300,7 +288,7 @@ Tres extensiones. Sube $k$ de 2 a 10 y observa cómo cambian ambas evaluaciones.
 
 **Sostiene moderadamente** que la significación estadística de una variable es mala guía de su valor predictivo. El trabajo de Ward, Greenhill y Bakke lo muestra con modelos influyentes de guerra civil; la magnitud de la brecha depende del problema.
 
-**Es materia de debate** cuánto valor tiene la predicción fuera de muestra como criterio para juzgar explicaciones históricas. Una posición sostiene que una teoría que no anticipa nada no ha mostrado que entienda el fenómeno. Otra, que muchos mecanismos verdaderos operan sobre eventos tan contingentes que su capacidad predictiva será baja sin que eso los refute. Ambas tienen casos a favor. El pronóstico estructural-demográfico para Estados Unidos, estudiado en C084, es un lugar natural para discutirlo.
+**Es materia de debate** cuánto valor tiene la predicción fuera de muestra como criterio para juzgar explicaciones históricas. Una posición sostiene que una teoría que no anticipa nada no ha mostrado que entienda el fenómeno. Otra, que muchos mecanismos verdaderos operan sobre eventos tan contingentes que su capacidad predictiva será baja sin que eso los refute. Ambas tienen casos a favor. El pronóstico estructural-demográfico para Estados Unidos, estudiado en [C084](../B08-teoria-estructural-demografica/C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md), es un lugar natural para discutirlo.
 
 **No sostiene** que superar la validación temporal demuestre causalidad. Un indicador adelantado puede anticipar muy bien y no ser una palanca.
 
@@ -318,7 +306,7 @@ Para el período colonial, la fuga por fuente es la dominante. Buena parte de lo
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): el protocolo del bloque, versión uno.** Toma el preregistro de C022 y la tabla de C023 y redacta un protocolo de dos páginas para evaluar si el precio de otoño anticipa los motines de la primavera siguiente en un panel sintético de treinta villas. Debe contener: definición del evento; predictores con la fecha en que cada uno era conocible; tramo de desarrollo y tramo de prueba; esquema de origen móvil; dos líneas de base; métrica; análisis dejando fuera cada episodio; y sección de amenazas con las siete fugas del catálogo marcadas como descartada, mitigada o abierta. Intercámbialo con otra pareja, que debe encontrar una fuga que no hayas visto. Volverás a este documento al final del bloque.
+**Taller (120 minutos, en parejas): el protocolo del bloque, versión uno.** Toma el preregistro de [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md) y la tabla de [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md) y redacta un protocolo de dos páginas para evaluar si el precio de otoño anticipa los motines de la primavera siguiente en un panel sintético de treinta villas. Debe contener: definición del evento; predictores con la fecha en que cada uno era conocible; tramo de desarrollo y tramo de prueba; esquema de origen móvil; dos líneas de base; métrica; análisis dejando fuera cada episodio; y sección de amenazas con las siete fugas del catálogo marcadas como descartada, mitigada o abierta. Intercámbialo con otra pareja, que debe encontrar una fuga que no hayas visto. Volverás a este documento al final del bloque.
 
 **Ejercicio 1 (básico).** Los precios observados en cuatro años fueron 20, 24, 23 y 30, y el precio del año anterior al primero fue 19. Calcula el MAE del pronóstico de persistencia. Un modelo pronosticó 21, 22, 25 y 24. ¿Cuál es su habilidad respecto de la persistencia?
 

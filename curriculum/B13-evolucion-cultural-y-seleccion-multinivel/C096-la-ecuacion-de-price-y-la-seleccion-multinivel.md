@@ -23,13 +23,23 @@
 > **Al terminar vas a poder** calcular a mano qué parte de un cambio viene de la competencia entre grupos y qué parte de lo que pasa dentro de ellos, y decir qué no prueba esa cuenta.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Imagina un sistema de riego. Hay muchos canales secundarios y cada uno es mantenido por los regantes que dependen de él. En cada temporada, algunos acuden a la limpieza de la acequia y otros no. Quien no acude ahorra jornales y recibe casi la misma agua que sus vecinos, de modo que dentro de cada canal le va mejor. Pero los canales donde acude mucha gente conducen más agua, dan mejores cosechas, sostienen a más familias y, con el tiempo, abren ramales nuevos cuyos regantes heredan las costumbres del canal de origen.
+
+Supón ahora que un investigador mide la proporción de regantes cumplidores en el valle a lo largo de dos generaciones y encuentra que subió. A continuación mide canal por canal y encuentra que **bajó en todos y cada uno de los canales originales**. Su asistente le sugiere que hay un error en la base de datos. No lo hay. Los canales con muchos cumplidores crecieron tanto que pesan mucho más en el promedio final, y ese cambio de pesos más que compensa la erosión interna.
+
+El ejemplo es ficticio, pero su estructura es la del problema central del bloque. ¿Por qué cooperan sociedades de millones de personas, si en cada interacción local existe un incentivo para aprovecharse? Una familia de respuestas dice que las disposiciones y normas cooperativas pueden perder dentro de cada comunidad y ganar en la competencia entre comunidades: por supervivencia en la guerra, por crecimiento demográfico, por atracción de migrantes o por imitación de sus instituciones. Turchin construye sobre esa idea una lectura de la historia de los Estados grandes (Turchin, 2016), y Bowles y Gintis una teoría general de la cooperación humana (Bowles y Gintis, 2011).
+
+Esas respuestas pueden ser verdaderas o falsas, pero no se pueden ni siquiera discutir bien sin la herramienta que separa los dos efectos. El caso de los canales es la forma más pequeña del problema. Volveremos a él con números en el ejemplo trabajado, y al final de la clase deberías poder decir qué habría que encontrar en un archivo de aguas para pasar del cuento a una afirmación.
+
 ## 🎯 Propósito
 
 Hay un argumento que reaparece en casi toda discusión sobre cooperación a gran escala y que se puede formular en dos frases. Dentro de un grupo, a quien coopera le va peor que a quien se aprovecha de la cooperación ajena. Entre grupos, a los que tienen más cooperadores les va mejor que a los que tienen menos. Si ambas frases son ciertas, **¿sube o baja la cooperación en la población total?** La respuesta verbal es «depende». La ecuación de Price dice exactamente de qué depende.
 
 Esta clase enseña esa ecuación desde cero, la calcula a mano, la implementa en Python y, sobre todo, enseña qué no se le puede pedir. La decisión de investigación que habilita es concreta: cuando un autor afirma que una institución, una norma o una técnica se expandió «por selección de grupos», poder exigirle las cantidades que esa frase implica (cuáles son los grupos, qué se hereda, qué cuenta como aptitud, cuánta varianza hay entre grupos y cuánta dentro) y reconocer cuándo la afirmación es una descripción contable presentada como explicación causal.
 
-El asunto importa para el resto del bloque. La teoría de la asabiya (C097), parte de los argumentos sobre religión (C098) y la tesis de que la guerra seleccionó Estados grandes (C099) son, en su versión evolutiva, afirmaciones sobre el término entre grupos de una descomposición de Price. Quien no entienda ese término terminará aceptándolas o rechazándolas por afinidad.
+El asunto importa para el resto del bloque. La teoría de la asabiya ([C097](../B13-evolucion-cultural-y-seleccion-multinivel/C097-asabiya-y-la-teoria-de-la-frontera-metaetnica.md)), parte de los argumentos sobre religión ([C098](../B13-evolucion-cultural-y-seleccion-multinivel/C098-religion-rituales-y-dioses-moralizantes.md)) y la tesis de que la guerra seleccionó Estados grandes ([C099](../B13-evolucion-cultural-y-seleccion-multinivel/C099-tecnologia-militar-y-difusion-de-innovaciones.md)) son, en su versión evolutiva, afirmaciones sobre el término entre grupos de una descomposición de Price. Quien no entienda ese término terminará aceptándolas o rechazándolas por afinidad.
 
 ## 📋 Resultados de aprendizaje
 
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Traducir** una afirmación histórica sobre competencia entre Estados a una lista de variables medibles.
 7. **Objetar** con precisión un uso de la ecuación de Price que confunda identidad con evidencia.
 
-**Prerrequisitos:** correlación y covarianza (C020), regresión lineal (C021), teoría de juegos y cooperación (C057) y herencia cultural (C095).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: la cooperación que baja y sube a la vez | 20 |
-| 2 | Conceptos: aptitud, covarianza, partición, herencia | 25 |
-| 3 | Desarrollo: historia, derivación, partición, medición y controversia | 50 |
-| 4 | Ejemplo trabajado: dos cuadrillas ficticias | 25 |
-| 5 | Balance y lectura latinoamericana | 20 |
-| 6 | Cierre: preparación del taller | 10 |
-| Práctica | Simulación en Python y taller de traducción | 120 |
-
-## 🏛️ Caso de apertura
-
-Imagina un sistema de riego. Hay muchos canales secundarios y cada uno es mantenido por los regantes que dependen de él. En cada temporada, algunos acuden a la limpieza de la acequia y otros no. Quien no acude ahorra jornales y recibe casi la misma agua que sus vecinos, de modo que dentro de cada canal le va mejor. Pero los canales donde acude mucha gente conducen más agua, dan mejores cosechas, sostienen a más familias y, con el tiempo, abren ramales nuevos cuyos regantes heredan las costumbres del canal de origen.
-
-Supón ahora que un investigador mide la proporción de regantes cumplidores en el valle a lo largo de dos generaciones y encuentra que subió. A continuación mide canal por canal y encuentra que **bajó en todos y cada uno de los canales originales**. Su asistente le sugiere que hay un error en la base de datos. No lo hay. Los canales con muchos cumplidores crecieron tanto que pesan mucho más en el promedio final, y ese cambio de pesos más que compensa la erosión interna.
-
-El ejemplo es ficticio, pero su estructura es la del problema central del bloque. ¿Por qué cooperan sociedades de millones de personas, si en cada interacción local existe un incentivo para aprovecharse? Una familia de respuestas dice que las disposiciones y normas cooperativas pueden perder dentro de cada comunidad y ganar en la competencia entre comunidades: por supervivencia en la guerra, por crecimiento demográfico, por atracción de migrantes o por imitación de sus instituciones. Turchin construye sobre esa idea una lectura de la historia de los Estados grandes (Turchin, 2016), y Bowles y Gintis una teoría general de la cooperación humana (Bowles y Gintis, 2011).
-
-Esas respuestas pueden ser verdaderas o falsas, pero no se pueden ni siquiera discutir bien sin la herramienta que separa los dos efectos. El caso de los canales es la forma más pequeña del problema. Volveremos a él con números en el ejemplo trabajado, y al final de la clase deberías poder decir qué habría que encontrar en un archivo de aguas para pasar del cuento a una afirmación.
+**Prerrequisitos:** correlación y covarianza ([C020](../B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md)), regresión lineal ([C021](../B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md)), teoría de juegos y cooperación ([C057](../B10-agentes-redes-e-inteligencia-artificial/C057-teoria-de-juegos-y-cooperacion.md)) y herencia cultural ([C095](../B13-evolucion-cultural-y-seleccion-multinivel/C095-herencia-cultural-y-modelos-de-transmision.md)).
 
 ## 🧩 Conceptos clave
 
@@ -151,7 +139,7 @@ flowchart TD
 
 La objeción clásica a la selección genética de grupos es cuantitativa: la migración mezcla a los grupos y deja muy poca varianza genética entre ellos, de modo que la tercera palanca es débil. Un índice estándar para esto es la fracción de la varianza total que ocurre entre grupos, el $F_{ST}$ de la genética de poblaciones.
 
-El argumento de la selección **cultural** de grupos es que esa restricción se relaja. Los migrantes pueden adoptar en años las normas del lugar de llegada, el conformismo estudiado en C095 sostiene diferencias entre comunidades vecinas y la sanción homogeneiza el interior. Bell, Richerson y McElreath compararon medidas de diferenciación cultural, construidas con respuestas a encuestas de valores, con medidas de diferenciación genética entre poblaciones vecinas y encontraron que la primera era aproximadamente un orden de magnitud mayor, de donde concluyen que la cultura ofrece mucho más margen para este proceso (Bell, Richerson y McElreath, 2009).
+El argumento de la selección **cultural** de grupos es que esa restricción se relaja. Los migrantes pueden adoptar en años las normas del lugar de llegada, el conformismo estudiado en [C095](../B13-evolucion-cultural-y-seleccion-multinivel/C095-herencia-cultural-y-modelos-de-transmision.md) sostiene diferencias entre comunidades vecinas y la sanción homogeneiza el interior. Bell, Richerson y McElreath compararon medidas de diferenciación cultural, construidas con respuestas a encuestas de valores, con medidas de diferenciación genética entre poblaciones vecinas y encontraron que la primera era aproximadamente un orden de magnitud mayor, de donde concluyen que la cultura ofrece mucho más margen para este proceso (Bell, Richerson y McElreath, 2009).
 
 Para un trabajo cliodinámico, la lista de mediciones necesarias es exigente y conviene verla entera:
 
@@ -177,7 +165,7 @@ La ecuación de Price es verdadera para cualquier conjunto de números que cumpl
 
 El contraejemplo canónico, discutido por Okasha (2006), es el de la selección blanda o el del efecto espurio de agrupación: supón que la aptitud de cada individuo depende únicamente de su propio rasgo y que no hay ningún efecto de sus compañeros. Si los individuos con rasgo alto resultan estar concentrados en ciertos grupos, esos grupos tendrán mayor aptitud media y el término entre grupos será positivo. La contabilidad registra selección entre grupos donde causalmente solo hubo selección individual. El caso inverso también existe: un efecto puramente grupal puede aparecer repartido entre términos según cómo se definan las unidades.
 
-La salida consiste en tratar la partición como el comienzo de un problema causal. Eso significa escribir un diagrama causal, preguntar si el rasgo medio del grupo afecta la aptitud individual **manteniendo fijo** el rasgo del individuo (análisis contextual) y buscar variación que no haya sido producida por el propio resultado, con las herramientas de C078. En historia, donde los grupos se forman por conquista, migración selectiva y secesión, la composición casi nunca es exógena. Esa es la razón principal por la que la selección cultural de grupos sigue siendo, como explicación de episodios concretos, una hipótesis difícil de establecer.
+La salida consiste en tratar la partición como el comienzo de un problema causal. Eso significa escribir un diagrama causal, preguntar si el rasgo medio del grupo afecta la aptitud individual **manteniendo fijo** el rasgo del individuo (análisis contextual) y buscar variación que no haya sido producida por el propio resultado, con las herramientas de [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md). En historia, donde los grupos se forman por conquista, migración selectiva y secesión, la composición casi nunca es exógena. Esa es la razón principal por la que la selección cultural de grupos sigue siendo, como explicación de episodios concretos, una hipótesis difícil de establecer.
 
 ## 🧮 Ejemplo trabajado
 
@@ -291,7 +279,7 @@ América Latina tiene una riqueza inusual de unidades pequeñas con reglas propi
 
 Las asociaciones de regantes ilustran bien tanto la oportunidad como la trampa. La oportunidad es que un libro de multas por inasistencia a la limpia de canales es casi una medición del término dentro de grupos: registra quién no cooperó y qué le costó. La trampa es que la aptitud de un canal chileno en el siglo XX dependió de derechos de agua, de la posición aguas arriba o aguas abajo, de la legislación (incluido el Código de Aguas de 1981) y de la concentración de la propiedad. Si los canales que prosperaron eran los de grandes propietarios con peones obligados a trabajar, la «cooperación» observada era en parte trabajo coaccionado, y un término entre grupos positivo estaría registrando poder.
 
-La historia estatal ofrece una segunda cautela. Las repúblicas hispanoamericanas del siglo XIX copiaron códigos, constituciones y ordenanzas unas de otras y de Europa. El Código Civil de Andrés Bello fue adoptado o usado como modelo en varios países. Ese proceso produce la expansión de un rasgo institucional asociado a una unidad exitosa sin que dicha unidad se haya reproducido en sentido demográfico ni territorial. Antes de hablar de selección de grupos conviene preguntar si lo que se observa es imitación entre élites, que es transmisión horizontal en el vocabulario de C095 y tiene otra dinámica.
+La historia estatal ofrece una segunda cautela. Las repúblicas hispanoamericanas del siglo XIX copiaron códigos, constituciones y ordenanzas unas de otras y de Europa. El Código Civil de Andrés Bello fue adoptado o usado como modelo en varios países. Ese proceso produce la expansión de un rasgo institucional asociado a una unidad exitosa sin que dicha unidad se haya reproducido en sentido demográfico ni territorial. Antes de hablar de selección de grupos conviene preguntar si lo que se observa es imitación entre élites, que es transmisión horizontal en el vocabulario de [C095](../B13-evolucion-cultural-y-seleccion-multinivel/C095-herencia-cultural-y-modelos-de-transmision.md) y tiene otra dinámica.
 
 ## 🛠️ Taller y ejercicios
 

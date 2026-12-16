@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** usar un desastre como prueba de capacidad estatal sin confundir la fuerza del evento con la calidad de la respuesta.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En la noche del 24 de enero de 1939, un terremoto destruyó Chillán y causó daños graves en Concepción y en numerosas localidades del centro-sur. Fue la catástrofe más mortífera de la historia republicana chilena. Cuántas personas murieron es, sintomáticamente, materia de discusión: las cifras que circulan van desde algo más de cinco mil hasta alrededor de treinta mil. Un estudiante que escriba un número sin decir de dónde viene habrá tomado partido sin saberlo.
+
+El gobierno de Pedro Aguirre Cerda, elegido pocas semanas antes de asumir a fines de 1938 con el Frente Popular, envió al Congreso un proyecto que vinculó dos cosas. La ley aprobada en abril de 1939 creó la Corporación de Reconstrucción y Auxilio y, junto con ella, la Corporación de Fomento de la Producción, la CORFO. Esta última se convertiría durante décadas en el instrumento central de la industrialización dirigida por el Estado: electricidad, acero, petróleo y una lista larga de empresas.
+
+La secuencia invita a una tesis fuerte: un terremoto produjo el Estado desarrollista chileno. Antes de aceptarla conviene ordenar lo que sabemos en contra. El fomento estatal de la producción tenía antecedentes en las décadas anteriores, en instituciones de crédito y en propuestas técnicas y gremiales. La Gran Depresión había golpeado a Chile con una violencia excepcional y había desacreditado la dependencia exportadora. Y la coalición gobernante traía el fomento en su programa. El terremoto pudo ser causa necesaria, acelerador de algo probable o moneda de negociación parlamentaria para algo ya decidido. Son tres afirmaciones distintas.
+
+El caso es el cierre natural del bloque. Con la sequía aprendimos que el mismo shock puede o no producir conflicto según lo que encuentre ([C113](../B15-clima-ecologia-y-energia/C113-sequias-cosechas-y-conflicto.md)). Con las pandemias, que la misma mortalidad puede producir salario o coacción ([C114](../B15-clima-ecologia-y-energia/C114-pandemias-en-la-larga-duracion.md)). Ahora preguntamos si el mismo tipo de desastre produce más Estado, menos Estado o nada, y qué tendría que observarse para decidir.
+
 ## 🎯 Propósito
 
 Chile es uno de los países sísmicamente más activos del mundo y tiene casi cinco siglos de registro escrito de sus terremotos. Esa combinación ofrece algo poco común en historia: un shock de origen exógeno, fechable al minuto, que golpea repetidamente a un mismo Estado en momentos muy distintos de su desarrollo. Ningún gobierno decide cuándo se rompe la zona de subducción. Sí decide, a lo largo de décadas, cómo se construye, quién vive dónde, qué se inspecciona y qué se hace a la mañana siguiente.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Criticar** fuentes sobre terremotos históricos, incluidas sus cifras de víctimas.
 7. **Diseñar** un estudio de shock ambiental con un caso comparable sin crisis.
 
-**Prerrequisitos:** Estado, instituciones y capacidad (C037), diseños cuasiexperimentales (C078) y las clases anteriores del bloque, en particular C110 y C113. El caso de construcción estatal de B07 es un complemento natural.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: Chillán, 24 de enero de 1939 | 20 |
-| 2 | Conceptos: amenaza, exposición, vulnerabilidad, capacidad, coyuntura crítica | 25 |
-| 3 | Desarrollo: genealogía, medición física, historia larga, Estado, identificación | 45 |
-| 4 | Ejemplo trabajado: dos provincias y una inspección municipal | 25 |
-| 5 | Balance de evidencia y perspectiva latinoamericana | 20 |
-| 6 | Cierre: el estudio de shock ambiental del bloque | 15 |
-| Práctica | Diferencias en diferencias en datos sintéticos y taller integrador | 120 |
-
-## 🏛️ Caso de apertura
-
-En la noche del 24 de enero de 1939, un terremoto destruyó Chillán y causó daños graves en Concepción y en numerosas localidades del centro-sur. Fue la catástrofe más mortífera de la historia republicana chilena. Cuántas personas murieron es, sintomáticamente, materia de discusión: las cifras que circulan van desde algo más de cinco mil hasta alrededor de treinta mil. Un estudiante que escriba un número sin decir de dónde viene habrá tomado partido sin saberlo.
-
-El gobierno de Pedro Aguirre Cerda, elegido pocas semanas antes de asumir a fines de 1938 con el Frente Popular, envió al Congreso un proyecto que vinculó dos cosas. La ley aprobada en abril de 1939 creó la Corporación de Reconstrucción y Auxilio y, junto con ella, la Corporación de Fomento de la Producción, la CORFO. Esta última se convertiría durante décadas en el instrumento central de la industrialización dirigida por el Estado: electricidad, acero, petróleo y una lista larga de empresas.
-
-La secuencia invita a una tesis fuerte: un terremoto produjo el Estado desarrollista chileno. Antes de aceptarla conviene ordenar lo que sabemos en contra. El fomento estatal de la producción tenía antecedentes en las décadas anteriores, en instituciones de crédito y en propuestas técnicas y gremiales. La Gran Depresión había golpeado a Chile con una violencia excepcional y había desacreditado la dependencia exportadora. Y la coalición gobernante traía el fomento en su programa. El terremoto pudo ser causa necesaria, acelerador de algo probable o moneda de negociación parlamentaria para algo ya decidido. Son tres afirmaciones distintas.
-
-El caso es el cierre natural del bloque. Con la sequía aprendimos que el mismo shock puede o no producir conflicto según lo que encuentre (C113). Con las pandemias, que la misma mortalidad puede producir salario o coacción (C114). Ahora preguntamos si el mismo tipo de desastre produce más Estado, menos Estado o nada, y qué tendría que observarse para decidir.
+**Prerrequisitos:** Estado, instituciones y capacidad ([C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md)), diseños cuasiexperimentales ([C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md)) y las clases anteriores del bloque, en particular [C110](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md) y [C113](../B15-clima-ecologia-y-energia/C113-sequias-cosechas-y-conflicto.md). El caso de construcción estatal de [B07](../B07-instituciones-cohesion-y-poder/README.md) es un complemento natural.
 
 ## 🧩 Conceptos clave
 
@@ -97,7 +85,7 @@ Antes de comparar Estados hay que comparar sacudidas. La **magnitud de momento**
 
 Chillán 1939 lo ilustra: fue bastante menor en magnitud que el terremoto del Maule de 2010 y muchísimo más mortífero. El de 2010, de magnitud 8,8, rompió varios cientos de kilómetros del contacto entre placas y fue uno de los grandes sismos mejor registrados con geodesia satelital (Vigny et al., 2011). El de Valdivia en 1960, de magnitud alrededor de 9,5, es el mayor medido instrumentalmente en el mundo, con un número de muertes que se estima habitualmente entre uno y algunos miles. Ordenar estos eventos por magnitud no los ordena por muertes.
 
-Hacia atrás, la magnitud se infiere de efectos descritos. Cinna Lomnitz compiló un catálogo clásico de los grandes terremotos y tsunamis chilenos entre 1535 y 1955, con estimaciones de epicentro y magnitud construidas en buena medida a partir de fuentes históricas (Lomnitz, 1970). Y la geología ha añadido un testigo independiente: Marco Cisternas y coautores identificaron en suelos hundidos y depósitos de tsunami del área de Maullín la huella de predecesores del terremoto de 1960 a lo largo de unos dos mil años, y mostraron que no todos los grandes sismos registrados por escrito en la zona tuvieron ese tamaño (Cisternas et al., 2005). Es el mismo principio de triangulación entre archivo natural y archivo documental de C110.
+Hacia atrás, la magnitud se infiere de efectos descritos. Cinna Lomnitz compiló un catálogo clásico de los grandes terremotos y tsunamis chilenos entre 1535 y 1955, con estimaciones de epicentro y magnitud construidas en buena medida a partir de fuentes históricas (Lomnitz, 1970). Y la geología ha añadido un testigo independiente: Marco Cisternas y coautores identificaron en suelos hundidos y depósitos de tsunami del área de Maullín la huella de predecesores del terremoto de 1960 a lo largo de unos dos mil años, y mostraron que no todos los grandes sismos registrados por escrito en la zona tuvieron ese tamaño (Cisternas et al., 2005). Es el mismo principio de triangulación entre archivo natural y archivo documental de [C110](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md).
 
 ### La historia larga: ciudades que se vuelven a levantar
 
@@ -155,7 +143,7 @@ donde $A$ denota localidades afectadas y $C$, de comparación. Su interpretació
 
 Tres preguntas abiertas cierran el desarrollo. La primera son los **desastres compuestos**. Un terremoto seguido de tsunami, una sequía larga seguida de incendios forestales, una inundación sobre suelos quemados. Los incendios del centro-sur chileno en 2017 y los de la región de Valparaíso en febrero de 2024 ocurrieron en territorios marcados por la megasequía, por plantaciones y por urbanización en quebradas. Atribuir el daño a una sola amenaza es cada vez menos defendible.
 
-La segunda es la **decadencia de la memoria institucional**. La capacidad para amenazas frecuentes se ejercita y la capacidad para amenazas raras se oxida. El tsunami de 2010, con fallas graves en la alerta a la población costera, ocurrió en un país excelente para construir edificios resistentes, y contribuyó después a la reorganización del sistema de protección civil, hoy a cargo de SENAPRED. Modelar esa depreciación selectiva es un problema abierto y abordable con las herramientas de C049.
+La segunda es la **decadencia de la memoria institucional**. La capacidad para amenazas frecuentes se ejercita y la capacidad para amenazas raras se oxida. El tsunami de 2010, con fallas graves en la alerta a la población costera, ocurrió en un país excelente para construir edificios resistentes, y contribuyó después a la reorganización del sistema de protección civil, hoy a cargo de SENAPRED. Modelar esa depreciación selectiva es un problema abierto y abordable con las herramientas de [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md).
 
 La tercera es la **distribución**. Un promedio nacional de desempeño puede ocultar que la reconstrucción repuso viviendas en periferias sin servicios, desplazó a arrendatarios o favoreció a propietarios. Si el indicador de capacidad es el número de soluciones habitacionales entregadas, esas diferencias no aparecen. Qué se mide decide qué cuenta como Estado capaz.
 
@@ -272,11 +260,11 @@ Mark Healey reconstruyó lo ocurrido tras el terremoto de San Juan, en Argentina
 
 Otros casos presionan la hipótesis del fortalecimiento. El [terremoto de Managua de 1972](https://en.wikipedia.org/wiki/1972_Nicaragua_earthquake) fue seguido de acusaciones de apropiación de la ayuda por el régimen de Somoza, que suelen contarse entre los factores que erosionaron su legitimidad. El de Ciudad de México en 1985 expuso la debilidad de la respuesta oficial y alimentó organización social autónoma. El de Guatemala en 1976 ocurrió en medio de un conflicto armado. Ninguno cabe en la frase «los desastres construyen Estado».
 
-Para Chile, una agenda de investigación abordable incluiría series comunales de permisos, inspecciones y personal técnico en torno a 1960, 1985 y 2010; la historia del financiamiento de la reconstrucción y su efecto fiscal, puente con B06; y la comparación entre localidades con sacudida similar y distinta capacidad municipal previa. En territorios mapuche afectados por 1960, donde hubo también respuestas rituales, desplazamientos y pérdida de tierras, la investigación debe construirse con las comunidades y con las condiciones discutidas en C094.
+Para Chile, una agenda de investigación abordable incluiría series comunales de permisos, inspecciones y personal técnico en torno a 1960, 1985 y 2010; la historia del financiamiento de la reconstrucción y su efecto fiscal, puente con [B06](../B06-economia-historica-y-fragilidad-fiscal/README.md); y la comparación entre localidades con sacudida similar y distinta capacidad municipal previa. En territorios mapuche afectados por 1960, donde hubo también respuestas rituales, desplazamientos y pérdida de tierras, la investigación debe construirse con las comunidades y con las condiciones discutidas en [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md).
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de cuatro): cerrar el bloque.** Cada grupo entrega el esquema completo de un estudio de un shock ambiental en Chile con un caso comparable sin crisis. En 25 minutos elige el par: dos localidades o dos episodios con amenaza similar y desenlace distinto (sismo, sequía o epidemia, usando lo trabajado en C110 a C114). En 35 llena la matriz amenaza, exposición, vulnerabilidad, respuesta, con un indicador y una fuente por celda y por caso. En 30 adapta el programa de la práctica o uno anterior para mostrar, con datos sintéticos, que su estimador recupera un efecto plantado y que su placebo funciona. En los 30 finales redacta dos páginas: pregunta, diseño, explicación rival en su versión fuerte, resultado que haría abandonar la hipótesis y lo que el diseño no puede decir. Otro grupo lo arbitra en la sesión siguiente.
+**Taller (120 minutos, en grupos de cuatro): cerrar el bloque.** Cada grupo entrega el esquema completo de un estudio de un shock ambiental en Chile con un caso comparable sin crisis. En 25 minutos elige el par: dos localidades o dos episodios con amenaza similar y desenlace distinto (sismo, sequía o epidemia, usando lo trabajado en [C110](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md) a [C114](../B15-clima-ecologia-y-energia/C114-pandemias-en-la-larga-duracion.md)). En 35 llena la matriz amenaza, exposición, vulnerabilidad, respuesta, con un indicador y una fuente por celda y por caso. En 30 adapta el programa de la práctica o uno anterior para mostrar, con datos sintéticos, que su estimador recupera un efecto plantado y que su placebo funciona. En los 30 finales redacta dos páginas: pregunta, diseño, explicación rival en su versión fuerte, resultado que haría abandonar la hipótesis y lo que el diseño no puede decir. Otro grupo lo arbitra en la sesión siguiente.
 
 **Ejercicio 1 (básico).** ¿Cuántas veces más energía libera, aproximadamente, un sismo de $M_w$ 9,0 que uno de $M_w$ 7,0?
 
@@ -379,7 +367,7 @@ El estudio de cierre del bloque se evalúa con esta rúbrica:
 - O'Keefe, P., Westgate, K., Wisner, B. (1976). *Taking the naturalness out of natural disasters*. Nature. — Formulación breve del enfoque de vulnerabilidad. Leer entero, preguntando qué datos harían falsa la tesis.
 - Kahn, M. E. (2005). *The death toll from natural disasters: The role of income, geography, and institutions*. Review of Economics and Statistics. — Comparación internacional de mortalidad condicional. Leer cómo separa frecuencia de eventos y muertes por evento.
 - Cavallo, E., Galiani, S., Noy, I., et al. (2013). *Catastrophic natural disasters and economic growth*. Review of Economics and Statistics. — Efectos sobre el producto con contrafactuales sintéticos. Leer la parte sobre desastres seguidos de cambios políticos radicales.
-- Brancati, D. (2007). *Political aftershocks: The impact of earthquakes on intrastate conflict*. Journal of Conflict Resolution. — Terremotos y conflicto interno. Leer junto con C113 y comparar mecanismos.
+- Brancati, D. (2007). *Political aftershocks: The impact of earthquakes on intrastate conflict*. Journal of Conflict Resolution. — Terremotos y conflicto interno. Leer junto con [C113](../B15-clima-ecologia-y-energia/C113-sequias-cosechas-y-conflicto.md) y comparar mecanismos.
 - Healy, A., Malhotra, N. (2009). *Myopic voters and natural disaster policy*. American Political Science Review. — Incentivos electorales para ayuda frente a preparación. Leer preguntando qué cambiaría en un régimen sin elecciones.
 - Lomnitz, C. (1970). *Major earthquakes and tsunamis in Chile during the period 1535 to 1955*. Geologische Rundschau. — Catálogo clásico. Consultar para construir cronologías, atendiendo a cómo se infieren magnitudes históricas.
 - Cisternas, M., Atwater, B. F., Torrejón, F., et al. (2005). *Predecessors of the giant 1960 Chile earthquake*. Nature. — Triangulación entre geología y documentos. Leer como modelo de contraste entre archivos.

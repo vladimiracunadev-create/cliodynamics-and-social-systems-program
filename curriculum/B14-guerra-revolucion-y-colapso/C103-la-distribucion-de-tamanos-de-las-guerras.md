@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** explicar qué es una cola pesada y qué puede y no puede afirmarse sobre guerras grandes y sobre tendencias en la violencia.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+John Lynch abre su historia de las revoluciones hispanoamericanas describiendo un proceso continental que, entre 1808 y 1826, destruyó el dominio español desde México hasta Chile (Lynch, 1973). Tómalo como objeto estadístico y haz una pregunta aparentemente trivial: ¿cuál fue el tamaño típico de un episodio armado en esas guerras?
+
+Si haces una lista de enfrentamientos, encontrarás cientos de acciones con pocas decenas de muertos o menos, un número menor de combates con algunos cientos y unas pocas batallas y campañas con miles. Si calculas la mediana, obtienes un número pequeño. Si calculas la media, obtienes un número varias veces mayor, arrastrado por la parte superior. Si añades a la lista un solo episodio —por ejemplo, decides que el asalto de Guanajuato de 1810 con las matanzas asociadas cuenta como uno, o que la campaña entera de 1812 en Venezuela cuenta como uno— la media se mueve de manera apreciable y la mediana apenas.
+
+Ahora cambia la unidad. Si la unidad es «la guerra de independencia de México» y no sus combates, tienes un solo episodio de más de una década. Si la unidad es «las independencias hispanoamericanas», tienes uno continental. Una distribución de tamaños es siempre la distribución de tamaños **de algo que alguien ha decidido individualizar**, y esa decisión afecta a la cola.
+
+Hay un tercer giro. Imagina a un observador en 1805 que dispusiera de datos sobre conflictos armados en la América hispánica durante el medio siglo anterior. Habría visto la gran rebelión andina de 1780-1781, muy letal, algunas guerras con potencias europeas libradas en los bordes, levantamientos locales y mucho tiempo sin guerras generales. Antes de seguir, escribe qué probabilidad habría asignado razonablemente ese observador a una guerra continental en los veinte años siguientes, y qué información de su muestra le habría servido para hacerlo. La respuesta incómoda —muy poca— es el tema de esta clase.
+
 ## 🎯 Propósito
 
 Si ordenas las guerras por número de muertos, la mayoría son pequeñas en relación con unas pocas que concentran una parte enorme del total. Las dos guerras mundiales pesan, por sí solas, más que la gran mayoría de las guerras interestatales de los últimos dos siglos sumadas. Esta propiedad tiene consecuencias que contradicen intuiciones entrenadas con variables como la estatura: el promedio muestral es inestable, el máximo observado es una mala guía del máximo posible y décadas de calma pueden no decir casi nada sobre el riesgo.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Comparar** mecanismos candidatos: escalada, criticalidad organizada, alianzas y negociación fallida.
 7. **Aplicar** el razonamiento a conjuntos de batallas o guerras latinoamericanas con sus problemas de dato.
 
-**Prerrequisitos:** la clase de medición de guerras (C102), probabilidad e intervalos (C022), Monte Carlo (C053) y, de manera muy recomendable, leyes de potencia y colas pesadas (C075). La controversia sobre la disminución de la violencia se audita en C119.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el promedio que no se queda quieto | 20 |
-| 2 | Conceptos: cola pesada, exponente, proceso de inicio, estacionariedad | 25 |
-| 3 | Desarrollo: Richardson, estimación, mecanismos, tendencias | 45 |
-| 4 | Ejemplo trabajado: estimador de Hill a mano | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: cómo redactar una afirmación de riesgo | 15 |
-| Práctica | Siglos sintéticos en Python y taller de titulares | 120 |
-
-## 🏛️ Caso de apertura
-
-John Lynch abre su historia de las revoluciones hispanoamericanas describiendo un proceso continental que, entre 1808 y 1826, destruyó el dominio español desde México hasta Chile (Lynch, 1973). Tómalo como objeto estadístico y haz una pregunta aparentemente trivial: ¿cuál fue el tamaño típico de un episodio armado en esas guerras?
-
-Si haces una lista de enfrentamientos, encontrarás cientos de acciones con pocas decenas de muertos o menos, un número menor de combates con algunos cientos y unas pocas batallas y campañas con miles. Si calculas la mediana, obtienes un número pequeño. Si calculas la media, obtienes un número varias veces mayor, arrastrado por la parte superior. Si añades a la lista un solo episodio —por ejemplo, decides que el asalto de Guanajuato de 1810 con las matanzas asociadas cuenta como uno, o que la campaña entera de 1812 en Venezuela cuenta como uno— la media se mueve de manera apreciable y la mediana apenas.
-
-Ahora cambia la unidad. Si la unidad es «la guerra de independencia de México» y no sus combates, tienes un solo episodio de más de una década. Si la unidad es «las independencias hispanoamericanas», tienes uno continental. Una distribución de tamaños es siempre la distribución de tamaños **de algo que alguien ha decidido individualizar**, y esa decisión afecta a la cola.
-
-Hay un tercer giro. Imagina a un observador en 1805 que dispusiera de datos sobre conflictos armados en la América hispánica durante el medio siglo anterior. Habría visto la gran rebelión andina de 1780-1781, muy letal, algunas guerras con potencias europeas libradas en los bordes, levantamientos locales y mucho tiempo sin guerras generales. Antes de seguir, escribe qué probabilidad habría asignado razonablemente ese observador a una guerra continental en los veinte años siguientes, y qué información de su muestra le habría servido para hacerlo. La respuesta incómoda —muy poca— es el tema de esta clase.
+**Prerrequisitos:** la clase de medición de guerras ([C102](../B14-guerra-revolucion-y-colapso/C102-medir-la-guerra.md)), probabilidad e intervalos ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)), Monte Carlo ([C053](../B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md)) y, de manera muy recomendable, leyes de potencia y colas pesadas ([C075](../B03-matematicas-para-sistemas-sociales/C075-leyes-de-potencia-colas-pesadas-y-escalamiento.md)). La controversia sobre la disminución de la violencia se audita en [C119](../B16-replicaciones-y-controversias/C119-ha-disminuido-la-violencia-pinker-cirillo-y-taleb-y-sus-criticos.md).
 
 ## 🧩 Conceptos clave
 
@@ -135,7 +123,7 @@ Bear Braumoeller defendió también el escepticismo respecto de un descenso, con
 
 ### Medición: lo que entra en la muestra
 
-Toda estimación de cola hereda los problemas de C102. El umbral de inclusión trunca por abajo. Las guerras antiguas o periféricas están subregistradas, y de manera dependiente del tamaño. Las cifras de los episodios más grandes, que dominan la estimación, son a veces las más inciertas, con factores de dos o más entre fuentes. La decisión de individualizar —¿fueron las dos guerras mundiales una sola?— mueve el extremo. Y normalizar por población mundial cambia el ordenamiento entre siglos.
+Toda estimación de cola hereda los problemas de [C102](../B14-guerra-revolucion-y-colapso/C102-medir-la-guerra.md). El umbral de inclusión trunca por abajo. Las guerras antiguas o periféricas están subregistradas, y de manera dependiente del tamaño. Las cifras de los episodios más grandes, que dominan la estimación, son a veces las más inciertas, con factores de dos o más entre fuentes. La decisión de individualizar —¿fueron las dos guerras mundiales una sola?— mueve el extremo. Y normalizar por población mundial cambia el ordenamiento entre siglos.
 
 Un protocolo mínimo incluye: declarar unidad, umbral y normalización; reportar el exponente para varios umbrales; repetir con las estimaciones alta y baja de los episodios mayores; y mostrar qué ocurre al excluir la observación más grande. Si una conclusión sobre tendencias desaparece al excluir una guerra, era una afirmación sobre esa guerra.
 
@@ -145,7 +133,7 @@ Antes de comparar siglos o regiones hay que decidir qué magnitud se distribuye,
 
 Las tres pueden tener tendencias distintas sobre los mismos datos. Si la población mundial se multiplica y la severidad absoluta de las mayores guerras se mantiene, la exposición global disminuye sin que haya cambiado nada en la capacidad de matar de un conflicto. Quien elige normalizar por población mundial supone, implícitamente, que el tamaño posible de una guerra escala con el número de habitantes del planeta; quien no normaliza supone que no. Ninguno de los dos supuestos es obvio, y un artículo debería defender el suyo y mostrar el otro.
 
-Hay además una distinción entre muertes por unidad de tiempo y muertes por guerra. Una guerra de treinta años con trescientos mil muertos y una de un año con la misma cifra aportan lo mismo a la distribución de severidades y cosas muy distintas a una serie anual. Las pruebas de tendencia sobre series anuales heredan la autocorrelación que producen las guerras largas, con el problema de falsos quiebres visto en C066. Por eso suele ser preferible modelar por separado cuándo empieza cada guerra, cuánto dura y con qué intensidad se libra, y recomponer después el total, en lugar de aplicar una prueba directamente a la suma de muertos de cada año.
+Hay además una distinción entre muertes por unidad de tiempo y muertes por guerra. Una guerra de treinta años con trescientos mil muertos y una de un año con la misma cifra aportan lo mismo a la distribución de severidades y cosas muy distintas a una serie anual. Las pruebas de tendencia sobre series anuales heredan la autocorrelación que producen las guerras largas, con el problema de falsos quiebres visto en [C066](../B11-historia-comparada-america-latina-y-chile/C066-chile-caso-longitudinal.md). Por eso suele ser preferible modelar por separado cuándo empieza cada guerra, cuánto dura y con qué intensidad se libra, y recomponer después el total, en lugar de aplicar una prueba directamente a la suma de muertos de cada año.
 
 ### Frontera: riesgo sin frecuencia
 
@@ -240,7 +228,7 @@ Para continuar, introduce un cambio verdadero: reduce `p_inicio` a la mitad en l
 
 ## 🌎 Desde Chile y América Latina
 
-América Latina parece, a primera vista, una región situada lejos de la cola: pocas guerras interestatales en dos siglos en comparación con Europa, el tema que organizaba la discusión de Centeno en C065. Pero sus dos mayores excepciones son instructivas. La Guerra de la Triple Alianza, entre 1864 y 1870, tuvo para Paraguay una letalidad proporcional extrema, con estimaciones de pérdida demográfica que han variado enormemente entre autores; Thomas Whigham es una referencia central para su historia (Whigham, 2002). La Guerra del Chaco, entre 1932 y 1935, costó del orden de cien mil vidas entre Bolivia y Paraguay. Una estimación de cola para la región está dominada por uno o dos episodios cuya cifra principal es incierta.
+América Latina parece, a primera vista, una región situada lejos de la cola: pocas guerras interestatales en dos siglos en comparación con Europa, el tema que organizaba la discusión de Centeno en [C065](../B11-historia-comparada-america-latina-y-chile/C065-america-latina-desarrollo-y-fragilidad.md). Pero sus dos mayores excepciones son instructivas. La Guerra de la Triple Alianza, entre 1864 y 1870, tuvo para Paraguay una letalidad proporcional extrema, con estimaciones de pérdida demográfica que han variado enormemente entre autores; Thomas Whigham es una referencia central para su historia (Whigham, 2002). La Guerra del Chaco, entre 1932 y 1935, costó del orden de cien mil vidas entre Bolivia y Paraguay. Una estimación de cola para la región está dominada por uno o dos episodios cuya cifra principal es incierta.
 
 La Guerra del Pacífico, el caso chileno evidente, se sitúa en un tramo intermedio: una cifra de muertos que las estimaciones sitúan en el orden de una a varias decenas de miles, con diferencias grandes según la fuente, según se cuenten las muertes por enfermedad y según se incluya la campaña de la sierra. Sirve para practicar la individualización. Contada como una guerra es una observación grande; contada por campañas, son varias medianas; contada por batallas, muchas pequeñas y algunas grandes. El exponente estimado para «conflictos chilenos» cambiaría con esa sola decisión.
 

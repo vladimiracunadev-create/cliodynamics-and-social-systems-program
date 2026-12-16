@@ -23,11 +23,23 @@
 > **Al terminar vas a poder** evaluar si una serie histórica larga da para hablar de un ciclo secular y hasta dónde llega la evidencia.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Hacia 1250, Inglaterra era un país lleno para los estándares de su tecnología. Las estimaciones de su población en torno a 1290 oscilan ampliamente, con muchas reconstrucciones entre algo más de cuatro y seis millones de habitantes. Se había roturado tierra marginal, las tenencias campesinas se habían fragmentado, los jornales compraban poco y los señores, que vendían grano y arrendaban tierra, pasaban por un periodo favorable.
+
+Lo que siguió es una de las secuencias más estudiadas de la historia europea. Entre 1315 y 1317 una serie de cosechas catastróficas produjo la Gran Hambruna, con una mortalidad del orden del diez por ciento o más. Desde 1348 la peste negra y sus rebrotes redujeron la población de manera drástica; hacia 1450 es común estimarla en torno a la mitad o menos de su máximo anterior. El trabajo escaseó, los salarios subieron a pesar de los intentos legales de contenerlos, las rentas cayeron. Los ingresos señoriales se resintieron. El periodo incluye la deposición de Eduardo II en 1327, la rebelión campesina de 1381, la deposición de Ricardo II en 1399 y, ya en el siglo XV, la Guerra de las Rosas.
+
+Turchin y Nefedov leen el conjunto como un ciclo completo: expansión en el siglo XII y gran parte del XIII, estanflación desde la segunda mitad del XIII, crisis demográfica en el XIV, una larga depresión en la que la población no se recupera porque la inestabilidad y la sobreabundancia de élites armadas lo impiden, y resolución tras las guerras civiles del XV (Turchin y Nefedov, 2009). Un detalle de la lectura es central. La población permaneció baja durante más de un siglo después de 1350, en una época de salarios altos y tierra abundante. Un modelo maltusiano simple esperaría recuperación rápida. El modelo de ciclo secular atribuye el retraso, en parte, a que las élites seguían siendo demasiadas para su base de ingresos y alimentaban la violencia.
+
+Hay otra manera de contar lo mismo. La peste fue un choque biológico de origen externo, con un reservorio y unas rutas de difusión que no dependían de la estructura social inglesa, y sus rebrotes durante generaciones bastan para explicar buena parte del estancamiento demográfico. Bruce Campbell ha argumentado que la transición del siglo XIV fue el resultado de la conjunción de cambio climático, enfermedad y transformaciones en la economía y la sociedad eurasiáticas, con componentes ambientales que no eran producto del ciclo interno (Campbell, 2016).
+
+Antes de seguir, escribe la respuesta a esta pregunta: ¿qué habría ocurrido con la población y la política inglesas entre 1350 y 1450 si la peste no hubiera llegado? Si tu contrafáctico contiene de todos modos una crisis grave, eres en alguna medida endogenista. Si no la contiene, no lo eres. La clase intenta determinar qué evidencia podría mover esa intuición.
+
 ## 🎯 Propósito
 
 Si se dibuja la población de Inglaterra entre el año 1100 y el 1750, aparecen dos grandes jorobas. La primera sube hasta alrededor de 1300, se desploma en el siglo XIV y permanece abajo hasta bien entrado el XV. La segunda sube durante el largo siglo XVI y se aplana desde mediados del XVII. Los precios de los alimentos, los salarios y la conflictividad política dibujan formas relacionadas. Cualquiera que vea ese gráfico siente la tentación de decir: es un ciclo.
 
-Peter Turchin y Sergey Nefedov dieron a esa tentación forma de programa de investigación. Sostienen que muchas sociedades agrarias atravesaron ciclos seculares de dos a tres siglos, con una fase de expansión, una de estanflación, una de crisis y una de depresión, generados endógenamente por la interacción entre población, élites y Estado (Turchin y Nefedov, 2009). Es la versión temporal de la teoría presentada en C043.
+Peter Turchin y Sergey Nefedov dieron a esa tentación forma de programa de investigación. Sostienen que muchas sociedades agrarias atravesaron ciclos seculares de dos a tres siglos, con una fase de expansión, una de estanflación, una de crisis y una de depresión, generados endógenamente por la interacción entre población, élites y Estado (Turchin y Nefedov, 2009). Es la versión temporal de la teoría presentada en [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md).
 
 La decisión de investigación que esta clase habilita es: **evaluar si una serie histórica larga autoriza a hablar de un ciclo secular, separando tres afirmaciones de fuerza creciente: que hubo fases reconocibles, que las fases se suceden por un mecanismo endógeno y que el movimiento tiene una periodicidad aproximada**. Cada afirmación exige más datos que la anterior. Las tres suelen presentarse juntas, y el prestigio de la primera se transfiere a la tercera sin que nadie lo haya autorizado.
 
@@ -44,31 +56,7 @@ Al finalizar la clase podrás:
 5. **Evaluar** explicaciones rivales de la crisis del siglo XIV basadas en epidemias, clima y relaciones de clase.
 6. **Decidir** si el concepto de ciclo secular es aplicable a un caso latinoamericano y con qué modificaciones.
 
-**Prerrequisitos:** C043; periodización y escalas temporales (C003); demografía histórica (C025); series temporales y validación (C024). Se conecta con retardos y ciclos endógenos (C086) y con trampas maltusianas (C111).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: Inglaterra entre 1250 y 1450 | 20 |
-| 2 | Conceptos: fases, endogeneidad, periodicidad | 25 |
-| 3 | Desarrollo: genealogía, mecanismo, medición, rivales, frontera | 45 |
-| 4 | Ejemplo trabajado: clasificar fases en una serie ficticia | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del taller | 15 |
-| Práctica | Efecto Slutsky en Python y taller de periodización | 120 |
-
-## 🏛️ Caso de apertura
-
-Hacia 1250, Inglaterra era un país lleno para los estándares de su tecnología. Las estimaciones de su población en torno a 1290 oscilan ampliamente, con muchas reconstrucciones entre algo más de cuatro y seis millones de habitantes. Se había roturado tierra marginal, las tenencias campesinas se habían fragmentado, los jornales compraban poco y los señores, que vendían grano y arrendaban tierra, pasaban por un periodo favorable.
-
-Lo que siguió es una de las secuencias más estudiadas de la historia europea. Entre 1315 y 1317 una serie de cosechas catastróficas produjo la Gran Hambruna, con una mortalidad del orden del diez por ciento o más. Desde 1348 la peste negra y sus rebrotes redujeron la población de manera drástica; hacia 1450 es común estimarla en torno a la mitad o menos de su máximo anterior. El trabajo escaseó, los salarios subieron a pesar de los intentos legales de contenerlos, las rentas cayeron. Los ingresos señoriales se resintieron. El periodo incluye la deposición de Eduardo II en 1327, la rebelión campesina de 1381, la deposición de Ricardo II en 1399 y, ya en el siglo XV, la Guerra de las Rosas.
-
-Turchin y Nefedov leen el conjunto como un ciclo completo: expansión en el siglo XII y gran parte del XIII, estanflación desde la segunda mitad del XIII, crisis demográfica en el XIV, una larga depresión en la que la población no se recupera porque la inestabilidad y la sobreabundancia de élites armadas lo impiden, y resolución tras las guerras civiles del XV (Turchin y Nefedov, 2009). Un detalle de la lectura es central. La población permaneció baja durante más de un siglo después de 1350, en una época de salarios altos y tierra abundante. Un modelo maltusiano simple esperaría recuperación rápida. El modelo de ciclo secular atribuye el retraso, en parte, a que las élites seguían siendo demasiadas para su base de ingresos y alimentaban la violencia.
-
-Hay otra manera de contar lo mismo. La peste fue un choque biológico de origen externo, con un reservorio y unas rutas de difusión que no dependían de la estructura social inglesa, y sus rebrotes durante generaciones bastan para explicar buena parte del estancamiento demográfico. Bruce Campbell ha argumentado que la transición del siglo XIV fue el resultado de la conjunción de cambio climático, enfermedad y transformaciones en la economía y la sociedad eurasiáticas, con componentes ambientales que no eran producto del ciclo interno (Campbell, 2016).
-
-Antes de seguir, escribe la respuesta a esta pregunta: ¿qué habría ocurrido con la población y la política inglesas entre 1350 y 1450 si la peste no hubiera llegado? Si tu contrafáctico contiene de todos modos una crisis grave, eres en alguna medida endogenista. Si no la contiene, no lo eres. La clase intenta determinar qué evidencia podría mover esa intuición.
+**Prerrequisitos:** [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md); periodización y escalas temporales ([C003](../B01-fundamentos-y-epistemologia/C003-periodizacion-y-escalas-temporales.md)); demografía histórica ([C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md)); series temporales y validación ([C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)). Se conecta con retardos y ciclos endógenos ([C086](../B09-dinamica-de-sistemas-y-simulacion/C086-retardos-oscilaciones-y-ciclos-endogenos.md)) y con trampas maltusianas ([C111](../B15-clima-ecologia-y-energia/C111-trampas-maltusianas-y-la-respuesta-de-boserup.md)).
 
 ## 🧩 Conceptos clave
 
@@ -118,7 +106,7 @@ La predicción más característica es de **orden de giro**. El ingreso popular 
 
 Para clasificar fases hacen falta, como mínimo, cinco familias de indicadores. La **población** proviene de reconstrucciones. Para Inglaterra después de 1541 existe la de Wrigley y Schofield, de calidad excepcional (Wrigley y Schofield, 1981); antes de esa fecha se depende de extrapolaciones desde el Domesday, los impuestos de capitación y evidencia manorial, con márgenes muy amplios. Broadberry y sus coautores reúnen estimaciones de población y de producto para 1270-1870 dentro de un marco de cuentas nacionales históricas, útil precisamente porque expone sus supuestos (Broadberry et al., 2015).
 
-El **ingreso popular** se aproxima con salarios reales, con los problemas tratados en C044. Los **precios** son la familia más abundante y la de interpretación más ambigua, porque responden también a la moneda. Los **indicadores de élite** incluyen número de titulados o de señores, ingresos señoriales, matrículas y consumo suntuario, casi siempre discontinuos. La **inestabilidad** se cuenta a partir de guerras civiles, rebeliones y deposiciones, con la advertencia de que el recuento depende de qué se considere un episodio y de la densidad de las crónicas.
+El **ingreso popular** se aproxima con salarios reales, con los problemas tratados en [C044](../B08-teoria-estructural-demografica/C044-potencial-de-movilizacion-popular.md). Los **precios** son la familia más abundante y la de interpretación más ambigua, porque responden también a la moneda. Los **indicadores de élite** incluyen número de titulados o de señores, ingresos señoriales, matrículas y consumo suntuario, casi siempre discontinuos. La **inestabilidad** se cuenta a partir de guerras civiles, rebeliones y deposiciones, con la advertencia de que el recuento depende de qué se considere un episodio y de la densidad de las crónicas.
 
 Con esas series, la regla de oro es **clasificar las fases sin usar la cronología política y después contrastar con ella**. Si la crisis se define por la presencia de guerra civil, la afirmación de que la inestabilidad se concentra en las fases de crisis es circular. Un procedimiento defendible asigna fases con población y salario real, fija los umbrales por escrito y solo entonces cuenta episodios de inestabilidad por fase.
 
@@ -128,7 +116,7 @@ Una segunda regla es declarar la **resolución temporal**. Muchas series medieva
 
 La **explicación epidémica** atribuye el perfil del siglo XIV a la peste, con la estructura social modulando las consecuencias y sin producir la causa. Su predicción distintiva: regiones con distinta presión demográfica previa deberían sufrir caídas parecidas si la exposición al patógeno fue parecida.
 
-La **explicación climática y ambiental** pone anomalías climáticas y epizootias junto a la enfermedad humana, en la línea de Campbell (2016). Su predicción distintiva: sincronía de crisis entre sociedades en fases distintas de su ciclo interno. C110 y C114 desarrollan la evidencia de clima y pandemias.
+La **explicación climática y ambiental** pone anomalías climáticas y epizootias junto a la enfermedad humana, en la línea de Campbell (2016). Su predicción distintiva: sincronía de crisis entre sociedades en fases distintas de su ciclo interno. [C110](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md) y [C114](../B15-clima-ecologia-y-energia/C114-pandemias-en-la-larga-duracion.md) desarrollan la evidencia de clima y pandemias.
 
 La **explicación de relaciones de clase**, en la línea de Brenner (1976), predice que sociedades con jorobas demográficas parecidas tendrán salidas institucionales divergentes, explicables por la distribución de poder local antes de la crisis.
 
@@ -142,7 +130,7 @@ La afirmación de periodicidad es la más ambiciosa y la peor respaldada por los
 
 A esto se suma un problema clásico. Eugen Slutsky mostró que aplicar sumas o medias móviles a una secuencia de perturbaciones puramente aleatorias produce series con ondulaciones de aspecto cíclico (Slutzky, 1937). Toda serie histórica reconstruida ha sido suavizada de alguna manera: por interpolación entre puntos distantes, por promedios decenales, por el propio método de retroproyección. Y toda población es, por construcción, una suma acumulada de nacimientos, muertes y migraciones, es decir, una variable muy persistente. **Ver jorobas en una serie así es lo esperable incluso si no hubiera ningún mecanismo cíclico.**
 
-La frontera productiva está por eso en otra parte: en predicciones de orden de giro contrastadas en muchas regiones con datos independientes, en proxies arqueológicos que amplían la muestra (C074) y en modelos estimados que compiten explícitamente con alternativas de choques exógenos.
+La frontera productiva está por eso en otra parte: en predicciones de orden de giro contrastadas en muchas regiones con datos independientes, en proxies arqueológicos que amplían la muestra ([C074](../B02-fuentes-historia-y-datos/C074-proxies-arqueologicos-y-paleodemograficos.md)) y en modelos estimados que compiten explícitamente con alternativas de choques exógenos.
 
 ## 🧮 Ejemplo trabajado
 
@@ -241,11 +229,11 @@ El punto es preciso. Este experimento no demuestra que los ciclos seculares sean
 
 **Es materia de debate asimismo** la prioridad de la demografía frente a las relaciones de propiedad. La objeción de Brenner (1976) no ha quedado saldada por añadir élites al modelo, porque lo que él considera decisivo es la estructura institucional del conflicto entre clases, que en la TED entra de forma bastante agregada.
 
-**No sostiene** una periodicidad establecida de dos o tres siglos. Con dos o tres oscilaciones por serie, series suavizadas y fechas de fase flexibles, esa afirmación excede los datos. No sostiene tampoco que el modelo agrario se aplique sin modificación a economías industriales, que es una extensión con variables distintas discutida en C084. Y no sostiene ninguna inferencia del tipo «estamos en la fase tres»: el esquema de fases fue construido para reconstruir pasados, y usarlo para ubicar el presente añade un problema de validación que no ha sido resuelto.
+**No sostiene** una periodicidad establecida de dos o tres siglos. Con dos o tres oscilaciones por serie, series suavizadas y fechas de fase flexibles, esa afirmación excede los datos. No sostiene tampoco que el modelo agrario se aplique sin modificación a economías industriales, que es una extensión con variables distintas discutida en [C084](../B08-teoria-estructural-demografica/C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md). Y no sostiene ninguna inferencia del tipo «estamos en la fase tres»: el esquema de fases fue construido para reconstruir pasados, y usarlo para ubicar el presente añade un problema de validación que no ha sido resuelto.
 
 ## 🌎 Desde Chile y América Latina
 
-La mayor caída demográfica documentada en la historia americana es un recordatorio contundente de los límites de la endogeneidad. El derrumbe de la población indígena en los siglos XVI y XVII, en los Andes, en México y en el resto del continente, fue producido por la conjunción de epidemias introducidas, guerra, trabajo forzado, desplazamiento y destrucción de economías locales. Si se dibujara la población de los Andes centrales entre 1400 y 1800, saldría una joroba espectacular. Llamarla ciclo secular sería un error grave, científico y moral: convertiría una conquista en la fase de crisis de una oscilación interna. El caso conductor de B02 muestra además cuánto dependen esas cifras de visitas y padrones tributarios, y C093 examina las sociedades anteriores a la conquista con sus propias dinámicas.
+La mayor caída demográfica documentada en la historia americana es un recordatorio contundente de los límites de la endogeneidad. El derrumbe de la población indígena en los siglos XVI y XVII, en los Andes, en México y en el resto del continente, fue producido por la conjunción de epidemias introducidas, guerra, trabajo forzado, desplazamiento y destrucción de economías locales. Si se dibujara la población de los Andes centrales entre 1400 y 1800, saldría una joroba espectacular. Llamarla ciclo secular sería un error grave, científico y moral: convertiría una conquista en la fase de crisis de una oscilación interna. El caso conductor de [B02](../B02-fuentes-historia-y-datos/README.md) muestra además cuánto dependen esas cifras de visitas y padrones tributarios, y [C093](../B11-historia-comparada-america-latina-y-chile/C093-mesoamerica-y-los-andes-antes-de-la-conquista.md) examina las sociedades anteriores a la conquista con sus propias dinámicas.
 
 Chile plantea una pregunta distinta. Entre el siglo XVIII y comienzos del XX, el valle central conoció expansión demográfica, orientación cerealera hacia mercados externos en distintos momentos, abundancia de mano de obra con salarios bajos, fortalecimiento de la hacienda y emigración de peones hacia obras, minas y ciudades. Arnold Bauer estudió esa sociedad rural atendiendo a la relación entre tierra, trabajo y mercados exportadores (Bauer, 1975). Algunos rasgos se parecen a una estanflación: población creciente, trabajo barato, rentas altas. El motor de la demanda, sin embargo, fue en buena parte externo, con el trigo para California, Australia e Inglaterra en el siglo XIX, y la válvula de salida hacia el norte salitrero modificó la trayectoria.
 

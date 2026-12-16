@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** detectar a quién puede dañar un análisis, qué voces faltan en sus fuentes y qué conclusiones sobre personas no se pueden sacar de datos por territorio.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Haz un experimento mental. Es 1630 y eres asesor de un virrey en Lima. Por algún milagro dispones de las herramientas de este programa: regresiones, índices compuestos, modelos estructural-demográficos. El virrey te pide un mapa que ordene los corregimientos del Perú según su riesgo de alboroto en los próximos diez años.
+
+Te pones a trabajar con lo que hay. Los tumultos que conoces son los que alguna autoridad registró, y registran más los distritos con más funcionarios, más curas y más pleitos. La «presión» la mides con tributo adeudado, que es alto donde la población huyó y la tasa no se ajustó. La «cohesión de élites» la conoces por las cartas de españoles, de modo que la política de los caciques entra solo cuando inquieta a un español. Incluyes la proporción de población indígena porque mejora el ajuste.
+
+El mapa queda listo y es bastante bueno prediciendo el registro. El virrey lo agradece y actúa: más visitas, más guarniciones y revisitas tributarias en los distritos rojos. En esos distritos aparecen, por consiguiente, más incidentes registrados. Cinco años después repites el ejercicio y el modelo se confirma.
+
+Detente y enumera qué ha ocurrido. Has inferido peligrosidad de personas a partir de tasas de distritos. Has convertido la densidad de vigilancia en riesgo. Has tratado el punto de vista del acreedor fiscal como medida neutral de presión. Has producido un instrumento cuyo uso altera los datos con que será evaluado. Y has contestado, con gran competencia técnica, la pregunta del virrey, sin preguntar qué habría querido saber una madre de un ayllu sujeto a la mita de Potosí, para quien la variable relevante quizá era cuántos de los hombres que se iban volvían.
+
+El ejercicio es anacrónico a propósito, pero ninguno de sus problemas lo es. Cada uno tiene una versión actual en sistemas de alerta temprana, índices de fragilidad estatal y modelos policiales predictivos. La clase les pone nombre y propone qué hacer.
+
 ## 🎯 Propósito
 
 Un programa que enseña a medir presión social, sobreproducción de élites y riesgo de inestabilidad está enseñando, lo quiera o no, a construir instrumentos que pueden usarse contra personas. Un índice de «propensión a la rebelión» por provincia se parece mucho a una lista de lugares que vigilar. Una variable de «fraccionalización étnica» puede terminar sosteniendo la idea de que ciertos pueblos son un problema de seguridad. Y una serie de muertes por década puede contarse de manera que los muertos desaparezcan dos veces.
@@ -43,31 +55,7 @@ Al finalizar la clase podrás:
 6. **Identificar** silencios de archivo en una fuente y proponer qué puede y qué no puede hacerse con ellos.
 7. **Redactar** una ficha de uso responsable para un índice o modelo propio.
 
-**Prerrequisitos:** C001 a C005. La soberanía sobre datos de pueblos originarios se profundiza en C094 y la construcción de índices en C047.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: un mapa de riesgo para un virrey | 20 |
-| 2 | Conceptos: falacia ecológica, silencio, riesgo inductivo, gobernanza, uso dual | 25 |
-| 3 | Desarrollo: ver como un Estado, números, archivos, valores, gobernanza | 45 |
-| 4 | Ejemplo trabajado: cuatro provincias y una inferencia falsa | 30 |
-| 5 | Balance de evidencia y lectura desde Chile | 20 |
-| 6 | Cierre: instrucciones de la ficha de uso | 10 |
-| Práctica | Retroalimentación en Python, taller y ejercicios | 120 |
-
-## 🏛️ Caso de apertura
-
-Haz un experimento mental. Es 1630 y eres asesor de un virrey en Lima. Por algún milagro dispones de las herramientas de este programa: regresiones, índices compuestos, modelos estructural-demográficos. El virrey te pide un mapa que ordene los corregimientos del Perú según su riesgo de alboroto en los próximos diez años.
-
-Te pones a trabajar con lo que hay. Los tumultos que conoces son los que alguna autoridad registró, y registran más los distritos con más funcionarios, más curas y más pleitos. La «presión» la mides con tributo adeudado, que es alto donde la población huyó y la tasa no se ajustó. La «cohesión de élites» la conoces por las cartas de españoles, de modo que la política de los caciques entra solo cuando inquieta a un español. Incluyes la proporción de población indígena porque mejora el ajuste.
-
-El mapa queda listo y es bastante bueno prediciendo el registro. El virrey lo agradece y actúa: más visitas, más guarniciones y revisitas tributarias en los distritos rojos. En esos distritos aparecen, por consiguiente, más incidentes registrados. Cinco años después repites el ejercicio y el modelo se confirma.
-
-Detente y enumera qué ha ocurrido. Has inferido peligrosidad de personas a partir de tasas de distritos. Has convertido la densidad de vigilancia en riesgo. Has tratado el punto de vista del acreedor fiscal como medida neutral de presión. Has producido un instrumento cuyo uso altera los datos con que será evaluado. Y has contestado, con gran competencia técnica, la pregunta del virrey, sin preguntar qué habría querido saber una madre de un ayllu sujeto a la mita de Potosí, para quien la variable relevante quizá era cuántos de los hombres que se iban volvían.
-
-El ejercicio es anacrónico a propósito, pero ninguno de sus problemas lo es. Cada uno tiene una versión actual en sistemas de alerta temprana, índices de fragilidad estatal y modelos policiales predictivos. La clase les pone nombre y propone qué hacer.
+**Prerrequisitos:** [C001](../B01-fundamentos-y-epistemologia/C001-introduccion-a-la-cliodinamica.md) a [C005](../B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md). La soberanía sobre datos de pueblos originarios se profundiza en [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md) y la construcción de índices en [C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md).
 
 ## 🧩 Conceptos clave
 
@@ -120,7 +108,7 @@ Michel-Rolph Trouillot distinguió cuatro momentos en que se producen silencios:
 
 Contra el silencio de fuente se puede, a veces, triangular con materiales producidos por otros actores o por ningún actor: peticiones, litigios iniciados desde abajo, arqueología, restos óseos, toponimia. Contra el silencio de archivo se puede documentar qué fondos se consultaron y cuáles existen sin consultar. Contra el silencio de recuperación se puede revisar el vocabulario de búsqueda: quien rastrea «rebelión» no encontrará lo que la autoridad llamó «embriaguez». Y contra el silencio de significado solo cabe explicitar la pregunta desde la que se cuenta.
 
-Lo que no resuelve ninguno de esos problemas es la imputación estadística. Rellenar valores faltantes con un modelo entrenado sobre los valores observados reproduce para los ausentes la experiencia de los presentes. Si las provincias sin registro de violencia carecen de él porque no quedaba nadie que denunciara, asignarles la media de las provincias con escribano es lo contrario de corregir el sesgo. El tratamiento técnico de los faltantes ocupa C010.
+Lo que no resuelve ninguno de esos problemas es la imputación estadística. Rellenar valores faltantes con un modelo entrenado sobre los valores observados reproduce para los ausentes la experiencia de los presentes. Si las provincias sin registro de violencia carecen de él porque no quedaba nadie que denunciara, asignarles la media de las provincias con escribano es lo contrario de corregir el sesgo. El tratamiento técnico de los faltantes ocupa [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md).
 
 ### Variantes: qué lugar tienen los valores
 
@@ -132,11 +120,11 @@ La segunda es la del **riesgo inductivo**, desarrollada con especial claridad po
 
 La tercera es la **objetividad social** de Helen Longino. Ningún individuo puede depurar por introspección los supuestos que comparte con su entorno; la objetividad es una propiedad de comunidades que tienen foros de crítica, estándares públicos, receptividad real a las objeciones y una distribución de la autoridad intelectual suficientemente igualitaria (Longino, 1990). De ahí se sigue que incluir a investigadores y conocedores situados de otra manera mejora la calidad epistémica, además de ser más justo. Este es el fundamento del pluralismo que propone la clase.
 
-La mejor objeción conjunta a la segunda y la tercera posición es que proporcionan coartadas. Quien no quiera aceptar un resultado incómodo siempre podrá elevar su umbral o alegar que falta una perspectiva. La respuesta razonable es exigir simetría: los umbrales y los requisitos de inclusión se declaran antes de conocer el signo del resultado, con la misma lógica del preregistro de C005.
+La mejor objeción conjunta a la segunda y la tercera posición es que proporcionan coartadas. Quien no quiera aceptar un resultado incómodo siempre podrá elevar su umbral o alegar que falta una perspectiva. La respuesta razonable es exigir simetría: los umbrales y los requisitos de inclusión se declaran antes de conocer el signo del resultado, con la misma lógica del preregistro de [C005](../B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md).
 
 ### Frontera: gobernanza, apertura y prevención
 
-El movimiento de ciencia abierta ha formulado los principios FAIR, que piden datos localizables, accesibles, interoperables y reutilizables (Wilkinson et al., 2016). Para la cliodinámica son valiosísimos: sin datos abiertos no habría sido posible la corrección estudiada en C116. Desde los movimientos de soberanía de datos indígenas se respondió que un marco centrado en facilitar la circulación ignora relaciones de poder e historias de extracción, y se propusieron los principios CARE: beneficio colectivo, autoridad para controlar, responsabilidad y ética (Carroll et al., 2020). Linda Tuhiwai Smith había dado antes a esa crítica su formulación más influyente, al mostrar la investigación misma como una práctica ligada al colonialismo para muchos pueblos que fueron su objeto (Smith, 1999).
+El movimiento de ciencia abierta ha formulado los principios FAIR, que piden datos localizables, accesibles, interoperables y reutilizables (Wilkinson et al., 2016). Para la cliodinámica son valiosísimos: sin datos abiertos no habría sido posible la corrección estudiada en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md). Desde los movimientos de soberanía de datos indígenas se respondió que un marco centrado en facilitar la circulación ignora relaciones de poder e historias de extracción, y se propusieron los principios CARE: beneficio colectivo, autoridad para controlar, responsabilidad y ética (Carroll et al., 2020). Linda Tuhiwai Smith había dado antes a esa crítica su formulación más influyente, al mostrar la investigación misma como una práctica ligada al colonialismo para muchos pueblos que fueron su objeto (Smith, 1999).
 
 FAIR y CARE no son incompatibles, pero entran en tensión en casos concretos: coordenadas de sitios sagrados, genealogías, registros de personas perseguidas con descendientes vivos. Un protocolo maduro puede publicar metadatos abiertos con acceso mediado a los microdatos, agregar a una resolución que impida localizar comunidades y establecer un procedimiento de objeción.
 

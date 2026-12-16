@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** tomar una explicación como «la reputación sostenía el comercio», reconocer qué juego supone y decir qué habría que comprobar para aceptarla.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En el siglo XI, comerciantes judíos que operaban en el Mediterráneo musulmán dejaron, entre los documentos conservados en la Geniza de El Cairo, una correspondencia mercantil excepcional. Comerciaban a distancia valiéndose de colegas que recibían, vendían y remitían por su cuenta. El problema es evidente: el agente puede declarar que el lino llegó mojado, que el precio cayó o que los piratas existieron, y el principal está a semanas de distancia.
+
+Avner Greif propuso una solución que se volvió uno de los argumentos más influyentes de la historia económica institucional. Los comerciantes que él llamó magrebíes habrían formado una coalición: compartían información sobre la conducta de los agentes y se comprometían a no contratar a quien hubiera engañado a cualquier miembro. Un agente deshonesto perdía así no una relación, sino todas. Con esa amenaza, el valor futuro de la reputación superaba la ganancia de robar hoy, y la honestidad se volvía el comportamiento racional sin necesidad de tribunales eficaces (Greif, 1993).
+
+El argumento es un modelo de libro: un dilema, un juego repetido, un mecanismo de información, un castigo colectivo y documentos que parecen mostrar cada pieza. Durante años se enseñó como demostración de que un orden privado puede sustituir al Estado.
+
+Jeremy Edwards y Sheilagh Ogilvie volvieron sobre las fuentes, incluidas varias de las cartas y episodios usados por Greif, y llegaron a una lectura muy distinta: encontraron recurso frecuente a tribunales y autoridades públicas, relaciones de agencia con personas ajenas al grupo y escasa evidencia directa de la regla de castigo multilateral que el modelo requiere (Edwards y Ogilvie, 2012). Greif respondió defendiendo su interpretación, y la controversia continúa siendo una lectura obligada.
+
+Obsérvese qué está en disputa. Nadie discute la matemática: si existiera una coalición con esas propiedades, podría sostener la honestidad. Se discute si existió. Esa es la estructura típica del uso histórico de la teoría de juegos, y por eso esta clase dedica tanto tiempo a las condiciones de aplicabilidad como a los equilibrios. Para el laboratorio del bloque, el caso aporta la tercera pieza: agentes que, además de moverse ([C055](../B10-agentes-redes-e-inteligencia-artificial/C055-modelos-basados-en-agentes.md)) y de estar conectados ([C056](../B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md)), anticipan lo que harán los otros.
+
 ## 🎯 Propósito
 
 Un mercader entrega mercancía a un agente que vive a dos meses de navegación. Veinte regantes comparten un canal que hay que limpiar cada primavera. Dos caudillos podrían repartirse una provincia sin guerra y van a la guerra. Un cabildo necesita que los vecinos paguen para reparar un puente que usarán también los que no paguen. Estas situaciones tienen en común que el resultado para cada uno depende de lo que hagan los demás, y que todos lo saben. La teoría de juegos es el lenguaje para razonar sobre ellas con supuestos a la vista.
@@ -43,31 +55,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** críticamente la reconstrucción de una institución histórica a partir de fuentes seleccionadas.
 7. **Escribir** la lista de condiciones de aplicabilidad antes de invocar un resultado formal.
 
-**Prerrequisitos:** probabilidad e intervalos (C022), modelos basados en agentes (C055) y redes y difusión (C056). Es complementaria de la evolución cultural y la selección multinivel tratadas en B13 (en particular C096) y de normas y confianza en C101.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: los mercaderes magrebíes y sus agentes | 20 |
-| 2 | Conceptos: equilibrio, dilemas, repetición, reputación, bienes comunes | 25 |
-| 3 | Desarrollo: genealogía, familias de juegos, repetición, instituciones, guerra | 45 |
-| 4 | Ejemplo trabajado: cuándo le conviene a un agente no robar | 25 |
-| 5 | Balance de evidencia y lectura andina y chilena | 20 |
-| 6 | Cierre: interacción estratégica en el laboratorio | 15 |
-| Práctica | Torneo con errores y taller de institución | 120 |
-
-## 🏛️ Caso de apertura
-
-En el siglo XI, comerciantes judíos que operaban en el Mediterráneo musulmán dejaron, entre los documentos conservados en la Geniza de El Cairo, una correspondencia mercantil excepcional. Comerciaban a distancia valiéndose de colegas que recibían, vendían y remitían por su cuenta. El problema es evidente: el agente puede declarar que el lino llegó mojado, que el precio cayó o que los piratas existieron, y el principal está a semanas de distancia.
-
-Avner Greif propuso una solución que se volvió uno de los argumentos más influyentes de la historia económica institucional. Los comerciantes que él llamó magrebíes habrían formado una coalición: compartían información sobre la conducta de los agentes y se comprometían a no contratar a quien hubiera engañado a cualquier miembro. Un agente deshonesto perdía así no una relación, sino todas. Con esa amenaza, el valor futuro de la reputación superaba la ganancia de robar hoy, y la honestidad se volvía el comportamiento racional sin necesidad de tribunales eficaces (Greif, 1993).
-
-El argumento es un modelo de libro: un dilema, un juego repetido, un mecanismo de información, un castigo colectivo y documentos que parecen mostrar cada pieza. Durante años se enseñó como demostración de que un orden privado puede sustituir al Estado.
-
-Jeremy Edwards y Sheilagh Ogilvie volvieron sobre las fuentes, incluidas varias de las cartas y episodios usados por Greif, y llegaron a una lectura muy distinta: encontraron recurso frecuente a tribunales y autoridades públicas, relaciones de agencia con personas ajenas al grupo y escasa evidencia directa de la regla de castigo multilateral que el modelo requiere (Edwards y Ogilvie, 2012). Greif respondió defendiendo su interpretación, y la controversia continúa siendo una lectura obligada.
-
-Obsérvese qué está en disputa. Nadie discute la matemática: si existiera una coalición con esas propiedades, podría sostener la honestidad. Se discute si existió. Esa es la estructura típica del uso histórico de la teoría de juegos, y por eso esta clase dedica tanto tiempo a las condiciones de aplicabilidad como a los equilibrios. Para el laboratorio del bloque, el caso aporta la tercera pieza: agentes que, además de moverse (C055) y de estar conectados (C056), anticipan lo que harán los otros.
+**Prerrequisitos:** probabilidad e intervalos ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)), modelos basados en agentes ([C055](../B10-agentes-redes-e-inteligencia-artificial/C055-modelos-basados-en-agentes.md)) y redes y difusión ([C056](../B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md)). Es complementaria de la evolución cultural y la selección multinivel tratadas en [B13](../B13-evolucion-cultural-y-seleccion-multinivel/README.md) (en particular [C096](../B13-evolucion-cultural-y-seleccion-multinivel/C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md)) y de normas y confianza en [C101](../B13-evolucion-cultural-y-seleccion-multinivel/C101-normas-confianza-y-colapso-de-la-cooperacion.md).
 
 ## 🧩 Conceptos clave
 
@@ -157,15 +145,15 @@ Una tercera vía es la comparación entre instituciones expuestas al mismo probl
 
 La aplicación más influyente fuera de la historia económica es probablemente la de James Fearon sobre la guerra. Su punto de partida es un acertijo: si combatir destruye recursos, siempre debería existir un reparto negociado que ambos bandos prefieran a pelear. Que haya guerras entre actores racionales exige entonces algo más, y Fearon identifica fuentes como la información privada con incentivos a falsearla, los problemas de compromiso y, en menor medida, la indivisibilidad de lo disputado (Fearon, 1995).
 
-El marco es productivo para la historia latinoamericana y para las guerras civiles de C104. Un caudillo regional puede rechazar una amnistía generosa porque sabe que, una vez desarmado, nada impide al gobierno fusilarlo: problema de compromiso. Dos Estados pueden ir a la guerra por un territorio salitrero o guanero sobrestimando ambos la debilidad ajena: información privada. Las predicciones difieren. Si el obstáculo es informativo, la guerra misma revela fuerza y debería terminar cuando las estimaciones convergen. Si es de compromiso, puede prolongarse aun cuando todos sepan quién es más fuerte, y la paz requiere garantes, reparto de cargos o desarme verificable.
+El marco es productivo para la historia latinoamericana y para las guerras civiles de [C104](../B14-guerra-revolucion-y-colapso/C104-guerras-civiles.md). Un caudillo regional puede rechazar una amnistía generosa porque sabe que, una vez desarmado, nada impide al gobierno fusilarlo: problema de compromiso. Dos Estados pueden ir a la guerra por un territorio salitrero o guanero sobrestimando ambos la debilidad ajena: información privada. Las predicciones difieren. Si el obstáculo es informativo, la guerra misma revela fuerza y debería terminar cuando las estimaciones convergen. Si es de compromiso, puede prolongarse aun cuando todos sepan quién es más fuerte, y la paz requiere garantes, reparto de cargos o desarme verificable.
 
 La versión fuerte de la objeción también merece espacio. Muchos historiadores sostienen que el modelo presupone actores unitarios con preferencias dadas, cuando lo que hay que explicar es cómo se formaron esos actores, qué consideraban negociable y por qué el honor o la soberanía no eran divisibles para ellos. La respuesta razonable es que el modelo sirve para identificar qué habría que explicar además, y que pierde valor cuando se usa para clausurar esa parte.
 
 ### Frontera: juegos que cambian mientras se juegan
 
-La línea más interesante para la cliodinámica trata instituciones y pagos como variables endógenas. Si la cooperación exitosa aumenta la población y la población presiona el recurso, el juego de la generación siguiente tiene otra tentación $T$. Si el castigo exige vigilantes pagados, esos vigilantes pueden convertirse en una élite con intereses propios, que es un puente hacia la teoría estructural-demográfica de C043. Acoplar un juego a un modelo dinámico como los de C049 permite preguntar cuándo un arreglo cooperativo genera las condiciones de su propia crisis.
+La línea más interesante para la cliodinámica trata instituciones y pagos como variables endógenas. Si la cooperación exitosa aumenta la población y la población presiona el recurso, el juego de la generación siguiente tiene otra tentación $T$. Si el castigo exige vigilantes pagados, esos vigilantes pueden convertirse en una élite con intereses propios, que es un puente hacia la teoría estructural-demográfica de [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md). Acoplar un juego a un modelo dinámico como los de [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md) permite preguntar cuándo un arreglo cooperativo genera las condiciones de su propia crisis.
 
-El riesgo es obvio: cada capa añade parámetros que nadie observa. La disciplina de C055 se aplica sin cambios: patrones declarados de antemano, modelos nulos, ablaciones y una frase de alcance que no prometa más de lo que el modelo puede dar.
+El riesgo es obvio: cada capa añade parámetros que nadie observa. La disciplina de [C055](../B10-agentes-redes-e-inteligencia-artificial/C055-modelos-basados-en-agentes.md) se aplica sin cambios: patrones declarados de antemano, modelos nulos, ablaciones y una frase de alcance que no prometa más de lo que el modelo puede dar.
 
 ## 🧮 Ejemplo trabajado
 
@@ -272,7 +260,7 @@ Las dos aserciones iniciales son casos límite con respuesta conocida: dos traid
 
 En la salida, mira primero la última columna. Sin errores, todas las estrategias condicionales cooperan plenamente consigo mismas y son indistinguibles en ese aspecto. Con 2 % de error, el gatillo se derrumba: un accidente basta para que dos jugadores que querían cooperar pasen el resto de la partida castigándose. *Tit for tat* también se degrada, por las represalias en eco. *Pavlov*, que repite su jugada si el resultado anterior fue simétrico y corrige tras un desencuentro, recupera la cooperación mutua en pocas rondas y conserva un porcentaje alto. Con 10 % de error la cooperación de Pavlov también cae, aunque sigue muy por encima de la de *tit for tat* y la del gatillo.
 
-Mira después la columna de pago medio y resiste la tentación de coronar a un ganador. El ranking depende de qué otras estrategias están en el torneo: con un traidor incondicional y un cooperador incondicional en la población, explotar al segundo rinde. La lección transferible es que «qué institución funciona» es una pregunta relativa al entorno de jugadores y de errores. Para extender la práctica, haz que $\delta$ sea la probabilidad de continuar tras cada ronda en lugar de fijar 200 rondas, o conecta los jugadores a la red de C056 y permite que solo interactúen con sus vecinos.
+Mira después la columna de pago medio y resiste la tentación de coronar a un ganador. El ranking depende de qué otras estrategias están en el torneo: con un traidor incondicional y un cooperador incondicional en la población, explotar al segundo rinde. La lección transferible es que «qué institución funciona» es una pregunta relativa al entorno de jugadores y de errores. Para extender la práctica, haz que $\delta$ sea la probabilidad de continuar tras cada ronda en lugar de fijar 200 rondas, o conecta los jugadores a la red de [C056](../B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md) y permite que solo interactúen con sus vecinos.
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 

@@ -17,7 +17,7 @@ Repositorio estático, sin servicios ni backend. Todo se lee en GitHub y se ejec
 | Herramientas | `scripts/` | Generadores de diagramas, navegación e índices; validadores |
 
 ## Qué se genera
-- `scripts/generate_diagrams.py`: SVG de clases, mapas de bloque y portada.
+- `assets/diagramas/`: SVG dibujados uno a uno para cada clase y bloque; se editan a mano, no se generan.
 - `scripts/build_nav.py`: navegación anterior/siguiente en las clases.
 - `scripts/build_indexes.py`: README principal, malla, README de bloques y `knowledge/corpus.jsonl`.
 

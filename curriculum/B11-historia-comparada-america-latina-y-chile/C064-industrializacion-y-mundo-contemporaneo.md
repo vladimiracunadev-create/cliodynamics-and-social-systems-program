@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** descomponer el crecimiento de la recaudación de un país en sus partes y notar cuándo alguien hace pasar esa cuenta por una explicación.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+El impuesto británico a la renta nació en 1799 como recurso de guerra contra la Francia revolucionaria, fue abolido después de Waterloo ante una oposición que lo consideraba intolerable en paz, y fue reintroducido por Peel en 1842 con carácter provisional. Antes de 1914 recaía sobre una minoría de la población y con tasas que hoy parecerían mínimas. Durante la Primera Guerra Mundial su tasa básica se multiplicó por cinco, hasta el 30 %, y el número de contribuyentes creció de manera enorme. Terminada la guerra, ni las tasas ni el tamaño del presupuesto volvieron a los niveles de 1913. La Segunda Guerra repitió el movimiento a mayor escala y la retención en la fuente sobre salarios, el sistema PAYE, se generalizó en 1944.
+
+Alan Peacock y Jack Wiseman estudiaron esa serie y formularon la observación que organiza buena parte del debate: el gasto público británico no creció de manera suave, subió en escalones asociados a las guerras y se estabilizó después en niveles superiores a los previos (Peacock y Wiseman, 1961). Su explicación apelaba a la tolerancia fiscal: en paz, la carga que los contribuyentes aceptan es relativamente rígida; la emergencia la eleva, y al pasar la emergencia la sociedad se ha acostumbrado y el aparato de cobro existe.
+
+Hazle a ese relato las preguntas de un árbitro. ¿Habría subido igualmente el gasto, por urbanización, envejecimiento y demanda de educación, con las guerras solo adelantando el calendario? ¿Fue decisiva la ampliación del sufragio de 1918, que ocurrió a la vez? ¿Qué parte del escalón es servicio de la deuda contraída y pensiones a veteranos, es decir, costo diferido de la misma guerra y no un Estado nuevo? ¿Y qué ocurrió en países industrializados que no combatieron?
+
+Cada pregunta define un contraste. La última es especialmente barata: si Suecia o los Países Bajos, neutrales en 1914-1918, muestran escalones similares, la guerra propia no puede ser condición necesaria. Antes de continuar, escribe qué forma tendría que tener la serie de un país neutral para que abandonaras la explicación del desplazamiento, y qué forma te haría reformularla en vez de abandonarla.
+
 ## 🎯 Propósito
 
 A comienzos del siglo XIX, la mayoría de los gobiernos en tiempos de paz manejaba del orden de una décima parte del producto de su país o menos, con excepciones como la Gran Bretaña endeudada por las guerras napoleónicas, cuyo gasto superó con claridad esa fracción en la década de 1820 y [todavía rondaba el 11 % en 1841](https://www.nber.org/books-and-chapters/growth-public-expenditure-united-kingdom/growth-government-expenditure-and-national-income). Dos siglos después, en muchos países de ingreso alto el gasto público ronda o supera el 40 % del producto. En el intervalo, la respuesta a la pregunta del bloque —cómo obtiene recursos quien gobierna y cómo sostiene el orden— cambió de naturaleza: apareció una base productiva que crece de manera sostenida, un aparato capaz de gravar ingresos personales en la fuente y una población que recibe del Estado escuelas, pensiones y atención sanitaria, además de órdenes.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Situar** la trayectoria fiscal de Chile y de América Latina en relación con ciclos de exportación.
 7. **Redactar** una conclusión que distinga descomposición, asociación y atribución causal.
 
-**Prerrequisitos:** crecimiento exponencial (C014), PIB, productividad y nivel de vida (C031), políticas públicas y evaluación (C042) y la clase sobre capacidad fiscal preindustrial (C063).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: la guerra que no se devolvió | 20 |
-| 2 | Conceptos: crecimiento moderno, presión fiscal, trinquete, atraso | 25 |
-| 3 | Desarrollo: arranque industrial, tres teorías del gasto, medición | 45 |
-| 4 | Ejemplo trabajado: descomponer medio siglo ficticio | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: preparación del informe de descomposición | 15 |
-| Práctica | Detector de trinquetes en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-El impuesto británico a la renta nació en 1799 como recurso de guerra contra la Francia revolucionaria, fue abolido después de Waterloo ante una oposición que lo consideraba intolerable en paz, y fue reintroducido por Peel en 1842 con carácter provisional. Antes de 1914 recaía sobre una minoría de la población y con tasas que hoy parecerían mínimas. Durante la Primera Guerra Mundial su tasa básica se multiplicó por cinco, hasta el 30 %, y el número de contribuyentes creció de manera enorme. Terminada la guerra, ni las tasas ni el tamaño del presupuesto volvieron a los niveles de 1913. La Segunda Guerra repitió el movimiento a mayor escala y la retención en la fuente sobre salarios, el sistema PAYE, se generalizó en 1944.
-
-Alan Peacock y Jack Wiseman estudiaron esa serie y formularon la observación que organiza buena parte del debate: el gasto público británico no creció de manera suave, subió en escalones asociados a las guerras y se estabilizó después en niveles superiores a los previos (Peacock y Wiseman, 1961). Su explicación apelaba a la tolerancia fiscal: en paz, la carga que los contribuyentes aceptan es relativamente rígida; la emergencia la eleva, y al pasar la emergencia la sociedad se ha acostumbrado y el aparato de cobro existe.
-
-Hazle a ese relato las preguntas de un árbitro. ¿Habría subido igualmente el gasto, por urbanización, envejecimiento y demanda de educación, con las guerras solo adelantando el calendario? ¿Fue decisiva la ampliación del sufragio de 1918, que ocurrió a la vez? ¿Qué parte del escalón es servicio de la deuda contraída y pensiones a veteranos, es decir, costo diferido de la misma guerra y no un Estado nuevo? ¿Y qué ocurrió en países industrializados que no combatieron?
-
-Cada pregunta define un contraste. La última es especialmente barata: si Suecia o los Países Bajos, neutrales en 1914-1918, muestran escalones similares, la guerra propia no puede ser condición necesaria. Antes de continuar, escribe qué forma tendría que tener la serie de un país neutral para que abandonaras la explicación del desplazamiento, y qué forma te haría reformularla en vez de abandonarla.
+**Prerrequisitos:** crecimiento exponencial ([C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md)), PIB, productividad y nivel de vida ([C031](../B06-economia-historica-y-fragilidad-fiscal/C031-pib-productividad-y-nivel-de-vida.md)), políticas públicas y evaluación ([C042](../B07-instituciones-cohesion-y-poder/C042-politicas-publicas-y-evaluacion.md)) y la clase sobre capacidad fiscal preindustrial ([C063](../B11-historia-comparada-america-latina-y-chile/C063-sociedades-medievales-y-modernas-tempranas.md)).
 
 ## 🧩 Conceptos clave
 
@@ -85,7 +73,7 @@ Cada pregunta define un contraste. La última es especialmente barata: si Suecia
 
 La industrialización británica es el caso sobre el que se han escrito más explicaciones rivales, y conviene conocerlas en su versión fuerte. Robert Allen sostiene que la combinación de salarios altos y carbón barato hizo rentable inventar y adoptar máquinas que ahorraban trabajo y consumían energía; en lugares con otros precios relativos, las mismas máquinas no se pagaban (Allen, 2009). La tesis predice un patrón de adopción ordenado por precios de factores. Sus críticos discuten si los salarios relevantes eran tan altos una vez considerada la productividad o la composición de la fuerza de trabajo.
 
-E. A. Wrigley pone el énfasis en la energía: una economía orgánica depende del flujo anual de fotosíntesis y choca con la tierra disponible, mientras que el carbón permite usar un stock acumulado durante millones de años y levanta esa restricción (Wrigley, 2010). Esta explicación da cuenta muy bien de por qué el crecimiento pudo sostenerse y peor de por qué el proceso se inició cuando se inició, dado que el carbón se conocía desde antes. El tema se amplía en C112.
+E. A. Wrigley pone el énfasis en la energía: una economía orgánica depende del flujo anual de fotosíntesis y choca con la tierra disponible, mientras que el carbón permite usar un stock acumulado durante millones de años y levanta esa restricción (Wrigley, 2010). Esta explicación da cuenta muy bien de por qué el crecimiento pudo sostenerse y peor de por qué el proceso se inició cuando se inició, dado que el carbón se conocía desde antes. El tema se amplía en [C112](../B15-clima-ecologia-y-energia/C112-energia-y-la-escala-de-las-sociedades.md).
 
 Joel Mokyr defiende que lo distintivo fue la producción y circulación de conocimiento útil, ligada a la Ilustración, a una cultura de artesanos competentes y a instituciones que no bloquearon la innovación (Mokyr, 2009). Su fortaleza es explicar la continuidad de las invenciones; su dificultad, operacionalizar «cultura del conocimiento» de manera independiente del resultado.
 
@@ -246,7 +234,7 @@ El ajuste, sin embargo, compra su resultado con un supuesto: que la tendencia pr
 
 América Latina se incorporó a la economía industrial mundial sobre todo como exportadora de alimentos y materias primas, y eso dio a sus Estados una respuesta particular a la pregunta del bloque: gravar el comercio exterior. Las aduanas eran administrables con poco personal, los contribuyentes eran pocos y visibles, y una parte de la carga podía trasladarse a compradores extranjeros cuando el país tenía poder de mercado. Luis Bértola y José Antonio Ocampo ordenan la historia económica de la región alrededor de esa dependencia de ciclos externos y de los cambios de modelo que provocaron sus crisis (Bértola y Ocampo, 2012).
 
-Chile es el caso extremo y conductor de B06. Tras la Guerra del Pacífico, el derecho de exportación sobre el salitre llegó a aportar [en torno a la mitad de los ingresos fiscales](https://es.wikipedia.org/wiki/Historia_económica_de_Chile) en años altos, lo que permitió expandir obras, ferrocarriles y educación a la vez que se suprimían o debilitaban impuestos internos. Las series largas reunidas por José Díaz, Rolf Lüders y Gert Wagner permiten seguir ingresos, gasto y producto durante dos siglos con definiciones documentadas (Díaz et al., 2016). El derrumbe del salitre y la Gran Depresión mostraron el costo: una presión fiscal que parecía capacidad era en buena parte renta.
+Chile es el caso extremo y conductor de [B06](../B06-economia-historica-y-fragilidad-fiscal/README.md). Tras la Guerra del Pacífico, el derecho de exportación sobre el salitre llegó a aportar [en torno a la mitad de los ingresos fiscales](https://es.wikipedia.org/wiki/Historia_económica_de_Chile) en años altos, lo que permitió expandir obras, ferrocarriles y educación a la vez que se suprimían o debilitaban impuestos internos. Las series largas reunidas por José Díaz, Rolf Lüders y Gert Wagner permiten seguir ingresos, gasto y producto durante dos siglos con definiciones documentadas (Díaz et al., 2016). El derrumbe del salitre y la Gran Depresión mostraron el costo: una presión fiscal que parecía capacidad era en buena parte renta.
 
 Esto matiza la teoría del trinquete. En un Estado rentista, un auge puede producir un escalón de gasto sin escalón de capacidad administrativa, y el gasto queda como compromiso cuando el ingreso desaparece. Para series latinoamericanas conviene por ello reportar siempre dos presiones fiscales: la total y la que excluye ingresos provenientes del principal producto de exportación. La brecha entre ambas es, muchas veces, la variable interesante.
 

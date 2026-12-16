@@ -23,6 +23,21 @@
 > **Al terminar vas a poder** leer una curva de Lorenz, calcular e interpretar un Gini y escoger la medida de desigualdad que responde a tu pregunta.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Un historiador encuentra en el archivo de Puerto Ejemplo —la ciudad **ficticia** del bloque— un padrón de contribuciones de 1875 y, un siglo después, una encuesta municipal de ingresos de 1975. Para que el caso quepa en una página, trabajaremos con diez hogares representativos de cada fecha, cada uno equivalente a la décima parte de la ciudad. Todos los valores son inventados.
+
+| Hogar | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Ingreso 1875 (ficticio, pesos de la época) | 40 | 50 | 50 | 60 | 70 | 80 | 90 | 120 | 240 | 1.200 |
+| Ingreso 1975 (ficticio, pesos de la época) | 300 | 400 | 500 | 600 | 700 | 800 | 900 | 1.100 | 1.500 | 3.200 |
+
+El historiador escribe tres frases para la introducción de su libro. Primera: en 1975 la brecha entre el hogar más rico y el más pobre era de 2.900 pesos, contra 1.160 en 1875, de modo que la desigualdad se había más que duplicado. Segunda: en 1875 el hogar más rico recibía treinta veces lo que el más pobre y en 1975 algo menos de once, de modo que la desigualdad había caído a un tercio. Tercera: en ambas fechas la mitad inferior de la ciudad recibía mucho menos de la mitad del ingreso, de modo que Puerto Ejemplo fue siempre una ciudad desigual.
+
+La primera frase compara diferencias absolutas, en unidades monetarias que además no son comparables entre fechas sin deflactar. La segunda compara razones entre dos hogares y es ciega a lo que ocurre con los otros ocho. La tercera es verdadera y es compatible con cualquier tendencia.
+
+Su editora le pide «un solo número por fecha». Él calcula el coeficiente de Gini y obtiene 0,611 para 1875 y 0,378 para 1975. Ahora la historia parece simple. Antes de aceptarla, anota qué le preguntarías. Algunas preguntas posibles: ¿quién no figura en un padrón de contribuciones de 1875?, ¿la encuesta de 1975 capturó al hogar más rico o ese hogar se negó a contestar?, ¿«ingreso» significa lo mismo en ambos documentos? Al final de la clase verás que una sola respuesta desfavorable a la segunda pregunta puede borrar buena parte de la caída.
+
 ## 🎯 Propósito
 
 La desigualdad ocupa un lugar central en la cliodinámica. La teoría estructural-demográfica la conecta con salarios, élites y crisis; la historia económica la usa para discutir colonialismo, industrialización y guerras; el debate público la invoca para explicar casi cualquier estallido. Y sin embargo «la desigualdad» no es una cantidad. Es una propiedad de una distribución entera, y para convertirla en un número hay que decidir qué parte de esa distribución importa más.
@@ -43,34 +58,7 @@ Al finalizar la clase podrás:
 6. **Identificar** un cruce de curvas de Lorenz y explicar por qué impide un ordenamiento único.
 7. **Evaluar** una serie histórica de desigualdad preguntando por unidad, concepto de ingreso, fuente y cobertura de la cima.
 
-**Prerrequisitos:** magnitudes, tasas y unidades (C013) y la lógica de la agregación vista en C016. Se usan sumatorias y logaritmos naturales. La medición sustantiva de pobreza, desigualdad y movilidad se desarrolla en C033.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: diez hogares de 1875 | 20 |
-| 2 | Conceptos: Lorenz, Gini, participaciones, axiomas | 25 |
-| 3 | Desarrollo: historia, mecanismo, medidas, datos históricos | 45 |
-| 4 | Ejemplo trabajado: Gini a mano en dos fechas | 30 |
-| 5 | Balance de evidencia y lectura chilena | 15 |
-| 6 | Cierre: qué medida para qué hipótesis | 15 |
-| Práctica | Theil y cruces en Python, taller de fuentes | 120 |
-
-## 🏛️ Caso de apertura
-
-Un historiador encuentra en el archivo de Puerto Ejemplo —la ciudad **ficticia** del bloque— un padrón de contribuciones de 1875 y, un siglo después, una encuesta municipal de ingresos de 1975. Para que el caso quepa en una página, trabajaremos con diez hogares representativos de cada fecha, cada uno equivalente a la décima parte de la ciudad. Todos los valores son inventados.
-
-| Hogar | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Ingreso 1875 (ficticio, pesos de la época) | 40 | 50 | 50 | 60 | 70 | 80 | 90 | 120 | 240 | 1.200 |
-| Ingreso 1975 (ficticio, pesos de la época) | 300 | 400 | 500 | 600 | 700 | 800 | 900 | 1.100 | 1.500 | 3.200 |
-
-El historiador escribe tres frases para la introducción de su libro. Primera: en 1975 la brecha entre el hogar más rico y el más pobre era de 2.900 pesos, contra 1.160 en 1875, de modo que la desigualdad se había más que duplicado. Segunda: en 1875 el hogar más rico recibía treinta veces lo que el más pobre y en 1975 algo menos de once, de modo que la desigualdad había caído a un tercio. Tercera: en ambas fechas la mitad inferior de la ciudad recibía mucho menos de la mitad del ingreso, de modo que Puerto Ejemplo fue siempre una ciudad desigual.
-
-La primera frase compara diferencias absolutas, en unidades monetarias que además no son comparables entre fechas sin deflactar. La segunda compara razones entre dos hogares y es ciega a lo que ocurre con los otros ocho. La tercera es verdadera y es compatible con cualquier tendencia.
-
-Su editora le pide «un solo número por fecha». Él calcula el coeficiente de Gini y obtiene 0,611 para 1875 y 0,378 para 1975. Ahora la historia parece simple. Antes de aceptarla, anota qué le preguntarías. Algunas preguntas posibles: ¿quién no figura en un padrón de contribuciones de 1875?, ¿la encuesta de 1975 capturó al hogar más rico o ese hogar se negó a contestar?, ¿«ingreso» significa lo mismo en ambos documentos? Al final de la clase verás que una sola respuesta desfavorable a la segunda pregunta puede borrar buena parte de la caída.
+**Prerrequisitos:** magnitudes, tasas y unidades ([C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md)) y la lógica de la agregación vista en [C016](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md). Se usan sumatorias y logaritmos naturales. La medición sustantiva de pobreza, desigualdad y movilidad se desarrolla en [C033](../B06-economia-historica-y-fragilidad-fiscal/C033-pobreza-desigualdad-y-movilidad.md).
 
 ## 🧩 Conceptos clave
 
@@ -90,13 +78,13 @@ Su editora le pide «un solo número por fecha». Él calcula el coeficiente de 
 
 ### Origen intelectual: medir el reparto
 
-A fines del siglo XIX, Vilfredo Pareto observó que las colas superiores de las distribuciones de ingreso de varios países seguían una regularidad matemática parecida y la discutió en su curso de economía política (Pareto, 1896). Esa línea, centrada en la forma de la distribución entre los ricos, se retoma en C075.
+A fines del siglo XIX, Vilfredo Pareto observó que las colas superiores de las distribuciones de ingreso de varios países seguían una regularidad matemática parecida y la discutió en su curso de economía política (Pareto, 1896). Esa línea, centrada en la forma de la distribución entre los ricos, se retoma en [C075](../B03-matematicas-para-sistemas-sociales/C075-leyes-de-potencia-colas-pesadas-y-escalamiento.md).
 
 La herramienta gráfica llegó poco después. Max Otto Lorenz, insatisfecho con comparaciones basadas en cuántas personas superaban cierto umbral de riqueza —que dan resultados engañosos cuando cambian la población o la riqueza total—, propuso acumular población y riqueza y dibujar una contra otra (Lorenz, 1905). Corrado Gini desarrolló por una vía distinta la diferencia media entre observaciones como medida de variabilidad (Gini, 1912), y ambas construcciones resultaron ser dos caras de lo mismo.
 
 La siguiente gran pregunta fue normativa. Anthony Atkinson mostró en 1970 que toda medida de desigualdad incorpora, lo declare o no, un juicio sobre bienestar social, y propuso hacerlo explícito mediante un parámetro de aversión a la desigualdad (Atkinson, 1970). Casi en paralelo, Henri Theil había introducido desde la teoría de la información una medida con la propiedad de descomponerse limpiamente por grupos (Theil, 1967). La síntesis de manual de toda esta familia, con sus axiomas y sus trampas, está en la obra de Frank Cowell (Cowell, 2011).
 
-En historia económica, el programa de extender estas medidas hacia atrás ha crecido mucho. Branko Milanovic, Peter Lindert y Jeffrey Williamson reunieron tablas sociales de sociedades preindustriales y propusieron comparar la desigualdad observada con la máxima posible dado el nivel de ingreso (Milanovic et al., 2011). Guido Alfani ha sintetizado la evidencia preindustrial, buena parte de ella basada en registros fiscales europeos de riqueza (Alfani, 2021). Walter Scheidel convirtió esas series en una tesis fuerte sobre el papel de la violencia y la catástrofe en la compresión de la desigualdad (Scheidel, 2017), tesis que se audita en C118.
+En historia económica, el programa de extender estas medidas hacia atrás ha crecido mucho. Branko Milanovic, Peter Lindert y Jeffrey Williamson reunieron tablas sociales de sociedades preindustriales y propusieron comparar la desigualdad observada con la máxima posible dado el nivel de ingreso (Milanovic et al., 2011). Guido Alfani ha sintetizado la evidencia preindustrial, buena parte de ella basada en registros fiscales europeos de riqueza (Alfani, 2021). Walter Scheidel convirtió esas series en una tesis fuerte sobre el papel de la violencia y la catástrofe en la compresión de la desigualdad (Scheidel, 2017), tesis que se audita en [C118](../B16-replicaciones-y-controversias/C118-el-gran-nivelador.md).
 
 ### Mecanismo: de la distribución al número
 
@@ -290,13 +278,13 @@ El último bloque es el central. El Gini y el Atkinson con aversión baja señal
 
 **Es materia de debate** qué explica las grandes compresiones. Scheidel sostiene que, históricamente, las reducciones sustanciales se han asociado sobre todo a guerra de movilización masiva, revolución, colapso estatal y pandemias (Scheidel, 2017). Sus críticos responden que la tesis puede subestimar reformas pacíficas y episodios redistributivos, y que la definición de qué cuenta como reducción «sustancial» hace parte del trabajo. También se discute la comparabilidad de tablas sociales entre sociedades y la interpretación del cociente entre desigualdad observada y máxima posible.
 
-**No sostiene** que un Gini alto prediga por sí mismo conflicto o inestabilidad. La relación empírica entre desigualdad individual y conflicto civil ha resultado esquiva, y hay teorías que ponen el peso en desigualdades entre grupos movilizables, en expectativas frustradas o en la competencia dentro de la élite. Pasar de un coeficiente a una revuelta exige un mecanismo, tema de C044, C045 y C104.
+**No sostiene** que un Gini alto prediga por sí mismo conflicto o inestabilidad. La relación empírica entre desigualdad individual y conflicto civil ha resultado esquiva, y hay teorías que ponen el peso en desigualdades entre grupos movilizables, en expectativas frustradas o en la competencia dentro de la élite. Pasar de un coeficiente a una revuelta exige un mecanismo, tema de [C044](../B08-teoria-estructural-demografica/C044-potencial-de-movilizacion-popular.md), [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md) y [C104](../B14-guerra-revolucion-y-colapso/C104-guerras-civiles.md).
 
 **No sostiene** ninguna lectura de bienestar a partir del Gini solo. Una sociedad en la que todos se empobrecen a la mitad conserva su Gini intacto. Una sociedad en la que todos mejoran y los ricos mejoran más lo ve subir. La desigualdad relativa y el nivel de vida son dos variables, y un informe que entregue la primera debe entregar también la segunda.
 
 ## 🌎 Desde Chile y América Latina
 
-América Latina figura de manera persistente entre las regiones de mayor desigualdad de ingreso del mundo, y la profundidad temporal de ese hecho es objeto de una discusión viva. Una interpretación muy influyente remonta el patrón a instituciones coloniales de trabajo y de propiedad. Jeffrey Williamson ha argumentado, con tablas sociales y series de rentas y salarios, que la región no era excepcionalmente desigual antes de finales del siglo XIX en comparación con otras sociedades preindustriales y que el rasgo distintivo es posterior, en parte porque América Latina no participó de la misma manera en la gran compresión del siglo XX (Williamson, 2010). Otros autores defienden un origen más temprano. La disputa es un buen ejercicio, porque obliga a preguntar respecto de qué comparación y con qué fuentes. El vínculo con los orígenes coloniales se examina en C117.
+América Latina figura de manera persistente entre las regiones de mayor desigualdad de ingreso del mundo, y la profundidad temporal de ese hecho es objeto de una discusión viva. Una interpretación muy influyente remonta el patrón a instituciones coloniales de trabajo y de propiedad. Jeffrey Williamson ha argumentado, con tablas sociales y series de rentas y salarios, que la región no era excepcionalmente desigual antes de finales del siglo XIX en comparación con otras sociedades preindustriales y que el rasgo distintivo es posterior, en parte porque América Latina no participó de la misma manera en la gran compresión del siglo XX (Williamson, 2010). Otros autores defienden un origen más temprano. La disputa es un buen ejercicio, porque obliga a preguntar respecto de qué comparación y con qué fuentes. El vínculo con los orígenes coloniales se examina en [C117](../B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md).
 
 Para Chile, Javier Rodríguez Weber construyó una reconstrucción de largo plazo de la distribución del ingreso desde 1850 y la integró en una historia de economía política en la que cambios de modelo de desarrollo, ciclos exportadores y correlaciones de fuerza entre actores se reflejan en movimientos de la desigualdad (Rodríguez Weber, 2017). Es la lectura indicada para quien quiera aplicar esta clase a una serie nacional, y conviene leerla prestando atención a cómo se construyen los ingresos de cada categoría en cada periodo.
 
@@ -409,7 +397,7 @@ La ficha del taller se evalúa con esta rúbrica:
 - Gini, C. (1912). *Variabilità e mutabilità*. Tipografia di Paolo Cuppini. — Origen de la diferencia media. Interesa como documento; para aprender la técnica conviene Cowell.
 - Lorenz, M. O. (1905). *Methods of Measuring the Concentration of Wealth*. Publications of the American Statistical Association. — Artículo breve y legible donde se propone la curva. Leer la crítica a los métodos anteriores.
 - Milanovic, B., Lindert, P. H., Williamson, J. G. (2011). *Pre-Industrial Inequality*. The Economic Journal. — Tablas sociales y frontera de desigualdad posible. Leer cómo se construye una tabla antes de usar sus resultados.
-- Pareto, V. (1896). *Cours d'économie politique*. F. Rouge. — Regularidad de la cola superior. Leer la parte sobre la curva de los ingresos como antecedente de C075.
+- Pareto, V. (1896). *Cours d'économie politique*. F. Rouge. — Regularidad de la cola superior. Leer la parte sobre la curva de los ingresos como antecedente de [C075](../B03-matematicas-para-sistemas-sociales/C075-leyes-de-potencia-colas-pesadas-y-escalamiento.md).
 - Rodríguez Weber, J. (2017). *Desarrollo y desigualdad en Chile (1850-2009): historia de su economía política*. Centro de Investigaciones Diego Barros Arana. — Reconstrucción chilena de largo plazo. Leer primero el capítulo metodológico.
 - Scheidel, W. (2017). *The Great Leveler: Violence and the History of Inequality from the Stone Age to the Twenty-First Century*. Princeton University Press. — La tesis de la nivelación violenta. Leer la introducción preguntando qué observación la refutaría.
 - Theil, H. (1967). *Economics and Information Theory*. North-Holland. — Origen del índice descomponible. Leer el capítulo sobre desigualdad de ingresos.

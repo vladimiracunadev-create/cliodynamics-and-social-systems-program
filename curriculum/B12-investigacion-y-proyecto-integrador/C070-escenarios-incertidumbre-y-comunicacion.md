@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** distinguir pronóstico, escenario y proyección, y escribir una página para público general en la que la incertidumbre no se pierda.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En febrero de 2010, la revista *Nature* publicó una carta breve de Peter Turchin. Sostenía que varios indicadores estructurales de Estados Unidos —salarios estancados, desigualdad creciente, sobreproducción de titulados, deuda— apuntaban a que la década que entonces comenzaba, la de 2010 a 2020, sería probablemente un período de inestabilidad creciente en Estados Unidos y Europa occidental (Turchin, 2010). El pronóstico se asociaba a un estallido en torno a 2020. El propio título era cauto, con un *may* en el centro.
+
+Sigue la vida de esa afirmación. En su versión original es algo parecido a una **proyección condicional**: dado un modelo estructural y la continuación de ciertas tendencias, el riesgo de inestabilidad en una ventana de unos diez años es mayor. Repetida en una entrevista, se vuelve un **pronóstico**: habrá inestabilidad alrededor de 2020. En un titular, se vuelve una **profecía fechada**: un científico predijo la crisis. Y después de 2020 y 2021, en no pocas notas de prensa, se vuelve **prueba de la teoría**: la predicción se cumplió.
+
+Cada paso añadió algo que no estaba. El primero quitó la condición. El segundo quitó la probabilidad. El tercero quitó la pregunta de qué habría contado como fallo. Si la década hubiese sido tranquila, ¿la proyección habría quedado refutada o se habría dicho que el riesgo era alto y no se materializó? Si no se fijaron de antemano el indicador, el umbral y la probabilidad, ambas salidas quedan disponibles. [C084](../B08-teoria-estructural-demografica/C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md) examina ese pronóstico en detalle; aquí interesa la mecánica de la transformación.
+
+Haz el ejercicio antes de seguir. Reescribe la afirmación de 2010 en una versión que **no pueda sufrir los tres deslizamientos**: con la condición dentro de la misma frase que la conclusión, con un número o un rango de probabilidad y con el resultado que la contaría como equivocada. Compara la longitud de tu versión con la del titular. Esa diferencia de longitud es el problema de esta clase.
+
 ## 🎯 Propósito
 
 En algún momento alguien que no ha leído tu informe te hará la única pregunta que le importa: «entonces, ¿qué va a pasar?». Puede ser una periodista, un diputado, un jurado o tu abuela. Lo que contestes en los treinta segundos siguientes es, para la mayor parte del mundo, tu investigación.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** pronósticos propios con una regla de puntuación propia cuando llega el desenlace.
 7. **Probar** una pieza de comunicación con lectores reales y corregirla según lo que entendieron.
 
-**Prerrequisitos:** Monte Carlo e incertidumbre (C053), señales de alerta temprana (C087), comparación de modelos (C069). Es afín la lectura del pronóstico hecho en 2010 (C084).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: tres líneas en un titular | 20 |
-| 2 | Conceptos: pronóstico, escenario, frecuencia natural, calidad de la evidencia | 25 |
-| 3 | Desarrollo: construir escenarios, errores de recepción, formatos, gráficos | 45 |
-| 4 | Ejemplo trabajado: una página para un concejo municipal | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del entregable | 15 |
-| Práctica | Escenarios en Python y prueba de lectura | 120 |
-
-## 🏛️ Caso de apertura
-
-En febrero de 2010, la revista *Nature* publicó una carta breve de Peter Turchin. Sostenía que varios indicadores estructurales de Estados Unidos —salarios estancados, desigualdad creciente, sobreproducción de titulados, deuda— apuntaban a que la década que entonces comenzaba, la de 2010 a 2020, sería probablemente un período de inestabilidad creciente en Estados Unidos y Europa occidental (Turchin, 2010). El pronóstico se asociaba a un estallido en torno a 2020. El propio título era cauto, con un *may* en el centro.
-
-Sigue la vida de esa afirmación. En su versión original es algo parecido a una **proyección condicional**: dado un modelo estructural y la continuación de ciertas tendencias, el riesgo de inestabilidad en una ventana de unos diez años es mayor. Repetida en una entrevista, se vuelve un **pronóstico**: habrá inestabilidad alrededor de 2020. En un titular, se vuelve una **profecía fechada**: un científico predijo la crisis. Y después de 2020 y 2021, en no pocas notas de prensa, se vuelve **prueba de la teoría**: la predicción se cumplió.
-
-Cada paso añadió algo que no estaba. El primero quitó la condición. El segundo quitó la probabilidad. El tercero quitó la pregunta de qué habría contado como fallo. Si la década hubiese sido tranquila, ¿la proyección habría quedado refutada o se habría dicho que el riesgo era alto y no se materializó? Si no se fijaron de antemano el indicador, el umbral y la probabilidad, ambas salidas quedan disponibles. C084 examina ese pronóstico en detalle; aquí interesa la mecánica de la transformación.
-
-Haz el ejercicio antes de seguir. Reescribe la afirmación de 2010 en una versión que **no pueda sufrir los tres deslizamientos**: con la condición dentro de la misma frase que la conclusión, con un número o un rango de probabilidad y con el resultado que la contaría como equivocada. Compara la longitud de tu versión con la del titular. Esa diferencia de longitud es el problema de esta clase.
+**Prerrequisitos:** Monte Carlo e incertidumbre ([C053](../B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md)), señales de alerta temprana ([C087](../B09-dinamica-de-sistemas-y-simulacion/C087-senales-de-alerta-temprana-y-puntos-de-inflexion.md)), comparación de modelos ([C069](../B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md)). Es afín la lectura del pronóstico hecho en 2010 ([C084](../B08-teoria-estructural-demografica/C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md)).
 
 ## 🧩 Conceptos clave
 
@@ -85,7 +73,7 @@ Haz el ejercicio antes de seguir. Reescribe la afirmación de 2010 en una versi�
 
 ### Qué autoriza cada tipo de evidencia
 
-No toda investigación puede emitir todo tipo de afirmación. Un torneo de modelos como el de C069, con habilidad demostrada fuera de muestra en muchas unidades, puede sostener **pronósticos probabilísticos a horizonte corto**, dentro del rango de condiciones en que fue evaluado. Un modelo dinámico calibrado con parámetros mal identificados, como los de C054, puede sostener **escenarios** y algunas proyecciones robustas, y no probabilidades. Un análisis de casos históricos bien documentado puede sostener **contrafactuales argumentados**, con su cadena explícita.
+No toda investigación puede emitir todo tipo de afirmación. Un torneo de modelos como el de [C069](../B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md), con habilidad demostrada fuera de muestra en muchas unidades, puede sostener **pronósticos probabilísticos a horizonte corto**, dentro del rango de condiciones en que fue evaluado. Un modelo dinámico calibrado con parámetros mal identificados, como los de [C054](../B09-dinamica-de-sistemas-y-simulacion/C054-calibracion-e-identificabilidad.md), puede sostener **escenarios** y algunas proyecciones robustas, y no probabilidades. Un análisis de casos históricos bien documentado puede sostener **contrafactuales argumentados**, con su cadena explícita.
 
 Karl Popper dedicó *The Poverty of Historicism* a combatir la idea de que las ciencias sociales puedan predecir el curso de la historia mediante leyes de desarrollo, distinguiendo esas profecías incondicionales de las predicciones condicionales y acotadas que sí consideraba científicas (Popper, 1957). No hace falta aceptar toda su filosofía para usar su distinción como regla de trabajo: **la condición forma parte de la afirmación y viaja con ella**.
 
@@ -109,7 +97,7 @@ flowchart TD
     I -->|No| K[Publicar con la etiqueta de condicional]
 ```
 
-Tres decisiones hacen o deshacen el resultado. **Elegir incertidumbres críticas** significa elegir aquellas que son a la vez muy inciertas y muy influyentes; el análisis de sensibilidad de C053 es la herramienta. **Nombrar descriptivamente** evita que los nombres hagan de probabilidades: «precio del cobre bajo, sin fondo de reserva» informa, «escenario catastrófico» predispone. Y **adjuntar un indicador temprano** convierte al escenario en algo útil: qué se vería en los próximos doce meses si el mundo estuviera yendo hacia allí.
+Tres decisiones hacen o deshacen el resultado. **Elegir incertidumbres críticas** significa elegir aquellas que son a la vez muy inciertas y muy influyentes; el análisis de sensibilidad de [C053](../B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md) es la herramienta. **Nombrar descriptivamente** evita que los nombres hagan de probabilidades: «precio del cobre bajo, sin fondo de reserva» informa, «escenario catastrófico» predispone. Y **adjuntar un indicador temprano** convierte al escenario en algo útil: qué se vería en los próximos doce meses si el mundo estuviera yendo hacia allí.
 
 ### Cómo se entienden mal
 
@@ -121,7 +109,7 @@ La tercera: **las palabras de probabilidad no tienen valor estable**. «Posible�
 
 ### Frecuencias naturales
 
-Gerd Gigerenzer y Ulrich Hoffrage mostraron que el desempeño de las personas en problemas de razonamiento bayesiano mejora de manera sustancial cuando la información se presenta como frecuencias naturales en lugar de probabilidades condicionales (Gigerenzer y Hoffrage, 1995). El cálculo de la alarma de C087 es un ejemplo: «sensibilidad 0,83, falsas alarmas 0,30, tasa base 0,04» se vuelve «de cada 100 ciudades, 4 tendrán disturbios; avisaremos en unas 3 de ellas y también en unas 29 de las 96 que estarán tranquilas».
+Gerd Gigerenzer y Ulrich Hoffrage mostraron que el desempeño de las personas en problemas de razonamiento bayesiano mejora de manera sustancial cuando la información se presenta como frecuencias naturales en lugar de probabilidades condicionales (Gigerenzer y Hoffrage, 1995). El cálculo de la alarma de [C087](../B09-dinamica-de-sistemas-y-simulacion/C087-senales-de-alerta-temprana-y-puntos-de-inflexion.md) es un ejemplo: «sensibilidad 0,83, falsas alarmas 0,30, tasa base 0,04» se vuelve «de cada 100 ciudades, 4 tendrán disturbios; avisaremos en unas 3 de ellas y también en unas 29 de las 96 que estarán tranquilas».
 
 La receta tiene cuatro pasos: elegir una población redonda, repartirla según la tasa base, aplicar a cada grupo la tasa que le corresponde y leer la respuesta contando. Y una regla de higiene: **mantener la misma población de referencia en todo el texto**. Pasar de «3 de cada 100» a «1 de cada 8» en el párrafo siguiente deshace la ventaja.
 
@@ -138,14 +126,14 @@ David Spiegelhalter, Mike Pearson e Ian Short revisaron formas de visualizar inc
 1. El título dice qué tipo de afirmación es: «Cuatro escenarios», «Simulación bajo supuestos», «Pronóstico con probabilidad».
 2. La línea observada y la simulada se distinguen sin leer la leyenda, y hay una marca donde termina lo observado.
 3. Ninguna línea simulada se dibuja más gruesa que las demás si no es más probable.
-4. Si hay banda, el pie dice de qué es la banda, con palabras de C053: el 80 % de las corridas bajo estos supuestos.
+4. Si hay banda, el pie dice de qué es la banda, con palabras de [C053](../B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md): el 80 % de las corridas bajo estos supuestos.
 5. El gráfico debe entenderse en blanco y negro y por alguien que no distingue rojo de verde: diferencia con forma de línea y rótulos directos.
 
 ### Ponerse a prueba
 
 Philip Tetlock siguió durante años miles de predicciones políticas de expertos y encontró que su desempeño promedio era modesto, frecuentemente superado por reglas simples, y que la fama y la confianza no eran buenos indicadores de acierto (Tetlock, 2005). La implicación para un investigador es incómoda y liberadora: si vas a pronosticar, **registra y puntúa**.
 
-Puntuar exige una regla propia, es decir, una en la que la mejor estrategia sea decir lo que realmente crees. Tilmann Gneiting y Adrian Raftery dan el tratamiento general (Gneiting y Raftery, 2007); el puntaje de Brier que usaste en C069 es suficiente. Una hoja con veinte pronósticos sobre tu región, fechados, con probabilidad y criterio de resolución, revisada dos años después, enseña más sobre tu propia calibración que cualquier curso.
+Puntuar exige una regla propia, es decir, una en la que la mejor estrategia sea decir lo que realmente crees. Tilmann Gneiting y Adrian Raftery dan el tratamiento general (Gneiting y Raftery, 2007); el puntaje de Brier que usaste en [C069](../B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md) es suficiente. Una hoja con veinte pronósticos sobre tu región, fechados, con probabilidad y criterio de resolución, revisada dos años después, enseña más sobre tu propia calibración que cualquier curso.
 
 ### La prueba de lectura
 
@@ -155,7 +143,7 @@ El último paso cuesta quince minutos. Entrega tu página a tres personas que no
 
 ![Ejemplo trabajado de C070](../../assets/diagramas/clases/C070-ejemplo.svg)
 
-Un concejo municipal **ficticio**, en una comuna minera, pide una página sobre la pregunta: ¿puede el municipio sostener su programa de salud primaria en los próximos cinco años? Todas las cifras son inventadas. Partimos de un modelo de reservas como el de C053.
+Un concejo municipal **ficticio**, en una comuna minera, pide una página sobre la pregunta: ¿puede el municipio sostener su programa de salud primaria en los próximos cinco años? Todas las cifras son inventadas. Partimos de un modelo de reservas como el de [C053](../B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md).
 
 **Paso 1. Separar lo predeterminado de lo incierto.** Predeterminado, a efectos prácticos: la población mayor de 65 años crecerá, porque esas personas ya viven en la comuna. Incierto menor: inflación de insumos. Incierto crítico, según el análisis de sensibilidad: la transferencia ligada a la actividad minera y la renovación de un convenio con el servicio de salud.
 
@@ -272,7 +260,7 @@ Por último, **la memoria política de la predicción**. En sociedades que vivie
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de cuatro): la página.** Cada integrante llega con los resultados de su C069. En 40 minutos redacta una página para público no técnico, con escenarios o pronóstico según lo que su evidencia autorice, y un gráfico hecho a mano o en computador. En 40 minutos, la somete a la prueba de lectura con los otros tres, que no conocen su proyecto en detalle, con las cuatro preguntas del desarrollo. En los últimos 40 la corrige y la vuelve a probar con una persona de otro grupo. **Entregable del bloque, pieza 4:** la página final, la primera versión, las respuestas textuales de los lectores y media página sobre qué cambió y por qué.
+**Taller (120 minutos, en grupos de cuatro): la página.** Cada integrante llega con los resultados de su [C069](../B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md). En 40 minutos redacta una página para público no técnico, con escenarios o pronóstico según lo que su evidencia autorice, y un gráfico hecho a mano o en computador. En 40 minutos, la somete a la prueba de lectura con los otros tres, que no conocen su proyecto en detalle, con las cuatro preguntas del desarrollo. En los últimos 40 la corrige y la vuelve a probar con una persona de otro grupo. **Entregable del bloque, pieza 4:** la página final, la primera versión, las respuestas textuales de los lectores y media página sobre qué cambió y por qué.
 
 **Ejercicio 1 (básico).** Clasifica: (a) «Hay un 15 % de probabilidad de un cambio de gabinete mayor antes del 30 de junio, definido como la salida de tres o más ministros en una semana»; (b) «Si la sequía se prolonga tres años más y no se construyen desaladoras, el racionamiento alcanzaría a la capital»; (c) «Con la fecundidad y la migración de este año mantenidas, la población llegaría a tal cifra en 2050»; (d) «Sin la caída del salitre, la reforma tributaria se habría postergado».
 
@@ -310,7 +298,7 @@ Ana: errores $0{,}01$, $0{,}81$, $0{,}81$, $0{,}01$; Brier $0{,}41$. Bruno: erro
 
 </details>
 
-**Ejercicio 5 (avanzado).** Tu torneo de C069 dio un resultado no concluyente sobre el efecto de caídas fiscales en golpes. Una periodista te pide «la conclusión en dos frases». Escribe las dos frases y explica qué dos frases alternativas evitarías y por qué.
+**Ejercicio 5 (avanzado).** Tu torneo de [C069](../B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md) dio un resultado no concluyente sobre el efecto de caídas fiscales en golpes. Una periodista te pide «la conclusión en dos frases». Escribe las dos frases y explica qué dos frases alternativas evitarías y por qué.
 
 <details>
 <summary>Solución</summary>

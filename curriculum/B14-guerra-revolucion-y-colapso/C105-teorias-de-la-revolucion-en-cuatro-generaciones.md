@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** recorrer las grandes teorías de la revolución y diseñar una comparación que incluya los casos en que no la hubo.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+El 18 de septiembre de 1810, un cabildo abierto reunido en Santiago formó una junta de gobierno que juró fidelidad a Fernando VII. En Caracas, en Buenos Aires y en Bogotá, ese mismo año, se habían formado o se formaban juntas con fórmulas emparentadas. Ninguna de esas ceremonias se presentó, en su origen inmediato, como el comienzo de un orden social nuevo. Quince años después, la monarquía había perdido casi todo su imperio continental americano, la soberanía se predicaba de naciones, se habían redactado constituciones, abolido títulos y tribunales, iniciado procesos de abolición de la esclavitud y arruinado o reconfigurado una parte considerable de las élites coloniales.
+
+¿Fue una revolución? François-Xavier Guerra sostuvo que sí, y en un sentido profundo: una mutación en los lenguajes políticos, en la idea de soberanía y en las formas de sociabilidad, desencadenada por la crisis de 1808 y común a España y América (Guerra, 1992). Quien mida revolución por la transformación de la estructura de clases y de la propiedad responderá con mucha más cautela: en gran parte del continente, la tierra siguió concentrada, el tributo indígena reapareció bajo otros nombres en varios países y la servidumbre rural persistió. Y quien la mida por la toma violenta del poder por actores excluidos encontrará que, con excepciones importantes, fueron élites criollas y jefes militares quienes terminaron gobernando.
+
+Ahora pon el caso bajo presión comparativa. La crisis de autoridad de 1808 fue común a todos los dominios. Sin embargo, el virreinato del Perú se mantuvo en lo sustancial bajo control realista hasta la llegada de ejércitos desde el sur y desde el norte, y Cuba siguió siendo española durante el resto de la vida de casi todos los protagonistas. Cualquier teoría que explique Caracas y Buenos Aires por la crisis imperial debe explicar Lima y La Habana con la misma crisis presente.
+
+Antes de seguir, escribe qué variable o combinación de variables propondrías para separar esos casos, y marca si la conocías antes de saber cómo terminaron. Esa marca es el problema central de la clase.
+
 ## 🎯 Propósito
 
 Pocas preguntas han producido tanta teoría con tan pocos casos. Inglaterra en la década de 1640, Francia en 1789, Haití en 1791, México en 1910, Rusia en 1917, China hasta 1949, Cuba en 1959, Irán en 1979: la lista canónica cabe en una página, y sobre ella se han levantado cuatro generaciones de explicaciones. Esta clase recorre esas generaciones como una secuencia de problemas. Cada una nació porque la anterior no podía responder algo, y cada una dejó sin resolver lo que motivó a la siguiente.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** qué puede pronosticarse sobre inestabilidad política y qué no.
 7. **Argumentar** en qué sentidos las independencias hispanoamericanas fueron revolución.
 
-**Prerrequisitos:** causalidad y mecanismos (C004), teoría estructural-demográfica (C043), críticas y alternativas (C048) y la clase sobre guerras civiles (C104).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: cabildos leales en 1810 | 20 |
-| 2 | Conceptos: situación y resultado, soberanía múltiple, umbral, caso negativo | 25 |
-| 3 | Desarrollo: las cuatro generaciones y el problema de la prueba | 45 |
-| 4 | Ejemplo trabajado: la tabla que faltaba | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: diseño con casos negativos | 15 |
-| Práctica | Umbrales en Python y taller de arbitraje | 120 |
-
-## 🏛️ Caso de apertura
-
-El 18 de septiembre de 1810, un cabildo abierto reunido en Santiago formó una junta de gobierno que juró fidelidad a Fernando VII. En Caracas, en Buenos Aires y en Bogotá, ese mismo año, se habían formado o se formaban juntas con fórmulas emparentadas. Ninguna de esas ceremonias se presentó, en su origen inmediato, como el comienzo de un orden social nuevo. Quince años después, la monarquía había perdido casi todo su imperio continental americano, la soberanía se predicaba de naciones, se habían redactado constituciones, abolido títulos y tribunales, iniciado procesos de abolición de la esclavitud y arruinado o reconfigurado una parte considerable de las élites coloniales.
-
-¿Fue una revolución? François-Xavier Guerra sostuvo que sí, y en un sentido profundo: una mutación en los lenguajes políticos, en la idea de soberanía y en las formas de sociabilidad, desencadenada por la crisis de 1808 y común a España y América (Guerra, 1992). Quien mida revolución por la transformación de la estructura de clases y de la propiedad responderá con mucha más cautela: en gran parte del continente, la tierra siguió concentrada, el tributo indígena reapareció bajo otros nombres en varios países y la servidumbre rural persistió. Y quien la mida por la toma violenta del poder por actores excluidos encontrará que, con excepciones importantes, fueron élites criollas y jefes militares quienes terminaron gobernando.
-
-Ahora pon el caso bajo presión comparativa. La crisis de autoridad de 1808 fue común a todos los dominios. Sin embargo, el virreinato del Perú se mantuvo en lo sustancial bajo control realista hasta la llegada de ejércitos desde el sur y desde el norte, y Cuba siguió siendo española durante el resto de la vida de casi todos los protagonistas. Cualquier teoría que explique Caracas y Buenos Aires por la crisis imperial debe explicar Lima y La Habana con la misma crisis presente.
-
-Antes de seguir, escribe qué variable o combinación de variables propondrías para separar esos casos, y marca si la conocías antes de saber cómo terminaron. Esa marca es el problema central de la clase.
+**Prerrequisitos:** causalidad y mecanismos ([C004](../B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md)), teoría estructural-demográfica ([C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md)), críticas y alternativas ([C048](../B08-teoria-estructural-demografica/C048-criticas-y-alternativas-teoricas.md)) y la clase sobre guerras civiles ([C104](../B14-guerra-revolucion-y-colapso/C104-guerras-civiles.md)).
 
 ## 🧩 Conceptos clave
 
@@ -89,7 +77,7 @@ El aporte fue reconocer regularidades de secuencia, algunas todavía útiles: la
 
 ### Segunda generación: modernización y tensión
 
-Entre los años cincuenta y setenta, la respuesta se buscó en desequilibrios sociales y psicológicos producidos por el cambio. James Davies formuló la curva en J: la revolución sería probable cuando un periodo prolongado de mejora es seguido por una reversión brusca que abre una brecha entre expectativas y realidad (Davies, 1962). Chalmers Johnson la pensó como respuesta a una desincronización entre valores y entorno en un sistema social (Johnson, 1966). Gurr, visto en C104, generalizó la privación relativa.
+Entre los años cincuenta y setenta, la respuesta se buscó en desequilibrios sociales y psicológicos producidos por el cambio. James Davies formuló la curva en J: la revolución sería probable cuando un periodo prolongado de mejora es seguido por una reversión brusca que abre una brecha entre expectativas y realidad (Davies, 1962). Chalmers Johnson la pensó como respuesta a una desincronización entre valores y entorno en un sistema social (Johnson, 1966). Gurr, visto en [C104](../B14-guerra-revolucion-y-colapso/C104-guerras-civiles.md), generalizó la privación relativa.
 
 Tilly formuló la objeción decisiva desde dentro del periodo: el descontento es mucho más común que la revolución, y lo que distingue a los episodios es la capacidad de grupos organizados para movilizar recursos y disputar el poder, junto con la estructura de oportunidades y de represión (Tilly, 1978). El problema abierto de esta generación fue que sus variables centrales se inferían con facilidad del resultado y no explicaban la organización ni el Estado.
 
@@ -97,7 +85,7 @@ Tilly formuló la objeción decisiva desde dentro del periodo: el descontento es
 
 Theda Skocpol reordenó el campo. Comparó Francia, Rusia y China, con casos de contraste donde no hubo revolución social, y argumentó que las revoluciones sociales no se «hacen»: ocurren cuando un Estado agrario sometido a presión militar internacional no puede extraer recursos adicionales porque clases dominantes con capacidad de veto se lo impiden, el aparato se quiebra y campesinados con autonomía organizativa pueden rebelarse (Skocpol, 1979). La frase del bloque anterior sobre cómo obtiene recursos quien gobierna se vuelve aquí el eje causal.
 
-Jack Goldstone añadió la demografía y la sincronía. En su modelo, el crecimiento sostenido de la población en sociedades agrarias poco flexibles produce a la vez inflación y tensión fiscal, competencia entre élites por posiciones escasas y empobrecimiento popular urbano y rural; la ruptura sobreviene cuando los tres procesos coinciden (Goldstone, 1991). Es la base de la teoría estructural-demográfica estudiada en B08.
+Jack Goldstone añadió la demografía y la sincronía. En su modelo, el crecimiento sostenido de la población en sociedades agrarias poco flexibles produce a la vez inflación y tensión fiscal, competencia entre élites por posiciones escasas y empobrecimiento popular urbano y rural; la ruptura sobreviene cuando los tres procesos coinciden (Goldstone, 1991). Es la base de la teoría estructural-demográfica estudiada en [B08](../B08-teoria-estructural-demografica/README.md).
 
 Las críticas fueron de tres tipos: la exclusión de la agencia, de las ideas y de la cultura; la dificultad de aplicar el modelo a revoluciones urbanas o contra Estados que no eran agrarios; y un problema de diseño que Barbara Geddes hizo explícito, al mostrar que elegir los casos en función del resultado puede sostener conclusiones que se debilitan cuando se amplía la muestra con países que cumplían las condiciones (Geddes, 1990).
 
@@ -124,7 +112,7 @@ flowchart TD
 
 ¿Puede anticiparse la inestabilidad política? El proyecto conocido como Political Instability Task Force publicó un modelo que clasificaba con considerable acierto, con dos años de anticipación, inicios de episodios de inestabilidad grave —guerras civiles, quiebres de régimen, genocidios— usando pocas variables, entre las que destacaba el tipo de régimen, en particular democracias parciales con faccionalismo, junto a mortalidad infantil, conflictos en países vecinos y discriminación estatal (Goldstone et al., 2010).
 
-Hay que leer ese resultado con la disciplina de C104. El objeto pronosticado es una categoría amplia, no «una revolución». Buena parte del desempeño se obtiene en comparaciones entre países muy distintos, y distinguir qué año estallará un país ya clasificado como vulnerable es más difícil. Y los modelos estructurales identifican riesgo de fondo, mientras que las cascadas de Kuran sitúan el momento en variables que no se observan de antemano. Ambas cosas pueden ser verdaderas.
+Hay que leer ese resultado con la disciplina de [C104](../B14-guerra-revolucion-y-colapso/C104-guerras-civiles.md). El objeto pronosticado es una categoría amplia, no «una revolución». Buena parte del desempeño se obtiene en comparaciones entre países muy distintos, y distinguir qué año estallará un país ya clasificado como vulnerable es más difícil. Y los modelos estructurales identifican riesgo de fondo, mientras que las cascadas de Kuran sitúan el momento en variables que no se observan de antemano. Ambas cosas pueden ser verdaderas.
 
 ### El eslabón coercitivo
 
@@ -132,11 +120,11 @@ Si hubiera que elegir una sola variable en la que convergen las generaciones ter
 
 Ponerlo en el centro tiene tres ventajas empíricas. Es observable con cierta precisión temporal: órdenes incumplidas, deserciones, unidades acuarteladas, declaraciones de mandos. Admite variación dentro de un mismo caso, entre regimientos, armas o guarniciones, lo que multiplica las observaciones disponibles sin inventar revoluciones nuevas. Y genera predicciones arriesgadas, por ejemplo que la desobediencia sea mayor en unidades reclutadas localmente y enviadas a reprimir a su propia región que en unidades traídas de fuera.
 
-El caso conductor se deja leer así. Los ejércitos realistas en América estuvieron compuestos en gran proporción por americanos, de modo que la cuestión de su lealtad fue la cuestión misma de la guerra. El pronunciamiento de Rafael del Riego en enero de 1820, con tropas concentradas en Andalucía para embarcarse hacia el Río de la Plata, fue una defección en la península que alteró de manera decisiva el equilibrio americano: la gran expedición no zarpó y el retorno de la Constitución reordenó los cálculos de oficiales realistas en México, donde Agustín de Iturbide pasó en 1821 de combatir la insurgencia a encabezar la independencia. Una teoría que solo mida condiciones estructurales en América no puede fechar ese giro. Una que solo mida decisiones de oficiales no puede explicar por qué esas decisiones encontraron un imperio tan poco capaz de sustituirlos. La clase sobre golpes, C106, estudia qué ocurre cuando la defección se vuelve ella misma la forma de tomar el poder.
+El caso conductor se deja leer así. Los ejércitos realistas en América estuvieron compuestos en gran proporción por americanos, de modo que la cuestión de su lealtad fue la cuestión misma de la guerra. El pronunciamiento de Rafael del Riego en enero de 1820, con tropas concentradas en Andalucía para embarcarse hacia el Río de la Plata, fue una defección en la península que alteró de manera decisiva el equilibrio americano: la gran expedición no zarpó y el retorno de la Constitución reordenó los cálculos de oficiales realistas en México, donde Agustín de Iturbide pasó en 1821 de combatir la insurgencia a encabezar la independencia. Una teoría que solo mida condiciones estructurales en América no puede fechar ese giro. Una que solo mida decisiones de oficiales no puede explicar por qué esas decisiones encontraron un imperio tan poco capaz de sustituirlos. La clase sobre golpes, [C106](../B14-guerra-revolucion-y-colapso/C106-golpes-de-estado-y-quiebre-democratico.md), estudia qué ocurre cuando la defección se vuelve ella misma la forma de tomar el poder.
 
 ### Frontera: qué contaría como progreso
 
-Con cuatro generaciones acumuladas, el riesgo actual es la teoría que lo incluye todo. Una explicación que menciona Estado, élites, demografía, redes, ideas, emociones, liderazgo y contexto internacional no puede perder contra ningún caso. El progreso tendría tres señales: predicciones que excluyan combinaciones observables; desempeño fuera de la muestra con que se construyó la teoría; y mecanismos que funcionen en otra escala, por ejemplo que un modelo de defección de fuerzas armadas prediga qué unidades concretas desobedecerán. Esta última dirección conecta con la clase siguiente sobre golpes y con la de contagio, C108.
+Con cuatro generaciones acumuladas, el riesgo actual es la teoría que lo incluye todo. Una explicación que menciona Estado, élites, demografía, redes, ideas, emociones, liderazgo y contexto internacional no puede perder contra ningún caso. El progreso tendría tres señales: predicciones que excluyan combinaciones observables; desempeño fuera de la muestra con que se construyó la teoría; y mecanismos que funcionen en otra escala, por ejemplo que un modelo de defección de fuerzas armadas prediga qué unidades concretas desobedecerán. Esta última dirección conecta con la clase siguiente sobre golpes y con la de contagio, [C108](../B14-guerra-revolucion-y-colapso/C108-contagio-regional-y-olas-de-protesta.md).
 
 ## 🧮 Ejemplo trabajado
 

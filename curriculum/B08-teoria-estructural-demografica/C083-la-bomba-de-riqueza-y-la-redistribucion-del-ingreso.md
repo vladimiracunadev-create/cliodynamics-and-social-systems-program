@@ -23,11 +23,23 @@
 > **Al terminar vas a poder** calcular cómo cambió el reparto del ingreso entre grupos, proponer causas posibles y distinguir qué parte del argumento está probada.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En 1549, mientras un levantamiento en el suroeste protestaba contra la reforma religiosa, miles de personas se congregaron en Mousehold Heath, a las afueras de Norwich, encabezadas por Robert Kett. Entre sus agravios figuraban cercamientos, rentas, el uso de los comunales por señores que los sobrecargaban con su propio ganado y abusos de funcionarios locales. La rebelión fue aplastada en agosto y Kett, ahorcado.
+
+El episodio ocurre dentro de un movimiento de fondo. Durante el siglo XVI y la primera mitad del XVII, la población inglesa creció con fuerza, los precios de los alimentos se multiplicaron y la tierra se volvió un activo mucho más valioso. Los propietarios que podían ajustar rentas, convertir tenencias consuetudinarias en arrendamientos a precio de mercado o cercar terrenos captaron gran parte de esa valorización. Quienes vivían sobre todo de jornales vieron caer el poder de compra de su jornada, con las reservas sobre magnitud discutidas en [C044](../B08-teoria-estructural-demografica/C044-potencial-de-movilizacion-popular.md).
+
+Véase el proceso como lo vería un contador. Sea una aldea cuyo producto agrícola crece 20 % en medio siglo mientras su población crece 50 %. El producto por habitante ya ha caído. Si, además, la fracción del producto que se paga como renta pasa de un cuarto a algo más de un tercio, el ingreso por habitante de quienes trabajan la tierra cae mucho más que el promedio, y el ingreso total de los propietarios sube mucho más que el producto. **Dos procesos distintos, saturación demográfica y cambio en la participación, se suman sobre la misma gente.** La bomba de riqueza es el segundo.
+
+Qué movió esa participación es la pregunta disputada. Una respuesta es que la abundancia de brazos eleva por sí sola la renta de la tierra. Otra es que los señores usaron poder jurídico y político para reescribir derechos. Robert Allen, estudiando los cercamientos en los Midlands del sur, argumentó que buena parte de su efecto consistió en redistribuir ingreso desde agricultores hacia propietarios, con ganancias de eficiencia menores de lo que la historiografía optimista suponía (Allen, 1992). Si Allen tiene razón para su región, hubo bomba en sentido estricto: transferencia, más que creación.
+
+La Francia del siglo XVIII ofrece otra combinación, con presión sobre la tierra, renta en alza, derechos señoriales, diezmos e impuestos con exenciones para los privilegiados. Antes de seguir, escribe qué tres columnas necesitarías en una hoja de cálculo para decidir, en una provincia francesa entre 1730 y 1789, cuánto del deterioro campesino se debió a la población y cuánto a la redistribución.
+
 ## 🎯 Propósito
 
-C045 estudió qué ocurre cuando hay demasiados aspirantes para las posiciones disponibles y dejó pendiente una pregunta: ¿con qué se paga el crecimiento de una élite? Una familia no se vuelve rica por decreto. Si el producto total crece poco y la porción de la cima crece mucho, alguien está recibiendo una porción menor.
+[C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md) estudió qué ocurre cuando hay demasiados aspirantes para las posiciones disponibles y dejó pendiente una pregunta: ¿con qué se paga el crecimiento de una élite? Una familia no se vuelve rica por decreto. Si el producto total crece poco y la porción de la cima crece mucho, alguien está recibiendo una porción menor.
 
-Turchin ha dado a ese proceso un nombre memorable, la **bomba de riqueza** (*wealth pump*): un conjunto de condiciones bajo las cuales el ingreso se transfiere de forma sostenida desde quienes viven de su trabajo hacia quienes viven de la propiedad o de posiciones de mando (Turchin, 2023). La imagen une dos componentes de la teoría estructural-demográfica que hasta aquí hemos tratado por separado. La misma transferencia deprime el ingreso popular, lo que eleva el potencial de movilización de C044, y enriquece a la cima, lo que multiplica a los aspirantes de C045. Un solo flujo alimenta dos presiones.
+Turchin ha dado a ese proceso un nombre memorable, la **bomba de riqueza** (*wealth pump*): un conjunto de condiciones bajo las cuales el ingreso se transfiere de forma sostenida desde quienes viven de su trabajo hacia quienes viven de la propiedad o de posiciones de mando (Turchin, 2023). La imagen une dos componentes de la teoría estructural-demográfica que hasta aquí hemos tratado por separado. La misma transferencia deprime el ingreso popular, lo que eleva el potencial de movilización de [C044](../B08-teoria-estructural-demografica/C044-potencial-de-movilizacion-popular.md), y enriquece a la cima, lo que multiplica a los aspirantes de [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md). Un solo flujo alimenta dos presiones.
 
 La decisión de investigación que esta clase habilita es: **cuantificar una redistribución del ingreso entre grupos a partir de identidades contables, atribuirla entre causas candidatas y determinar qué parte del argumento político se sigue de ella y qué parte requiere evidencia adicional**. Para eso hay que dominar tres cosas: la aritmética de participaciones, la disputa sobre su medición y la diferencia entre describir quién ganó y explicar por qué hubo conflicto.
 
@@ -44,31 +56,7 @@ Al finalizar la clase podrás:
 5. **Simular** un modelo didáctico de bomba con retroalimentación y localizar el parámetro que decide su estabilidad.
 6. **Formular** qué evidencia se necesita para pasar de «hubo redistribución» a «la redistribución aumentó el riesgo político».
 
-**Prerrequisitos:** C043, C044 y C045; desigualdad y concentración (C017); inflación y salarios reales (C032); pobreza, desigualdad y movilidad (C033).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: cercamientos y rentas en Inglaterra | 20 |
-| 2 | Conceptos: participación, salario relativo, ingreso de élite por cabeza | 25 |
-| 3 | Desarrollo: genealogía, mecanismo, medición, rivales, frontera | 45 |
-| 4 | Ejemplo trabajado: contabilidad de dos fechas ficticias | 25 |
-| 5 | Balance de evidencia y lectura chilena | 20 |
-| 6 | Cierre: asignación del taller de doble estimación | 15 |
-| Práctica | Modelo de bomba en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-En 1549, mientras un levantamiento en el suroeste protestaba contra la reforma religiosa, miles de personas se congregaron en Mousehold Heath, a las afueras de Norwich, encabezadas por Robert Kett. Entre sus agravios figuraban cercamientos, rentas, el uso de los comunales por señores que los sobrecargaban con su propio ganado y abusos de funcionarios locales. La rebelión fue aplastada en agosto y Kett, ahorcado.
-
-El episodio ocurre dentro de un movimiento de fondo. Durante el siglo XVI y la primera mitad del XVII, la población inglesa creció con fuerza, los precios de los alimentos se multiplicaron y la tierra se volvió un activo mucho más valioso. Los propietarios que podían ajustar rentas, convertir tenencias consuetudinarias en arrendamientos a precio de mercado o cercar terrenos captaron gran parte de esa valorización. Quienes vivían sobre todo de jornales vieron caer el poder de compra de su jornada, con las reservas sobre magnitud discutidas en C044.
-
-Véase el proceso como lo vería un contador. Sea una aldea cuyo producto agrícola crece 20 % en medio siglo mientras su población crece 50 %. El producto por habitante ya ha caído. Si, además, la fracción del producto que se paga como renta pasa de un cuarto a algo más de un tercio, el ingreso por habitante de quienes trabajan la tierra cae mucho más que el promedio, y el ingreso total de los propietarios sube mucho más que el producto. **Dos procesos distintos, saturación demográfica y cambio en la participación, se suman sobre la misma gente.** La bomba de riqueza es el segundo.
-
-Qué movió esa participación es la pregunta disputada. Una respuesta es que la abundancia de brazos eleva por sí sola la renta de la tierra. Otra es que los señores usaron poder jurídico y político para reescribir derechos. Robert Allen, estudiando los cercamientos en los Midlands del sur, argumentó que buena parte de su efecto consistió en redistribuir ingreso desde agricultores hacia propietarios, con ganancias de eficiencia menores de lo que la historiografía optimista suponía (Allen, 1992). Si Allen tiene razón para su región, hubo bomba en sentido estricto: transferencia, más que creación.
-
-La Francia del siglo XVIII ofrece otra combinación, con presión sobre la tierra, renta en alza, derechos señoriales, diezmos e impuestos con exenciones para los privilegiados. Antes de seguir, escribe qué tres columnas necesitarías en una hoja de cálculo para decidir, en una provincia francesa entre 1730 y 1789, cuánto del deterioro campesino se debió a la población y cuánto a la redistribución.
+**Prerrequisitos:** [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md), [C044](../B08-teoria-estructural-demografica/C044-potencial-de-movilizacion-popular.md) y [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md); desigualdad y concentración ([C017](../B03-matematicas-para-sistemas-sociales/C017-desigualdad-y-concentracion.md)); inflación y salarios reales ([C032](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md)); pobreza, desigualdad y movilidad ([C033](../B06-economia-historica-y-fragilidad-fiscal/C033-pobreza-desigualdad-y-movilidad.md)).
 
 ## 🧩 Conceptos clave
 
@@ -92,7 +80,7 @@ La idea de que el crecimiento demográfico redistribuye hacia los propietarios d
 
 Una segunda línea es la medición moderna de la concentración con registros tributarios. Thomas Piketty y Emmanuel Saez reconstruyeron para Estados Unidos la participación de los ingresos más altos desde 1913 y mostraron una curva en U: alta antes de la Segunda Guerra, baja durante las décadas de posguerra y de nuevo en ascenso desde alrededor de 1980 (Piketty y Saez, 2003). Esa curva se convirtió en uno de los hechos organizadores de la discusión pública y es una de las entradas empíricas de la versión estadounidense de la TED (Turchin, 2016).
 
-La tercera es la historia de la nivelación. Claudia Goldin y Robert Margo documentaron la «gran compresión» de la estructura salarial estadounidense hacia mediados del siglo XX (Goldin y Margo, 1992). Walter Scheidel sostuvo, para la larga duración, que las reducciones grandes de la desigualdad han estado asociadas sobre todo a guerra de masas, revolución, colapso estatal y pandemias (Scheidel, 2017), una tesis que C118 audita. Para la TED la pregunta es directa: si la bomba solo se detiene con catástrofes, el ciclo termina mal por construcción; si puede detenerse con reformas, hay salida, que es el tema de C109.
+La tercera es la historia de la nivelación. Claudia Goldin y Robert Margo documentaron la «gran compresión» de la estructura salarial estadounidense hacia mediados del siglo XX (Goldin y Margo, 1992). Walter Scheidel sostuvo, para la larga duración, que las reducciones grandes de la desigualdad han estado asociadas sobre todo a guerra de masas, revolución, colapso estatal y pandemias (Scheidel, 2017), una tesis que [C118](../B16-replicaciones-y-controversias/C118-el-gran-nivelador.md) audita. Para la TED la pregunta es directa: si la bomba solo se detiene con catástrofes, el ciclo termina mal por construcción; si puede detenerse con reformas, hay salida, que es el tema de [C109](../B14-guerra-revolucion-y-colapso/C109-salidas-de-la-crisis.md).
 
 ### Mecanismo: un flujo, dos presiones y un bucle
 
@@ -132,7 +120,7 @@ La serie de Piketty y Saez (2003) mide ingreso fiscal declarado antes de impuest
 
 Gerald Auten y David Splinter, también con datos tributarios, llegaron a un resultado muy distinto. Con otro tratamiento de cambios en la ley tributaria, de la composición de los hogares y de la imputación del ingreso no declarado, estiman que la participación del 1 % en el ingreso nacional antes de impuestos subió unos pocos puntos entre 1979 y 2019, y que después de impuestos y transferencias subió bastante menos, del orden de uno a dos puntos (Auten y Splinter, 2024). Buena parte de la distancia entre ambos equipos proviene de supuestos sobre cómo se distribuye un ingreso que no se observa directamente, en particular el subdeclarado.
 
-Para un usuario de la TED, la moraleja tiene cuatro partes. Primera: **«antes o después de impuestos y transferencias» es una elección teórica**. Si el mecanismo pasa por el poder de mercado, interesa el ingreso antes de redistribución estatal; si pasa por el agravio material, interesa el disponible. Segunda: **la unidad importa**, porque cambios en matrimonio y tamaño de hogares mueven las participaciones por unidad tributaria. Tercera: **lo imputado debe propagarse como incertidumbre**, con ambas series dentro del análisis de sensibilidad de C047. Cuarta: **el salario relativo y la participación superior no son intercambiables**, porque la redistribución dentro de la masa salarial, hacia directivos por ejemplo, eleva la segunda sin reducir la participación total del trabajo.
+Para un usuario de la TED, la moraleja tiene cuatro partes. Primera: **«antes o después de impuestos y transferencias» es una elección teórica**. Si el mecanismo pasa por el poder de mercado, interesa el ingreso antes de redistribución estatal; si pasa por el agravio material, interesa el disponible. Segunda: **la unidad importa**, porque cambios en matrimonio y tamaño de hogares mueven las participaciones por unidad tributaria. Tercera: **lo imputado debe propagarse como incertidumbre**, con ambas series dentro del análisis de sensibilidad de [C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md). Cuarta: **el salario relativo y la participación superior no son intercambiables**, porque la redistribución dentro de la masa salarial, hacia directivos por ejemplo, eleva la segunda sin reducir la participación total del trabajo.
 
 En el terreno preindustrial los problemas son otros: rentas conocidas solo para propiedades que llevaban cuentas, pagos en especie, autoconsumo, derechos de uso sin precio. Las tablas sociales, que asignan ingresos estimados a grupos ocupacionales o estamentales, son el instrumento habitual. Su precisión aparente debe tomarse con cautela, porque el número de grupos y el ingreso asignado a cada uno son en parte supuestos.
 
@@ -367,7 +355,7 @@ El taller se evalúa con esta rúbrica:
 - Piketty, T., Saez, E., Zucman, G. (2018). *Distributional national accounts: Methods and estimates for the United States*. The Quarterly Journal of Economics. — Asignación del ingreso nacional completo. Leer lo relativo a imputaciones.
 - Auten, G., Splinter, D. (2024). *Income inequality in the United States: Using tax data to measure long-term trends*. Journal of Political Economy. — La estimación rival. Leer la conciliación con las series anteriores.
 - Goldin, C., Margo, R. A. (1992). *The Great Compression: The wage structure in the United States at mid-century*. The Quarterly Journal of Economics. — Un episodio de nivelación salarial. Leer preguntando qué parte fue política.
-- Scheidel, W. (2017). *The Great Leveler: Violence and the History of Inequality from the Stone Age to the Twenty-First Century*. Princeton University Press. — La tesis de la nivelación violenta. Leer la introducción y contrastar con C118.
+- Scheidel, W. (2017). *The Great Leveler: Violence and the History of Inequality from the Stone Age to the Twenty-First Century*. Princeton University Press. — La tesis de la nivelación violenta. Leer la introducción y contrastar con [C118](../B16-replicaciones-y-controversias/C118-el-gran-nivelador.md).
 - Lindert, P. H., Williamson, J. G. (2016). *Unequal Gains: American Growth and Inequality since 1700*. Princeton University Press. — Explicación multicausal de largo plazo. Leer los capítulos sobre el siglo XX.
 - Flores, I., Sanhueza, C., Atria, J., et al. (2020). *Top incomes in Chile: A historical perspective on income inequality, 1964–2017*. Review of Income and Wealth. — Series chilenas de ingresos altos. Leer la comparación con y sin beneficios retenidos.
 - Rodríguez Weber, J. E. (2017). *Desarrollo y desigualdad en Chile (1850–2009): historia de su economía política*. Centro de Investigaciones Diego Barros Arana. — Ciclos chilenos de desigualdad. Leer la periodización con la cronología política al lado.

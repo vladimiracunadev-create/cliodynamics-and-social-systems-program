@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** definir la unidad espacial de un análisis histórico y comprobar cuánto cambia el resultado si la defines de otra manera.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Un investigador quiere comparar la densidad de población de señoríos andinos con la de otras sociedades agropastoriles. Para los lupaqa dispone de la visita de Chucuito de 1567 (Diez de San Miguel, 1964). Toma la población que deduce de ella, con los cuidados de [C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md), traza un polígono alrededor de los siete pueblos principales de la orilla occidental del Titicaca y divide. Obtiene una densidad y la mete en una tabla comparativa.
+
+John Murra le habría hecho una objeción inmediata. Leyendo precisamente esa visita y otras, Murra argumentó que muchas sociedades andinas organizaban su economía mediante el control simultáneo de tierras en pisos ecológicos distintos y no contiguos: un núcleo en la sierra o el altiplano y «islas» de colonos permanentes en valles cálidos de la costa o en las tierras bajas orientales, donde obtenían maíz, ají, algodón, coca o madera. Llamó a ese patrón control vertical de un máximo de pisos ecológicos, y la imagen que quedó es la del archipiélago (Murra, 1975).
+
+Si Murra tiene razón, el polígono del investigador comete dos errores de signo opuesto. Cuenta en el numerador a personas que dependían de la provincia y residían a gran distancia, fuera del polígono, con lo que infla la densidad del núcleo. Y deja fuera del denominador las tierras de las islas, que eran parte de la base productiva. Si se añaden esas tierras dibujando un polígono grande que una el altiplano con la costa, se comete el error inverso: se incorporan miles de kilómetros cuadrados intermedios que los lupaqa no controlaban, y la densidad se desploma. **No existe un polígono continuo que represente bien a una unidad discontinua.**
+
+La situación cambia otra vez unos años después. El virrey Francisco de Toledo ordenó concentrar a la población indígena en pueblos de traza regular, las reducciones, en una operación de reasentamiento de enorme escala que Jeremy Mumford ha reconstruido (Mumford, 2012). Un mapa de asentamientos de 1590 puede mostrar pocos núcleos grandes donde uno de 1550 habría mostrado muchos pequeños. Quien infiera urbanización, o despoblamiento rural, comparando ambos, estará midiendo una política.
+
+La pregunta «¿cuán densa era la provincia?» no tiene, por tanto, una respuesta que anteceda a la definición de provincia. Tiene varias respuestas, una por definición, y el trabajo consiste en escoger la que corresponde a la teoría que se quiere contrastar.
+
 ## 🎯 Propósito
 
 Toda cifra histórica de población o de tributo es una cifra *de algún lugar*, y el lugar suele entrar en la base de datos como si fuera obvio. Se escribe «Chucuito», se busca Chucuito en un mapa actual, se toma un polígono distrital o provincial y se divide gente por kilómetros cuadrados. En esa secuencia de tres gestos se han tomado al menos tres decisiones historiográficas fuertes, ninguna de ellas registrada.
@@ -43,31 +55,7 @@ Al finalizar la clase podrás:
 6. **Criticar** un mapa histórico identificando qué decisiones de línea, color y omisión sostienen su mensaje.
 7. **Planificar** un análisis de sensibilidad a la delimitación para una afirmación cuantitativa regional.
 
-**Prerrequisitos:** fuentes primarias y secundarias (C007) y paneles sociedad-tiempo (C009). No se requiere experiencia con sistemas de información geográfica ni bibliotecas especializadas: los ejercicios se hacen a mano y con Python estándar.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: ¿cuán densa era la provincia de Chucuito? | 20 |
-| 2 | Conceptos: perímetro, red, jurisdicción, MAUP, interpolación | 25 |
-| 3 | Desarrollo: cartografía y poder, archipiélagos, reducciones, técnica, frontera | 45 |
-| 4 | Ejemplo trabajado: reasignar tributarios entre zonificaciones | 25 |
-| 5 | Balance de evidencia y fronteras latinoamericanas | 20 |
-| 6 | Cierre: taller de gaceta histórica | 15 |
-| Práctica | Simulación de zonificaciones en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-Un investigador quiere comparar la densidad de población de señoríos andinos con la de otras sociedades agropastoriles. Para los lupaqa dispone de la visita de Chucuito de 1567 (Diez de San Miguel, 1964). Toma la población que deduce de ella, con los cuidados de C007, traza un polígono alrededor de los siete pueblos principales de la orilla occidental del Titicaca y divide. Obtiene una densidad y la mete en una tabla comparativa.
-
-John Murra le habría hecho una objeción inmediata. Leyendo precisamente esa visita y otras, Murra argumentó que muchas sociedades andinas organizaban su economía mediante el control simultáneo de tierras en pisos ecológicos distintos y no contiguos: un núcleo en la sierra o el altiplano y «islas» de colonos permanentes en valles cálidos de la costa o en las tierras bajas orientales, donde obtenían maíz, ají, algodón, coca o madera. Llamó a ese patrón control vertical de un máximo de pisos ecológicos, y la imagen que quedó es la del archipiélago (Murra, 1975).
-
-Si Murra tiene razón, el polígono del investigador comete dos errores de signo opuesto. Cuenta en el numerador a personas que dependían de la provincia y residían a gran distancia, fuera del polígono, con lo que infla la densidad del núcleo. Y deja fuera del denominador las tierras de las islas, que eran parte de la base productiva. Si se añaden esas tierras dibujando un polígono grande que una el altiplano con la costa, se comete el error inverso: se incorporan miles de kilómetros cuadrados intermedios que los lupaqa no controlaban, y la densidad se desploma. **No existe un polígono continuo que represente bien a una unidad discontinua.**
-
-La situación cambia otra vez unos años después. El virrey Francisco de Toledo ordenó concentrar a la población indígena en pueblos de traza regular, las reducciones, en una operación de reasentamiento de enorme escala que Jeremy Mumford ha reconstruido (Mumford, 2012). Un mapa de asentamientos de 1590 puede mostrar pocos núcleos grandes donde uno de 1550 habría mostrado muchos pequeños. Quien infiera urbanización, o despoblamiento rural, comparando ambos, estará midiendo una política.
-
-La pregunta «¿cuán densa era la provincia?» no tiene, por tanto, una respuesta que anteceda a la definición de provincia. Tiene varias respuestas, una por definición, y el trabajo consiste en escoger la que corresponde a la teoría que se quiere contrastar.
+**Prerrequisitos:** fuentes primarias y secundarias ([C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md)) y paneles sociedad-tiempo ([C009](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md)). No se requiere experiencia con sistemas de información geográfica ni bibliotecas especializadas: los ejercicios se hacen a mano y con Python estándar.
 
 ## 🧩 Conceptos clave
 
@@ -137,13 +125,13 @@ $$
 
 Todo el contenido está en los pesos. Con ponderación por superficie, $w_{ij}$ es la fracción del área de $i$ que cae en $j$, lo que supone densidad uniforme dentro de $i$: un supuesto casi siempre falso en los Andes, donde la gente se concentra en valles y orillas. La alternativa es la ponderación dasimétrica, que usa información auxiliar, como suelo cultivable, altitud o ubicación de sitios, para repartir donde pudo haber gente. La fórmula conserva totales en ambos casos, y esa es su principal comprobación: si la suma de destino no iguala a la de origen, hay un error.
 
-Para variables intensivas, como la proporción de forasteros, se interpolan por separado numerador y denominador y se divide al final. Interpolar la tasa directamente es incorrecto por la misma razón que lo era promediar tasas en C009.
+Para variables intensivas, como la proporción de forasteros, se interpolan por separado numerador y denominador y se divide al final. Interpolar la tasa directamente es incorrecto por la misma razón que lo era promediar tasas en [C009](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md).
 
 ### Variantes: distancia, red y vecindad
 
 No toda pregunta espacial requiere polígonos. Si la teoría habla de capacidad de coerción, puede importar más el tiempo de marcha desde un centro que la pertenencia a una jurisdicción, y entonces la variable correcta es una distancia de recorrido que incorpore pendiente y caminos. Si habla de difusión de una epidemia o de una rebelión, importa quién está conectado con quién, y la representación natural es un grafo. Waldo Tobler resumió la intuición de fondo en una frase convertida en lema de la disciplina, según la cual lo cercano se parece más que lo lejano (Tobler, 1970). «Cercano», sin embargo, hay que definirlo: dos pueblos separados por veinte kilómetros y una cordillera pueden estar más lejos que dos separados por cien a lo largo de un valle.
 
-Esa misma dependencia tiene una consecuencia inferencial. Si unidades vecinas se parecen, no son observaciones independientes, y los errores estándar que suponen independencia serán demasiado pequeños. Timothy Conley propuso estimadores que permiten correlación entre errores en función de la distancia (Conley, 1999). El desarrollo del tema corresponde a C080; aquí basta con registrar coordenadas desde el principio, porque sin ellas esa corrección será imposible después.
+Esa misma dependencia tiene una consecuencia inferencial. Si unidades vecinas se parecen, no son observaciones independientes, y los errores estándar que suponen independencia serán demasiado pequeños. Timothy Conley propuso estimadores que permiten correlación entre errores en función de la distancia (Conley, 1999). El desarrollo del tema corresponde a [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md); aquí basta con registrar coordenadas desde el principio, porque sin ellas esa corrección será imposible después.
 
 ### Frontera: cuándo empezó a haber fronteras lineales
 
@@ -255,7 +243,7 @@ La historia territorial chilena es un curso completo de geometría con vigencia.
 
 El norte chileno ofrece además la continuación meridional del problema andino. Comunidades aymaras y atacameñas articularon históricamente recursos de puna, quebradas, oasis y costa, y sus circuitos cruzan hoy fronteras con Bolivia, Perú y Argentina. Agregar datos históricos por país moderno parte en tres o cuatro lo que para la pregunta demográfica puede ser una sola unidad.
 
-A escala continental, el principio de *uti possidetis* convirtió con frecuencia límites administrativos coloniales, a menudo vagos, en fronteras entre repúblicas, y muchos pleitos del siglo XIX y XX versaron precisamente sobre por dónde pasaban. Para el analista esto recomienda dos prácticas: usar identificadores de lugar independientes del país actual y mantener la asignación nacional como una vista derivada; y, al cartografiar territorios indígenas pasados o presentes, considerar que un polígono publicado puede tener efectos jurídicos y políticos sobre comunidades vivas, asunto que se discute en C094 y en C012.
+A escala continental, el principio de *uti possidetis* convirtió con frecuencia límites administrativos coloniales, a menudo vagos, en fronteras entre repúblicas, y muchos pleitos del siglo XIX y XX versaron precisamente sobre por dónde pasaban. Para el analista esto recomienda dos prácticas: usar identificadores de lugar independientes del país actual y mantener la asignación nacional como una vista derivada; y, al cartografiar territorios indígenas pasados o presentes, considerar que un polígono publicado puede tener efectos jurídicos y políticos sobre comunidades vivas, asunto que se discute en [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md) y en [C012](../B02-fuentes-historia-y-datos/C012-etl-calidad-y-licencias.md).
 
 ## 🛠️ Taller y ejercicios
 
@@ -316,7 +304,7 @@ Indicadores posibles: superficie máxima reclamada (tratados, inscripciones, cr�
 
 **Buscar la partición que da significación.** Probar escalas y zonificaciones hasta que aparece la correlación deseada es selección de resultados con un grado de libertad especialmente generoso. La partición principal se fija antes y las alternativas se muestran.
 
-**Leer el blanco del mapa como vacío.** La falta de polígonos, puntos o nombres en una región puede indicar falta de control, de interés o de investigación. Es un valor desconocido, con todo lo aprendido en C010.
+**Leer el blanco del mapa como vacío.** La falta de polígonos, puntos o nombres en una región puede indicar falta de control, de interés o de investigación. Es un valor desconocido, con todo lo aprendido en [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md).
 
 **Olvidar que las unidades vecinas no son independientes.** Cien distritos contiguos no aportan cien experimentos. Si el análisis usará errores estándar, la dependencia espacial debe considerarse desde el diseño.
 
@@ -367,7 +355,7 @@ La gaceta y los mapas del taller se evalúan con esta rúbrica:
 - Scott, J. C. (1998). *Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed*. Yale University Press. — Marco sobre legibilidad estatal. Leer la primera parte preguntando qué regularidades de tu base fabricó quien contaba.
 - Dell, M. (2010). *The persistent effects of Peru's mining mita*. Econometrica. — Uso de un límite histórico como discontinuidad. Leer la sección de diseño y enumerar sus supuestos cartográficos.
 - Branch, J. (2014). *The Cartographic State: Maps, Territory, and the Origins of Sovereignty*. Cambridge University Press. — Argumento sobre el origen reciente de la territorialidad lineal. Leer los capítulos sobre expansión colonial.
-- Conley, T. G. (1999). *GMM estimation with cross sectional dependence*. Journal of Econometrics. — Base de los errores estándar con dependencia por distancia. Basta la introducción en esta etapa; se retoma en C080.
+- Conley, T. G. (1999). *GMM estimation with cross sectional dependence*. Journal of Econometrics. — Base de los errores estándar con dependencia por distancia. Basta la introducción en esta etapa; se retoma en [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md).
 - Tobler, W. R. (1970). *A computer movie simulating urban growth in the Detroit region*. Economic Geography. — Origen de la formulación sobre cercanía y parecido. Artículo breve; leer preguntando qué métrica de cercanía sirve en los Andes.
 
 ## 🔗 Navegación

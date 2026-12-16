@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** medir qué tan expuesta está una economía a un producto y distinguir si un cambio vino por precio o por cantidad.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En vísperas de la Primera Guerra Mundial, Chile exportaba del orden de dos a tres millones de toneladas anuales de salitre, y el nitrato con sus derivados, como el yodo, representaba la mayor parte del valor de sus exportaciones, habitualmente por encima de dos tercios. Pocos países de su tamaño dependían tanto de un solo rubro. El producto tenía dos grandes usos, fertilizante agrícola e insumo para explosivos, de modo que su demanda estaba atada a la agricultura del hemisferio norte y a la guerra.
+
+La industria formaba parte de una historia más larga de fertilizantes internacionales. Antes del nitrato estuvo el guano peruano; alrededor de ambos se movilizaron capitales europeos, navieras, trabajadores chinos contratados en condiciones de servidumbre, peones andinos y chilenos enganchados. Edward Melillo ha mostrado que esa conexión entre fertilidad agrícola en un extremo del mundo y trabajo coactivo o endeudado en el otro es constitutiva del comercio y no una nota al pie (Melillo, 2012).
+
+La guerra de 1914 sometió al sistema a una prueba doble. Cortó el mercado alemán, uno de los principales, y produjo un colapso inicial con oficinas paralizadas y miles de trabajadores trasladados hacia el centro del país. Después, la demanda aliada de explosivos generó un nuevo auge. Y la misma guerra aceleró la solución que terminaría con la industria: la síntesis de amoníaco por el proceso Haber-Bosch, que había iniciado producción industrial en Alemania en 1913, recibió un impulso enorme precisamente porque el bloqueo impedía importar nitrato chileno. En la década de 1920 la participación del nitrato natural en la oferta mundial de nitrógeno fijado cayó con rapidez, y la Gran Depresión hizo el resto.
+
+Sitúate en 1912 como asesor del Ministerio de Hacienda. Sabes que el producto es agotable, que existe investigación química sobre fijación de nitrógeno y que tu presupuesto depende de un impuesto a esa exportación. No sabes que habrá una guerra mundial en dos años. Escribe tres recomendaciones y, debajo de cada una, qué observación te haría abandonarla. Luego responde: ¿qué recomendación habría sido mala *con la información de 1912* y cuál solo parece mala porque conoces 1931? Esa distinción entre error de decisión y mala fortuna es la columna vertebral de la clase.
+
 ## 🎯 Propósito
 
 Una bonanza exportadora es uno de los acontecimientos más fáciles de narrar y más difíciles de evaluar. Durante años suben los embarques, los ingresos, los edificios. Luego cae el precio, o aparece un sustituto, o se agota el yacimiento, y todo lo anterior se reinterpreta como espejismo. La tentación es contar la historia desde el final. Esta clase propone herramientas para contarla desde dentro: con lo que podía saberse, con los mecanismos que operaban y con contrafactuales explícitos.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Criticar** regresiones de maldición de los recursos identificando la endogeneidad de la variable de dependencia.
 7. **Formular** un contrafactual explícito para un episodio de bonanza.
 
-**Prerrequisitos:** PIB, productividad y nivel de vida (C031), inflación y salarios reales (C032) y regresión lineal y residuos (C021).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: un fertilizante que viene del desierto | 20 |
-| 2 | Conceptos: concentración, exposición, sector en auge, encadenamientos | 25 |
-| 3 | Desarrollo: tradiciones, mecanismos, medición y controversias | 45 |
-| 4 | Ejemplo trabajado: descomponer un derrumbe ficticio | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del memorándum contrafactual | 15 |
-| Práctica | Simulación de carteras exportadoras y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-En vísperas de la Primera Guerra Mundial, Chile exportaba del orden de dos a tres millones de toneladas anuales de salitre, y el nitrato con sus derivados, como el yodo, representaba la mayor parte del valor de sus exportaciones, habitualmente por encima de dos tercios. Pocos países de su tamaño dependían tanto de un solo rubro. El producto tenía dos grandes usos, fertilizante agrícola e insumo para explosivos, de modo que su demanda estaba atada a la agricultura del hemisferio norte y a la guerra.
-
-La industria formaba parte de una historia más larga de fertilizantes internacionales. Antes del nitrato estuvo el guano peruano; alrededor de ambos se movilizaron capitales europeos, navieras, trabajadores chinos contratados en condiciones de servidumbre, peones andinos y chilenos enganchados. Edward Melillo ha mostrado que esa conexión entre fertilidad agrícola en un extremo del mundo y trabajo coactivo o endeudado en el otro es constitutiva del comercio y no una nota al pie (Melillo, 2012).
-
-La guerra de 1914 sometió al sistema a una prueba doble. Cortó el mercado alemán, uno de los principales, y produjo un colapso inicial con oficinas paralizadas y miles de trabajadores trasladados hacia el centro del país. Después, la demanda aliada de explosivos generó un nuevo auge. Y la misma guerra aceleró la solución que terminaría con la industria: la síntesis de amoníaco por el proceso Haber-Bosch, que había iniciado producción industrial en Alemania en 1913, recibió un impulso enorme precisamente porque el bloqueo impedía importar nitrato chileno. En la década de 1920 la participación del nitrato natural en la oferta mundial de nitrógeno fijado cayó con rapidez, y la Gran Depresión hizo el resto.
-
-Sitúate en 1912 como asesor del Ministerio de Hacienda. Sabes que el producto es agotable, que existe investigación química sobre fijación de nitrógeno y que tu presupuesto depende de un impuesto a esa exportación. No sabes que habrá una guerra mundial en dos años. Escribe tres recomendaciones y, debajo de cada una, qué observación te haría abandonarla. Luego responde: ¿qué recomendación habría sido mala *con la información de 1912* y cuál solo parece mala porque conoces 1931? Esa distinción entre error de decisión y mala fortuna es la columna vertebral de la clase.
+**Prerrequisitos:** PIB, productividad y nivel de vida ([C031](../B06-economia-historica-y-fragilidad-fiscal/C031-pib-productividad-y-nivel-de-vida.md)), inflación y salarios reales ([C032](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md)) y regresión lineal y residuos ([C021](../B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md)).
 
 ## 🧩 Conceptos clave
 
@@ -146,13 +134,13 @@ Jeffrey Williamson añade una complicación histórica: durante buena parte del 
 
 La regresión típica de la maldición relaciona crecimiento posterior con exportaciones de recursos como fracción del producto o de las exportaciones totales. El problema es visible en el denominador. Un país que por cualquier razón desarrolló poco otras actividades tendrá una razón de dependencia alta *porque* es pobre o está mal gobernado. La variable explicativa contiene el resultado. Frederick van der Ploeg revisa esta literatura y muestra que las conclusiones cambian según se use dependencia o abundancia, según la calidad institucional y según el tratamiento de la volatilidad, y que la pregunta productiva es bajo qué condiciones los recursos ayudan o dañan (van der Ploeg, 2011).
 
-Para la cliodinámica hay un aprendizaje de diseño. Si la hipótesis es que la renta de recursos debilita la capacidad fiscal ordinaria, conviene usar variación que no dependa de decisiones del propio Estado: descubrimientos, cambios de precios mundiales interactuados con dotaciones previas o conquistas de yacimientos por razones ajenas a ellos. Cada opción tiene su amenaza. En el caso chileno, la incorporación de las provincias salitreras fue resultado de una guerra en la que el propio recurso estuvo entre las causas, lo que arruina cualquier lectura ingenua como experimento natural (véase C078).
+Para la cliodinámica hay un aprendizaje de diseño. Si la hipótesis es que la renta de recursos debilita la capacidad fiscal ordinaria, conviene usar variación que no dependa de decisiones del propio Estado: descubrimientos, cambios de precios mundiales interactuados con dotaciones previas o conquistas de yacimientos por razones ajenas a ellos. Cada opción tiene su amenaza. En el caso chileno, la incorporación de las provincias salitreras fue resultado de una guerra en la que el propio recurso estuvo entre las causas, lo que arruina cualquier lectura ingenua como experimento natural (véase [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md)).
 
 ### Frontera: exposición como variable dinámica
 
 Un desarrollo útil consiste en dejar de tratar la exposición como un atributo fijo. La misma economía puede estar muy expuesta en ingresos fiscales y poco en empleo, expuesta a precios en el corto plazo y a sustitución técnica en el largo. Un modelo de inestabilidad política debería especificar por qué canal llegaría el shock: desempleo concentrado y migración de retorno, que predicen conflicto laboral; caída de recaudación, que predice atrasos en sueldos públicos y crisis de la coalición gobernante; o pérdida de divisas, que predice inflación y disputa distributiva.
 
-Esa desagregación convierte la frase «la crisis del salitre desestabilizó a Chile» en tres hipótesis con fechas, actores y observables distintos. Las dos clases siguientes del bloque toman el canal fiscal (C035) y el canal de crisis macroeconómica (C036).
+Esa desagregación convierte la frase «la crisis del salitre desestabilizó a Chile» en tres hipótesis con fechas, actores y observables distintos. Las dos clases siguientes del bloque toman el canal fiscal ([C035](../B06-economia-historica-y-fragilidad-fiscal/C035-fragilidad-fiscal-y-deuda.md)) y el canal de crisis macroeconómica ([C036](../B06-economia-historica-y-fragilidad-fiscal/C036-crisis-y-ciclos-economicos.md)).
 
 ## 🧮 Ejemplo trabajado
 
@@ -241,7 +229,7 @@ La historiografía chilena sobre el salitre ha oscilado entre lecturas. Una subr
 
 El patrón regional tiene variantes que sirven de control informal. El guano peruano es el antecedente más directo: una renta enorme, en gran medida pública, que acabó asociada a endeudamiento externo y a una crisis fiscal antes de la Guerra del Pacífico. El estaño boliviano combinó concentración extrema con un Estado débil frente a unos pocos grandes empresarios. El café brasileño involucró una política activa de sostén de precios, posible porque el país pesaba mucho en la oferta mundial. Y el cobre chileno del siglo XX reabrió el problema con otra institucionalidad: nacionalización, participación de empresa estatal y, más tarde, reglas fiscales y fondos de estabilización.
 
-Comparar esos casos exige cuidado con el problema de Galton (C080), porque no son independientes: comparten acreedores, compradores, asesores y lecciones aprendidas unos de otros. Exige también atender a lo que no aparece en la contabilidad exportadora. El desierto quedó sembrado de oficinas abandonadas y de poblaciones desplazadas; la minería contemporánea de cobre y litio abre disputas por agua y por territorios de comunidades atacameñas y de otros pueblos. Esos costos forman parte de la evaluación de una bonanza, aunque no figuren en la balanza comercial.
+Comparar esos casos exige cuidado con el problema de Galton ([C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md)), porque no son independientes: comparten acreedores, compradores, asesores y lecciones aprendidas unos de otros. Exige también atender a lo que no aparece en la contabilidad exportadora. El desierto quedó sembrado de oficinas abandonadas y de poblaciones desplazadas; la minería contemporánea de cobre y litio abre disputas por agua y por territorios de comunidades atacameñas y de otros pueblos. Esos costos forman parte de la evaluación de una bonanza, aunque no figuren en la balanza comercial.
 
 ## 🛠️ Taller y ejercicios
 

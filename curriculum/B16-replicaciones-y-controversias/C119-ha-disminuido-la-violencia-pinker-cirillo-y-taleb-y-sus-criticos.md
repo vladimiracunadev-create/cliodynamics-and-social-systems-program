@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** separar la frase «la violencia ha disminuido» en afirmaciones comprobables y explicar por qué los eventos raros y enormes complican hablar de tendencias.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Sitúate en el papel de árbitro de una sola figura. El eje horizontal va de comienzos del siglo XIX a comienzos del XXI. El eje vertical muestra muertes en guerras interestatales. Hay muchas barras pequeñas, algunas medianas, dos colosales en la primera mitad del siglo XX y, después de 1945, un tramo de varias décadas sin nada comparable. El autor del manuscrito escribe bajo la figura: «el sistema internacional se ha vuelto estructuralmente más pacífico».
+
+La figura parece decirlo. Pero considera un experimento mental. Toma las mismas barras y permúta sus fechas al azar. En algunas permutaciones las dos guerras gigantes quedarán en el siglo XIX y la figura sugerirá un siglo XX sorprendentemente tranquilo; en otras quedarán separadas por cien años. **Si la impresión de tendencia depende de dónde caen dos observaciones, el tamaño muestral relevante para la afirmación es mucho más parecido a dos que al número de guerras.**
+
+Esta es la intuición que Aaron Clauset convirtió en un análisis formal. Con 95 guerras interestatales entre 1823 y 2003, ajustó modelos en los que el inicio y la severidad de las guerras siguen procesos sin cambio de régimen y preguntó con qué frecuencia esos modelos producen largas paces como la posterior a 1945. Su conclusión es que la paz de posguerra no es estadísticamente inusual bajo esos modelos, y que tendría que prolongarse del orden de otros 100 a 140 años para que pudiera considerarse evidencia sólida de un cambio en el proceso generador (Clauset, 2018).
+
+Ahora la contrapregunta, que un buen árbitro también debe hacer. Supón que después de 1945 sí cambió algo fundamental: armas nucleares, integración económica, normas contra la conquista territorial. ¿Qué habrían mostrado estos métodos en 1975, en 2003 o en 2025? Lo mismo: «no puede distinguirse del azar». Una prueba con muy poca potencia no rechaza la hipótesis nula ni cuando es falsa. Bear Braumoeller insistió en que el problema debe plantearse con pruebas diseñadas para estas distribuciones y, con su propio análisis, rechazó la idea de un declive general de la guerra: la tasa de inicio de conflictos y su escalamiento no muestran, a su juicio, la caída que la tesis requiere, aunque sí identifica períodos en que el orden internacional modifica la conflictividad (Braumoeller, 2019).
+
+El manuscrito, por tanto, no puede publicarse con esa frase. Tampoco con la frase opuesta. Esta clase trata de encontrar la frase que sí se puede publicar.
+
 ## 🎯 Propósito
 
 En 2011 el psicólogo Steven Pinker publicó *The Better Angels of Our Nature*, un libro de unas ochocientas páginas cuya tesis central es que la violencia, en casi todas sus formas y medida en relación con la población, ha disminuido de manera profunda a escalas de milenios, siglos y décadas (Pinker, 2011). La réplica más dura desde la estadística vino de Pasquale Cirillo y Nassim Nicholas Taleb: con distribuciones de víctimas de colas extremadamente pesadas, unas décadas sin una guerra gigantesca no informan casi nada sobre el riesgo de que ocurra (Cirillo y Taleb, 2016). Alrededor de ambos polos hay historiadores, criminólogos, politólogos, antropólogos y médicos que discuten denominadores, fuentes, mecanismos y hasta la definición de violencia.
@@ -43,31 +55,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** la comparabilidad entre evidencia arqueológica, etnográfica, judicial y estatal.
 7. **Redactar** un dictamen de arbitraje que separe potencia estadística, medición y mecanismo.
 
-**Prerrequisitos:** leyes de potencia, colas pesadas y escalamiento (C075), procesos estocásticos (C076), medir la guerra (C102) y la distribución de tamaños de las guerras (C103). Esas clases enseñan las herramientas; aquí se usan para arbitrar una controversia.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: setenta años, ¿es mucho? | 20 |
-| 2 | Conceptos: denominadores, colas, potencia, letalidad | 25 |
-| 3 | Desarrollo: la tesis, la crítica estadística, las críticas de medición y de historia | 45 |
-| 4 | Ejemplo trabajado: una racha de paz bajo un proceso de Poisson | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre y asignación del dictamen | 15 |
-| Práctica | Simulación en Python y taller de descomposición | 120 |
-
-## 🏛️ Caso de apertura
-
-Sitúate en el papel de árbitro de una sola figura. El eje horizontal va de comienzos del siglo XIX a comienzos del XXI. El eje vertical muestra muertes en guerras interestatales. Hay muchas barras pequeñas, algunas medianas, dos colosales en la primera mitad del siglo XX y, después de 1945, un tramo de varias décadas sin nada comparable. El autor del manuscrito escribe bajo la figura: «el sistema internacional se ha vuelto estructuralmente más pacífico».
-
-La figura parece decirlo. Pero considera un experimento mental. Toma las mismas barras y permúta sus fechas al azar. En algunas permutaciones las dos guerras gigantes quedarán en el siglo XIX y la figura sugerirá un siglo XX sorprendentemente tranquilo; en otras quedarán separadas por cien años. **Si la impresión de tendencia depende de dónde caen dos observaciones, el tamaño muestral relevante para la afirmación es mucho más parecido a dos que al número de guerras.**
-
-Esta es la intuición que Aaron Clauset convirtió en un análisis formal. Con 95 guerras interestatales entre 1823 y 2003, ajustó modelos en los que el inicio y la severidad de las guerras siguen procesos sin cambio de régimen y preguntó con qué frecuencia esos modelos producen largas paces como la posterior a 1945. Su conclusión es que la paz de posguerra no es estadísticamente inusual bajo esos modelos, y que tendría que prolongarse del orden de otros 100 a 140 años para que pudiera considerarse evidencia sólida de un cambio en el proceso generador (Clauset, 2018).
-
-Ahora la contrapregunta, que un buen árbitro también debe hacer. Supón que después de 1945 sí cambió algo fundamental: armas nucleares, integración económica, normas contra la conquista territorial. ¿Qué habrían mostrado estos métodos en 1975, en 2003 o en 2025? Lo mismo: «no puede distinguirse del azar». Una prueba con muy poca potencia no rechaza la hipótesis nula ni cuando es falsa. Bear Braumoeller insistió en que el problema debe plantearse con pruebas diseñadas para estas distribuciones y, con su propio análisis, rechazó la idea de un declive general de la guerra: la tasa de inicio de conflictos y su escalamiento no muestran, a su juicio, la caída que la tesis requiere, aunque sí identifica períodos en que el orden internacional modifica la conflictividad (Braumoeller, 2019).
-
-El manuscrito, por tanto, no puede publicarse con esa frase. Tampoco con la frase opuesta. Esta clase trata de encontrar la frase que sí se puede publicar.
+**Prerrequisitos:** leyes de potencia, colas pesadas y escalamiento ([C075](../B03-matematicas-para-sistemas-sociales/C075-leyes-de-potencia-colas-pesadas-y-escalamiento.md)), procesos estocásticos ([C076](../B03-matematicas-para-sistemas-sociales/C076-procesos-estocasticos-y-cadenas-de-markov.md)), medir la guerra ([C102](../B14-guerra-revolucion-y-colapso/C102-medir-la-guerra.md)) y la distribución de tamaños de las guerras ([C103](../B14-guerra-revolucion-y-colapso/C103-la-distribucion-de-tamanos-de-las-guerras.md)). Esas clases enseñan las herramientas; aquí se usan para arbitrar una controversia.
 
 ## 🧩 Conceptos clave
 

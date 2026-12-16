@@ -23,11 +23,21 @@
 > **Al terminar vas a poder** diferenciar obedecer de estar de acuerdo, y pensar qué habría que observar para saber si una autoridad era legítima y ante quién.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Es día de elección parlamentaria en una villa del valle central chileno, hacia 1870. Quienes pueden votar son hombres que cumplen requisitos de edad, alfabetización y, según el momento, de renta o propiedad. Muchos forman parte de la Guardia Nacional, la milicia cívica, y son conducidos a las mesas por sus oficiales. El intendente y el gobernador, nombrados desde Santiago, tienen candidatos. Los hacendados tienen inquilinos. Se compran calificaciones electorales, se retienen, se vota en grupo. Al final del día se levanta un acta, el candidato del gobierno o el pactado resulta elegido y la diputación se instala en un Congreso que legisla, interpela ministros y aprueba presupuestos.
+
+J. Samuel Valenzuela estudió cómo ese sistema, con toda su manipulación, fue transformándose por reformas que ampliaron el sufragio y redujeron la capacidad de intervención del Ejecutivo, con la ley de 1874 como hito, y argumentó que la democratización chilena avanzó por esa vía reformista impulsada por actores con cálculo propio (Valenzuela, 1985). Hilda Sabato, con una mirada hispanoamericana, ha insistido en que las elecciones decimonónicas, junto con la milicia ciudadana y la opinión pública, fueron prácticas centrales de construcción de la soberanía popular como principio de legitimidad, y que descartarlas por fraudulentas impide entender cómo se gobernaba (Sabato, 2018).
+
+Ahora interroga la escena. ¿Qué prueba esa elección sobre la legitimidad del gobierno? Una respuesta cínica diría que nada: el resultado estaba determinado. Una respuesta ingenua diría que la regularidad electoral muestra consentimiento. Ninguna sirve. Prueba varias cosas distintas, para personas distintas. Que las élites en competencia consideraban necesario ganar elecciones, incluso trampeándolas, informa sobre el principio de legitimidad vigente entre ellas. Que el inquilino votara como se le indicaba informa sobre su dependencia y muy poco sobre su opinión. Que la oposición denunciara la intervención como abuso informa sobre qué se consideraba ilegítimo. Y la ausencia de la mayoría de los adultos, incluidas todas o casi todas las mujeres, informa sobre quién no estaba siendo consultado.
+
+Antes de seguir, escribe para cada uno de esos cuatro actores qué habría que observar para concluir que consideraba legítimo al gobierno. Te encontrarás buscando situaciones en que *podía no obedecer*. Esa intuición es la clave metodológica de la clase.
+
 ## 🎯 Propósito
 
 Tres campesinos pagan el mismo tributo. La primera lo paga porque considera que la autoridad tiene derecho a cobrarlo. El segundo, porque calcula que sus vecinos también pagan y que a cambio habrá un camino. El tercero, porque hay un destacamento a media jornada de su casa. En el registro fiscal los tres son idénticos. Si el destacamento se marcha, dejan de serlo. Toda la dificultad de esta clase está en esa diferencia invisible en tiempos normales y decisiva en una crisis.
 
-La decisión de investigación que habilita es **distinguir, con evidencia histórica, entre legitimidad, confianza, cohesión y simple acatamiento, y diseñar observaciones capaces de discriminar entre ellos**. Importa porque la palabra «legitimidad» tiene una capacidad peligrosa para explicar cualquier cosa: un régimen estable era legítimo, uno que cayó la había perdido. Si no se mide con independencia de la estabilidad, es la misma circularidad que se desmontó para la capacidad estatal en C037.
+La decisión de investigación que habilita es **distinguir, con evidencia histórica, entre legitimidad, confianza, cohesión y simple acatamiento, y diseñar observaciones capaces de discriminar entre ellos**. Importa porque la palabra «legitimidad» tiene una capacidad peligrosa para explicar cualquier cosa: un régimen estable era legítimo, uno que cayó la había perdido. Si no se mide con independencia de la estabilidad, es la misma circularidad que se desmontó para la capacidad estatal en [C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md).
 
 El caso del bloque ofrece un terreno difícil y por eso útil. La república chilena del siglo XIX fue notablemente continua en sus instituciones formales y, a la vez, restringió el sufragio, intervino elecciones desde el gobierno, enfrentó guerras civiles e incorporó territorios por la fuerza. ¿De quién obtenía obediencia, por qué razones y con qué reservas? Al terminar la clase deberías poder formular esa pregunta por grupos, con indicadores, y decir qué fuentes podrían contestarla y cuáles solo parecen hacerlo.
 
@@ -42,29 +52,7 @@ Al finalizar la clase podrás:
 5. **Evaluar** una serie de encuestas de confianza atendiendo a radio de confianza, redacción y error muestral.
 6. **Construir** un cuadro de evidencia de legitimidad por grupo social para un episodio histórico.
 
-**Prerrequisitos:** fuentes primarias y secundarias (C007), Estado, instituciones y capacidad (C037). Es útil tener presente probabilidad, inferencia e intervalos (C022).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: votar en una elección intervenida | 20 |
-| 2 | Conceptos: cuatro razones para obedecer | 25 |
-| 3 | Desarrollo: tradiciones, mecanismos, medición, cascadas | 45 |
-| 4 | Ejemplo trabajado: cumplimiento con y sin guarnición | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del cuadro por grupos | 15 |
-| Práctica | Cascadas de protesta en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-Es día de elección parlamentaria en una villa del valle central chileno, hacia 1870. Quienes pueden votar son hombres que cumplen requisitos de edad, alfabetización y, según el momento, de renta o propiedad. Muchos forman parte de la Guardia Nacional, la milicia cívica, y son conducidos a las mesas por sus oficiales. El intendente y el gobernador, nombrados desde Santiago, tienen candidatos. Los hacendados tienen inquilinos. Se compran calificaciones electorales, se retienen, se vota en grupo. Al final del día se levanta un acta, el candidato del gobierno o el pactado resulta elegido y la diputación se instala en un Congreso que legisla, interpela ministros y aprueba presupuestos.
-
-J. Samuel Valenzuela estudió cómo ese sistema, con toda su manipulación, fue transformándose por reformas que ampliaron el sufragio y redujeron la capacidad de intervención del Ejecutivo, con la ley de 1874 como hito, y argumentó que la democratización chilena avanzó por esa vía reformista impulsada por actores con cálculo propio (Valenzuela, 1985). Hilda Sabato, con una mirada hispanoamericana, ha insistido en que las elecciones decimonónicas, junto con la milicia ciudadana y la opinión pública, fueron prácticas centrales de construcción de la soberanía popular como principio de legitimidad, y que descartarlas por fraudulentas impide entender cómo se gobernaba (Sabato, 2018).
-
-Ahora interroga la escena. ¿Qué prueba esa elección sobre la legitimidad del gobierno? Una respuesta cínica diría que nada: el resultado estaba determinado. Una respuesta ingenua diría que la regularidad electoral muestra consentimiento. Ninguna sirve. Prueba varias cosas distintas, para personas distintas. Que las élites en competencia consideraban necesario ganar elecciones, incluso trampeándolas, informa sobre el principio de legitimidad vigente entre ellas. Que el inquilino votara como se le indicaba informa sobre su dependencia y muy poco sobre su opinión. Que la oposición denunciara la intervención como abuso informa sobre qué se consideraba ilegítimo. Y la ausencia de la mayoría de los adultos, incluidas todas o casi todas las mujeres, informa sobre quién no estaba siendo consultado.
-
-Antes de seguir, escribe para cada uno de esos cuatro actores qué habría que observar para concluir que consideraba legítimo al gobierno. Te encontrarás buscando situaciones en que *podía no obedecer*. Esa intuición es la clave metodológica de la clase.
+**Prerrequisitos:** fuentes primarias y secundarias ([C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md)), Estado, instituciones y capacidad ([C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md)). Es útil tener presente probabilidad, inferencia e intervalos ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)).
 
 ## 🧩 Conceptos clave
 
@@ -139,7 +127,7 @@ A eso se suman el error muestral, los cambios de redacción y de modo de aplicac
 
 Uno de los problemas más interesantes del campo es la velocidad. Regímenes que parecían contar con apoyo amplio caen en semanas. Timur Kuran ofreció un mecanismo: si las personas ocultan su oposición mientras el costo de expresarla es alto, y si ese costo disminuye con el número de quienes ya la expresan, la distribución de umbrales individuales puede producir equilibrios estables de conformidad que se deshacen en cascada ante una perturbación pequeña (Kuran, 1995).
 
-El modelo tiene tres consecuencias para la cliodinámica. Primero, la ausencia de protesta es evidencia débil de legitimidad. Segundo, dos sociedades con la misma opinión media pueden tener estabilidades muy diferentes según la forma de la distribución de umbrales. Tercero, el momento del derrumbe puede ser intrínsecamente difícil de predecir incluso cuando la fragilidad es alta. Esta última idea debería moderar cualquier pretensión de fechar crisis con variables estructurales, asunto que reaparece en C087 y C108.
+El modelo tiene tres consecuencias para la cliodinámica. Primero, la ausencia de protesta es evidencia débil de legitimidad. Segundo, dos sociedades con la misma opinión media pueden tener estabilidades muy diferentes según la forma de la distribución de umbrales. Tercero, el momento del derrumbe puede ser intrínsecamente difícil de predecir incluso cuando la fragilidad es alta. Esta última idea debería moderar cualquier pretensión de fechar crisis con variables estructurales, asunto que reaparece en [C087](../B09-dinamica-de-sistemas-y-simulacion/C087-senales-de-alerta-temprana-y-puntos-de-inflexion.md) y [C108](../B14-guerra-revolucion-y-colapso/C108-contagio-regional-y-olas-de-protesta.md).
 
 También obliga a una cautela. El mecanismo puede invocarse *ex post* para cualquier estallido: había oposición oculta y se reveló. Para que sea contrastable hace falta alguna medida de preferencias privadas o de umbrales anterior al evento, o una predicción sobre la secuencia de quién se suma primero.
 
@@ -232,7 +220,7 @@ La segunda parte fija la sociedad y varía el detonante. Observa si la respuesta
 
 La historia política chilena del siglo XIX es un buen antídoto contra la variable única. Las guerras civiles de 1851 y 1859 mostraron a sectores de la élite, de provincias y populares dispuestos a desafiar por las armas al gobierno; la de 1891 enfrentó al Presidente con la mayoría del Congreso y con la Armada. Ambos bandos invocaron la Constitución. Esa doble invocación es informativa: la legalidad constitucional era un recurso de legitimación compartido incluso cuando se disputaba a balazos quién la encarnaba.
 
-Fuera de la élite, el cuadro es otro. Para artesanos organizados, mutuales y después sindicatos, la pregunta por la legitimidad se cruza con la de la representación, que se estudia en C040. Para inquilinos, con la mediación de la hacienda. Para comunidades mapuche incorporadas por la fuerza, hablar de legitimidad del Estado chileno a fines del siglo XIX sin distinguir entre acatamiento tras una derrota militar y reconocimiento de un derecho a mandar sería un error grave de categoría.
+Fuera de la élite, el cuadro es otro. Para artesanos organizados, mutuales y después sindicatos, la pregunta por la legitimidad se cruza con la de la representación, que se estudia en [C040](../B07-instituciones-cohesion-y-poder/C040-distribucion-de-poder-y-representacion.md). Para inquilinos, con la mediación de la hacienda. Para comunidades mapuche incorporadas por la fuerza, hablar de legitimidad del Estado chileno a fines del siglo XIX sin distinguir entre acatamiento tras una derrota militar y reconocimiento de un derecho a mandar sería un error grave de categoría.
 
 En perspectiva latinoamericana, la línea de trabajo asociada a Sabato (2018) invita a tomar en serio las prácticas de ciudadanía, elecciones, milicias, prensa y asociaciones, como lugares de producción de autoridad en repúblicas que habían roto con la legitimidad monárquica. La región fue un laboratorio temprano del problema de fundar la obediencia en la soberanía popular.
 

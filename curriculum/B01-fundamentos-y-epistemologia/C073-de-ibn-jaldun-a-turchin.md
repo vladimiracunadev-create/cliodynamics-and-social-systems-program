@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** ubicar una idea actual sobre leyes de la historia dentro de su genealogía y reconocer las objeciones que ya arrastra.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Hacia 1377, retirado en una fortaleza del actual territorio argelino, Abd al-Rahman ibn Jaldún redactó la introducción a una historia universal. Había sido secretario, diplomático, ministro y preso al servicio de varias cortes del Magreb y de al-Ándalus, y conocía de primera mano lo poco que duraban los gobiernos. El texto, la *Muqaddima*, empieza con un problema que cualquier estudiante del bloque [B02](../B02-fuentes-historia-y-datos/README.md) reconocerá: los historiadores transmiten cifras y relatos imposibles porque no los someten a lo que se sabe sobre la naturaleza de la sociedad humana. Un ejército del tamaño que se atribuye a ciertos reyes antiguos no habría cabido en el terreno ni habría podido alimentarse (Ibn Jaldún, 1958).
+
+A partir de ahí construye una teoría. Los grupos de la periferia, endurecidos por una vida austera, poseen una intensa solidaridad, la *asabiya*, que les permite conquistar Estados sedentarios. Instalada en la ciudad, la nueva dinastía se acostumbra al lujo, sustituye a sus compañeros por clientes y mercenarios, necesita cada vez más dinero, sube los impuestos, desalienta la actividad que los pagaba y termina siendo derribada por otro grupo con la solidaridad intacta. El proceso, dice, se completa típicamente en unas tres o cuatro generaciones, y fija la vida natural de una dinastía en alrededor de **ciento veinte años**.
+
+Esa frase es un objeto extraordinario para esta clase, porque contiene a la vez las cuatro formas de regularidad. Puede leerse como una ley de etapas: toda dinastía pasa por conquista, consolidación, lujo y decrepitud. Como un ciclo: el proceso se repite con un periodo característico. Como una regularidad estadística: la duración típica de las dinastías ronda cierto valor. Y como un mecanismo condicional: *si* el dominio depende de la solidaridad de un grupo y *si* el ejercicio del dominio la erosiona, *entonces* la probabilidad de caída crece con la edad del régimen.
+
+Las cuatro lecturas exigen pruebas distintas. Una dinastía que dura trescientos años parece refutar la primera cifra, puede acomodarse en el ciclo, afecta poco a una afirmación estadística sobre lo típico y puede ser perfectamente compatible con el mecanismo si algo renovó la solidaridad. Antes de preguntar si Ibn Jaldún tenía razón hay que decidir qué dijo.
+
 ## 🎯 Propósito
 
 La idea de que la historia obedece a algún orden descubrible ha sido propuesta, ridiculizada y vuelta a proponer durante más de seis siglos. Un magistrado norteafricano del siglo XIV, un profesor de retórica napolitano, un astrónomo belga, un autodidacta inglés, un economista alemán exiliado, un meteorólogo cuáquero y un ecólogo de poblaciones han escrito, cada uno con sus herramientas, que detrás del desorden de los acontecimientos hay regularidades. Conocer esa secuencia tiene un valor práctico: **casi todos los errores de argumento disponibles hoy para un cliodinamista ya fueron cometidos por alguien, y casi todas las objeciones serias ya fueron formuladas**.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Detectar** el anacronismo y la genealogía de vencedores en relatos sobre precursores.
 7. **Leer** una fuente doctrinal latinoamericana como portadora de una teoría implícita del cambio histórico.
 
-**Prerrequisitos:** C001 a C006. No se requiere conocimiento previo de historia del pensamiento. La asabiya se estudia en C097 y la puesta a prueba de Ibn Jaldún en el mundo islámico, en C092.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: una ley de 120 años | 20 |
-| 2 | Conceptos: cuatro formas de regularidad y dos vicios | 25 |
-| 3 | Desarrollo: de la Muqaddima a Seshat, con sus objetores | 45 |
-| 4 | Ejemplo trabajado: ¿viven las dinastías ciento veinte años? | 30 |
-| 5 | Balance de evidencia y positivismo chileno | 20 |
-| 6 | Cierre: instrucciones del taller | 10 |
-| Práctica | Duraciones y selección en Python, taller y ejercicios | 120 |
-
-## 🏛️ Caso de apertura
-
-Hacia 1377, retirado en una fortaleza del actual territorio argelino, Abd al-Rahman ibn Jaldún redactó la introducción a una historia universal. Había sido secretario, diplomático, ministro y preso al servicio de varias cortes del Magreb y de al-Ándalus, y conocía de primera mano lo poco que duraban los gobiernos. El texto, la *Muqaddima*, empieza con un problema que cualquier estudiante del bloque B02 reconocerá: los historiadores transmiten cifras y relatos imposibles porque no los someten a lo que se sabe sobre la naturaleza de la sociedad humana. Un ejército del tamaño que se atribuye a ciertos reyes antiguos no habría cabido en el terreno ni habría podido alimentarse (Ibn Jaldún, 1958).
-
-A partir de ahí construye una teoría. Los grupos de la periferia, endurecidos por una vida austera, poseen una intensa solidaridad, la *asabiya*, que les permite conquistar Estados sedentarios. Instalada en la ciudad, la nueva dinastía se acostumbra al lujo, sustituye a sus compañeros por clientes y mercenarios, necesita cada vez más dinero, sube los impuestos, desalienta la actividad que los pagaba y termina siendo derribada por otro grupo con la solidaridad intacta. El proceso, dice, se completa típicamente en unas tres o cuatro generaciones, y fija la vida natural de una dinastía en alrededor de **ciento veinte años**.
-
-Esa frase es un objeto extraordinario para esta clase, porque contiene a la vez las cuatro formas de regularidad. Puede leerse como una ley de etapas: toda dinastía pasa por conquista, consolidación, lujo y decrepitud. Como un ciclo: el proceso se repite con un periodo característico. Como una regularidad estadística: la duración típica de las dinastías ronda cierto valor. Y como un mecanismo condicional: *si* el dominio depende de la solidaridad de un grupo y *si* el ejercicio del dominio la erosiona, *entonces* la probabilidad de caída crece con la edad del régimen.
-
-Las cuatro lecturas exigen pruebas distintas. Una dinastía que dura trescientos años parece refutar la primera cifra, puede acomodarse en el ciclo, afecta poco a una afirmación estadística sobre lo típico y puede ser perfectamente compatible con el mecanismo si algo renovó la solidaridad. Antes de preguntar si Ibn Jaldún tenía razón hay que decidir qué dijo.
+**Prerrequisitos:** [C001](../B01-fundamentos-y-epistemologia/C001-introduccion-a-la-cliodinamica.md) a [C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md). No se requiere conocimiento previo de historia del pensamiento. La asabiya se estudia en [C097](../B13-evolucion-cultural-y-seleccion-multinivel/C097-asabiya-y-la-teoria-de-la-frontera-metaetnica.md) y la puesta a prueba de Ibn Jaldún en el mundo islámico, en [C092](../B11-historia-comparada-america-latina-y-chile/C092-el-mundo-islamico-e-ibn-jaldun-puesto-a-prueba.md).
 
 ## 🧩 Conceptos clave
 
@@ -93,7 +81,7 @@ Tres siglos y medio después, sin conexión con él, Giambattista Vico propuso e
 
 El siglo XIX aportó algo nuevo: números en cantidad. Adolphe Quetelet, astrónomo, aplicó a nacimientos, muertes, estaturas, matrimonios y delitos la mirada con que se tratan observaciones repetidas, y quedó impresionado por la estabilidad de las tasas de un año a otro, incluso para conductas que parecían depender de la libre voluntad (Quetelet, 1835). Ahí nace la tercera forma de regularidad: nadie puede decir quién cometerá un delito y puede decirse con bastante aproximación cuántos se registrarán.
 
-Henry Thomas Buckle convirtió ese hallazgo en programa historiográfico. Su historia de la civilización en Inglaterra sostiene que la historia puede volverse ciencia estudiando regularidades estadísticas y determinantes como clima, alimentación, suelo y, sobre todo, el progreso del conocimiento (Buckle, 1857). El libro tuvo un éxito enorme y ha envejecido mal, en buena parte porque pasaba con facilidad de una tasa estable a una causa general y de una causa general a jerarquías entre pueblos. Es la advertencia temprana de lo que se estudió en C006.
+Henry Thomas Buckle convirtió ese hallazgo en programa historiográfico. Su historia de la civilización en Inglaterra sostiene que la historia puede volverse ciencia estudiando regularidades estadísticas y determinantes como clima, alimentación, suelo y, sobre todo, el progreso del conocimiento (Buckle, 1857). El libro tuvo un éxito enorme y ha envejecido mal, en buena parte porque pasaba con facilidad de una tasa estable a una causa general y de una causa general a jerarquías entre pueblos. Es la advertencia temprana de lo que se estudió en [C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md).
 
 Karl Marx propuso la versión más influyente de una ley de etapas con mecanismo. El prefacio de 1859 la condensa en pocas páginas: el desarrollo de las fuerzas productivas entra en contradicción con las relaciones de producción existentes, se abre una época de revolución social, y los modos de producción asiático, antiguo, feudal y burgués moderno pueden designarse como épocas progresivas de la formación económica de la sociedad (Marx, 1859). El texto contiene a la vez un mecanismo que puede discutirse empíricamente y una secuencia que sus seguidores tendieron a blindar. Cuando Hobsbawm interpretó la crisis del siglo XVII como un momento de la transición del feudalismo al capitalismo, trabajaba dentro de esa herencia, con indicadores económicos como evidencia (Hobsbawm, 1954).
 
@@ -107,9 +95,9 @@ Ambas dejan en pie la tercera y la cuarta forma de regularidad. Se puede estudia
 
 ### Medición y modelos: de Richardson a Seshat
 
-Lewis Fry Richardson, meteorólogo y cuáquero, dedicó años a catalogar conflictos violentos clasificándolos por el logaritmo de sus muertos y a estudiar su frecuencia, su distribución de tamaños y la regularidad con que se inician. El volumen apareció póstumamente (Richardson, 1960). Es un antepasado directo: datos sistemáticos con regla de inclusión, modelos probabilísticos explícitos y disposición a encontrar que el inicio de las guerras se parece mucho a un proceso aleatorio. Su descendencia se estudia en C103.
+Lewis Fry Richardson, meteorólogo y cuáquero, dedicó años a catalogar conflictos violentos clasificándolos por el logaritmo de sus muertos y a estudiar su frecuencia, su distribución de tamaños y la regularidad con que se inician. El volumen apareció póstumamente (Richardson, 1960). Es un antepasado directo: datos sistemáticos con regla de inclusión, modelos probabilísticos explícitos y disposición a encontrar que el inicio de las guerras se parece mucho a un proceso aleatorio. Su descendencia se estudia en [C103](../B14-guerra-revolucion-y-colapso/C103-la-distribucion-de-tamanos-de-las-guerras.md).
 
-La cliometría aportó desde los años cincuenta el contrafactual calculado, visto en C002, y la sociología histórica el diseño comparado. Jack Goldstone unió ambas cosas con la demografía histórica en una teoría de las crisis estatales modernas tempranas cuya forma es la cuarta: un mecanismo condicional, con variables medibles y con alcance declarado a monarquías agrarias (Goldstone, 1991). Peter Turchin tomó esa teoría, la escribió como sistemas dinámicos (Turchin, 2003), la contrastó con ciclos seculares en varios países (Turchin y Nefedov, 2009) y propuso un nombre para el programa (Turchin, 2008). Con Seshat, el proyecto pasó a construir un banco de datos comparado de escala mundial para poner a competir hipótesis (Turchin et al., 2018).
+La cliometría aportó desde los años cincuenta el contrafactual calculado, visto en [C002](../B01-fundamentos-y-epistemologia/C002-historia-cliometria-y-ciencias-sociales.md), y la sociología histórica el diseño comparado. Jack Goldstone unió ambas cosas con la demografía histórica en una teoría de las crisis estatales modernas tempranas cuya forma es la cuarta: un mecanismo condicional, con variables medibles y con alcance declarado a monarquías agrarias (Goldstone, 1991). Peter Turchin tomó esa teoría, la escribió como sistemas dinámicos (Turchin, 2003), la contrastó con ciclos seculares en varios países (Turchin y Nefedov, 2009) y propuso un nombre para el programa (Turchin, 2008). Con Seshat, el proyecto pasó a construir un banco de datos comparado de escala mundial para poner a competir hipótesis (Turchin et al., 2018).
 
 El recorrido puede resumirse en un diagrama, con la advertencia de que las flechas continuas indican influencia documentada o apropiación explícita y las punteadas, afinidad de problema sin filiación directa.
 
@@ -134,11 +122,11 @@ flowchart TD
 
 ### Frontera: qué es nuevo y qué es viejo
 
-Cabe preguntarse, con justicia, qué añade la cliodinámica a esta serie. Tres cosas parecen nuevas. La primera es la combinación de modelos dinámicos explícitos con datos comparados, que permite derivar trayectorias y no solo correlaciones. La segunda es la infraestructura: conjuntos de datos públicos y código que terceros pueden ejecutar, lo que hizo posible controversias con resolución parcial como la de C116. La tercera es la existencia de algún pronóstico publicado de antemano, con todas las reservas examinadas en C005.
+Cabe preguntarse, con justicia, qué añade la cliodinámica a esta serie. Tres cosas parecen nuevas. La primera es la combinación de modelos dinámicos explícitos con datos comparados, que permite derivar trayectorias y no solo correlaciones. La segunda es la infraestructura: conjuntos de datos públicos y código que terceros pueden ejecutar, lo que hizo posible controversias con resolución parcial como la de [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md). La tercera es la existencia de algún pronóstico publicado de antemano, con todas las reservas examinadas en [C005](../B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md).
 
 Otras cosas son viejas con ropa nueva. El riesgo de elegir los casos que confirman la secuencia estaba en Vico y en Buckle. El de definir las fases mirando el desenlace estaba en las leyes de etapas. El de tomar una duración típica por una duración necesaria estaba en los ciento veinte años. Y el de que la palabra *ley* preste a un hallazgo estadístico una autoridad normativa que no tiene acompaña a toda la tradición.
 
-Hay además un problema historiográfico sobre esta misma clase. Una línea que va de Ibn Jaldún a Turchin es una **genealogía de vencedores**, trazada desde el presente de un campo que elige a sus antepasados. Deja fuera a quienes pensaron el cambio histórico con categorías que la cliodinámica no reclama —historiografías chinas del mandato del cielo y del ciclo dinástico, que se tocan en C091, cronistas indígenas andinos, pensamiento feminista sobre reproducción social— y alinea a autores que no habrían aceptado figurar juntos. Se usa aquí como instrumento didáctico para clasificar argumentos, y no debe leerse como historia suficiente de esas ideas.
+Hay además un problema historiográfico sobre esta misma clase. Una línea que va de Ibn Jaldún a Turchin es una **genealogía de vencedores**, trazada desde el presente de un campo que elige a sus antepasados. Deja fuera a quienes pensaron el cambio histórico con categorías que la cliodinámica no reclama —historiografías chinas del mandato del cielo y del ciclo dinástico, que se tocan en [C091](../B11-historia-comparada-america-latina-y-chile/C091-asia-oriental.md), cronistas indígenas andinos, pensamiento feminista sobre reproducción social— y alinea a autores que no habrían aceptado figurar juntos. Se usa aquí como instrumento didáctico para clasificar argumentos, y no debe leerse como historia suficiente de esas ideas.
 
 ## 🧮 Ejemplo trabajado
 
@@ -217,7 +205,7 @@ for nombre, t in guardado.items():
 
 La primera tabla muestra tres mundos con la misma media y vidas completamente distintas. La mediana es muy inferior a la media cuando el riesgo decrece y próxima a ella cuando crece. El coeficiente de variación supera a 1 en el primer caso, ronda 1 en el segundo y es bajo en el tercero. Las dos últimas columnas contienen la prueba más directa: la probabilidad de caer en los siguientes veinticinco años, calculada para dinastías recién fundadas y para dinastías que ya cumplieron un siglo. Con riesgo constante ambas cifras coinciden; con riesgo creciente la segunda es muchas veces mayor; con riesgo decreciente, menor. **Esa comparación, y no la media, es la que pone a prueba la idea de envejecimiento.**
 
-La segunda tabla aplica el filtro documental. Las medias suben en los tres mundos, de manera especialmente fuerte donde había muchas dinastías breves, y los coeficientes de variación bajan. Una crónica que solo recuerda a los duraderos hace parecer más regular la historia. Como extensión, estima el riesgo por edad usando únicamente dinastías que seguían en el poder en un año fijo, el de la redacción de la crónica, y discute qué sesgo nuevo aparece. Las técnicas adecuadas para este problema se desarrollan en C079.
+La segunda tabla aplica el filtro documental. Las medias suben en los tres mundos, de manera especialmente fuerte donde había muchas dinastías breves, y los coeficientes de variación bajan. Una crónica que solo recuerda a los duraderos hace parecer más regular la historia. Como extensión, estima el riesgo por edad usando únicamente dinastías que seguían en el poder en un año fijo, el de la redacción de la crónica, y discute qué sesgo nuevo aparece. Las técnicas adecuadas para este problema se desarrollan en [C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md).
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
@@ -225,7 +213,7 @@ La segunda tabla aplica el filtro documental. Las medias suben en los tres mundo
 
 **Sostiene moderadamente** que algunos componentes del argumento de Ibn Jaldún tienen contrapartes productivas en la investigación actual. La relación entre cohesión del grupo gobernante, composición de sus fuerzas y capacidad fiscal es un tema vivo, y la teoría estructural-demográfica y la de la frontera metaétnica elaboran versiones de esas ideas (Turchin, 2003). Que una idea sea fértil no acredita la versión original ni establece la posterior.
 
-**Es materia de debate** la existencia de ciclos históricos de largo plazo con mecanismo común. Los estudios de caso de *Secular Cycles* son la defensa más desarrollada (Turchin y Nefedov, 2009); la flexibilidad en la datación de fases, la selección de casos y los artefactos de suavizado vistos en C003 son las dificultades principales.
+**Es materia de debate** la existencia de ciclos históricos de largo plazo con mecanismo común. Los estudios de caso de *Secular Cycles* son la defensa más desarrollada (Turchin y Nefedov, 2009); la flexibilidad en la datación de fases, la selección de casos y los artefactos de suavizado vistos en [C003](../B01-fundamentos-y-epistemologia/C003-periodizacion-y-escalas-temporales.md) son las dificultades principales.
 
 **Es materia de debate** el alcance geográfico y conceptual de la tradición. La teoría de Ibn Jaldún fue construida mirando sobre todo el Magreb, la de Marx mirando sobre todo Europa y la de Goldstone con monarquías agrarias eurasiáticas. Cuánto viajan a sociedades andinas, a repúblicas exportadoras o a Estados contemporáneos es una pregunta empírica abierta.
 
@@ -278,7 +266,7 @@ que no contiene $t$. Es la propiedad de falta de memoria. Queda negado el enveje
 
 </details>
 
-**Ejercicio 4 (intermedio-avanzado).** Un defensor de la cifra de 120 años responde a una dinastía de trescientos años diciendo que «en realidad fueron varias dinastías sucesivas de la misma familia». Evalúa la maniobra con los criterios de C005 y propón en qué condiciones sería aceptable.
+**Ejercicio 4 (intermedio-avanzado).** Un defensor de la cifra de 120 años responde a una dinastía de trescientos años diciendo que «en realidad fueron varias dinastías sucesivas de la misma familia». Evalúa la maniobra con los criterios de [C005](../B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md) y propón en qué condiciones sería aceptable.
 
 <details>
 <summary>Solución</summary>

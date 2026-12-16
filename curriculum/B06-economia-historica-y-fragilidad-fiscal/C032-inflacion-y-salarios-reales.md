@@ -23,9 +23,19 @@
 > **Al terminar vas a poder** calcular un salario real sencillo y revisar si una afirmación sobre poder de compra resiste otra canasta u otro índice.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En octubre de 1905, una manifestación en Santiago contra el impuesto a la importación de ganado argentino, al que se culpaba del precio de la carne, derivó en días de disturbios, saqueos y una represión con un número elevado de muertos. El episodio se conoce como la huelga de la carne. El contexto incluía un alza de precios de los alimentos, una moneda de papel que se depreciaba y organizaciones obreras con capacidad de convocatoria en expansión. Peter DeShazo reconstruyó ese mundo de trabajadores urbanos, sus organizaciones y las condiciones materiales en que se movían (DeShazo, 1983).
+
+La lectura inmediata es casi automática: la inflación destruyó el salario real y la gente salió a la calle. Puede ser correcta. Antes de aceptarla conviene enumerar qué tendría que ser verdad. Primero, que los salarios nominales de quienes protestaron hubiesen crecido menos que los precios de lo que compraban. Segundo, que el deterioro antecediera a la protesta con un rezago plausible. Tercero, que episodios comparables de deterioro sin protesta, o de protesta sin deterioro, no fueran igual de frecuentes. Esta clase se ocupa de la primera condición; la segunda y la tercera pertenecen a [C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md) y a [C041](../B07-instituciones-cohesion-y-poder/C041-conflicto-cooperacion-y-prevencion.md).
+
+Y la primera condición resulta menos sencilla de lo que parece. Mario Matus, al construir series de precios y salarios para el ciclo salitrero, sostiene que la trayectoria del jornal real chileno no fue un descenso continuo: distingue una fase de mejora, un deterioro prolongado que comienza en torno a mediados de la primera década del siglo XX y una recuperación posterior (Matus González, 2012). Si esa periodización es correcta, la huelga de la carne ocurre cerca de un punto de inflexión, después de años que no fueron todos malos.
+
+Considera ahora a tres trabajadores ficticios de 1905: un estibador de Valparaíso pagado por jornada, con trabajo cuatro días por semana; un empleado público de Santiago con sueldo mensual fijado por ley; y un particular de una oficina salitrera pagado a destajo, con parte en fichas. Escribe, para cada uno, qué le ocurre si el precio de la carne sube 30 %, qué le ocurre si el peso se deprecia 15 % y qué le ocurre si sube el precio internacional del salitre. Comprobarás que no hay *un* salario real chileno en 1905. Hay una distribución de experiencias, y la serie que construyas seleccionará una parte de ella.
+
 ## 🎯 Propósito
 
-Una parte considerable de las teorías sobre malestar social descansa sobre una frase del tipo «los salarios reales cayeron». Es una pieza central de la teoría estructural-demográfica que se estudia en C043 y C044, de muchas explicaciones de motines de subsistencia y de casi toda historia de la «cuestión social». La frase parece describir un hecho. En realidad resume el cociente entre dos series construidas, cada una con decisiones propias: qué salario, de quién, por cuánto tiempo de trabajo, dividido por el precio de qué cosas, compradas por qué hogar.
+Una parte considerable de las teorías sobre malestar social descansa sobre una frase del tipo «los salarios reales cayeron». Es una pieza central de la teoría estructural-demográfica que se estudia en [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md) y [C044](../B08-teoria-estructural-demografica/C044-potencial-de-movilizacion-popular.md), de muchas explicaciones de motines de subsistencia y de casi toda historia de la «cuestión social». La frase parece describir un hecho. En realidad resume el cociente entre dos series construidas, cada una con decisiones propias: qué salario, de quién, por cuánto tiempo de trabajo, dividido por el precio de qué cosas, compradas por qué hogar.
 
 Esta clase habilita una decisión de investigación precisa: **determinar si una afirmación sobre la evolución del poder adquisitivo resiste las elecciones razonables de canasta, deflactor y unidad salarial, o si es un producto de una de ellas**. Para eso hay que saber construir un índice de precios sencillo, deflactar una serie, reconocer el sesgo de ponderaciones fijas, distinguir jornal de ingreso anual y diseñar la prueba de sensibilidad que un árbitro pediría.
 
@@ -42,29 +52,7 @@ Al finalizar la clase podrás:
 5. **Empalmar** dos índices con un año común y detectar cuándo el empalme fabrica un quiebre.
 6. **Evaluar** la robustez de una afirmación salarial frente a un abanico de canastas y supuestos de días trabajados.
 
-**Prerrequisitos:** magnitudes, tasas y unidades (C013), normalización e índices (C016) y PIB, productividad y nivel de vida (C031).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el jornal y el precio del pan | 20 |
-| 2 | Conceptos: índices, deflactor, canasta, razón de bienestar | 25 |
-| 3 | Desarrollo: tradición, mecanismos inflacionarios, medición y disputas | 45 |
-| 4 | Ejemplo trabajado: un jornal ficticio con tres canastas | 25 |
-| 5 | Balance de evidencia y perspectiva chilena y regional | 20 |
-| 6 | Cierre: asignación del taller de auditoría | 15 |
-| Práctica | Barrido de especificaciones en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-En octubre de 1905, una manifestación en Santiago contra el impuesto a la importación de ganado argentino, al que se culpaba del precio de la carne, derivó en días de disturbios, saqueos y una represión con un número elevado de muertos. El episodio se conoce como la huelga de la carne. El contexto incluía un alza de precios de los alimentos, una moneda de papel que se depreciaba y organizaciones obreras con capacidad de convocatoria en expansión. Peter DeShazo reconstruyó ese mundo de trabajadores urbanos, sus organizaciones y las condiciones materiales en que se movían (DeShazo, 1983).
-
-La lectura inmediata es casi automática: la inflación destruyó el salario real y la gente salió a la calle. Puede ser correcta. Antes de aceptarla conviene enumerar qué tendría que ser verdad. Primero, que los salarios nominales de quienes protestaron hubiesen crecido menos que los precios de lo que compraban. Segundo, que el deterioro antecediera a la protesta con un rezago plausible. Tercero, que episodios comparables de deterioro sin protesta, o de protesta sin deterioro, no fueran igual de frecuentes. Esta clase se ocupa de la primera condición; la segunda y la tercera pertenecen a C024 y a C041.
-
-Y la primera condición resulta menos sencilla de lo que parece. Mario Matus, al construir series de precios y salarios para el ciclo salitrero, sostiene que la trayectoria del jornal real chileno no fue un descenso continuo: distingue una fase de mejora, un deterioro prolongado que comienza en torno a mediados de la primera década del siglo XX y una recuperación posterior (Matus González, 2012). Si esa periodización es correcta, la huelga de la carne ocurre cerca de un punto de inflexión, después de años que no fueron todos malos.
-
-Considera ahora a tres trabajadores ficticios de 1905: un estibador de Valparaíso pagado por jornada, con trabajo cuatro días por semana; un empleado público de Santiago con sueldo mensual fijado por ley; y un particular de una oficina salitrera pagado a destajo, con parte en fichas. Escribe, para cada uno, qué le ocurre si el precio de la carne sube 30 %, qué le ocurre si el peso se deprecia 15 % y qué le ocurre si sube el precio internacional del salitre. Comprobarás que no hay *un* salario real chileno en 1905. Hay una distribución de experiencias, y la serie que construyas seleccionará una parte de ella.
+**Prerrequisitos:** magnitudes, tasas y unidades ([C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md)), normalización e índices ([C016](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md)) y PIB, productividad y nivel de vida ([C031](../B06-economia-historica-y-fragilidad-fiscal/C031-pib-productividad-y-nivel-de-vida.md)).
 
 ## 🧩 Conceptos clave
 
@@ -143,7 +131,7 @@ Sus críticos objetan tres cosas. Que la canasta de subsistencia sea históricam
 
 Cuando el salario real entra como variable en un modelo de inestabilidad, surgen exigencias adicionales. La primera es de **exogeneidad de la construcción**: la canasta, la ocupación y el periodo base deben fijarse antes de mirar la relación con el conflicto, porque con suficientes combinaciones siempre hay una serie que cae antes de la crisis conocida. La segunda es de **comparabilidad de la serie consigo misma**: un cambio de fuente en mitad del periodo puede producir un «empobrecimiento» que es un empalme. La tercera es de **variable relevante**: algunas teorías predicen respuesta al nivel, otras a la tasa de cambio y otras a la distancia respecto de lo esperado. Son tres series distintas derivadas del mismo dato, y probarlas todas sin declararlo multiplica los falsos positivos.
 
-Existe además una frontera menos técnica. El malestar por precios se articula a menudo como reclamo moral sobre quién es responsable y qué sería un precio justo. Una serie de salario real puede establecer que hubo deterioro; no establece que el deterioro fuese percibido como injusto, que es parte del mecanismo que conduce a la acción colectiva. Esa parte se retoma en C038.
+Existe además una frontera menos técnica. El malestar por precios se articula a menudo como reclamo moral sobre quién es responsable y qué sería un precio justo. Una serie de salario real puede establecer que hubo deterioro; no establece que el deterioro fuese percibido como injusto, que es parte del mecanismo que conduce a la acción colectiva. Esa parte se retoma en [C038](../B07-instituciones-cohesion-y-poder/C038-legitimidad-confianza-y-cohesion.md).
 
 ## 🧮 Ejemplo trabajado
 
@@ -245,7 +233,7 @@ El estándar mínimo para publicar una afirmación salarial en este campo deber�
 
 ## 🌎 Desde Chile y América Latina
 
-El caso chileno tiene una particularidad que lo vuelve pedagógicamente valioso: la inflación fue durante décadas un tema de disputa pública en tiempo real, y esa disputa produjo fuentes. Debates parlamentarios sobre la conversión, prensa obrera que publicaba precios, informes de comisiones y, desde comienzos del siglo XX, estadísticas laborales crecientes. Ninguna es neutral. Quien defendía la conversión metálica tenía razones para exagerar el daño del papel; quien se beneficiaba de la depreciación, para minimizarlo. La crítica de fuentes de C007 es parte de la construcción del índice.
+El caso chileno tiene una particularidad que lo vuelve pedagógicamente valioso: la inflación fue durante décadas un tema de disputa pública en tiempo real, y esa disputa produjo fuentes. Debates parlamentarios sobre la conversión, prensa obrera que publicaba precios, informes de comisiones y, desde comienzos del siglo XX, estadísticas laborales crecientes. Ninguna es neutral. Quien defendía la conversión metálica tenía razones para exagerar el daño del papel; quien se beneficiaba de la depreciación, para minimizarlo. La crítica de fuentes de [C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md) es parte de la construcción del índice.
 
 La segunda particularidad es espacial. Un deflactor de Santiago aplicado a un trabajador de Tarapacá puede errar de manera sistemática, porque la provincia salitrera importaba sus alimentos por mar o desde el sur y tenía un comercio en parte controlado por las propias compañías. Las comparaciones entre salarios mineros «altos» y salarios agrícolas «bajos» deben hacerse con precios locales o declarar que no se hicieron así. Edward Melillo ha mostrado, además, que la economía del nitrato combinó mercado mundial con formas de enganche y endeudamiento de los trabajadores, lo que obliga a preguntar cuánto del salario contratado llegaba a ser ingreso disponible (Melillo, 2012).
 

@@ -23,13 +23,23 @@
 > **Al terminar vas a poder** explicar qué propone la teoría, medir la cohesión sin usar las victorias y detectar cuándo el argumento se muerde la cola.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Durante unos tres siglos, el río Biobío marcó con intermitencias el límite meridional del dominio hispano-criollo en Chile. Tras la gran rebelión iniciada en 1598 y el desastre de Curalaba, los españoles perdieron sus ciudades al sur del río, con excepciones y recuperaciones parciales. A lo largo del periodo colonial hubo campañas, malocas, esclavización de cautivos, un ejército financiado en buena medida desde Lima mediante el Real Situado, y también parlamentos, misiones, comercio intenso y mestizaje. La ocupación estatal chilena del territorio mapuche se consumó recién en la segunda mitad del siglo XIX, con la campaña que suele fecharse hasta comienzos de la década de 1880, en paralelo a la conquista argentina al otro lado de la cordillera.
+
+Para la teoría de la frontera metaétnica este parece un caso de manual. A ambos lados del río se encontraron sociedades separadas por lengua, religión, economía y organización política, en conflicto armado recurrente durante generaciones. La teoría predice que un entorno así eleva la capacidad de acción colectiva de quienes lo habitan. Y en el lado mapuche hay, en efecto, mucho que narrar: coordinación militar por encima de las unidades locales, adopción del caballo, persistencia de la autonomía durante un tiempo extraordinario y un proceso de etnogénesis que Boccara ha reconstruido con detalle (Boccara, 2007).
+
+Pero el caso se complica en cuanto se formula la predicción completa. Si la frontera intensa produce cohesión y la cohesión produce Estados expansivos, **¿por qué no surgió un Estado mapuche centralizado?** ¿Cuenta como éxito de la teoría la confederación flexible, o como fracaso la ausencia de Estado? ¿Y el lado hispano: debe atribuirse la posterior fortaleza relativa del Estado chileno del siglo XIX a la frontera de Arauco, cuando su núcleo político estaba en Santiago, a cientos de kilómetros, y cuando historiadores como Villalobos han argumentado que la imagen de guerra permanente es en buena parte un mito (Villalobos, 1995)?
+
+Si cada respuesta posible puede contarse como confirmación, la teoría no dice nada. Toda la clase consiste en fijar, antes de mirar el desenlace, qué contaría como frontera, qué contaría como cohesión y qué contaría como fracaso. El Biobío nos acompañará como caso de control incómodo, que es el mejor tipo de caso.
+
 ## 🎯 Propósito
 
 La pregunta del bloque es por qué cooperan sociedades de millones de personas. Esta clase examina una respuesta con nombre propio: cooperan, o llegaron alguna vez a cooperar, porque sus núcleos fundadores **se formaron bajo la presión prolongada de un enemigo muy distinto**. La palabra que condensa la idea es *asabiya*, tomada de Ibn Jaldún, y su reformulación contemporánea es la teoría de la frontera metaétnica de Peter Turchin.
 
 Es una teoría atractiva y peligrosa por la misma razón: explica mucho. Puede contar el ascenso de Roma, de Moscovia, de los otomanos, de Castilla. Una teoría que narra bien los casos conocidos corre el riesgo de medir la cohesión por sus victorias y luego explicar las victorias por la cohesión. La decisión de investigación que esta clase habilita es, por tanto, muy concreta: **cómo convertir una tesis sobre cohesión de grupo en un diseño que pueda salir mal**, con la frontera codificada antes de conocer el resultado, con los casos fronterizos que no produjeron imperios incluidos en la muestra y con rivales geográficos, fiscales y militares compitiendo en el mismo modelo.
 
-C092 examina a Ibn Jaldún frente a la historia del mundo islámico. Aquí el interés es distinto: la teoría general de la frontera, su formalización, sus pruebas y su posible aplicación a un caso que la incomoda desde Chile, el de la frontera del Biobío.
+[C092](../B11-historia-comparada-america-latina-y-chile/C092-el-mundo-islamico-e-ibn-jaldun-puesto-a-prueba.md) examina a Ibn Jaldún frente a la historia del mundo islámico. Aquí el interés es distinto: la teoría general de la frontera, su formalización, sus pruebas y su posible aplicación a un caso que la incomoda desde Chile, el de la frontera del Biobío.
 
 ## 📋 Resultados de aprendizaje
 
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Detectar** circularidad entre medición de cohesión y resultado político en un texto ajeno.
 7. **Evaluar** la frontera del Biobío como caso de prueba, distinguiendo predicciones para cada lado.
 
-**Prerrequisitos:** herencia cultural (C095), ecuación de Price (C096), Estado e instituciones (C037) y causalidad histórica (C004).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: dos lados de un río | 20 |
-| 2 | Conceptos: asabiya, metaetnia, frontera, escalamiento | 25 |
-| 3 | Desarrollo: de Túnez al modelo espacial | 45 |
-| 4 | Ejemplo trabajado: tasas con y sin los fracasos | 25 |
-| 5 | Balance y lectura desde Chile | 25 |
-| 6 | Cierre: encargo del preregistro | 10 |
-| Práctica | Simulación en Python y taller de diseño | 120 |
-
-## 🏛️ Caso de apertura
-
-Durante unos tres siglos, el río Biobío marcó con intermitencias el límite meridional del dominio hispano-criollo en Chile. Tras la gran rebelión iniciada en 1598 y el desastre de Curalaba, los españoles perdieron sus ciudades al sur del río, con excepciones y recuperaciones parciales. A lo largo del periodo colonial hubo campañas, malocas, esclavización de cautivos, un ejército financiado en buena medida desde Lima mediante el Real Situado, y también parlamentos, misiones, comercio intenso y mestizaje. La ocupación estatal chilena del territorio mapuche se consumó recién en la segunda mitad del siglo XIX, con la campaña que suele fecharse hasta comienzos de la década de 1880, en paralelo a la conquista argentina al otro lado de la cordillera.
-
-Para la teoría de la frontera metaétnica este parece un caso de manual. A ambos lados del río se encontraron sociedades separadas por lengua, religión, economía y organización política, en conflicto armado recurrente durante generaciones. La teoría predice que un entorno así eleva la capacidad de acción colectiva de quienes lo habitan. Y en el lado mapuche hay, en efecto, mucho que narrar: coordinación militar por encima de las unidades locales, adopción del caballo, persistencia de la autonomía durante un tiempo extraordinario y un proceso de etnogénesis que Boccara ha reconstruido con detalle (Boccara, 2007).
-
-Pero el caso se complica en cuanto se formula la predicción completa. Si la frontera intensa produce cohesión y la cohesión produce Estados expansivos, **¿por qué no surgió un Estado mapuche centralizado?** ¿Cuenta como éxito de la teoría la confederación flexible, o como fracaso la ausencia de Estado? ¿Y el lado hispano: debe atribuirse la posterior fortaleza relativa del Estado chileno del siglo XIX a la frontera de Arauco, cuando su núcleo político estaba en Santiago, a cientos de kilómetros, y cuando historiadores como Villalobos han argumentado que la imagen de guerra permanente es en buena parte un mito (Villalobos, 1995)?
-
-Si cada respuesta posible puede contarse como confirmación, la teoría no dice nada. Toda la clase consiste en fijar, antes de mirar el desenlace, qué contaría como frontera, qué contaría como cohesión y qué contaría como fracaso. El Biobío nos acompañará como caso de control incómodo, que es el mejor tipo de caso.
+**Prerrequisitos:** herencia cultural ([C095](../B13-evolucion-cultural-y-seleccion-multinivel/C095-herencia-cultural-y-modelos-de-transmision.md)), ecuación de Price ([C096](../B13-evolucion-cultural-y-seleccion-multinivel/C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md)), Estado e instituciones ([C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md)) y causalidad histórica ([C004](../B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md)).
 
 ## 🧩 Conceptos clave
 
@@ -79,7 +67,7 @@ Si cada respuesta posible puede contarse como confirmación, la teoría no dice 
 
 **Decaimiento interior.** Pérdida gradual de capacidad cohesiva en regiones que han quedado lejos de toda frontera activa. *Definición operacional:* con distancia creciente a la frontera y tiempo creciente desde su alejamiento, empeoran los indicadores de coordinación. *Contraejemplo:* una provincia interior que se desorganiza por una epidemia no muestra decaimiento endógeno de asabiya.
 
-**Zona de sombra o no respuesta.** Caso en que hay frontera intensa y no emerge un Estado grande, por aniquilación, absorción, limitación ecológica o elección de formas políticas descentralizadas. *Definición operacional:* cumple el criterio de frontera y no cumple el de resultado dentro de la ventana fijada. *Contraejemplo:* un caso aún dentro de la ventana de espera no es un fracaso; está censurado, en el sentido de C079.
+**Zona de sombra o no respuesta.** Caso en que hay frontera intensa y no emerge un Estado grande, por aniquilación, absorción, limitación ecológica o elección de formas políticas descentralizadas. *Definición operacional:* cumple el criterio de frontera y no cumple el de resultado dentro de la ventana fijada. *Contraejemplo:* un caso aún dentro de la ventana de espera no es un fracaso; está censurado, en el sentido de [C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md).
 
 ## 📖 Desarrollo
 
@@ -96,7 +84,7 @@ Hay un antecedente moderno que complica la idea de que los márgenes producen po
 En *Historical Dynamics*, Turchin traduce el problema a un programa de modelación, con aplicaciones a Roma, Rusia y otros casos europeos (Turchin, 2003). La cadena tiene cinco eslabones:
 
 1. Una gran potencia o una metaetnia expansiva genera una frontera conflictiva prolongada con poblaciones culturalmente distintas.
-2. En esa frontera, los grupos con menor capacidad de acción colectiva son destruidos o absorbidos con mayor probabilidad, y los más cohesivos persisten y atraen adherentes. Es el término entre grupos de C096 operando sobre normas.
+2. En esa frontera, los grupos con menor capacidad de acción colectiva son destruidos o absorbidos con mayor probabilidad, y los más cohesivos persisten y atraen adherentes. Es el término entre grupos de [C096](../B13-evolucion-cultural-y-seleccion-multinivel/C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md) operando sobre normas.
 3. La amenaza común permite fusionar grupos pequeños en coaliciones mayores, con una identidad de orden superior definida contra el otro lado.
 4. La coalición cohesiva se expande y construye un Estado grande, cuyo núcleo original queda progresivamente lejos de la frontera.
 5. En el interior pacificado, la competencia se vuelve interna, la cohesión decae y, a la larga, el imperio pierde capacidad frente a retadores formados en nuevas fronteras.
@@ -134,7 +122,7 @@ La tercera es **definir el denominador**. La frase «la mayoría de los grandes 
 
 Hay dos desarrollos formales que conviene conocer. El primero es la modelación no espacial de la emergencia de jerarquías por competencia entre unidades, donde la guerra entre polidades favorece niveles adicionales de organización. El segundo es un modelo espacial de gran escala para Afroeurasia entre 1500 antes de nuestra era y 1500 de nuestra era, en el que la competencia militar intensa selecciona rasgos institucionales «ultrasociales» y la difusión de tecnología militar ecuestre desde la estepa gobierna dónde esa competencia es intensa (Turchin et al., 2013). El modelo reproduce una parte sustancial de la variación en la localización de Estados grandes, del orden de dos tercios según los autores, y su ajuste cae de manera marcada cuando se retiran componentes centrales.
 
-Ese resultado es importante y debe leerse con precisión. Muestra que un conjunto de supuestos es **suficiente** para generar un patrón parecido al observado. No muestra que sea necesario, ni mide asabiya en ningún lugar. Y desplaza el peso explicativo desde la diferencia metaétnica hacia la geografía de la tecnología militar, asunto que C099 toma de frente. Un modelo alternativo con difusión de caballería y ventajas fiscales del tamaño, sin ningún rasgo cohesivo, es un competidor natural.
+Ese resultado es importante y debe leerse con precisión. Muestra que un conjunto de supuestos es **suficiente** para generar un patrón parecido al observado. No muestra que sea necesario, ni mide asabiya en ningún lugar. Y desplaza el peso explicativo desde la diferencia metaétnica hacia la geografía de la tecnología militar, asunto que [C099](../B13-evolucion-cultural-y-seleccion-multinivel/C099-tecnologia-militar-y-difusion-de-innovaciones.md) toma de frente. Un modelo alternativo con difusión de caballería y ventajas fiscales del tamaño, sin ningún rasgo cohesivo, es un competidor natural.
 
 ### Rivales en su versión fuerte
 
@@ -148,9 +136,9 @@ Por último, la **objeción latinoamericana** puede formularse con Centeno: en A
 
 ### Frontera de la investigación: qué diseño podría decidir
 
-Un diseño serio tendría la siguiente forma. Primero, una grilla de regiones y siglos definida sin referencia a imperios conocidos. Segundo, una puntuación de frontera para cada celda con fuentes y reglas fijadas de antemano, separando distancia cultural de intensidad de conflicto, de modo que se pueda preguntar si la interacción agrega algo sobre la intensidad sola. Esa es la predicción distintiva: **a igual intensidad de guerra, la guerra contra un otro metaétnico debería producir más escalamiento que la guerra entre parientes culturales**. Tercero, un resultado definido en una ventana posterior, por ejemplo la aparición de una polidad por encima de cierto umbral territorial con núcleo en la celda dentro de tres siglos. Cuarto, controles por tecnología militar disponible, productividad agrícola y terreno. Quinto, tratamiento de la dependencia espacial (C080) y de la censura (C079).
+Un diseño serio tendría la siguiente forma. Primero, una grilla de regiones y siglos definida sin referencia a imperios conocidos. Segundo, una puntuación de frontera para cada celda con fuentes y reglas fijadas de antemano, separando distancia cultural de intensidad de conflicto, de modo que se pueda preguntar si la interacción agrega algo sobre la intensidad sola. Esa es la predicción distintiva: **a igual intensidad de guerra, la guerra contra un otro metaétnico debería producir más escalamiento que la guerra entre parientes culturales**. Tercero, un resultado definido en una ventana posterior, por ejemplo la aparición de una polidad por encima de cierto umbral territorial con núcleo en la celda dentro de tres siglos. Cuarto, controles por tecnología militar disponible, productividad agrícola y terreno. Quinto, tratamiento de la dependencia espacial ([C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md)) y de la censura ([C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md)).
 
-Nada de esto es imposible con bases como Seshat (C008) y con cartografía histórica. Lo difícil es resistir la tentación de ajustar las reglas cuando un caso querido sale mal. Por eso el taller de esta clase termina en un preregistro.
+Nada de esto es imposible con bases como Seshat ([C008](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md)) y con cartografía histórica. Lo difícil es resistir la tentación de ajustar las reglas cuando un caso querido sale mal. Por eso el taller de esta clase termina en un preregistro.
 
 ## 🧮 Ejemplo trabajado
 
@@ -259,7 +247,7 @@ La frontera del Biobío permite formular predicciones separadas para cada lado. 
 
 **En el lado hispano-criollo**, la predicción depende de dónde se sitúe el núcleo. Si es la sociedad fronteriza de Concepción, habría que buscar allí capacidad diferencial de acción colectiva; es sugerente que esa región tuviera un peso militar y político considerable en las guerras de independencia y en los conflictos de la primera mitad del siglo XIX. Si es el Estado con sede en Santiago, el vínculo con la frontera es mucho más débil y los rivales fiscales ganan fuerza. Jara mostró, además, hasta qué punto la guerra estuvo entrelazada con una economía de trabajo forzado y captura de esclavos (Jara, 1971), lo que abre un mecanismo de prolongación del conflicto por interés de quienes lucraban con él, ajeno a toda selección por cohesión.
 
-La objeción de Villalobos debe entrar en la codificación y no solo en la discusión. Si gran parte del periodo estuvo dominada por relaciones pacíficas y comerciales, la intensidad de la frontera **varía por década**, y esa variación interna es una oportunidad: permite preguntar si los indicadores de coordinación suben tras las fases de guerra y bajan tras las de paz. Otras fronteras americanas (el norte novohispano, la pampa, el Chaco) ofrecen réplicas parciales con desenlaces diversos. Toda codificación sobre territorio mapuche debe, además, considerar lo tratado en C094 sobre autoría indígena y control de los datos.
+La objeción de Villalobos debe entrar en la codificación y no solo en la discusión. Si gran parte del periodo estuvo dominada por relaciones pacíficas y comerciales, la intensidad de la frontera **varía por década**, y esa variación interna es una oportunidad: permite preguntar si los indicadores de coordinación suben tras las fases de guerra y bajan tras las de paz. Otras fronteras americanas (el norte novohispano, la pampa, el Chaco) ofrecen réplicas parciales con desenlaces diversos. Toda codificación sobre territorio mapuche debe, además, considerar lo tratado en [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md) sobre autoría indígena y control de los datos.
 
 ## 🛠️ Taller y ejercicios
 

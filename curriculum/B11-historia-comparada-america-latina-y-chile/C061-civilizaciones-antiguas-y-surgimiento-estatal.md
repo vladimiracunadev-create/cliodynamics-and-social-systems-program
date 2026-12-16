@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** comparar casos antiguos de formación del Estado sin que tu definición decida la respuesta y sin confundir mucha evidencia con mucho Estado.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Pon sobre la mesa dos ciudades. La primera es Uruk, en el sur de Mesopotamia, que hacia fines del cuarto milenio antes de nuestra era cubría una superficie del orden de un par de cientos de hectáreas, con recintos monumentales, una producción masiva de cuencos de borde biselado que muchos investigadores asocian a la distribución de raciones, sellos cilíndricos y miles de tablillas proto-cuneiformes cuyo contenido es abrumadoramente contable: cereal, animales, textiles, personas (Algaze, 2008). La segunda es Mohenjo-daro, en el actual Pakistán, floreciente hacia mediados del tercer milenio antes de nuestra era, con un trazado urbano planificado, ladrillos de proporciones estandarizadas, pesas de piedra con una serie regular, drenajes y sellos con signos breves que nadie ha descifrado de manera aceptada.
+
+Ahora formula la pregunta del bloque a ambas. ¿Cómo obtenía recursos quien gobernaba? En Uruk tenemos textos que registran entradas y salidas de bienes en instituciones grandes, de modo que se puede argumentar la existencia de una economía institucional que movilizaba producto y trabajo, aunque siga discutiéndose qué parte de la economía total representaba. En Mohenjo-daro la estandarización de pesas y ladrillos sugiere coordinación, y el equipamiento urbano sugiere trabajo colectivo organizado, pero no tenemos un archivo que diga quién cobraba qué a quién. Tampoco hay, de forma clara, palacios reales ni tumbas de gobernantes comparables a las de otros lugares.
+
+Con esa información, un codificador apresurado puede producir tres filas muy distintas. Puede anotar «tributación: presente» en Uruk y «tributación: ausente» en el Indo, lo que convierte la falta de textos legibles en falta de impuestos. Puede anotar «presente» en ambos, razonando que ninguna ciudad así se sostiene sin extracción, lo que convierte una teoría en un dato. O puede anotar «presente, evidencia textual directa» y «desconocido; indicios materiales de coordinación compatibles con extracción central, con gestión corporativa o con ambas», que es menos cómodo y bastante más verdadero.
+
+La tercera fila es la que se puede comparar. Y contiene una lección que acompañará todo el bloque: antes de preguntar por qué dos sociedades difieren hay que preguntar si difieren o si difieren sus archivos. Antes de seguir, escribe qué hallazgo concreto en Mohenjo-daro te haría pasar la celda de «desconocido» a «presente», y cuál te haría pasarla a «ausencia argumentada». Si no se te ocurre ninguno para la segunda, ya sabes algo importante sobre esa variable.
+
 ## 🎯 Propósito
 
 Este bloque hace una sola pregunta once veces: **cómo obtiene recursos quien gobierna y cómo sostiene el orden**. La primera vez hay que hacerla en el lugar más difícil, allí donde todavía no es evidente que exista alguien que gobierne en el sentido habitual. En los valles del Tigris y el Éufrates durante el cuarto milenio antes de nuestra era, en el Nilo, en la llanura central de China, en la costa peruana o en los valles de Oaxaca, lo que encontramos primero son graneros, templos, muros, sellos, raciones, plataformas y tumbas desiguales. Que de ahí se siga «había un Estado» es una inferencia, y esta clase trata de hacerla con disciplina.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Simular** cómo la definición del umbral de estatalidad cambia la datación y el orden de aparición en un conjunto de casos sintéticos.
 7. **Redactar** una conclusión comparativa que separe lo observado, lo inferido y lo conjeturado.
 
-**Prerrequisitos:** causalidad histórica y mecanismos (C004), fuentes primarias y secundarias (C007), valores faltantes y certeza (C010) y Estado, instituciones y capacidad (C037). Ayuda conocer los proxies arqueológicos (C074), aunque la clase se sostiene sin ellos.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: dos ciudades y dos clases de silencio | 20 |
-| 2 | Conceptos: equivalencia funcional, extracción, apropiabilidad, convergencia | 25 |
-| 3 | Desarrollo: definiciones, cinco teorías, medición y frontera | 45 |
-| 4 | Ejemplo trabajado: cuántas familias sostiene un diez por ciento | 25 |
-| 5 | Balance de evidencia y lectura andina | 20 |
-| 6 | Cierre: preparación de la tabla de equivalencias | 15 |
-| Práctica | Simulación en Python y taller comparativo | 120 |
-
-## 🏛️ Caso de apertura
-
-Pon sobre la mesa dos ciudades. La primera es Uruk, en el sur de Mesopotamia, que hacia fines del cuarto milenio antes de nuestra era cubría una superficie del orden de un par de cientos de hectáreas, con recintos monumentales, una producción masiva de cuencos de borde biselado que muchos investigadores asocian a la distribución de raciones, sellos cilíndricos y miles de tablillas proto-cuneiformes cuyo contenido es abrumadoramente contable: cereal, animales, textiles, personas (Algaze, 2008). La segunda es Mohenjo-daro, en el actual Pakistán, floreciente hacia mediados del tercer milenio antes de nuestra era, con un trazado urbano planificado, ladrillos de proporciones estandarizadas, pesas de piedra con una serie regular, drenajes y sellos con signos breves que nadie ha descifrado de manera aceptada.
-
-Ahora formula la pregunta del bloque a ambas. ¿Cómo obtenía recursos quien gobernaba? En Uruk tenemos textos que registran entradas y salidas de bienes en instituciones grandes, de modo que se puede argumentar la existencia de una economía institucional que movilizaba producto y trabajo, aunque siga discutiéndose qué parte de la economía total representaba. En Mohenjo-daro la estandarización de pesas y ladrillos sugiere coordinación, y el equipamiento urbano sugiere trabajo colectivo organizado, pero no tenemos un archivo que diga quién cobraba qué a quién. Tampoco hay, de forma clara, palacios reales ni tumbas de gobernantes comparables a las de otros lugares.
-
-Con esa información, un codificador apresurado puede producir tres filas muy distintas. Puede anotar «tributación: presente» en Uruk y «tributación: ausente» en el Indo, lo que convierte la falta de textos legibles en falta de impuestos. Puede anotar «presente» en ambos, razonando que ninguna ciudad así se sostiene sin extracción, lo que convierte una teoría en un dato. O puede anotar «presente, evidencia textual directa» y «desconocido; indicios materiales de coordinación compatibles con extracción central, con gestión corporativa o con ambas», que es menos cómodo y bastante más verdadero.
-
-La tercera fila es la que se puede comparar. Y contiene una lección que acompañará todo el bloque: antes de preguntar por qué dos sociedades difieren hay que preguntar si difieren o si difieren sus archivos. Antes de seguir, escribe qué hallazgo concreto en Mohenjo-daro te haría pasar la celda de «desconocido» a «presente», y cuál te haría pasarla a «ausencia argumentada». Si no se te ocurre ninguno para la segunda, ya sabes algo importante sobre esa variable.
+**Prerrequisitos:** causalidad histórica y mecanismos ([C004](../B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md)), fuentes primarias y secundarias ([C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md)), valores faltantes y certeza ([C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md)) y Estado, instituciones y capacidad ([C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md)). Ayuda conocer los proxies arqueológicos ([C074](../B02-fuentes-historia-y-datos/C074-proxies-arqueologicos-y-paleodemograficos.md)), aunque la clase se sostiene sin ellos.
 
 ## 🧩 Conceptos clave
 
@@ -87,7 +75,7 @@ La definición weberiana —una organización que reclama con éxito el monopoli
 
 La arqueología posterior tendió a descomponer el concepto. El volumen editado por Gary Feinman y Joyce Marcus sobre Estados arcaicos es un buen mapa de esa discusión, con casos de varios continentes y desacuerdos explícitos entre autores (Feinman y Marcus, 1998). En lugar de preguntar «¿hay Estado?», se pregunta por dimensiones: número de niveles en la jerarquía de asentamientos, especialización administrativa, capacidad de reemplazar a los titulares de un cargo, control de la fuerza, extracción regular. Esta descomposición tiene una consecuencia metodológica directa: las dimensiones pueden no moverse juntas. Una sociedad puede movilizar mucho trabajo y tener poca burocracia, o tener registro contable denso y un aparato coercitivo débil.
 
-Para un programa cuantitativo, la recomendación es no construir el índice antes de mirar las dimensiones por separado. Que muchas variables de complejidad correlacionen fuertemente en bases globales (Turchin et al., 2018) es un hallazgo interesante y discutido, que se examina en C120. No autoriza a suponer que en un caso particular basta medir una para conocer las demás.
+Para un programa cuantitativo, la recomendación es no construir el índice antes de mirar las dimensiones por separado. Que muchas variables de complejidad correlacionen fuertemente en bases globales (Turchin et al., 2018) es un hallazgo interesante y discutido, que se examina en [C120](../B16-replicaciones-y-controversias/C120-complejidad-social-en-una-dimension.md). No autoriza a suponer que en un caso particular basta medir una para conocer las demás.
 
 ### Cinco familias de explicación
 
@@ -138,7 +126,7 @@ Hay además una distinción entre Estados **prístinos**, surgidos sin modelo es
 
 ### Frontera: qué se puede decidir hoy
 
-Tres desarrollos han cambiado lo que es decidible. El primero es la prospección regional sistemática, ahora apoyada en imágenes satelitales y LiDAR, que permite estimar jerarquías de asentamiento sin depender del sitio famoso. El segundo es la bioarqueología: isótopos, estatura, trauma y ADN antiguo ofrecen indicios sobre dieta diferencial, movilidad y violencia que no pasan por el archivo del gobernante. El tercero es la construcción de bases comparadas con códigos explícitos, que hace auditable lo que antes era erudición privada, con los riesgos de codificación discutidos en C008 y C116.
+Tres desarrollos han cambiado lo que es decidible. El primero es la prospección regional sistemática, ahora apoyada en imágenes satelitales y LiDAR, que permite estimar jerarquías de asentamiento sin depender del sitio famoso. El segundo es la bioarqueología: isótopos, estatura, trauma y ADN antiguo ofrecen indicios sobre dieta diferencial, movilidad y violencia que no pasan por el archivo del gobernante. El tercero es la construcción de bases comparadas con códigos explícitos, que hace auditable lo que antes era erudición privada, con los riesgos de codificación discutidos en [C008](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md) y [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md).
 
 Lo que sigue fuera de alcance es la identificación causal fuerte. Las variables candidatas se mueven juntas, se miden con error correlacionado y el número de trayectorias independientes es bajo. Una investigación honesta sobre este tema suele terminar con una frase de la forma: «en tales regiones la secuencia observada es incompatible con A, compatible con B y C, y el dato que distinguiría B de C es este». Aprender a escribir esa frase es el contenido real de la clase.
 
@@ -238,9 +226,9 @@ Tres ejercicios sobre el código valen la pena. Cambia el umbral de 0,7 a 0,5 y 
 
 Los Andes son un banco de pruebas incómodo para casi todas las teorías anteriores, y por eso son valiosos. John Murra describió una economía política donde la complementariedad entre pisos ecológicos, la prestación de trabajo por turnos y el almacenamiento estatal tenían un lugar central, y donde el mercado y la moneda no cumplían el papel que un modelo mediterráneo les asignaría (Murra, 1975). Si la variable «tributación» se operacionaliza como pago en especie de una fracción de la cosecha doméstica, el Estado inca queda mal descrito: la obligación característica recaía sobre el trabajo, aplicado a tierras estatales y religiosas, obras, ejército y manufactura. Una tabla de equivalencias funcionales resuelve esto; una tabla de equivalencias léxicas lo arruina.
 
-El registro andino también tensiona la relación entre escritura y administración. Los khipus fueron soportes de contabilidad y, posiblemente, de información de otro tipo, y su lectura es parcial. Codificar «registro administrativo: ausente» porque no hay escritura alfabética sería un error de categoría. Codificar el contenido de los khipus a partir de lo que dijeron cronistas coloniales sería otro problema distinto, tratado en C093.
+El registro andino también tensiona la relación entre escritura y administración. Los khipus fueron soportes de contabilidad y, posiblemente, de información de otro tipo, y su lectura es parcial. Codificar «registro administrativo: ausente» porque no hay escritura alfabética sería un error de categoría. Codificar el contenido de los khipus a partir de lo que dijeron cronistas coloniales sería otro problema distinto, tratado en [C093](../B11-historia-comparada-america-latina-y-chile/C093-mesoamerica-y-los-andes-antes-de-la-conquista.md).
 
-Para Chile, la pregunta tiene un borde particular. El territorio actual contiene trayectorias muy diferentes: sociedades agropastoriles y caravaneras en el norte grande con vínculos de largo alcance, incorporación de grado variable al Tawantinsuyu en el norte y el centro, y sociedades mapuches al sur que sostuvieron orden, justicia y capacidad militar sin un aparato estatal centralizado y que resistieron durante siglos la integración a uno. Este último es exactamente el tipo de caso negativo —negativo respecto de la variable «Estado», no respecto de la organización política— que un diseño comparativo necesita y suele omitir. Y es un caso cuyos protagonistas tienen descendientes que investigan, publican y objetan cómo se los codifica, asunto al que vuelve C094.
+Para Chile, la pregunta tiene un borde particular. El territorio actual contiene trayectorias muy diferentes: sociedades agropastoriles y caravaneras en el norte grande con vínculos de largo alcance, incorporación de grado variable al Tawantinsuyu en el norte y el centro, y sociedades mapuches al sur que sostuvieron orden, justicia y capacidad militar sin un aparato estatal centralizado y que resistieron durante siglos la integración a uno. Este último es exactamente el tipo de caso negativo —negativo respecto de la variable «Estado», no respecto de la organización política— que un diseño comparativo necesita y suele omitir. Y es un caso cuyos protagonistas tienen descendientes que investigan, publican y objetan cómo se los codifica, asunto al que vuelve [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md).
 
 ## 🛠️ Taller y ejercicios
 

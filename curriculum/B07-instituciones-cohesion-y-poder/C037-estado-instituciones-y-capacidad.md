@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** proponer cómo medir la capacidad de un Estado en un lugar y una época, separando lo que dice la ley, lo que podía hacer y lo que logró.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En 1830, tras la batalla de Lircay, una coalición conservadora se hizo con el gobierno de Chile. En 1833 se promulgó una constitución fuertemente presidencial que, con reformas, rigió hasta 1925. Los presidentes se sucedieron por periodos largos, hubo elecciones regulares aunque intervenidas por el Ejecutivo, el ejército quedó en lo principal subordinado y el país derrotó a la Confederación Perú-Boliviana en 1839. Esa es la materia prima de una interpretación muy influyente: un orden temprano, impersonal y eficaz, asociado al nombre de Diego Portales.
+
+Mario Góngora dio a esa idea una formulación célebre al sostener que en Chile el Estado precedió a la nación y la fue configurando, en buena medida a través de la guerra (Góngora, 1981). Hillel Soifer, en un trabajo comparado sobre Chile, México, Perú y Colombia, clasifica a Chile como un caso de construcción estatal relativamente exitosa en el siglo XIX, con capacidad de administrar educación, tributación y servicio militar en el territorio, y busca explicar por qué (Soifer, 2015).
+
+Ahora las complicaciones. Ese mismo Estado enfrentó guerras civiles en 1851, 1859 y 1891. Durante buena parte del siglo, su autoridad efectiva no alcanzaba a gran parte del territorio al sur del Biobío, donde la sociedad mapuche conservó autonomía hasta la ocupación militar que culminó en 1883, ni a la Patagonia. Su recaudación descansó en aduanas y después en el salitre, con muy poca tributación directa de sus propios notables, como se vio en [C035](../B06-economia-historica-y-fragilidad-fiscal/C035-fragilidad-fiscal-y-deuda.md). Y su presencia cotidiana en el campo del valle central pasaba en gran medida por hacendados que actuaban a la vez como patrones, autoridades y agentes electorales.
+
+Antes de seguir, responde por escrito. ¿Era fuerte el Estado chileno en 1860? Luego repite la pregunta en cuatro versiones: ¿podía derrotar a una rebelión armada de parte de su propia élite? ¿Podía saber cuántos habitantes tenía una provincia? ¿Podía cobrarle un impuesto a un hacendado del valle central contra su voluntad? ¿Podía hacer cumplir una sentencia en Valdivia o en la frontera? Lo probable es que hayas respondido sí, más o menos, difícilmente y depende. Esas cuatro respuestas son cuatro variables. Un índice que las promedie antes de mirarlas habrá destruido la información más interesante del caso.
+
 ## 🎯 Propósito
 
 «El Estado cayó porque era débil». La frase aparece, con variantes, en una parte enorme de la historia política. Su defecto es conocido: si la prueba de la debilidad es la caída, no se ha explicado nada. Y sin embargo la intuición subyacente es correcta. Hay Estados capaces de contar a su población, cobrarle, escolarizarla, vacunarla y movilizarla, y Estados que promulgan leyes que no llegan a diez kilómetros de la capital. Esa diferencia importa para casi todo lo que estudia la cliodinámica.
@@ -42,29 +52,7 @@ Al finalizar la clase podrás:
 5. **Comparar** explicaciones bélica, de élites, de recursos y de legados para la construcción estatal latinoamericana.
 6. **Construir** una matriz de capacidad para dos Estados en una misma década y evaluar su sensibilidad a la agregación.
 
-**Prerrequisitos:** causalidad histórica y mecanismos (C004), normalización e índices (C016) y fragilidad fiscal y deuda (C035).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el orden portaliano puesto en preguntas | 20 |
-| 2 | Conceptos: poder infraestructural, legibilidad, circularidad | 25 |
-| 3 | Desarrollo: tradiciones, dimensiones, medición, explicaciones rivales | 45 |
-| 4 | Ejemplo trabajado: dos Estados ficticios, una década | 25 |
-| 5 | Balance de evidencia y comparación latinoamericana | 20 |
-| 6 | Cierre: asignación de la matriz de capacidad | 15 |
-| Práctica | Sensibilidad de un índice en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-En 1830, tras la batalla de Lircay, una coalición conservadora se hizo con el gobierno de Chile. En 1833 se promulgó una constitución fuertemente presidencial que, con reformas, rigió hasta 1925. Los presidentes se sucedieron por periodos largos, hubo elecciones regulares aunque intervenidas por el Ejecutivo, el ejército quedó en lo principal subordinado y el país derrotó a la Confederación Perú-Boliviana en 1839. Esa es la materia prima de una interpretación muy influyente: un orden temprano, impersonal y eficaz, asociado al nombre de Diego Portales.
-
-Mario Góngora dio a esa idea una formulación célebre al sostener que en Chile el Estado precedió a la nación y la fue configurando, en buena medida a través de la guerra (Góngora, 1981). Hillel Soifer, en un trabajo comparado sobre Chile, México, Perú y Colombia, clasifica a Chile como un caso de construcción estatal relativamente exitosa en el siglo XIX, con capacidad de administrar educación, tributación y servicio militar en el territorio, y busca explicar por qué (Soifer, 2015).
-
-Ahora las complicaciones. Ese mismo Estado enfrentó guerras civiles en 1851, 1859 y 1891. Durante buena parte del siglo, su autoridad efectiva no alcanzaba a gran parte del territorio al sur del Biobío, donde la sociedad mapuche conservó autonomía hasta la ocupación militar que culminó en 1883, ni a la Patagonia. Su recaudación descansó en aduanas y después en el salitre, con muy poca tributación directa de sus propios notables, como se vio en C035. Y su presencia cotidiana en el campo del valle central pasaba en gran medida por hacendados que actuaban a la vez como patrones, autoridades y agentes electorales.
-
-Antes de seguir, responde por escrito. ¿Era fuerte el Estado chileno en 1860? Luego repite la pregunta en cuatro versiones: ¿podía derrotar a una rebelión armada de parte de su propia élite? ¿Podía saber cuántos habitantes tenía una provincia? ¿Podía cobrarle un impuesto a un hacendado del valle central contra su voluntad? ¿Podía hacer cumplir una sentencia en Valdivia o en la frontera? Lo probable es que hayas respondido sí, más o menos, difícilmente y depende. Esas cuatro respuestas son cuatro variables. Un índice que las promedie antes de mirarlas habrá destruido la información más interesante del caso.
+**Prerrequisitos:** causalidad histórica y mecanismos ([C004](../B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md)), normalización e índices ([C016](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md)) y fragilidad fiscal y deuda ([C035](../B06-economia-historica-y-fragilidad-fiscal/C035-fragilidad-fiscal-y-deuda.md)).
 
 ## 🧩 Conceptos clave
 
@@ -146,7 +134,7 @@ Estas explicaciones no son excluyentes, lo que no autoriza a sumarlas todas. Una
 
 ### Frontera: capacidad como variable que se mueve
 
-La mayor parte de los índices trata la capacidad como un stock que se acumula. La historia sugiere que también se destruye, se reasigna y se desacopla. Una guerra civil puede elevar la dimensión coercitiva y degradar la informacional. Una purga de personal puede bajar la capacidad administrativa sin que cambie un solo organigrama. Un desastre puede revelar una capacidad que no se había visto, o su ausencia, asunto que se estudia en C115.
+La mayor parte de los índices trata la capacidad como un stock que se acumula. La historia sugiere que también se destruye, se reasigna y se desacopla. Una guerra civil puede elevar la dimensión coercitiva y degradar la informacional. Una purga de personal puede bajar la capacidad administrativa sin que cambie un solo organigrama. Un desastre puede revelar una capacidad que no se había visto, o su ausencia, asunto que se estudia en [C115](../B15-clima-ecologia-y-energia/C115-desastres-terremotos-y-capacidad-estatal-en-chile.md).
 
 Para modelos dinámicos, esto plantea la pregunta por la tasa de depreciación: cuánto dura una capacidad si se deja de invertir en ella. Y plantea la pregunta por la observabilidad: la capacidad se ve sobre todo cuando se usa, de modo que los periodos tranquilos dan poca información sobre lo que el Estado podría hacer. Un diseño prometedor consiste en medir la respuesta a shocks exógenos comparables, epidemias o terremotos, en provincias con distinta dotación previa.
 
@@ -235,13 +223,13 @@ El umbral mínimo para usar capacidad estatal como variable explicativa es: dime
 
 Leer el caso chileno en perspectiva comparada sirve sobre todo para evitar dos excepcionalismos. El primero es celebratorio: Chile como anomalía virtuosa. El segundo es su inverso: el orden chileno como mera fachada oligárquica. La comparación permite afirmaciones más precisas. Frente a México o Perú en las décadas centrales del siglo XIX, Chile tuvo menos interrupciones del mando central y mayor continuidad administrativa. Frente a Paraguay antes de 1864, su Estado era menos omnipresente en la economía. Frente a Argentina, se consolidó antes en su núcleo y compartió, en fechas cercanas, la conquista militar de territorios indígenas.
 
-Esa última comparación obliga a mirar la otra cara de la construcción estatal. La ocupación de la Araucanía combinó ejército, fuertes, telégrafo, ferrocarril, mensura, registro de la propiedad y colonización. Es, técnicamente, un episodio de expansión simultánea de las cuatro dimensiones de capacidad. Para la sociedad mapuche fue guerra, pérdida de tierras y empobrecimiento, con consecuencias que llegan al presente y que se discuten en C094. Una clase sobre capacidad estatal que use ese episodio solo como indicador de penetración territorial habrá reproducido la perspectiva de la fuente.
+Esa última comparación obliga a mirar la otra cara de la construcción estatal. La ocupación de la Araucanía combinó ejército, fuertes, telégrafo, ferrocarril, mensura, registro de la propiedad y colonización. Es, técnicamente, un episodio de expansión simultánea de las cuatro dimensiones de capacidad. Para la sociedad mapuche fue guerra, pérdida de tierras y empobrecimiento, con consecuencias que llegan al presente y que se discuten en [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md). Una clase sobre capacidad estatal que use ese episodio solo como indicador de penetración territorial habrá reproducido la perspectiva de la fuente.
 
 Hay además una agenda empírica accesible. Chile tiene censos decimonónicos, un anuario estadístico, memorias ministeriales y leyes de presupuesto digitalizadas en buena parte, además de colecciones en la Biblioteca Nacional y el Archivo Nacional. Con ellas es factible construir series provinciales de funcionarios, escuelas, juzgados o gasto. Buena parte de la discusión general se ha hecho con datos nacionales; la variación interna sigue ofreciendo preguntas abiertas a la altura de una tesis de grado.
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): la matriz de capacidad.** Elijan dos Estados latinoamericanos y una década del siglo XIX. Construyan una matriz con las cuatro dimensiones en filas y los dos Estados en columnas. En cada celda: un indicador, su valor o su mejor descripción disponible, la fuente, el año y el sesgo principal. Añadan una columna de desacuerdos, donde registren dónde dos trabajos académicos discrepan. Cierren con dos frases comparativas que consideren robustas y dos que les gustaría afirmar y no pueden. Esta matriz es el producto de cierre del bloque y se completará con lo aprendido en C038 a C042.
+**Taller (120 minutos, en grupos de tres): la matriz de capacidad.** Elijan dos Estados latinoamericanos y una década del siglo XIX. Construyan una matriz con las cuatro dimensiones en filas y los dos Estados en columnas. En cada celda: un indicador, su valor o su mejor descripción disponible, la fuente, el año y el sesgo principal. Añadan una columna de desacuerdos, donde registren dónde dos trabajos académicos discrepan. Cierren con dos frases comparativas que consideren robustas y dos que les gustaría afirmar y no pueden. Esta matriz es el producto de cierre del bloque y se completará con lo aprendido en [C038](../B07-instituciones-cohesion-y-poder/C038-legitimidad-confianza-y-cohesion.md) a [C042](../B07-instituciones-cohesion-y-poder/C042-politicas-publicas-y-evaluacion.md).
 
 **Ejercicio 1 (básico).** Clasifica cada observación como institución, capacidad o resultado: (a) la ley establece educación primaria gratuita; (b) hay 400 escuelas fiscales con preceptor pagado; (c) la mitad de los adultos sabe leer; (d) los visitadores de escuelas pueden remover a un preceptor y lo hacen.
 

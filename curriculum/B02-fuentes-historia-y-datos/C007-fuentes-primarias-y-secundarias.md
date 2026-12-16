@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** mirar una cifra histórica y decir quién la produjo, qué contaba, a quién dejaba fuera y para qué sirve.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En 1567 el funcionario Garci Diez de San Miguel recorrió por encargo del gobierno colonial la provincia de Chucuito, en la orilla occidental del lago Titicaca, territorio del antiguo señorío lupaqa. Su misión tenía un propósito fiscal explícito: averiguar cuánta gente había, de qué vivía y cuánto podía tributar a la Corona. Interrogó a autoridades indígenas, a religiosos, a españoles residentes, y levantó un documento extenso que fue publicado en Lima en 1964 en la edición de Waldemar Espinoza Soriano (Diez de San Miguel, 1964). John Murra hizo de esa visita una de las piezas centrales de la etnohistoria andina (Murra, 1975).
+
+Entre lo que la visita recoge hay un contraste que sirve para abrir el bloque entero. Por un lado aparece el recuerdo de un recuento de época inca, conservado en quipu y declarado ante el visitador, que atribuía a la provincia del orden de veinte mil unidades tributarias. Por otro, el conteo colonial arroja una cifra sensiblemente menor, del orden de quince mil, con totales que cambian según qué partidas y qué grupos se sumen: que el total dependa de a quién se incluya ya es parte del problema. Trabajamos aquí con magnitudes redondeadas a propósito: la lección no depende del último dígito, y antes de usar un dígito habría que ir a la edición.
+
+Un analista apresurado hace la resta y escribe: «la población de Chucuito cayó alrededor de un 25 % entre el fin del dominio inca y 1567». Detengámonos a enumerar lo que esa frase supone. Supone que la unidad contada por el quipucamayoc y la unidad contada por el escribano son la misma. Supone que la provincia tenía el mismo perímetro, cuando los lupaqa mantenían gente en valles de la costa y en tierras bajas orientales. Supone que el testimonio oral sobre el contenido de un quipu, traducido décadas después por un intérprete y puesto por escrito por un tercero, transmite el número sin alteración. Supone que quienes declararon no tenían motivo para inflar la cifra antigua o deprimir la presente, cuando una población presente pequeña era un argumento para pagar menos. Y supone que la diferencia, si fuese real, corresponde a muertes, cuando puede corresponder a huidas, a ocultamientos o a cambios en quién estaba obligado.
+
+Nada de esto vuelve inútil el documento. Lo vuelve interesante. La visita es evidencia excelente de que en 1567 había una negociación fiscal en la que el tamaño de la población era objeto de disputa, evidencia buena de las categorías con que se contaba y evidencia más débil del número de personas vivas. Aprender a graduar así, pregunta por pregunta, es el contenido de la clase.
+
 ## 🎯 Propósito
 
 Toda base de datos histórica comienza con alguien que escribió algo por razones propias. Entre ese acto y la celda de una hoja de cálculo median un escribano, un intérprete, un archivo, un incendio que no ocurrió o que sí ocurrió, un editor del siglo XX, un historiador que resumió y un investigador con prisa que copió el resumen. Esta clase enseña a recorrer esa cadena en sentido inverso y a decidir, con criterios explícitos, qué puede sostener un número que viene del pasado.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Implementar** en Python un registro de afirmaciones con procedencia que detecte dependencia entre testimonios.
 7. **Redactar** una nota metodológica que declare qué uso cuantitativo admite una fuente y cuál no.
 
-**Prerrequisitos:** ninguno de carácter técnico. Ayuda haber cursado la introducción a la cliodinámica (C001) y la clase sobre historia, cliometría y ciencias sociales (C002). Para la práctica basta saber leer un programa corto en Python.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: dos números para una misma provincia | 20 |
-| 2 | Conceptos: procedencia, críticas externa e interna, dependencia | 25 |
-| 3 | Desarrollo: oficio, cadena de transmisión, registros andinos, frontera | 45 |
-| 4 | Ejemplo trabajado: de tributarios a habitantes | 25 |
-| 5 | Balance de evidencia y lectura desde Chile | 20 |
-| 6 | Cierre: preparación del taller de fichas | 15 |
-| Práctica | Registro de procedencia en Python y taller documental | 120 |
-
-## 🏛️ Caso de apertura
-
-En 1567 el funcionario Garci Diez de San Miguel recorrió por encargo del gobierno colonial la provincia de Chucuito, en la orilla occidental del lago Titicaca, territorio del antiguo señorío lupaqa. Su misión tenía un propósito fiscal explícito: averiguar cuánta gente había, de qué vivía y cuánto podía tributar a la Corona. Interrogó a autoridades indígenas, a religiosos, a españoles residentes, y levantó un documento extenso que fue publicado en Lima en 1964 en la edición de Waldemar Espinoza Soriano (Diez de San Miguel, 1964). John Murra hizo de esa visita una de las piezas centrales de la etnohistoria andina (Murra, 1975).
-
-Entre lo que la visita recoge hay un contraste que sirve para abrir el bloque entero. Por un lado aparece el recuerdo de un recuento de época inca, conservado en quipu y declarado ante el visitador, que atribuía a la provincia del orden de veinte mil unidades tributarias. Por otro, el conteo colonial arroja una cifra sensiblemente menor, del orden de quince mil, con totales que cambian según qué partidas y qué grupos se sumen: que el total dependa de a quién se incluya ya es parte del problema. Trabajamos aquí con magnitudes redondeadas a propósito: la lección no depende del último dígito, y antes de usar un dígito habría que ir a la edición.
-
-Un analista apresurado hace la resta y escribe: «la población de Chucuito cayó alrededor de un 25 % entre el fin del dominio inca y 1567». Detengámonos a enumerar lo que esa frase supone. Supone que la unidad contada por el quipucamayoc y la unidad contada por el escribano son la misma. Supone que la provincia tenía el mismo perímetro, cuando los lupaqa mantenían gente en valles de la costa y en tierras bajas orientales. Supone que el testimonio oral sobre el contenido de un quipu, traducido décadas después por un intérprete y puesto por escrito por un tercero, transmite el número sin alteración. Supone que quienes declararon no tenían motivo para inflar la cifra antigua o deprimir la presente, cuando una población presente pequeña era un argumento para pagar menos. Y supone que la diferencia, si fuese real, corresponde a muertes, cuando puede corresponder a huidas, a ocultamientos o a cambios en quién estaba obligado.
-
-Nada de esto vuelve inútil el documento. Lo vuelve interesante. La visita es evidencia excelente de que en 1567 había una negociación fiscal en la que el tamaño de la población era objeto de disputa, evidencia buena de las categorías con que se contaba y evidencia más débil del número de personas vivas. Aprender a graduar así, pregunta por pregunta, es el contenido de la clase.
+**Prerrequisitos:** ninguno de carácter técnico. Ayuda haber cursado la introducción a la cliodinámica ([C001](../B01-fundamentos-y-epistemologia/C001-introduccion-a-la-cliodinamica.md)) y la clase sobre historia, cliometría y ciencias sociales ([C002](../B01-fundamentos-y-epistemologia/C002-historia-cliometria-y-ciencias-sociales.md)). Para la práctica basta saber leer un programa corto en Python.
 
 ## 🧩 Conceptos clave
 
@@ -156,7 +144,7 @@ Esta tipología explica por qué una misma fuente puede ser excelente y pésima.
 
 Dos discusiones actuales tensan el método. La primera es sobre el poder en el archivo. Michel-Rolph Trouillot argumentó que los silencios se introducen en cuatro momentos: al hacer las fuentes, al reunirlas en archivos, al recuperarlas en narrativas y al asignarles significado retrospectivo (Trouillot, 1995). En su versión fuerte, el argumento advierte que corregir el subregistro con un factor multiplicativo puede dar apariencia de neutralidad a un archivo cuya forma misma es resultado de una relación de dominación. La respuesta cuantitativa razonable consiste en modelar la producción del registro como parte del objeto de estudio y en reportar qué poblaciones no admiten estimación con ese corpus.
 
-La segunda discusión es técnica. El reconocimiento de texto manuscrito y los modelos de lenguaje permiten extraer cifras de miles de folios en poco tiempo (véase C089 para su evaluación). La ganancia es real y el riesgo también: un sistema que normaliza «tributarios», «indios de tasa» y «ánimas» a una columna llamada `poblacion` comete a escala industrial el error que esta clase intenta prevenir. La regla es la misma de siempre, trasladada: la extracción automática produce transcripciones candidatas con su localización en la imagen, y la asignación de unidad y universo sigue siendo una decisión auditada.
+La segunda discusión es técnica. El reconocimiento de texto manuscrito y los modelos de lenguaje permiten extraer cifras de miles de folios en poco tiempo (véase [C089](../B10-agentes-redes-e-inteligencia-artificial/C089-modelos-de-lenguaje-como-asistentes-de-codificacion-historica.md) para su evaluación). La ganancia es real y el riesgo también: un sistema que normaliza «tributarios», «indios de tasa» y «ánimas» a una columna llamada `poblacion` comete a escala industrial el error que esta clase intenta prevenir. La regla es la misma de siempre, trasladada: la extracción automática produce transcripciones candidatas con su localización en la imagen, y la asignación de unidad y universo sigue siendo una decisión auditada.
 
 ## 🧮 Ejemplo trabajado
 
@@ -275,7 +263,7 @@ Para Chile el problema tiene una geografía propia. En el valle central y el Nor
 
 La consecuencia para una base de datos chilena es concreta: la disponibilidad de cifras está correlacionada con el control estatal. Un panel que relacione «capacidad fiscal» con «población registrada» encontrará una asociación positiva en parte por construcción, porque donde no había Estado no había quien contara. El campo `universo` debe distinguir entre población sometida a registro y población estimada desde fuera.
 
-En el resto de América Latina la lección se repite con variantes: matrículas de tributarios en Nueva España, padrones de misiones en el Paraguay, listas de esclavizados en Brasil, cuyo productor contaba propiedad. En todos los casos la primera pregunta es la misma que en Chucuito, y la segunda también: qué le convenía a quien escribió. Cuando los descendientes de quienes fueron contados son comunidades vivas, se agrega una tercera, sobre quién decide el uso de esos registros, que se trata en C094 y, desde el ángulo de las licencias, en C012.
+En el resto de América Latina la lección se repite con variantes: matrículas de tributarios en Nueva España, padrones de misiones en el Paraguay, listas de esclavizados en Brasil, cuyo productor contaba propiedad. En todos los casos la primera pregunta es la misma que en Chucuito, y la segunda también: qué le convenía a quien escribió. Cuando los descendientes de quienes fueron contados son comunidades vivas, se agrega una tercera, sobre quién decide el uso de esos registros, que se trata en [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md) y, desde el ángulo de las licencias, en [C012](../B02-fuentes-historia-y-datos/C012-etl-calidad-y-licencias.md).
 
 ## 🛠️ Taller y ejercicios
 

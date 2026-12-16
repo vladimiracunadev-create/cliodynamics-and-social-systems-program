@@ -23,40 +23,6 @@
 > **Al terminar vas a poder** representar relaciones como una red, leer distancias y puentes, y elegir una medida de centralidad según qué circula por ella.
 <!-- /intro -->
 
-## 🎯 Propósito
-
-Hasta aquí el bloque ha medido atributos: cuánta gente, a qué ritmo, con qué ingreso. Pero mucho de lo que interesa a la historia social está **entre** las unidades: quién se casa con quién, quién le debe a quién, qué puerto comercia con cuál, qué oficial sirvió bajo qué general. Dos ciudades con la misma población y la misma distribución de la riqueza pueden tener élites radicalmente distintas si en una todas las familias ricas están emparentadas y en la otra forman dos bandos que solo se tocan en un punto.
-
-Esta clase habilita la decisión de **cuándo representar un problema histórico como red y qué se puede leer en ella**. Aprenderás a pasar de una lista de vínculos documentados a una matriz, a calcular sobre esa matriz caminos, grados y tres o cuatro nociones distintas de centralidad, y a traducir cada cálculo de vuelta a una frase sobre personas. Sobre todo aprenderás a preguntar qué ocurre con esa frase cuando falta un vínculo, porque en una red histórica siempre faltan.
-
-Al terminar deberías poder leer la afirmación «esta familia era el intermediario central de la élite» y saber qué cálculo la sostiene, qué tipo de vínculo se contó, qué flujo se supone que circulaba por él y cuántos documentos perdidos bastarían para que fuera falsa. La difusión por redes y sus modelos dinámicos quedan para C056; aquí construimos el instrumental estático y el álgebra mínima, que además se reutiliza en C076.
-
-## 📋 Resultados de aprendizaje
-
-Al finalizar la clase podrás:
-
-1. **Traducir** una lista de vínculos históricos a una matriz de adyacencia, declarando nodos, tipo de vínculo, dirección y ventana temporal.
-2. **Multiplicar** matrices pequeñas a mano e interpretar las entradas de $A^2$ como recorridos de dos pasos.
-3. **Calcular** grado, distancia, cercanía e intermediación en una red de seis a diez nodos.
-4. **Distinguir** qué concepto de importancia captura cada medida de centralidad y elegir según el proceso hipotetizado.
-5. **Proyectar** una tabla de pertenencias en una red entre personas y señalar qué se pierde.
-6. **Evaluar** la sensibilidad de una conclusión a la adición o eliminación de un solo vínculo.
-7. **Documentar** una red histórica de modo que la ausencia de vínculo y la ausencia de registro no se confundan.
-
-**Prerrequisitos:** magnitudes y unidades (C013) y normalización (C016). Conviene haber visto valores faltantes y certeza (C010). No se supone álgebra lineal previa: el producto de matrices se introduce aquí.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: seis familias y un matrimonio | 20 |
-| 2 | Conceptos: matriz, camino, grado, centralidades, puente | 25 |
-| 3 | Desarrollo: historia, álgebra, medidas, pertenencias, datos faltantes | 50 |
-| 4 | Ejemplo trabajado: intermediación antes y después de un hallazgo | 30 |
-| 5 | Balance de evidencia y lectura latinoamericana | 15 |
-| 6 | Cierre: ficha de una red histórica | 10 |
-| Práctica | Centralidades en Python y taller de codificación | 120 |
-
 ## 🏛️ Caso de apertura
 
 Hacia 1850, el cabildo y el comercio de Puerto Ejemplo —nuestra ciudad **ficticia**— están en manos de seis familias: Arce, Brito, Cano, Dávila, Escala y Fuentealba. Una tesista ha revisado los libros parroquiales de matrimonios de la catedral entre 1830 y 1860 y ha registrado qué familias se unieron por al menos un matrimonio. Encuentra siete vínculos:
@@ -77,6 +43,28 @@ Es una buena hipótesis. Tiene mecanismo, tiene actores y tiene una cronología.
 Un vínculo más, de ocho. Con él, ya no hay puente: entre comercio y tierra existen dos caminos independientes. La intermediación de Cano, que era máxima, cae a un tercio de su valor y queda empatada con la de otras tres familias. La explicación de 1858 por ruptura del puente deja de sostenerse.
 
 Antes de seguir, escribe tu respuesta a tres preguntas. ¿Cometió la tesista un error? ¿Había alguna señal, **antes** del hallazgo, de que su conclusión era frágil? ¿Y qué frase habría podido escribir que siguiera siendo verdadera después de él?
+
+## 🎯 Propósito
+
+Hasta aquí el bloque ha medido atributos: cuánta gente, a qué ritmo, con qué ingreso. Pero mucho de lo que interesa a la historia social está **entre** las unidades: quién se casa con quién, quién le debe a quién, qué puerto comercia con cuál, qué oficial sirvió bajo qué general. Dos ciudades con la misma población y la misma distribución de la riqueza pueden tener élites radicalmente distintas si en una todas las familias ricas están emparentadas y en la otra forman dos bandos que solo se tocan en un punto.
+
+Esta clase habilita la decisión de **cuándo representar un problema histórico como red y qué se puede leer en ella**. Aprenderás a pasar de una lista de vínculos documentados a una matriz, a calcular sobre esa matriz caminos, grados y tres o cuatro nociones distintas de centralidad, y a traducir cada cálculo de vuelta a una frase sobre personas. Sobre todo aprenderás a preguntar qué ocurre con esa frase cuando falta un vínculo, porque en una red histórica siempre faltan.
+
+Al terminar deberías poder leer la afirmación «esta familia era el intermediario central de la élite» y saber qué cálculo la sostiene, qué tipo de vínculo se contó, qué flujo se supone que circulaba por él y cuántos documentos perdidos bastarían para que fuera falsa. La difusión por redes y sus modelos dinámicos quedan para [C056](../B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md); aquí construimos el instrumental estático y el álgebra mínima, que además se reutiliza en [C076](../B03-matematicas-para-sistemas-sociales/C076-procesos-estocasticos-y-cadenas-de-markov.md).
+
+## 📋 Resultados de aprendizaje
+
+Al finalizar la clase podrás:
+
+1. **Traducir** una lista de vínculos históricos a una matriz de adyacencia, declarando nodos, tipo de vínculo, dirección y ventana temporal.
+2. **Multiplicar** matrices pequeñas a mano e interpretar las entradas de $A^2$ como recorridos de dos pasos.
+3. **Calcular** grado, distancia, cercanía e intermediación en una red de seis a diez nodos.
+4. **Distinguir** qué concepto de importancia captura cada medida de centralidad y elegir según el proceso hipotetizado.
+5. **Proyectar** una tabla de pertenencias en una red entre personas y señalar qué se pierde.
+6. **Evaluar** la sensibilidad de una conclusión a la adición o eliminación de un solo vínculo.
+7. **Documentar** una red histórica de modo que la ausencia de vínculo y la ausencia de registro no se confundan.
+
+**Prerrequisitos:** magnitudes y unidades ([C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md)) y normalización ([C016](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md)). Conviene haber visto valores faltantes y certeza ([C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md)). No se supone álgebra lineal previa: el producto de matrices se introduce aquí.
 
 ## 🧩 Conceptos clave
 
@@ -129,7 +117,7 @@ $$
 
 y cada sumando vale 1 exactamente cuando $k$ está vinculado con $i$ y con $j$. Por tanto, **$(A^2)_{ij}$ cuenta los recorridos de dos pasos entre $i$ y $j$**, es decir, los aliados comunes. Entre Arce y Brito hay uno, Cano. Entre Arce y Dávila hay uno, también Cano. Entre Arce y Escala no hay ninguno. En la diagonal, $(A^2)_{ii}$ es el grado de $i$: ir a un aliado y volver.
 
-La regla se generaliza: $(A^m)_{ij}$ cuenta los recorridos de $m$ pasos, con posibles repeticiones de nodos. Elevar una matriz a potencias es preguntar qué alcanza qué y por cuántas vías. Este mismo mecanismo, con probabilidades en lugar de unos, es el que hará funcionar las cadenas de Markov en C076.
+La regla se generaliza: $(A^m)_{ij}$ cuenta los recorridos de $m$ pasos, con posibles repeticiones de nodos. Elevar una matriz a potencias es preguntar qué alcanza qué y por cuántas vías. Este mismo mecanismo, con probabilidades en lugar de unos, es el que hará funcionar las cadenas de Markov en [C076](../B03-matematicas-para-sistemas-sociales/C076-procesos-estocasticos-y-cadenas-de-markov.md).
 
 ```mermaid
 flowchart TD
@@ -194,7 +182,7 @@ El segundo es el **vínculo no registrado**. Es el del caso de apertura, y es as
 
 El tercero es la **identidad de los nodos**. Decidir si el «José María Arce» de una partida de 1838 es el mismo que el «J. M. de Arce» de un contrato de 1851 es un problema de enlace de registros. Fundir dos homónimos crea un superconector inexistente; partir a una persona en dos rompe caminos reales. Como la intermediación premia a quien une partes de la red, **los errores de fusión de homónimos fabrican intermediarios**.
 
-De los tres se sigue una práctica mínima. Cada vínculo lleva fuente y fecha. Se distingue entre ausencia verificada (se revisó la fuente pertinente y no está) y ausencia de registro (no se revisó o no se conserva), con la misma lógica de C010. Y toda afirmación basada en una medida de centralidad se acompaña de una prueba de sensibilidad: qué ocurre al añadir cada uno de los vínculos posibles que faltan y al quitar cada uno de los observados.
+De los tres se sigue una práctica mínima. Cada vínculo lleva fuente y fecha. Se distingue entre ausencia verificada (se revisó la fuente pertinente y no está) y ausencia de registro (no se revisó o no se conserva), con la misma lógica de [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md). Y toda afirmación basada en una medida de centralidad se acompaña de una prueba de sensibilidad: qué ocurre al añadir cada uno de los vínculos posibles que faltan y al quitar cada uno de los observados.
 
 ## 🧮 Ejemplo trabajado
 

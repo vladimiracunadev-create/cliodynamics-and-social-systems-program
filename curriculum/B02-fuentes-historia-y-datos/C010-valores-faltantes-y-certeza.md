@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** elegir y defender qué hacer con los datos que faltan, y mostrar cuánto depende tu conclusión de esa elección.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Una historiadora trabaja con un corregimiento andino **ficticio** de doce repartimientos. Tiene el conteo de tributarios de todos ellos hacia 1575, porque la tasa de ese momento está completa. Quiere estimar qué fracción de la base tributaria se había perdido hacia 1610. Para esa segunda fecha encuentra revisitas de ocho repartimientos. En esos ocho, la caída media fue del 20 %.
+
+Su primer borrador dice: «hacia 1610 los repartimientos del corregimiento habían perdido en promedio un 20 % de sus tributarios». Antes de enviarlo, ordena los doce por altitud y nota algo: las cuatro revisitas que faltan corresponden a los cuatro repartimientos más altos y más alejados de la cabecera. Entonces se le ocurren, en diez minutos, cuatro historias sobre esas ausencias.
+
+Primera: un legajo se perdió en un traslado de archivo, y le tocó a esos cuatro como le pudo tocar a otros. Segunda: los visitadores llegaban menos a la puna porque el viaje era caro, con independencia de cómo le fuera a la población allí. Tercera: los visitadores no fueron porque ya no quedaba a quién cobrar, de modo que la ausencia de revisita es consecuencia de una caída muy grande. Cuarta: no fueron porque allí la población había crecido con gente huida de otros lados, que las autoridades locales tenían buenas razones para no mostrar.
+
+Con la primera historia, el 20 % es una estimación razonable. Con la segunda, es razonable siempre que se ajuste por altitud o distancia y que a igual altitud la caída fuera parecida. Con la tercera, el 20 % subestima la pérdida, quizá gravemente. Con la cuarta, la sobrestima. Los ocho documentos conservados son idénticos en los cuatro mundos. **Ninguna operación realizada sobre ellos puede decir en cuál de los cuatro estamos.**
+
+Ese es el problema central de la clase. No se disuelve con un algoritmo mejor. Se trabaja combinando conocimiento sobre cómo se produjeron los documentos (por qué se hacía una revisita, quién la pedía, quién la pagaba) con herramientas que muestran cuánto depende la conclusión de cada historia. Los estudios sobre forasteros en el Cuzco colonial, por ejemplo, dan motivos para tomar en serio la cuarta posibilidad en algunas regiones (Wightman, 1990), y la historia demográfica general de la región da motivos para tomar en serio la tercera (Cook, 1981).
+
 ## 🎯 Propósito
 
 En historia cuantitativa la celda vacía es la norma. La pregunta productiva es qué hacer con ella sin inventar y sin paralizarse, y esta clase ofrece un procedimiento: describir el patrón de ausencias, formular por escrito cómo pudieron generarse, calcular qué se puede concluir sin supuestos, añadir supuestos uno a uno y reportar cuánto aporta cada uno a la conclusión.
@@ -43,31 +55,7 @@ Al finalizar la clase podrás:
 6. **Diseñar** un esquema de codificación de certeza que separe valor, intervalo, estado y tipo de evidencia.
 7. **Aplicar** un análisis de punto de quiebre: cuánto tendrían que diferir los casos no observados para revertir una conclusión.
 
-**Prerrequisitos:** C007, C008 y C009. Se usan proporciones, medias ponderadas y la noción intuitiva de probabilidad condicional. La estadística inferencial formal llega en B04.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: la revisita que no llegó a la puna | 20 |
-| 2 | Conceptos: mecanismos, ignorabilidad, cotas, certeza | 25 |
-| 3 | Desarrollo: teoría de Rubin, diagnóstico, procedimientos, sensibilidad, frontera | 45 |
-| 4 | Ejemplo trabajado: caída tributaria con doce repartimientos | 25 |
-| 5 | Balance de evidencia y silencios latinoamericanos | 20 |
-| 6 | Cierre: protocolo de faltantes | 15 |
-| Práctica | Simulación en Python y taller de sensibilidad | 120 |
-
-## 🏛️ Caso de apertura
-
-Una historiadora trabaja con un corregimiento andino **ficticio** de doce repartimientos. Tiene el conteo de tributarios de todos ellos hacia 1575, porque la tasa de ese momento está completa. Quiere estimar qué fracción de la base tributaria se había perdido hacia 1610. Para esa segunda fecha encuentra revisitas de ocho repartimientos. En esos ocho, la caída media fue del 20 %.
-
-Su primer borrador dice: «hacia 1610 los repartimientos del corregimiento habían perdido en promedio un 20 % de sus tributarios». Antes de enviarlo, ordena los doce por altitud y nota algo: las cuatro revisitas que faltan corresponden a los cuatro repartimientos más altos y más alejados de la cabecera. Entonces se le ocurren, en diez minutos, cuatro historias sobre esas ausencias.
-
-Primera: un legajo se perdió en un traslado de archivo, y le tocó a esos cuatro como le pudo tocar a otros. Segunda: los visitadores llegaban menos a la puna porque el viaje era caro, con independencia de cómo le fuera a la población allí. Tercera: los visitadores no fueron porque ya no quedaba a quién cobrar, de modo que la ausencia de revisita es consecuencia de una caída muy grande. Cuarta: no fueron porque allí la población había crecido con gente huida de otros lados, que las autoridades locales tenían buenas razones para no mostrar.
-
-Con la primera historia, el 20 % es una estimación razonable. Con la segunda, es razonable siempre que se ajuste por altitud o distancia y que a igual altitud la caída fuera parecida. Con la tercera, el 20 % subestima la pérdida, quizá gravemente. Con la cuarta, la sobrestima. Los ocho documentos conservados son idénticos en los cuatro mundos. **Ninguna operación realizada sobre ellos puede decir en cuál de los cuatro estamos.**
-
-Ese es el problema central de la clase. No se disuelve con un algoritmo mejor. Se trabaja combinando conocimiento sobre cómo se produjeron los documentos (por qué se hacía una revisita, quién la pedía, quién la pagaba) con herramientas que muestran cuánto depende la conclusión de cada historia. Los estudios sobre forasteros en el Cuzco colonial, por ejemplo, dan motivos para tomar en serio la cuarta posibilidad en algunas regiones (Wightman, 1990), y la historia demográfica general de la región da motivos para tomar en serio la tercera (Cook, 1981).
+**Prerrequisitos:** [C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md), [C008](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md) y [C009](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md). Se usan proporciones, medias ponderadas y la noción intuitiva de probabilidad condicional. La estadística inferencial formal llega en [B04](../B04-estadistica-y-causalidad/README.md).
 
 ## 🧩 Conceptos clave
 
@@ -133,7 +121,7 @@ A esas tres conviene añadir un recuento que rara vez se hace: **cuántas filas 
 
 El **análisis de casos completos** descarta toda fila con algún vacío. Para estimar una media es insesgado bajo MCAR y en general sesgado bajo MAR o MNAR. Su virtud es la transparencia, siempre que se reporte quiénes quedaron fuera.
 
-La **imputación simple** rellena cada vacío con un valor: la media, el valor anterior, la predicción de un modelo. Es la familia más peligrosa por lo natural que parece. Rellenar con la media comprime la varianza. Arrastrar el último valor inventa estabilidad. Rellenar con cero afirma ausencia del fenómeno, operación cuyas consecuencias en datos de Seshat documentaron Beheim y coautores (Beheim et al., 2021) y que se estudia en C116. En todos los casos, los intervalos calculados después fingen una certeza que no existe.
+La **imputación simple** rellena cada vacío con un valor: la media, el valor anterior, la predicción de un modelo. Es la familia más peligrosa por lo natural que parece. Rellenar con la media comprime la varianza. Arrastrar el último valor inventa estabilidad. Rellenar con cero afirma ausencia del fenómeno, operación cuyas consecuencias en datos de Seshat documentaron Beheim y coautores (Beheim et al., 2021) y que se estudia en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md). En todos los casos, los intervalos calculados después fingen una certeza que no existe.
 
 La **imputación múltiple** corrige ese último defecto al generar varios rellenos plausibles y propagar su dispersión; el procedimiento y sus reglas de combinación se deben a Rubin (Rubin, 1987), y Stef van Buuren ofrece una exposición aplicada (van Buuren, 2018). Para paneles hay desarrollos que aprovechan la estructura temporal y permiten incorporar información previa de especialistas sobre celdas concretas (Honaker y King, 2010). Su supuesto de trabajo habitual es MAR. Bajo MNAR produce respuestas sesgadas con intervalos de aspecto respetable. Cercana a ella está la **ponderación por probabilidad inversa**, que no rellena: da más peso a los casos observados que se parecen a los ausentes, bajo el mismo supuesto.
 
@@ -149,7 +137,7 @@ La ventaja es que el faltante deja de ser una categoría aparte: es el caso lím
 
 Hay situaciones en las que ni siquiera se conoce la lista de unidades que debería tener fila. Un panel construido a partir de repartimientos registrados no contiene celdas vacías para las comunidades que nunca fueron repartidas. Esas poblaciones faltan sin dejar un `NA`. Michel-Rolph Trouillot llamó la atención sobre cómo el silencio puede introducirse ya en el momento de producir las fuentes, antes de que exista archivo alguno (Trouillot, 1995), y ese es el caso que la teoría estándar de datos faltantes cubre peor, porque presupone una matriz con filas conocidas.
 
-Dos herramientas ayudan parcialmente. La primera es la captura y recaptura: si dos registros independientes enumeran pueblos de una región, el solapamiento entre ambos permite estimar cuántos no aparecen en ninguno, bajo supuestos de independencia y de igual probabilidad de registro que en archivos coloniales son frágiles. La segunda es traer evidencia de otra naturaleza, como la arqueológica, cuyos faltantes obedecen a procesos distintos; C074 se dedica a ella. Cuando ninguna es aplicable, lo correcto es redefinir la población objetivo: las conclusiones se predican de la población registrada, y se dice así en el resumen.
+Dos herramientas ayudan parcialmente. La primera es la captura y recaptura: si dos registros independientes enumeran pueblos de una región, el solapamiento entre ambos permite estimar cuántos no aparecen en ninguno, bajo supuestos de independencia y de igual probabilidad de registro que en archivos coloniales son frágiles. La segunda es traer evidencia de otra naturaleza, como la arqueológica, cuyos faltantes obedecen a procesos distintos; [C074](../B02-fuentes-historia-y-datos/C074-proxies-arqueologicos-y-paleodemograficos.md) se dedica a ella. Cuando ninguna es aplicable, lo correcto es redefinir la población objetivo: las conclusiones se predican de la población registrada, y se dice así en el resumen.
 
 ## 🧮 Ejemplo trabajado
 
@@ -266,7 +254,7 @@ La última columna es la contrapartida. Las cotas contienen la caída verdadera 
 
 La historia estadística latinoamericana ofrece ejemplos de casi todos los mecanismos. En Chile, los censos del siglo XIX tienen omisiones reconocidas por sus propios organizadores, desiguales entre zonas urbanas y rurales y mucho mayores en territorios sin control estatal efectivo. Tratar la población mapuche anterior a la ocupación de la Araucanía como una celda imputable a partir de tasas de provincias centrales sería suponer MAR donde el mecanismo de ausencia es, precisamente, la falta de soberanía sobre quienes no fueron contados.
 
-Los registros de víctimas de la violencia estatal de la segunda mitad del siglo XX plantean la versión más grave. En Chile, la Comisión Nacional de Verdad y Reconciliación y la Comisión Nacional sobre Prisión Política y Tortura trabajaron con casos presentados o documentados; en el Perú, la Comisión de la Verdad y Reconciliación recurrió a métodos de estimación con listas múltiples para aproximar el total de muertos del conflicto interno, y esa estimación ha sido objeto de debate técnico. La probabilidad de que una víctima figure en un registro depende de si quedaron familiares para denunciar, de la distancia a una oficina, de la lengua y del miedo. Es MNAR con consecuencias morales: llamar «no hubo» a «no fue registrado» reproduce el silencio. C102 retoma el conteo de muertes en conflictos.
+Los registros de víctimas de la violencia estatal de la segunda mitad del siglo XX plantean la versión más grave. En Chile, la Comisión Nacional de Verdad y Reconciliación y la Comisión Nacional sobre Prisión Política y Tortura trabajaron con casos presentados o documentados; en el Perú, la Comisión de la Verdad y Reconciliación recurrió a métodos de estimación con listas múltiples para aproximar el total de muertos del conflicto interno, y esa estimación ha sido objeto de debate técnico. La probabilidad de que una víctima figure en un registro depende de si quedaron familiares para denunciar, de la distancia a una oficina, de la lengua y del miedo. Es MNAR con consecuencias morales: llamar «no hubo» a «no fue registrado» reproduce el silencio. [C102](../B14-guerra-revolucion-y-colapso/C102-medir-la-guerra.md) retoma el conteo de muertes en conflictos.
 
 De estos casos sale una regla de redacción para cualquier trabajo sobre la región: nunca escribir un cero donde la fuente tiene un silencio, nunca presentar un total registrado como total ocurrido y, cuando se publique un intervalo, explicar en lenguaje corriente qué personas o lugares viven dentro de la diferencia entre sus dos extremos.
 
@@ -371,13 +359,13 @@ El protocolo de faltantes del taller se evalúa con esta rúbrica:
 ## 📗 Lecturas y fuentes
 
 - Rubin, D. B. (1976). *Inference and missing data*. Biometrika. — Artículo fundacional sobre el mecanismo de ausencia. Leer la introducción y los ejemplos, preguntando qué significa poder ignorar un proceso.
-- Little, R. J. A., Rubin, D. B. (2019). *Statistical Analysis with Missing Data*. Wiley. — Tratado de referencia. Leer el primer capítulo para la tipología; el resto puede esperar a B04.
+- Little, R. J. A., Rubin, D. B. (2019). *Statistical Analysis with Missing Data*. Wiley. — Tratado de referencia. Leer el primer capítulo para la tipología; el resto puede esperar a [B04](../B04-estadistica-y-causalidad/README.md).
 - Rubin, D. B. (1987). *Multiple Imputation for Nonresponse in Surveys*. Wiley. — Fuente del procedimiento y de sus reglas de combinación. Consultar la exposición inicial con la pregunta de qué añade la varianza entre imputaciones.
 - van Buuren, S. (2018). *Flexible Imputation of Missing Data*. CRC Press. — Guía aplicada y accesible. Leer los dos primeros capítulos y el tratamiento de análisis de sensibilidad.
 - Manski, C. F. (2003). *Partial Identification of Probability Distributions*. Springer. — Fundamento de las cotas. Leer el capítulo inicial sobre resultados faltantes y rehacer sus desigualdades con repartimientos.
 - Schafer, J. L., Graham, J. W. (2002). *Missing data: our view of the state of the art*. Psychological Methods. — Revisión comparativa de procedimientos. Útil como mapa antes de elegir método.
 - Honaker, J., King, G. (2010). *What to do about missing values in time-series cross-section data*. American Journal of Political Science. — Imputación para paneles con información previa. Leer preguntando cómo entraría el juicio de un historiador.
-- Beheim, B., Atkinson, Q. D., Bulbulia, J., et al. (2021). *Treatment of missing data determined conclusions regarding moralizing gods*. Nature. — Caso cliodinámico en el que la recodificación decide el resultado. Leer antes de C116.
+- Beheim, B., Atkinson, Q. D., Bulbulia, J., et al. (2021). *Treatment of missing data determined conclusions regarding moralizing gods*. Nature. — Caso cliodinámico en el que la recodificación decide el resultado. Leer antes de [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md).
 - Trouillot, M.-R. (1995). *Silencing the Past: Power and the Production of History*. Beacon Press. — Para las ausencias que no dejan celda. Leer el primer capítulo con la pregunta de qué filas faltan en tu panel.
 - Cook, N. D. (1981). *Demographic Collapse: Indian Peru, 1520–1620*. Cambridge University Press. — Contexto para evaluar la historia de la caída en lugares sin revisita. Leer las discusiones regionales sobre cobertura.
 - Wightman, A. M. (1990). *Indigenous Migration and Social Change: The Forasteros of Cuzco, 1570–1720*. Duke University Press. — Contexto para evaluar la historia alternativa de población oculta o desplazada. Leer los capítulos sobre registro de forasteros.

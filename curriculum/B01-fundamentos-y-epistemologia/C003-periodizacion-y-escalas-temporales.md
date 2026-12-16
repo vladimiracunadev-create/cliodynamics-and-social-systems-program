@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** justificar el periodo y la escala de un estudio, y sospechar cuando un ciclo o un quiebre puede haber sido producido por el método.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Cinco historiadores reciben el encargo de fechar la crisis general del siglo XVII.
+
+El primero, mirando el comercio y la producción europea, propone que el deterioro se hace visible hacia 1620, con la crisis comercial de esos años, y que se prolonga hasta bien entrada la segunda mitad del siglo; es una datación cercana al espíritu de Hobsbawm (1954). La segunda, interesada en la relación entre sociedad y Estado, concentra la mirada en las décadas de 1640 y 1650, cuando coinciden revoluciones y revueltas; es el núcleo del argumento de Trevor-Roper (1959). El tercero, que sigue presiones demográficas y fiscales, necesita empezar mucho antes, en el crecimiento del siglo XVI, porque su causa tarda generaciones en madurar (Goldstone, 1991). La cuarta incorpora clima y catástrofe y trabaja con una ventana global que abarca, según el episodio, desde la década de 1610 hasta la de 1680 o más (Parker, 2013). El quinto contesta que el encargo está mal planteado: la categoría se sostiene seleccionando fechas favorables en cada región, y la forma misma de la cronología condiciona qué historia social puede contarse (Dewald, 2008).
+
+Obsérvese lo que ocurre si cada uno entrega su ventana a un estadístico. Con la primera, el resultado dominante será una variable económica. Con la segunda, el estallido parecerá súbito y se buscarán detonantes. Con la tercera, el mismo estallido será el final de una acumulación lenta y los detonantes parecerán casi intercambiables. Con la cuarta, la coincidencia entre regiones será alta, en parte porque setenta años es un blanco muy grande: en una ventana de esa anchura, muchas sociedades complejas habrán tenido alguna desgracia mayor.
+
+Ninguno ha falsificado un dato. La diferencia está en los límites y en la escala, decisiones tomadas antes del análisis y que raramente figuran entre los supuestos. El objetivo de la clase es traerlas a la sección de métodos, donde pueden discutirse, y disponer de algunas herramientas para averiguar cuánto pesan.
+
 ## 🎯 Propósito
 
 Antes de estimar nada, un investigador ya ha tomado dos decisiones que pueden determinar su resultado: **dónde empieza y termina lo que estudia, y en qué unidad de tiempo lo mira**. Llamar «crisis del siglo XVII» a un conjunto de episodios es una periodización. Trabajar con décadas en lugar de años es una elección de escala. Suavizar una serie de precios con una media móvil de once años es otra. Ninguna de esas operaciones es neutral, y varias tienen la desagradable propiedad de producir por sí mismas los patrones que después se presentan como hallazgos: cortes nítidos, ciclos regulares, simultaneidades.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Diseñar** un análisis de sensibilidad a los límites del periodo.
 7. **Redactar** una nota de periodización para la sección de métodos de un trabajo.
 
-**Prerrequisitos:** C001 y C002. Aritmética de medias y sumas de cuadrados; no se requiere estadística previa.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: ¿cuándo empieza la crisis? | 20 |
-| 2 | Conceptos: periodo, resolución, quiebre, sincronía, artefacto | 25 |
-| 3 | Desarrollo: historia de la idea, escalas, quiebres, ciclos, sincronía | 45 |
-| 4 | Ejemplo trabajado: un quiebre frente a una tendencia | 30 |
-| 5 | Balance de evidencia y periodizaciones chilenas | 20 |
-| 6 | Cierre: instrucciones del taller | 10 |
-| Práctica | Efecto Slutzky en Python, taller y ejercicios | 120 |
-
-## 🏛️ Caso de apertura
-
-Cinco historiadores reciben el encargo de fechar la crisis general del siglo XVII.
-
-El primero, mirando el comercio y la producción europea, propone que el deterioro se hace visible hacia 1620, con la crisis comercial de esos años, y que se prolonga hasta bien entrada la segunda mitad del siglo; es una datación cercana al espíritu de Hobsbawm (1954). La segunda, interesada en la relación entre sociedad y Estado, concentra la mirada en las décadas de 1640 y 1650, cuando coinciden revoluciones y revueltas; es el núcleo del argumento de Trevor-Roper (1959). El tercero, que sigue presiones demográficas y fiscales, necesita empezar mucho antes, en el crecimiento del siglo XVI, porque su causa tarda generaciones en madurar (Goldstone, 1991). La cuarta incorpora clima y catástrofe y trabaja con una ventana global que abarca, según el episodio, desde la década de 1610 hasta la de 1680 o más (Parker, 2013). El quinto contesta que el encargo está mal planteado: la categoría se sostiene seleccionando fechas favorables en cada región, y la forma misma de la cronología condiciona qué historia social puede contarse (Dewald, 2008).
-
-Obsérvese lo que ocurre si cada uno entrega su ventana a un estadístico. Con la primera, el resultado dominante será una variable económica. Con la segunda, el estallido parecerá súbito y se buscarán detonantes. Con la tercera, el mismo estallido será el final de una acumulación lenta y los detonantes parecerán casi intercambiables. Con la cuarta, la coincidencia entre regiones será alta, en parte porque setenta años es un blanco muy grande: en una ventana de esa anchura, muchas sociedades complejas habrán tenido alguna desgracia mayor.
-
-Ninguno ha falsificado un dato. La diferencia está en los límites y en la escala, decisiones tomadas antes del análisis y que raramente figuran entre los supuestos. El objetivo de la clase es traerlas a la sección de métodos, donde pueden discutirse, y disponer de algunas herramientas para averiguar cuánto pesan.
+**Prerrequisitos:** [C001](../B01-fundamentos-y-epistemologia/C001-introduccion-a-la-cliodinamica.md) y [C002](../B01-fundamentos-y-epistemologia/C002-historia-cliometria-y-ciencias-sociales.md). Aritmética de medias y sumas de cuadrados; no se requiere estadística previa.
 
 ## 🧩 Conceptos clave
 
@@ -119,13 +107,13 @@ Cuatro duraciones se confunden con frecuencia y conviene escribirlas por separad
 
 Entre ellas hay relaciones de viabilidad. Para estimar un retardo de dos años se necesita resolución mejor que dos años; con datos decenales, causa y efecto caerán en la misma fila y la precedencia será invisible. Para afirmar que un proceso oscila con periodo de dos siglos se necesita una ventana que contenga varios periodos; con trescientos años de datos se observa, a lo sumo, una oscilación y media, y una curva con una subida y una bajada es compatible con un ciclo, con un episodio único y con muchas otras cosas. Y para distinguir causa de tendencia compartida se necesita que la causa varíe en escalas distintas de la tendencia.
 
-El error de datación añade otra capa. Si la fecha de un asentamiento abandonado se conoce con un intervalo de ochenta años, la afirmación de que su abandono coincidió con una sequía de diez años es muy débil, por sugestiva que sea la superposición en un gráfico. Una práctica sana consiste en propagar la incertidumbre: sortear fechas dentro de sus intervalos, repetir el análisis muchas veces y reportar en qué fracción de los sorteos se mantiene la conclusión. La clase C053 desarrolla esa técnica y la C110 la aplica a registros paleoclimáticos.
+El error de datación añade otra capa. Si la fecha de un asentamiento abandonado se conoce con un intervalo de ochenta años, la afirmación de que su abandono coincidió con una sequía de diez años es muy débil, por sugestiva que sea la superposición en un gráfico. Una práctica sana consiste en propagar la incertidumbre: sortear fechas dentro de sus intervalos, repetir el análisis muchas veces y reportar en qué fracción de los sorteos se mantiene la conclusión. La clase [C053](../B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md) desarrolla esa técnica y la [C110](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md) la aplica a registros paleoclimáticos.
 
 ### Variantes: tres maneras de periodizar
 
 La **periodización heredada** adopta los cortes de la historiografía o de la memoria política: reinados, dinastías, constituciones. Tiene la ventaja de conectar con la literatura y el riesgo de que los cortes hayan sido fijados mirando el mismo resultado que se quiere explicar. Si el fin de un periodo se define por una guerra civil, «los periodos terminan en guerras civiles» será verdadero por construcción.
 
-La **periodización teórica** deriva los cortes de un modelo. El ejemplo dominante en este programa es el ciclo secular, con fases de expansión, estanflación, crisis y depresión definidas por configuraciones de indicadores demográficos, económicos y políticos (Turchin y Nefedov, 2009). Su ventaja es que arriesga predicciones sobre qué debe acompañar a qué. Su riesgo es la elasticidad: si las fronteras entre fases pueden moverse unas décadas en cada caso hasta que los indicadores encajen, la prueba pierde dientes. La clase C082 examina ese esquema en detalle.
+La **periodización teórica** deriva los cortes de un modelo. El ejemplo dominante en este programa es el ciclo secular, con fases de expansión, estanflación, crisis y depresión definidas por configuraciones de indicadores demográficos, económicos y políticos (Turchin y Nefedov, 2009). Su ventaja es que arriesga predicciones sobre qué debe acompañar a qué. Su riesgo es la elasticidad: si las fronteras entre fases pueden moverse unas décadas en cada caso hasta que los indicadores encajen, la prueba pierde dientes. La clase [C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md) examina ese esquema en detalle.
 
 La **periodización estimada** deja que un procedimiento estadístico localice los cambios. Gregory Chow propuso una prueba clásica para decidir si los coeficientes de una regresión son iguales antes y después de una fecha dada (Chow, 1960). Cuando la fecha no se conoce de antemano y se busca la que maximiza el contraste, los valores críticos habituales dejan de servir, porque se ha elegido el mejor de muchos cortes posibles; Donald Andrews desarrolló pruebas para ese caso (Andrews, 1993), y Jushan Bai y Pierre Perron, métodos para estimar varios quiebres (Bai y Perron, 2003). La ventaja es la explicitud. El riesgo es olvidar que el algoritmo encontrará *algún* mejor corte en cualquier serie.
 
@@ -135,7 +123,7 @@ Las tres se pueden combinar de manera productiva: proponer el corte por teoría,
 
 El problema más traicionero para una disciplina interesada en ciclos fue señalado hace casi un siglo por Eugen Slutzky: sumar o promediar móvilmente shocks puramente aleatorios produce series con ondulaciones de apariencia regular (Slutzky, 1937). La intuición es simple. Dos valores contiguos de una media móvil comparten casi todos sus términos, de modo que la serie suavizada no puede cambiar de dirección bruscamente; sube durante un rato, baja durante otro, y el ojo ve un ciclo cuyo periodo lo ha puesto, en buena parte, la anchura del filtro. Charles Nelson y Heejoon Kang mostraron un problema emparentado: quitar una tendencia lineal determinista a una serie que en realidad sigue un paseo aleatorio induce periodicidad espuria en los residuos, con periodos ligados a la longitud de la muestra (Nelson y Kang, 1981).
 
-La consecuencia para la investigación cliodinámica es directa. Una curva de inestabilidad construida contando sucesos, suavizada con una ventana ancha y con la tendencia removida mostrará ondas. Para sostener que las ondas son históricas hay que aplicar el mismo tratamiento a series sintéticas sin ciclo y mostrar que la serie real es distinguible de ellas, o hallar la periodicidad antes de suavizar. La clase C086 estudia el caso contrario, en que sí existen mecanismos capaces de generar ciclos endógenos, y la tensión entre ambas clases es deliberada: que un artefacto pueda producir ondas no demuestra que ninguna onda sea real.
+La consecuencia para la investigación cliodinámica es directa. Una curva de inestabilidad construida contando sucesos, suavizada con una ventana ancha y con la tendencia removida mostrará ondas. Para sostener que las ondas son históricas hay que aplicar el mismo tratamiento a series sintéticas sin ciclo y mostrar que la serie real es distinguible de ellas, o hallar la periodicidad antes de suavizar. La clase [C086](../B09-dinamica-de-sistemas-y-simulacion/C086-retardos-oscilaciones-y-ciclos-endogenos.md) estudia el caso contrario, en que sí existen mecanismos capaces de generar ciclos endógenos, y la tensión entre ambas clases es deliberada: que un artefacto pueda producir ondas no demuestra que ninguna onda sea real.
 
 La sincronía plantea un problema paralelo. Cuanto más ancha es la ventana dentro de la cual dos sucesos cuentan como simultáneos, más coincidencias habrá por azar. Cuanto más laxa es la definición de suceso, también. La prueba adecuada compara con un modelo nulo que conserve la frecuencia de sucesos de cada región y destruya solo su alineación. Aplicada a la crisis del XVII, la pregunta deja de ser «¿hubo desórdenes en muchos lugares?», cuya respuesta es obviamente afirmativa, y pasa a ser «¿hubo más desórdenes mayores alineados en 1635–1665 que en otras ventanas de treinta años, dado cuántos desórdenes tenía cada región de todos modos?». Esa segunda pregunta es mucho más difícil, requiere catálogos de sucesos construidos con la misma regla dentro y fuera del periodo famoso, y es la que daría contenido al adjetivo *general*.
 

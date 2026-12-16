@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** construir un expediente breve sobre una serie histórica chilena, con sus fuentes documentadas y una periodización decidida antes de mirar el resultado.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Supón que te entregan un gráfico: ingresos fiscales de Chile como porcentaje del PIB, anuales, de 1833 a 2010, en una sola línea continua. Es técnicamente posible construirlo a partir de compilaciones como la de José Díaz, Rolf Lüders y Gert Wagner (Díaz et al., 2016), y es un objeto extraordinariamente útil. También es un objeto que puede engañar en silencio.
+
+Recórrelo de izquierda a derecha. El denominador de la década de 1840 es una reconstrucción retrospectiva de un producto que nadie midió entonces. El territorio de 1870 no incluye Tarapacá ni Antofagasta tal como se incorporaron después, y gran parte de la Araucanía no estaba bajo administración efectiva: el país que divide no es el mismo país antes y después de la década de 1880. En el tramo salitrero, el numerador sube por un derecho de exportación cuya incidencia recaía en parte sobre compradores extranjeros, de modo que la «presión fiscal» no mide carga sobre residentes. En el tramo de mediados del siglo XX, la inflación crónica agrega recursos por emisión que la línea tributaria no registra y erosiona impuestos cobrados con retraso. En 1973 y 1974 la inflación alcanzó tasas de varios cientos por ciento anual, con controles de precios y mercados paralelos que vuelven frágil cualquier deflactor. Y en el tramo final, la definición de gobierno general, la incorporación del cobre estatal y la reforma previsional de 1981, que sacó cotizaciones del circuito público, alteran qué se está sumando.
+
+Ahora supón que alguien señala un salto en la línea y dice: «aquí se construyó el Estado chileno». Antes de discutir la frase hay que hacer cuatro preguntas. ¿Cambió la definición en ese año? ¿Cambió el territorio? ¿Cambió la fuente? ¿Cambió el denominador por razones ajenas al fisco? Solo después viene la quinta: ¿cambió algo en la relación entre gobernantes y gobernados?
+
+Escribe, antes de continuar, tres fechas en las que esperarías ver un quiebre genuino en la capacidad fiscal chilena y una razón para cada una. Las usaremos más adelante: el valor de haberlas escrito ahora es que todavía no has visto ningún análisis.
+
 ## 🎯 Propósito
 
 Un caso longitudinal hace la pregunta del bloque a la misma unidad muchas veces seguidas. En lugar de comparar Chile con otro país, compara Chile consigo mismo: cómo obtenía recursos y sostenía el orden en 1840, en 1890, en 1925, en 1960, en 1980 y en 2010. La ventaja es que muchas cosas permanecen relativamente constantes. El riesgo es creer que la unidad es la misma cuando han cambiado su territorio, su población, su moneda, su constitución y, sobre todo, la manera en que se producen los datos con que la observamos.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** lecturas estatalistas, sociales y político-institucionales de la trayectoria chilena.
 7. **Proteger** la investigación agregada frente a usos de perfilamiento o de alarma.
 
-**Prerrequisitos:** periodización (C003), ETL, calidad y licencias (C012), series temporales y validación (C024) y la clase sobre América Latina (C065). Los casos conductores de B05, B06 y B07 proveen antecedentes directos.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: una línea que cruza dos siglos | 20 |
-| 2 | Conceptos: empalme, procedencia, quiebre, dependencia de trayectoria | 25 |
-| 3 | Desarrollo: periodización, tres lecturas, medición y ética | 45 |
-| 4 | Ejemplo trabajado: un empalme que cambia la historia | 25 |
-| 5 | Balance de evidencia y lugar de Chile en la región | 20 |
-| 6 | Cierre: diseño del expediente | 15 |
-| Práctica | Quiebres espurios en Python y taller de expediente | 120 |
-
-## 🏛️ Caso de apertura
-
-Supón que te entregan un gráfico: ingresos fiscales de Chile como porcentaje del PIB, anuales, de 1833 a 2010, en una sola línea continua. Es técnicamente posible construirlo a partir de compilaciones como la de José Díaz, Rolf Lüders y Gert Wagner (Díaz et al., 2016), y es un objeto extraordinariamente útil. También es un objeto que puede engañar en silencio.
-
-Recórrelo de izquierda a derecha. El denominador de la década de 1840 es una reconstrucción retrospectiva de un producto que nadie midió entonces. El territorio de 1870 no incluye Tarapacá ni Antofagasta tal como se incorporaron después, y gran parte de la Araucanía no estaba bajo administración efectiva: el país que divide no es el mismo país antes y después de la década de 1880. En el tramo salitrero, el numerador sube por un derecho de exportación cuya incidencia recaía en parte sobre compradores extranjeros, de modo que la «presión fiscal» no mide carga sobre residentes. En el tramo de mediados del siglo XX, la inflación crónica agrega recursos por emisión que la línea tributaria no registra y erosiona impuestos cobrados con retraso. En 1973 y 1974 la inflación alcanzó tasas de varios cientos por ciento anual, con controles de precios y mercados paralelos que vuelven frágil cualquier deflactor. Y en el tramo final, la definición de gobierno general, la incorporación del cobre estatal y la reforma previsional de 1981, que sacó cotizaciones del circuito público, alteran qué se está sumando.
-
-Ahora supón que alguien señala un salto en la línea y dice: «aquí se construyó el Estado chileno». Antes de discutir la frase hay que hacer cuatro preguntas. ¿Cambió la definición en ese año? ¿Cambió el territorio? ¿Cambió la fuente? ¿Cambió el denominador por razones ajenas al fisco? Solo después viene la quinta: ¿cambió algo en la relación entre gobernantes y gobernados?
-
-Escribe, antes de continuar, tres fechas en las que esperarías ver un quiebre genuino en la capacidad fiscal chilena y una razón para cada una. Las usaremos más adelante: el valor de haberlas escrito ahora es que todavía no has visto ningún análisis.
+**Prerrequisitos:** periodización ([C003](../B01-fundamentos-y-epistemologia/C003-periodizacion-y-escalas-temporales.md)), ETL, calidad y licencias ([C012](../B02-fuentes-historia-y-datos/C012-etl-calidad-y-licencias.md)), series temporales y validación ([C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)) y la clase sobre América Latina ([C065](../B11-historia-comparada-america-latina-y-chile/C065-america-latina-desarrollo-y-fragilidad.md)). Los casos conductores de [B05](../B05-demografia-y-condiciones-materiales/README.md), [B06](../B06-economia-historica-y-fragilidad-fiscal/README.md) y [B07](../B07-instituciones-cohesion-y-poder/README.md) proveen antecedentes directos.
 
 ## 🧩 Conceptos clave
 
@@ -124,7 +112,7 @@ flowchart TD
 
 Para trabajar con Chile hay cuatro familias de fuentes. Las cuentas fiscales y memorias de Hacienda permiten reconstruir ingresos y gastos, con cambios de clasificación. Los censos de población, levantados con regularidad desigual desde el siglo XIX, sostienen los denominadores demográficos, con subenumeración variable y con categorías, en particular étnicas, que cambian de manera radical. Los índices de precios y salarios exigen empalmes y obligan a tratar episodios de manipulación o de controles. Y las fuentes sobre orden —estados de excepción, despliegues militares, huelgas, detenciones, muertes— provienen con frecuencia del propio aparato coercitivo, de la prensa o de comisiones posteriores, cada una con su función y su sesgo.
 
-Esta última asimetría merece atención. Los años de mayor represión pueden ser los de menor registro contemporáneo de protesta, porque protestar y publicar se volvió peligroso. Una serie de «conflicto» tomada de prensa bajo censura puede dibujar paz. El problema es del mismo tipo que el de los faltantes informativos en C116: la variable que se quiere medir afecta a la probabilidad de que sea medida.
+Esta última asimetría merece atención. Los años de mayor represión pueden ser los de menor registro contemporáneo de protesta, porque protestar y publicar se volvió peligroso. Una serie de «conflicto» tomada de prensa bajo censura puede dibujar paz. El problema es del mismo tipo que el de los faltantes informativos en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md): la variable que se quiere medir afecta a la probabilidad de que sea medida.
 
 Las compilaciones académicas resuelven mucho trabajo y no eximen de leer. Cariola y Sunkel, por ejemplo, ofrecen una interpretación cuantitativa clásica de la expansión salitrera y sus efectos sobre el resto de la economía (Cariola y Sunkel, 1982); reconstrucciones posteriores revisan varias de sus magnitudes. Cuando dos compilaciones difieren, esa diferencia es una estimación barata del error de medición.
 
@@ -132,7 +120,7 @@ Las compilaciones académicas resuelven mucho trabajo y no eximen de leer. Cario
 
 El cambio territorial es la ruptura menos tratada. Si Tarapacá entra en la serie cuando entra en el país, el producto por habitante salta por incorporación de una región minera, sin que ningún chileno de 1878 se haya vuelto más productivo. Hay tres soluciones. Trabajar con **fronteras actuales** hacia atrás responde preguntas sobre el espacio hoy chileno e incluye poblaciones gobernadas entonces por otros. Trabajar con **fronteras de cada fecha** responde preguntas sobre el Estado que existía y mezcla crecimiento con anexión. Trabajar con un **núcleo constante**, por ejemplo entre Copiapó y el Biobío, aísla cambios internos y deja fuera justamente la expansión.
 
-Ninguna es la correcta en general. La pregunta por la capacidad del Estado pide fronteras de cada fecha y, a la vez, un indicador separado de territorio efectivamente administrado. La pregunta por el bienestar de una población pide seguir a esa población. Y la pregunta por lo ocurrido en el Wallmapu no puede hacerse desde una serie nacional que trata la incorporación como ampliación de la muestra; José Bengoa reconstruyó ese proceso como historia de un pueblo, con pérdida territorial, guerra y radicación (Bengoa, 1985), y la discusión metodológica continúa en C094.
+Ninguna es la correcta en general. La pregunta por la capacidad del Estado pide fronteras de cada fecha y, a la vez, un indicador separado de territorio efectivamente administrado. La pregunta por el bienestar de una población pide seguir a esa población. Y la pregunta por lo ocurrido en el Wallmapu no puede hacerse desde una serie nacional que trata la incorporación como ampliación de la muestra; José Bengoa reconstruyó ese proceso como historia de un pueblo, con pérdida territorial, guerra y radicación (Bengoa, 1985), y la discusión metodológica continúa en [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md).
 
 ### Ética del caso cercano
 
@@ -215,7 +203,7 @@ De aquí salen tres reglas operativas. Fijar las fechas candidatas por argumento
 
 ## 🌎 Desde Chile y América Latina
 
-Toda esta clase ocurre en Chile, de modo que esta sección hace el movimiento inverso y lo saca de sí mismo. Un caso longitudinal gana mucho con uno o dos comparadores elegidos por tramos. Para el ciclo salitrero, los comparadores naturales son otros Estados sostenidos por un producto de exportación gravado en origen o en puerto, como el Perú guanero visto en C065 o Bolivia con la plata y el estaño. Para la expansión social de mediados del siglo XX, Uruguay y Argentina permiten preguntar cuánto de lo chileno fue regional. Para el periodo autoritario, Argentina, Uruguay y Brasil ofrecen dictaduras contemporáneas con políticas económicas y repertorios represivos distintos.
+Toda esta clase ocurre en Chile, de modo que esta sección hace el movimiento inverso y lo saca de sí mismo. Un caso longitudinal gana mucho con uno o dos comparadores elegidos por tramos. Para el ciclo salitrero, los comparadores naturales son otros Estados sostenidos por un producto de exportación gravado en origen o en puerto, como el Perú guanero visto en [C065](../B11-historia-comparada-america-latina-y-chile/C065-america-latina-desarrollo-y-fragilidad.md) o Bolivia con la plata y el estaño. Para la expansión social de mediados del siglo XX, Uruguay y Argentina permiten preguntar cuánto de lo chileno fue regional. Para el periodo autoritario, Argentina, Uruguay y Brasil ofrecen dictaduras contemporáneas con políticas económicas y repertorios represivos distintos.
 
 La comparación por tramos tiene una disciplina: el comparador debe elegirse por su semejanza antes del episodio, no por su desenlace. Elegir a Argentina para mostrar que Chile «lo hizo bien» después de conocer ambas trayectorias es seleccionar el contrafáctico favorable.
 
@@ -334,7 +322,7 @@ El expediente del taller se evalúa con esta rúbrica:
 - Rodríguez Weber, J. E. (2017). *Desarrollo y desigualdad en Chile (1850-2009): historia de su economía política*. Centro de Investigaciones Diego Barros Arana. — Desigualdad de larga duración. Leer la construcción de las estimaciones.
 - Salazar, G., Pinto, J. (1999). *Historia contemporánea de Chile I: Estado, legitimidad, ciudadanía*. LOM Ediciones. — Lectura social de la construcción estatal. Leer preguntando qué indicadores de coerción harían falta.
 - Scully, T. R. (1992). *Rethinking the Center: Party Politics in Nineteenth- and Twentieth-Century Chile*. Stanford University Press. — Clivajes y partidos de centro. Leer la introducción y un clivaje.
-- Valenzuela, A. (1978). *The Breakdown of Democratic Regimes: Chile*. Johns Hopkins University Press. — Explicación político-institucional de 1973. Leer junto con C106.
+- Valenzuela, A. (1978). *The Breakdown of Democratic Regimes: Chile*. Johns Hopkins University Press. — Explicación político-institucional de 1973. Leer junto con [C106](../B14-guerra-revolucion-y-colapso/C106-golpes-de-estado-y-quiebre-democratico.md).
 
 ## 🔗 Navegación
 

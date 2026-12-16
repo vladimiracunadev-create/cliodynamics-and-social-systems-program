@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** diseñar un proyecto con datos que involucren a pueblos indígenas, con reglas explícitas sobre quién aprueba su uso, qué se publica y qué riesgos hay.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Una estudiante de magíster ha hecho un trabajo excelente. Digitalizó mapas de radicación, títulos de merced, remates de tierras y prensa regional de la Araucanía entre 1880 y 1930; los cruzó con coordenadas actuales, con un registro de conflictos territoriales contemporáneos construido a partir de noticias y con información de sitios ceremoniales tomada de tesis antropológicas y de entrevistas propias. Obtiene un resultado interesante: la intensidad del despojo temprano predice la frecuencia de conflictos un siglo después. Quiere publicar el artículo con los datos y el código en un repositorio abierto, como exigen la revista y, con buenas razones, este mismo programa en [C060](../B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md).
+
+Recorre el paquete de replicación con otros ojos. Contiene la ubicación precisa de lugares que algunas comunidades no desean hacer públicos. Contiene una capa que permite identificar qué comunidades aparecen asociadas a conflictos recientes, en un contexto de militarización, estados de excepción, causas penales y violencia que ha dejado víctimas mapuches y no mapuches. Contiene fragmentos de entrevistas cuyos participantes consintieron en hablar con ella, sin haber consentido en la reutilización indefinida por terceros. Y contiene un modelo que, con un cambio trivial, se convierte en un mapa predictivo de «dónde habrá conflicto».
+
+Ninguna de esas piezas fue obtenida de mala fe. Cada principio invocado —apertura, reproducibilidad, rigor— es legítimo. Y el resultado conjunto podría servir para vigilar comunidades, profanar lugares o fijar en la literatura una ecuación entre ser mapuche y ser un riesgo.
+
+El caso conductor del bloque pregunta por capacidad fiscal y orden. Aquí el producto de la investigación puede volverse él mismo un instrumento de orden. Antes de seguir leyendo, haz tres listas con el contenido del paquete: qué publicarías en abierto, qué depositarías con acceso controlado y qué no guardarías en absoluto. Después escribe a quién le preguntarías antes de dar por buena tu clasificación. Si en la segunda respuesta solo figuran un comité universitario y la revista, anota eso también.
+
 ## 🎯 Propósito
 
 El bloque ha preguntado diez veces cómo obtiene recursos quien gobierna y cómo sostiene el orden. Esta última clase hace dos cosas con esa pregunta. Primero, la formula desde el otro lado: cómo sostuvo orden, justicia y defensa un pueblo que durante siglos no tuvo un Estado centralizado, y qué le ocurrió cuando dos Estados obtuvieron recursos tomando su territorio. Segundo, la vuelve sobre quien investiga: **quién tiene derecho a decidir qué se cuenta, cómo se codifica, dónde se guarda y para qué se usa la información sobre ese pueblo**.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** categorías censales y archivísticas según quién las produjo y con qué efectos.
 7. **Redactar** un protocolo de gobernanza de datos con consentimiento colectivo, control de acceso y condiciones de detención.
 
-**Prerrequisitos:** ética, enfoque humanista y pluralismo (C006), ETL, calidad y licencias (C012), reproducibilidad, software y auditoría (C060) y el resto del bloque B11, en particular C066 y C093.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: un mapa que alguien pide publicar | 20 |
-| 2 | Conceptos: Wallmapu, soberanía de datos, FAIR y CARE, reidentificación | 25 |
-| 3 | Desarrollo: orden sin Estado, ocupación, categorías, gobernanza | 45 |
-| 4 | Ejemplo trabajado: una tabla comunal que parece inocua | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del protocolo | 15 |
-| Práctica | Ataque por diferencia en Python y taller de protocolo | 120 |
-
-## 🏛️ Caso de apertura
-
-Una estudiante de magíster ha hecho un trabajo excelente. Digitalizó mapas de radicación, títulos de merced, remates de tierras y prensa regional de la Araucanía entre 1880 y 1930; los cruzó con coordenadas actuales, con un registro de conflictos territoriales contemporáneos construido a partir de noticias y con información de sitios ceremoniales tomada de tesis antropológicas y de entrevistas propias. Obtiene un resultado interesante: la intensidad del despojo temprano predice la frecuencia de conflictos un siglo después. Quiere publicar el artículo con los datos y el código en un repositorio abierto, como exigen la revista y, con buenas razones, este mismo programa en C060.
-
-Recorre el paquete de replicación con otros ojos. Contiene la ubicación precisa de lugares que algunas comunidades no desean hacer públicos. Contiene una capa que permite identificar qué comunidades aparecen asociadas a conflictos recientes, en un contexto de militarización, estados de excepción, causas penales y violencia que ha dejado víctimas mapuches y no mapuches. Contiene fragmentos de entrevistas cuyos participantes consintieron en hablar con ella, sin haber consentido en la reutilización indefinida por terceros. Y contiene un modelo que, con un cambio trivial, se convierte en un mapa predictivo de «dónde habrá conflicto».
-
-Ninguna de esas piezas fue obtenida de mala fe. Cada principio invocado —apertura, reproducibilidad, rigor— es legítimo. Y el resultado conjunto podría servir para vigilar comunidades, profanar lugares o fijar en la literatura una ecuación entre ser mapuche y ser un riesgo.
-
-El caso conductor del bloque pregunta por capacidad fiscal y orden. Aquí el producto de la investigación puede volverse él mismo un instrumento de orden. Antes de seguir leyendo, haz tres listas con el contenido del paquete: qué publicarías en abierto, qué depositarías con acceso controlado y qué no guardarías en absoluto. Después escribe a quién le preguntarías antes de dar por buena tu clasificación. Si en la segunda respuesta solo figuran un comité universitario y la revista, anota eso también.
+**Prerrequisitos:** ética, enfoque humanista y pluralismo ([C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md)), ETL, calidad y licencias ([C012](../B02-fuentes-historia-y-datos/C012-etl-calidad-y-licencias.md)), reproducibilidad, software y auditoría ([C060](../B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md)) y el resto del bloque B11, en particular [C066](../B11-historia-comparada-america-latina-y-chile/C066-chile-caso-longitudinal.md) y [C093](../B11-historia-comparada-america-latina-y-chile/C093-mesoamerica-y-los-andes-antes-de-la-conquista.md).
 
 ## 🧩 Conceptos clave
 
@@ -246,9 +234,9 @@ Ahora rompe la quinta: añade a ese escenario la publicación de `{"La Vega"}` y
 
 ## 🌎 Desde Chile y América Latina
 
-Toda la clase está situada en Chile, pero el problema es continental. En México, Guatemala, Perú, Bolivia, Ecuador y Colombia, las estadísticas sobre población indígena han oscilado entre el borramiento en categorías mestizas o campesinas y la clasificación por lengua, traje o residencia, con efectos sobre presupuesto, representación y derechos territoriales. En Bolivia, la proporción de población que se identificó con un pueblo indígena cayó de manera muy pronunciada entre los censos de 2001 y 2012, en medio de una discusión sobre la pregunta, sus categorías y el contexto político. Comparar esas series entre censos sin leer los cuestionarios repite, con costos mayores, el error de empalme de C066.
+Toda la clase está situada en Chile, pero el problema es continental. En México, Guatemala, Perú, Bolivia, Ecuador y Colombia, las estadísticas sobre población indígena han oscilado entre el borramiento en categorías mestizas o campesinas y la clasificación por lengua, traje o residencia, con efectos sobre presupuesto, representación y derechos territoriales. En Bolivia, la proporción de población que se identificó con un pueblo indígena cayó de manera muy pronunciada entre los censos de 2001 y 2012, en medio de una discusión sobre la pregunta, sus categorías y el contexto político. Comparar esas series entre censos sin leer los cuestionarios repite, con costos mayores, el error de empalme de [C066](../B11-historia-comparada-america-latina-y-chile/C066-chile-caso-longitudinal.md).
 
-Los archivos plantean otra dimensión. Las comisiones de verdad de Guatemala y del Perú documentaron que la violencia estatal e insurgente recayó de forma desproporcionada sobre población maya en el primer caso ([83 % de las víctimas](https://es.wikipedia.org/wiki/Comisión_para_el_Esclarecimiento_Histórico)) y sobre población quechuahablante y rural en el segundo ([75 % tenía el quechua u otra lengua nativa como idioma materno y 79 % vivía en zonas rurales](https://www.cverdad.org.pe/ifinal/conclusiones.php)). Esos datos han sido fundamentales para reconocimiento y justicia, y contienen testimonios cuya reutilización exige cuidados que un repositorio genérico no provee. El vínculo con la medición de muertes en conflicto se retoma en C102.
+Los archivos plantean otra dimensión. Las comisiones de verdad de Guatemala y del Perú documentaron que la violencia estatal e insurgente recayó de forma desproporcionada sobre población maya en el primer caso ([83 % de las víctimas](https://es.wikipedia.org/wiki/Comisión_para_el_Esclarecimiento_Histórico)) y sobre población quechuahablante y rural en el segundo ([75 % tenía el quechua u otra lengua nativa como idioma materno y 79 % vivía en zonas rurales](https://www.cverdad.org.pe/ifinal/conclusiones.php)). Esos datos han sido fundamentales para reconocimiento y justicia, y contienen testimonios cuya reutilización exige cuidados que un repositorio genérico no provee. El vínculo con la medición de muertes en conflicto se retoma en [C102](../B14-guerra-revolucion-y-colapso/C102-medir-la-guerra.md).
 
 Para quien estudia en una universidad chilena, la recomendación práctica es modesta y exigente: antes de diseñar, leer historiografía producida por autores del pueblo sobre el que se quiere trabajar; averiguar qué organizaciones, comunidades o centros propios tienen protocolos; presupuestar tiempo y dinero para que la coautoría, la traducción y la devolución sean reales; y considerar la posibilidad de que la contribución más útil sea poner habilidades técnicas al servicio de una pregunta formulada por otros.
 

@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** revisar una afirmación sobre los efectos de una pandemia, distinguiendo sus distintas tasas y preguntando qué dependió de las instituciones.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+¿Cuánta gente murió en Chile por la pandemia de influenza de 1918? La pregunta parece de consulta y es de investigación. Los certificados de defunción atribuían causas con criterios inestables, muchas personas morían sin atención médica, la influenza se confundía con neumonías y bronquitis y, en esos mismos años, circulaban otras enfermedades graves, entre ellas el tifus exantemático. Contar muertes «por influenza» según el registro subestimaría de manera desconocida.
+
+La salida metodológica es contar de otro modo: comparar las muertes observadas con las que cabría esperar en ausencia de la pandemia. Gerardo Chowell y coautores hicieron ese ejercicio con estadísticas vitales chilenas, complementadas con certificados individuales de defunción de Concepción y con prensa de la época. Encontraron que la pandemia se desplegó en varias oleadas entre 1918 y 1921, con un máximo de exceso de muertes hacia mediados de 1919, es decir, más tarde que en buena parte de Europa y de Estados Unidos; estimaron un exceso de mortalidad nacional cercano al 0,9 % de la población, con diferencias muy grandes entre provincias, del orden de diez veces (Chowell et al., 2014).
+
+Cada uno de esos resultados plantea preguntas históricas. ¿Por qué el máximo llegó tarde? ¿Qué explica una variación provincial de ese tamaño: densidad, clima, pobreza, conectividad por ferrocarril y cabotaje, calidad del registro? ¿Cuánto del exceso atribuido a la influenza corresponde a otras crisis simultáneas, incluida la que vivía la economía salitrera tras el fin de la Primera Guerra Mundial?
+
+El caso entra en el conductor del bloque por dos puertas. La primera es comparativa: tenemos herramientas para medir un shock de sequía ([C110](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md)) y ahora necesitamos las de un shock de mortalidad, con su propia línea base, sus propios faltantes y sus propias sequías-sin-crisis, que aquí son las provincias que sufrieron poco. La segunda es la interacción: hambre, migración y hacinamiento asociados a malos años agrícolas o a cierres de faenas pueden agravar una epidemia, de modo que clima, economía y enfermedad rara vez llegan por separado.
+
 ## 🎯 Propósito
 
 Una sequía quita la cosecha y deja a la gente. Una pandemia quita a la gente y deja la tierra, las casas, las monedas y las deudas. Esa asimetría convierte a las grandes epidemias en candidatas a puntos de inflexión de la historia: cambian de golpe la razón entre trabajadores y recursos, reconfiguran herencias, vacían ejércitos y fiscos, y someten a las autoridades a una prueba para la que casi nunca están preparadas. Por eso aparecen en explicaciones del fin del mundo antiguo, del alza de salarios tras 1348, de la conquista de América y de la forma de los Estados modernos.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Criticar** explicaciones de la catástrofe demográfica americana que reducen la causalidad a la biología.
 7. **Construir** una estimación de exceso de mortalidad para un episodio chileno con fuentes parciales.
 
-**Prerrequisitos:** salud, epidemias y shocks (C028), ecuaciones diferenciales y Euler (C050) y trampas maltusianas (C111). Conecta con la discusión sobre desigualdad y catástrofes de C118.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: Chile, 1918-1921 | 20 |
-| 2 | Conceptos: exceso de mortalidad, letalidad, número reproductivo, suelo virgen | 25 |
-| 3 | Desarrollo: genealogía, dinámica, tres casos, consecuencias, frontera | 45 |
-| 4 | Ejemplo trabajado: exceso de mortalidad en una ciudad ficticia | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: pandemia y sequía como shocks comparables | 15 |
-| Práctica | Modelo SIR con heterogeneidad y taller de línea base | 120 |
-
-## 🏛️ Caso de apertura
-
-¿Cuánta gente murió en Chile por la pandemia de influenza de 1918? La pregunta parece de consulta y es de investigación. Los certificados de defunción atribuían causas con criterios inestables, muchas personas morían sin atención médica, la influenza se confundía con neumonías y bronquitis y, en esos mismos años, circulaban otras enfermedades graves, entre ellas el tifus exantemático. Contar muertes «por influenza» según el registro subestimaría de manera desconocida.
-
-La salida metodológica es contar de otro modo: comparar las muertes observadas con las que cabría esperar en ausencia de la pandemia. Gerardo Chowell y coautores hicieron ese ejercicio con estadísticas vitales chilenas, complementadas con certificados individuales de defunción de Concepción y con prensa de la época. Encontraron que la pandemia se desplegó en varias oleadas entre 1918 y 1921, con un máximo de exceso de muertes hacia mediados de 1919, es decir, más tarde que en buena parte de Europa y de Estados Unidos; estimaron un exceso de mortalidad nacional cercano al 0,9 % de la población, con diferencias muy grandes entre provincias, del orden de diez veces (Chowell et al., 2014).
-
-Cada uno de esos resultados plantea preguntas históricas. ¿Por qué el máximo llegó tarde? ¿Qué explica una variación provincial de ese tamaño: densidad, clima, pobreza, conectividad por ferrocarril y cabotaje, calidad del registro? ¿Cuánto del exceso atribuido a la influenza corresponde a otras crisis simultáneas, incluida la que vivía la economía salitrera tras el fin de la Primera Guerra Mundial?
-
-El caso entra en el conductor del bloque por dos puertas. La primera es comparativa: tenemos herramientas para medir un shock de sequía (C110) y ahora necesitamos las de un shock de mortalidad, con su propia línea base, sus propios faltantes y sus propias sequías-sin-crisis, que aquí son las provincias que sufrieron poco. La segunda es la interacción: hambre, migración y hacinamiento asociados a malos años agrícolas o a cierres de faenas pueden agravar una epidemia, de modo que clima, economía y enfermedad rara vez llegan por separado.
+**Prerrequisitos:** salud, epidemias y shocks ([C028](../B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md)), ecuaciones diferenciales y Euler ([C050](../B09-dinamica-de-sistemas-y-simulacion/C050-ecuaciones-diferenciales-y-euler.md)) y trampas maltusianas ([C111](../B15-clima-ecologia-y-energia/C111-trampas-maltusianas-y-la-respuesta-de-boserup.md)). Conecta con la discusión sobre desigualdad y catástrofes de [C118](../B16-replicaciones-y-controversias/C118-el-gran-nivelador.md).
 
 ## 🧩 Conceptos clave
 
@@ -105,7 +93,7 @@ $$
 
 de modo que con $R_0=2$ se infecta alrededor del 80 % y queda un 20 % que nunca enfermó, sin necesidad de virtud ni de inmunidad especial. Tercero, la heterogeneidad en contactos tiende a reducir el tamaño final respecto de una población homogénea con el mismo $R_0$ inicial, porque los más conectados se infectan primero y salen de circulación.
 
-El modelo es deliberadamente pobre. No tiene reservorios animales ni vectores, que son esenciales para la peste; no tiene edad, ni espacio, ni conducta. Su función aquí es de modelo nulo en el sentido de C055.
+El modelo es deliberadamente pobre. No tiene reservorios animales ni vectores, que son esenciales para la peste; no tiene edad, ni espacio, ni conducta. Su función aquí es de modelo nulo en el sentido de [C055](../B10-agentes-redes-e-inteligencia-artificial/C055-modelos-basados-en-agentes.md).
 
 ### Tres casos en tensión
 
@@ -113,7 +101,7 @@ El primero es la **peste de Justiniano**, desde 541 y con recurrencias durante u
 
 El segundo es la **Peste Negra** de 1347-1352, donde la evidencia de una mortalidad enorme en buena parte de Europa occidental y del Mediterráneo es muy sólida, con estimaciones habituales de entre un tercio y la mitad de la población. Aun aquí hay heterogeneidad. Adam Izdebski y coautores examinaron cambios en polen fósil, como indicador de actividad agrícola, en sitios de numerosos lugares de Europa y encontraron retrocesos fuertes en algunas regiones y continuidad o expansión del cultivo en otras, lo que cuestiona extender una tasa de mortalidad uniforme a todo el continente (Izdebski et al., 2022).
 
-El tercero son las **epidemias americanas** posteriores a 1492: viruela, sarampión, tifus y otras, en oleadas sucesivas sobre poblaciones sin exposición previa a varias de ellas. Noble David Cook reconstruyó la magnitud y la secuencia de esas epidemias y defendió que la enfermedad fue la causa principal del colapso demográfico (Cook, 1998). Massimo Livi-Bacci ha argumentado que la enfermedad es indispensable e insuficiente: la recuperación demográfica que cabría esperar tras una epidemia fue impedida por guerra, trabajo forzado, despojo, desplazamiento y desorganización de las uniones y de la producción, con pesos distintos en el Caribe, México y los Andes (Livi-Bacci, 2006). La diferencia entre ambas formulaciones es, en términos del modelo maltusiano de C111, la diferencia entre un shock a $N$ y un shock persistente a las condiciones de reproducción.
+El tercero son las **epidemias americanas** posteriores a 1492: viruela, sarampión, tifus y otras, en oleadas sucesivas sobre poblaciones sin exposición previa a varias de ellas. Noble David Cook reconstruyó la magnitud y la secuencia de esas epidemias y defendió que la enfermedad fue la causa principal del colapso demográfico (Cook, 1998). Massimo Livi-Bacci ha argumentado que la enfermedad es indispensable e insuficiente: la recuperación demográfica que cabría esperar tras una epidemia fue impedida por guerra, trabajo forzado, despojo, desplazamiento y desorganización de las uniones y de la producción, con pesos distintos en el Caribe, México y los Andes (Livi-Bacci, 2006). La diferencia entre ambas formulaciones es, en términos del modelo maltusiano de [C111](../B15-clima-ecologia-y-energia/C111-trampas-maltusianas-y-la-respuesta-de-boserup.md), la diferencia entre un shock a $N$ y un shock persistente a las condiciones de reproducción.
 
 ### Del cuerpo a las consecuencias: salarios, poder y divergencia
 
@@ -138,7 +126,7 @@ flowchart TD
     G --> M[Recuperacion demografica posterior puede revertir las ganancias]
 ```
 
-Walter Scheidel incorporó las pandemias letales a una tesis más general, según la cual las grandes reducciones de desigualdad material en la historia han estado asociadas sobre todo a shocks violentos: guerras de movilización masiva, revoluciones, colapsos estatales y pandemias (Scheidel, 2017). La tesis se audita en C118. Y Nico Voigtländer y Hans-Joachim Voth propusieron una versión de crecimiento: en Europa, el alza de ingresos tras la Peste Negra habría sostenido urbanización, y ciudades insalubres, guerra y comercio mantuvieron después una mortalidad alta que ayudó a preservar ingresos elevados, frenando el retorno maltusiano (Voigtländer y Voth, 2013).
+Walter Scheidel incorporó las pandemias letales a una tesis más general, según la cual las grandes reducciones de desigualdad material en la historia han estado asociadas sobre todo a shocks violentos: guerras de movilización masiva, revoluciones, colapsos estatales y pandemias (Scheidel, 2017). La tesis se audita en [C118](../B16-replicaciones-y-controversias/C118-el-gran-nivelador.md). Y Nico Voigtländer y Hans-Joachim Voth propusieron una versión de crecimiento: en Europa, el alza de ingresos tras la Peste Negra habría sostenido urbanización, y ciudades insalubres, guerra y comercio mantuvieron después una mortalidad alta que ayudó a preservar ingresos elevados, frenando el retorno maltusiano (Voigtländer y Voth, 2013).
 
 ### Medición: contar muertos que no fueron contados
 
@@ -251,13 +239,13 @@ Chile ofrece una secuencia epidémica bien situada para la investigación: virue
 
 Para el análisis cuantitativo, la historia estatal es parte del dato. El Registro Civil chileno fue creado en la década de 1880, en medio de la disputa entre Estado e Iglesia, y su cobertura mejoró gradualmente. Una serie de defunciones que empalme libros parroquiales y registro civil puede mostrar quiebres administrativos con aspecto de crisis o de mejora sanitaria. Y la mortalidad en territorios de incorporación estatal reciente, como la Araucanía tras la ocupación militar, está subregistrada precisamente donde la combinación de guerra, despojo y epidemia fue más grave.
 
-En la región, la pregunta por la interacción de shocks tiene casos fuertes. En el México central del siglo XVI, grandes epidemias coincidieron con encomienda, congregaciones forzadas y, según reconstrucciones paleoclimáticas, con sequías severas, de modo que atribuir la mortalidad a un solo factor es indefendible. En los Andes, la caída de población tributaria combina muerte, fuga y cambio de categoría fiscal, por lo que un descenso en una visita puede ser en parte una estrategia indígena frente a la mita, tema que conecta con el caso conductor de B02.
+En la región, la pregunta por la interacción de shocks tiene casos fuertes. En el México central del siglo XVI, grandes epidemias coincidieron con encomienda, congregaciones forzadas y, según reconstrucciones paleoclimáticas, con sequías severas, de modo que atribuir la mortalidad a un solo factor es indefendible. En los Andes, la caída de población tributaria combina muerte, fuga y cambio de categoría fiscal, por lo que un descenso en una visita puede ser en parte una estrategia indígena frente a la mita, tema que conecta con el caso conductor de [B02](../B02-fuentes-historia-y-datos/README.md).
 
 El ejercicio comparativo del bloque se puede hacer aquí con ventaja: dos provincias chilenas con exceso de mortalidad muy distinto en 1918-1921 constituyen un shock con su caso comparable. La pregunta es qué tenían de diferente antes.
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la línea base importa.** Cada pareja obtiene una serie anual o mensual de defunciones de una localidad chilena que incluya un episodio epidémico, a partir de anuarios estadísticos o de literatura publicada, o trabaja con una serie sintética generada por otra pareja. En 30 minutos identifica quiebres administrativos posibles. En 40 estima el exceso con tres líneas base: media, tendencia lineal y mediana de años sin crisis. En 25 busca una fuente cualitativa que informe sobre sesgo de reporte durante el episodio. En los 25 finales redacta la estimación con su rango y añade un párrafo sobre qué localidad serviría como comparación de bajo impacto. El script se entrega con pruebas según C060.
+**Taller (120 minutos, en parejas): la línea base importa.** Cada pareja obtiene una serie anual o mensual de defunciones de una localidad chilena que incluya un episodio epidémico, a partir de anuarios estadísticos o de literatura publicada, o trabaja con una serie sintética generada por otra pareja. En 30 minutos identifica quiebres administrativos posibles. En 40 estima el exceso con tres líneas base: media, tendencia lineal y mediana de años sin crisis. En 25 busca una fuente cualitativa que informe sobre sesgo de reporte durante el episodio. En los 25 finales redacta la estimación con su rango y añade un párrafo sobre qué localidad serviría como comparación de bajo impacto. El script se entrega con pruebas según [C060](../B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md).
 
 **Ejercicio 1 (básico).** En una villa de 8.000 habitantes enferma el 45 % de la población y muere el 12 % de los enfermos. Calcula la mortalidad poblacional y el número de muertes.
 
@@ -367,8 +355,8 @@ El entregable del taller se evalúa con esta rúbrica:
 - Mordechai, L., Eisenberg, M., Newfield, T. P., et al. (2019). *The Justinianic Plague: An inconsequential pandemic?* Proceedings of the National Academy of Sciences. — Revisión escéptica del impacto de la primera pandemia de peste. Leer preguntando qué sensibilidad tiene cada serie.
 - Izdebski, A., Guzowski, P., Poniat, R., et al. (2022). *Palaeoecological data indicates land-use changes across Europe linked to spatial heterogeneity in mortality during the Black Death pandemic*. Nature Ecology & Evolution. — Heterogeneidad regional a partir de polen. Leer con atención al supuesto que liga polen y población.
 - Jedwab, R., Johnson, N. D., Koyama, M. (2022). *The economic impact of the Black Death*. Journal of Economic Literature. — Síntesis de consecuencias económicas. Leer la distinción entre corto y largo plazo.
-- Voigtländer, N., Voth, H.-J. (2013). *The three horsemen of riches: Plague, war, and urbanization in early modern Europe*. Review of Economic Studies. — Modelo de salida parcial de la trampa maltusiana por mortalidad alta. Leer junto con C111.
-- Scheidel, W. (2017). *The Great Leveler: Violence and the History of Inequality from the Stone Age to the Twenty-First Century*. Princeton University Press. — Pandemias como uno de los grandes niveladores. Leer la parte sobre pestes antes de C118.
+- Voigtländer, N., Voth, H.-J. (2013). *The three horsemen of riches: Plague, war, and urbanization in early modern Europe*. Review of Economic Studies. — Modelo de salida parcial de la trampa maltusiana por mortalidad alta. Leer junto con [C111](../B15-clima-ecologia-y-energia/C111-trampas-maltusianas-y-la-respuesta-de-boserup.md).
+- Scheidel, W. (2017). *The Great Leveler: Violence and the History of Inequality from the Stone Age to the Twenty-First Century*. Princeton University Press. — Pandemias como uno de los grandes niveladores. Leer la parte sobre pestes antes de [C118](../B16-replicaciones-y-controversias/C118-el-gran-nivelador.md).
 - Alfani, G., Murphy, T. E. (2017). *Plague and lethal epidemics in the pre-industrial world*. Journal of Economic History. — Panorama de la investigación sobre epidemias preindustriales y sus efectos. Buena puerta de entrada bibliográfica.
 
 ## 🔗 Navegación

@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** armar la cadena de conversiones para comparar la carga fiscal de dos economías antiguas y decir cuándo una diferencia es firme y cuándo la fabricaron los supuestos.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Hacia la década de 1780, ¿qué gobierno era fiscalmente más capaz, el británico o el otomano? La respuesta intuitiva es inmediata y probablemente correcta. El interés está en lo que hace falta para convertirla en una afirmación con número.
+
+Kıvanç Karaman y Şevket Pamuk reconstruyeron los ingresos del gobierno central otomano entre comienzos del siglo XVI y la Primera Guerra Mundial y los situaron junto a los de Estados europeos, expresándolos en plata y en relación con salarios urbanos (Karaman y Pamuk, 2010). El resultado muestra una brecha grande entre los Estados noroccidentales y el otomano hacia el siglo XVIII, con ingresos por habitante, medidos en días de jornal de un trabajador urbano no calificado, varias veces mayores en Inglaterra o en las Provincias Unidas.
+
+Ahora desarma la cifra. El numerador es el ingreso **que llegaba al centro**. En el sistema otomano, una parte sustantiva de lo extraído quedaba en manos de arrendatarios de impuestos, notables provinciales y titulares de diversos derechos, y parte de la provisión militar se hacía localmente. Si la pregunta es cuánto pagaba un campesino, el ingreso central la subestima; si la pregunta es cuánto podía movilizar Estambul para una guerra, la aproxima mejor. El denominador incluye una estimación de población, con márgenes amplios. Y el deflactor es un salario urbano aplicado a sociedades abrumadoramente rurales, donde la mayoría de la gente no vivía de un jornal.
+
+Nada de esto invalida la comparación. La brecha es tan grande que sobrevive a errores considerables. Pero el mismo procedimiento aplicado a dos Estados separados por un 30 % produciría un ordenamiento sin valor. La primera destreza de esta clase es saber en cuál de las dos situaciones estás. Antes de continuar, anota: ¿qué error porcentual en la población otomana haría falta para cerrar una brecha de cinco a uno? Si tu respuesta es «ninguno plausible», ya estás razonando con sensibilidad.
+
 ## 🎯 Propósito
 
 Entre aproximadamente 1300 y 1800 la pregunta del bloque se vuelve, por primera vez, medible con alguna continuidad. Tesorerías, contadurías, registros de aduana, libros de fábrica de iglesias y cuentas de hospitales permiten reconstruir cuánto recaudaban ciertos gobiernos, qué costaba el pan y cuánto ganaba un peón de la construcción. Con esas tres piezas se puede formular una comparación que sería imposible para Uruk: cuántos días de trabajo de una persona corriente capturaba el fisco central en un año.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** comparaciones euroasiáticas e hispanoamericanas identificando supuestos eurocéntricos en las categorías.
 7. **Documentar** una tabla de equivalencias reproducible.
 
-**Prerrequisitos:** magnitudes, tasas y unidades (C013), inflación y salarios reales (C032), fragilidad fiscal y deuda (C035) y la discusión sobre imperios de C062. Es útil haber visto ciclos seculares (C082).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: quién recaudaba más | 20 |
-| 2 | Conceptos: carga fiscal, deflactor, año laboral, fragmentación | 25 |
-| 3 | Desarrollo: shocks, guerra, representación, jurisdicción y otras Eurasias | 45 |
-| 4 | Ejemplo trabajado: dos reinos ficticios en días de jornal | 25 |
-| 5 | Balance de evidencia y lectura hispanoamericana | 20 |
-| 6 | Cierre: preparación de la tabla de equivalencias | 15 |
-| Práctica | Propagación de incertidumbre en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-Hacia la década de 1780, ¿qué gobierno era fiscalmente más capaz, el británico o el otomano? La respuesta intuitiva es inmediata y probablemente correcta. El interés está en lo que hace falta para convertirla en una afirmación con número.
-
-Kıvanç Karaman y Şevket Pamuk reconstruyeron los ingresos del gobierno central otomano entre comienzos del siglo XVI y la Primera Guerra Mundial y los situaron junto a los de Estados europeos, expresándolos en plata y en relación con salarios urbanos (Karaman y Pamuk, 2010). El resultado muestra una brecha grande entre los Estados noroccidentales y el otomano hacia el siglo XVIII, con ingresos por habitante, medidos en días de jornal de un trabajador urbano no calificado, varias veces mayores en Inglaterra o en las Provincias Unidas.
-
-Ahora desarma la cifra. El numerador es el ingreso **que llegaba al centro**. En el sistema otomano, una parte sustantiva de lo extraído quedaba en manos de arrendatarios de impuestos, notables provinciales y titulares de diversos derechos, y parte de la provisión militar se hacía localmente. Si la pregunta es cuánto pagaba un campesino, el ingreso central la subestima; si la pregunta es cuánto podía movilizar Estambul para una guerra, la aproxima mejor. El denominador incluye una estimación de población, con márgenes amplios. Y el deflactor es un salario urbano aplicado a sociedades abrumadoramente rurales, donde la mayoría de la gente no vivía de un jornal.
-
-Nada de esto invalida la comparación. La brecha es tan grande que sobrevive a errores considerables. Pero el mismo procedimiento aplicado a dos Estados separados por un 30 % produciría un ordenamiento sin valor. La primera destreza de esta clase es saber en cuál de las dos situaciones estás. Antes de continuar, anota: ¿qué error porcentual en la población otomana haría falta para cerrar una brecha de cinco a uno? Si tu respuesta es «ninguno plausible», ya estás razonando con sensibilidad.
+**Prerrequisitos:** magnitudes, tasas y unidades ([C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md)), inflación y salarios reales ([C032](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md)), fragilidad fiscal y deuda ([C035](../B06-economia-historica-y-fragilidad-fiscal/C035-fragilidad-fiscal-y-deuda.md)) y la discusión sobre imperios de [C062](../B11-historia-comparada-america-latina-y-chile/C062-imperios-transformaciones-y-resiliencia.md). Es útil haber visto ciclos seculares ([C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md)).
 
 ## 🧩 Conceptos clave
 
@@ -129,9 +117,9 @@ La flecha de retorno importa. La capacidad fiscal financia guerras, de modo que 
 
 Una comparación que solo mueva casos europeos convierte la competencia entre Estados de tamaño medio en condición natural. Victor Lieberman mostró que el sudeste asiático continental experimentó ciclos de consolidación administrativa y territorial con una sincronía llamativa respecto de Francia y Rusia, incluyendo interregnos que se hacen más breves con el tiempo (Lieberman, 2003). El hallazgo tensiona las explicaciones que dependen de instituciones específicamente europeas y sugiere causas compartidas, entre ellas comercio, armas de fuego, clima y aprendizaje administrativo.
 
-Geoffrey Parker, por su parte, leyó el siglo XVII como una crisis de escala global en la que anomalías climáticas, guerra y rigidez fiscal se combinaron en muchas sociedades a la vez (Parker, 2013). La tesis es discutida en su atribución causal al clima y es útil para el diseño: si hay un shock común, la variación interesante está en la respuesta. Ese es el caso conductor de B01 visto desde el ángulo comparado.
+Geoffrey Parker, por su parte, leyó el siglo XVII como una crisis de escala global en la que anomalías climáticas, guerra y rigidez fiscal se combinaron en muchas sociedades a la vez (Parker, 2013). La tesis es discutida en su atribución causal al clima y es útil para el diseño: si hay un shock común, la variación interesante está en la respuesta. Ese es el caso conductor de [B01](../B01-fundamentos-y-epistemologia/README.md) visto desde el ángulo comparado.
 
-El caso chino, con ingresos centrales por habitante que parecen bajos para un Estado de gran sofisticación administrativa, se estudia en C091. Conviene adelantar la pregunta que plantea: una recaudación baja puede indicar incapacidad de cobrar o decisión de no hacerlo, y esas dos situaciones predicen reacciones distintas ante una guerra.
+El caso chino, con ingresos centrales por habitante que parecen bajos para un Estado de gran sofisticación administrativa, se estudia en [C091](../B11-historia-comparada-america-latina-y-chile/C091-asia-oriental.md). Conviene adelantar la pregunta que plantea: una recaudación baja puede indicar incapacidad de cobrar o decisión de no hacerlo, y esas dos situaciones predicen reacciones distintas ante una guerra.
 
 ### Frontera: de la recaudación a la capacidad
 
@@ -139,7 +127,7 @@ Queda un problema que ninguna conversión resuelve. El ingreso observado es el r
 
 De ahí se sigue una estrategia empírica: medir la respuesta a una demanda súbita. Si ante guerras de magnitud comparable un Estado duplica su ingreso en tres años sin rebeliones generalizadas y otro apenas lo mueve y recurre a devaluar la moneda, confiscar o suspender pagos, hay información sobre capacidad que las medias de paz no contenían. La composición de la respuesta también informa. Financiar con deuda de largo plazo a tasas moderadas, con préstamos forzosos, con venta de cargos o con envilecimiento monetario son puntos distintos de un repertorio, y el recurso a los últimos suele indicar que los primeros se agotaron o nunca existieron.
 
-Una segunda estrategia mira la infraestructura de información: catastros, padrones, registros parroquiales usados con fines fiscales, frecuencia con que se revisan las bases imponibles. Un impuesto territorial repartido durante un siglo según una valoración que nadie actualiza puede recaudar de manera estable y revelar, por lo mismo, un Estado que ha dejado de ver a sus contribuyentes. Esta dimensión conecta con la noción de capacidad administrativa de C037 y tiene la ventaja de poder documentarse aun cuando las cuentas se hayan perdido.
+Una segunda estrategia mira la infraestructura de información: catastros, padrones, registros parroquiales usados con fines fiscales, frecuencia con que se revisan las bases imponibles. Un impuesto territorial repartido durante un siglo según una valoración que nadie actualiza puede recaudar de manera estable y revelar, por lo mismo, un Estado que ha dejado de ver a sus contribuyentes. Esta dimensión conecta con la noción de capacidad administrativa de [C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md) y tiene la ventaja de poder documentarse aun cuando las cuentas se hayan perdido.
 
 La tercera cautela es de agregación. Los promedios por Estado esconden que la carga se distribuía de forma muy desigual entre ciudad y campo, entre provincias antiguas y conquistadas, entre estamentos exentos y pecheros. Para preguntas sobre orden, la distribución puede importar más que el nivel: un aumento modesto concentrado en un grupo con capacidad de coordinarse puede producir una rebelión que un aumento mayor y difuso no produce. Por eso una ficha comparativa debe incluir, junto a la carga media, quién estaba exento y sobre quién recayó el último incremento antes del episodio que se quiere explicar.
 
@@ -223,7 +211,7 @@ Hay dos ideas que llevarse. La primera es que la incertidumbre de una comparaci�
 
 La América hispánica es un laboratorio fiscal excepcionalmente documentado. Las cartas cuenta de las cajas reales registran ingresos y gastos por ramo y por distrito durante largos periodos, y Herbert Klein y colaboradores construyeron a partir de ellas series para México, el Perú y Charcas (Klein, 1998). Pero la partida contable no se deja leer sola. Un mismo peso puede aparecer en varias cajas al transferirse, de modo que sumar ingresos brutos cuenta dos veces; los saldos arrastrados pueden confundirse con recaudación; y ramos enteros cambian de nombre tras una reforma. Antes de calcular una carga en jornales hay que depurar el numerador.
 
-El problema del canal de extracción es todavía más agudo que en el caso otomano. En los Andes, una parte decisiva de la transferencia desde comunidades indígenas tomó la forma de trabajo forzado por turnos para la minería, de tributo en manos de encomenderos en la etapa temprana, de repartos de mercancías por corregidores y de derechos eclesiásticos. La mita de Potosí es el ejemplo conocido, y Melissa Dell ha estudiado sus efectos de largo plazo con un diseño de discontinuidad geográfica que se discute en B16 y en C078 (Dell, 2010). Un indicador basado solo en el ingreso de la caja omitiría el canal más gravoso para quienes lo soportaron.
+El problema del canal de extracción es todavía más agudo que en el caso otomano. En los Andes, una parte decisiva de la transferencia desde comunidades indígenas tomó la forma de trabajo forzado por turnos para la minería, de tributo en manos de encomenderos en la etapa temprana, de repartos de mercancías por corregidores y de derechos eclesiásticos. La mita de Potosí es el ejemplo conocido, y Melissa Dell ha estudiado sus efectos de largo plazo con un diseño de discontinuidad geográfica que se discute en [B16](../B16-replicaciones-y-controversias/README.md) y en [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md) (Dell, 2010). Un indicador basado solo en el ingreso de la caja omitiría el canal más gravoso para quienes lo soportaron.
 
 En Chile colonial, la guerra, el servicio personal y la esclavización de cautivos mapuches formaron parte de la economía política, como estudió Álvaro Jara (Jara, 1971), mientras el financiamiento del ejército dependía en buena medida de remesas desde Lima. Un ejercicio honesto sobre capacidad fiscal en Chile antes de 1810 debe reportar por separado ingreso local, situado externo y prestaciones coactivas no monetarias. Sumarlos en una cifra ocultaría quién pagaba y con qué.
 

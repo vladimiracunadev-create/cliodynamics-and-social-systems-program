@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** explicar qué es una variable instrumental, qué supuestos exige y cómo se audita un resultado que depende de ella.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Sigamos el recorrido de una sola celda. Un investigador quiere saber cuántos europeos morían, por cada mil y por año, en un territorio tropical determinado durante la primera mitad del siglo XIX. No existe un censo de colonos con sus defunciones. Lo que sí existe, en varios lugares, son informes médicos militares: los ejércitos llevaban cuenta de sus enfermos y sus muertos porque un soldado muerto era un costo. El historiador Philip Curtin trabajó sistemáticamente ese material, en libros como *Death by Migration* (Curtin, 1989), y sus cifras fueron una fuente principal para la variable de Acemoglu, Johnson y Robinson. Para América Latina y otras zonas los autores recurrieron además a otras fuentes, incluidas series sobre mortalidad de eclesiásticos recopiladas por Héctor Gutiérrez.
+
+Ahora aparecen las decisiones. La cifra de una guarnición en tiempo de paz no es comparable con la de una columna en campaña, que marcha, pasa hambre y bebe agua contaminada. La mortalidad de soldados reclutados localmente o traídos de otra colonia no es la de europeos recién llegados. La de obispos, que eran hombres de edad avanzada, no es la de jóvenes en un cuartel, y para hacerlas comparables hay que aplicar algún factor de conversión. Y cuando para un país no hay ninguna cifra, existe la opción de asignarle la de un vecino o la de un territorio considerado de ambiente epidemiológico similar.
+
+Cada una de esas decisiones es defendible en algún caso. La pregunta del árbitro es otra: **¿están tomadas con una regla uniforme, fijada con independencia del resultado, y cambia la conclusión si se toman de otra manera razonable?**
+
+El comentario de Albouy partió de ahí. Su constatación más citada es que, de los 64 países de la muestra base, 36 tenían tasas de mortalidad asignadas a partir de otros países, a menudo sobre la base de argumentos de similitud que consideraba débiles o contradictorios. Además, sostuvo que la mezcla de tasas de campaña y de cuartel no era neutral. Cuando corrigió por esas cuestiones, la relación entre mortalidad y riesgo de expropiación —la primera etapa del modelo— perdía fuerza, a veces hasta dejar de ser estadísticamente distinguible de cero, y con ella se volvían poco fiables las estimaciones del efecto institucional.
+
+Los autores respondieron que esas conclusiones dependían de descartar datos informativos y de codificar de manera discutible las campañas, y que con tratamientos alternativos, incluida la limitación de valores extremos, sus resultados se mantenían. Esta clase no te pedirá elegir bando por simpatía. Te pedirá saber qué tabla habría que construir para decidir.
+
 ## 🎯 Propósito
 
 «The Colonial Origins of Comparative Development», publicado por Daron Acemoglu, Simon Johnson y James Robinson en la *American Economic Review* (Acemoglu et al., 2001), es uno de los artículos más citados de la economía contemporánea y parte del cuerpo de trabajo por el que sus tres autores recibieron en 2024 el Premio de Ciencias Económicas en memoria de Alfred Nobel. Su argumento cabe en una línea: donde los europeos morían mucho no se asentaron, donde no se asentaron construyeron instituciones extractivas, esas instituciones persistieron y por eso esos países son hoy más pobres. Su método también: usar la mortalidad de los colonos como variable instrumental para la calidad institucional.
@@ -43,31 +55,7 @@ Al finalizar la clase podrás:
 6. **Diseñar** una tabla de procedencia para una variable histórica asignada a unidades modernas.
 7. **Redactar** un dictamen que separe lo que el artículo establece, lo que sugiere y lo que no puede decir.
 
-**Prerrequisitos:** regresión lineal y residuos (C021), diseños cuasiexperimentales y experimentos naturales (C078), Estado, instituciones y capacidad (C037). Ayuda conocer el problema de Galton (C080) y la clase sobre América Latina, desarrollo y fragilidad (C065).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: un obispo, un cuartel y un coeficiente | 20 |
-| 2 | Conceptos: instrumento, exclusión, debilidad, procedencia | 25 |
-| 3 | Desarrollo: argumento, estimación, comentario y respuesta | 45 |
-| 4 | Ejemplo trabajado: Wald con seis países ficticios | 25 |
-| 5 | Balance de evidencia y lectura desde Chile | 20 |
-| 6 | Cierre y asignación del dictamen | 15 |
-| Práctica | Simulación en Python y taller de procedencia | 120 |
-
-## 🏛️ Caso de apertura
-
-Sigamos el recorrido de una sola celda. Un investigador quiere saber cuántos europeos morían, por cada mil y por año, en un territorio tropical determinado durante la primera mitad del siglo XIX. No existe un censo de colonos con sus defunciones. Lo que sí existe, en varios lugares, son informes médicos militares: los ejércitos llevaban cuenta de sus enfermos y sus muertos porque un soldado muerto era un costo. El historiador Philip Curtin trabajó sistemáticamente ese material, en libros como *Death by Migration* (Curtin, 1989), y sus cifras fueron una fuente principal para la variable de Acemoglu, Johnson y Robinson. Para América Latina y otras zonas los autores recurrieron además a otras fuentes, incluidas series sobre mortalidad de eclesiásticos recopiladas por Héctor Gutiérrez.
-
-Ahora aparecen las decisiones. La cifra de una guarnición en tiempo de paz no es comparable con la de una columna en campaña, que marcha, pasa hambre y bebe agua contaminada. La mortalidad de soldados reclutados localmente o traídos de otra colonia no es la de europeos recién llegados. La de obispos, que eran hombres de edad avanzada, no es la de jóvenes en un cuartel, y para hacerlas comparables hay que aplicar algún factor de conversión. Y cuando para un país no hay ninguna cifra, existe la opción de asignarle la de un vecino o la de un territorio considerado de ambiente epidemiológico similar.
-
-Cada una de esas decisiones es defendible en algún caso. La pregunta del árbitro es otra: **¿están tomadas con una regla uniforme, fijada con independencia del resultado, y cambia la conclusión si se toman de otra manera razonable?**
-
-El comentario de Albouy partió de ahí. Su constatación más citada es que, de los 64 países de la muestra base, 36 tenían tasas de mortalidad asignadas a partir de otros países, a menudo sobre la base de argumentos de similitud que consideraba débiles o contradictorios. Además, sostuvo que la mezcla de tasas de campaña y de cuartel no era neutral. Cuando corrigió por esas cuestiones, la relación entre mortalidad y riesgo de expropiación —la primera etapa del modelo— perdía fuerza, a veces hasta dejar de ser estadísticamente distinguible de cero, y con ella se volvían poco fiables las estimaciones del efecto institucional.
-
-Los autores respondieron que esas conclusiones dependían de descartar datos informativos y de codificar de manera discutible las campañas, y que con tratamientos alternativos, incluida la limitación de valores extremos, sus resultados se mantenían. Esta clase no te pedirá elegir bando por simpatía. Te pedirá saber qué tabla habría que construir para decidir.
+**Prerrequisitos:** regresión lineal y residuos ([C021](../B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md)), diseños cuasiexperimentales y experimentos naturales ([C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md)), Estado, instituciones y capacidad ([C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md)). Ayuda conocer el problema de Galton ([C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md)) y la clase sobre América Latina, desarrollo y fragilidad ([C065](../B11-historia-comparada-america-latina-y-chile/C065-america-latina-desarrollo-y-fragilidad.md)).
 
 ## 🧩 Conceptos clave
 
@@ -149,7 +137,7 @@ La **crítica del capital humano**, de Glaeser y coautores, dice que los colonos
 
 Sería injusto reducir el programa a una regresión. En «Reversal of Fortune» (Acemoglu et al., 2002) los mismos autores muestran que entre territorios colonizados, los que eran relativamente más urbanizados o densos hacia 1500 tienden a ser relativamente más pobres hoy. El patrón es difícil de reconciliar con un determinismo geográfico simple, porque la geografía no se invirtió. No usa la variable de mortalidad como pieza central, de modo que sobrevive a buena parte del comentario de Albouy, aunque tiene sus propios problemas: estimaciones de población y urbanización de 1500 muy inciertas y la catástrofe demográfica americana en medio.
 
-Otra línea baja la escala. Melissa Dell (Dell, 2010) estudia la mita minera de Potosí con una discontinuidad geográfica en el actual Perú y encuentra efectos negativos persistentes sobre consumo de los hogares y otros resultados, con evidencia sobre canales intermedios como la tenencia de la tierra y la provisión de caminos. Este tipo de diseño tiene supuestos propios y también ha recibido críticas, en particular sobre el uso de polinomios geográficos y la autocorrelación espacial. Morgan Kelly ha argumentado de manera general que muchos resultados de persistencia presentan residuos espacialmente correlacionados en un grado que puede producir significación espuria. La discusión conecta directamente con C080.
+Otra línea baja la escala. Melissa Dell (Dell, 2010) estudia la mita minera de Potosí con una discontinuidad geográfica en el actual Perú y encuentra efectos negativos persistentes sobre consumo de los hogares y otros resultados, con evidencia sobre canales intermedios como la tenencia de la tierra y la provisión de caminos. Este tipo de diseño tiene supuestos propios y también ha recibido críticas, en particular sobre el uso de polinomios geográficos y la autocorrelación espacial. Morgan Kelly ha argumentado de manera general que muchos resultados de persistencia presentan residuos espacialmente correlacionados en un grado que puede producir significación espuria. La discusión conecta directamente con [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md).
 
 ### Frontera: cómo se arbitraría hoy
 

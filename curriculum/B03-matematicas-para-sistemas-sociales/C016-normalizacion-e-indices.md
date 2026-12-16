@@ -23,40 +23,6 @@
 > **Al terminar vas a poder** construir un índice sencillo, explicar cada decisión que lleva dentro y comprobar si el ranking cambia al cambiar los pesos.
 <!-- /intro -->
 
-## 🎯 Propósito
-
-Casi ningún concepto que interesa a la cliodinámica viene medido en una sola variable. «Estrés social», «capacidad estatal», «complejidad», «bienestar»: para volverlos cantidades hay que juntar indicadores que están en unidades distintas, decidir en qué dirección apunta cada uno, ponerlos en una escala común, asignarles pesos y combinarlos con alguna regla. El resultado es un índice compuesto, y tiene una propiedad peligrosa: **parece un dato cuando es una construcción**.
-
-La decisión de investigación que esta clase habilita es doble. Por un lado, construir un índice de manera que cada elección quede escrita, justificada y reversible. Por otro, recibir un índice ajeno —un ranking de países, un indicador de inestabilidad, una serie de «presión política»— y determinar cuánto de su resultado se debe a los datos y cuánto a las decisiones de su autor. La herramienta para lo segundo es el análisis de sensibilidad, que aquí se introduce en su forma más simple y que reaparecerá, aplicada a un modelo teórico completo, en C047.
-
-Al terminar deberías poder tomar una frase como «el Barrio Alto era el más vulnerable de la ciudad en 1925» y contestar: bajo qué normalización, con qué pesos, respecto de qué conjunto de barrios, y cuánto habría que cambiar cada una de esas cosas para que la frase fuese falsa. Si la respuesta es «muy poco», el hallazgo publicable es la fragilidad.
-
-## 📋 Resultados de aprendizaje
-
-Al finalizar la clase podrás:
-
-1. **Orientar** indicadores de modo que valores mayores signifiquen lo mismo en todos, y justificar cada inversión de signo.
-2. **Normalizar** por mínimo y máximo, por puntuación típica y por rangos, y describir qué información conserva y qué destruye cada método.
-3. **Agregar** indicadores con media aritmética y geométrica, y explicar qué supone cada una sobre la compensación entre dimensiones.
-4. **Calcular** el peso crítico en el que se invierte el orden entre dos unidades.
-5. **Detectar** la dependencia del índice respecto del conjunto de referencia, incluida la inversión de orden al añadir una unidad nueva.
-6. **Ejecutar** un análisis de sensibilidad con pesos aleatorios y resumirlo en intervalos de posición.
-7. **Redactar** la ficha técnica de un índice de modo que un tercero pueda reconstruirlo y discutirlo.
-
-**Prerrequisitos:** magnitudes, tasas y unidades (C013). Conviene conocer el tratamiento de valores faltantes (C010). La media y la desviación estándar se definen donde se usan; su estudio sistemático está en C019.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: cuál es el peor barrio de 1925 | 20 |
-| 2 | Conceptos: orientación, normalización, peso, compensación, sensibilidad | 25 |
-| 3 | Desarrollo: historia, decisiones, propiedades y críticas | 45 |
-| 4 | Ejemplo trabajado: un índice de estrés urbano y su peso crítico | 30 |
-| 5 | Balance de evidencia y lectura latinoamericana | 15 |
-| 6 | Cierre: la ficha técnica | 15 |
-| Práctica | Sensibilidad en Python y taller de rankings | 120 |
-
 ## 🏛️ Caso de apertura
 
 En 1925 —seguimos en Puerto Ejemplo, ciudad **ficticia** con datos inventados— el municipio dispone por fin de fondos para un programa de vivienda, pero solo alcanza para empezar por un barrio. La ordenanza dice que se intervendrá primero «el barrio en peores condiciones». La oficina de estadística entrega tres indicadores para los cuatro barrios de la ciudad:
@@ -75,6 +41,28 @@ En el concejo hay tres posiciones. La regidora que viene del magisterio propone 
 Los tres usaron los mismos datos, los tres calcularon bien y los tres pueden defender su criterio con razones serias. El diario local titula que el índice oficial ha sido manipulado. Es una acusación injusta y a la vez instructiva: no hubo manipulación, pero tampoco había un índice «oficial» anterior a la discusión sobre valores. **La elección de los pesos era la decisión política, escrita en notación aritmética.**
 
 Antes de seguir, haz dos cosas. Elige tú los pesos y escribe en una línea por qué. Después pregúntate si los habrías elegido igual sin haber visto qué barrio gana con cada opción. La distancia entre ambas respuestas es el problema de esta clase.
+
+## 🎯 Propósito
+
+Casi ningún concepto que interesa a la cliodinámica viene medido en una sola variable. «Estrés social», «capacidad estatal», «complejidad», «bienestar»: para volverlos cantidades hay que juntar indicadores que están en unidades distintas, decidir en qué dirección apunta cada uno, ponerlos en una escala común, asignarles pesos y combinarlos con alguna regla. El resultado es un índice compuesto, y tiene una propiedad peligrosa: **parece un dato cuando es una construcción**.
+
+La decisión de investigación que esta clase habilita es doble. Por un lado, construir un índice de manera que cada elección quede escrita, justificada y reversible. Por otro, recibir un índice ajeno —un ranking de países, un indicador de inestabilidad, una serie de «presión política»— y determinar cuánto de su resultado se debe a los datos y cuánto a las decisiones de su autor. La herramienta para lo segundo es el análisis de sensibilidad, que aquí se introduce en su forma más simple y que reaparecerá, aplicada a un modelo teórico completo, en [C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md).
+
+Al terminar deberías poder tomar una frase como «el Barrio Alto era el más vulnerable de la ciudad en 1925» y contestar: bajo qué normalización, con qué pesos, respecto de qué conjunto de barrios, y cuánto habría que cambiar cada una de esas cosas para que la frase fuese falsa. Si la respuesta es «muy poco», el hallazgo publicable es la fragilidad.
+
+## 📋 Resultados de aprendizaje
+
+Al finalizar la clase podrás:
+
+1. **Orientar** indicadores de modo que valores mayores signifiquen lo mismo en todos, y justificar cada inversión de signo.
+2. **Normalizar** por mínimo y máximo, por puntuación típica y por rangos, y describir qué información conserva y qué destruye cada método.
+3. **Agregar** indicadores con media aritmética y geométrica, y explicar qué supone cada una sobre la compensación entre dimensiones.
+4. **Calcular** el peso crítico en el que se invierte el orden entre dos unidades.
+5. **Detectar** la dependencia del índice respecto del conjunto de referencia, incluida la inversión de orden al añadir una unidad nueva.
+6. **Ejecutar** un análisis de sensibilidad con pesos aleatorios y resumirlo en intervalos de posición.
+7. **Redactar** la ficha técnica de un índice de modo que un tercero pueda reconstruirlo y discutirlo.
+
+**Prerrequisitos:** magnitudes, tasas y unidades ([C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md)). Conviene conocer el tratamiento de valores faltantes ([C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md)). La media y la desviación estándar se definen donde se usan; su estudio sistemático está en [C019](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md).
 
 ## 🧩 Conceptos clave
 
@@ -143,7 +131,7 @@ $$
 
 Usa todos los valores y no solo los extremos, y expresa cada dato en desviaciones respecto del promedio del conjunto. No está acotada, produce valores negativos —lo que la hace incompatible con una media geométrica sin transformación adicional— y sigue dependiendo del conjunto de unidades.
 
-La **normalización por rangos** sustituye cada valor por su posición: 1 para el menor, 2 para el siguiente. Es resistente a atípicos y a errores de medición que no alteren el orden. A cambio destruye toda la información sobre distancias: una mortalidad de 260 contra 240 pesa lo mismo que una de 240 contra 120. En la terminología de Stevens vista en C013, degrada una escala de razón a una ordinal y después, al promediar rangos, la trata como si fuera de intervalo.
+La **normalización por rangos** sustituye cada valor por su posición: 1 para el menor, 2 para el siguiente. Es resistente a atípicos y a errores de medición que no alteren el orden. A cambio destruye toda la información sobre distancias: una mortalidad de 260 contra 240 pesa lo mismo que una de 240 contra 120. En la terminología de Stevens vista en [C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md), degrada una escala de razón a una ordinal y después, al promediar rangos, la trata como si fuera de intervalo.
 
 Hay una cuarta opción, a menudo la mejor para series históricas: **normalizar contra referencias externas fijas**. En lugar del mínimo y el máximo observados, se fijan de antemano dos valores con significado —por ejemplo, 0 por mil y 300 por mil para la mortalidad infantil— y se conservan para todas las unidades y todas las fechas. El índice gana comparabilidad temporal y deja de moverse cuando entra una unidad nueva. La elección de las referencias es discutible, pero se hace una vez y a la vista.
 
@@ -163,7 +151,7 @@ $$
 
 La diferencia sustantiva es la compensación. Considera dos barrios hipotéticos, puntuados en bienestar de 0 a 1 en salud y en educación. El primero tiene 0,5 y 0,5; el segundo, 0,9 y 0,1. Con pesos iguales, la media aritmética les asigna 0,5 a ambos. La geométrica asigna 0,5 al primero y 0,3 al segundo. Elegir entre ellas es decidir si un desequilibrio grave es, en sí mismo, peor.
 
-¿De dónde salen los pesos? Hay tres familias de respuestas. Los pesos **normativos** se fijan por deliberación, con expertos o con personas afectadas, y tienen la virtud de poner la decisión donde corresponde. Los pesos **estadísticos** se derivan de los datos, por ejemplo con componentes principales, que dan más peso a lo que más covaría; evitan una elección abierta a costa de identificar «importante» con «correlacionado», que son cosas distintas. El caso extremo de ese enfoque se audita en C120. Los pesos **iguales** se presentan a veces como ausencia de decisión, cuando son una decisión tan fuerte como cualquier otra y además dependen de cómo se hayan agrupado los indicadores. Greco y colaboradores ofrecen una revisión amplia de ponderación, agregación y robustez, con las propiedades de cada familia (Greco et al., 2019).
+¿De dónde salen los pesos? Hay tres familias de respuestas. Los pesos **normativos** se fijan por deliberación, con expertos o con personas afectadas, y tienen la virtud de poner la decisión donde corresponde. Los pesos **estadísticos** se derivan de los datos, por ejemplo con componentes principales, que dan más peso a lo que más covaría; evitan una elección abierta a costa de identificar «importante» con «correlacionado», que son cosas distintas. El caso extremo de ese enfoque se audita en [C120](../B16-replicaciones-y-controversias/C120-complejidad-social-en-una-dimension.md). Los pesos **iguales** se presentan a veces como ausencia de decisión, cuando son una decisión tan fuerte como cualquier otra y además dependen de cómo se hayan agrupado los indicadores. Greco y colaboradores ofrecen una revisión amplia de ponderación, agregación y robustez, con las propiedades de cada familia (Greco et al., 2019).
 
 Hay un resultado de fondo que conviene conocer. Kenneth Arrow demostró que no existe una regla general para convertir varios ordenamientos en un ordenamiento colectivo que satisfaga simultáneamente un conjunto corto de condiciones de apariencia inocua, entre ellas la independencia respecto de alternativas irrelevantes (Arrow, 1951). Si tratamos cada indicador como un «votante» que ordena barrios, la construcción de un ranking compuesto hereda una versión del problema. No implica que los índices sean inútiles. Implica que ciertas patologías, como que el orden entre dos barrios cambie al añadir un tercero, no son errores de programación que se puedan arreglar de una vez.
 
@@ -179,7 +167,7 @@ Ese patrón sugiere una regla de redacción. Si un barrio es primero en el 95 % 
 
 ### Frontera: índices en el tiempo e índices que se vuelven metas
 
-La cliodinámica usa índices sobre todo en series temporales, y ahí aparecen dos problemas adicionales. El primero es la **fuga de futuro**. Si se normaliza una serie de 1825 a 2025 con el mínimo y el máximo de toda la serie, el valor asignado a 1880 depende de lo que ocurrió en 2010. Cuando ese índice se usa después para «predecir» una crisis de 1891, la predicción contiene información posterior a la crisis. La regla es ajustar la normalización solo con datos disponibles hasta la fecha, o usar referencias externas fijas. El problema general de la fuga de información se estudia en C088.
+La cliodinámica usa índices sobre todo en series temporales, y ahí aparecen dos problemas adicionales. El primero es la **fuga de futuro**. Si se normaliza una serie de 1825 a 2025 con el mínimo y el máximo de toda la serie, el valor asignado a 1880 depende de lo que ocurrió en 2010. Cuando ese índice se usa después para «predecir» una crisis de 1891, la predicción contiene información posterior a la crisis. La regla es ajustar la normalización solo con datos disponibles hasta la fecha, o usar referencias externas fijas. El problema general de la fuga de información se estudia en [C088](../B10-agentes-redes-e-inteligencia-artificial/C088-aprendizaje-automatico-para-conflicto.md).
 
 El segundo es la **comparabilidad de componentes**. Un indicador de escolarización significa cosas distintas en 1840, cuando asistir dos años era mucho, y en 1980. Un índice de capacidad estatal que incluye kilómetros de telégrafo tendrá una caída espuria cuando llegue la radio. Mantener fija la fórmula no mantiene fijo el concepto.
 
@@ -330,7 +318,7 @@ El diseño por conteo ilustra bien varias ideas de la clase. Tiene dos capas de 
 
 Para trabajo histórico chileno, la dificultad principal es la disponibilidad desigual de componentes. Las series largas compiladas para el país permiten construir índices nacionales de condiciones de vida para buena parte de los siglos XIX y XX (Díaz et al., 2016), pero la desagregación provincial o comunal es mucho más irregular, y algunos indicadores aparecen precisamente cuando el Estado empieza a preocuparse por el problema que miden. Un índice provincial de 1900 construido «con lo que hay» tenderá a describir mejor las provincias con más burocracia.
 
-Hay, finalmente, una cuestión sobre quién fija los pesos. Un índice de bienestar aplicado a comunidades mapuche, aymara o rapanui que puntúe como privación formas de vivienda, de tenencia o de educación propias de esas comunidades convierte una diferencia cultural en un déficit. La orientación del signo, que parecía la decisión más técnica de la lista, puede ser la más política. C094 trata el problema de la soberanía sobre esos datos.
+Hay, finalmente, una cuestión sobre quién fija los pesos. Un índice de bienestar aplicado a comunidades mapuche, aymara o rapanui que puntúe como privación formas de vivienda, de tenencia o de educación propias de esas comunidades convierte una diferencia cultural en un déficit. La orientación del signo, que parecía la decisión más técnica de la lista, puede ser la más política. [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md) trata el problema de la soberanía sobre esos datos.
 
 ## 🛠️ Taller y ejercicios
 

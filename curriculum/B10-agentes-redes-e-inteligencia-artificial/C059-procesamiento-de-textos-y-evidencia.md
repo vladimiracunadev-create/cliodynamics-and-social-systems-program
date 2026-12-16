@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** juzgar si una serie sacada automáticamente de textos se puede usar en un argumento histórico, ponerle un nombre honesto y comprobarla leyendo.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Entre 1789 y 1791 la Asamblea Nacional Constituyente francesa produjo decenas de miles de intervenciones registradas. Alexander Barron, Jenny Huang, Rebecca Spang y Simon DeDeo, un equipo que incluye a una historiadora especialista en el periodo, se preguntaron quién introducía patrones de lenguaje nuevos en esos debates y cuáles de esas novedades persistían. Representaron cada intervención como una distribución sobre tópicos estimados por computador y midieron dos cantidades: cuánto se apartaba cada discurso de los que lo precedían (novedad) y cuánto se parecía a él lo que vino después, descontada la semejanza con el pasado (resonancia) (Barron et al., 2018).
+
+El resultado es interesante porque conecta una medida abstracta con distinciones que un historiador reconoce: oradores que introducen con frecuencia formas nuevas de hablar y son seguidos, oradores que innovan sin eco, y un papel específico de los comités y de la maquinaria institucional en fijar o absorber lo dicho en el pleno.
+
+Ahora recorramos la cadena. El insumo son los *Archives parlementaires*, que no son una grabación: son una reconstrucción editorial posterior, hecha a partir de periódicos, actas y otras fuentes de desigual fidelidad. Un orador cuyas palabras fueron mejor reportadas puede parecer más distintivo. El texto pasó por digitalización. Los tópicos dependen de decisiones de preprocesamiento y del número de tópicos elegido. Y «novedad» es el nombre que se da a una divergencia entre distribuciones; que corresponda a innovación política es un argumento, que los autores sostienen combinando la medida con lectura y conocimiento del periodo.
+
+Nada de eso invalida el estudio. Lo que muestra es el estándar al que hay que aspirar: un equipo que incluye a quien conoce la fuente, una medida definida con precisión y un regreso constante desde los números a los documentos. Para el laboratorio de sociedad artificial de este bloque, la tarea equivalente es construir la etapa en que un mundo produce papeles y un investigador intenta recuperar el mundo desde ellos. En la práctica fabricaremos un corpus pequeño donde conocemos la verdad y mediremos cuánto se equivoca un extractor razonable.
+
 ## 🎯 Propósito
 
 La mayor parte de lo que sabemos sobre sociedades del pasado con escritura está en textos, y la mayor parte de esos textos nadie la va a leer entera. Actas de cabildo, causas criminales, prensa provincial, sesiones parlamentarias, correspondencia de intendentes: el volumen digitalizado supera con mucho la vida útil de cualquier investigador. Los métodos computacionales de análisis de texto prometen convertir ese volumen en series, por ejemplo la frecuencia anual de menciones de escasez o la proporción de discursos parlamentarios dedicados al orden público.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Elegir** entre diccionarios, clasificadores supervisados y modelos de tópicos según la pregunta.
 7. **Documentar** una variable textual de modo que cada observación sea rastreable hasta su fuente.
 
-**Prerrequisitos:** fuentes primarias y secundarias (C007), ETL, calidad y licencias (C012) y ciencia de datos e IA (C058). El papel de la escritura en la complejidad social se discute en C100.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: medir la novedad en una asamblea revolucionaria | 20 |
-| 2 | Conceptos: corpus, operacionalización, validación, acuerdo, trazabilidad | 25 |
-| 3 | Desarrollo: cadena, métodos, validación, composición, silencios | 45 |
-| 4 | Ejemplo trabajado: acuerdo entre dos lectoras de doscientas cartas | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: los textos en el laboratorio del bloque | 15 |
-| Práctica | Extractor con negación y taller de validación | 120 |
-
-## 🏛️ Caso de apertura
-
-Entre 1789 y 1791 la Asamblea Nacional Constituyente francesa produjo decenas de miles de intervenciones registradas. Alexander Barron, Jenny Huang, Rebecca Spang y Simon DeDeo, un equipo que incluye a una historiadora especialista en el periodo, se preguntaron quién introducía patrones de lenguaje nuevos en esos debates y cuáles de esas novedades persistían. Representaron cada intervención como una distribución sobre tópicos estimados por computador y midieron dos cantidades: cuánto se apartaba cada discurso de los que lo precedían (novedad) y cuánto se parecía a él lo que vino después, descontada la semejanza con el pasado (resonancia) (Barron et al., 2018).
-
-El resultado es interesante porque conecta una medida abstracta con distinciones que un historiador reconoce: oradores que introducen con frecuencia formas nuevas de hablar y son seguidos, oradores que innovan sin eco, y un papel específico de los comités y de la maquinaria institucional en fijar o absorber lo dicho en el pleno.
-
-Ahora recorramos la cadena. El insumo son los *Archives parlementaires*, que no son una grabación: son una reconstrucción editorial posterior, hecha a partir de periódicos, actas y otras fuentes de desigual fidelidad. Un orador cuyas palabras fueron mejor reportadas puede parecer más distintivo. El texto pasó por digitalización. Los tópicos dependen de decisiones de preprocesamiento y del número de tópicos elegido. Y «novedad» es el nombre que se da a una divergencia entre distribuciones; que corresponda a innovación política es un argumento, que los autores sostienen combinando la medida con lectura y conocimiento del periodo.
-
-Nada de eso invalida el estudio. Lo que muestra es el estándar al que hay que aspirar: un equipo que incluye a quien conoce la fuente, una medida definida con precisión y un regreso constante desde los números a los documentos. Para el laboratorio de sociedad artificial de este bloque, la tarea equivalente es construir la etapa en que un mundo produce papeles y un investigador intenta recuperar el mundo desde ellos. En la práctica fabricaremos un corpus pequeño donde conocemos la verdad y mediremos cuánto se equivoca un extractor razonable.
+**Prerrequisitos:** fuentes primarias y secundarias ([C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md)), ETL, calidad y licencias ([C012](../B02-fuentes-historia-y-datos/C012-etl-calidad-y-licencias.md)) y ciencia de datos e IA ([C058](../B10-agentes-redes-e-inteligencia-artificial/C058-ciencia-de-datos-e-ia.md)). El papel de la escritura en la complejidad social se discute en [C100](../B13-evolucion-cultural-y-seleccion-multinivel/C100-escritura-informacion-y-complejidad-social.md).
 
 ## 🧩 Conceptos clave
 
@@ -123,7 +111,7 @@ Tres familias cubren la mayor parte del trabajo aplicado.
 
 Los **diccionarios** son listas de términos o patrones asociados a una categoría. Sus virtudes son la transparencia y el bajo costo. Sus defectos históricos son severos: ortografía variable (*hambre*, *ambre*, *hanbre*), cambio semántico (*miseria* puede ser pobreza o mezquindad), negación (*no hay falta de trigo*) y discurso referido (*corre la voz de que faltará el pan*). Un diccionario sin validación es una hipótesis sobre el vocabulario.
 
-Los **clasificadores supervisados** aprenden la categoría a partir de documentos ya etiquetados por personas. Capturan combinaciones que ningún diccionario anticipa. Exigen un conjunto etiquetado de buen tamaño, heredan los sesgos de quien etiquetó y están sujetos a todo lo visto en C058: separación temporal, fuga, líneas base. Un clasificador entrenado con cartas de 1860 puede degradarse gravemente en cartas de 1780.
+Los **clasificadores supervisados** aprenden la categoría a partir de documentos ya etiquetados por personas. Capturan combinaciones que ningún diccionario anticipa. Exigen un conjunto etiquetado de buen tamaño, heredan los sesgos de quien etiquetó y están sujetos a todo lo visto en [C058](../B10-agentes-redes-e-inteligencia-artificial/C058-ciencia-de-datos-e-ia.md): separación temporal, fuga, líneas base. Un clasificador entrenado con cartas de 1860 puede degradarse gravemente en cartas de 1780.
 
 Los **modelos de tópicos**, cuyo exponente más conocido es la asignación latente de Dirichlet de David Blei, Andrew Ng y Michael Jordan, representan cada documento como una mezcla de distribuciones de palabras estimadas sin etiquetas (Blei, Ng y Jordan, 2003). Sirven para explorar qué hay en un corpus desconocido y para construir representaciones como las del caso de apertura. Su peligro es el acto de nombrar: el modelo devuelve listas de palabras y el investigador les pone títulos. «Tópico 7: amenaza popular» es una interpretación que debe validarse leyendo documentos con alta carga en ese tópico, incluidos los elegidos al azar.
 
@@ -143,7 +131,7 @@ q_t=r_t\pi_t+f_t(1-\pi_t),
 \pi_t=\frac{q_t-f_t}{r_t-f_t},
 $$
 
-siempre que $r_t>f_t$. La corrección es elemental y hereda la incertidumbre de $r_t$ y $f_t$, que se estimaron con muestras finitas. Volveremos sobre esta misma identidad al evaluar modelos de lenguaje en C089.
+siempre que $r_t>f_t$. La corrección es elemental y hereda la incertidumbre de $r_t$ y $f_t$, que se estimaron con muestras finitas. Volveremos sobre esta misma identidad al evaluar modelos de lenguaje en [C089](../B10-agentes-redes-e-inteligencia-artificial/C089-modelos-de-lenguaje-como-asistentes-de-codificacion-historica.md).
 
 ### Composición y denominadores
 
@@ -157,7 +145,7 @@ Ninguna resuelve los cambios dentro de un estrato, como un periódico que cambia
 
 Hay una línea de crítica que no es estadística y que un programa de cliodinámica debe tomar en su versión fuerte. Ann Laura Stoler propuso leer los archivos coloniales a lo largo de su propia veta, estudiando cómo sus categorías, sus ansiedades y sus rutinas de clasificación fueron parte del ejercicio de gobernar (Stoler, 2009). Desde esa perspectiva, un clasificador que extrae con gran exactitud la categoría «vagos y malentretenidos» de causas judiciales ha automatizado el punto de vista del juez. La variable puede ser excelente como medida de actividad clasificatoria estatal y pésima como medida de conducta popular. Ponerle el nombre correcto es la solución.
 
-La frontera técnica, mientras tanto, se ha movido hacia la recuperación semántica y la extracción con modelos de lenguaje: buscar pasajes por su sentido, extraer tablas desde prosa, resolver nombres de personas y lugares. Estas herramientas multiplican lo alcanzable y añaden un riesgo específico, que es la producción de resultados fluidos y falsos, incluidas citas que no están en el documento. La regla operativa es que ningún fragmento atribuido a una fuente entra a la base sin comprobación mecánica de que esa cadena de caracteres existe en el texto indicado. C089 desarrolla el protocolo completo.
+La frontera técnica, mientras tanto, se ha movido hacia la recuperación semántica y la extracción con modelos de lenguaje: buscar pasajes por su sentido, extraer tablas desde prosa, resolver nombres de personas y lugares. Estas herramientas multiplican lo alcanzable y añaden un riesgo específico, que es la producción de resultados fluidos y falsos, incluidas citas que no están en el documento. La regla operativa es que ningún fragmento atribuido a una fuente entra a la base sin comprobación mecánica de que esa cadena de caracteres existe en el texto indicado. [C089](../B10-agentes-redes-e-inteligencia-artificial/C089-modelos-de-lenguaje-como-asistentes-de-codificacion-historica.md) desarrolla el protocolo completo.
 
 ## 🧮 Ejemplo trabajado
 
@@ -278,7 +266,7 @@ Para continuar, sustituye el corpus por cincuenta oraciones que transcribas tú 
 
 **También se discute** hasta dónde la crítica poscolonial y archivística es compatible con la cuantificación. Una posición sostiene que contar categorías producidas por el poder las naturaliza. Otra responde que contar es una de las mejores maneras de mostrar cómo operaban. La clase toma partido solo en un punto procedimental: el nombre de la variable debe decir qué se contó.
 
-**No sostiene** que la frecuencia de una palabra mida la frecuencia de un hecho; que un corpus grande sea representativo por ser grande; que la ausencia de menciones equivalga a ausencia del fenómeno, problema ya conocido de C010 y C116; ni que una salida fluida de un sistema de extracción corresponda a lo que el documento dice.
+**No sostiene** que la frecuencia de una palabra mida la frecuencia de un hecho; que un corpus grande sea representativo por ser grande; que la ausencia de menciones equivalga a ausencia del fenómeno, problema ya conocido de [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md) y [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md); ni que una salida fluida de un sistema de extracción corresponda a lo que el documento dice.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -286,7 +274,7 @@ La región ofrece corpus extraordinarios y dificultades propias. En Chile, Memor
 
 La advertencia estructural fue formulada con fuerza por Ángel Rama: en América Latina la escritura fue desde la colonia un atributo y un instrumento de una minoría letrada asociada al poder urbano, administrativo y eclesiástico (Rama, 1984). Un corpus de textos latinoamericanos anteriores a la alfabetización masiva es, en una medida difícil de exagerar, el habla de esa ciudad letrada sobre los demás. Medir «demandas populares» en ese material exige distinguir peticiones firmadas por comunidades, a menudo mediadas por un escribano o un abogado, de descripciones de esas demandas hechas por autoridades.
 
-Hay además lenguas. Fuentes en mapudungun, quechua o aymara, y fuentes en castellano llenas de préstamos y topónimos de esas lenguas, degradan cualquier herramienta entrenada con español peninsular contemporáneo. Un reconocedor de entidades que convierte un *lonko* en nombre de lugar introduce un error sistemático contra cierto tipo de actor. La validación por estratos debe incluir ese eje, y el trabajo con materiales indígenas debe considerar quién tiene autoridad sobre su procesamiento, según lo discutido en C094.
+Hay además lenguas. Fuentes en mapudungun, quechua o aymara, y fuentes en castellano llenas de préstamos y topónimos de esas lenguas, degradan cualquier herramienta entrenada con español peninsular contemporáneo. Un reconocedor de entidades que convierte un *lonko* en nombre de lugar introduce un error sistemático contra cierto tipo de actor. La validación por estratos debe incluir ese eje, y el trabajo con materiales indígenas debe considerar quién tiene autoridad sobre su procesamiento, según lo discutido en [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md).
 
 ## 🛠️ Taller y ejercicios
 

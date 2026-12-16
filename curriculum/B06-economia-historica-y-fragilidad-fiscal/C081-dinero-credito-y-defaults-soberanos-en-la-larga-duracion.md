@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** reconstruir un episodio de incumplimiento soberano distinguiendo su forma, quién perdió cuánto y qué explicaciones compiten.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En 1822 se colocó en Londres un empréstito a nombre de Chile por un millón de libras. No estaba solo: en el primer lustro de los años veinte, varias repúblicas recién formadas o en formación, además del Imperio de Brasil, levantaron dinero en la City en medio de una euforia por valores latinoamericanos que incluyó compañías mineras y hasta títulos de un territorio inexistente. Tras el pánico financiero de 1825, casi todos esos deudores dejaron de pagar. Frank Griffith Dawson reconstruyó esa primera crisis de deuda latinoamericana, con sus intermediarios, sus comisiones y sus bonistas (Dawson, 1990). Chile estuvo entre los que suspendieron el servicio.
+
+En 1842 Chile llegó a un arreglo con sus acreedores y, en las décadas siguientes, sirvió su deuda externa con una regularidad poco común en la región. Volvió al mercado repetidas veces para financiar ferrocarriles y otras necesidades. Incluso el episodio de la Guerra del Pacífico, con interrupciones y renegociación, terminó con la reputación reforzada por el acceso a la renta salitrera. Carlos Marichal, en su historia de las crisis de deuda latinoamericanas, sitúa esas trayectorias nacionales dentro de oleadas regionales de préstamo y de incumplimiento ligadas al ciclo de los mercados centrales (Marichal, 1989).
+
+Al mismo tiempo, entre 1878 y 1925 Chile vivió la mayor parte de los años con papel moneda inconvertible, con intentos fallidos de retorno al metal y una depreciación prolongada del peso. El mismo Estado que cuidaba con celo sus obligaciones en libras permitió que se erosionara el valor de sus obligaciones en pesos. Frank Whitson Fetter vio en esa historia el peso de coaliciones internas favorables a la depreciación, incluidos deudores hipotecarios (Fetter, 1931).
+
+Y en julio de 1931, con las exportaciones desplomándose y el crédito cerrado, Chile suspendió el servicio de su deuda externa. La normalización tomó años e incluyó arreglos con recortes.
+
+Antes de leer el resto, formula tres explicaciones de por qué un mismo Estado pagaría puntualmente en libras, envilecería su moneda y finalmente suspendería pagos externos. Para cada una, escribe qué debería observarse en los precios de sus bonos, en el comportamiento del comercio o en quién gobernaba. Guarda la hoja: al final de la clase deberías poder decir cuál de tus explicaciones era una de reputación, cuál de sanciones y cuál de economía política interna.
+
 ## 🎯 Propósito
 
 Un Estado soberano es un deudor extraño. No se le puede embargar el territorio, no hay tribunal que liquide sus activos y puede cambiar por ley la unidad en que debe. Y sin embargo se le presta, a veces durante siglos y después de incumplimientos repetidos. Esta clase se ocupa de esa paradoja y de sus dos instrumentos: el dinero, que el soberano emite, y el crédito, que otros le conceden.
@@ -42,31 +54,7 @@ Al finalizar la clase podrás:
 5. **Analizar** la relación entre régimen monetario y crédito soberano, incluida la inflación como incumplimiento de deuda en moneda propia.
 6. **Criticar** conteos de defaults atendiendo a definición, población en riesgo y dependencia entre episodios.
 
-**Prerrequisitos:** inflación y salarios reales (C032), fragilidad fiscal y deuda (C035) y crisis y ciclos económicos (C036). Es útil haber visto análisis de supervivencia (C079).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el buen pagador de papel | 20 |
-| 2 | Conceptos: formas de incumplir, recorte, reputación, señoreaje | 25 |
-| 3 | Desarrollo: la paradoja, teorías rivales, dinero, conteo | 45 |
-| 4 | Ejemplo trabajado: cuánto perdió un bonista ficticio | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del expediente | 15 |
-| Práctica | Simulación de reputación en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-En 1822 se colocó en Londres un empréstito a nombre de Chile por un millón de libras. No estaba solo: en el primer lustro de los años veinte, varias repúblicas recién formadas o en formación, además del Imperio de Brasil, levantaron dinero en la City en medio de una euforia por valores latinoamericanos que incluyó compañías mineras y hasta títulos de un territorio inexistente. Tras el pánico financiero de 1825, casi todos esos deudores dejaron de pagar. Frank Griffith Dawson reconstruyó esa primera crisis de deuda latinoamericana, con sus intermediarios, sus comisiones y sus bonistas (Dawson, 1990). Chile estuvo entre los que suspendieron el servicio.
-
-En 1842 Chile llegó a un arreglo con sus acreedores y, en las décadas siguientes, sirvió su deuda externa con una regularidad poco común en la región. Volvió al mercado repetidas veces para financiar ferrocarriles y otras necesidades. Incluso el episodio de la Guerra del Pacífico, con interrupciones y renegociación, terminó con la reputación reforzada por el acceso a la renta salitrera. Carlos Marichal, en su historia de las crisis de deuda latinoamericanas, sitúa esas trayectorias nacionales dentro de oleadas regionales de préstamo y de incumplimiento ligadas al ciclo de los mercados centrales (Marichal, 1989).
-
-Al mismo tiempo, entre 1878 y 1925 Chile vivió la mayor parte de los años con papel moneda inconvertible, con intentos fallidos de retorno al metal y una depreciación prolongada del peso. El mismo Estado que cuidaba con celo sus obligaciones en libras permitió que se erosionara el valor de sus obligaciones en pesos. Frank Whitson Fetter vio en esa historia el peso de coaliciones internas favorables a la depreciación, incluidos deudores hipotecarios (Fetter, 1931).
-
-Y en julio de 1931, con las exportaciones desplomándose y el crédito cerrado, Chile suspendió el servicio de su deuda externa. La normalización tomó años e incluyó arreglos con recortes.
-
-Antes de leer el resto, formula tres explicaciones de por qué un mismo Estado pagaría puntualmente en libras, envilecería su moneda y finalmente suspendería pagos externos. Para cada una, escribe qué debería observarse en los precios de sus bonos, en el comportamiento del comercio o en quién gobernaba. Guarda la hoja: al final de la clase deberías poder decir cuál de tus explicaciones era una de reputación, cuál de sanciones y cuál de economía política interna.
+**Prerrequisitos:** inflación y salarios reales ([C032](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md)), fragilidad fiscal y deuda ([C035](../B06-economia-historica-y-fragilidad-fiscal/C035-fragilidad-fiscal-y-deuda.md)) y crisis y ciclos económicos ([C036](../B06-economia-historica-y-fragilidad-fiscal/C036-crisis-y-ciclos-economicos.md)). Es útil haber visto análisis de supervivencia ([C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md)).
 
 ## 🧩 Conceptos clave
 
@@ -139,11 +127,11 @@ Para series de precios, la prensa financiera de Londres ofrece cotizaciones regu
 
 Los incumplimientos latinoamericanos se agrupan en el tiempo: los años veinte del siglo XIX, los setenta, los noventa en algunos casos, los treinta del XX, los ochenta del XX. Ese agrupamiento admite tres lecturas. Puede deberse a **shocks comunes**, como una caída de precios de materias primas o un alza de tasas en el centro. A **ciclos de oferta de crédito**, con fases de préstamo poco discriminante seguidas de paradas súbitas. O a **contagio**, cuando el impago de uno cambia la información o la liquidez disponible para otros. Marichal (1989) documenta la sincronía; decidir entre mecanismos requiere comparar países con distinta exposición a cada canal.
 
-Para la estadística, la consecuencia es severa. Si doce países dejan de pagar entre 1931 y 1933, esos doce defaults no son doce observaciones independientes sobre los determinantes del incumplimiento. Tratarlos así produce intervalos demasiado estrechos y atribuye a características nacionales lo que fue un evento compartido (véase C080).
+Para la estadística, la consecuencia es severa. Si doce países dejan de pagar entre 1931 y 1933, esos doce defaults no son doce observaciones independientes sobre los determinantes del incumplimiento. Tratarlos así produce intervalos demasiado estrechos y atribuye a características nacionales lo que fue un evento compartido (véase [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md)).
 
 ### Frontera: deuda, soberanía y cliodinámica
 
-Tres líneas conectan esta clase con el resto del programa. La primera es la **duración de regímenes**: si el incumplimiento o la inflación elevan el riesgo de caída de gobiernos es una pregunta natural para modelos de supervivencia, con el problema de que la anticipación de una caída también provoca impagos. La segunda es la **capacidad estatal**: el acceso fácil al crédito externo puede sustituir a la construcción de capacidad tributaria, hipótesis que se retoma en C037. La tercera es la **pérdida de soberanía**: en varios casos latinoamericanos y de otras regiones, los arreglos de deuda incluyeron control extranjero de aduanas o de ingresos, con lo que el crédito se vuelve un canal de construcción o de erosión del propio Estado.
+Tres líneas conectan esta clase con el resto del programa. La primera es la **duración de regímenes**: si el incumplimiento o la inflación elevan el riesgo de caída de gobiernos es una pregunta natural para modelos de supervivencia, con el problema de que la anticipación de una caída también provoca impagos. La segunda es la **capacidad estatal**: el acceso fácil al crédito externo puede sustituir a la construcción de capacidad tributaria, hipótesis que se retoma en [C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md). La tercera es la **pérdida de soberanía**: en varios casos latinoamericanos y de otras regiones, los arreglos de deuda incluyeron control extranjero de aduanas o de ingresos, con lo que el crédito se vuelve un canal de construcción o de erosión del propio Estado.
 
 Queda abierta, por último, la pregunta normativa que la historia no resuelve pero sí informa: qué deudas obligan a qué poblaciones, en particular cuando fueron contraídas por gobiernos sin representación. Conviene separar esa discusión de la positiva sobre por qué se paga, y decir en cada párrafo en cuál se está.
 

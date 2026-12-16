@@ -23,9 +23,21 @@
 > **Al terminar vas a poder** reconocer una distribución de cola pesada, resumirla sin engañarte con el promedio y desconfiar de quien anuncia una ley de potencia por un gráfico.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En la notaría de Puerto Ejemplo —ciudad **ficticia**, como todo en este bloque— se conservan inventarios de bienes de difuntos de la década de 1870. Una investigadora estudia la élite mercantil y extrae los ocho patrimonios que superan los cien mil pesos. En miles de pesos, los valores inventados son: 100, 110, 130, 160, 200, 290, 450 y 1.600.
+
+Su primer impulso es resumirlos con un promedio. La media es de 380 mil pesos. Mira la lista y se detiene: **siete de los ocho patrimonios están por debajo de 460, y seis por debajo de 300**. El «patrimonio promedio de la élite» es una cifra que no se parece a casi nadie de la élite. Si retira el inventario mayor, el de la casa naviera, la media cae a unos 206 mil, poco más de la mitad. Un solo expediente sostiene casi la mitad del promedio.
+
+Su segundo impulso es graficar. Ordena las fortunas, calcula para cada valor qué fracción de la muestra es igual o mayor y dibuja ambos en escala logarítmica. Los puntos caen razonablemente alineados. Ha leído que eso es la firma de una ley de potencia, y escribe en su borrador: «Las fortunas porteñas obedecen la ley de Pareto, lo que revela un proceso de acumulación por ventajas acumulativas en el que la riqueza atrae riqueza».
+
+Esa frase contiene tres afirmaciones de calidad muy distinta. Que la distribución tiene una cola pesada: casi seguro, y ya lo mostraba la media. Que es una ley de potencia: dudoso, con ocho puntos que abarcan poco más de un orden de magnitud. Que su origen es la ventaja acumulativa: no respaldado en absoluto, porque varios mecanismos distintos producen colas parecidas.
+
+Antes de seguir, escribe qué le pedirías tú. Una pista para orientar la lista: piensa qué le ocurriría a cada una de sus tres afirmaciones si mañana apareciera un noveno inventario de doce millones de pesos, y qué le ocurriría si se demostrara que la casa naviera era en realidad de tres hermanos.
+
 ## 🎯 Propósito
 
-En C014 la cantidad crecía en proporción a sí misma a lo largo del tiempo, y en C015 ese crecimiento encontraba un techo. Esta clase trata de otra clase de regularidad, que no necesita tiempo: la forma en que se distribuyen los tamaños, y la forma en que una cantidad cambia cuando otra se multiplica. Unas pocas guerras concentran la mayoría de las muertes, unas pocas fortunas la mayoría del patrimonio, unas pocas ciudades la mayoría de la población urbana. Cuando eso ocurre, muchas intuiciones aprendidas con la campana de Gauss dejan de funcionar, empezando por la idea de que el promedio describe el caso típico.
+En [C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md) la cantidad crecía en proporción a sí misma a lo largo del tiempo, y en [C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md) ese crecimiento encontraba un techo. Esta clase trata de otra clase de regularidad, que no necesita tiempo: la forma en que se distribuyen los tamaños, y la forma en que una cantidad cambia cuando otra se multiplica. Unas pocas guerras concentran la mayoría de las muertes, unas pocas fortunas la mayoría del patrimonio, unas pocas ciudades la mayoría de la población urbana. Cuando eso ocurre, muchas intuiciones aprendidas con la campana de Gauss dejan de funcionar, empezando por la idea de que el promedio describe el caso típico.
 
 La decisión de investigación que la clase habilita es doble. Primero, **reconocer que se está ante una cola pesada y adaptar el análisis**: qué estadísticos reportar, cuánto desconfiar de la media y qué hacer con la observación más grande. Segundo, **evaluar una afirmación de ley de potencia**, ya sea sobre una distribución o sobre una relación entre dos variables. La tentación característica es dibujar los datos en escala doble logarítmica, ver algo parecido a una recta y anunciar una ley. Ese es el tercero de los riesgos que el bloque B03 se propone desactivar.
 
@@ -43,31 +55,7 @@ Al finalizar la clase podrás:
 6. **Interpretar** un exponente de escalamiento urbano como afirmación sobre qué ocurre al duplicar la población.
 7. **Evaluar** la sensibilidad de una conclusión al umbral, a la observación máxima y a la definición de la unidad.
 
-**Prerrequisitos:** crecimiento exponencial (C014), funciones logísticas (C015) y desigualdad y concentración (C017). Se usan logaritmos y potencias. La verosimilitud se presenta de manera operativa; su fundamento se amplía en C022 y C077.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: ocho inventarios post mortem | 20 |
-| 2 | Conceptos: cola, exponente, umbral, escalamiento | 25 |
-| 3 | Desarrollo: historia, matemática, contraste, mecanismos, ciudades | 50 |
-| 4 | Ejemplo trabajado: el exponente de las fortunas porteñas | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 15 |
-| 6 | Cierre: lista de control para afirmar una ley | 15 |
-| Práctica | Rectas falsas en Python y taller de colas | 120 |
-
-## 🏛️ Caso de apertura
-
-En la notaría de Puerto Ejemplo —ciudad **ficticia**, como todo en este bloque— se conservan inventarios de bienes de difuntos de la década de 1870. Una investigadora estudia la élite mercantil y extrae los ocho patrimonios que superan los cien mil pesos. En miles de pesos, los valores inventados son: 100, 110, 130, 160, 200, 290, 450 y 1.600.
-
-Su primer impulso es resumirlos con un promedio. La media es de 380 mil pesos. Mira la lista y se detiene: **siete de los ocho patrimonios están por debajo de 460, y seis por debajo de 300**. El «patrimonio promedio de la élite» es una cifra que no se parece a casi nadie de la élite. Si retira el inventario mayor, el de la casa naviera, la media cae a unos 206 mil, poco más de la mitad. Un solo expediente sostiene casi la mitad del promedio.
-
-Su segundo impulso es graficar. Ordena las fortunas, calcula para cada valor qué fracción de la muestra es igual o mayor y dibuja ambos en escala logarítmica. Los puntos caen razonablemente alineados. Ha leído que eso es la firma de una ley de potencia, y escribe en su borrador: «Las fortunas porteñas obedecen la ley de Pareto, lo que revela un proceso de acumulación por ventajas acumulativas en el que la riqueza atrae riqueza».
-
-Esa frase contiene tres afirmaciones de calidad muy distinta. Que la distribución tiene una cola pesada: casi seguro, y ya lo mostraba la media. Que es una ley de potencia: dudoso, con ocho puntos que abarcan poco más de un orden de magnitud. Que su origen es la ventaja acumulativa: no respaldado en absoluto, porque varios mecanismos distintos producen colas parecidas.
-
-Antes de seguir, escribe qué le pedirías tú. Una pista para orientar la lista: piensa qué le ocurriría a cada una de sus tres afirmaciones si mañana apareciera un noveno inventario de doce millones de pesos, y qué le ocurriría si se demostrara que la casa naviera era en realidad de tres hermanos.
+**Prerrequisitos:** crecimiento exponencial ([C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md)), funciones logísticas ([C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md)) y desigualdad y concentración ([C017](../B03-matematicas-para-sistemas-sociales/C017-desigualdad-y-concentracion.md)). Se usan logaritmos y potencias. La verosimilitud se presenta de manera operativa; su fundamento se amplía en [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md) y [C077](../B04-estadistica-y-causalidad/C077-inferencia-bayesiana-para-datos-historicos-escasos.md).
 
 ## 🧩 Conceptos clave
 
@@ -89,7 +77,7 @@ Antes de seguir, escribe qué le pedirías tú. Una pista para orientar la lista
 
 La historia comienza con ingresos. Vilfredo Pareto observó en su curso de economía política que el número de personas con ingreso superior a una cifra dada disminuía, en los datos fiscales de varios países, aproximadamente como una potencia de esa cifra (Pareto, 1896). Medio siglo después, George Kingsley Zipf reunió regularidades del mismo tipo en frecuencias de palabras, tamaños de ciudades y muchas otras series, y propuso explicarlas todas con un principio general de economía del esfuerzo (Zipf, 1949). La combinación quedó fijada desde entonces: un patrón empírico llamativo y una teoría ambiciosa que lo reclama como prueba.
 
-Para la historia del conflicto, el nombre fundacional es Lewis Fry Richardson, meteorólogo y pacifista que compiló guerras y episodios de violencia letal y estudió la distribución de sus tamaños, encontrando que la frecuencia cae de manera regular con la magnitud en escala logarítmica (Richardson, 1960). Ese resultado y sus reinterpretaciones modernas son el tema de C103 y atraviesan el debate sobre la disminución de la violencia en C119.
+Para la historia del conflicto, el nombre fundacional es Lewis Fry Richardson, meteorólogo y pacifista que compiló guerras y episodios de violencia letal y estudió la distribución de sus tamaños, encontrando que la frecuencia cae de manera regular con la magnitud en escala logarítmica (Richardson, 1960). Ese resultado y sus reinterpretaciones modernas son el tema de [C103](../B14-guerra-revolucion-y-colapso/C103-la-distribucion-de-tamanos-de-las-guerras.md) y atraviesan el debate sobre la disminución de la violencia en [C119](../B16-replicaciones-y-controversias/C119-ha-disminuido-la-violencia-pinker-cirillo-y-taleb-y-sus-criticos.md).
 
 Herbert Simon hizo muy temprano la contribución que más conviene recordar: mostró que un proceso estocástico simple, en el que lo nuevo se añade a lo existente con probabilidad proporcional a lo que ya hay, genera distribuciones de cola pesada del tipo observado en palabras, ciudades, ingresos y publicaciones (Simon, 1955). La lección es de doble filo. Es posible explicar la regularidad con poco. Y como se la puede explicar con poco, **observarla dice poco sobre la causa**.
 
@@ -165,7 +153,7 @@ Las cuatro tienen implicancias distintas y contrastables con datos que no son la
 
 El segundo uso de las potencias relaciona dos variables. Luís Bettencourt, José Lobo, Dirk Helbing, Christian Kühnert y Geoffrey West reportaron que, a través de sistemas urbanos contemporáneos, muchas magnitudes escalan con la población según $Y = cN^{\beta}$ con exponentes agrupados en tres familias: cercanos a 1 para necesidades individuales como vivienda o empleo, menores que 1 para infraestructura y mayores que 1, en torno a 1,1 o 1,2, para productos socioeconómicos como patentes, salarios totales o ciertos delitos (Bettencourt et al., 2007).
 
-La lectura es directa. Si $\beta = 1{,}15$, duplicar la población multiplica $Y$ por $2^{1{,}15} \approx 2{,}22$: el valor por habitante sube alrededor de 11 %. Si $\beta = 0{,}85$, duplicar la población multiplica $Y$ por $2^{0{,}85} \approx 1{,}80$: se necesita alrededor de 10 % menos por habitante. Esta lectura tiene una consecuencia inmediata para lo aprendido en C013: **comparar tasas por habitante entre ciudades de distinto tamaño no neutraliza el tamaño** cuando la relación no es lineal.
+La lectura es directa. Si $\beta = 1{,}15$, duplicar la población multiplica $Y$ por $2^{1{,}15} \approx 2{,}22$: el valor por habitante sube alrededor de 11 %. Si $\beta = 0{,}85$, duplicar la población multiplica $Y$ por $2^{0{,}85} \approx 1{,}80$: se necesita alrededor de 10 % menos por habitante. Esta lectura tiene una consecuencia inmediata para lo aprendido en [C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md): **comparar tasas por habitante entre ciudades de distinto tamaño no neutraliza el tamaño** cuando la relación no es lineal.
 
 El programa se ha extendido hacia atrás. Scott Ortman y colaboradores encontraron relaciones de escalamiento entre población y extensión de asentamientos en la cuenca de México prehispánica, y argumentaron que reflejan principios de organización del espacio y la interacción que no dependen de la economía moderna (Ortman et al., 2014).
 
@@ -289,9 +277,9 @@ América Latina es el contraejemplo de manual para la versión ingenua de la reg
 
 Esto ofrece un ejercicio de unidad y de mecanismo a la vez. De unidad, porque la razón entre la primera y la segunda ciudad cambia mucho según se compare comunas, áreas urbanas continuas o zonas metropolitanas funcionales: la comuna de Santiago, tomada sola, no es siquiera la más poblada del país. De mecanismo, porque el desvío respecto de la recta de Zipf es precisamente lo interesante: invita a preguntar por el centralismo fiscal y administrativo, la estructura radial del transporte, la orientación exportadora de los puertos y la historia colonial de la red urbana. Un modelo de crecimiento proporcional aleatorio puede dar cuenta del cuerpo de la distribución y dejar sin explicar su primer punto.
 
-La minería ofrece otro caso de cola pesada con consecuencias políticas. La producción de cobre chilena se concentra en un número reducido de grandes faenas, como antes el valor salitrero en un conjunto acotado de empresas y puertos. Cuando los tamaños tienen cola pesada, lo que ocurra en una sola unidad —una huelga, un derrumbe, una nacionalización— puede mover un agregado nacional. Un modelo fiscal que trate la recaudación como suma de muchos aportes pequeños e independientes subestimará gravemente su volatilidad. Ese hilo se retoma en B06.
+La minería ofrece otro caso de cola pesada con consecuencias políticas. La producción de cobre chilena se concentra en un número reducido de grandes faenas, como antes el valor salitrero en un conjunto acotado de empresas y puertos. Cuando los tamaños tienen cola pesada, lo que ocurra en una sola unidad —una huelga, un derrumbe, una nacionalización— puede mover un agregado nacional. Un modelo fiscal que trate la recaudación como suma de muchos aportes pequeños e independientes subestimará gravemente su volatilidad. Ese hilo se retoma en [B06](../B06-economia-historica-y-fragilidad-fiscal/README.md).
 
-Por último, los desastres. Los terremotos chilenos tienen magnitudes y daños con colas muy pesadas, y la memoria institucional se organiza alrededor de unos pocos eventos, como los de 1939 y 1960. Promediar «daño anual por terremotos» sobre una ventana de treinta años que incluya o excluya uno de ellos da respuestas incomparables. C115 estudia la relación con la capacidad estatal.
+Por último, los desastres. Los terremotos chilenos tienen magnitudes y daños con colas muy pesadas, y la memoria institucional se organiza alrededor de unos pocos eventos, como los de 1939 y 1960. Promediar «daño anual por terremotos» sobre una ventana de treinta años que incluya o excluya uno de ellos da respuestas incomparables. [C115](../B15-clima-ecologia-y-energia/C115-desastres-terremotos-y-capacidad-estatal-en-chile.md) estudia la relación con la capacidad estatal.
 
 ## 🛠️ Taller y ejercicios
 
@@ -329,7 +317,7 @@ La población se multiplica por 8, de modo que las imprentas se multiplican por 
 <details>
 <summary>Solución</summary>
 
-Para $\alpha = 3$, el exponente es $1/2$ y la participación es $\sqrt{0{,}01} = 0{,}10$: el 1 % superior reúne el 10 %. Para $\alpha = 2{,}2$, el exponente es $0{,}2/1{,}2 = 1/6$ y la participación es $0{,}01^{1/6} \approx 0{,}464$: casi la mitad. Cuando $\alpha$ baja hacia 2, el exponente tiende a cero y la participación tiende a 1 para cualquier $q$, por pequeño que sea. La media está a punto de dejar de existir y el total queda dominado por los casos más extremos. Esta es la conexión formal con las participaciones de cima de C017.
+Para $\alpha = 3$, el exponente es $1/2$ y la participación es $\sqrt{0{,}01} = 0{,}10$: el 1 % superior reúne el 10 %. Para $\alpha = 2{,}2$, el exponente es $0{,}2/1{,}2 = 1/6$ y la participación es $0{,}01^{1/6} \approx 0{,}464$: casi la mitad. Cuando $\alpha$ baja hacia 2, el exponente tiende a cero y la participación tiende a 1 para cualquier $q$, por pequeño que sea. La media está a punto de dejar de existir y el total queda dominado por los casos más extremos. Esta es la conexión formal con las participaciones de cima de [C017](../B03-matematicas-para-sistemas-sociales/C017-desigualdad-y-concentracion.md).
 
 </details>
 

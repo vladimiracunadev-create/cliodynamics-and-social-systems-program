@@ -23,40 +23,6 @@
 > **Al terminar vas a poder** explicar qué es un componente principal con tus palabras y arbitrar la afirmación de que algo complejo cabe en una sola dimensión.
 <!-- /intro -->
 
-## 🎯 Propósito
-
-En 2018 un equipo encabezado por Peter Turchin publicó en *Proceedings of the National Academy of Sciences* un resultado de una ambición poco común. Con datos codificados sobre 414 sociedades de 30 regiones del mundo, a lo largo de unos diez mil años, resumieron 51 variables en nueve características —población, territorio, jerarquía, gobierno, infraestructura, sistemas de información, escritura, textos y dinero, entre los aspectos cubiertos— y encontraron que un solo componente principal capturaba alrededor de tres cuartas partes de la variación ([77,2 % en el texto del artículo](https://pmc.ncbi.nlm.nih.gov/articles/PMC5777031); Turchin et al., 2018). La lectura propuesta: la organización social humana ha variado, en lo fundamental, a lo largo de una dimensión común de complejidad, y sociedades sin contacto entre sí recorrieron esa dimensión de maneras semejantes.
-
-La decisión de investigación que habilita esta clase es **cómo arbitrar una afirmación de dimensionalidad**. Un análisis de componentes principales siempre devuelve un primer componente, y con variables que crecen juntas en el tiempo ese componente suele ser grande. La pregunta del árbitro es qué parte de ese tamaño informa sobre las sociedades y qué parte viene de la elección de variables, de la escala de los objetos comparados, de la tendencia temporal compartida, de la imputación o del modo de seleccionar y codificar los casos.
-
-Es la última clase del bloque y sirve de síntesis. El problema de faltantes de C116 reaparece en la imputación; el de procedencia de C117, en la asignación de valores a polidades; el de tasas base de C118, en la necesidad de una distribución nula; el de poca información efectiva de C119, en la no independencia de las observaciones. Al terminar deberías poder someter cualquier índice compuesto histórico a una batería de cinco pruebas y redactar un dictamen que distinga compresión, medición y teoría.
-
-## 📋 Resultados de aprendizaje
-
-Al finalizar la clase podrás:
-
-1. **Explicar** qué calcula un análisis de componentes principales y qué significa la proporción de varianza explicada.
-2. **Calcular a mano** los valores propios de una matriz de correlaciones equicorrelada e interpretar el primer componente.
-3. **Demostrar** por simulación que una tendencia temporal compartida o el tamaño puro pueden producir un primer componente dominante sin un proceso latente único.
-4. **Aplicar** un análisis paralelo por permutación y explicar qué hipótesis nula contrasta y cuál no.
-5. **Evaluar** el efecto de la imputación y de la selección de variables sobre la dimensionalidad aparente.
-6. **Contrastar** la lectura unidimensional con lecturas de umbrales secuenciales y con la crítica antropológica.
-7. **Redactar** un dictamen final de arbitraje que integre las herramientas del bloque.
-
-**Prerrequisitos:** Seshat y codificación histórica (C008), valores faltantes y certeza (C010), normalización e índices (C016), correlación y covarianza (C020), índices compuestos y sensibilidad (C047). Conviene haber completado C116, que usa la medida de complejidad como insumo.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: un porcentaje que parece una ley | 20 |
-| 2 | Conceptos: componente, carga, tamaño, imputación, invarianza | 25 |
-| 3 | Desarrollo: genealogía, resultado, amenazas, rivales, frontera | 45 |
-| 4 | Ejemplo trabajado: valores propios a mano | 25 |
-| 5 | Balance de evidencia y lectura desde los Andes y Chile | 20 |
-| 6 | Cierre del bloque y asignación del dictamen final | 15 |
-| Práctica | Simulación en Python y taller de arbitraje completo | 120 |
-
 ## 🏛️ Caso de apertura
 
 Recibes un manuscrito con la siguiente frase en el resumen: «El primer componente principal explica el 76 % de la varianza de nuestras medidas de organización social, lo que demuestra que la complejidad social es una propiedad unidimensional». Antes de abrir los anexos, haz tres experimentos mentales.
@@ -70,6 +36,28 @@ Recibes un manuscrito con la siguiente frase en el resumen: «El primer componen
 Ninguno de los tres experimentos demuestra que el resultado de 2018 sea un artefacto. Los autores conocían estos problemas y trataron varios: usaron imputación múltiple, examinaron la capacidad predictiva entre regiones y sostuvieron que la estructura se repite en áreas del mundo con historias ampliamente independientes. Lo que los experimentos muestran es que **la cifra de tres cuartas partes, por sí sola, no discrimina entre la tesis interesante y varias tesis triviales**. El trabajo de arbitraje consiste en identificar qué análisis adicional sí discrimina.
 
 En este bloque hemos auditado cinco resultados famosos como si fuésemos árbitros. Este último tiene una particularidad: es probable que sea en buena medida correcto en su parte descriptiva y discutible en su parte interpretativa. Aprender a escribir ese dictamen, que no es ni aceptación ni demolición, es el objetivo final.
+
+## 🎯 Propósito
+
+En 2018 un equipo encabezado por Peter Turchin publicó en *Proceedings of the National Academy of Sciences* un resultado de una ambición poco común. Con datos codificados sobre 414 sociedades de 30 regiones del mundo, a lo largo de unos diez mil años, resumieron 51 variables en nueve características —población, territorio, jerarquía, gobierno, infraestructura, sistemas de información, escritura, textos y dinero, entre los aspectos cubiertos— y encontraron que un solo componente principal capturaba alrededor de tres cuartas partes de la variación ([77,2 % en el texto del artículo](https://pmc.ncbi.nlm.nih.gov/articles/PMC5777031); Turchin et al., 2018). La lectura propuesta: la organización social humana ha variado, en lo fundamental, a lo largo de una dimensión común de complejidad, y sociedades sin contacto entre sí recorrieron esa dimensión de maneras semejantes.
+
+La decisión de investigación que habilita esta clase es **cómo arbitrar una afirmación de dimensionalidad**. Un análisis de componentes principales siempre devuelve un primer componente, y con variables que crecen juntas en el tiempo ese componente suele ser grande. La pregunta del árbitro es qué parte de ese tamaño informa sobre las sociedades y qué parte viene de la elección de variables, de la escala de los objetos comparados, de la tendencia temporal compartida, de la imputación o del modo de seleccionar y codificar los casos.
+
+Es la última clase del bloque y sirve de síntesis. El problema de faltantes de [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) reaparece en la imputación; el de procedencia de [C117](../B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md), en la asignación de valores a polidades; el de tasas base de [C118](../B16-replicaciones-y-controversias/C118-el-gran-nivelador.md), en la necesidad de una distribución nula; el de poca información efectiva de [C119](../B16-replicaciones-y-controversias/C119-ha-disminuido-la-violencia-pinker-cirillo-y-taleb-y-sus-criticos.md), en la no independencia de las observaciones. Al terminar deberías poder someter cualquier índice compuesto histórico a una batería de cinco pruebas y redactar un dictamen que distinga compresión, medición y teoría.
+
+## 📋 Resultados de aprendizaje
+
+Al finalizar la clase podrás:
+
+1. **Explicar** qué calcula un análisis de componentes principales y qué significa la proporción de varianza explicada.
+2. **Calcular a mano** los valores propios de una matriz de correlaciones equicorrelada e interpretar el primer componente.
+3. **Demostrar** por simulación que una tendencia temporal compartida o el tamaño puro pueden producir un primer componente dominante sin un proceso latente único.
+4. **Aplicar** un análisis paralelo por permutación y explicar qué hipótesis nula contrasta y cuál no.
+5. **Evaluar** el efecto de la imputación y de la selección de variables sobre la dimensionalidad aparente.
+6. **Contrastar** la lectura unidimensional con lecturas de umbrales secuenciales y con la crítica antropológica.
+7. **Redactar** un dictamen final de arbitraje que integre las herramientas del bloque.
+
+**Prerrequisitos:** Seshat y codificación histórica ([C008](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md)), valores faltantes y certeza ([C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md)), normalización e índices ([C016](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md)), correlación y covarianza ([C020](../B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md)), índices compuestos y sensibilidad ([C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md)). Conviene haber completado [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md), que usa la medida de complejidad como insumo.
 
 ## 🧩 Conceptos clave
 
@@ -93,7 +81,7 @@ La idea de ordenar sociedades por su complejidad es tan vieja como la antropolog
 
 En paralelo se desarrolló una tradición psicométrica. George Peter Murdock y Caterina Provost construyeron una escala de complejidad cultural a partir de diez rasgos codificados en la Standard Cross-Cultural Sample, entre ellos escritura, asentamiento, agricultura, urbanización, tecnología, transporte, dinero, densidad, integración política y estratificación (Murdock y Provost, 1973). Ya entonces aparecía el fenómeno central: los rasgos covarían fuertemente y admiten un resumen en un índice. La novedad de 2018 no es, por tanto, encontrar que la complejidad se deja resumir en una sociedad etnográfica transversal, sino sostenerlo con una muestra histórica, longitudinal y con más variables.
 
-Esa muestra es la base de datos Seshat, concebida para codificar de manera sistemática variables sobre polidades del pasado con participación de historiadores y arqueólogos y con registro de incertidumbre y desacuerdo (Turchin et al., 2015). Su lógica y sus problemas de codificación se estudian en C008. Para esta clase importa un punto: la unidad de análisis es una polidad, o una región natural, observada en cortes temporales de un siglo. Las 414 «sociedades» no son 414 extracciones independientes; muchas son la misma sociedad en siglos sucesivos o Estados emparentados.
+Esa muestra es la base de datos Seshat, concebida para codificar de manera sistemática variables sobre polidades del pasado con participación de historiadores y arqueólogos y con registro de incertidumbre y desacuerdo (Turchin et al., 2015). Su lógica y sus problemas de codificación se estudian en [C008](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md). Para esta clase importa un punto: la unidad de análisis es una polidad, o una región natural, observada en cortes temporales de un siglo. Las 414 «sociedades» no son 414 extracciones independientes; muchas son la misma sociedad en siglos sucesivos o Estados emparentados.
 
 ### El resultado en su versión más fuerte
 
@@ -128,11 +116,11 @@ flowchart TD
 
 La primera amenaza es el **tamaño**. Población y territorio están entre las características, y otras —niveles jerárquicos, infraestructura— escalan con ellas por razones casi aritméticas. Debe preguntarse cuánta estructura queda entre polidades de población comparable. La respuesta puede ser «mucha», pero hay que mostrarla.
 
-La segunda es la **tendencia temporal**. En un panel de milenios, variables acumulativas suben juntas. La correlación en niveles entre series con tendencia es un caso clásico de relación potencialmente espuria, tratado en C024. La prueba pertinente es examinar cambios: cuando en una región sube la escritura administrativa entre dos siglos, ¿sube también la jerarquía *en ese intervalo*, más de lo que subiría por la tendencia general? Y cuando hay colapso, ¿bajan juntas?
+La segunda es la **tendencia temporal**. En un panel de milenios, variables acumulativas suben juntas. La correlación en niveles entre series con tendencia es un caso clásico de relación potencialmente espuria, tratado en [C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md). La prueba pertinente es examinar cambios: cuando en una región sube la escritura administrativa entre dos siglos, ¿sube también la jerarquía *en ese intervalo*, más de lo que subiría por la tendencia general? Y cuando hay colapso, ¿bajan juntas?
 
 La tercera es la **selección de variables y de casos**. Las variables de Seshat privilegian atributos que los Estados tienen y documentan: burocracia, tribunales, moneda, textos. Si se hubieran incluido con igual detalle densidad de redes de intercambio entre iguales, mecanismos asamblearios, complejidad del parentesco, saberes rituales o manejo de paisajes, la matriz tendría otra forma. Norman Yoffee ha argumentado desde la arqueología que los modelos de Estado arcaico tienden a proyectar un paquete de atributos que los casos reales combinan de maneras muy diversas (Yoffee, 2005). Y la selección de casos favorece sociedades que dejaron suficiente registro como para ser codificadas, lo que condiciona sobre una variable correlacionada con la propia complejidad.
 
-La cuarta es la **imputación**. Imputar a partir de las correlaciones observadas y luego medir correlaciones tiene un riesgo de circularidad que depende del porcentaje de faltantes, de su patrón y del modelo. La imputación múltiple bien hecha propaga incertidumbre bajo un supuesto de ausencia al azar condicional. C116 mostró qué puede ocurrir cuando ese supuesto, o uno peor, gobierna la variable decisiva. El análisis mínimo exigible es comparar con los resultados en casos completos y en correlaciones por pares observados, sabiendo que esas alternativas tienen sus propios sesgos.
+La cuarta es la **imputación**. Imputar a partir de las correlaciones observadas y luego medir correlaciones tiene un riesgo de circularidad que depende del porcentaje de faltantes, de su patrón y del modelo. La imputación múltiple bien hecha propaga incertidumbre bajo un supuesto de ausencia al azar condicional. [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) mostró qué puede ocurrir cuando ese supuesto, o uno peor, gobierna la variable decisiva. El análisis mínimo exigible es comparar con los resultados en casos completos y en correlaciones por pares observados, sabiendo que esas alternativas tienen sus propios sesgos.
 
 La quinta es la **codificación**. Si quien codifica sabe que está describiendo un gran imperio, puede inclinarse a inferir presencia de tribunales o de caminos donde la evidencia es débil, y ausencia en una sociedad que percibe como simple. Este *efecto halo* genera correlación entre variables a través de la mente del codificador. Se detecta con codificación ciega de una submuestra: variables asignadas por personas que no ven las demás variables del caso.
 
@@ -144,7 +132,7 @@ Una segunda rival viene de la crítica antropológica y arqueológica de la prop
 
 Una tercera perspectiva cambia la pregunta. James Scott argumentó que los Estados simplifican y estandarizan aquello que gobiernan para volverlo legible (Scott, 1998). Desde ahí cabe una lectura reflexiva: parte de lo que el primer componente mide podría ser **legibilidad**, la propiedad de una sociedad de producir el tipo de huellas que un equipo moderno sabe codificar. No es una refutación, porque la capacidad de hacer legible es ella misma un atributo organizacional real. Pero cambia el nombre del eje, y el nombre carga con buena parte de la teoría.
 
-Una cuarta, desde la teoría del colapso, recuerda que la complejidad tiene costos. Joseph Tainter la trató como una estrategia de resolución de problemas con rendimientos marginales decrecientes, cuya reversión puede ser una respuesta racional (Tainter, 1988). Para esta lectura, una medida unidimensional es útil solo si permite ver movimientos hacia abajo y preguntar quién ganó con ellos; C107 desarrolla el problema.
+Una cuarta, desde la teoría del colapso, recuerda que la complejidad tiene costos. Joseph Tainter la trató como una estrategia de resolución de problemas con rendimientos marginales decrecientes, cuya reversión puede ser una respuesta racional (Tainter, 1988). Para esta lectura, una medida unidimensional es útil solo si permite ver movimientos hacia abajo y preguntar quién ganó con ellos; [C107](../B14-guerra-revolucion-y-colapso/C107-colapso.md) desarrolla el problema.
 
 ### Medición: qué significa replicar aquí
 
@@ -156,7 +144,7 @@ La información que aporta cada operación es muy distinta. Reproducir detecta e
 
 El horizonte metodológico es pasar de resumir la matriz a modelar cómo se produjo. Un modelo así tendría una variable o varias variables latentes por polidad, una dinámica temporal para ellas, dependencia entre polidades por herencia y contacto, y un modelo de observación en el que la probabilidad de que una celda esté codificada dependa de la escritura, la preservación y la intensidad de investigación. Con esa estructura se podría comparar formalmente una latente contra dos o tres, con predicción fuera de muestra por regiones enteras, y propagar la incertidumbre de fechas y de codificación.
 
-Ese programa es caro y tiene problemas de identificabilidad del tipo visto en C054. Pero permite formular la pregunta sustantiva de manera que pueda perderse: ¿cuántas dimensiones dinámicas hacen falta para predecir qué le ocurre a una polidad en el siglo siguiente? Si una basta, la tesis de 2018 saldría muy reforzada. Si hacen falta dos con dinámicas distintas, el 77 % habrá sido un buen resumen de una foto y un mal modelo de una película.
+Ese programa es caro y tiene problemas de identificabilidad del tipo visto en [C054](../B09-dinamica-de-sistemas-y-simulacion/C054-calibracion-e-identificabilidad.md). Pero permite formular la pregunta sustantiva de manera que pueda perderse: ¿cuántas dimensiones dinámicas hacen falta para predecir qué le ocurre a una polidad en el siglo siguiente? Si una basta, la tesis de 2018 saldría muy reforzada. Si hacen falta dos con dinámicas distintas, el 77 % habrá sido un buen resumen de una foto y un mal modelo de una película.
 
 ## 🧮 Ejemplo trabajado
 
@@ -293,11 +281,11 @@ Los Andes son el caso que mejor somete a prueba la invarianza de medición. El E
 
 El sur de Chile plantea la prueba complementaria. El pueblo mapuche resistió durante siglos la incorporación al dominio español, con capacidad militar, diplomática y de coordinación regional notable y sin un Estado centralizado permanente. Tom Dillehay ha argumentado, combinando arqueología, historia y etnografía, que en la región de Purén y Lumaco se desarrolló una forma de organización política amplia vinculada a paisajes de montículos ceremoniales, redes de parentesco y alianzas (Dillehay, 2007). En una matriz dominada por burocracia, tribunales y textos, ese orden obtendría valores bajos en casi todo, y sin embargo hizo algo que el índice debería ayudar a explicar: sostener acción colectiva a gran escala frente a un imperio.
 
-De ambos casos se desprenden tres prácticas. Reportar siempre los residuos regionales junto con la varianza explicada, porque allí está la información. Distinguir en la codificación entre *ausencia de un medio* (moneda) y *ausencia de una función* (movilizar recursos a distancia), con columnas separadas. Y, cuando la unidad codificada corresponde a un pueblo vivo, tomar en serio las cuestiones de soberanía sobre los datos tratadas en C094: la decisión de puntuar a una sociedad en una escala de complejidad tiene una historia política en la región y sus descendientes tienen algo que decir sobre ella.
+De ambos casos se desprenden tres prácticas. Reportar siempre los residuos regionales junto con la varianza explicada, porque allí está la información. Distinguir en la codificación entre *ausencia de un medio* (moneda) y *ausencia de una función* (movilizar recursos a distancia), con columnas separadas. Y, cuando la unidad codificada corresponde a un pueblo vivo, tomar en serio las cuestiones de soberanía sobre los datos tratadas en [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md): la decisión de puntuar a una sociedad en una escala de complejidad tiene una historia política en la región y sus descendientes tienen algo que decir sobre ella.
 
 ## 🛠️ Taller y ejercicios
 
-**Taller final del bloque (120 minutos, en grupos de tres): el comité editorial.** Cada grupo actúa como comité de una revista ficticia y recibe un manuscrito de cuatro páginas que construye un «índice de capacidad estatal» para veinte polidades latinoamericanas ficticias en cinco cortes temporales y concluye que la capacidad es unidimensional. Cada integrante asume un informe: datos y procedencia (herramientas de C116 y C117), inferencia y tasas base (C118 y C119) y constructo (esta clase). Cuarenta minutos para informes individuales de una página, cuarenta para deliberar y cuarenta para redactar la carta de decisión, que debe contener: decisión, tres requerimientos ordenados por importancia, para cada uno el resultado que llevaría al rechazo, y un párrafo sobre qué parte del manuscrito debería publicarse aunque fallen las pruebas.
+**Taller final del bloque (120 minutos, en grupos de tres): el comité editorial.** Cada grupo actúa como comité de una revista ficticia y recibe un manuscrito de cuatro páginas que construye un «índice de capacidad estatal» para veinte polidades latinoamericanas ficticias en cinco cortes temporales y concluye que la capacidad es unidimensional. Cada integrante asume un informe: datos y procedencia (herramientas de [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) y [C117](../B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md)), inferencia y tasas base ([C118](../B16-replicaciones-y-controversias/C118-el-gran-nivelador.md) y [C119](../B16-replicaciones-y-controversias/C119-ha-disminuido-la-violencia-pinker-cirillo-y-taleb-y-sus-criticos.md)) y constructo (esta clase). Cuarenta minutos para informes individuales de una página, cuarenta para deliberar y cuarenta para redactar la carta de decisión, que debe contener: decisión, tres requerimientos ordenados por importancia, para cada uno el resultado que llevaría al rechazo, y un párrafo sobre qué parte del manuscrito debería publicarse aunque fallen las pruebas.
 
 **Ejercicio 1 (básico).** Con $p=5$ variables equicorreladas y $r=0{,}50$, calcula los valores propios y la proporción de varianza del primer componente.
 

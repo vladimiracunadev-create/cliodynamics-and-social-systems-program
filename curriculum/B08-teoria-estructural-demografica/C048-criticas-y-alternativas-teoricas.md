@@ -23,39 +23,6 @@
 > **Al terminar vas a poder** diseñar una comparación justa entre la teoría estructural-demográfica y una rival, diciendo de antemano qué resultado te haría preferir a la rival.
 <!-- /intro -->
 
-## 🎯 Propósito
-
-A estas alturas del bloque sabes construir los tres componentes de la teoría estructural-demográfica y combinarlos en un índice. Esta clase intenta quitártelos de las manos. La pregunta es qué quedaría de la teoría después de pasar por cuatro adversarios competentes: un historiador que cree en la contingencia, una socióloga del Estado, un especialista en acción colectiva y un estadístico que solo se fía de la predicción fuera de muestra.
-
-Criticar una teoría es una técnica y puede hacerse mal. Se hace mal cuando se la acusa de determinismo sin citar ninguna proposición suya, cuando se exhibe un contraejemplo que la teoría no prohibía o cuando se exige de ella lo que ninguna rival cumple. Se hace bien cuando se distingue entre cuatro tipos de objeción: que la teoría **no prohíbe nada**, que **mide mal**, que **atribuye mal** la causa o que **no añade** nada a modelos más simples. Cada tipo se responde con evidencia distinta.
-
-La decisión de investigación que esta clase habilita es: **diseñar la comparación entre la TED y al menos una rival en un conjunto de casos, fijando de antemano la regla de selección de casos, la métrica de desempeño y el resultado que haría preferir a la rival**. Es la clase donde el bloque se expone a perder, y por eso es también la que más aporta a su credibilidad. Retoma la epistemología de C005 y la causalidad de C004, y se apoya en el instrumental de índices de C047.
-
-## 📋 Resultados de aprendizaje
-
-Al finalizar la clase podrás:
-
-1. **Clasificar** una objeción a la TED como problema de falsabilidad, de medición, de atribución causal o de valor agregado.
-2. **Reconstruir** en su versión más fuerte las alternativas estatista, de movilización, contingente e informacional.
-3. **Construir** una matriz de confusión para una regla de alerta y calcular sensibilidad, precisión y puntaje de Brier.
-4. **Explicar** por qué la selección de casos por el resultado impide estimar la capacidad discriminante de una teoría.
-5. **Demostrar con código** que un umbral y un rezago elegidos después pueden producir aciertos con datos de puro ruido.
-6. **Redactar** un protocolo de colaboración adversarial entre la TED y una rival.
-
-**Prerrequisitos:** C043 a C047; causalidad histórica (C004); epistemología, falsación y predicción (C005); probabilidad e intervalos (C022).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: la revolución que no ocurrió | 20 |
-| 2 | Conceptos: selección, tasa base, valor agregado, infradeterminación | 25 |
-| 3 | Desarrollo: cuatro rivales y un protocolo de comparación | 45 |
-| 4 | Ejemplo trabajado: evaluar una regla de alerta contra la tasa base | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: instrucciones del juicio oral | 15 |
-| Práctica | Sobreajuste en Python y taller adversarial | 120 |
-
 ## 🏛️ Caso de apertura
 
 El caso conductor del bloque compara Inglaterra y Francia, y suele contarse con dos fechas: 1640 y 1789. Propongo contarlo con una tercera: la década de 1790 en Gran Bretaña, donde no hubo revolución.
@@ -69,6 +36,27 @@ Una respuesta estructural-demográfica competente existe. El componente de élit
 Un crítico responde de inmediato. La cohesión de élites en 1797 se conoce, en buena medida, porque no hubo revolución. Si en 1798 un desembarco francés afortunado hubiera fracturado a la clase política, el mismo investigador habría codificado competencia de élites alta, citando a la oposición foxista, a los disidentes excluidos y a los letrados radicales. La variable que salva a la teoría es la que más libertad de codificación ofrece.
 
 Antes de seguir, decide qué tendría que entregarte un defensor de la TED para que la respuesta anterior contara como evidencia a favor. Escríbelo en tres líneas. La clase propondrá una contestación; la tuya puede ser mejor.
+
+## 🎯 Propósito
+
+A estas alturas del bloque sabes construir los tres componentes de la teoría estructural-demográfica y combinarlos en un índice. Esta clase intenta quitártelos de las manos. La pregunta es qué quedaría de la teoría después de pasar por cuatro adversarios competentes: un historiador que cree en la contingencia, una socióloga del Estado, un especialista en acción colectiva y un estadístico que solo se fía de la predicción fuera de muestra.
+
+Criticar una teoría es una técnica y puede hacerse mal. Se hace mal cuando se la acusa de determinismo sin citar ninguna proposición suya, cuando se exhibe un contraejemplo que la teoría no prohibía o cuando se exige de ella lo que ninguna rival cumple. Se hace bien cuando se distingue entre cuatro tipos de objeción: que la teoría **no prohíbe nada**, que **mide mal**, que **atribuye mal** la causa o que **no añade** nada a modelos más simples. Cada tipo se responde con evidencia distinta.
+
+La decisión de investigación que esta clase habilita es: **diseñar la comparación entre la TED y al menos una rival en un conjunto de casos, fijando de antemano la regla de selección de casos, la métrica de desempeño y el resultado que haría preferir a la rival**. Es la clase donde el bloque se expone a perder, y por eso es también la que más aporta a su credibilidad. Retoma la epistemología de [C005](../B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md) y la causalidad de [C004](../B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md), y se apoya en el instrumental de índices de [C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md).
+
+## 📋 Resultados de aprendizaje
+
+Al finalizar la clase podrás:
+
+1. **Clasificar** una objeción a la TED como problema de falsabilidad, de medición, de atribución causal o de valor agregado.
+2. **Reconstruir** en su versión más fuerte las alternativas estatista, de movilización, contingente e informacional.
+3. **Construir** una matriz de confusión para una regla de alerta y calcular sensibilidad, precisión y puntaje de Brier.
+4. **Explicar** por qué la selección de casos por el resultado impide estimar la capacidad discriminante de una teoría.
+5. **Demostrar con código** que un umbral y un rezago elegidos después pueden producir aciertos con datos de puro ruido.
+6. **Redactar** un protocolo de colaboración adversarial entre la TED y una rival.
+
+**Prerrequisitos:** [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md) a [C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md); causalidad histórica ([C004](../B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md)); epistemología, falsación y predicción ([C005](../B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md)); probabilidad e intervalos ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)).
 
 ## 🧩 Conceptos clave
 
@@ -88,9 +76,9 @@ Antes de seguir, decide qué tendría que entregarte un defensor de la TED para 
 
 ### Origen intelectual: cuatro generaciones de desacuerdo
 
-El estudio de las revoluciones se ha contado como una sucesión de generaciones teóricas, y C105 lo desarrolla. Para esta clase importa la forma del desacuerdo. Goldstone mismo, al hacer balance del campo, sostuvo que las explicaciones estructurales centradas en Estado, élites y movilización debían completarse con liderazgo, ideología, identidades y redes, y describió una cuarta generación que intenta integrar esos elementos (Goldstone, 2001). Esto es relevante para la honestidad del debate: varias de las críticas que siguen fueron asumidas, en alguna medida, por el propio fundador de la teoría.
+El estudio de las revoluciones se ha contado como una sucesión de generaciones teóricas, y [C105](../B14-guerra-revolucion-y-colapso/C105-teorias-de-la-revolucion-en-cuatro-generaciones.md) lo desarrolla. Para esta clase importa la forma del desacuerdo. Goldstone mismo, al hacer balance del campo, sostuvo que las explicaciones estructurales centradas en Estado, élites y movilización debían completarse con liderazgo, ideología, identidades y redes, y describió una cuarta generación que intenta integrar esos elementos (Goldstone, 2001). Esto es relevante para la honestidad del debate: varias de las críticas que siguen fueron asumidas, en alguna medida, por el propio fundador de la teoría.
 
-A la vez, el programa cliodinámico ha empujado en dirección contraria, hacia la formalización, la periodicidad y el pronóstico, desde los primeros trabajos de dinámica histórica de Turchin en adelante. La tensión entre ambas direcciones explica por qué una misma crítica puede ser devastadora para una versión e irrelevante para otra. Conviene tener presente la taxonomía de C043: versión histórico-comparativa, de ciclos seculares, industrial y predictiva.
+A la vez, el programa cliodinámico ha empujado en dirección contraria, hacia la formalización, la periodicidad y el pronóstico, desde los primeros trabajos de dinámica histórica de Turchin en adelante. La tensión entre ambas direcciones explica por qué una misma crítica puede ser devastadora para una versión e irrelevante para otra. Conviene tener presente la taxonomía de [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md): versión histórico-comparativa, de ciclos seculares, industrial y predictiva.
 
 ### Mecanismo: cuatro rivales en su mejor forma
 
@@ -134,11 +122,11 @@ Menos es mejor. Un pronosticador que asigna siempre la tasa base $\pi$ obtiene $
 
 Además de las rivales, hay críticas que aceptan el proyecto y atacan su ejecución.
 
-La **crítica de flexibilidad**. Con tres componentes, varias operacionalizaciones por componente, rezago no fijado y detonantes exógenos, la teoría dispone de grados de libertad suficientes para acomodar muchos desenlaces. La respuesta adecuada es técnica y está en C047: declarar el conjunto de especificaciones y reportar la distribución.
+La **crítica de flexibilidad**. Con tres componentes, varias operacionalizaciones por componente, rezago no fijado y detonantes exógenos, la teoría dispone de grados de libertad suficientes para acomodar muchos desenlaces. La respuesta adecuada es técnica y está en [C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md): declarar el conjunto de especificaciones y reportar la distribución.
 
-La **crítica de datos**. Las series de salarios, élites e ingresos fiscales preindustriales tienen incertidumbres grandes, y algunas de las más utilizadas han sido revisadas a fondo. Para Inglaterra, la discrepancia entre jornales e ingresos de trabajadores contratados por año, examinada en C044, afecta directamente al componente popular. La respuesta adecuada es propagar esa incertidumbre hasta la conclusión.
+La **crítica de datos**. Las series de salarios, élites e ingresos fiscales preindustriales tienen incertidumbres grandes, y algunas de las más utilizadas han sido revisadas a fondo. Para Inglaterra, la discrepancia entre jornales e ingresos de trabajadores contratados por año, examinada en [C044](../B08-teoria-estructural-demografica/C044-potencial-de-movilizacion-popular.md), afecta directamente al componente popular. La respuesta adecuada es propagar esa incertidumbre hasta la conclusión.
 
-La **crítica de dependencia**. Los casos no son independientes. Revoluciones que se contagian, Estados que aprenden unos de otros y crisis de precios compartidas reducen el número efectivo de observaciones. Veinte crisis del siglo XVII pueden contener mucha menos información que veinte experimentos. C080 y C108 tratan el problema.
+La **crítica de dependencia**. Los casos no son independientes. Revoluciones que se contagian, Estados que aprenden unos de otros y crisis de precios compartidas reducen el número efectivo de observaciones. Veinte crisis del siglo XVII pueden contener mucha menos información que veinte experimentos. [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md) y [C108](../B14-guerra-revolucion-y-colapso/C108-contagio-regional-y-olas-de-protesta.md) tratan el problema.
 
 La **crítica normativa**. Un lenguaje que describe la protesta como «presión» y a los opositores como «contraélites» tiende a adoptar el punto de vista de la estabilidad. Quien lucha por derechos aparece como síntoma. Esta objeción no refuta ninguna proposición causal y sí obliga a no deslizar juicios de valor dentro de las variables.
 
@@ -269,7 +257,7 @@ El quiebre chileno de 1973 es probablemente el caso latinoamericano sobre el que
 
 El ejercicio productivo consiste en buscar dónde discrepan. La TED debería predecir riesgo elevado ya a fines de los años sesenta, con independencia del resultado de la elección de 1970. La explicación de proceso debería asignar una probabilidad mucho menor de ruptura en un escenario con un acuerdo entre el gobierno y la Democracia Cristiana en 1973. La geopolítica debería predecir diferencias entre países latinoamericanos según su posición en la disputa bipolar, a igualdad de presiones internas. La comparación con Uruguay, que quebró el mismo año, y con Venezuela y Costa Rica, que conservaron gobiernos civiles electos en esa década, ofrece variación para las tres.
 
-La región aporta además una objeción de alcance. Gran parte de la teoría supone que la crisis es, en lo sustancial, un producto interno de la sociedad que la sufre. En América Latina, independencias desencadenadas por el derrumbe de la autoridad metropolitana en 1808, ciclos de deuda sincronizados y olas de golpes durante la Guerra Fría sugieren que la unidad de análisis nacional puede estar mal elegida para una parte importante de la varianza. Un contraste honesto incluiría un término regional e internacional y preguntaría cuánto queda para los componentes domésticos. B14 trabaja varios de esos casos.
+La región aporta además una objeción de alcance. Gran parte de la teoría supone que la crisis es, en lo sustancial, un producto interno de la sociedad que la sufre. En América Latina, independencias desencadenadas por el derrumbe de la autoridad metropolitana en 1808, ciclos de deuda sincronizados y olas de golpes durante la Guerra Fría sugieren que la unidad de análisis nacional puede estar mal elegida para una parte importante de la varianza. Un contraste honesto incluiría un término regional e internacional y preguntaría cuánto queda para los componentes domésticos. [B14](../B14-guerra-revolucion-y-colapso/README.md) trabaja varios de esos casos.
 
 ## 🛠️ Taller y ejercicios
 

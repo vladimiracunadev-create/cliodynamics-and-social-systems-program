@@ -23,6 +23,22 @@
 > **Al terminar vas a poder** elegir una comparación humilde y un rival serio, fijar de antemano cómo vas a medir y leer el resultado sin exagerarlo.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Valentina, una estudiante **ficticia** que sigue el proyecto conductor, llega al seminario con una buena noticia. Entrenó un modelo que predice golpes de Estado a partir de caídas fiscales, inflación, años desde el último golpe y gasto militar. En sus datos, el modelo clasifica correctamente el **91 % de los países-año**.
+
+Le hacen cuatro preguntas, en orden.
+
+La primera: ¿qué porcentaje de los países-año no tuvo golpe? Responde que el 92 %. Entonces **una regla que diga «nunca habrá golpe» acierta el 92 %**, un punto más que su modelo. La exactitud no era la métrica.
+
+La segunda: ¿cómo dividió los datos en entrenamiento y prueba? Al azar, por filas. Eso significa que para predecir Perú en 1931 el modelo pudo aprender de Perú en 1930 y en 1932. **El futuro estaba en el entrenamiento.** Se rehace con una partición temporal y el desempeño cae.
+
+La tercera: ¿cómo se construyó «inflación»? Con el promedio del año calendario completo. Pero un golpe de marzo puede disparar la inflación de abril a diciembre. **Una variable predictora contenía información posterior al evento.** Se rehace con la inflación del año anterior y el desempeño vuelve a caer.
+
+La cuarta: ¿le gana a un modelo que use solo «años desde el último golpe»? Lo calcula. **No.** Los países que tuvieron un golpe hace poco tienen más probabilidad de tener otro, y esa persistencia explica casi todo lo que el modelo completo sabía hacer. Las caídas fiscales añaden, en la prueba, una mejora indistinguible de cero.
+
+Valentina sale deprimida del seminario y no debería. Entró con un resultado falso y salió con uno verdadero e interesante: en estos datos, conocer el fisco no mejora la predicción de golpes respecto de conocer el historial de golpes. Eso es publicable, contradice una intuición extendida y sugiere preguntas mejores. Sayash Kapoor y Arvind Narayanan han documentado que errores del tipo de la segunda y la tercera pregunta, agrupados bajo el nombre de fuga de información, afectan a cientos de artículos en numerosos campos que usan aprendizaje automático, y analizan en detalle un conjunto de estudios de predicción de guerras civiles cuyas ventajas sobre modelos simples desaparecían al corregirlos (Kapoor y Narayanan, 2023).
+
 ## 🎯 Propósito
 
 Tienes un protocolo y un dataset. Ahora toca la pregunta que da sentido a ambos: si tu explicación es mejor que las otras. «Mejor» es una relación entre al menos dos cosas, y sin embargo la forma más común de presentar un resultado cuantitativo es un modelo solo, con sus coeficientes, sus asteriscos y ningún adversario. Un modelo sin rival siempre gana.
@@ -45,35 +61,7 @@ Al finalizar la clase podrás:
 6. **Detectar** fugas de información de tiempo, de unidad y de construcción de variables.
 7. **Redactar** una conclusión comparativa que separe desempeño predictivo, apoyo al mecanismo y alcance.
 
-**Prerrequisitos:** protocolo (C067), dataset (C068), regresión (C021), series temporales y validación (C024), calibración e identificabilidad (C054). Son muy afines el aprendizaje automático para conflicto (C088) y el problema de Galton (C080).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el modelo que acertaba el 91 % | 20 |
-| 2 | Conceptos: línea de base, puntaje propio, validación, fuga | 25 |
-| 3 | Desarrollo: contendientes, métricas, particiones, inferencia, comparación histórica | 45 |
-| 4 | Ejemplo trabajado: tres modelos, diez años de prueba | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del entregable | 15 |
-| Práctica | Torneo de modelos en Python y taller adversarial | 120 |
-
-## 🏛️ Caso de apertura
-
-Valentina, una estudiante **ficticia** que sigue el proyecto conductor, llega al seminario con una buena noticia. Entrenó un modelo que predice golpes de Estado a partir de caídas fiscales, inflación, años desde el último golpe y gasto militar. En sus datos, el modelo clasifica correctamente el **91 % de los países-año**.
-
-Le hacen cuatro preguntas, en orden.
-
-La primera: ¿qué porcentaje de los países-año no tuvo golpe? Responde que el 92 %. Entonces **una regla que diga «nunca habrá golpe» acierta el 92 %**, un punto más que su modelo. La exactitud no era la métrica.
-
-La segunda: ¿cómo dividió los datos en entrenamiento y prueba? Al azar, por filas. Eso significa que para predecir Perú en 1931 el modelo pudo aprender de Perú en 1930 y en 1932. **El futuro estaba en el entrenamiento.** Se rehace con una partición temporal y el desempeño cae.
-
-La tercera: ¿cómo se construyó «inflación»? Con el promedio del año calendario completo. Pero un golpe de marzo puede disparar la inflación de abril a diciembre. **Una variable predictora contenía información posterior al evento.** Se rehace con la inflación del año anterior y el desempeño vuelve a caer.
-
-La cuarta: ¿le gana a un modelo que use solo «años desde el último golpe»? Lo calcula. **No.** Los países que tuvieron un golpe hace poco tienen más probabilidad de tener otro, y esa persistencia explica casi todo lo que el modelo completo sabía hacer. Las caídas fiscales añaden, en la prueba, una mejora indistinguible de cero.
-
-Valentina sale deprimida del seminario y no debería. Entró con un resultado falso y salió con uno verdadero e interesante: en estos datos, conocer el fisco no mejora la predicción de golpes respecto de conocer el historial de golpes. Eso es publicable, contradice una intuición extendida y sugiere preguntas mejores. Sayash Kapoor y Arvind Narayanan han documentado que errores del tipo de la segunda y la tercera pregunta, agrupados bajo el nombre de fuga de información, afectan a cientos de artículos en numerosos campos que usan aprendizaje automático, y analizan en detalle un conjunto de estudios de predicción de guerras civiles cuyas ventajas sobre modelos simples desaparecían al corregirlos (Kapoor y Narayanan, 2023).
+**Prerrequisitos:** protocolo ([C067](../B12-investigacion-y-proyecto-integrador/C067-pregunta-revision-sistematica-y-protocolo.md)), dataset ([C068](../B12-investigacion-y-proyecto-integrador/C068-diseno-y-construccion-del-dataset.md)), regresión ([C021](../B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md)), series temporales y validación ([C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)), calibración e identificabilidad ([C054](../B09-dinamica-de-sistemas-y-simulacion/C054-calibracion-e-identificabilidad.md)). Son muy afines el aprendizaje automático para conflicto ([C088](../B10-agentes-redes-e-inteligencia-artificial/C088-aprendizaje-automatico-para-conflicto.md)) y el problema de Galton ([C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md)).
 
 ## 🧩 Conceptos clave
 
@@ -103,13 +91,13 @@ De ahí salen dos errores simétricos. El primero es concluir que una variable e
 
 Un torneo informativo tiene, como mínimo, cuatro participantes. **M0, la tasa base**: la frecuencia histórica del evento, igual para todas las unidades. **M1, la persistencia**: probabilidad condicionada a la historia reciente del propio resultado. **M2, la hipótesis principal**: M1 más la exposición postulada. **M3, el rival sustantivo**: M1 más la variable de la explicación alternativa, por ejemplo los términos de intercambio si el rival es la causa común.
 
-La estructura anidada tiene una ventaja: la pregunta interesante deja de ser si M2 predice bien, cosa que hará en la medida en que M1 lo haga, y pasa a ser **si M2 mejora sobre M1 y cómo se compara esa mejora con la de M3**. John Platt llamó inferencia fuerte a la práctica de diseñar contrastes cuyo resultado excluya alguna de las hipótesis en competencia (Platt, 1964), y la recomendación de Chamberlin de trabajar con hipótesis múltiples, vista en C067, encuentra aquí su forma operativa.
+La estructura anidada tiene una ventaja: la pregunta interesante deja de ser si M2 predice bien, cosa que hará en la medida en que M1 lo haga, y pasa a ser **si M2 mejora sobre M1 y cómo se compara esa mejora con la de M3**. John Platt llamó inferencia fuerte a la práctica de diseñar contrastes cuyo resultado excluya alguna de las hipótesis en competencia (Platt, 1964), y la recomendación de Chamberlin de trabajar con hipótesis múltiples, vista en [C067](../B12-investigacion-y-proyecto-integrador/C067-pregunta-revision-sistematica-y-protocolo.md), encuentra aquí su forma operativa.
 
 ### Fijar la métrica
 
 Para eventos binarios raros, informa al menos tres cosas: el puntaje de Brier con su puntaje de habilidad respecto de M0 y de M1; una tabla de calibración, que compare probabilidades anunciadas con frecuencias observadas por tramos; y el número de eventos en el conjunto de prueba, porque todo lo demás se apoya en él. Para resultados continuos, el error absoluto medio contra persistencia y tendencia cumple el mismo papel; Spyros Makridakis, Evangelos Spiliotis y Vassilios Assimakopoulos mostraron en series de pronóstico que métodos estadísticos simples pueden igualar o superar a métodos de aprendizaje automático mucho más complejos, lo que debería disuadir de omitir la línea de base (Makridakis et al., 2018).
 
-La métrica se fija en el protocolo. Con cinco métricas disponibles y la libertad de elegir después, se reabre el jardín de senderos de C067.
+La métrica se fija en el protocolo. Con cinco métricas disponibles y la libertad de elegir después, se reabre el jardín de senderos de [C067](../B12-investigacion-y-proyecto-integrador/C067-pregunta-revision-sistematica-y-protocolo.md).
 
 ### Partir los datos
 
@@ -141,7 +129,7 @@ Antes de creer un buen resultado, recorre esta lista:
 - **Fuga temporal directa**: filas futuras en el entrenamiento.
 - **Fuga por agregación**: un predictor calculado sobre un intervalo que incluye el evento, como la inflación anual de Valentina.
 - **Fuga por preprocesamiento**: estandarizar, imputar o seleccionar variables usando toda la muestra.
-- **Fuga por codificación**: una variable asignada por alguien que conocía el desenlace; la ceguera parcial de C068 existe por esto.
+- **Fuga por codificación**: una variable asignada por alguien que conocía el desenlace; la ceguera parcial de [C068](../B12-investigacion-y-proyecto-integrador/C068-diseno-y-construccion-del-dataset.md) existe por esto.
 - **Fuga por revisión de la fuente**: una serie publicada décadas después y corregida con información posterior. En historia es a veces inevitable; se declara.
 - **Fuga por selección del modelo**: probar veinte especificaciones contra el conjunto de prueba e informar la mejor. El conjunto de prueba se usa una vez.
 
@@ -290,9 +278,9 @@ Extensiones. Primera: introduce un efecto fiscal verdadero moderado y encuentra 
 
 La región plantea tres problemas particulares a un torneo de modelos.
 
-El primero es el **agrupamiento temporal y regional de los eventos**. Los quiebres institucionales latinoamericanos han llegado con frecuencia en oleadas: los posteriores a la crisis de 1929 y los de los años sesenta y setenta en el contexto de la Guerra Fría. Si el conjunto de prueba contiene una oleada y el de entrenamiento no, todos los modelos parecerán malos; si la oleada está en ambos, todos parecerán buenos. La partición con origen móvil, informada tramo por tramo, muestra esa heterogeneidad en lugar de promediarla. Y la coincidencia de eventos entre países vecinos obliga a tomarse en serio la no independencia (C080, C108).
+El primero es el **agrupamiento temporal y regional de los eventos**. Los quiebres institucionales latinoamericanos han llegado con frecuencia en oleadas: los posteriores a la crisis de 1929 y los de los años sesenta y setenta en el contexto de la Guerra Fría. Si el conjunto de prueba contiene una oleada y el de entrenamiento no, todos los modelos parecerán malos; si la oleada está en ambos, todos parecerán buenos. La partición con origen móvil, informada tramo por tramo, muestra esa heterogeneidad en lugar de promediarla. Y la coincidencia de eventos entre países vecinos obliga a tomarse en serio la no independencia ([C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md), [C108](../B14-guerra-revolucion-y-colapso/C108-contagio-regional-y-olas-de-protesta.md)).
 
-El segundo es la **definición del evento**. En la región conviven golpes clásicos, autogolpes, renuncias forzadas, juicios políticos controvertidos y destituciones de legalidad disputada. Un modelo puede ganar con una definición y perder con otra. Por eso la variable se codificó en C068 con indicadores que permiten incluir y excluir categorías, y por eso la sensibilidad a la definición debe figurar en la tabla principal.
+El segundo es la **definición del evento**. En la región conviven golpes clásicos, autogolpes, renuncias forzadas, juicios políticos controvertidos y destituciones de legalidad disputada. Un modelo puede ganar con una definición y perder con otra. Por eso la variable se codificó en [C068](../B12-investigacion-y-proyecto-integrador/C068-diseno-y-construccion-del-dataset.md) con indicadores que permiten incluir y excluir categorías, y por eso la sensibilidad a la definición debe figurar en la tabla principal.
 
 El tercero es el **rival regional en su mejor versión**. Para casi cualquier hipótesis fiscal interna sobre América Latina existe un rival fuerte con larga tradición: la vulnerabilidad externa asociada a la especialización exportadora. Para el Chile salitrero, los ingresos fiscales eran en gran medida una función del mercado mundial de nitratos, de modo que «caída fiscal» y «choque externo» son casi la misma variable, y ningún torneo podrá separarlos con datos de ese país y ese período. Miguel Ángel Centeno ofrece material para construir otro rival, centrado en la estructura de la coerción y la relación entre ejércitos, guerra y capacidad estatal (Centeno, 2002). Reconocer de antemano qué rivales **no pueden** separarse con los datos disponibles es parte del resultado.
 

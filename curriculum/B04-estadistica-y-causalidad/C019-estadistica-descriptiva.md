@@ -23,6 +23,22 @@
 > **Al terminar vas a poder** describir una serie de datos eligiendo bien cómo resumirla, y detectar qué decisiones quedaron escondidas detrás de una cifra.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Dos estudiantes reciben la misma carpeta. Contiene, para una villa ficticia llamada Trigales, el precio anual de la fanega de trigo durante doce años y el número de motines de subsistencia registrados por el cabildo en esos mismos años. Se les pide un párrafo que responda: ¿eran caros esos años?
+
+El primero escribe: «El precio medio de la fanega en el período fue de 22,7 reales, con una desviación estándar de 10,0 reales. Se trata, por tanto, de un mercado de precios elevados y muy volátiles».
+
+El segundo escribe: «En once de los doce años la fanega se cotizó entre 17 y 23 reales, con una mediana de 20. El año restante alcanzó 54 reales. Se trata de un mercado bastante estable interrumpido por un episodio de carestía extrema».
+
+Ambos han calculado bien. Ninguno ha inventado nada. Y sin embargo describen mundos distintos: en el primero, los habitantes de Trigales viven en una incertidumbre permanente sobre el precio del pan; en el segundo, viven años parecidos entre sí hasta que un año los golpea. Si después alguien quiere explicar los motines, la diferencia es decisiva. La primera descripción invita a buscar una relación continua entre nivel de precios y protesta. La segunda invita a preguntar qué pasó en ese año singular, si hubo motín, y si la relación es de umbral.
+
+El origen de la discrepancia es aritmético. La media y la desviación estándar son sensibles a valores extremos, y aquí un solo valor, el 54, mueve la media de 19,8 a 22,7 y multiplica la desviación estándar por más de cinco. El primer estudiante resumió la serie con dos números diseñados para distribuciones aproximadamente simétricas y sin valores aislados. El segundo miró la serie antes de elegir los números.
+
+Hay una tercera capa. El cuaderno del cabildo del que (en nuestra ficción) proceden los precios registra la cotización del día de San Juan, a fines de junio. En un régimen agrícola con cosecha de verano, ese es precisamente el momento en que el grano del año anterior se está agotando. «El precio anual» resulta ser el precio de un día, y de un día sistemáticamente caro. Ninguno de los dos informes lo menciona, porque el dato venía en una nota al margen. La estadística descriptiva empieza, por eso, antes de la primera fórmula: empieza preguntando qué es exactamente cada celda.
+
+Antes de seguir, escribe tu propio párrafo de tres frases sobre Trigales. Guárdalo. Al final de la clase lo reescribirás.
+
 ## 🎯 Propósito
 
 Todo el bloque B04 gira alrededor de una pregunta vieja: **¿anticipa el precio del trigo los motines de subsistencia?** La responderemos diez veces, cada vez con una herramienta más exigente, y varias de esas veces descubriremos que la respuesta anterior estaba mal. Esta primera clase hace lo que hay que hacer antes de cualquier modelo: mirar los datos y describirlos sin mentir.
@@ -45,35 +61,7 @@ Al finalizar la clase podrás:
 6. **Programar** un informe descriptivo reproducible en Python con la biblioteca estándar.
 7. **Redactar** una nota de alcance que separe lo que la descripción muestra de lo que sugiere.
 
-**Prerrequisitos:** magnitudes, tasas y unidades (C013), normalización e índices (C016) y paneles sociedad-tiempo (C009). Conviene haber leído la clase sobre valores faltantes y certeza (C010). No se presupone ningún curso previo de estadística.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: dos informes sobre la misma serie | 20 |
-| 2 | Conceptos: unidad, centro, dispersión, denominador, agregación | 25 |
-| 3 | Desarrollo: origen, centro y dispersión, escalas, conteos, agregación | 45 |
-| 4 | Ejemplo trabajado: doce años de precios en una villa ficticia | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del informe descriptivo | 15 |
-| Práctica | Informe en Python y taller de la página única | 120 |
-
-## 🏛️ Caso de apertura
-
-Dos estudiantes reciben la misma carpeta. Contiene, para una villa ficticia llamada Trigales, el precio anual de la fanega de trigo durante doce años y el número de motines de subsistencia registrados por el cabildo en esos mismos años. Se les pide un párrafo que responda: ¿eran caros esos años?
-
-El primero escribe: «El precio medio de la fanega en el período fue de 22,7 reales, con una desviación estándar de 10,0 reales. Se trata, por tanto, de un mercado de precios elevados y muy volátiles».
-
-El segundo escribe: «En once de los doce años la fanega se cotizó entre 17 y 23 reales, con una mediana de 20. El año restante alcanzó 54 reales. Se trata de un mercado bastante estable interrumpido por un episodio de carestía extrema».
-
-Ambos han calculado bien. Ninguno ha inventado nada. Y sin embargo describen mundos distintos: en el primero, los habitantes de Trigales viven en una incertidumbre permanente sobre el precio del pan; en el segundo, viven años parecidos entre sí hasta que un año los golpea. Si después alguien quiere explicar los motines, la diferencia es decisiva. La primera descripción invita a buscar una relación continua entre nivel de precios y protesta. La segunda invita a preguntar qué pasó en ese año singular, si hubo motín, y si la relación es de umbral.
-
-El origen de la discrepancia es aritmético. La media y la desviación estándar son sensibles a valores extremos, y aquí un solo valor, el 54, mueve la media de 19,8 a 22,7 y multiplica la desviación estándar por más de cinco. El primer estudiante resumió la serie con dos números diseñados para distribuciones aproximadamente simétricas y sin valores aislados. El segundo miró la serie antes de elegir los números.
-
-Hay una tercera capa. El cuaderno del cabildo del que (en nuestra ficción) proceden los precios registra la cotización del día de San Juan, a fines de junio. En un régimen agrícola con cosecha de verano, ese es precisamente el momento en que el grano del año anterior se está agotando. «El precio anual» resulta ser el precio de un día, y de un día sistemáticamente caro. Ninguno de los dos informes lo menciona, porque el dato venía en una nota al margen. La estadística descriptiva empieza, por eso, antes de la primera fórmula: empieza preguntando qué es exactamente cada celda.
-
-Antes de seguir, escribe tu propio párrafo de tres frases sobre Trigales. Guárdalo. Al final de la clase lo reescribirás.
+**Prerrequisitos:** magnitudes, tasas y unidades ([C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md)), normalización e índices ([C016](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md)) y paneles sociedad-tiempo ([C009](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md)). Conviene haber leído la clase sobre valores faltantes y certeza ([C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md)). No se presupone ningún curso previo de estadística.
 
 ## 🧩 Conceptos clave
 
@@ -105,7 +93,7 @@ La historia cuantitativa incorporó estas herramientas con provecho desigual. Lo
 
 Antes de elegir estadísticos conviene saber para qué teoría se describe, porque teorías distintas piden descripciones distintas. Hay al menos tres lecturas de la relación entre pan y protesta.
 
-La primera es **mecánica**: cuando el alimento básico se encarece, baja el consumo real de los hogares que compran pan, sube el hambre y sube la probabilidad de disturbio. Pide describir el precio en relación con el ingreso de quienes compran, es decir, algo parecido a un salario real (la construcción se estudia en C032).
+La primera es **mecánica**: cuando el alimento básico se encarece, baja el consumo real de los hogares que compran pan, sube el hambre y sube la probabilidad de disturbio. Pide describir el precio en relación con el ingreso de quienes compran, es decir, algo parecido a un salario real (la construcción se estudia en [C032](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md)).
 
 La segunda es la de la **economía moral**. E. P. Thompson sostuvo que los motines ingleses del siglo XVIII no eran reflejos del estómago sino acciones disciplinadas que apelaban a normas compartidas sobre precios justos, acaparamiento y obligaciones de las autoridades (Thompson, 1971). En esta lectura importa menos el nivel del precio que su *desviación respecto de lo considerado legítimo*, y por tanto interesa describir saltos, comparaciones con años recientes y hechos visibles como la salida de grano de la comarca.
 
@@ -147,13 +135,13 @@ Tres advertencias acompañan a cualquier serie de precios larga. La primera es l
 
 El precio es una magnitud continua. El motín es un evento, y los eventos se cuentan. Contar introduce problemas propios.
 
-El primero es la **definición**. ¿Tres días de disturbios en la misma plaza son uno o tres? ¿Una amenaza escrita que logró que el alcalde fijara el precio es un motín? Un protocolo de codificación (C008) debe responder antes de contar, y el informe descriptivo debe reproducir la regla en una nota de tabla.
+El primero es la **definición**. ¿Tres días de disturbios en la misma plaza son uno o tres? ¿Una amenaza escrita que logró que el alcalde fijara el precio es un motín? Un protocolo de codificación ([C008](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md)) debe responder antes de contar, y el informe descriptivo debe reproducir la regla en una nota de tabla.
 
 El segundo es la **abundancia de ceros**. En una villa cualquiera, la mayoría de los años no tiene ningún motín registrado. La media de motines por año puede ser 0,3, un número que no corresponde a ningún año posible. Es preferible describir con dos cantidades: la proporción de años con al menos un motín y la distribución del número de motines en los años que tuvieron alguno.
 
 El tercero es el **denominador**. Si la comarca A registró 30 motines y la B registró 10, nada se sigue hasta saber que A agrupa quince villas observadas durante cien años (1.500 años-villa, tasa de 2 por cien años-villa) y B agrupa dos villas observadas durante cincuenta (100 años-villa, tasa de 10 por cien años-villa). El orden se invierte al dividir.
 
-El cuarto es la **doble naturaleza del cero**. Un año sin motín registrado puede ser un año sin motín o un año sin registro. Si el libro del cabildo se perdió entre 1741 y 1746, esos seis años no son seis ceros: son seis faltantes, y deben salir del numerador *y del denominador*. C010 desarrolla el problema; aquí basta con la regla de que todo informe descriptivo incluya cuántas unidades-año están observadas y cuántas no.
+El cuarto es la **doble naturaleza del cero**. Un año sin motín registrado puede ser un año sin motín o un año sin registro. Si el libro del cabildo se perdió entre 1741 y 1746, esos seis años no son seis ceros: son seis faltantes, y deben salir del numerador *y del denominador*. [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md) desarrolla el problema; aquí basta con la regla de que todo informe descriptivo incluya cuántas unidades-año están observadas y cuántas no.
 
 ### Agregar y desagregar
 
@@ -167,7 +155,7 @@ El último peligro es el más contraintuitivo. Supón, con números ficticios, q
 
 Dentro de cada tipo de villa, los años caros tienen más motines, pero la diferencia es de 2,5 puntos en unas y de 10 puntos en otras. En el agregado, la diferencia es de 25 puntos, mayor que en cualquiera de los dos grupos. La razón es que los años caros se concentran en las villas sin guarnición, que se amotinan más en cualquier año. El agregado mezcla el efecto del precio con la composición.
 
-Con otra distribución de años entre tipos de villa, el agregado podría mostrar que los años caros tienen *menos* motines, aunque dentro de cada tipo tengan más. No hay una regla mecánica que diga si la cifra «verdadera» es la agregada o la desagregada: depende de si la tercera variable es causa común, consecuencia o algo ajeno, una pregunta causal que retomaremos en C021 y C078. Lo que la descripción debe hacer es mostrar ambas tablas cuando difieren.
+Con otra distribución de años entre tipos de villa, el agregado podría mostrar que los años caros tienen *menos* motines, aunque dentro de cada tipo tengan más. No hay una regla mecánica que diga si la cifra «verdadera» es la agregada o la desagregada: depende de si la tercera variable es causa común, consecuencia o algo ajeno, una pregunta causal que retomaremos en [C021](../B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md) y [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md). Lo que la descripción debe hacer es mostrar ambas tablas cuando difieren.
 
 Existe también el error inverso. William Robinson mostró que correlaciones calculadas entre agregados territoriales pueden diferir radicalmente, incluso en signo, de las correlaciones entre individuos (Robinson, 1950). Que las provincias con pan caro tengan más motines no establece que se amotinaran quienes pagaban el pan caro.
 
@@ -289,7 +277,7 @@ for nombre, g in (("salto de precio", caros), ("resto", resto)):
 
 Lee la salida en cuatro pasos. Primero compara la fila del precio con la del logaritmo: en niveles, la desviación estándar es bastante mayor que la MAD escalada y la media supera a la mediana, el perfil típico de una serie con malas cosechas; en logaritmos la discrepancia se atenúa. Segundo, observa que la media geométrica queda por debajo de la aritmética. Tercero, compara las dos tasas de motines: contar la década perdida como diez años pacíficos reduce la tasa sin que haya cambiado nada en el mundo sintético. Cuarto, mira la última tabla: la diferencia entre años con salto y años sin salto es grande, pero fíjate en cuántos años sostienen la primera fila.
 
-Tres extensiones. Cambia la semilla diez veces y anota el rango de valores que toma la tasa en años con salto: es tu primer encuentro con la incertidumbre muestral, que se formaliza en C022. Sustituye la definición de año caro por «precio mayor que la mediana de todo el siglo» y observa cómo la tendencia creciente del precio contamina la clasificación. Y mueve la década perdida a un tramo con muchas malas cosechas: comprueba que la tasa «correcta» también se sesga cuando el faltante no es ajeno al fenómeno.
+Tres extensiones. Cambia la semilla diez veces y anota el rango de valores que toma la tasa en años con salto: es tu primer encuentro con la incertidumbre muestral, que se formaliza en [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md). Sustituye la definición de año caro por «precio mayor que la mediana de todo el siglo» y observa cómo la tendencia creciente del precio contamina la clasificación. Y mueve la década perdida a un tramo con muchas malas cosechas: comprueba que la tasa «correcta» también se sesga cuando el faltante no es ajeno al fenómeno.
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 

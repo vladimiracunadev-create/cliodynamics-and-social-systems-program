@@ -23,9 +23,19 @@
 > **Al terminar vas a poder** mirar una serie histórica que parece cíclica y decidir qué evidencia separaría un ciclo propio del sistema de uno causado por golpes externos, azar o el procesamiento.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Cualquiera que se haya duchado con un calefón lejano conoce la teoría de esta clase. El agua sale fría, giras la llave hacia el calor. No pasa nada, porque el agua caliente tarda en recorrer la cañería, así que giras más. Cuando por fin llega, quema. Giras hacia el frío, no pasa nada, giras más, y ahora está helada. El sistema tiene un objetivo claro, un actor atento y una corrección en el sentido correcto, y aun así oscila. Basta con que el actor reaccione a la temperatura de hace diez segundos.
+
+La versión económica fue descrita hace casi un siglo en mercados agrícolas. Los criadores deciden cuántos cerdos producir mirando el precio actual, pero los cerdos tardan en estar listos para la venta. Si el precio es alto, muchos amplían; cuando esa producción llega junta al mercado, el precio se hunde; con precio bajo, muchos se retiran, y la escasez posterior lo vuelve a subir. Mordecai Ezekiel sistematizó el argumento como teorema de la telaraña, por la forma que dibuja la trayectoria en un gráfico de oferta y demanda (Ezekiel, 1938). Michał Kalecki había propuesto poco antes una teoría del ciclo económico basada en un retardo de la misma familia, entre la decisión de invertir y la entrada en operación del equipo (Kalecki, 1935).
+
+John Sterman llevó el fenómeno al laboratorio. Pidió a participantes que gestionaran inventarios en una cadena de distribución de cerveza, con retrasos entre pedir y recibir. Con una demanda del consumidor que cambiaba una sola vez, de un nivel constante a otro, los participantes generaban oscilaciones grandes en pedidos e inventarios, y tendían a atribuirlas a fluctuaciones de la demanda que no habían existido. Su análisis mostró que solían ignorar o subestimar lo que ya habían pedido y aún no llegaba (Sterman, 1989).
+
+Ese último detalle es el que interesa a un historiador. **Los actores dentro de un ciclo endógeno suelen explicarlo por causas externas**, y esas explicaciones son las que quedan en las fuentes. Antes de seguir, piensa en un episodio de auge y caída que conozcas bien y escribe: ¿qué se decidía con información vieja?, ¿qué estaba «en la cañería» sin que nadie lo contara?, ¿cuánto tardaba en llegar?
+
 ## 🎯 Propósito
 
-En C085 quedó planteado un problema: el modelo depredador-presa deja de oscilar en cuanto se le añade tierra finita. Sin embargo, muchas series históricas parecen subir y bajar de manera recurrente. Una de las respuestas más generales es el retardo. Cuando la corrección de un desequilibrio se decide con información vieja, o tarda en surtir efecto, el sistema sigue empujando en la misma dirección después de haber llegado a donde debía, se pasa, corrige en exceso hacia el otro lado y vuelve a pasarse.
+En [C085](../B09-dinamica-de-sistemas-y-simulacion/C085-depredador-presa-y-modelos-de-poblacion-y-estado.md) quedó planteado un problema: el modelo depredador-presa deja de oscilar en cuanto se le añade tierra finita. Sin embargo, muchas series históricas parecen subir y bajar de manera recurrente. Una de las respuestas más generales es el retardo. Cuando la corrección de un desequilibrio se decide con información vieja, o tarda en surtir efecto, el sistema sigue empujando en la misma dirección después de haber llegado a donde debía, se pasa, corrige en exceso hacia el otro lado y vuelve a pasarse.
 
 Esta clase estudia ese mecanismo en sus tres escalas. En la más simple, una ecuación con un retardo y un umbral exacto a partir del cual aparecen ciclos sostenidos. En la intermedia, cadenas de demoras como la maduración de una cohorte o la formación de una élite. En la más incómoda, la posibilidad de que los ciclos que creemos ver sean el producto de choques aleatorios pasados por un sistema con memoria, o por nuestras propias técnicas de suavizado.
 
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Contrastar** ciclo endógeno, oscilación excitada y forzante externo mediante predicciones distintas.
 7. **Evaluar** cuántos grados de libertad efectivos sostienen una afirmación de periodicidad secular.
 
-**Prerrequisitos:** dinámica de sistemas (C049), integración numérica (C050), equilibrios y estabilidad (C051) y depredador-presa (C085). Para la parte empírica, series temporales y validación (C024) y procesos estocásticos (C076).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: la ducha y el precio del cerdo | 20 |
-| 2 | Conceptos: retardo, sobrepaso, ciclo endógeno, resonancia | 25 |
-| 3 | Desarrollo: recurrencias, Hutchinson, cadenas, ruido, rivales | 45 |
-| 4 | Ejemplo trabajado: escribanos para una burocracia | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del informe de periodicidad | 15 |
-| Práctica | Ciclos verdaderos y falsos en Python | 120 |
-
-## 🏛️ Caso de apertura
-
-Cualquiera que se haya duchado con un calefón lejano conoce la teoría de esta clase. El agua sale fría, giras la llave hacia el calor. No pasa nada, porque el agua caliente tarda en recorrer la cañería, así que giras más. Cuando por fin llega, quema. Giras hacia el frío, no pasa nada, giras más, y ahora está helada. El sistema tiene un objetivo claro, un actor atento y una corrección en el sentido correcto, y aun así oscila. Basta con que el actor reaccione a la temperatura de hace diez segundos.
-
-La versión económica fue descrita hace casi un siglo en mercados agrícolas. Los criadores deciden cuántos cerdos producir mirando el precio actual, pero los cerdos tardan en estar listos para la venta. Si el precio es alto, muchos amplían; cuando esa producción llega junta al mercado, el precio se hunde; con precio bajo, muchos se retiran, y la escasez posterior lo vuelve a subir. Mordecai Ezekiel sistematizó el argumento como teorema de la telaraña, por la forma que dibuja la trayectoria en un gráfico de oferta y demanda (Ezekiel, 1938). Michał Kalecki había propuesto poco antes una teoría del ciclo económico basada en un retardo de la misma familia, entre la decisión de invertir y la entrada en operación del equipo (Kalecki, 1935).
-
-John Sterman llevó el fenómeno al laboratorio. Pidió a participantes que gestionaran inventarios en una cadena de distribución de cerveza, con retrasos entre pedir y recibir. Con una demanda del consumidor que cambiaba una sola vez, de un nivel constante a otro, los participantes generaban oscilaciones grandes en pedidos e inventarios, y tendían a atribuirlas a fluctuaciones de la demanda que no habían existido. Su análisis mostró que solían ignorar o subestimar lo que ya habían pedido y aún no llegaba (Sterman, 1989).
-
-Ese último detalle es el que interesa a un historiador. **Los actores dentro de un ciclo endógeno suelen explicarlo por causas externas**, y esas explicaciones son las que quedan en las fuentes. Antes de seguir, piensa en un episodio de auge y caída que conozcas bien y escribe: ¿qué se decidía con información vieja?, ¿qué estaba «en la cañería» sin que nadie lo contara?, ¿cuánto tardaba en llegar?
+**Prerrequisitos:** dinámica de sistemas ([C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md)), integración numérica ([C050](../B09-dinamica-de-sistemas-y-simulacion/C050-ecuaciones-diferenciales-y-euler.md)), equilibrios y estabilidad ([C051](../B09-dinamica-de-sistemas-y-simulacion/C051-sistemas-acoplados-y-equilibrio.md)) y depredador-presa ([C085](../B09-dinamica-de-sistemas-y-simulacion/C085-depredador-presa-y-modelos-de-poblacion-y-estado.md)). Para la parte empírica, series temporales y validación ([C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)) y procesos estocásticos ([C076](../B03-matematicas-para-sistemas-sociales/C076-procesos-estocasticos-y-cadenas-de-markov.md)).
 
 ## 🧩 Conceptos clave
 
@@ -121,7 +109,7 @@ La interpretación es natural: los recursos que escasean hoy fueron consumidos p
 - Si $1/e<r\tau<\pi/2\approx 1{,}57$, se acerca a $K$ con oscilaciones amortiguadas.
 - Si $r\tau>\pi/2$, el equilibrio es inestable y aparece un **ciclo límite** sostenido. Justo por encima del umbral, el período es cercano a $4\tau$, y se alarga al alejarse.
 
-El paso por $\pi/2$ es una bifurcación de Hopf, la manera típica en que un foco estable se convierte en un ciclo límite; el marco general de bifurcaciones está en Strogatz (Strogatz, 2015) y conecta con C052.
+El paso por $\pi/2$ es una bifurcación de Hopf, la manera típica en que un foco estable se convierte en un ciclo límite; el marco general de bifurcaciones está en Strogatz (Strogatz, 2015) y conecta con [C052](../B09-dinamica-de-sistemas-y-simulacion/C052-no-linealidad-bifurcacion-y-caos.md).
 
 Haz la cuenta para una población agraria preindustrial. Con $r=0{,}01$ por año, para que haya ciclo sostenido haría falta $\tau>157$ años. Con $r=0{,}02$, $\tau>79$ años. Es decir, **el retardo demográfico simple de una generación, con tasas de crecimiento preindustriales, produce a lo más oscilaciones amortiguadas**, y con frecuencia ni eso. Quien proponga ciclos seculares por retardo debe señalar un retardo institucional largo, una respuesta mucho más empinada o un segundo stock. Este tipo de cálculo de servilleta elimina muchas hipótesis antes de abrir un archivo.
 
@@ -133,7 +121,7 @@ Cuando la retroalimentación retardada es además fuertemente no lineal, la cond
 
 ### Retardos en la teoría estructural-demográfica
 
-El argumento estructural-demográfico de Jack Goldstone, en *Revolution and Rebellion in the Early Modern World* (Goldstone, 1991), está lleno de retardos aunque no se presente como un modelo con ellos. El crecimiento de la población presiona precios y salarios con cierta demora; produce cohortes jóvenes unos veinte años después; multiplica aspirantes a posiciones de élite todavía más tarde; y la erosión fiscal se acumula en deudas que estallan cuando se cierran las fuentes de crédito. Turchin y Nefedov desarrollaron la versión cíclica, con fases de expansión, estanflación, crisis y depresión (Turchin y Nefedov, 2009), que se estudia en C082.
+El argumento estructural-demográfico de Jack Goldstone, en *Revolution and Rebellion in the Early Modern World* (Goldstone, 1991), está lleno de retardos aunque no se presente como un modelo con ellos. El crecimiento de la población presiona precios y salarios con cierta demora; produce cohortes jóvenes unos veinte años después; multiplica aspirantes a posiciones de élite todavía más tarde; y la erosión fiscal se acumula en deudas que estallan cuando se cierran las fuentes de crédito. Turchin y Nefedov desarrollaron la versión cíclica, con fases de expansión, estanflación, crisis y depresión (Turchin y Nefedov, 2009), que se estudia en [C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md).
 
 Una hipótesis demográfica emparentada, para el siglo XX, es la de Richard Easterlin: cohortes grandes enfrentan peores perspectivas relativas, tienen menos hijos y producen cohortes pequeñas, que enfrentan mejores perspectivas y tienen más (Easterlin, 1980). Es un ciclo endógeno de libro, con período de unas dos generaciones, y su historia empírica es instructiva: se ajustó bien a cierta experiencia estadounidense de posguerra y ha funcionado de manera mucho más irregular en otros países y períodos.
 
@@ -163,7 +151,7 @@ Cada rama exige evidencia distinta. El **ciclo forzado** se contrasta con la his
 
 ### Contar lo que de verdad se tiene
 
-Un último punto de medición. Una serie anual de 800 años tiene 800 filas. Si la hipótesis es un ciclo de 250 años, contiene **unos tres ciclos**. La evidencia sobre periodicidad se parece más a tres observaciones que a ochocientas, porque los años dentro de un ciclo están fuertemente correlacionados. Con tres ciclos, períodos observados de 210, 260 y 310 años son compatibles con un ciclo endógeno ruidoso, con una oscilación excitada y con tres crisis sin relación entre sí. La estrategia razonable es aumentar el número de ciclos independientes comparando regiones con historias separadas, con la precaución sobre no independencia de C080, y desplazar el contraste hacia predicciones sobre eslabones intermedios, que sí se observan muchas veces.
+Un último punto de medición. Una serie anual de 800 años tiene 800 filas. Si la hipótesis es un ciclo de 250 años, contiene **unos tres ciclos**. La evidencia sobre periodicidad se parece más a tres observaciones que a ochocientas, porque los años dentro de un ciclo están fuertemente correlacionados. Con tres ciclos, períodos observados de 210, 260 y 310 años son compatibles con un ciclo endógeno ruidoso, con una oscilación excitada y con tres crisis sin relación entre sí. La estrategia razonable es aumentar el número de ciclos independientes comparando regiones con historias separadas, con la precaución sobre no independencia de [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md), y desplazar el contraste hacia predicciones sobre eslabones intermedios, que sí se observan muchas veces.
 
 ## 🧮 Ejemplo trabajado
 
@@ -276,7 +264,7 @@ Extensiones. Primera: sustituye el retardo fijo de Hutchinson por una cadena de 
 
 **Sostiene moderadamente** que actores humanos gestionando sistemas con demoras tienden a sobrerreaccionar y a subestimar lo ya encargado. Hay evidencia experimental robusta en tareas de inventario y observaciones de campo compatibles. El traslado a Estados y élites a lo largo de generaciones es una extrapolación.
 
-**Es materia de debate** la existencia de ciclos seculares endógenos de dos o tres siglos en sociedades agrarias. Hay casos en los que la coincidencia de varias series es sugerente y hay críticas fuertes sobre periodización, selección de casos, número efectivo de ciclos y rivales climáticos o epidémicos. C048 y C082 presentan ambos lados.
+**Es materia de debate** la existencia de ciclos seculares endógenos de dos o tres siglos en sociedades agrarias. Hay casos en los que la coincidencia de varias series es sugerente y hay críticas fuertes sobre periodización, selección de casos, número efectivo de ciclos y rivales climáticos o epidémicos. [C048](../B08-teoria-estructural-demografica/C048-criticas-y-alternativas-teoricas.md) y [C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md) presentan ambos lados.
 
 **Es débil** la evidencia de ondas largas de período fijo, políticas o económicas, inferidas de series suavizadas y de unos pocos máximos. Es el terreno donde el efecto Slutzky-Yule y la elección posterior de fechas tienen más poder.
 
@@ -292,7 +280,7 @@ Sobre el forzante actúan, sin embargo, **propagadores internos con retardo**. E
 
 La minería del cobre ofrece la versión contemporánea: entre la decisión de desarrollar un yacimiento grande y su producción plena pueden pasar diez años o más, lo que hace a la oferta poco sensible en el corto plazo y propensa a llegar tarde. La política fiscal chilena de balance estructural, adoptada a comienzos de este siglo, puede leerse en el lenguaje de esta clase: es una regla que intenta que el gasto reaccione a una estimación de ingresos de largo plazo y no al ingreso corriente, es decir, que reduce la intensidad $k$ con que el fisco responde a una señal ruidosa.
 
-La educación superior ofrece un paralelo directo con los escribanos. La expansión de matrícula en carreras que tardan cinco o siete años en producir titulados, decidida por estudiantes y universidades mirando los salarios actuales, es una estructura candidata a sobrepaso. La región tiene registros administrativos de matrícula y titulación por carrera que permitirían contrastarla, y la pregunta conecta con la sobreproducción de élites de C045.
+La educación superior ofrece un paralelo directo con los escribanos. La expansión de matrícula en carreras que tardan cinco o siete años en producir titulados, decidida por estudiantes y universidades mirando los salarios actuales, es una estructura candidata a sobrepaso. La región tiene registros administrativos de matrícula y titulación por carrera que permitirían contrastarla, y la pregunta conecta con la sobreproducción de élites de [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md).
 
 ## 🛠️ Taller y ejercicios
 

@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** distinguir las tres explicaciones, pensar con qué indicador se mediría cada una y notar cuándo el indicador ya decidió quién gana.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En el suroccidente de la actual Colombia, entre 1809 y comienzos de la década de 1820, uno de los obstáculos más tenaces para los ejércitos republicanos fue una coalición realista en la que tuvieron un papel central comunidades indígenas de Pasto y personas esclavizadas y afrodescendientes de la costa pacífica y de la región de Popayán. Marcela Echeverri ha estudiado por qué poblaciones que parecían tener todas las razones para rebelarse contra el orden colonial combatieron en nombre del rey (Echeverri, 2016).
+
+Pásale al caso las tres teorías. Una lectura ingenua del **agravio** predice que los grupos más subordinados se alinearán contra el régimen que los subordina, y el caso la contradice. Una lectura informada del agravio responde que lo relevante era la amenaza sobre derechos concretos: para comunidades indígenas, la legislación colonial, con todo su peso, reconocía tierras comunales y autoridades propias que un liberalismo republicano prometía disolver; para personas esclavizadas, las élites locales patriotas podían ser sus propios amos, mientras que la justicia del rey ofrecía una vía de apelación y la guerra, una oportunidad de negociar la libertad.
+
+Una lectura por **codicia** o por incentivos selectivos subraya salarios, botín, exenciones, ascensos y promesas de manumisión, y encuentra apoyo en cómo se reclutó y se negoció. Una lectura por **oportunidad** pone el acento en el colapso de la autoridad central después de 1808, en la geografía montañosa y selvática que hacía sostenible la resistencia y en la existencia de estructuras locales capaces de movilizar.
+
+Las tres encuentran algo. Ese es precisamente el problema: si un caso bien documentado puede ser narrado por las tres, narrar no discrimina. Antes de seguir, escribe para cada teoría **un hecho que no podría acomodar**. Por ejemplo, ¿qué deberían haber hecho las comunidades de Pasto en 1820-1822, cuando la promesa monárquica cambió con la restauración de la Constitución de Cádiz, según cada una? Guarda tus respuestas para el taller.
+
 ## 🎯 Propósito
 
 ¿Por qué personas que comparten un Estado terminan matándose de manera organizada? Durante tres décadas, la respuesta cuantitativa se ha ordenado alrededor de tres palabras. **Agravio**: se rebelan porque se les ha tratado injustamente. **Codicia**: se rebelan porque la rebelión es rentable. **Oportunidad**: se rebelan cuando el Estado no puede impedírselo. Las tres tienen teoría, datos y defensores, y la manera en que se formulan decide en buena medida qué políticas parecen razonables después: reformar, cerrar el grifo de financiamiento o fortalecer la coerción.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Distinguir** explicaciones del inicio, de la organización rebelde y de la violencia contra civiles.
 7. **Analizar** el realismo popular en las independencias como caso para las tres teorías.
 
-**Prerrequisitos:** regresión y residuos (C021), panel y efectos fijos (C023), diseños cuasiexperimentales (C078) de manera recomendable y la clase de medición de guerras (C102). Para la evaluación predictiva, ayuda C088.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: indígenas y esclavizados por el rey | 20 |
-| 2 | Conceptos: agravio, codicia, oportunidad, escisión maestra, tasa base | 25 |
-| 3 | Desarrollo: la disputa, los diseños, lo que ocurre dentro | 45 |
-| 4 | Ejemplo trabajado: qué vale una alarma de guerra civil | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: matriz de predicciones | 15 |
-| Práctica | Café y petróleo en Python, más taller | 120 |
-
-## 🏛️ Caso de apertura
-
-En el suroccidente de la actual Colombia, entre 1809 y comienzos de la década de 1820, uno de los obstáculos más tenaces para los ejércitos republicanos fue una coalición realista en la que tuvieron un papel central comunidades indígenas de Pasto y personas esclavizadas y afrodescendientes de la costa pacífica y de la región de Popayán. Marcela Echeverri ha estudiado por qué poblaciones que parecían tener todas las razones para rebelarse contra el orden colonial combatieron en nombre del rey (Echeverri, 2016).
-
-Pásale al caso las tres teorías. Una lectura ingenua del **agravio** predice que los grupos más subordinados se alinearán contra el régimen que los subordina, y el caso la contradice. Una lectura informada del agravio responde que lo relevante era la amenaza sobre derechos concretos: para comunidades indígenas, la legislación colonial, con todo su peso, reconocía tierras comunales y autoridades propias que un liberalismo republicano prometía disolver; para personas esclavizadas, las élites locales patriotas podían ser sus propios amos, mientras que la justicia del rey ofrecía una vía de apelación y la guerra, una oportunidad de negociar la libertad.
-
-Una lectura por **codicia** o por incentivos selectivos subraya salarios, botín, exenciones, ascensos y promesas de manumisión, y encuentra apoyo en cómo se reclutó y se negoció. Una lectura por **oportunidad** pone el acento en el colapso de la autoridad central después de 1808, en la geografía montañosa y selvática que hacía sostenible la resistencia y en la existencia de estructuras locales capaces de movilizar.
-
-Las tres encuentran algo. Ese es precisamente el problema: si un caso bien documentado puede ser narrado por las tres, narrar no discrimina. Antes de seguir, escribe para cada teoría **un hecho que no podría acomodar**. Por ejemplo, ¿qué deberían haber hecho las comunidades de Pasto en 1820-1822, cuando la promesa monárquica cambió con la restauración de la Constitución de Cádiz, según cada una? Guarda tus respuestas para el taller.
+**Prerrequisitos:** regresión y residuos ([C021](../B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md)), panel y efectos fijos ([C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md)), diseños cuasiexperimentales ([C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md)) de manera recomendable y la clase de medición de guerras ([C102](../B14-guerra-revolucion-y-colapso/C102-medir-la-guerra.md)). Para la evaluación predictiva, ayuda [C088](../B10-agentes-redes-e-inteligencia-artificial/C088-aprendizaje-automatico-para-conflicto.md).
 
 ## 🧩 Conceptos clave
 
@@ -132,7 +120,7 @@ Las tres palabras del título omiten una pregunta previa. Aun con agravios, recu
 
 Estas dos respuestas generan predicciones que las variables habituales de un panel no contienen. Si domina la información, deberían ser más probables las guerras tras cambios súbitos que vuelven opaca la fuerza relativa —la caída de un patrón externo, la fractura del ejército, una sucesión disputada— y deberían terminar relativamente pronto, una vez que el combate revela quién puede qué. Si domina el compromiso, deberían ser más probables donde faltan árbitros capaces de hacer cumplir acuerdos y donde se espera que el equilibrio de fuerzas cambie con rapidez, y deberían ser largas, porque combatir no resuelve el problema que las inició.
 
-El caso de 1808 en la monarquía hispánica encaja de manera sugerente en la segunda descripción. La abdicación forzada y la crisis de autoridad eliminaron al árbitro que hacía creíbles los pactos entre cabildos, audiencias, comunidades, castas y corporaciones; después, cada oferta podía ser anulada por el siguiente cambio en la península, como ocurrió en 1814 con la restauración absolutista. Esto ayuda a entender la duración de la guerra mejor que una lista de agravios, que ya existían antes, o que la disponibilidad de botín, que no explica por qué fracasaron los armisticios. La misma lógica reaparece, en sentido inverso, cuando se estudia cómo se sale de una guerra en C109.
+El caso de 1808 en la monarquía hispánica encaja de manera sugerente en la segunda descripción. La abdicación forzada y la crisis de autoridad eliminaron al árbitro que hacía creíbles los pactos entre cabildos, audiencias, comunidades, castas y corporaciones; después, cada oferta podía ser anulada por el siguiente cambio en la península, como ocurrió en 1814 con la restauración absolutista. Esto ayuda a entender la duración de la guerra mejor que una lista de agravios, que ya existían antes, o que la disponibilidad de botín, que no explica por qué fracasaron los armisticios. La misma lógica reaparece, en sentido inverso, cuando se estudia cómo se sale de una guerra en [C109](../B14-guerra-revolucion-y-colapso/C109-salidas-de-la-crisis.md).
 
 ### Medición y predicción
 
@@ -226,7 +214,7 @@ América Latina incomoda a la versión étnica de la teoría del agravio y es te
 
 El Perú de Sendero Luminoso plantea otro problema: una organización con una ideología extremadamente rígida, surgida desde una universidad regional en Ayacucho, que encontró apoyos iniciales en agravios campesinos reales, ejerció una violencia masiva contra el propio campesinado y enfrentó la resistencia de comunidades organizadas en rondas, además de una represión estatal con crímenes graves. El volumen editado por Steve Stern sigue siendo una buena entrada a esa complejidad (Stern, 1998). Es un caso excelente para la distinción entre inicio, organización y violencia contra civiles: la respuesta a cada pregunta es diferente.
 
-Chile ofrece sobre todo guerras civiles decimonónicas breves entre élites con participación popular, en 1829-1830, 1851, 1859 y 1891, y un siglo XX sin guerra civil en el sentido en que la historiografía suele usar el término (cómo codifica 1973 cada base debe revisarse en su libro de códigos), aunque con un golpe y una dictadura cuya violencia fue estatal y unilateral. Esa distinción tiene consecuencias públicas. Describir 1973 como el desenlace de una «guerra interna» fue parte de la justificación de la dictadura; codificarlo como guerra civil en una base de datos reproduciría esa afirmación. La pregunta por si había dos partes armadas organizadas en combate sostenido tiene respuesta empírica, y la respuesta importa. El golpe se estudia en C106.
+Chile ofrece sobre todo guerras civiles decimonónicas breves entre élites con participación popular, en 1829-1830, 1851, 1859 y 1891, y un siglo XX sin guerra civil en el sentido en que la historiografía suele usar el término (cómo codifica 1973 cada base debe revisarse en su libro de códigos), aunque con un golpe y una dictadura cuya violencia fue estatal y unilateral. Esa distinción tiene consecuencias públicas. Describir 1973 como el desenlace de una «guerra interna» fue parte de la justificación de la dictadura; codificarlo como guerra civil en una base de datos reproduciría esa afirmación. La pregunta por si había dos partes armadas organizadas en combate sostenido tiene respuesta empírica, y la respuesta importa. El golpe se estudia en [C106](../B14-guerra-revolucion-y-colapso/C106-golpes-de-estado-y-quiebre-democratico.md).
 
 ## 🛠️ Taller y ejercicios
 

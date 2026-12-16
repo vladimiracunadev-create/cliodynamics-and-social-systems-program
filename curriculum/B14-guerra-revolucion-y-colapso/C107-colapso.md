@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** afirmar un colapso precisando qué institución se desintegró, en qué plazo y qué continuó, y evaluar explicaciones como la sequía.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En 1808, la monarquía hispánica gobernaba desde California hasta Chiloé. En 1826 conservaba en América poco más que Cuba y Puerto Rico. Como estructura de mando continental, con su aparato de virreyes, audiencias, cajas reales, transferencias fiscales entre regiones, monopolios y ascensos, se desintegró en menos de dos décadas. Jeremy Adelman ha insistido en que esa desintegración no puede leerse como el resultado de naciones ya formadas que rompen sus cadenas: la soberanía imperial se deshizo en un proceso en el que las propias alternativas nacionales fueron en gran medida un producto de la crisis (Adelman, 2006).
+
+¿Fue un colapso? Aplica la palabra a distintos sujetos. Del **sistema fiscal imperial** puede decirse con bastante seguridad que colapsó: dejaron de fluir las remesas, se fragmentaron las cajas, los monopolios se perdieron o cambiaron de manos. De la **complejidad política**, la respuesta es menos obvia: en lugar de un centro aparecieron varios Estados con ejércitos, haciendas, constituciones y burocracias, y en algunos lugares el aparato coercitivo creció. De la **economía**, depende de la región: hubo ruina minera severa en algunas zonas y expansión exportadora en otras. De la **sociedad**, en el sentido de la población, su lengua, su religión, sus redes de parentesco, sería absurdo.
+
+Haz ahora el ejercicio inverso. Imagina a un arqueólogo del año 4800 que excavara esa transición sin textos. Encontraría interrupciones en la construcción de ciertos edificios públicos, cambios en la moneda, fortificaciones, niveles de destrucción en algunas ciudades, continuidad rural abrumadora. ¿Qué escribiría? Quizá «colapso». Quizá no notaría nada. Y si tuviera además un núcleo de sedimento con una sequía datada en 1815 más o menos cuarenta años, sentiría una tentación muy fuerte.
+
+Antes de seguir, escribe qué tres evidencias querría tener ese arqueólogo para no atribuir al clima la caída del Imperio español. Son aproximadamente las que habría que exigir a los argumentos sobre el Bronce Final y sobre los mayas.
+
 ## 🎯 Propósito
 
 De todas las formas en que se rompe un orden político, el colapso es la que más fácilmente se cuenta mal. Ciudades abandonadas, palacios quemados y archivos que se interrumpen invitan a un relato total: una civilización llegó a su fin. Después, al mirar de cerca, aparecen personas que siguieron cultivando, aldeas que crecieron, lenguas que se siguieron hablando, ciudades vecinas que prosperaron y descendientes que hoy objetan haber sido declarados extintos. Algo se derrumbó. La tarea es decir qué.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Identificar** casos expuestos al mismo estrés que no colapsaron.
 7. **Aplicar** el concepto de colapso imperial a la monarquía hispánica en América sin trasladar el de colapso social.
 
-**Prerrequisitos:** periodización y escalas (C003), probabilidad e intervalos (C022), imperios y resiliencia (C062) y Mesoamérica antes de la conquista (C093). Ayuda conocer paleoclima (C110) y proxies arqueológicos (C074).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: un imperio que se derrumba y sociedades que no | 20 |
-| 2 | Conceptos: colapso político, complejidad, sincronía, persistencia | 25 |
-| 3 | Desarrollo: Tainter, Bronce Final, mayas, críticas | 45 |
-| 4 | Ejemplo trabajado: ¿vino antes la sequía? | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: la ficha de colapso | 15 |
-| Práctica | Sincronías espurias en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-En 1808, la monarquía hispánica gobernaba desde California hasta Chiloé. En 1826 conservaba en América poco más que Cuba y Puerto Rico. Como estructura de mando continental, con su aparato de virreyes, audiencias, cajas reales, transferencias fiscales entre regiones, monopolios y ascensos, se desintegró en menos de dos décadas. Jeremy Adelman ha insistido en que esa desintegración no puede leerse como el resultado de naciones ya formadas que rompen sus cadenas: la soberanía imperial se deshizo en un proceso en el que las propias alternativas nacionales fueron en gran medida un producto de la crisis (Adelman, 2006).
-
-¿Fue un colapso? Aplica la palabra a distintos sujetos. Del **sistema fiscal imperial** puede decirse con bastante seguridad que colapsó: dejaron de fluir las remesas, se fragmentaron las cajas, los monopolios se perdieron o cambiaron de manos. De la **complejidad política**, la respuesta es menos obvia: en lugar de un centro aparecieron varios Estados con ejércitos, haciendas, constituciones y burocracias, y en algunos lugares el aparato coercitivo creció. De la **economía**, depende de la región: hubo ruina minera severa en algunas zonas y expansión exportadora en otras. De la **sociedad**, en el sentido de la población, su lengua, su religión, sus redes de parentesco, sería absurdo.
-
-Haz ahora el ejercicio inverso. Imagina a un arqueólogo del año 4800 que excavara esa transición sin textos. Encontraría interrupciones en la construcción de ciertos edificios públicos, cambios en la moneda, fortificaciones, niveles de destrucción en algunas ciudades, continuidad rural abrumadora. ¿Qué escribiría? Quizá «colapso». Quizá no notaría nada. Y si tuviera además un núcleo de sedimento con una sequía datada en 1815 más o menos cuarenta años, sentiría una tentación muy fuerte.
-
-Antes de seguir, escribe qué tres evidencias querría tener ese arqueólogo para no atribuir al clima la caída del Imperio español. Son aproximadamente las que habría que exigir a los argumentos sobre el Bronce Final y sobre los mayas.
+**Prerrequisitos:** periodización y escalas ([C003](../B01-fundamentos-y-epistemologia/C003-periodizacion-y-escalas-temporales.md)), probabilidad e intervalos ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)), imperios y resiliencia ([C062](../B11-historia-comparada-america-latina-y-chile/C062-imperios-transformaciones-y-resiliencia.md)) y Mesoamérica antes de la conquista ([C093](../B11-historia-comparada-america-latina-y-chile/C093-mesoamerica-y-los-andes-antes-de-la-conquista.md)). Ayuda conocer paleoclima ([C110](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md)) y proxies arqueológicos ([C074](../B02-fuentes-historia-y-datos/C074-proxies-arqueologicos-y-paleodemograficos.md)).
 
 ## 🧩 Conceptos clave
 
@@ -138,7 +126,7 @@ Para estimar qué ocurrió con la gente se usan conteos de estructuras, superfic
 
 ### Frontera: los que no colapsaron
 
-Como en C061 y en C105, el dato que más falta es el caso negativo. Si sequías de magnitud comparable golpearon las mismas regiones en otros siglos sin desintegración política, la sequía no es suficiente y la pregunta pasa a ser qué había cambiado. Si sistemas vecinos con exposición similar siguieron en pie, la comparación entre ellos vale más que otro núcleo de sedimento. Un programa de investigación sobre colapso que muestree solo colapsos está estudiando la variable dependiente.
+Como en [C061](../B11-historia-comparada-america-latina-y-chile/C061-civilizaciones-antiguas-y-surgimiento-estatal.md) y en [C105](../B14-guerra-revolucion-y-colapso/C105-teorias-de-la-revolucion-en-cuatro-generaciones.md), el dato que más falta es el caso negativo. Si sequías de magnitud comparable golpearon las mismas regiones en otros siglos sin desintegración política, la sequía no es suficiente y la pregunta pasa a ser qué había cambiado. Si sistemas vecinos con exposición similar siguieron en pie, la comparación entre ellos vale más que otro núcleo de sedimento. Un programa de investigación sobre colapso que muestree solo colapsos está estudiando la variable dependiente.
 
 Un buen caso negativo se construye con la misma exigencia que el positivo. Requiere documentar que el estrés fue comparable en magnitud, duración y estación del año, que la unidad tenía una organización política del mismo orden y que la continuidad está atestiguada por evidencia positiva, como obras mantenidas, tributo registrado o sucesiones ininterrumpidas. La mera falta de noticias de una ruptura no sirve, porque los sistemas que caen suelen dejar de producir las fuentes que permitirían notarlo y los que no caen pueden simplemente no haber sido excavados con la misma intensidad.
 
@@ -168,7 +156,7 @@ Solo alrededor de **35 %** de la probabilidad cae en la ventana compatible con e
 
 **Paso 4. ¿Cuánto ayudaría mejorar una fecha?** Supongamos que puede financiarse una serie de dataciones que reduzca el error de la sequía de 40 a 10 años, manteniendo su media. La desviación de $D$ pasa a $\sqrt{100+900}\approx31{,}6$ y $P(D>0)=\Phi(0{,}95)\approx0{,}83$. Si en cambio se redujera a 10 el error del palacio, la desviación sería $\sqrt{1\,600+100}\approx41{,}2$ y $P(D>0)=\Phi(0{,}73)\approx0{,}77$. **Conviene invertir en la fecha más incierta.**
 
-**Paso 5. ¿Y si los errores están correlacionados?** Si ambas fechas se calibraron contra el mismo tramo problemático de la curva, sus errores pueden compartir signo, con correlación, digamos, de 0,6. La varianza de la diferencia es $1\,600+900-2(0{,}6)(40)(30)=1\,060$, la desviación 32,6 y $P(D>0)=\Phi(0{,}92)\approx0{,}82$. El error común se cancela en parte, como ocurría con los salarios en C063.
+**Paso 5. ¿Y si los errores están correlacionados?** Si ambas fechas se calibraron contra el mismo tramo problemático de la curva, sus errores pueden compartir signo, con correlación, digamos, de 0,6. La varianza de la diferencia es $1\,600+900-2(0{,}6)(40)(30)=1\,060$, la desviación 32,6 y $P(D>0)=\Phi(0{,}92)\approx0{,}82$. El error común se cancela en parte, como ocurría con los salarios en [C063](../B11-historia-comparada-america-latina-y-chile/C063-sociedades-medievales-y-modernas-tempranas.md).
 
 **Paso 6. Redactar.** «Con las dataciones disponibles, es más probable que la sequía precediera al abandono del palacio (probabilidad aproximada de 0,73 bajo errores normales independientes), pero la probabilidad de que lo precediera dentro de la ventana de 5 a 50 años que exige el mecanismo de agotamiento de reservas es de alrededor de 0,35. La precedencia no establecería por sí sola causalidad. La inversión más informativa sería refinar el inicio de la sequía».
 
@@ -229,7 +217,7 @@ La conclusión práctica es que la misma técnica de datación puede borrar una 
 
 América Latina ha sido un territorio privilegiado para los relatos de colapso: mayas, Teotihuacan, Tiwanaku, Wari, Moche. Varios han seguido la misma secuencia historiográfica: explicación ambiental fuerte a partir de un registro paleoclimático nuevo, popularización, y después crítica cronológica y arqueológica que muestra variación regional, continuidad y desajustes de fechas. Conocer esa secuencia es en sí mismo útil, porque permite anticipar qué preguntas hacerle al próximo anuncio.
 
-Para Chile, dos terrenos son especialmente fértiles. El primero es el norte, donde la influencia de Tiwanaku y su desaparición se han discutido en relación con sequías y con la reorganización de redes caravaneras, con poblaciones locales que no desaparecen cuando se apaga el centro altiplánico. El segundo es Chile central en tiempos históricos, con megasequías documentadas por anillos de árboles y fuentes escritas, caso conductor de B15. La pregunta por qué una sociedad atraviesa una sequía larga sin colapso político —incluida la sequía iniciada alrededor de 2010— es el caso negativo que la literatura sobre colapso antiguo necesita.
+Para Chile, dos terrenos son especialmente fértiles. El primero es el norte, donde la influencia de Tiwanaku y su desaparición se han discutido en relación con sequías y con la reorganización de redes caravaneras, con poblaciones locales que no desaparecen cuando se apaga el centro altiplánico. El segundo es Chile central en tiempos históricos, con megasequías documentadas por anillos de árboles y fuentes escritas, caso conductor de [B15](../B15-clima-ecologia-y-energia/README.md). La pregunta por qué una sociedad atraviesa una sequía larga sin colapso político —incluida la sequía iniciada alrededor de 2010— es el caso negativo que la literatura sobre colapso antiguo necesita.
 
 Y está el caso conductor de este bloque. Tulio Halperin Donghi mostró para el Río de la Plata cómo la guerra de independencia destruyó unos circuitos de poder y de riqueza, militarizó la sociedad y produjo una nueva élite política y nuevos modos de mando (Halperin Donghi, 1972). Leído con las herramientas de esta clase, es un caso ejemplar de ficha completa: colapso de un sistema fiscal y administrativo, contracción de ciertas regiones ligadas a la plata altoperuana, persistencia de gran parte de la sociedad rural y expansión posterior de otra economía. Ninguna de esas cuatro líneas puede borrarse para que las otras cuenten una historia más limpia.
 

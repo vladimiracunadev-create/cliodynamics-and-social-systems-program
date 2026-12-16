@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** decidir si aceptas, matizas o rechazas una afirmación predictiva, reconocer cuándo al modelo se le coló la respuesta y distinguir predecir de explicar.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Las inscripciones griegas en piedra llegan a menudo rotas, sin lugar seguro de procedencia y con dataciones que abarcan siglos. Un equipo formado por especialistas en aprendizaje automático y epigrafistas entrenó una red neuronal profunda, llamada Ithaca, sobre decenas de miles de inscripciones digitalizadas para tres tareas: proponer restauraciones de texto perdido, atribuir la inscripción a una región y estimar su fecha (Assael et al., 2022).
+
+El diseño de la evaluación es lo que hace útil el caso para una clase. Para medir restauración se ocultan caracteres de inscripciones cuyo texto se conoce y se compara la propuesta con el original. Para medir datación se compara la estimación con los intervalos asignados por especialistas, sobre inscripciones que el modelo no vio durante el entrenamiento. Y se compara el desempeño de historiadores trabajando solos, del modelo solo y de historiadores asistidos por el modelo. Los autores reportan que la combinación de especialista y modelo supera con claridad a cada uno por separado en la tarea de restauración.
+
+Ahora hagamos el ejercicio de auditoría, sin ánimo de demolición. ¿Qué es la «verdad» contra la que se evalúa la fecha? Es la datación asignada por la epigrafía moderna, que a veces se apoyó en rasgos formales del propio texto. El modelo puede estar aprendiendo a reproducir los criterios de los editores, lo cual es útil y es distinto de recuperar la fecha real. ¿Qué pasa con inscripciones casi idénticas, fórmulas repetidas en decretos o epitafios? Si una queda en entrenamiento y su gemela en prueba, parte del acierto es memoria. ¿Qué pasa con regiones poco representadas en el corpus digitalizado? Un promedio alto puede esconder un desempeño pobre justo donde se necesita ayuda.
+
+Estas tres preguntas (qué es la etiqueta, qué se filtró y para quién funciona) recorren toda la clase. En el laboratorio de sociedad artificial del bloque tienen una ventaja pedagógica: allí conocemos la verdad porque la generamos nosotros. Podemos fabricar un pasado sintético, meterle una fuga a propósito y medir cuánto engaña.
+
 ## 🎯 Propósito
 
 Un equipo entrena un clasificador sobre una base de datos de provincias coloniales y anuncia que predice con un 94 % de acierto dónde hubo rebeliones. La cifra puede ser verdadera y no significar nada. Si solo el 6 % de las provincias-año tuvo una rebelión, un programa que responda siempre «no» acierta el 94 %. Si entre las variables figura el gasto militar registrado ese mismo año, el modelo puede estar leyendo la respuesta. Si las provincias de prueba son vecinas inmediatas de las de entrenamiento, puede estar recordando en vez de generalizar. Ninguno de estos problemas se ve en la cifra.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Redactar** una ficha de datos y una ficha de modelo breves para un proyecto histórico.
 7. **Argumentar** cuándo un modelo simple e interpretable es preferible a uno flexible.
 
-**Prerrequisitos:** regresión lineal y residuos (C021), series temporales y validación (C024) y valores faltantes y certeza (C010). La aplicación especializada a conflicto armado se desarrolla en C088 y el uso de modelos de lenguaje en C089.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: la red que restaura inscripciones griegas | 20 |
-| 2 | Conceptos: generalización, fuga, línea base, desbalance, calibración | 25 |
-| 3 | Desarrollo: dos culturas, tarea, validación, métricas, documentación, frontera | 45 |
-| 4 | Ejemplo trabajado: una matriz de confusión con consecuencias | 25 |
-| 5 | Balance de evidencia y lectura desde Chile | 20 |
-| 6 | Cierre: la evaluación dentro del laboratorio | 15 |
-| Práctica | Fuga temporal en datos sintéticos y taller de auditoría | 120 |
-
-## 🏛️ Caso de apertura
-
-Las inscripciones griegas en piedra llegan a menudo rotas, sin lugar seguro de procedencia y con dataciones que abarcan siglos. Un equipo formado por especialistas en aprendizaje automático y epigrafistas entrenó una red neuronal profunda, llamada Ithaca, sobre decenas de miles de inscripciones digitalizadas para tres tareas: proponer restauraciones de texto perdido, atribuir la inscripción a una región y estimar su fecha (Assael et al., 2022).
-
-El diseño de la evaluación es lo que hace útil el caso para una clase. Para medir restauración se ocultan caracteres de inscripciones cuyo texto se conoce y se compara la propuesta con el original. Para medir datación se compara la estimación con los intervalos asignados por especialistas, sobre inscripciones que el modelo no vio durante el entrenamiento. Y se compara el desempeño de historiadores trabajando solos, del modelo solo y de historiadores asistidos por el modelo. Los autores reportan que la combinación de especialista y modelo supera con claridad a cada uno por separado en la tarea de restauración.
-
-Ahora hagamos el ejercicio de auditoría, sin ánimo de demolición. ¿Qué es la «verdad» contra la que se evalúa la fecha? Es la datación asignada por la epigrafía moderna, que a veces se apoyó en rasgos formales del propio texto. El modelo puede estar aprendiendo a reproducir los criterios de los editores, lo cual es útil y es distinto de recuperar la fecha real. ¿Qué pasa con inscripciones casi idénticas, fórmulas repetidas en decretos o epitafios? Si una queda en entrenamiento y su gemela en prueba, parte del acierto es memoria. ¿Qué pasa con regiones poco representadas en el corpus digitalizado? Un promedio alto puede esconder un desempeño pobre justo donde se necesita ayuda.
-
-Estas tres preguntas (qué es la etiqueta, qué se filtró y para quién funciona) recorren toda la clase. En el laboratorio de sociedad artificial del bloque tienen una ventaja pedagógica: allí conocemos la verdad porque la generamos nosotros. Podemos fabricar un pasado sintético, meterle una fuga a propósito y medir cuánto engaña.
+**Prerrequisitos:** regresión lineal y residuos ([C021](../B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md)), series temporales y validación ([C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)) y valores faltantes y certeza ([C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md)). La aplicación especializada a conflicto armado se desarrolla en [C088](../B10-agentes-redes-e-inteligencia-artificial/C088-aprendizaje-automatico-para-conflicto.md) y el uso de modelos de lenguaje en [C089](../B10-agentes-redes-e-inteligencia-artificial/C089-modelos-de-lenguaje-como-asistentes-de-codificacion-historica.md).
 
 ## 🧩 Conceptos clave
 
@@ -167,7 +155,7 @@ Un modelo sin documentación es inauditable, y un conjunto de datos sin document
 
 Ese último punto conecta con la gobernanza. Cuando los datos conciernen a pueblos indígenas, los principios CARE (beneficio colectivo, autoridad para controlar, responsabilidad y ética) complementan la orientación de apertura con la exigencia de que las comunidades tengan voz sobre usos y accesos (Carroll et al., 2020). Entrenar un clasificador sobre registros de misiones o de reducciones es un uso, y puede no ser un uso autorizado aunque los documentos sean consultables.
 
-La frontera actual está en los modelos preentrenados de gran tamaño. Complican la separación entre entrenamiento y prueba de una manera nueva: es posible que el modelo haya visto, durante su preentrenamiento, el texto de la prueba o la historiografía que contiene la respuesta. Predecir «sin mirar» si hubo una revolución en 1848 con un sistema que leyó miles de libros sobre 1848 carece de sentido. Este problema de contaminación se retoma en C089.
+La frontera actual está en los modelos preentrenados de gran tamaño. Complican la separación entre entrenamiento y prueba de una manera nueva: es posible que el modelo haya visto, durante su preentrenamiento, el texto de la prueba o la historiografía que contiene la respuesta. Predecir «sin mirar» si hubo una revolución en 1848 con un sistema que leyó miles de libros sobre 1848 carece de sentido. Este problema de contaminación se retoma en [C089](../B10-agentes-redes-e-inteligencia-artificial/C089-modelos-de-lenguaje-como-asistentes-de-codificacion-historica.md).
 
 ## 🧮 Ejemplo trabajado
 
@@ -346,7 +334,7 @@ Por eso la tasa base es la referencia natural. Nótese que usar la tasa *del con
 
 **Omitir la línea base.** Un número de desempeño sin comparación no informa. La tasa histórica y la persistencia deben aparecer en la misma tabla.
 
-**Interpretar importancias como efectos.** Las medidas de importancia describen de qué se sirve el modelo para predecir. La pregunta por qué pasaría si se interviniera la variable requiere otro diseño (C078).
+**Interpretar importancias como efectos.** Las medidas de importancia describen de qué se sirve el modelo para predecir. La pregunta por qué pasaría si se interviniera la variable requiere otro diseño ([C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md)).
 
 **Reportar solo el promedio.** Si el desempeño se concentra en los casos bien documentados, el promedio oculta el hallazgo principal.
 

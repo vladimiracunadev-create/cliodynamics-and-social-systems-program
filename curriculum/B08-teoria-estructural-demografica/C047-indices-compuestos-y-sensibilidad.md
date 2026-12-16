@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** construir un índice compuesto, probarlo con otras decisiones razonables y señalar cuál de esas decisiones es la que mueve la conclusión.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+El caso es una situación construida para la clase, sobre el caso conductor del bloque. Dos equipos reciben el encargo de estimar la tensión estructural en Inglaterra entre 1580 y 1650. Se les entregan las mismas fuentes publicadas: una serie de población, series de precios y salarios, recuentos de admisiones a instituciones de enseñanza y estimaciones de ingresos de la Corona. Ambos leen a Goldstone y ambos se proponen construir un indicador de tensión política con tres factores (Goldstone, 1991).
+
+El primer equipo mide el componente popular con jornales diarios de la construcción deflactados por una canasta, mide el de élites con admisiones totales a universidades e Inns of Court y mide el fiscal con la razón entre gasto e ingreso ordinario. Normaliza cada serie dividiéndola por su valor en 1580, multiplica los tres factores y suaviza con una media móvil centrada de once años. Su curva sube casi sin interrupción y alcanza su máximo alrededor de 1640.
+
+El segundo equipo mide el componente popular con un ingreso anual que incorpora cambios en días trabajados, mide el de élites con admisiones por cada mil jóvenes y mide el fiscal con servicio de obligaciones sobre ingresos. Normaliza por mínimo y máximo, promedia los tres componentes y no suaviza. Su curva tiene un máximo en la década de 1590, con sus malas cosechas y su guerra, desciende, y vuelve a subir a fines de la década de 1630 sin superar claramente el nivel anterior.
+
+Ninguno cometió un error de cálculo. Ninguno tomó una decisión absurda. El primero escribirá que la teoría anticipa la guerra civil. El segundo escribirá que el indicador produce una falsa alarma de magnitud comparable medio siglo antes, en una década que terminó sin ruptura del Estado.
+
+La discrepancia es el objeto de esta clase. La pregunta productiva deja de ser cuál de los dos tiene razón y pasa a ser: **de las decisiones en que difieren, ¿cuál o cuáles explican que sus conclusiones difieran?** Antes de continuar, haz una apuesta por escrito. Ordena de mayor a menor influencia estas cinco: serie salarial, denominador de admisiones, normalización, regla de agregación, suavizado. Al final de la práctica tendrás un procedimiento para comprobar apuestas de este tipo.
+
 ## 🎯 Propósito
 
 Las tres clases anteriores construyeron los componentes de la teoría estructural-demográfica: potencial de movilización popular, competencia de élites y estrés fiscal. Esta se ocupa del momento en que alguien los junta en un solo número, dibuja una curva que sube antes de una revolución y la muestra en una conferencia.
@@ -31,7 +43,7 @@ Ese momento es peligroso por una razón técnica. Entre las series originales y 
 
 La decisión de investigación que esta clase habilita es: **publicar un índice compuesto junto con la evidencia de cuánto dependen sus conclusiones de las decisiones con que fue construido, e identificar qué decisión concentra esa dependencia**. Las herramientas son conocidas: normalización explícita, comparación de reglas de agregación, análisis de incertidumbre por muestreo del espacio de especificaciones y análisis de sensibilidad para atribuir la variación a sus fuentes.
 
-La clase es de método y sirve fuera del bloque. Todo lo que aquí se aplica a un indicador de tensión política vale para un índice de capacidad estatal, de complejidad social o de vulnerabilidad climática. Presupone C016, donde se introduce la normalización, y prepara C048, donde el índice se enfrenta a resultados.
+La clase es de método y sirve fuera del bloque. Todo lo que aquí se aplica a un indicador de tensión política vale para un índice de capacidad estatal, de complejidad social o de vulnerabilidad climática. Presupone [C016](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md), donde se introduce la normalización, y prepara [C048](../B08-teoria-estructural-demografica/C048-criticas-y-alternativas-teoricas.md), donde el índice se enfrenta a resultados.
 
 ## 📋 Resultados de aprendizaje
 
@@ -45,31 +57,7 @@ Al finalizar la clase podrás:
 6. **Detectar** la fuga de información futura en normalizaciones y suavizados.
 7. **Redactar** una ficha de índice que permita a un tercero reproducirlo y atacarlo.
 
-**Prerrequisitos:** C043 a C046; normalización e índices (C016); estadística descriptiva (C019). Ayuda haber visto Monte Carlo e incertidumbre (C053), aunque no es indispensable.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: dos equipos, una Inglaterra, dos curvas | 20 |
-| 2 | Conceptos: compensabilidad, normalización, incertidumbre, sensibilidad | 25 |
-| 3 | Desarrollo: tradición, cadena, agregación, validación, frontera | 45 |
-| 4 | Ejemplo trabajado: tres años ficticios y un orden que se invierte | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: entrega de la ficha de índice | 15 |
-| Práctica | Multiverso de índices en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-El caso es una situación construida para la clase, sobre el caso conductor del bloque. Dos equipos reciben el encargo de estimar la tensión estructural en Inglaterra entre 1580 y 1650. Se les entregan las mismas fuentes publicadas: una serie de población, series de precios y salarios, recuentos de admisiones a instituciones de enseñanza y estimaciones de ingresos de la Corona. Ambos leen a Goldstone y ambos se proponen construir un indicador de tensión política con tres factores (Goldstone, 1991).
-
-El primer equipo mide el componente popular con jornales diarios de la construcción deflactados por una canasta, mide el de élites con admisiones totales a universidades e Inns of Court y mide el fiscal con la razón entre gasto e ingreso ordinario. Normaliza cada serie dividiéndola por su valor en 1580, multiplica los tres factores y suaviza con una media móvil centrada de once años. Su curva sube casi sin interrupción y alcanza su máximo alrededor de 1640.
-
-El segundo equipo mide el componente popular con un ingreso anual que incorpora cambios en días trabajados, mide el de élites con admisiones por cada mil jóvenes y mide el fiscal con servicio de obligaciones sobre ingresos. Normaliza por mínimo y máximo, promedia los tres componentes y no suaviza. Su curva tiene un máximo en la década de 1590, con sus malas cosechas y su guerra, desciende, y vuelve a subir a fines de la década de 1630 sin superar claramente el nivel anterior.
-
-Ninguno cometió un error de cálculo. Ninguno tomó una decisión absurda. El primero escribirá que la teoría anticipa la guerra civil. El segundo escribirá que el indicador produce una falsa alarma de magnitud comparable medio siglo antes, en una década que terminó sin ruptura del Estado.
-
-La discrepancia es el objeto de esta clase. La pregunta productiva deja de ser cuál de los dos tiene razón y pasa a ser: **de las decisiones en que difieren, ¿cuál o cuáles explican que sus conclusiones difieran?** Antes de continuar, haz una apuesta por escrito. Ordena de mayor a menor influencia estas cinco: serie salarial, denominador de admisiones, normalización, regla de agregación, suavizado. Al final de la práctica tendrás un procedimiento para comprobar apuestas de este tipo.
+**Prerrequisitos:** [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md) a [C046](../B08-teoria-estructural-demografica/C046-estres-estatal.md); normalización e índices ([C016](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md)); estadística descriptiva ([C019](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md)). Ayuda haber visto Monte Carlo e incertidumbre ([C053](../B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md)), aunque no es indispensable.
 
 ## 🧩 Conceptos clave
 
@@ -161,7 +149,7 @@ El análisis de sensibilidad responde a la pregunta «¿depende mi conclusión d
 
 Considérese un índice cuyos tres componentes tienen tendencia creciente por la sola razón de que la población creció y ninguno fue bien normalizado por tamaño. Será extraordinariamente robusto: con cualquier peso y cualquier agregación subirá. Será robustamente un indicador de tamaño demográfico. La prueba contra este problema es de **validez discriminante**: compararlo con un índice trivial construido solo con población o solo con el tiempo, y exigir que añada algo.
 
-La segunda frontera es la **validez predictiva**. Un índice de tensión debe ordenar mejor que el azar, y mejor que alternativas simples, los periodos que terminan en crisis, con evaluación fuera de la muestra usada para diseñarlo. En los estudios de conflicto se ha mostrado que variables estadísticamente significativas pueden mejorar muy poco la predicción (Ward et al., 2010). Ese contraste se desarrolla en C048.
+La segunda frontera es la **validez predictiva**. Un índice de tensión debe ordenar mejor que el azar, y mejor que alternativas simples, los periodos que terminan en crisis, con evaluación fuera de la muestra usada para diseñarlo. En los estudios de conflicto se ha mostrado que variables estadísticamente significativas pueden mejorar muy poco la predicción (Ward et al., 2010). Ese contraste se desarrolla en [C048](../B08-teoria-estructural-demografica/C048-criticas-y-alternativas-teoricas.md).
 
 La tercera es el problema de la **ramificación dependiente de los datos**. Andrew Gelman y Eric Loken describieron cómo un investigador que ejecuta un solo análisis, de buena fe, puede haber elegido entre muchos posibles mirando los datos, sin advertirlo (Gelman y Loken, 2014). El multiverso mitiga este riesgo solo en parte, porque quien define el conjunto de especificaciones también conoce el desenlace. El remedio más fuerte es fijar el conjunto por escrito antes de calcular, o encargarlo a alguien ciego a las fechas de las crisis, por ejemplo entregándole series con los años desplazados.
 
@@ -293,7 +281,7 @@ Para un indicador estructural-demográfico chileno aparecen tres problemas espec
 
 El segundo es la **elección del año base**. Normalizar por 1920, por 1970 o por 1990 significa tomar como normalidad, respectivamente, la antesala de la crisis salitrera, una economía en vísperas de un quiebre democrático o el final de una dictadura. Ninguna es neutral, y un índice en razón a la base heredará esa elección.
 
-El tercero es **político**. Un índice de «tensión estructural» para un país latinoamericano actual, publicado con un solo número y sin banda de especificaciones, puede ser usado para alarmar a mercados, para justificar estados de excepción o para descalificar una movilización legítima. La obligación de mostrar la sensibilidad es aquí también una obligación ética, en la línea de C006. Una regla práctica razonable: ningún índice de riesgo político sobre un país vivo se publica sin su tasa de falsas alarmas histórica y sin la lista de decisiones que cambiarían su color.
+El tercero es **político**. Un índice de «tensión estructural» para un país latinoamericano actual, publicado con un solo número y sin banda de especificaciones, puede ser usado para alarmar a mercados, para justificar estados de excepción o para descalificar una movilización legítima. La obligación de mostrar la sensibilidad es aquí también una obligación ética, en la línea de [C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md). Una regla práctica razonable: ningún índice de riesgo político sobre un país vivo se publica sin su tasa de falsas alarmas histórica y sin la lista de decisiones que cambiarían su color.
 
 ## 🛠️ Taller y ejercicios
 

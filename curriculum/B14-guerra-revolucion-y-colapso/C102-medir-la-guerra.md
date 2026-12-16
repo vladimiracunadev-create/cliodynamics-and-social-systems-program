@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** elegir y reportar una estimación de muertes diciendo qué incluye, cómo se obtuvo y qué incertidumbre tiene.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+El caso conductor de este bloque son las independencias hispanoamericanas, que fueron a la vez guerra internacional, guerra civil, revolución y colapso imperial. Hagamos la primera pregunta: ¿cuántas personas murieron?
+
+Tomemos Venezuela y la Nueva Granada entre 1810 y 1823. Hubo batallas entre formaciones regulares, de las que se conservan partes de oficiales con cifras de bajas propias y enemigas, redactados por quien tenía razones para reducir unas y aumentar otras. Hubo ejecuciones de prisioneros y de civiles por ambos bandos, en particular durante la fase abierta por el decreto de guerra a muerte firmado por Bolívar en 1813. Hubo saqueos, levas forzadas, marchas en las que se murió de hambre, frío o enfermedad, epidemias favorecidas por los desplazamientos, un terremoto en 1812 en plena guerra y una caída de la producción que golpeó la alimentación. Hubo deserción y huida, que hacen desaparecer personas de los padrones sin que hayan muerto. Clément Thibaud ha mostrado cuánto cambiaron además los propios ejércitos, de milicias locales a fuerzas profesionalizadas, con composiciones y mortalidades muy distintas según el momento (Thibaud, 2003).
+
+Ahora supón que un manual afirma que «la guerra costó a Venezuela una cuarta parte de su población». Esa clase de cifra suele obtenerse comparando recuentos o estimaciones demográficas anteriores y posteriores. Hazle preguntas. ¿Es pérdida de población, que incluye emigración y nacimientos que no ocurrieron, o son muertes? ¿Se atribuye a la guerra la mortalidad del terremoto? ¿Qué cobertura tenía cada recuento? ¿Se compara el mismo territorio?
+
+Y supón que otro autor, sumando partes de batalla, obtiene una cifra muchas veces menor y concluye que la guerra fue poco letal. Tampoco miente necesariamente: está contando otra cosa, con una fuente que solo ve soldados en días de combate.
+
+Antes de seguir, escribe las cuatro cifras que querrías tener para este conflicto, definidas con precisión, y junto a cada una la fuente con la que intentarías estimarla. Marca cuáles crees que no podrán estimarse nunca. Esa marca también es un resultado.
+
 ## 🎯 Propósito
 
 Este bloque trata de cómo se rompen los órdenes políticos y cómo se vuelven a armar. Empieza por contar muertos porque casi todo lo que sigue depende de esa operación: si las guerras civiles son más letales en ciertas condiciones, si la violencia disminuye, si un pacto de paz funcionó, si una distribución de tamaños tiene cola pesada. Y porque contar muertos es un problema moral antes que estadístico. Cada unidad de la tabla fue una persona, hay familias que todavía buscan a algunas de ellas y la cifra que se publique puede ser usada para reconocer, para reparar o para negar.
@@ -43,31 +55,7 @@ Al finalizar la clase podrás:
 6. **Aplicar** la distinción entre tipos de muerte a las guerras de independencia hispanoamericanas.
 7. **Redactar** una cifra con su definición, su rango, su método y su fuente.
 
-**Prerrequisitos:** fuentes primarias y secundarias (C007), valores faltantes y certeza (C010), probabilidad, inferencia e intervalos (C022) y la discusión sobre soberanía y daño en C094.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: los muertos de la Guerra a Muerte | 20 |
-| 2 | Conceptos: cuatro cifras, umbral, exceso, captura y recaptura | 25 |
-| 3 | Desarrollo: bases, encuestas, sistemas múltiples, controversias | 45 |
-| 4 | Ejemplo trabajado: dos listas y una estimación | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: reglas de redacción | 15 |
-| Práctica | Dependencia entre listas en Python y taller de auditoría | 120 |
-
-## 🏛️ Caso de apertura
-
-El caso conductor de este bloque son las independencias hispanoamericanas, que fueron a la vez guerra internacional, guerra civil, revolución y colapso imperial. Hagamos la primera pregunta: ¿cuántas personas murieron?
-
-Tomemos Venezuela y la Nueva Granada entre 1810 y 1823. Hubo batallas entre formaciones regulares, de las que se conservan partes de oficiales con cifras de bajas propias y enemigas, redactados por quien tenía razones para reducir unas y aumentar otras. Hubo ejecuciones de prisioneros y de civiles por ambos bandos, en particular durante la fase abierta por el decreto de guerra a muerte firmado por Bolívar en 1813. Hubo saqueos, levas forzadas, marchas en las que se murió de hambre, frío o enfermedad, epidemias favorecidas por los desplazamientos, un terremoto en 1812 en plena guerra y una caída de la producción que golpeó la alimentación. Hubo deserción y huida, que hacen desaparecer personas de los padrones sin que hayan muerto. Clément Thibaud ha mostrado cuánto cambiaron además los propios ejércitos, de milicias locales a fuerzas profesionalizadas, con composiciones y mortalidades muy distintas según el momento (Thibaud, 2003).
-
-Ahora supón que un manual afirma que «la guerra costó a Venezuela una cuarta parte de su población». Esa clase de cifra suele obtenerse comparando recuentos o estimaciones demográficas anteriores y posteriores. Hazle preguntas. ¿Es pérdida de población, que incluye emigración y nacimientos que no ocurrieron, o son muertes? ¿Se atribuye a la guerra la mortalidad del terremoto? ¿Qué cobertura tenía cada recuento? ¿Se compara el mismo territorio?
-
-Y supón que otro autor, sumando partes de batalla, obtiene una cifra muchas veces menor y concluye que la guerra fue poco letal. Tampoco miente necesariamente: está contando otra cosa, con una fuente que solo ve soldados en días de combate.
-
-Antes de seguir, escribe las cuatro cifras que querrías tener para este conflicto, definidas con precisión, y junto a cada una la fuente con la que intentarías estimarla. Marca cuáles crees que no podrán estimarse nunca. Esa marca también es un resultado.
+**Prerrequisitos:** fuentes primarias y secundarias ([C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md)), valores faltantes y certeza ([C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md)), probabilidad, inferencia e intervalos ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)) y la discusión sobre soberanía y daño en [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md).
 
 ## 🧩 Conceptos clave
 
@@ -137,9 +125,9 @@ Para un estudiante, lo importante es localizar el desacuerdo. Nadie en esa discu
 
 ### Frontera: comparar en el tiempo
 
-Las series largas de muertes en guerra agregan un problema. La cobertura de las fuentes mejora con el tiempo, las definiciones se diseñaron mirando ciertos siglos y el denominador, la población mundial o nacional, es a su vez una reconstrucción. Una tendencia descendente en muertes por habitante puede combinar pacificación, mejora de la medicina militar —que convierte muertos en heridos— y cambios en qué se llama guerra. El debate sobre la disminución de la violencia se audita en C119, y la forma de la distribución de tamaños, en C103. Ambos heredan todo lo visto aquí.
+Las series largas de muertes en guerra agregan un problema. La cobertura de las fuentes mejora con el tiempo, las definiciones se diseñaron mirando ciertos siglos y el denominador, la población mundial o nacional, es a su vez una reconstrucción. Una tendencia descendente en muertes por habitante puede combinar pacificación, mejora de la medicina militar —que convierte muertos en heridos— y cambios en qué se llama guerra. El debate sobre la disminución de la violencia se audita en [C119](../B16-replicaciones-y-controversias/C119-ha-disminuido-la-violencia-pinker-cirillo-y-taleb-y-sus-criticos.md), y la forma de la distribución de tamaños, en [C103](../B14-guerra-revolucion-y-colapso/C103-la-distribucion-de-tamanos-de-las-guerras.md). Ambos heredan todo lo visto aquí.
 
-Una última frontera es el uso de modelos de lenguaje y de extracción automática para codificar eventos desde prensa. Aumentan la cobertura y pueden aumentar los sesgos de la prensa a escala industrial. La validación contra una muestra codificada por personas con conocimiento local, discutida en C089, deja de ser opcional.
+Una última frontera es el uso de modelos de lenguaje y de extracción automática para codificar eventos desde prensa. Aumentan la cobertura y pueden aumentar los sesgos de la prensa a escala industrial. La validación contra una muestra codificada por personas con conocimiento local, discutida en [C089](../B10-agentes-redes-e-inteligencia-artificial/C089-modelos-de-lenguaje-como-asistentes-de-codificacion-historica.md), deja de ser opcional.
 
 ### Combatientes, civiles y la frontera entre ambos
 

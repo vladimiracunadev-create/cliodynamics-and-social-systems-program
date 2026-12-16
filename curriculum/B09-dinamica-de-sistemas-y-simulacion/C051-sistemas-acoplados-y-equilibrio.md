@@ -23,42 +23,6 @@
 > **Al terminar vas a poder** tomar la frase «ese orden era estable» y convertirla en una afirmación que se pueda comprobar en un modelo y contrastar con la historia.
 <!-- /intro -->
 
-## 🎯 Propósito
-
-«Equilibrio» es una de las palabras más cargadas de las ciencias sociales. Se habla de equilibrio de poder, de equilibrio fiscal, de equilibrio entre élites, de un orden que se mantuvo en equilibrio durante un siglo. En cada uso se sugiere algo distinto: que nada cambiaba, que las fuerzas se compensaban, que el sistema habría vuelto allí tras un golpe, o simplemente que el autor aprueba el estado de cosas. Esta clase separa esas afirmaciones, porque en un modelo son proposiciones diferentes que se demuestran de maneras diferentes.
-
-Cuando dos variables se influyen mutuamente, preguntar dónde puede quedarse quieto el sistema es el primer análisis que vale la pena hacer, y suele ser posible hacerlo con lápiz y papel antes de simular nada. La segunda pregunta es qué ocurre si se lo aparta un poco de allí. La tercera, menos conocida y muy relevante para la historia, es qué ocurre *en el camino de vuelta*: un sistema puede ser estable y amplificar una perturbación durante décadas antes de disolverla.
-
-La decisión de investigación que esta clase habilita es esta: **ante la afirmación de que un orden social era estable o inestable, traducirla a una proposición sobre equilibrios y perturbaciones que pueda comprobarse en un modelo, y decir qué observación histórica distinguiría estabilidad de mera quietud**. Al terminar deberías poder dibujar un plano de fases con sus nulclinas, calcular equilibrios, clasificar su estabilidad local con la traza y el determinante de la matriz jacobiana, y redactar qué autoriza y qué no autoriza ese cálculo.
-
-Dentro del caso del bloque, este es el momento de interrogar el modelo de ciclo secular construido en C049: antes de admirar sus oscilaciones, hay que saber alrededor de qué oscila y por qué.
-
-## 📋 Resultados de aprendizaje
-
-Al finalizar la clase podrás:
-
-1. **Escribir** un sistema de dos ecuaciones diferenciales acopladas a partir de un argumento de interdependencia.
-2. **Construir** nulclinas y localizar equilibrios como sus intersecciones.
-3. **Linealizar** el sistema alrededor de un equilibrio calculando la matriz jacobiana.
-4. **Clasificar** equilibrios en nodos, focos, sillas y centros mediante traza y determinante.
-5. **Calcular** tiempos característicos de retorno y períodos de oscilaciones amortiguadas.
-6. **Reconocer** el crecimiento transitorio en sistemas asintóticamente estables y sus implicaciones para la lectura de series cortas.
-7. **Distinguir** en un texto histórico entre quietud observada, compensación de fuerzas y estabilidad frente a perturbaciones.
-
-**Prerrequisitos:** matrices (C018), dinámica de sistemas (C049) e integración numérica (C050). Se usan derivadas parciales a nivel elemental y la fórmula de la ecuación cuadrática.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: la paz armada entre dos vecinos | 20 |
-| 2 | Conceptos: nulclina, equilibrio, jacobiano, resiliencia | 25 |
-| 3 | Desarrollo: plano de fases, linealización, clasificación, transitorios | 45 |
-| 4 | Ejemplo trabajado: tributo y guarnición en una provincia ficticia | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del informe de estabilidad | 15 |
-| Práctica | Autovalores y trayectorias en Python; taller de lectura | 120 |
-
 ## 🏛️ Caso de apertura
 
 Lewis Fry Richardson, meteorólogo, pionero de la predicción numérica del tiempo y cuáquero, dedicó buena parte de su vida a intentar entender matemáticamente por qué los Estados van a la guerra. Su obra *Arms and Insecurity*, publicada de manera póstuma (Richardson, 1960), contiene uno de los sistemas acoplados más famosos de las ciencias sociales.
@@ -76,6 +40,30 @@ Con esto se pueden hacer preguntas que en prosa serían interminables. ¿Puede e
 Ahora piensa en un observador que mira dos décadas de presupuestos militares planos. ¿Puede concluir que la relación entre los dos países era estable? **No.** Un equilibrio inestable también es un equilibrio: mientras nada empuje, los gastos se quedan quietos. La diferencia solo se revela ante una perturbación. Y piensa en el caso opuesto: otro observador ve que, tras un incidente fronterizo, ambos presupuestos suben con fuerza durante ocho años. ¿Puede concluir que la relación era inestable? **Tampoco**, como verás: algunos sistemas estables amplifican mucho antes de volver.
 
 El caso fija el programa de la clase. Quietud, equilibrio y estabilidad son tres cosas. La primera es una propiedad de la serie observada, la segunda es una propiedad de las ecuaciones en un punto y la tercera es una propiedad de cómo responden las ecuaciones cerca de ese punto.
+
+## 🎯 Propósito
+
+«Equilibrio» es una de las palabras más cargadas de las ciencias sociales. Se habla de equilibrio de poder, de equilibrio fiscal, de equilibrio entre élites, de un orden que se mantuvo en equilibrio durante un siglo. En cada uso se sugiere algo distinto: que nada cambiaba, que las fuerzas se compensaban, que el sistema habría vuelto allí tras un golpe, o simplemente que el autor aprueba el estado de cosas. Esta clase separa esas afirmaciones, porque en un modelo son proposiciones diferentes que se demuestran de maneras diferentes.
+
+Cuando dos variables se influyen mutuamente, preguntar dónde puede quedarse quieto el sistema es el primer análisis que vale la pena hacer, y suele ser posible hacerlo con lápiz y papel antes de simular nada. La segunda pregunta es qué ocurre si se lo aparta un poco de allí. La tercera, menos conocida y muy relevante para la historia, es qué ocurre *en el camino de vuelta*: un sistema puede ser estable y amplificar una perturbación durante décadas antes de disolverla.
+
+La decisión de investigación que esta clase habilita es esta: **ante la afirmación de que un orden social era estable o inestable, traducirla a una proposición sobre equilibrios y perturbaciones que pueda comprobarse en un modelo, y decir qué observación histórica distinguiría estabilidad de mera quietud**. Al terminar deberías poder dibujar un plano de fases con sus nulclinas, calcular equilibrios, clasificar su estabilidad local con la traza y el determinante de la matriz jacobiana, y redactar qué autoriza y qué no autoriza ese cálculo.
+
+Dentro del caso del bloque, este es el momento de interrogar el modelo de ciclo secular construido en [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md): antes de admirar sus oscilaciones, hay que saber alrededor de qué oscila y por qué.
+
+## 📋 Resultados de aprendizaje
+
+Al finalizar la clase podrás:
+
+1. **Escribir** un sistema de dos ecuaciones diferenciales acopladas a partir de un argumento de interdependencia.
+2. **Construir** nulclinas y localizar equilibrios como sus intersecciones.
+3. **Linealizar** el sistema alrededor de un equilibrio calculando la matriz jacobiana.
+4. **Clasificar** equilibrios en nodos, focos, sillas y centros mediante traza y determinante.
+5. **Calcular** tiempos característicos de retorno y períodos de oscilaciones amortiguadas.
+6. **Reconocer** el crecimiento transitorio en sistemas asintóticamente estables y sus implicaciones para la lectura de series cortas.
+7. **Distinguir** en un texto histórico entre quietud observada, compensación de fuerzas y estabilidad frente a perturbaciones.
+
+**Prerrequisitos:** matrices ([C018](../B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md)), dinámica de sistemas ([C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md)) e integración numérica ([C050](../B09-dinamica-de-sistemas-y-simulacion/C050-ecuaciones-diferenciales-y-euler.md)). Se usan derivadas parciales a nivel elemental y la fórmula de la ecuación cuadrática.
 
 ## 🧩 Conceptos clave
 
@@ -137,7 +125,7 @@ donde $\tau$ es la traza de $J$ (suma de la diagonal) y $\Delta$ su determinante
 
 **Foco** ($\Delta>0$, $\tau^2<4\Delta$, $\tau\neq 0$). Los autovalores son complejos. Las perturbaciones giran: se amortiguan en espiral si $\tau<0$ y crecen en espiral si $\tau>0$. Un foco estable produce oscilaciones que se apagan, con período $2\pi/\omega$, donde $\omega$ es la parte imaginaria.
 
-**Centro** ($\Delta>0$, $\tau=0$). Los autovalores son imaginarios puros y la linealización predice órbitas cerradas. Es un caso frontera: la aproximación lineal no basta para decidir, y términos pequeños pueden convertirlo en foco estable o inestable. C085 se encontrará con uno famoso.
+**Centro** ($\Delta>0$, $\tau=0$). Los autovalores son imaginarios puros y la linealización predice órbitas cerradas. Es un caso frontera: la aproximación lineal no basta para decidir, y términos pequeños pueden convertirlo en foco estable o inestable. [C085](../B09-dinamica-de-sistemas-y-simulacion/C085-depredador-presa-y-modelos-de-poblacion-y-estado.md) se encontrará con uno famoso.
 
 El diagrama siguiente resume el procedimiento.
 
@@ -180,7 +168,7 @@ La implicación metodológica es seria. Inferir inestabilidad a partir de una am
 
 ### Varios equilibrios y cuencas
 
-Los sistemas no lineales pueden tener dos o más equilibrios estables separados por uno inestable. Cada equilibrio estable tiene una **cuenca de atracción**: el conjunto de estados iniciales desde los que se llega a él. Aquí el sentido de resiliencia de Holling se vuelve operativo, porque un equilibrio con retorno rápido puede tener una cuenca pequeña, de modo que perturbaciones moderadas lo saquen hacia otro régimen. La pregunta de qué ocurre cuando, al cambiar un parámetro, una cuenca se encoge hasta desaparecer es la de C052, y la de si se puede detectar con anticipación es la de C087.
+Los sistemas no lineales pueden tener dos o más equilibrios estables separados por uno inestable. Cada equilibrio estable tiene una **cuenca de atracción**: el conjunto de estados iniciales desde los que se llega a él. Aquí el sentido de resiliencia de Holling se vuelve operativo, porque un equilibrio con retorno rápido puede tener una cuenca pequeña, de modo que perturbaciones moderadas lo saquen hacia otro régimen. La pregunta de qué ocurre cuando, al cambiar un parámetro, una cuenca se encoge hasta desaparecer es la de [C052](../B09-dinamica-de-sistemas-y-simulacion/C052-no-linealidad-bifurcacion-y-caos.md), y la de si se puede detectar con anticipación es la de [C087](../B09-dinamica-de-sistemas-y-simulacion/C087-senales-de-alerta-temprana-y-puntos-de-inflexion.md).
 
 Robert May aplicó el análisis de autovalores a comunidades ecológicas con muchas especies y mostró que, bajo supuestos de interacción aleatoria, aumentar el número y la intensidad de las conexiones tiende a desestabilizar (May, 1973). El resultado se cita a menudo en discusiones sobre sistemas políticos o financieros muy interconectados. Conviene citarlo con sus supuestos: las interacciones reales no son aleatorias, y esa diferencia puede invertir conclusiones.
 
@@ -310,9 +298,9 @@ Extensiones. Primera: cambia el 2 de la matriz no simétrica por 0,2 y por 8 y r
 
 **Sostiene moderadamente** la utilidad heurística de este análisis en historia comparada. Preguntar por funciones de reacción, tiempos de retorno y direcciones de fragilidad ha ordenado discusiones reales en economía política, relaciones internacionales y ecología humana. Que la pregunta sea fértil no implica que los coeficientes puedan estimarse.
 
-**Es materia de debate** si las carreras armamentistas históricas se comportan como el modelo de Richardson. El gasto militar responde también a ciclos fiscales, a política interna, a intereses corporativos y a la tecnología disponible, y distinguir reacción al rival de tendencia común es un problema de identificación difícil (C078). El modelo sigue siendo un punto de referencia conceptual; como descripción estimada de casos concretos su historial es irregular.
+**Es materia de debate** si las carreras armamentistas históricas se comportan como el modelo de Richardson. El gasto militar responde también a ciclos fiscales, a política interna, a intereses corporativos y a la tecnología disponible, y distinguir reacción al rival de tendencia común es un problema de identificación difícil ([C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md)). El modelo sigue siendo un punto de referencia conceptual; como descripción estimada de casos concretos su historial es irregular.
 
-**Es débil** la inferencia de estabilidad a partir de la duración de un régimen. La duración confunde la estabilidad del sistema con la suerte en la secuencia de perturbaciones. Para preguntas sobre duración es más apropiado el análisis de supervivencia de C079, y aun allí la interpretación causal requiere cuidado.
+**Es débil** la inferencia de estabilidad a partir de la duración de un régimen. La duración confunde la estabilidad del sistema con la suerte en la secuencia de perturbaciones. Para preguntas sobre duración es más apropiado el análisis de supervivencia de [C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md), y aun allí la interpretación causal requiere cuidado.
 
 **No sostiene** que las sociedades tiendan a equilibrios, que un equilibrio estable sea preferible a uno inestable, ni que la ausencia de cambio observado sea evidencia de compensación de fuerzas. Tampoco autoriza a trasladar resultados de matrices aleatorias sobre estabilidad y conectividad a sistemas políticos sin justificar los supuestos.
 
@@ -397,7 +385,7 @@ Responde por escrito, sin consultar la clase:
 2. ¿Qué dice la condición $mn>ab$ en palabras, sin símbolos?
 3. ¿Por qué un determinante negativo basta para afirmar inestabilidad, sin mirar la traza?
 4. ¿Cómo puede crecer cinco veces una perturbación en un sistema cuyos autovalores son todos negativos?
-5. En el ejemplo trabajado, ¿qué le ocurre al tiempo de retorno cuando la deserción se acerca a 1, y por qué importa para C087?
+5. En el ejemplo trabajado, ¿qué le ocurre al tiempo de retorno cuando la deserción se acerca a 1, y por qué importa para [C087](../B09-dinamica-de-sistemas-y-simulacion/C087-senales-de-alerta-temprana-y-puntos-de-inflexion.md)?
 6. ¿Qué evidencia permitiría distinguir un tratado que redujo la reactividad de uno que aumentó la fatiga fiscal?
 
 El informe del taller se evalúa con esta rúbrica:

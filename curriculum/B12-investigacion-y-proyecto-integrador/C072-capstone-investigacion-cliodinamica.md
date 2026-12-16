@@ -23,6 +23,22 @@
 > **Al terminar vas a poder** ensamblar un informe en el que cada afirmación se pueda seguir hasta su fuente y defenderlo en veinte minutos, incluidas sus debilidades.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Camila, una estudiante **ficticia**, defiende su capstone sobre sequías y conflictos por aguas de riego en un valle del norte chico entre 1900 y 1950. El trabajo es bueno. Codificó cuatrocientos expedientes, encontró que los pleitos aumentan en años secos, comparó su modelo contra la tasa base y contra la persistencia, y documentó todo.
+
+La primera pregunta de la comisión es sobre el dataset y la contesta con la ficha. La segunda es sobre la validación temporal y la contesta con la tabla. La tercera la hace una historiadora del derecho: «En 1951 entró en vigor el primer Código de Aguas, pero ya antes hubo años en que cambió la manera de llevar estos pleitos, qué se litigaba ante la justicia y qué se resolvía en otra parte. **¿Cómo sabe que en los años secos había más conflicto, y no que en los años secos el conflicto llegaba más al tribunal?**»
+
+Hay tres maneras de contestar, y las tres ocurren en defensas reales.
+
+La primera es **negar**: «Los expedientes son la mejor fuente disponible y la relación es muy robusta». Es cierto y no contesta. La comisión entiende que la estudiante no distinguió entre el fenómeno y su registro, o que no quiere hacerlo.
+
+La segunda es **derrumbarse**: «Tiene razón, no lo había pensado, supongo que entonces el resultado no vale». También es falso. El resultado sobre pleitos registrados sigue en pie.
+
+La tercera es la que esta clase enseña: «No lo sé con esta fuente. Lo que establecí es que los pleitos *registrados* aumentan en años secos. Eso es compatible con más conflicto y con más judicialización de un conflicto constante. Se podrían separar con las actas de las asociaciones de canalistas, que no revisé: la primera hipótesis predice que suben también allí y la segunda, que bajan o no cambian. Mi resumen dice "los conflictos aumentan" y debería decir "los litigios aumentan". Lo voy a corregir».
+
+Treinta segundos. Contiene una delimitación, una hipótesis rival, una predicción discriminante, una fuente y una corrección. Camila no sabía la respuesta y la defensa mejoró con la pregunta. **Una defensa se prepara para poder dar la tercera respuesta.**
+
 ## 🎯 Propósito
 
 Si hiciste los entregables de las cinco clases anteriores, la investigación está terminada. Tienes un protocolo fechado, un dataset documentado, un torneo de modelos, una página que la gente entiende y un informe de replicación con tu respuesta. Falta convertir esas piezas en un solo objeto coherente y defenderlo de viva voz ante personas cuyo trabajo consiste en encontrar por dónde se rompe.
@@ -45,35 +61,7 @@ Al finalizar la clase podrás:
 6. **Responder** preguntas distinguiendo entre lo establecido, lo analizado, lo conjeturado y lo desconocido.
 7. **Declarar** autoría, contribuciones, uso de herramientas y límites éticos de la difusión.
 
-**Prerrequisitos:** C067 a C071 con sus entregables. Sustantivamente, el programa entero; en particular, epistemología y predicción (C005), ética (C006), calibración e identificabilidad (C054) y el bloque de replicaciones y controversias (B16).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: la pregunta número tres | 20 |
-| 2 | Conceptos: trazabilidad, matriz de afirmaciones, análisis de fallo previo | 25 |
-| 3 | Desarrollo: ensamblaje, auditoría, estructura de la defensa, preguntas | 45 |
-| 4 | Ejemplo trabajado: auditar un resumen | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: convocatoria a la defensa | 15 |
-| Práctica | Verificador de cifras en Python y ensayo de defensa | 120 |
-
-## 🏛️ Caso de apertura
-
-Camila, una estudiante **ficticia**, defiende su capstone sobre sequías y conflictos por aguas de riego en un valle del norte chico entre 1900 y 1950. El trabajo es bueno. Codificó cuatrocientos expedientes, encontró que los pleitos aumentan en años secos, comparó su modelo contra la tasa base y contra la persistencia, y documentó todo.
-
-La primera pregunta de la comisión es sobre el dataset y la contesta con la ficha. La segunda es sobre la validación temporal y la contesta con la tabla. La tercera la hace una historiadora del derecho: «En 1951 entró en vigor el primer Código de Aguas, pero ya antes hubo años en que cambió la manera de llevar estos pleitos, qué se litigaba ante la justicia y qué se resolvía en otra parte. **¿Cómo sabe que en los años secos había más conflicto, y no que en los años secos el conflicto llegaba más al tribunal?**»
-
-Hay tres maneras de contestar, y las tres ocurren en defensas reales.
-
-La primera es **negar**: «Los expedientes son la mejor fuente disponible y la relación es muy robusta». Es cierto y no contesta. La comisión entiende que la estudiante no distinguió entre el fenómeno y su registro, o que no quiere hacerlo.
-
-La segunda es **derrumbarse**: «Tiene razón, no lo había pensado, supongo que entonces el resultado no vale». También es falso. El resultado sobre pleitos registrados sigue en pie.
-
-La tercera es la que esta clase enseña: «No lo sé con esta fuente. Lo que establecí es que los pleitos *registrados* aumentan en años secos. Eso es compatible con más conflicto y con más judicialización de un conflicto constante. Se podrían separar con las actas de las asociaciones de canalistas, que no revisé: la primera hipótesis predice que suben también allí y la segunda, que bajan o no cambian. Mi resumen dice "los conflictos aumentan" y debería decir "los litigios aumentan". Lo voy a corregir».
-
-Treinta segundos. Contiene una delimitación, una hipótesis rival, una predicción discriminante, una fuente y una corrección. Camila no sabía la respuesta y la defensa mejoró con la pregunta. **Una defensa se prepara para poder dar la tercera respuesta.**
+**Prerrequisitos:** [C067](../B12-investigacion-y-proyecto-integrador/C067-pregunta-revision-sistematica-y-protocolo.md) a [C071](../B12-investigacion-y-proyecto-integrador/C071-replicacion-critica-y-publicacion.md) con sus entregables. Sustantivamente, el programa entero; en particular, epistemología y predicción ([C005](../B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md)), ética ([C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md)), calibración e identificabilidad ([C054](../B09-dinamica-de-sistemas-y-simulacion/C054-calibracion-e-identificabilidad.md)) y el bloque de replicaciones y controversias ([B16](../B16-replicaciones-y-controversias/README.md)).
 
 ## 🧩 Conceptos clave
 
@@ -106,15 +94,15 @@ Peter Turchin presentó la cliodinámica a un público general con la tesis de q
 La estructura recomendada tiene ocho partes y unas treinta páginas, apéndices aparte:
 
 1. **Resumen** de 250 palabras, con pregunta, diseño, resultado con su incertidumbre y alcance.
-2. **Pregunta y antecedentes**, desde C067: el problema, la matriz de evidencia en versión breve, hipótesis y rivales.
-3. **Fuentes y datos**, desde C068: procedencia, construcción, faltantes, acuerdo entre codificadores.
+2. **Pregunta y antecedentes**, desde [C067](../B12-investigacion-y-proyecto-integrador/C067-pregunta-revision-sistematica-y-protocolo.md): el problema, la matriz de evidencia en versión breve, hipótesis y rivales.
+3. **Fuentes y datos**, desde [C068](../B12-investigacion-y-proyecto-integrador/C068-diseno-y-construccion-del-dataset.md): procedencia, construcción, faltantes, acuerdo entre codificadores.
 4. **Diseño**, desde el protocolo: análisis principal, criterios y desviaciones.
-5. **Resultados**, desde C069: contendientes, desempeño, intervalos, predicciones auxiliares.
-6. **Robustez**, desde C071: curva de especificaciones y resultado de la réplica.
+5. **Resultados**, desde [C069](../B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md): contendientes, desempeño, intervalos, predicciones auxiliares.
+6. **Robustez**, desde [C071](../B12-investigacion-y-proyecto-integrador/C071-replicacion-critica-y-publicacion.md): curva de especificaciones y resultado de la réplica.
 7. **Discusión**: interpretación histórica, rivales no excluidos, qué se haría después.
 8. **Alcance y ética**: qué no autoriza a concluir, a quién podría afectar, qué se devuelve.
 
-La página para público general de C070 va como anexo. El paquete de replicación va como depósito aparte, enlazado.
+La página para público general de [C070](../B12-investigacion-y-proyecto-integrador/C070-escenarios-incertidumbre-y-comunicacion.md) va como anexo. El paquete de replicación va como depósito aparte, enlazado.
 
 ```mermaid
 flowchart TD
@@ -182,9 +170,9 @@ Lo único que no tiene arreglo es inventar. Una cifra improvisada bajo presión,
 
 ### Después de la defensa
 
-La comisión pedirá cambios. Se registran en una tabla —petición, decisión, ubicación del cambio— igual que la respuesta a un replicador. Se congela la versión final, se deposita el paquete, se completa la declaración de contribuciones, incluido el uso de asistentes automatizados en redacción, código o codificación de fuentes con la verificación humana que se les aplicó (C089), y se devuelve el trabajo a los archivos y comunidades que corresponda.
+La comisión pedirá cambios. Se registran en una tabla —petición, decisión, ubicación del cambio— igual que la respuesta a un replicador. Se congela la versión final, se deposita el paquete, se completa la declaración de contribuciones, incluido el uso de asistentes automatizados en redacción, código o codificación de fuentes con la verificación humana que se les aplicó ([C089](../B10-agentes-redes-e-inteligencia-artificial/C089-modelos-de-lenguaje-como-asistentes-de-codificacion-historica.md)), y se devuelve el trabajo a los archivos y comunidades que corresponda.
 
-Y queda una última decisión, opcional y recomendable: elegir una afirmación de tu trabajo que implique algo comprobable en los próximos años, escribirla con probabilidad y criterio de resolución como en C070, fecharla y guardarla. Es la manera más barata de seguir aprendiendo de una investigación terminada.
+Y queda una última decisión, opcional y recomendable: elegir una afirmación de tu trabajo que implique algo comprobable en los próximos años, escribirla con probabilidad y criterio de resolución como en [C070](../B12-investigacion-y-proyecto-integrador/C070-escenarios-incertidumbre-y-comunicacion.md), fecharla y guardarla. Es la manera más barata de seguir aprendiendo de una investigación terminada.
 
 ## 🧮 Ejemplo trabajado
 
@@ -279,7 +267,7 @@ for nombre, texto in resumenes.items():
 
 Sobre el borrador, el verificador debe encontrar un 421 que era 412, varias palabras que afirman más de lo que un diseño observacional sostiene y la ausencia de intervalo; además lista resultados calculados que el resumen no usa, entre ellos el hallazgo sobre comuneros. Sobre el texto auditado no debe encontrar nada. El programa es deliberadamente simple: la lista de términos produce falsos positivos y no entiende negaciones. Su función es obligarte a mirar cada uno.
 
-Extensiones. Primera: haz que lea los resultados desde el archivo JSON que produce tu análisis de C069 y el texto desde tu informe. Segunda: admite decimales con coma, tolerando el redondeo declarado. Tercera: añade una comprobación de que la huella del dataset citada en el informe coincide con la del dataset congelado en C068.
+Extensiones. Primera: haz que lea los resultados desde el archivo JSON que produce tu análisis de [C069](../B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md) y el texto desde tu informe. Segunda: admite decimales con coma, tolerando el redondeo declarado. Tercera: añade una comprobación de que la huella del dataset citada en el informe coincide con la del dataset congelado en [C068](../B12-investigacion-y-proyecto-integrador/C068-diseno-y-construccion-del-dataset.md).
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
@@ -301,7 +289,7 @@ El primero es el de **los historiadores del caso**. Sus preguntas serán sobre f
 
 El segundo es el de **los metodólogos**. Preguntarán por identificación, potencia y fugas. Con ellos la mejor defensa es la modestia precisa: decir qué peldaño de la escalera se alcanzó y no defender ninguno más arriba. Las series de referencia para contextualizar cifras nacionales, como la compilación de Díaz, Lüders y Wagner (Díaz et al., 2016), ayudan a contestar preguntas de magnitud.
 
-El tercero es el de **quienes viven con el tema**. Aguas, tierra, minería, represión, pueblos originarios: muchas preguntas cliodinámicas interesantes en la región se refieren a conflictos abiertos. Es posible que en la sala, o después en la comunidad, haya personas para quienes el expediente número 214 es su abuelo. Las preguntas pertinentes pasan a ser quién se beneficia del trabajo, qué se devuelve, qué se anonimiza y cómo podría usarse una conclusión en un litigio en curso. Los criterios de C006 y C094 se defienden con la misma seriedad que la validación cruzada.
+El tercero es el de **quienes viven con el tema**. Aguas, tierra, minería, represión, pueblos originarios: muchas preguntas cliodinámicas interesantes en la región se refieren a conflictos abiertos. Es posible que en la sala, o después en la comunidad, haya personas para quienes el expediente número 214 es su abuelo. Las preguntas pertinentes pasan a ser quién se beneficia del trabajo, qué se devuelve, qué se anonimiza y cómo podría usarse una conclusión en un litigio en curso. Los criterios de [C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md) y [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md) se defienden con la misma seriedad que la validación cruzada.
 
 Hay, por último, una recomendación de oficio para quien trabaja en universidades con pocos recursos. Un capstone que deja **un dataset regional limpio, documentado y depositado** puede ser la contribución más duradera posible: el modelo se discutirá unos años y la serie de pleitos de agua de ese valle la seguirán usando personas que todavía no empiezan a estudiar. Si tienes que elegir dónde poner el último mes, considera ponerlo allí.
 
@@ -350,7 +338,7 @@ Una respuesta: «Significa que no he encontrado una magnitud única, y por eso n
 <details>
 <summary>Solución</summary>
 
-Medición: los años de crisis tienen cuentas peores, y la caída puede ser de registro; en una tarde se puede cruzar la marca de cuentas provisorias con la exposición. Selección: los ocho países se eligieron por tener series fiscales, que correlaciona con capacidad estatal; no se resuelve en una tarde, se declara y se describe a los excluidos. Dirección: conspiraciones en curso pueden hundir la recaudación antes del golpe; con datos anuales no se resuelve, pero puede excluirse de la exposición el año inmediatamente anterior como sensibilidad, en una tarde. Escala: hablar de América Latina desde ocho repúblicas sudamericanas o mayores; se corrige la redacción en minutos. Fragilidad: un país con muchos golpes puede sostener todo; dejar un país fuera por vez toma una tarde o menos con el código de C069.
+Medición: los años de crisis tienen cuentas peores, y la caída puede ser de registro; en una tarde se puede cruzar la marca de cuentas provisorias con la exposición. Selección: los ocho países se eligieron por tener series fiscales, que correlaciona con capacidad estatal; no se resuelve en una tarde, se declara y se describe a los excluidos. Dirección: conspiraciones en curso pueden hundir la recaudación antes del golpe; con datos anuales no se resuelve, pero puede excluirse de la exposición el año inmediatamente anterior como sensibilidad, en una tarde. Escala: hablar de América Latina desde ocho repúblicas sudamericanas o mayores; se corrige la redacción en minutos. Fragilidad: un país con muchos golpes puede sostener todo; dejar un país fuera por vez toma una tarde o menos con el código de [C069](../B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md).
 
 </details>
 

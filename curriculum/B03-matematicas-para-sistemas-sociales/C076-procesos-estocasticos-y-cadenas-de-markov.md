@@ -23,40 +23,6 @@
 > **Al terminar vas a poder** definir estados, armar una tabla de probabilidades de paso y usarla para calcular qué podría ocurrir varios periodos más adelante.
 <!-- /intro -->
 
-## 🎯 Propósito
-
-Los modelos vistos hasta ahora en el bloque producen, dadas sus condiciones iniciales, una sola trayectoria. Pero muchas preguntas históricas tienen otra forma: si una ciudad está en calma este año, ¿qué probabilidad hay de que esté intervenida por el ejército dentro de cinco? Si un régimen es una dictadura, ¿cuánto suele tardar en dejar de serlo? Si un abuelo fue jornalero, ¿qué posiciones ocupan sus nietos? Son preguntas sobre **secuencias de estados con azar**, y la herramienta mínima para pensarlas es la cadena de Markov.
-
-Esta clase cierra el bloque reuniendo casi todo lo anterior: las proporciones de C013, la composición de tasas de C014, los equilibrios de C015 y, sobre todo, el producto de matrices de C018, ahora con probabilidades en lugar de unos y ceros. La decisión de investigación que habilita es **cuándo modelar una historia como una sucesión de estados, qué se puede calcular si se hace y cómo saber que no se debió hacer**.
-
-Al terminar deberías poder codificar una serie anual en estados, estimar su matriz de transición contando, calcular probabilidades a varios años, distribuciones de largo plazo y tiempos esperados hasta un evento, y someter el modelo a dos o tres pruebas que pueden hacerlo caer. También deberías poder redactar el producto de cierre del bloque: un informe de dos páginas sobre Puerto Ejemplo en el que cada cifra pueda rehacerse a mano.
-
-## 📋 Resultados de aprendizaje
-
-Al finalizar la clase podrás:
-
-1. **Definir** espacio de estados, probabilidad de transición, propiedad de Markov y homogeneidad temporal.
-2. **Estimar** una matriz de transición a partir de una serie codificada y comprobar que sus filas suman uno.
-3. **Calcular** probabilidades de transición a dos o más pasos mediante productos de matrices.
-4. **Encontrar** la distribución estacionaria de una cadena de tres estados y explicar qué significa y qué no.
-5. **Resolver** tiempos esperados hasta un estado dado por análisis del primer paso.
-6. **Contrastar** la propiedad de Markov buscando dependencia de la duración y cambios de la matriz entre periodos.
-7. **Evaluar** cuánto dependen los resultados del número de transiciones observadas y de las celdas con ceros.
-
-**Prerrequisitos:** magnitudes y tasas (C013), funciones logísticas y equilibrios (C015) y matrices (C018). Se usa probabilidad elemental: suma de casos excluyentes y producto de probabilidades condicionales. La inferencia se amplía en C022, el análisis de duraciones en C079 y la simulación en C053.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el pronóstico del cónsul | 20 |
-| 2 | Conceptos: estado, transición, estacionariedad, primer paso | 25 |
-| 3 | Desarrollo: historia, mecanismo, estimación, pruebas, extensiones | 50 |
-| 4 | Ejemplo trabajado: doscientos años de gobierno municipal | 30 |
-| 5 | Balance de evidencia y lectura latinoamericana | 15 |
-| 6 | Cierre: el informe del bloque | 10 |
-| Práctica | Simulación en Python y taller de codificación | 120 |
-
 ## 🏛️ Caso de apertura
 
 El consulado de una potencia comercial en Puerto Ejemplo —la ciudad **ficticia** de este bloque— lleva un registro singular. Cada 1 de enero, durante dos siglos, alguien ha anotado en qué situación estaba el gobierno municipal, con solo tres categorías: **calma**, si las autoridades ordinarias gobernaban sin desafío serio; **tensión**, si había huelgas generales, motines o conflicto abierto entre poderes; **intervención**, si la ciudad estaba bajo estado de sitio o con autoridades impuestas por la fuerza.
@@ -75,9 +41,31 @@ El cónsul mira la tabla y ve un cero en la casilla que va de calma a intervenci
 
 Antes de seguir, intenta responder la primera pregunta usando solo la tabla y el sentido común. Después anota qué le preguntarías tú al archivero sobre esos doscientos años antes de poner tu firma en un pronóstico. Si en tu lista aparece «¿fue la misma ciudad todo ese tiempo?», ya tienes la objeción más importante de la clase.
 
+## 🎯 Propósito
+
+Los modelos vistos hasta ahora en el bloque producen, dadas sus condiciones iniciales, una sola trayectoria. Pero muchas preguntas históricas tienen otra forma: si una ciudad está en calma este año, ¿qué probabilidad hay de que esté intervenida por el ejército dentro de cinco? Si un régimen es una dictadura, ¿cuánto suele tardar en dejar de serlo? Si un abuelo fue jornalero, ¿qué posiciones ocupan sus nietos? Son preguntas sobre **secuencias de estados con azar**, y la herramienta mínima para pensarlas es la cadena de Markov.
+
+Esta clase cierra el bloque reuniendo casi todo lo anterior: las proporciones de [C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md), la composición de tasas de [C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md), los equilibrios de [C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md) y, sobre todo, el producto de matrices de [C018](../B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md), ahora con probabilidades en lugar de unos y ceros. La decisión de investigación que habilita es **cuándo modelar una historia como una sucesión de estados, qué se puede calcular si se hace y cómo saber que no se debió hacer**.
+
+Al terminar deberías poder codificar una serie anual en estados, estimar su matriz de transición contando, calcular probabilidades a varios años, distribuciones de largo plazo y tiempos esperados hasta un evento, y someter el modelo a dos o tres pruebas que pueden hacerlo caer. También deberías poder redactar el producto de cierre del bloque: un informe de dos páginas sobre Puerto Ejemplo en el que cada cifra pueda rehacerse a mano.
+
+## 📋 Resultados de aprendizaje
+
+Al finalizar la clase podrás:
+
+1. **Definir** espacio de estados, probabilidad de transición, propiedad de Markov y homogeneidad temporal.
+2. **Estimar** una matriz de transición a partir de una serie codificada y comprobar que sus filas suman uno.
+3. **Calcular** probabilidades de transición a dos o más pasos mediante productos de matrices.
+4. **Encontrar** la distribución estacionaria de una cadena de tres estados y explicar qué significa y qué no.
+5. **Resolver** tiempos esperados hasta un estado dado por análisis del primer paso.
+6. **Contrastar** la propiedad de Markov buscando dependencia de la duración y cambios de la matriz entre periodos.
+7. **Evaluar** cuánto dependen los resultados del número de transiciones observadas y de las celdas con ceros.
+
+**Prerrequisitos:** magnitudes y tasas ([C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md)), funciones logísticas y equilibrios ([C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md)) y matrices ([C018](../B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md)). Se usa probabilidad elemental: suma de casos excluyentes y producto de probabilidades condicionales. La inferencia se amplía en [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md), el análisis de duraciones en [C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md) y la simulación en [C053](../B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md).
+
 ## 🧩 Conceptos clave
 
-**Proceso estocástico.** Una colección de variables aleatorias indexadas por el tiempo, que describe cómo evoluciona algo con componente de azar. *Definición operacional:* queda especificado cuando se puede asignar probabilidad a cada trayectoria posible o, al menos, simular trayectorias. *Contraejemplo:* la curva logística de C015 con parámetros fijos no es un proceso estocástico: repetida mil veces da mil veces la misma serie.
+**Proceso estocástico.** Una colección de variables aleatorias indexadas por el tiempo, que describe cómo evoluciona algo con componente de azar. *Definición operacional:* queda especificado cuando se puede asignar probabilidad a cada trayectoria posible o, al menos, simular trayectorias. *Contraejemplo:* la curva logística de [C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md) con parámetros fijos no es un proceso estocástico: repetida mil veces da mil veces la misma serie.
 
 **Espacio de estados.** El conjunto de situaciones excluyentes y exhaustivas en que puede encontrarse el sistema en cada momento. *Definición operacional:* cada periodo observado recibe exactamente un estado mediante una regla de codificación escrita. *Contraejemplo:* «crisis», «guerra» y «pobreza» no forman un espacio de estados, porque pueden darse a la vez y porque pueden no darse ninguna.
 
@@ -109,7 +97,7 @@ $$
 P(X_{t+2} = j \mid X_t = i) = \sum_k p_{ik}\,p_{kj} = (P^2)_{ij}.
 $$
 
-Es la misma operación que en C018 contaba recorridos de dos pasos en una red, con probabilidades en lugar de unos. Por inducción, las probabilidades a $m$ pasos son las entradas de $P^m$. Si $\mu_t$ es un vector fila con la probabilidad de estar en cada estado en la fecha $t$, entonces
+Es la misma operación que en [C018](../B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md) contaba recorridos de dos pasos en una red, con probabilidades en lugar de unos. Por inducción, las probabilidades a $m$ pasos son las entradas de $P^m$. Si $\mu_t$ es un vector fila con la probabilidad de estar en cada estado en la fecha $t$, entonces
 
 $$
 \mu_{t+m} = \mu_t P^m.
@@ -157,7 +145,7 @@ La tercera es el **intervalo de observación**. El registro se toma cada 1 de en
 
 Dos cálculos concentran la mayor parte de la utilidad práctica. El primero es la **distribución estacionaria**. Para una cadena finita en la que desde cualquier estado se puede llegar a cualquier otro, existe una única $\pi$ con $\pi P = \pi$, y representa la fracción de tiempo que la cadena pasa en cada estado a largo plazo. Si además la cadena es aperiódica, la distribución $\mu_t$ converge a $\pi$ desde cualquier punto de partida (Norris, 1997). Se calcula resolviendo un sistema lineal pequeño, añadiendo la condición de que las componentes sumen 1.
 
-El paralelismo con C015 es exacto y conviene verlo: $\pi$ es un equilibrio estable de la dinámica $\mu_{t+1} = \mu_t P$. La diferencia es que lo que se estabiliza es el reparto de probabilidades. La ciudad sigue saltando entre estados para siempre.
+El paralelismo con [C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md) es exacto y conviene verlo: $\pi$ es un equilibrio estable de la dinámica $\mu_{t+1} = \mu_t P$. La diferencia es que lo que se estabiliza es el reparto de probabilidades. La ciudad sigue saltando entre estados para siempre.
 
 El segundo es el **análisis del primer paso**, que sirve para tiempos de espera. Sea $m_i$ el número esperado de años hasta alcanzar por primera vez un estado objetivo $A$, partiendo de $i$. Entonces $m_A = 0$ y, para todo $i \neq A$,
 
@@ -179,13 +167,13 @@ Con $p_{ii} = 0{,}90$, diez años. Con $p_{ii} = 0{,}70$, poco más de tres. Est
 
 La propiedad de Markov es fuerte, y en historia suele fallar de tres maneras reconocibles.
 
-La primera es la **dependencia de la duración**. Los regímenes se consolidan o se desgastan, de modo que la probabilidad de salida depende de la edad del episodio. Hay dos remedios. Uno es ampliar el espacio de estados —«intervención de 1 a 2 años», «intervención de 3 o más»— con lo que la propiedad puede recuperarse a costa de más parámetros. El otro es pasar a modelos semimarkovianos o de supervivencia, en los que la distribución de duraciones se modela directamente. C079 sigue ese camino.
+La primera es la **dependencia de la duración**. Los regímenes se consolidan o se desgastan, de modo que la probabilidad de salida depende de la edad del episodio. Hay dos remedios. Uno es ampliar el espacio de estados —«intervención de 1 a 2 años», «intervención de 3 o más»— con lo que la propiedad puede recuperarse a costa de más parámetros. El otro es pasar a modelos semimarkovianos o de supervivencia, en los que la distribución de duraciones se modela directamente. [C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md) sigue ese camino.
 
 La segunda es la **heterogeneidad no observada**, el resultado de Blumen, Kogan y McCarthy. Si unas ciudades son intrínsecamente estables y otras intrínsecamente volátiles, la matriz agregada no describe a ninguna. Lo mismo ocurre con una sola ciudad que alterna entre épocas de distinto carácter. Burton Singer y Seymour Spilerman analizaron con rigor cuándo una matriz observada puede provenir siquiera de un proceso de Markov en tiempo continuo, y cómo la heterogeneidad y el muestreo en fechas discretas pueden producir matrices incompatibles con ese supuesto (Singer y Spilerman, 1976).
 
 La tercera es la **no homogeneidad**: la matriz cambia con instituciones, tecnologías o contextos internacionales. La prueba elemental es partir la serie en dos o tres periodos, estimar una matriz en cada uno y comparar. Si la probabilidad de pasar de tensión a intervención era 0,35 antes de 1925 y 0,05 después, promediarlas en un 0,20 bicentenario y usarla para un contrato firmado hoy es un error grave.
 
-Ninguna de estas fallas hace inútil el modelo. Lo convierten en lo que la exponencial era en C014: un modelo nulo, cuyas desviaciones localizan lo que hay que explicar.
+Ninguna de estas fallas hace inútil el modelo. Lo convierten en lo que la exponencial era en [C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md): un modelo nulo, cuyas desviaciones localizan lo que hay que explicar.
 
 ### Frontera: movilidad y la larga memoria
 
@@ -329,7 +317,7 @@ La historia política latinoamericana es uno de los terrenos donde el lenguaje d
 
 Chile es un buen caso para pensar la codificación. ¿En qué estado está el país en 1925? ¿Cómo se trata 1932, con varios gobiernos en pocos meses, si la unidad es el año? ¿Cuándo termina el régimen iniciado en 1973: con el plebiscito de 1988, con el cambio de mando de 1990 o más tarde, en atención a los enclaves autoritarios? Cada respuesta mueve celdas de la matriz. Y la distribución de duraciones es tal que una matriz estimada con la larga estabilidad civil posterior a 1932 habría asignado a 1973 una probabilidad muy baja, lo que ilustra tanto el valor de la estimación como el peligro de leer persistencia pasada como inmunidad.
 
-En movilidad social, Florencia Torche analizó tablas de origen y destino ocupacional para Chile en perspectiva comparada y encontró una combinación llamativa: una sociedad muy desigual con fluidez relativamente alta en buena parte de la estructura y barreras fuertes para entrar en la cima (Torche, 2005). En lenguaje de esta clase, **la matriz de transición no puede resumirse en un solo número de movilidad**: algunas celdas son permeables y otras no. Es un buen antídoto contra inferir movilidad a partir del Gini de C017.
+En movilidad social, Florencia Torche analizó tablas de origen y destino ocupacional para Chile en perspectiva comparada y encontró una combinación llamativa: una sociedad muy desigual con fluidez relativamente alta en buena parte de la estructura y barreras fuertes para entrar en la cima (Torche, 2005). En lenguaje de esta clase, **la matriz de transición no puede resumirse en un solo número de movilidad**: algunas celdas son permeables y otras no. Es un buen antídoto contra inferir movilidad a partir del Gini de [C017](../B03-matematicas-para-sistemas-sociales/C017-desigualdad-y-concentracion.md).
 
 ## 🛠️ Taller y ejercicios
 
@@ -392,7 +380,7 @@ El cero es muestral: la ausencia de eventos en 60 ensayos es compatible con prob
 
 **Promediar regímenes distintos.** Estimar una sola matriz para dos siglos sin comparar subperiodos es suponer homogeneidad sin mirarla.
 
-**Tratar países como réplicas independientes.** Juntar transiciones de veinte países vecinos multiplica las filas de la planilla más que la información, porque golpes y aperturas se contagian. El problema se estudia en C080 y C108.
+**Tratar países como réplicas independientes.** Juntar transiciones de veinte países vecinos multiplica las filas de la planilla más que la información, porque golpes y aperturas se contagian. El problema se estudia en [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md) y [C108](../B14-guerra-revolucion-y-colapso/C108-contagio-regional-y-olas-de-protesta.md).
 
 ## ✅ Autoevaluación y rúbrica
 

@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** reconocer el problema de Galton, preguntar cuántos casos independientes hay de verdad y distinguir contagio de una causa compartida.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Retomemos la provincia sintética. Veinticuatro villas, la primavera de 1766. El trigo había estado caro desde octubre. Entre marzo y mayo, ocho villas tuvieron motines de subsistencia. La hipótesis del bloque predice que las villas con precios más altos deberían estar entre esas ocho, y así ocurre: de las ocho villas con mayor precio de otoño, siete se amotinaron. De las dieciséis restantes, una.
+
+Con un contraste exacto como el de [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md), ese reparto es abrumador. El valor p es minúsculo. Parecería que, después de diez clases, tenemos la respuesta.
+
+Ahora pon las villas en un mapa. Las ocho villas caras están juntas, en un mismo valle del norte donde heló en mayo del año anterior. Y los motines siguieron una secuencia: empezaron en la cabecera del valle el 12 de marzo, llegaron a las dos villas contiguas el 16, a otras tres el 21 y a la última el 3 de abril, bajando por el camino real.
+
+¿Cuántas observaciones tenemos? Si cada villa decidió por su cuenta en respuesta a su precio, veinticuatro. Si el valle entero recibió la misma helada, comparte el mismo precio regional y tiene, además, el mismo intendente torpe, tenemos algo parecido a **una comparación entre un valle y el resto**, es decir, dos observaciones con muchas filas. Y si los motines se propagaron por imitación desde la cabecera, tenemos una decisión de amotinarse y una serie de decisiones de imitar.
+
+Cualquier cosa que distinguiera a ese valle «explicará» los motines con el mismo valor p: la altitud, el santo patrono, el dialecto, la proporción de tejados de pizarra. El contraste de permutación que tan bien funcionaba suponía que las etiquetas eran intercambiables entre villas. En un mapa, no lo son.
+
 ## 🎯 Propósito
 
 Esta es la última clase del bloque, y le toca el supuesto que hemos dejado pasar en todas las anteriores. Cuando contamos treinta villas, hicimos como si fueran treinta testimonios. Pero las villas comparten la misma sequía, compran en el mismo mercado, leen los mismos bandos y se enteran en tres días de que en la villa de al lado la gente asaltó la alhóndiga y el cabildo cedió. Si doce villas vecinas se amotinan la misma primavera, ¿hemos observado doce motines o uno que se contagió?
@@ -45,31 +57,7 @@ Al finalizar la clase podrás:
 6. **Demostrar** por simulación la inflación de falsos positivos al correlacionar dos variables espacialmente suaves e independientes.
 7. **Integrar** las herramientas del bloque en un análisis preregistrado de la pregunta del trigo.
 
-**Prerrequisitos:** probabilidad, inferencia e intervalos (C022), panel y efectos fijos (C023), series temporales y validación (C024), diseños cuasiexperimentales (C078). Ayudan matrices y redes sociales (C018) y territorios, mapas y fronteras (C011).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: veinticuatro villas, o tres | 20 |
-| 2 | Conceptos: vecindad, I de Moran, contagio, choque común | 25 |
-| 3 | Desarrollo: origen, diagnóstico, modelos, persistencia, contagio | 45 |
-| 4 | Ejemplo trabajado: seis villas en un valle | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre del bloque: el análisis integrador | 15 |
-| Práctica | Simulación en Python y taller final | 120 |
-
-## 🏛️ Caso de apertura
-
-Retomemos la provincia sintética. Veinticuatro villas, la primavera de 1766. El trigo había estado caro desde octubre. Entre marzo y mayo, ocho villas tuvieron motines de subsistencia. La hipótesis del bloque predice que las villas con precios más altos deberían estar entre esas ocho, y así ocurre: de las ocho villas con mayor precio de otoño, siete se amotinaron. De las dieciséis restantes, una.
-
-Con un contraste exacto como el de C022, ese reparto es abrumador. El valor p es minúsculo. Parecería que, después de diez clases, tenemos la respuesta.
-
-Ahora pon las villas en un mapa. Las ocho villas caras están juntas, en un mismo valle del norte donde heló en mayo del año anterior. Y los motines siguieron una secuencia: empezaron en la cabecera del valle el 12 de marzo, llegaron a las dos villas contiguas el 16, a otras tres el 21 y a la última el 3 de abril, bajando por el camino real.
-
-¿Cuántas observaciones tenemos? Si cada villa decidió por su cuenta en respuesta a su precio, veinticuatro. Si el valle entero recibió la misma helada, comparte el mismo precio regional y tiene, además, el mismo intendente torpe, tenemos algo parecido a **una comparación entre un valle y el resto**, es decir, dos observaciones con muchas filas. Y si los motines se propagaron por imitación desde la cabecera, tenemos una decisión de amotinarse y una serie de decisiones de imitar.
-
-Cualquier cosa que distinguiera a ese valle «explicará» los motines con el mismo valor p: la altitud, el santo patrono, el dialecto, la proporción de tejados de pizarra. El contraste de permutación que tan bien funcionaba suponía que las etiquetas eran intercambiables entre villas. En un mapa, no lo son.
+**Prerrequisitos:** probabilidad, inferencia e intervalos ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)), panel y efectos fijos ([C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md)), series temporales y validación ([C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)), diseños cuasiexperimentales ([C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md)). Ayudan matrices y redes sociales ([C018](../B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md)) y territorios, mapas y fronteras ([C011](../B02-fuentes-historia-y-datos/C011-territorios-mapas-y-fronteras.md)).
 
 ## 🧩 Conceptos clave
 
@@ -103,15 +91,15 @@ $$
 I=\frac{N}{\sum_i\sum_j w_{ij}}\cdot\frac{\sum_i\sum_j w_{ij}(y_i-\bar{y})(y_j-\bar{y})}{\sum_i(y_i-\bar{y})^2}.
 $$
 
-El numerador de la segunda fracción suma, para cada par de vecinos, el producto de sus desviaciones: positivo si ambos están por encima o ambos por debajo de la media, negativo si están en lados opuestos. Es la covarianza de C020, restringida a los pares que la matriz declara relacionados. Valores positivos altos indican manchas; valores negativos, un patrón de damero. Sin autocorrelación, el valor esperado no es cero sino $-1/(N-1)$, diferencia que importa con pocas unidades.
+El numerador de la segunda fracción suma, para cada par de vecinos, el producto de sus desviaciones: positivo si ambos están por encima o ambos por debajo de la media, negativo si están en lados opuestos. Es la covarianza de [C020](../B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md), restringida a los pares que la matriz declara relacionados. Valores positivos altos indican manchas; valores negativos, un patrón de damero. Sin autocorrelación, el valor esperado no es cero sino $-1/(N-1)$, diferencia que importa con pocas unidades.
 
-Para saber si el valor observado es inusual se permuta: se reparten los mismos valores al azar entre las posiciones del mapa miles de veces y se cuenta con qué frecuencia la I simulada alcanza la observada. Es el contraste de C022, usado ahora para preguntar por el mapa mismo.
+Para saber si el valor observado es inusual se permuta: se reparten los mismos valores al azar entre las posiciones del mapa miles de veces y se cuenta con qué frecuencia la I simulada alcanza la observada. Es el contraste de [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md), usado ahora para preguntar por el mapa mismo.
 
 Dos cautelas. El resultado depende de $W$, de modo que conviene calcularlo con dos o tres definiciones de vecindad defendibles. Y lo que hay que diagnosticar para juzgar una regresión es la autocorrelación de los **residuos**: que la protesta esté agrupada no es un problema si el modelo incluye la causa agrupada que la explica.
 
 ### Por qué dos mapas sin relación correlacionan
 
-Toma un mapa de la provincia y dibuja sobre él una variable suave cualquiera, que suba de norte a sur con algunas ondulaciones. Dibuja otra, por un procedimiento independiente. Es muy probable que correlacionen con fuerza, en un sentido o en otro, porque dos superficies suaves sobre un territorio acotado tienen pocas maneras de ser distintas. Es el equivalente espacial exacto de las dos caminatas aleatorias de C020.
+Toma un mapa de la provincia y dibuja sobre él una variable suave cualquiera, que suba de norte a sur con algunas ondulaciones. Dibuja otra, por un procedimiento independiente. Es muy probable que correlacionen con fuerza, en un sentido o en otro, porque dos superficies suaves sobre un territorio acotado tienen pocas maneras de ser distintas. Es el equivalente espacial exacto de las dos caminatas aleatorias de [C020](../B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md).
 
 Seán Roberts y James Winters ilustraron el peligro para estudios de rasgos culturales con correlaciones manifiestamente absurdas que emergen cuando se ignoran la historia compartida y la proximidad, incluida la que da título a su artículo, entre diversidad lingüística y accidentes de tránsito (Roberts y Winters, 2013). Lo pedagógico es que cada una podría haberse publicado con un mecanismo verosímil añadido al final.
 
@@ -153,7 +141,7 @@ flowchart TD
 
 La columna inferior es un programa de archivo. Las **fechas finas** separan contagio de simultaneidad: con datos anuales, ambas historias son indistinguibles. La **red de comunicación** permite preguntar si la propagación siguió caminos antes que distancias. El **repertorio** ofrece evidencia cualitativa de gran valor: que en la tercera villa se griten las mismas consignas y se exija la misma tasa que en la primera es difícil de explicar por una helada.
 
-El caso clásico es la oleada inglesa de 1830 conocida como los disturbios de Swing. Aidt, Leon-Ablan y Satchell estudian su difusión con datos de fechas y lugares, y encuentran que la información local sobre disturbios cercanos tuvo un papel importante en su propagación (Aidt, Leon-Ablan y Satchell, 2022). A otra escala, Kurt Weyland analiza cómo las olas de movilización democrática se difundieron entre países de Europa y América Latina desde 1848, y argumenta que la forma de la difusión cambió con la capacidad organizativa de quienes recibían la noticia (Weyland, 2014). Ambos trabajos muestran que la dependencia entre unidades puede ser el objeto de estudio. C108 retoma el contagio de la protesta con más detalle.
+El caso clásico es la oleada inglesa de 1830 conocida como los disturbios de Swing. Aidt, Leon-Ablan y Satchell estudian su difusión con datos de fechas y lugares, y encuentran que la información local sobre disturbios cercanos tuvo un papel importante en su propagación (Aidt, Leon-Ablan y Satchell, 2022). A otra escala, Kurt Weyland analiza cómo las olas de movilización democrática se difundieron entre países de Europa y América Latina desde 1848, y argumenta que la forma de la difusión cambió con la capacidad organizativa de quienes recibían la noticia (Weyland, 2014). Ambos trabajos muestran que la dependencia entre unidades puede ser el objeto de estudio. [C108](../B14-guerra-revolucion-y-colapso/C108-contagio-regional-y-olas-de-protesta.md) retoma el contagio de la protesta con más detalle.
 
 Incluso con buena evidencia, la separación es difícil. Las noticias viajan por los mismos caminos que el grano: un motín en la cabecera puede desviar compradores y subir el precio en la villa siguiente, de modo que el contagio opera *a través* del choque. Declarar esa ambigüedad es parte del resultado.
 
@@ -165,7 +153,7 @@ $$
 N_{\text{ef}}=\frac{N}{1+(m-1)r}.
 $$
 
-Con 240 villas en comarcas de 12 y una correlación interna de 0,5, el factor es 6,5 y $N_{\text{ef}}\approx 37$. Es la misma aritmética del tamaño efectivo en series temporales de C022, con el mapa en lugar del calendario. Y tiene la misma lección de diseño: para ganar precisión sirve mucho más añadir comarcas que añadir villas dentro de una comarca.
+Con 240 villas en comarcas de 12 y una correlación interna de 0,5, el factor es 6,5 y $N_{\text{ef}}\approx 37$. Es la misma aritmética del tamaño efectivo en series temporales de [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md), con el mapa en lugar del calendario. Y tiene la misma lección de diseño: para ganar precisión sirve mucho más añadir comarcas que añadir villas dentro de una comarca.
 
 ## 🧮 Ejemplo trabajado
 
@@ -197,7 +185,7 @@ $$
 I=\frac{6}{10}\cdot\frac{-44}{28}\approx -0{,}943.
 $$
 
-Ninguna herramienta de C019 distinguiría estas dos décadas. El mapa es información adicional a la distribución.
+Ninguna herramienta de [C019](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md) distinguiría estas dos décadas. El mapa es información adicional a la distribución.
 
 **Paso 6. Consecuencia para la regresión.** Supón que el precio de otoño en las seis villas fue 34, 32, 30, 24, 22, 20 reales. Su correlación con los motines es casi perfecta. Pero el precio también forma un gradiente a lo largo del valle, lo mismo que la altitud, la distancia a la guarnición y cualquier otra variable que cambie río abajo. Con dos superficies monótonas sobre seis puntos en línea, una correlación muy alta era esperable casi con independencia de qué fueran. La evidencia sobre *el precio en particular* es mucho más débil que el coeficiente.
 
@@ -275,13 +263,13 @@ Pocas regiones ilustran tan bien el problema de Galton como América Latina. Las
 
 La dimensión de difusión está bien documentada para la movilización política. El trabajo de Weyland incluye explícitamente la llegada a la región de modelos de contienda originados en Europa y su adopción selectiva (Weyland, 2014). Para quien estudie protesta latinoamericana con datos país-año, la implicación práctica es doble: añadir una medida de protesta reciente en países conectados y desconfiar de ella hasta haber modelado los choques comunes.
 
-A escala subnacional, el diseño de frontera de Dell sobre la mita andina (Dell, 2010), que auditamos en C078, está entre los trabajos a los que se dirige naturalmente la pregunta espacial: comunidades a uno y otro lado de un borde se parecen a sus vecinas por muchas razones además de la mita. Releerlo preguntando por la I de Moran de los residuos y por el alcance de la corrección es un ejercicio de seminario excelente.
+A escala subnacional, el diseño de frontera de Dell sobre la mita andina (Dell, 2010), que auditamos en [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md), está entre los trabajos a los que se dirige naturalmente la pregunta espacial: comunidades a uno y otro lado de un borde se parecen a sus vecinas por muchas razones además de la mita. Releerlo preguntando por la I de Moran de los residuos y por el alcance de la corrección es un ejercicio de seminario excelente.
 
-Chile añade una particularidad geométrica. Es un territorio casi unidimensional, ordenado de norte a sur, en el que clima, población indígena, fecha de incorporación al Estado, minería, régimen de tierras y distancia a Santiago varían a lo largo del mismo eje. Cualquier correlación entre dos características provinciales chilenas corre el riesgo de ser una correlación con la latitud. El ejemplo trabajado de esta clase, seis villas en un valle, es en pequeño el problema de estudiar Chile con provincias. Una regla mínima: incluir siempre un regresor placebo suave en latitud y ver cuánto «explica». Y recordar que los límites provinciales cambiaron, con lo que la propia matriz de vecindad tiene fecha (C011).
+Chile añade una particularidad geométrica. Es un territorio casi unidimensional, ordenado de norte a sur, en el que clima, población indígena, fecha de incorporación al Estado, minería, régimen de tierras y distancia a Santiago varían a lo largo del mismo eje. Cualquier correlación entre dos características provinciales chilenas corre el riesgo de ser una correlación con la latitud. El ejemplo trabajado de esta clase, seis villas en un valle, es en pequeño el problema de estudiar Chile con provincias. Una regla mínima: incluir siempre un regresor placebo suave en latitud y ver cuánto «explica». Y recordar que los límites provinciales cambiaron, con lo que la propia matriz de vecindad tiene fecha ([C011](../B02-fuentes-historia-y-datos/C011-territorios-mapas-y-fronteras.md)).
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): el cierre del bloque.** Termina el protocolo que iniciaste en C022, ampliaste en C023 y redactaste en C024. Con un panel sintético de treinta villas y sesenta años generado por ti (añade a las villas una posición en una cuadrícula y un componente espacial en la protesta), entrega un análisis de cuatro páginas con: (1) pregunta y preregistro, fechado antes de correr el modelo principal; (2) descripción según C019; (3) tabla de cuatro columnas según C023; (4) validación con origen móvil, dos líneas de base y habilidad de Brier según C024; (5) tratamiento de villas con pocas carestías según C077; (6) I de Moran de los residuos y conclusión bajo una corrección espacial; (7) sección de amenazas, incluida la frase sobre qué diseño de C078 permitiría hablar de causas. Otra pareja actúa como árbitro y devuelve una página.
+**Taller (120 minutos, en parejas): el cierre del bloque.** Termina el protocolo que iniciaste en [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md), ampliaste en [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md) y redactaste en [C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md). Con un panel sintético de treinta villas y sesenta años generado por ti (añade a las villas una posición en una cuadrícula y un componente espacial en la protesta), entrega un análisis de cuatro páginas con: (1) pregunta y preregistro, fechado antes de correr el modelo principal; (2) descripción según [C019](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md); (3) tabla de cuatro columnas según [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md); (4) validación con origen móvil, dos líneas de base y habilidad de Brier según [C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md); (5) tratamiento de villas con pocas carestías según [C077](../B04-estadistica-y-causalidad/C077-inferencia-bayesiana-para-datos-historicos-escasos.md); (6) I de Moran de los residuos y conclusión bajo una corrección espacial; (7) sección de amenazas, incluida la frase sobre qué diseño de [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md) permitiría hablar de causas. Otra pareja actúa como árbitro y devuelve una página.
 
 **Ejercicio 1 (básico).** Cuatro villas en línea tienen protestas 8, 6, 2, 0. Con vecindad por contigüidad, calcula la I de Moran y su valor esperado sin autocorrelación.
 

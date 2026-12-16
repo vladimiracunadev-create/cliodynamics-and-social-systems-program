@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** acotar una pregunta, documentar cómo buscaste lo que ya se sabe y escribir un protocolo breve que después se pueda comparar con lo que hiciste.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Tomás, un estudiante **ficticio** de magíster, quiere mostrar que las crisis fiscales producen inestabilidad política. Tiene buenas razones: ha leído la teoría, conoce casos elocuentes y ha conseguido una serie de ingresos públicos y una cronología de golpes, motines y guerras civiles para ocho países a lo largo de noventa años.
+
+Empieza por lo obvio: correlaciona caída de ingresos en un año con desorden al año siguiente. No sale nada. Piensa, con razón, que un año es poco tiempo para que una crisis fiscal madure, y prueba con dos. Sale débil. Observa que la cronología mezcla motines locales con golpes de Estado, que son cosas distintas, y se queda con los golpes. Mejora. Nota que dos países tenían rentas de exportación que amortiguaban el fisco, así que los excluye por razones teóricas. Mejora más. Finalmente recuerda que antes de 1870 las cuentas públicas eran muy poco fiables, y corta la serie allí. El coeficiente es grande, tiene el signo esperado y su valor p es 0,012.
+
+Cada decisión de Tomás era defendible. Ninguna fue deshonesta. Y el resultado vale muy poco, porque **fue elegido entre decenas de análisis posibles precisamente por haber salido así**. Si los primeros intentos hubiesen funcionado, los golpes nunca se habrían separado de los motines; si con golpes hubiese salido mal y con motines bien, la explicación teórica para quedarse con motines habría estado igualmente disponible.
+
+Andrew Gelman y Eric Loken llamaron a esta situación el jardín de los senderos que se bifurcan: no hace falta probar conscientemente muchas especificaciones para tener el problema, basta con que las decisiones dependan de los datos observados (Gelman y Loken, 2014). Joseph Simmons, Leif Nelson y Uri Simonsohn habían mostrado, con simulaciones y con experimentos deliberadamente absurdos, que la combinación de unas pocas flexibilidades corrientes puede llevar la tasa de falsos positivos muy por encima del 5 % nominal (Simmons et al., 2011).
+
+Antes de seguir, escribe qué debería haber tenido Tomás en un cajón, fechado, antes de abrir la serie, para que el mismo resultado final fuese evidencia fuerte. Esa lista es, aproximadamente, el índice de un protocolo.
+
 ## 🎯 Propósito
 
 Aquí empieza el proyecto integrador. Durante seis clases vas a hacer una investigación entera: formularla, construir sus datos, enfrentar modelos, comunicar su incertidumbre, someterla a una réplica ajena y defenderla. Cada clase termina en un entregable y los entregables se acumulan. El de esta es el que condiciona a todos los demás: un protocolo.
@@ -45,31 +57,7 @@ Al finalizar la clase podrás:
 6. **Calcular** cómo crece la probabilidad de un falso hallazgo con el número de análisis posibles.
 7. **Redactar** un protocolo completo con criterios de abandono y una sección de desviaciones.
 
-**Prerrequisitos:** epistemología, falsación y predicción (C005), fuentes primarias y secundarias (C007), probabilidad e inferencia (C022) y series temporales con validación (C024). El bloque supone recorridos los conceptos centrales de B01 a B11, aunque puede hacerse consultándolos en paralelo.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: la tesis que se confirmó sola | 20 |
-| 2 | Conceptos: pregunta, revisión, protocolo, HARKing | 25 |
-| 3 | Desarrollo: de tema a pregunta, búsqueda, matriz, preregistro histórico | 45 |
-| 4 | Ejemplo trabajado: protocolo del proyecto conductor | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del entregable | 15 |
-| Práctica | Simulación de grados de libertad y taller de protocolos | 120 |
-
-## 🏛️ Caso de apertura
-
-Tomás, un estudiante **ficticio** de magíster, quiere mostrar que las crisis fiscales producen inestabilidad política. Tiene buenas razones: ha leído la teoría, conoce casos elocuentes y ha conseguido una serie de ingresos públicos y una cronología de golpes, motines y guerras civiles para ocho países a lo largo de noventa años.
-
-Empieza por lo obvio: correlaciona caída de ingresos en un año con desorden al año siguiente. No sale nada. Piensa, con razón, que un año es poco tiempo para que una crisis fiscal madure, y prueba con dos. Sale débil. Observa que la cronología mezcla motines locales con golpes de Estado, que son cosas distintas, y se queda con los golpes. Mejora. Nota que dos países tenían rentas de exportación que amortiguaban el fisco, así que los excluye por razones teóricas. Mejora más. Finalmente recuerda que antes de 1870 las cuentas públicas eran muy poco fiables, y corta la serie allí. El coeficiente es grande, tiene el signo esperado y su valor p es 0,012.
-
-Cada decisión de Tomás era defendible. Ninguna fue deshonesta. Y el resultado vale muy poco, porque **fue elegido entre decenas de análisis posibles precisamente por haber salido así**. Si los primeros intentos hubiesen funcionado, los golpes nunca se habrían separado de los motines; si con golpes hubiese salido mal y con motines bien, la explicación teórica para quedarse con motines habría estado igualmente disponible.
-
-Andrew Gelman y Eric Loken llamaron a esta situación el jardín de los senderos que se bifurcan: no hace falta probar conscientemente muchas especificaciones para tener el problema, basta con que las decisiones dependan de los datos observados (Gelman y Loken, 2014). Joseph Simmons, Leif Nelson y Uri Simonsohn habían mostrado, con simulaciones y con experimentos deliberadamente absurdos, que la combinación de unas pocas flexibilidades corrientes puede llevar la tasa de falsos positivos muy por encima del 5 % nominal (Simmons et al., 2011).
-
-Antes de seguir, escribe qué debería haber tenido Tomás en un cajón, fechado, antes de abrir la serie, para que el mismo resultado final fuese evidencia fuerte. Esa lista es, aproximadamente, el índice de un protocolo.
+**Prerrequisitos:** epistemología, falsación y predicción ([C005](../B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md)), fuentes primarias y secundarias ([C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md)), probabilidad e inferencia ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)) y series temporales con validación ([C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)). El bloque supone recorridos los conceptos centrales de [B01](../B01-fundamentos-y-epistemologia/README.md) a [B11](../B11-historia-comparada-america-latina-y-chile/README.md), aunque puede hacerse consultándolos en paralelo.
 
 ## 🧩 Conceptos clave
 
@@ -91,7 +79,7 @@ Antes de seguir, escribe qué debería haber tenido Tomás en un cajón, fechado
 
 Casi todo proyecto empieza como tema: fisco e inestabilidad, sequías y migración, élites y reforma. El trabajo de convertirlo en pregunta puede hacerse llenando seis casillas, y cada casilla en blanco es una decisión que alguien tomará más tarde mirando los datos.
 
-**Unidad.** ¿Qué es una fila? País-año, provincia-década, gobierno, batalla. La unidad decide qué variación se explotará y cuántas observaciones independientes puede haber (C009).
+**Unidad.** ¿Qué es una fila? País-año, provincia-década, gobierno, batalla. La unidad decide qué variación se explotará y cuántas observaciones independientes puede haber ([C009](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md)).
 
 **Población.** ¿Sobre qué conjunto se quiere concluir? Incluye territorio y período, con su justificación escrita antes de ver el resultado. «Desde 1870, porque antes las cuentas no existen de manera comparable» es una justificación; debe poder verificarse sin mirar la variable de resultado.
 
@@ -284,7 +272,7 @@ La segunda es la **disponibilidad desigual de series**. Chile cuenta con una com
 
 La tercera es el **acceso a archivos y sus tiempos**. Un plan que dependa de documentación en el Archivo Nacional Histórico o en archivos provinciales debe incluir un piloto: dos días de trabajo para estimar cuántos folios por hora se pueden procesar y qué proporción de los años tiene la información. Ese dato entra en el conteo del paso 2 del ejemplo.
 
-La cuarta es **ética y situada**. Preguntas sobre desorden político en la región tocan pasados recientes, con víctimas y familiares vivos, y categorías como «motín», «subversión» o «pacificación» fueron con frecuencia producidas por una de las partes. El protocolo debe definir el vocabulario de codificación, justificar sus términos y, cuando haya personas o comunidades identificables, incluir la revisión ética correspondiente, con los criterios de C006 y C094.
+La cuarta es **ética y situada**. Preguntas sobre desorden político en la región tocan pasados recientes, con víctimas y familiares vivos, y categorías como «motín», «subversión» o «pacificación» fueron con frecuencia producidas por una de las partes. El protocolo debe definir el vocabulario de codificación, justificar sus términos y, cuando haya personas o comunidades identificables, incluir la revisión ética correspondiente, con los criterios de [C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md) y [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md).
 
 ## 🛠️ Taller y ejercicios
 

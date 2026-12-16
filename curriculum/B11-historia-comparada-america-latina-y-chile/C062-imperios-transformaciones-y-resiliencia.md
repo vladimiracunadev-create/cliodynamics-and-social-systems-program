@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** descomponer la caída de un imperio en procesos separados, distinguir aguantar, recuperarse y transformarse, y formular una afirmación de resiliencia que pueda fallar.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+El Imperio romano de comienzos del siglo V compartía, en sus mitades occidental y oriental, una tradición jurídica, un aparato fiscal basado en gran medida en la tierra, una religión oficial y un repertorio militar. Hacia fines de ese mismo siglo, el gobierno imperial había desaparecido en Occidente y seguía funcionando desde Constantinopla. En el siglo VII, el imperio oriental perdió Siria, Palestina y Egipto, esta última una de sus provincias más productivas, y sin embargo persistió, muy transformado, durante otros ochocientos años con interrupciones graves.
+
+Haz la pregunta del bloque a las dos mitades. En Occidente, la capacidad de obtener recursos se erosionó en un circuito que varios historiadores han descrito: la pérdida de territorio reducía la base tributaria, la reducción de la base recortaba la capacidad de pagar tropas, la debilidad militar facilitaba nuevas pérdidas. La toma del norte de África por los vándalos en la década de 430 ocupa un lugar central en esa reconstrucción, porque se trataba de una fuente mayor de ingresos (Heather, 2005). En Oriente, golpes territoriales comparables o mayores en proporción fueron seguidos por una reorganización del modo de sostener ejércitos, por una capital excepcionalmente defendible y por una contracción deliberada de ambiciones (Haldon, 2016).
+
+Una explicación que apele solo a la magnitud del shock tiene problemas, porque Oriente recibió shocks enormes. Una que apele solo a la podredumbre interna también, porque buena parte de los rasgos internos eran comunes. Una que apele a la geografía —los estrechos, las murallas, la distancia de Anatolia a ciertas fronteras— es seria y tiene la incomodidad de explicar la diferencia con algo que no cambió a lo largo de siglos en los que el desempeño sí cambió.
+
+Y hay una cuarta complicación. La respuesta depende de qué es «Roma». Si es el gobierno imperial occidental, terminó en el siglo V. Si es la vida urbana, la cronología es regional y escalonada (Ward-Perkins, 2005; Wickham, 2005). Si es el derecho, la Iglesia o el latín como lengua escrita, la continuidad es larga. Antes de leer el desarrollo, escribe cuál de esas «Romas» elegirías para contrastar la hipótesis fiscal y qué serie pedirías para hacerlo.
+
 ## 🎯 Propósito
 
 Un imperio es una respuesta cara a la pregunta del bloque. Obtiene recursos de poblaciones que no se consideran a sí mismas parte del grupo gobernante, a distancias que hacen lenta la información y costoso el castigo, y sostiene el orden combinando fuerza, intermediarios locales y alguna promesa de utilidad. Esta clase trata de lo que ocurre cuando esa combinación se estresa: por qué algunos imperios se rompen ante un golpe que otros absorben, y por qué la palabra «caída» suele esconder varios procesos con fechas distintas.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Criticar** el uso circular del concepto de resiliencia y la selección de casos por desenlace.
 7. **Aplicar** la comparación al imperio hispánico en América sin usar Roma como plantilla.
 
-**Prerrequisitos:** periodización y escalas temporales (C003), fragilidad fiscal y deuda (C035), Estado, instituciones y capacidad (C037) y civilizaciones antiguas y surgimiento estatal (C061). Se anticipa material que se profundiza en C107 sobre colapso.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: dos mitades de un mismo imperio | 20 |
-| 2 | Conceptos: imperio, resiliencia, costo marginal, coalición | 25 |
-| 3 | Desarrollo: cuatro explicaciones, medición y críticas | 45 |
-| 4 | Ejemplo trabajado: métricas sobre dos series ficticias | 25 |
-| 5 | Balance de evidencia y lectura hispanoamericana | 20 |
-| 6 | Cierre: preparación de la ficha de episodio | 15 |
-| Práctica | Simulación en Python y taller de cronologías paralelas | 120 |
-
-## 🏛️ Caso de apertura
-
-El Imperio romano de comienzos del siglo V compartía, en sus mitades occidental y oriental, una tradición jurídica, un aparato fiscal basado en gran medida en la tierra, una religión oficial y un repertorio militar. Hacia fines de ese mismo siglo, el gobierno imperial había desaparecido en Occidente y seguía funcionando desde Constantinopla. En el siglo VII, el imperio oriental perdió Siria, Palestina y Egipto, esta última una de sus provincias más productivas, y sin embargo persistió, muy transformado, durante otros ochocientos años con interrupciones graves.
-
-Haz la pregunta del bloque a las dos mitades. En Occidente, la capacidad de obtener recursos se erosionó en un circuito que varios historiadores han descrito: la pérdida de territorio reducía la base tributaria, la reducción de la base recortaba la capacidad de pagar tropas, la debilidad militar facilitaba nuevas pérdidas. La toma del norte de África por los vándalos en la década de 430 ocupa un lugar central en esa reconstrucción, porque se trataba de una fuente mayor de ingresos (Heather, 2005). En Oriente, golpes territoriales comparables o mayores en proporción fueron seguidos por una reorganización del modo de sostener ejércitos, por una capital excepcionalmente defendible y por una contracción deliberada de ambiciones (Haldon, 2016).
-
-Una explicación que apele solo a la magnitud del shock tiene problemas, porque Oriente recibió shocks enormes. Una que apele solo a la podredumbre interna también, porque buena parte de los rasgos internos eran comunes. Una que apele a la geografía —los estrechos, las murallas, la distancia de Anatolia a ciertas fronteras— es seria y tiene la incomodidad de explicar la diferencia con algo que no cambió a lo largo de siglos en los que el desempeño sí cambió.
-
-Y hay una cuarta complicación. La respuesta depende de qué es «Roma». Si es el gobierno imperial occidental, terminó en el siglo V. Si es la vida urbana, la cronología es regional y escalonada (Ward-Perkins, 2005; Wickham, 2005). Si es el derecho, la Iglesia o el latín como lengua escrita, la continuidad es larga. Antes de leer el desarrollo, escribe cuál de esas «Romas» elegirías para contrastar la hipótesis fiscal y qué serie pedirías para hacerlo.
+**Prerrequisitos:** periodización y escalas temporales ([C003](../B01-fundamentos-y-epistemologia/C003-periodizacion-y-escalas-temporales.md)), fragilidad fiscal y deuda ([C035](../B06-economia-historica-y-fragilidad-fiscal/C035-fragilidad-fiscal-y-deuda.md)), Estado, instituciones y capacidad ([C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md)) y civilizaciones antiguas y surgimiento estatal ([C061](../B11-historia-comparada-america-latina-y-chile/C061-civilizaciones-antiguas-y-surgimiento-estatal.md)). Se anticipa material que se profundiza en [C107](../B14-guerra-revolucion-y-colapso/C107-colapso.md) sobre colapso.
 
 ## 🧩 Conceptos clave
 
@@ -133,9 +121,9 @@ Una regla práctica resuelve parte de esto: formular siempre la resiliencia como
 
 ### Frontera: selección, supervivencia e inferencia
 
-El estudio comparado de la duración imperial tropieza con la selección. Conocemos sobre todo los imperios que duraron lo suficiente para dejar archivos. Las construcciones efímeras, que serían los casos informativos sobre qué impide consolidar, están subrepresentadas. El análisis de supervivencia permite tratar formalmente la censura por la derecha (C079), pero no repara una muestra de la que los fracasos tempranos están ausentes.
+El estudio comparado de la duración imperial tropieza con la selección. Conocemos sobre todo los imperios que duraron lo suficiente para dejar archivos. Las construcciones efímeras, que serían los casos informativos sobre qué impide consolidar, están subrepresentadas. El análisis de supervivencia permite tratar formalmente la censura por la derecha ([C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md)), pero no repara una muestra de la que los fracasos tempranos están ausentes.
 
-Peter Turchin ha propuesto que los grandes imperios agrarios surgieron con frecuencia desproporcionada junto a fronteras metaétnicas, donde la presión externa prolongada seleccionaría grupos de alta cohesión (Turchin, 2003); la hipótesis se desarrolla en C097. Su interés para esta clase es la cara inversa: predice que la cohesión se erosiona en los núcleos alejados de la frontera, lo que ofrece una explicación endógena con un gradiente espacial contrastable. Sus críticos objetan la elasticidad en la identificación de fronteras después de conocido el resultado, la misma objeción que recibía la circunscripción en C061. La respuesta metodológica también es la misma: fijar y publicar la clasificación antes de mirar el desenlace y hacerla ejecutar por codificadores que no lo conozcan.
+Peter Turchin ha propuesto que los grandes imperios agrarios surgieron con frecuencia desproporcionada junto a fronteras metaétnicas, donde la presión externa prolongada seleccionaría grupos de alta cohesión (Turchin, 2003); la hipótesis se desarrolla en [C097](../B13-evolucion-cultural-y-seleccion-multinivel/C097-asabiya-y-la-teoria-de-la-frontera-metaetnica.md). Su interés para esta clase es la cara inversa: predice que la cohesión se erosiona en los núcleos alejados de la frontera, lo que ofrece una explicación endógena con un gradiente espacial contrastable. Sus críticos objetan la elasticidad en la identificación de fronteras después de conocido el resultado, la misma objeción que recibía la circunscripción en [C061](../B11-historia-comparada-america-latina-y-chile/C061-civilizaciones-antiguas-y-surgimiento-estatal.md). La respuesta metodológica también es la misma: fijar y publicar la clasificación antes de mirar el desenlace y hacerla ejecutar por codificadores que no lo conozcan.
 
 ## 🧮 Ejemplo trabajado
 
@@ -222,7 +210,7 @@ Experimenta con tres cambios: haz que la pérdida de base reduzca también el ga
 
 El imperio hispánico en América ofrece un contrapunto útil porque su longevidad es difícil de reconciliar con la debilidad que a menudo se le atribuye. Durante unos tres siglos sostuvo gobierno sobre territorios inmensos con un ejército permanente pequeño en la mayor parte de ellos. John Elliott, en su comparación con la América británica, muestra cuánto dependió ese orden de la negociación con élites locales, de la justicia como servicio, de la Iglesia y de la incorporación desigual de autoridades indígenas (Elliott, 2006). Regina Grafe y Alejandra Irigoin han argumentado, contra la imagen de un centro predador, que la hacienda hispánica funcionó en gran medida por transferencias entre cajas regionales y por participación de actores locales que negociaban y se beneficiaban del sistema (Grafe e Irigoin, 2012).
 
-Leído con las herramientas de la clase, esto sugiere que la resiliencia fiscal agregada convivía con una alta dependencia de la coalición. Cuando en 1808 la crisis de la monarquía destruyó la expectativa de un árbitro central, las cajas, los mandos y los cabildos que habían sostenido el arreglo se volvieron recursos disputados. Esa secuencia es el hilo conductor de B14.
+Leído con las herramientas de la clase, esto sugiere que la resiliencia fiscal agregada convivía con una alta dependencia de la coalición. Cuando en 1808 la crisis de la monarquía destruyó la expectativa de un árbitro central, las cajas, los mandos y los cabildos que habían sostenido el arreglo se volvieron recursos disputados. Esa secuencia es el hilo conductor de [B14](../B14-guerra-revolucion-y-colapso/README.md).
 
 Chile agrega un caso dentro del caso. La frontera del Biobío fue para la Corona un frente deficitario, financiado durante mucho tiempo con el real situado remitido desde el Perú, y fue a la vez un espacio de guerra, comercio, parlamentos y diplomacia con sociedades mapuches que conservaron autonomía territorial. Un indicador de «territorio administrado» tomado de un mapa colonial sobrestimaría la capacidad imperial al sur del río, y un indicador de «ingreso local» subestimaría los recursos disponibles para la guerra, que llegaban de fuera. Cada serie necesita su denominador y su procedencia.
 

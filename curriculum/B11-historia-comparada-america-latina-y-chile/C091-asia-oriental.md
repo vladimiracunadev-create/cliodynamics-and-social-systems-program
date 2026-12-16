@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** poner a prueba una hipótesis de ciclos con fuentes que ya creían en ellos y explicar el problema de delegar poder en funcionarios que están lejos.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En la década de 1720, el emperador Yongzheng enfrentaba un problema que cualquier ministro de Hacienda reconocería. Los magistrados de distrito, responsables de cobrar el impuesto territorial y de gobernar poblaciones de cientos de miles de personas, recibían salarios nominales irrisorios en relación con sus gastos: debían pagar secretarios, mensajeros, hospitalidad a superiores, reparaciones. Lo resolvían con recargos informales sobre el impuesto, conocidos entre otras formas como el recargo por merma al fundir la plata, y con una cadena de regalos hacia arriba. El resultado era que los campesinos pagaban bastante más de lo que la ley decía, el centro recibía menos de lo que debía y nadie sabía con precisión cuánto era cada cosa.
+
+La respuesta de Yongzheng fue notable. Legalizó el recargo, fijó su tasa, lo hizo ingresar a cajas provinciales y lo usó para pagar a los funcionarios un complemento conocido como «dinero para nutrir la honestidad», además de financiar gastos locales. Madeleine Zelin reconstruyó esta reforma y su erosión posterior, mostrando que funcionó de manera apreciable durante un tiempo, en algunas provincias mejor que en otras, y que fue deshaciéndose a medida que el centro se apropió de los fondos para otros fines y que precios y población crecieron mientras las tasas permanecían rígidas (Zelin, 1984).
+
+Hazle a este episodio la pregunta del bloque. La forma de obtener recursos incluía una negociación tácita con los propios agentes del Estado, y la forma de sostener el orden dependía de que esos agentes no extrajeran tanto como para provocar resistencia. El emperador no elegía una tasa: diseñaba incentivos para miles de intermediarios que sabían más que él.
+
+El episodio contiene además, en pocas décadas, la forma de un ciclo: problema, reforma, mejora, erosión. Es tentador escalarlo a la dinastía entera y decir que los Qing hicieron lo mismo en grande. Antes de continuar, escribe qué tendría que ser cierto para que esa extrapolación fuera legítima, y qué observarías si la erosión de una reforma concreta y la caída de una dinastía fueran procesos sin relación.
+
 ## 🎯 Propósito
 
 Ninguna otra región ofrece a la pregunta del bloque un archivo comparable en longitud: dos milenios de registros sobre hogares, tierras, impuestos, funcionarios, hambrunas y rebeliones, producidos por Estados que se concebían a sí mismos en continuidad con sus predecesores. Para un programa cliodinámico, China es a la vez una oportunidad extraordinaria y una trampa particular, porque el propio archivo viene organizado según una teoría: la del ciclo dinástico, en la que una casa virtuosa funda, prospera, se corrompe y pierde el mandato.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Juzgar** evidencia cuasiexperimental sobre exámenes, clima y conflicto.
 7. **Comparar** China, Corea Chosŏn y Japón Tokugawa en sus arreglos fiscales y de orden.
 
-**Prerrequisitos:** causalidad y mecanismos (C004), procesos estocásticos (C076) o una noción básica de probabilidad (C022), análisis de supervivencia (C079) de manera recomendable y ciclos seculares (C082). Se apoya en C063 para la comparación fiscal.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el tael del magistrado | 20 |
-| 2 | Conceptos: ciclo dinástico, agencia, examen, riesgo dependiente de la edad | 25 |
-| 3 | Desarrollo: burocracia, tributación, ciclos, clima, comparadores | 45 |
-| 4 | Ejemplo trabajado: supervisión y filtración fiscal | 25 |
-| 5 | Balance de evidencia y lectura desde América Latina | 20 |
-| 6 | Cierre: diseño de un contraste de ciclo | 15 |
-| Práctica | Dinastías sintéticas en Python y taller de lectura de fuentes | 120 |
-
-## 🏛️ Caso de apertura
-
-En la década de 1720, el emperador Yongzheng enfrentaba un problema que cualquier ministro de Hacienda reconocería. Los magistrados de distrito, responsables de cobrar el impuesto territorial y de gobernar poblaciones de cientos de miles de personas, recibían salarios nominales irrisorios en relación con sus gastos: debían pagar secretarios, mensajeros, hospitalidad a superiores, reparaciones. Lo resolvían con recargos informales sobre el impuesto, conocidos entre otras formas como el recargo por merma al fundir la plata, y con una cadena de regalos hacia arriba. El resultado era que los campesinos pagaban bastante más de lo que la ley decía, el centro recibía menos de lo que debía y nadie sabía con precisión cuánto era cada cosa.
-
-La respuesta de Yongzheng fue notable. Legalizó el recargo, fijó su tasa, lo hizo ingresar a cajas provinciales y lo usó para pagar a los funcionarios un complemento conocido como «dinero para nutrir la honestidad», además de financiar gastos locales. Madeleine Zelin reconstruyó esta reforma y su erosión posterior, mostrando que funcionó de manera apreciable durante un tiempo, en algunas provincias mejor que en otras, y que fue deshaciéndose a medida que el centro se apropió de los fondos para otros fines y que precios y población crecieron mientras las tasas permanecían rígidas (Zelin, 1984).
-
-Hazle a este episodio la pregunta del bloque. La forma de obtener recursos incluía una negociación tácita con los propios agentes del Estado, y la forma de sostener el orden dependía de que esos agentes no extrajeran tanto como para provocar resistencia. El emperador no elegía una tasa: diseñaba incentivos para miles de intermediarios que sabían más que él.
-
-El episodio contiene además, en pocas décadas, la forma de un ciclo: problema, reforma, mejora, erosión. Es tentador escalarlo a la dinastía entera y decir que los Qing hicieron lo mismo en grande. Antes de continuar, escribe qué tendría que ser cierto para que esa extrapolación fuera legítima, y qué observarías si la erosión de una reforma concreta y la caída de una dinastía fueran procesos sin relación.
+**Prerrequisitos:** causalidad y mecanismos ([C004](../B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md)), procesos estocásticos ([C076](../B03-matematicas-para-sistemas-sociales/C076-procesos-estocasticos-y-cadenas-de-markov.md)) o una noción básica de probabilidad ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)), análisis de supervivencia ([C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md)) de manera recomendable y ciclos seculares ([C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md)). Se apoya en [C063](../B11-historia-comparada-america-latina-y-chile/C063-sociedades-medievales-y-modernas-tempranas.md) para la comparación fiscal.
 
 ## 🧩 Conceptos clave
 
@@ -91,7 +79,7 @@ Esto es un caso particular de un problema general: la variable explicativa fue c
 
 El sistema de exámenes, desarrollado desde los Sui y los Tang y convertido en vía central bajo los Song, resolvía varios problemas a la vez: producía funcionarios alfabetizados con un lenguaje común, daba al centro una fuente de personal menos dependiente de aristocracias regionales y ofrecía a las élites locales una esperanza de ascenso que las ligaba al orden. Benjamin Elman ha mostrado que funcionó también como una enorme institución de reproducción cultural, en la que la gran mayoría de los candidatos fracasaba y el éxito requería recursos familiares considerables (Elman, 2000).
 
-Su función política puede estudiarse por su ausencia. Ying Bai y Ruixue Jia examinaron la abolición del examen en 1905 y encontraron que las prefecturas con cuotas de aprobación más altas en relación con su población —donde más aspirantes perdieron la esperanza de ascenso— registraron más participación en la agitación revolucionaria que desembocó en 1911 (Bai y Jia, 2016). El resultado conecta con la teoría de la sobreproducción de élites de C045: el mismo mecanismo que absorbe aspirantes puede generar oposición cuando la puerta se cierra.
+Su función política puede estudiarse por su ausencia. Ying Bai y Ruixue Jia examinaron la abolición del examen en 1905 y encontraron que las prefecturas con cuotas de aprobación más altas en relación con su población —donde más aspirantes perdieron la esperanza de ascenso— registraron más participación en la agitación revolucionaria que desembocó en 1911 (Bai y Jia, 2016). El resultado conecta con la teoría de la sobreproducción de élites de [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md): el mismo mecanismo que absorbe aspirantes puede generar oposición cuando la puerta se cierra.
 
 Para períodos anteriores, Yuhua Wang ha propuesto una tesis más amplia: la relación entre la supervivencia de los gobernantes y la fortaleza del Estado dependió de la estructura de las redes de élite. Élites con intereses dispersos por todo el territorio favorecen un Estado central fuerte; élites localizadas favorecen un centro débil, y los gobernantes pueden preferir la segunda configuración porque es menos peligrosa para ellos (Wang, 2022). Longevidad del imperio y capacidad del Estado pueden así moverse en direcciones opuestas.
 
@@ -128,7 +116,7 @@ Separemos las hipótesis. **Periodicidad** significa que los quiebres tienden a 
 
 **Dependencia de la duración** es una hipótesis más débil e interesante: que los regímenes viejos sean más frágiles. Puede contrastarse con herramientas de supervivencia, pero exige decidir qué cuenta como dinastía, qué como caída, cómo tratar regímenes simultáneos y qué hacer con los muy breves, que a menudo se omiten de las listas. Cada decisión cambia la forma de la función de riesgo. En particular, excluir regímenes efímeros crea la apariencia de que caer pronto es raro.
 
-**Ciclos endógenos de mediana duración** son la tercera versión: oscilaciones de población, élites y conflicto con retroalimentación, como en la teoría estructural-demográfica (C043) y en la formulación de ciclos seculares de Turchin y Sergey Nefedov (Turchin y Nefedov, 2009). Esta versión no predice que cada ciclo termine en cambio de dinastía, lo que la hace más plausible y obliga a medir las variables intermedias en lugar de contar casas reinantes.
+**Ciclos endógenos de mediana duración** son la tercera versión: oscilaciones de población, élites y conflicto con retroalimentación, como en la teoría estructural-demográfica ([C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md)) y en la formulación de ciclos seculares de Turchin y Sergey Nefedov (Turchin y Nefedov, 2009). Esta versión no predice que cada ciclo termine en cambio de dinastía, lo que la hace más plausible y obliga a medir las variables intermedias en lugar de contar casas reinantes.
 
 ### Clima, fronteras y choques
 
@@ -224,7 +212,7 @@ El problema de Yongzheng tiene un gemelo hispanoamericano casi exacto. Los corre
 
 La comparación es productiva porque difieren cosas importantes. La distancia entre Madrid y Lima se medía en meses, en el origen de los funcionarios pesaban la venalidad y el patronazgo en lugar del examen, y la línea entre gobernantes y gobernados estaba trazada además por una jerarquía colonial y étnica. Si el problema de agencia explica los recargos en ambos lados, la variación en supervisión debería predecir variación en extracción dentro de cada imperio. Esa es una hipótesis trabajable con fuentes de archivos peruanos, bolivianos y chilenos, incluidos juicios de residencia.
 
-Para Chile hay además una conexión directa con Asia oriental que suele quedar fuera de la historia fiscal: en la segunda mitad del siglo XIX, trabajadores chinos llevados al Perú en régimen de contrato coactivo trabajaron en el guano y en haciendas, y miles quedaron en territorios salitreros que pasaron a soberanía chilena tras la Guerra del Pacífico. Su historia atraviesa las series de trabajo, renta exportadora y orden vistas en C065 y C066, y recuerda que la «dotación de mano de obra» de una economía regional puede haberse construido por medios coercitivos al otro lado de un océano.
+Para Chile hay además una conexión directa con Asia oriental que suele quedar fuera de la historia fiscal: en la segunda mitad del siglo XIX, trabajadores chinos llevados al Perú en régimen de contrato coactivo trabajaron en el guano y en haciendas, y miles quedaron en territorios salitreros que pasaron a soberanía chilena tras la Guerra del Pacífico. Su historia atraviesa las series de trabajo, renta exportadora y orden vistas en [C065](../B11-historia-comparada-america-latina-y-chile/C065-america-latina-desarrollo-y-fragilidad.md) y [C066](../B11-historia-comparada-america-latina-y-chile/C066-chile-caso-longitudinal.md), y recuerda que la «dotación de mano de obra» de una economía regional puede haberse construido por medios coercitivos al otro lado de un océano.
 
 ## 🛠️ Taller y ejercicios
 

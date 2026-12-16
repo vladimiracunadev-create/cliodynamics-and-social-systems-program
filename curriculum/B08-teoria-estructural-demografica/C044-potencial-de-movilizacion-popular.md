@@ -23,9 +23,23 @@
 > **Al terminar vas a poder** construir un indicador de presión popular para un caso, justificar cómo lo calculaste y decir qué permite y qué no permite concluir sobre la protesta.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En la primavera de 1775, una ola de disturbios por subsistencias recorrió la cuenca de París. Multitudes en mercados, caminos y molinos detuvieron convoyes de grano, registraron graneros y en muchos casos impusieron la venta de trigo, harina o pan a un precio que consideraban justo, a menudo pagándolo. El episodio, conocido como la Guerra de las Harinas, siguió a una cosecha mediocre y a la liberalización del comercio interior de cereales impulsada por Turgot. Cynthia Bouton, que lo estudió con detalle, mostró la importancia de las mujeres, de las redes de mercado y de las tensiones de clase en el interior de las propias comunidades (Bouton, 1993).
+
+La explicación inmediata es el precio. Sin embargo, el episodio plantea tres problemas a quien quiera convertirla en un indicador.
+
+El primer problema es de nivel. Francia había conocido en generaciones anteriores carestías mucho peores; las de 1693-1694 y 1709-1710 produjeron crisis de mortalidad de una magnitud sin comparación con 1775. Si la movilización fuera función creciente del hambre, el orden de los episodios de protesta debería parecerse al orden de los episodios de privación. No se parece.
+
+El segundo es de significado. Lo que encendió muchos tumultos fue la percepción de que autoridades y comerciantes incumplían obligaciones reconocidas sobre el abasto. E. P. Thompson había propuesto para Inglaterra la noción de «economía moral de la multitud»: el motín de subsistencias sería una acción disciplinada, sostenida por ideas compartidas sobre precios y deberes legítimos, y reducirla a una respuesta del estómago sería no entenderla (Thompson, 1971). Si Thompson tiene razón, un mismo precio puede tener efectos opuestos según la regla que se crea violada.
+
+El tercero es de escala. La Guerra de las Harinas fue extensa y fue reprimida. No derribó nada. Catorce años después, otra crisis de subsistencias coincidió con una crisis fiscal y con una fractura abierta entre la Corona y sectores de las élites, y el precio del pan en París alcanzó un máximo en torno al 14 de julio de 1789. La diferencia entre ambos episodios difícilmente está en el componente popular tomado por separado.
+
+Antes de seguir, haz un ejercicio breve. Dispones de fondos para reconstruir una sola serie anual para Francia entre 1700 y 1790 con el fin de anticipar protesta popular. ¿Cuál eliges: precio del pan en París, salario nominal de un peón, razón entre salario y renta de la tierra o proporción de población entre 15 y 29 años? Escribe la elección y el mecanismo que la justifica. La clase mostrará que cada opción compromete con una teoría distinta.
+
 ## 🎯 Propósito
 
-De los tres componentes de la teoría estructural-demográfica presentada en C043, el popular es el que parece más fácil de medir y el que más a menudo se mide mal. Parece fácil porque el sentido común ofrece la respuesta antes de abrir una fuente: la gente se rebela cuando tiene hambre, luego basta con encontrar el precio del pan. Se mide mal porque esa respuesta confunde al menos cuatro cosas distintas: el nivel de vida absoluto, el cambio respecto de lo que se esperaba, la distancia respecto de otros grupos y la capacidad de actuar en común.
+De los tres componentes de la teoría estructural-demográfica presentada en [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md), el popular es el que parece más fácil de medir y el que más a menudo se mide mal. Parece fácil porque el sentido común ofrece la respuesta antes de abrir una fuente: la gente se rebela cuando tiene hambre, luego basta con encontrar el precio del pan. Se mide mal porque esa respuesta confunde al menos cuatro cosas distintas: el nivel de vida absoluto, el cambio respecto de lo que se esperaba, la distancia respecto de otros grupos y la capacidad de actuar en común.
 
 El potencial de movilización popular (en la literatura, *mass mobilization potential*, MMP) intenta capturar la disposición agregada de la población no perteneciente a las élites a participar en acciones colectivas contra el orden vigente. En la tradición de Goldstone y de Turchin se aproxima combinando un indicador de ingreso del trabajo, un indicador de concentración urbana y un indicador de juventud de la población.
 
@@ -44,33 +58,7 @@ Al finalizar la clase podrás:
 5. **Separar** agravio, capacidad organizativa y oportunidad política como eslabones distintos entre el indicador y la protesta.
 6. **Diseñar** una comparación con episodios de carestía sin protesta grave.
 
-**Prerrequisitos:** teoría estructural-demográfica (C043), normalización e índices (C016), inflación y salarios reales (C032). Son útiles estructura por edades (C026) y urbanización y movilidad (C027).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: la Guerra de las Harinas y el problema del pan | 20 |
-| 2 | Conceptos: nivel, cambio, posición relativa, capacidad | 25 |
-| 3 | Desarrollo: tradiciones, mecanismo, series, variantes, frontera | 45 |
-| 4 | Ejemplo trabajado: un condado ficticio en dos fechas | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: instrucciones del taller | 15 |
-| Práctica | Sensibilidad al deflactor en Python y taller de fuentes | 120 |
-
-## 🏛️ Caso de apertura
-
-En la primavera de 1775, una ola de disturbios por subsistencias recorrió la cuenca de París. Multitudes en mercados, caminos y molinos detuvieron convoyes de grano, registraron graneros y en muchos casos impusieron la venta de trigo, harina o pan a un precio que consideraban justo, a menudo pagándolo. El episodio, conocido como la Guerra de las Harinas, siguió a una cosecha mediocre y a la liberalización del comercio interior de cereales impulsada por Turgot. Cynthia Bouton, que lo estudió con detalle, mostró la importancia de las mujeres, de las redes de mercado y de las tensiones de clase en el interior de las propias comunidades (Bouton, 1993).
-
-La explicación inmediata es el precio. Sin embargo, el episodio plantea tres problemas a quien quiera convertirla en un indicador.
-
-El primer problema es de nivel. Francia había conocido en generaciones anteriores carestías mucho peores; las de 1693-1694 y 1709-1710 produjeron crisis de mortalidad de una magnitud sin comparación con 1775. Si la movilización fuera función creciente del hambre, el orden de los episodios de protesta debería parecerse al orden de los episodios de privación. No se parece.
-
-El segundo es de significado. Lo que encendió muchos tumultos fue la percepción de que autoridades y comerciantes incumplían obligaciones reconocidas sobre el abasto. E. P. Thompson había propuesto para Inglaterra la noción de «economía moral de la multitud»: el motín de subsistencias sería una acción disciplinada, sostenida por ideas compartidas sobre precios y deberes legítimos, y reducirla a una respuesta del estómago sería no entenderla (Thompson, 1971). Si Thompson tiene razón, un mismo precio puede tener efectos opuestos según la regla que se crea violada.
-
-El tercero es de escala. La Guerra de las Harinas fue extensa y fue reprimida. No derribó nada. Catorce años después, otra crisis de subsistencias coincidió con una crisis fiscal y con una fractura abierta entre la Corona y sectores de las élites, y el precio del pan en París alcanzó un máximo en torno al 14 de julio de 1789. La diferencia entre ambos episodios difícilmente está en el componente popular tomado por separado.
-
-Antes de seguir, haz un ejercicio breve. Dispones de fondos para reconstruir una sola serie anual para Francia entre 1700 y 1790 con el fin de anticipar protesta popular. ¿Cuál eliges: precio del pan en París, salario nominal de un peón, razón entre salario y renta de la tierra o proporción de población entre 15 y 29 años? Escribe la elección y el mecanismo que la justifica. La clase mostrará que cada opción compromete con una teoría distinta.
+**Prerrequisitos:** teoría estructural-demográfica ([C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md)), normalización e índices ([C016](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md)), inflación y salarios reales ([C032](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md)). Son útiles estructura por edades ([C026](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md)) y urbanización y movilidad ([C027](../B05-demografia-y-condiciones-materiales/C027-urbanizacion-y-movilidad.md)).
 
 ## 🧩 Conceptos clave
 
@@ -146,7 +134,7 @@ Las otras dos variables tienen problemas más modestos. La urbanización depende
 
 En la versión agraria, el indicador de ingreso es un salario real o relativo y la saturación ocurre en la tierra. Turchin y Nefedov usan esa versión a lo largo de sus ciclos, combinando salarios, precios de granos, tamaño de tenencias e indicios de migración, con la flexibilidad que imponen fuentes muy desiguales (Turchin y Nefedov, 2009).
 
-En la versión industrial, la saturación ocurre en el mercado de trabajo y el indicador preferido es el salario relativo al producto por persona. La aplicación a Estados Unidos lo combina con la proporción urbana y con el peso de la población de 20 a 29 años, como se verá en C084. La elección del salario relativo tiene una consecuencia teórica fuerte: permite que el potencial suba en una economía donde casi nadie se ha empobrecido en términos absolutos. Eso amplía el alcance de la teoría y, a la vez, la expone a la objeción de que un índice que puede subir en la abundancia y en la escasez prohíbe menos cosas.
+En la versión industrial, la saturación ocurre en el mercado de trabajo y el indicador preferido es el salario relativo al producto por persona. La aplicación a Estados Unidos lo combina con la proporción urbana y con el peso de la población de 20 a 29 años, como se verá en [C084](../B08-teoria-estructural-demografica/C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md). La elección del salario relativo tiene una consecuencia teórica fuerte: permite que el potencial suba en una economía donde casi nadie se ha empobrecido en términos absolutos. Eso amplía el alcance de la teoría y, a la vez, la expone a la objeción de que un índice que puede subir en la abundancia y en la escasez prohíbe menos cosas.
 
 En aplicaciones contemporáneas aparecen sustitutos adicionales: desempleo juvenil, informalidad, costo de la vivienda, endeudamiento de los hogares, expectativas de movilidad medidas por encuesta. Aquí la oferta de datos es abundante y el riesgo se invierte, porque con cuarenta candidatos siempre habrá tres que subieron antes de la última protesta.
 
@@ -262,7 +250,7 @@ Como extensión, añade una columna de alquiler con su propio precio y su propia
 
 **Es materia de debate asimismo** el orden entre agravio y organización. La posición de Tilly (1978), en su versión fuerte, sostiene que controlando por capacidad organizativa y oportunidad el deterioro material añade poco. Los datos históricos disponibles rara vez permiten medir ambas cosas con calidad comparable, de modo que la disputa se decide con frecuencia por cuál variable está mejor documentada en el caso.
 
-**No sostiene** que exista un umbral de salario real por debajo del cual las sociedades se rebelan; que la ausencia de protesta registrada indique ausencia de agravio, puesto que la resistencia cotidiana, la evasión fiscal y la emigración dejan otras huellas o ninguna; ni que un MMP alto permita atribuir intenciones a grupos o personas. Tampoco autoriza a leer toda protesta como síntoma patológico. Muchas movilizaciones populares fueron demandas de derechos con contenido propio, y describirlas solo como descarga de presión borra lo que sus participantes querían, un problema discutido en C006.
+**No sostiene** que exista un umbral de salario real por debajo del cual las sociedades se rebelan; que la ausencia de protesta registrada indique ausencia de agravio, puesto que la resistencia cotidiana, la evasión fiscal y la emigración dejan otras huellas o ninguna; ni que un MMP alto permita atribuir intenciones a grupos o personas. Tampoco autoriza a leer toda protesta como síntoma patológico. Muchas movilizaciones populares fueron demandas de derechos con contenido propio, y describirlas solo como descarga de presión borra lo que sus participantes querían, un problema discutido en [C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md).
 
 ## 🌎 Desde Chile y América Latina
 

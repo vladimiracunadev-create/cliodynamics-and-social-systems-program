@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** elegir cómo medir participación y representación en una época, y decir qué tipo de poder queda fuera de esa medición.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Hasta 1958, en Chile cada partido imprimía y distribuía sus propias papeletas de votación. El detalle parece menor y es enorme. Si el patrón entrega al inquilino la papeleta de su partido antes de llevarlo a la mesa, puede saber con bastante seguridad cómo vota. Y si puede saberlo, puede condicionar a ese voto la permanencia de la familia en la tierra. En 1958 se introdujo la cédula única, confeccionada por el Estado, con todos los candidatos en una misma hoja que se marcaba en secreto.
+
+Jean-Marie Baland y James Robinson usaron esa reforma para contrastar una idea antigua: que parte del valor de la tierra provenía del poder político que daba sobre quienes la trabajaban. Su argumento predice que, tras la reforma, el voto por los partidos asociados a los hacendados caiga más en las comunas con mayor proporción de inquilinos y que baje el precio de la tierra allí donde ese control era valioso. Con datos electorales encuentran patrones consistentes con la primera predicción (Baland y Robinson, 2008) y, en un trabajo posterior con precios de la tierra, con la segunda (Baland y Robinson, 2012).
+
+El estudio es ejemplar por su estructura. Una institución formal, el derecho a voto de un hombre alfabeto, estaba vigente antes y después. Lo que cambió fue la tecnología de observación del voto. Si alguien hubiese medido la representación rural contando inscritos, partidos o elecciones celebradas, no habría visto la diferencia central.
+
+El problema tiene además profundidad histórica. Durante el siglo XIX, la intervención del gobierno en las elecciones fue un tema permanente, y la ampliación del sufragio convivió con prácticas de control. J. Samuel Valenzuela estudió esa secuencia de reformas y mostró que reglas como la ley electoral de 1874 alteraron los incentivos y los recursos de los competidores mucho antes de que existiera algo parecido a un voto libre generalizado (Valenzuela, 1985).
+
+Antes de seguir, toma tres fechas, 1860, 1925 y 1965, y ordénalas según cuán representativo era el sistema político chileno. Luego escribe qué criterio usaste. Es probable que hayas combinado, sin decirlo, quién podía votar, si el voto era libre y si se podía perder el gobierno. Separar esos criterios es el primer trabajo de la clase.
+
 ## 🎯 Propósito
 
 Saber quién tiene poder en una sociedad parece la pregunta más elemental de la historia política. Es también una de las más difíciles de responder con datos, por una razón de fondo: el poder puede ejercerse ganando una votación, impidiendo que la votación ocurra o consiguiendo que a nadie se le ocurra pedirla. Solo la primera forma deja actas.
@@ -42,31 +54,7 @@ Al finalizar la clase podrás:
 5. **Leer** un índice basado en codificación experta atendiendo a intervalos, versión y agregación.
 6. **Diseñar** una prueba de independencia del voto usando variación en el secreto o en la dependencia económica de los votantes.
 
-**Prerrequisitos:** normalización e índices (C016), Estado, instituciones y capacidad (C037) y legitimidad, confianza y cohesión (C038).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el voto del inquilino | 20 |
-| 2 | Conceptos: formas de poder, contestación, inclusión, representación | 25 |
-| 3 | Desarrollo: tradiciones, reglas, índices, índices expertos | 45 |
-| 4 | Ejemplo trabajado: una elección ficticia en tres medidas | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación de la ficha de representación | 15 |
-| Práctica | Reglas electorales en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-Hasta 1958, en Chile cada partido imprimía y distribuía sus propias papeletas de votación. El detalle parece menor y es enorme. Si el patrón entrega al inquilino la papeleta de su partido antes de llevarlo a la mesa, puede saber con bastante seguridad cómo vota. Y si puede saberlo, puede condicionar a ese voto la permanencia de la familia en la tierra. En 1958 se introdujo la cédula única, confeccionada por el Estado, con todos los candidatos en una misma hoja que se marcaba en secreto.
-
-Jean-Marie Baland y James Robinson usaron esa reforma para contrastar una idea antigua: que parte del valor de la tierra provenía del poder político que daba sobre quienes la trabajaban. Su argumento predice que, tras la reforma, el voto por los partidos asociados a los hacendados caiga más en las comunas con mayor proporción de inquilinos y que baje el precio de la tierra allí donde ese control era valioso. Con datos electorales encuentran patrones consistentes con la primera predicción (Baland y Robinson, 2008) y, en un trabajo posterior con precios de la tierra, con la segunda (Baland y Robinson, 2012).
-
-El estudio es ejemplar por su estructura. Una institución formal, el derecho a voto de un hombre alfabeto, estaba vigente antes y después. Lo que cambió fue la tecnología de observación del voto. Si alguien hubiese medido la representación rural contando inscritos, partidos o elecciones celebradas, no habría visto la diferencia central.
-
-El problema tiene además profundidad histórica. Durante el siglo XIX, la intervención del gobierno en las elecciones fue un tema permanente, y la ampliación del sufragio convivió con prácticas de control. J. Samuel Valenzuela estudió esa secuencia de reformas y mostró que reglas como la ley electoral de 1874 alteraron los incentivos y los recursos de los competidores mucho antes de que existiera algo parecido a un voto libre generalizado (Valenzuela, 1985).
-
-Antes de seguir, toma tres fechas, 1860, 1925 y 1965, y ordénalas según cuán representativo era el sistema político chileno. Luego escribe qué criterio usaste. Es probable que hayas combinado, sin decirlo, quién podía votar, si el voto era libre y si se podía perder el gobierno. Separar esos criterios es el primer trabajo de la clase.
+**Prerrequisitos:** normalización e índices ([C016](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md)), Estado, instituciones y capacidad ([C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md)) y legitimidad, confianza y cohesión ([C038](../B07-instituciones-cohesion-y-poder/C038-legitimidad-confianza-y-cohesion.md)).
 
 ## 🧩 Conceptos clave
 
@@ -110,7 +98,7 @@ flowchart TD
     H -->|Agenda vetos y capacidad estatal| I[Politicas aplicadas]
 ```
 
-La figura sirve como lista de preguntas. Una reforma que amplía el paso de `A` a `B` puede no alterar `I` si se endurece el paso de `B` a `C`. Un cambio en `E`, como la cédula única, puede tener efectos grandes sin tocar ningún derecho formal. Un cambio en `G` puede transformar el sistema de partidos sin que se mueva el electorado. Y un resultado perfecto hasta `G` puede quedar anulado en `H` o en `I` por un veto militar o por la incapacidad administrativa estudiada en C037.
+La figura sirve como lista de preguntas. Una reforma que amplía el paso de `A` a `B` puede no alterar `I` si se endurece el paso de `B` a `C`. Un cambio en `E`, como la cédula única, puede tener efectos grandes sin tocar ningún derecho formal. Un cambio en `G` puede transformar el sistema de partidos sin que se mueva el electorado. Y un resultado perfecto hasta `G` puede quedar anulado en `H` o en `I` por un veto militar o por la incapacidad administrativa estudiada en [C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md).
 
 ### Medición I: tres indicadores que todo historiador puede calcular
 
@@ -136,7 +124,7 @@ En Chile, el sistema de partidos se organizó además alrededor de divisiones su
 
 ### Frontera: poder como variable en modelos dinámicos
 
-Incorporar distribución del poder a modelos cliodinámicos abre dos problemas. El primero es la **endogeneidad**: las reglas electorales y la extensión del sufragio son elegidas por actores que anticipan sus efectos. Correlacionar ampliación del voto con estabilidad posterior no dice qué habría ocurrido con una ampliación impuesta en otro momento. Las estrategias creíbles buscan reformas cuyo efecto varía entre lugares por condiciones previas, como hacen Baland y Robinson con la proporción de inquilinos, en la lógica de los diseños de C078.
+Incorporar distribución del poder a modelos cliodinámicos abre dos problemas. El primero es la **endogeneidad**: las reglas electorales y la extensión del sufragio son elegidas por actores que anticipan sus efectos. Correlacionar ampliación del voto con estabilidad posterior no dice qué habría ocurrido con una ampliación impuesta en otro momento. Las estrategias creíbles buscan reformas cuyo efecto varía entre lugares por condiciones previas, como hacen Baland y Robinson con la proporción de inquilinos, en la lógica de los diseños de [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md).
 
 El segundo es la **agregación temporal**. El poder formal cambia a saltos, con leyes y constituciones; el poder efectivo puede moverse antes, por organización o por cambios económicos, o después, por aprendizaje de los actores. Un panel anual que codifica la fecha de la ley atribuirá a esa fecha efectos que pueden pertenecer a la década anterior o a la siguiente. Cuando sea posible, conviene modelar por separado la fecha de la regla y la de su primera aplicación con consecuencias.
 
@@ -254,7 +242,7 @@ Esa lista desaconseja cualquier relato lineal. Contestación e inclusión se mov
 
 La comparación regional enriquece el problema. Argentina estableció con la ley Sáenz Peña de 1912 el voto secreto y obligatorio para varones, con efectos rápidos sobre la competencia, que llevaron al radicalismo al gobierno en 1916. Uruguay desarrolló tempranamente fórmulas de coparticipación entre partidos. México combinó durante décadas elecciones regulares con un partido que no perdía la presidencia. Brasil excluyó a los analfabetos durante la mayor parte del siglo XX. Cada caso separa de manera distinta los filtros del diagrama.
 
-Queda una dimensión que los índices nacionales capturan mal: la representación de los pueblos originarios. Haber tenido diputados de origen mapuche en el siglo XX, o escaños reservados en la Convención Constitucional de 2021-2022, plantea preguntas sobre representación descriptiva, sustantiva y autogobierno que no se resuelven con una tasa de participación, y que se conectan con C094.
+Queda una dimensión que los índices nacionales capturan mal: la representación de los pueblos originarios. Haber tenido diputados de origen mapuche en el siglo XX, o escaños reservados en la Convención Constitucional de 2021-2022, plantea preguntas sobre representación descriptiva, sustantiva y autogobierno que no se resuelven con una tasa de participación, y que se conectan con [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md).
 
 ## 🛠️ Taller y ejercicios
 

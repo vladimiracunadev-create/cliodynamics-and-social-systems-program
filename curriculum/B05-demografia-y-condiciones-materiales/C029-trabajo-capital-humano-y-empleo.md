@@ -23,13 +23,23 @@
 > **Al terminar vas a poder** elegir el indicador laboral o educativo que responde tu pregunta y notar cuándo una serie salta porque cambió la definición.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Entre fines del siglo XIX y las primeras décadas del XX, los censos chilenos registran algo desconcertante: la proporción de mujeres a las que se atribuye una ocupación cae de manera pronunciada, precisamente durante un periodo de urbanización, expansión fabril y visibilidad creciente de las obreras en la prensa, los sindicatos y el debate público. Si la serie se toma al pie de la letra, la modernización chilena habría expulsado a las mujeres del trabajo en masa.
+
+Elizabeth Quay Hutchison examinó ese problema en su historia del género, el trabajo y la política en el Chile urbano entre 1900 y 1930. Su análisis muestra que la caída registrada no puede leerse directamente como un retiro: el trabajo femenino realizado en el hogar o a domicilio —costura, lavado, otras labores a destajo— era especialmente vulnerable a ser clasificado fuera de la población ocupada, y las categorías estadísticas se construyeron en diálogo con ideas sobre qué labores eran apropiadas para cada sexo. A la vez, hubo transformaciones reales en la composición del empleo femenino, con retroceso de ciertos oficios y avance de otros (Hutchison, 2001).
+
+El caso no es una rareza chilena. Jane Humphries y Carmen Sarasúa, revisando la evidencia europea, argumentan que las fuentes censales subregistraron sistemáticamente el trabajo de las mujeres, sobre todo el agrícola, el familiar, el estacional y el domiciliario, y que la reconstrucción con fuentes alternativas puede elevar mucho las tasas de participación históricas (Humphries y Sarasúa, 2012). Claudia Goldin había mostrado para Estados Unidos que la historia de la participación femenina cambia de forma cuando se incorporan las trabajadoras en granjas, en casas de huéspedes y en manufactura doméstica (Goldin, 1990).
+
+Ahora lee esta frase, que podría pertenecer a una investigación cliodinámica: «Usamos la tasa de participación laboral censal como indicador de presión sobre el mercado de trabajo entre 1875 y 1930». Escribe antes de seguir qué ocurriría con esa variable si el manual censal cambió la clasificación de las costureras a domicilio en la mitad del periodo. La respuesta es incómoda: el modelo encontraría un quiebre, le asignaría un coeficiente y lo atribuiría a la economía.
+
 ## 🎯 Propósito
 
 «Bajó el desempleo», «las mujeres se incorporaron al trabajo», «la educación formó una fuerza laboral moderna». Son tres frases habituales en la historia social y económica, y las tres pueden ser falsas siendo verdaderas las cifras que las acompañan. La tasa de desocupación puede caer porque la gente dejó de buscar empleo. La participación femenina puede subir porque un censo empezó a contar como trabajo lo que el anterior llamaba quehaceres domésticos. Y la escolaridad media puede aumentar sin que ningún adulto haya estudiado un día más, solo porque murieron cohortes mayores menos escolarizadas.
 
 La decisión de investigación que esta clase habilita es **elegir el indicador laboral o educativo que corresponde a una pregunta histórica, con su numerador, su denominador y su definición de trabajo explícitos, y reconstruir una serie comparable cuando la definición cambió**. Es una destreza poco glamorosa y con consecuencias grandes: buena parte de los modelos que en bloques posteriores usan salarios, empleo o educación como predictores de estabilidad heredan sin avisar las decisiones de un jefe de censo.
 
-En el caso conductor del bloque, la transición demográfica chilena, el trabajo es la articulación entre población y condiciones materiales. La estructura por edades de C026 determina cuántas personas *podrían* trabajar; la urbanización de C027 cambia en qué; la mortalidad de C028, cuántos años rinde la formación de una persona. Al terminar la clase deberías poder mirar una serie chilena de ocupación o de alfabetismo y decir qué mide, qué deja fuera y qué parte de su movimiento es aritmética.
+En el caso conductor del bloque, la transición demográfica chilena, el trabajo es la articulación entre población y condiciones materiales. La estructura por edades de [C026](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md) determina cuántas personas *podrían* trabajar; la urbanización de [C027](../B05-demografia-y-condiciones-materiales/C027-urbanizacion-y-movilidad.md) cambia en qué; la mortalidad de [C028](../B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md), cuántos años rinde la formación de una persona. Al terminar la clase deberías poder mirar una serie chilena de ocupación o de alfabetismo y decir qué mide, qué deja fuera y qué parte de su movimiento es aritmética.
 
 ## 📋 Resultados de aprendizaje
 
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** el modelo de oferta ilimitada de trabajo y sus predicciones sobre salarios en economías con un gran sector de subsistencia.
 7. **Redactar** una conclusión laboral histórica que declare universo, definición y alcance.
 
-**Prerrequisitos:** demografía histórica (C025), estructura por edades (C026), magnitudes, tasas y unidades (C013) y fuentes primarias y secundarias (C007). Los salarios reales se estudian después, en C032.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: las trabajadoras que desaparecen de los censos chilenos | 20 |
-| 2 | Conceptos: fuerza de trabajo, tasas, definición de trabajo, capital humano | 25 |
-| 3 | Desarrollo: origen, mecanismos, medición, educación y frontera | 45 |
-| 4 | Ejemplo trabajado: una caída de diecinueve puntos | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: instrucciones del taller | 15 |
-| Práctica | Tasas y reemplazo de cohortes en Python, taller y ejercicios | 120 |
-
-## 🏛️ Caso de apertura
-
-Entre fines del siglo XIX y las primeras décadas del XX, los censos chilenos registran algo desconcertante: la proporción de mujeres a las que se atribuye una ocupación cae de manera pronunciada, precisamente durante un periodo de urbanización, expansión fabril y visibilidad creciente de las obreras en la prensa, los sindicatos y el debate público. Si la serie se toma al pie de la letra, la modernización chilena habría expulsado a las mujeres del trabajo en masa.
-
-Elizabeth Quay Hutchison examinó ese problema en su historia del género, el trabajo y la política en el Chile urbano entre 1900 y 1930. Su análisis muestra que la caída registrada no puede leerse directamente como un retiro: el trabajo femenino realizado en el hogar o a domicilio —costura, lavado, otras labores a destajo— era especialmente vulnerable a ser clasificado fuera de la población ocupada, y las categorías estadísticas se construyeron en diálogo con ideas sobre qué labores eran apropiadas para cada sexo. A la vez, hubo transformaciones reales en la composición del empleo femenino, con retroceso de ciertos oficios y avance de otros (Hutchison, 2001).
-
-El caso no es una rareza chilena. Jane Humphries y Carmen Sarasúa, revisando la evidencia europea, argumentan que las fuentes censales subregistraron sistemáticamente el trabajo de las mujeres, sobre todo el agrícola, el familiar, el estacional y el domiciliario, y que la reconstrucción con fuentes alternativas puede elevar mucho las tasas de participación históricas (Humphries y Sarasúa, 2012). Claudia Goldin había mostrado para Estados Unidos que la historia de la participación femenina cambia de forma cuando se incorporan las trabajadoras en granjas, en casas de huéspedes y en manufactura doméstica (Goldin, 1990).
-
-Ahora lee esta frase, que podría pertenecer a una investigación cliodinámica: «Usamos la tasa de participación laboral censal como indicador de presión sobre el mercado de trabajo entre 1875 y 1930». Escribe antes de seguir qué ocurriría con esa variable si el manual censal cambió la clasificación de las costureras a domicilio en la mitad del periodo. La respuesta es incómoda: el modelo encontraría un quiebre, le asignaría un coeficiente y lo atribuiría a la economía.
+**Prerrequisitos:** demografía histórica ([C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md)), estructura por edades ([C026](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md)), magnitudes, tasas y unidades ([C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md)) y fuentes primarias y secundarias ([C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md)). Los salarios reales se estudian después, en [C032](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md).
 
 ## 🧩 Conceptos clave
 
@@ -136,11 +124,11 @@ La regla práctica es triangular y documentar. Cuando dos fuentes discrepan en l
 
 ### Capital humano: cuatro cosas distintas
 
-Bajo la palabra educación se miden al menos cuatro objetos. La **exposición escolar** (matrícula, asistencia, años aprobados) mide tiempo en una institución. El **alfabetismo** mide una competencia mínima, a menudo autodeclarada, con umbrales que van desde firmar hasta leer un texto. Las **habilidades** (numeracia, comprensión, oficio) se miden con pruebas o con indicadores indirectos como la atracción por dígitos vista en C026. Y las **credenciales** (certificados, títulos) miden un reconocimiento institucional con valor de cambio.
+Bajo la palabra educación se miden al menos cuatro objetos. La **exposición escolar** (matrícula, asistencia, años aprobados) mide tiempo en una institución. El **alfabetismo** mide una competencia mínima, a menudo autodeclarada, con umbrales que van desde firmar hasta leer un texto. Las **habilidades** (numeracia, comprensión, oficio) se miden con pruebas o con indicadores indirectos como la atracción por dígitos vista en [C026](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md). Y las **credenciales** (certificados, títulos) miden un reconocimiento institucional con valor de cambio.
 
 Los cuatro pueden divergir. Una expansión de matrícula con escuelas sin maestros eleva la exposición y poco las habilidades. Una inflación de títulos eleva credenciales sin elevar productividad, como predeciría la señalización. Lant Pritchett planteó el problema en su forma más incómoda: en comparaciones entre países en desarrollo, el crecimiento acelerado de la escolaridad no mostraba la asociación con el crecimiento del producto por trabajador que la teoría simple haría esperar, y propuso explicaciones que van desde la baja calidad escolar hasta instituciones que dirigen a las personas educadas hacia actividades redistributivas en lugar de productivas (Pritchett, 2001).
 
-La última hipótesis conecta directamente con la cliodinámica. Si el número de personas con credenciales crece más deprisa que el número de posiciones que esas credenciales prometen, el resultado puede ser una masa de aspirantes frustrados. Esa es una de las piezas de la teoría de la sobreproducción de élites, que C045 somete a examen. Para contrastarla hacen falta dos series independientes, credenciales y posiciones, y ambas tienen los problemas de definición de esta clase.
+La última hipótesis conecta directamente con la cliodinámica. Si el número de personas con credenciales crece más deprisa que el número de posiciones que esas credenciales prometen, el resultado puede ser una masa de aspirantes frustrados. Esa es una de las piezas de la teoría de la sobreproducción de élites, que [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md) somete a examen. Para contrastarla hacen falta dos series independientes, credenciales y posiciones, y ambas tienen los problemas de definición de esta clase.
 
 ### Variantes: trabajo coercido, trabajo familiar, trabajo itinerante
 
@@ -152,7 +140,7 @@ La consecuencia metodológica es agregar siempre una variable o, como mínimo, u
 
 ### Frontera: reconstrucción con texto, microdatos y trabajo no remunerado
 
-Tres líneas amplían hoy lo que puede saberse. La primera es el uso de **microdatos censales** digitalizados, que permite reclasificar ocupaciones con criterios uniformes en vez de heredar las tabulaciones publicadas. La segunda es la **extracción sistemática de actividades desde texto**: en lugar de buscar el sustantivo (costurera, peón), se buscan verbos (cosió, acarreó, lavó) en expedientes judiciales y otras fuentes, lo que recupera trabajo que no tenía nombre de oficio. Es un terreno natural para las técnicas de C059, con la obligación de validar contra lectura humana. La tercera son las reconstrucciones del **trabajo no remunerado de cuidado y domésticos** mediante supuestos de uso del tiempo, que reintroducen en la contabilidad una masa de horas que la frontera de producción convencional deja fuera.
+Tres líneas amplían hoy lo que puede saberse. La primera es el uso de **microdatos censales** digitalizados, que permite reclasificar ocupaciones con criterios uniformes en vez de heredar las tabulaciones publicadas. La segunda es la **extracción sistemática de actividades desde texto**: en lugar de buscar el sustantivo (costurera, peón), se buscan verbos (cosió, acarreó, lavó) en expedientes judiciales y otras fuentes, lo que recupera trabajo que no tenía nombre de oficio. Es un terreno natural para las técnicas de [C059](../B10-agentes-redes-e-inteligencia-artificial/C059-procesamiento-de-textos-y-evidencia.md), con la obligación de validar contra lectura humana. La tercera son las reconstrucciones del **trabajo no remunerado de cuidado y domésticos** mediante supuestos de uso del tiempo, que reintroducen en la contabilidad una masa de horas que la frontera de producción convencional deja fuera.
 
 Ninguna elimina el problema de fondo, que es conceptual. No existe la tasa verdadera de participación de 1907 esperando ser descubierta: existen varias tasas, correspondientes a varias definiciones defendibles de trabajo. Lo que sí puede exigirse es que una comparación en el tiempo mantenga constante la definición, o que muestre cuánto de su resultado depende de no hacerlo.
 
@@ -244,7 +232,7 @@ Lee la primera tabla por columnas. La ocupación cae exactamente lo mismo en los
 
 La segunda tabla muestra la inercia educativa. Cada cohorte tiene más escolaridad que la anterior y nadie cambia después de los veinte años, de modo que la media adulta sube de fecha en fecha solo porque entran personas más escolarizadas y salen otras menos. Además, la media adulta está siempre muy por detrás de la cohorte joven. De ahí dos advertencias: una reforma escolar puede tardar décadas en verse en el promedio nacional, y un aumento del promedio en cierta década puede ser obra de políticas de treinta años antes. Atribuirlo al gobierno de turno es un error de fechas.
 
-Como extensión, agrega a la segunda simulación una mortalidad menor para las personas con más escolaridad y calcula qué parte del aumento de la media se debe entonces a supervivencia selectiva. Compara el resultado con la descomposición de Kitagawa presentada en C028, que se aplica sin cambios a promedios.
+Como extensión, agrega a la segunda simulación una mortalidad menor para las personas con más escolaridad y calcula qué parte del aumento de la media se debe entonces a supervivencia selectiva. Compara el resultado con la descomposición de Kitagawa presentada en [C028](../B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md), que se aplica sin cambios a promedios.
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
@@ -272,7 +260,7 @@ Para construir series chilenas, la compilación de Díaz, Lüders y Wagner reún
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la misma ciudad, dos manuales.** Tomen dos censos chilenos, o dos tabulaciones ocupacionales cualesquiera separadas por al menos quince años, o bien construyan un par ficticio rotulado como tal. Elaboren: una tabla de correspondencia entre categorías de ambos, con las ambiguas marcadas; la tasa de ocupación por sexo bajo una definición estrecha y una amplia; una lista de tres fuentes que permitirían acotar las categorías ambiguas; la conclusión más fuerte que sobrevive a ambas definiciones, y la conclusión llamativa que no sobrevive. Añadan a la ficha demográfica de C025 la estructura ocupacional de su provincia en la fecha final, con la definición usada.
+**Taller (120 minutos, en parejas): la misma ciudad, dos manuales.** Tomen dos censos chilenos, o dos tabulaciones ocupacionales cualesquiera separadas por al menos quince años, o bien construyan un par ficticio rotulado como tal. Elaboren: una tabla de correspondencia entre categorías de ambos, con las ambiguas marcadas; la tasa de ocupación por sexo bajo una definición estrecha y una amplia; una lista de tres fuentes que permitirían acotar las categorías ambiguas; la conclusión más fuerte que sobrevive a ambas definiciones, y la conclusión llamativa que no sobrevive. Añadan a la ficha demográfica de [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) la estructura ocupacional de su provincia en la fecha final, con la definición usada.
 
 **Ejercicio 1 (básico).** En una localidad ficticia trabajan 80 personas, 20 buscan trabajo y 100 personas en edad de trabajar no participan. Calcula participación, ocupación y desocupación. Después supón que 10 desocupados dejan de buscar y recalcula.
 

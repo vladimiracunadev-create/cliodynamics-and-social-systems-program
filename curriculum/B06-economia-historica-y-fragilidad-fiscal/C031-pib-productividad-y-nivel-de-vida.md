@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** decidir qué afirmaciones sostiene una serie histórica de producto y cuáles necesitan otra medición.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Sitúate en Chile hacia 1910, el año en que el país celebró el centenario de su primera junta de gobierno. Las exportaciones de salitre llevan tres décadas reordenando la economía. Tras la Guerra del Pacífico, Chile incorporó Tarapacá y Antofagasta, y con ellas los yacimientos de nitrato que abastecían de fertilizante y de insumos para explosivos a Europa y Estados Unidos. El impuesto a la exportación de salitre y yodo financió una parte muy grande del presupuesto fiscal. Se construyeron ferrocarriles, puertos, liceos, obras sanitarias y edificios públicos.
+
+Las reconstrucciones modernas de la economía chilena sitúan su producto por habitante de ese periodo entre los más altos de América Latina, por detrás de Argentina y Uruguay y claramente por encima de la mayoría de la región (Bértola y Ocampo, 2012). La recopilación estadística de José Díaz, Rolf Lüders y Gert Wagner reúne las series de largo plazo con que hoy se discute esa trayectoria (Díaz, Lüders y Wagner, 2016). Si nos quedamos ahí, el relato es el de un país exitoso.
+
+Ahora coloca al lado otra familia de textos y de cifras de la misma época. La mortalidad infantil estaba entre las más altas de los países con estadísticas, del orden de uno de cada cuatro nacidos vivos o más, según el año y la corrección por subregistro. Los conventillos de Santiago y Valparaíso eran objeto de informes médicos alarmados. En diciembre de 1907, el ejército disparó contra trabajadores del salitre y sus familias reunidos en la Escuela Santa María de Iquique; el número de muertos sigue en disputa. Y la literatura de la «cuestión social» y del centenario está atravesada por la sensación de que la riqueza del país no llegaba a la mayoría de sus habitantes. La historia de precios y salarios del periodo ha sido resumida por Mario Matus con una fórmula que da título a su libro: crecimiento sin desarrollo (Matus González, 2012).
+
+La tensión es el punto de partida de la clase. No hay contradicción lógica entre ambos cuadros, porque miden cosas distintas. Antes de seguir, escribe cuatro mecanismos por los que un producto por habitante alto podría coexistir con condiciones de vida malas para la mayoría. Luego clasifícalos. ¿Cuáles son problemas de **distribución** (el promedio es alto pero la mediana no)? ¿Cuáles de **propiedad** (el producto se genera dentro pero el ingreso se cobra fuera)? ¿Cuáles de **composición** (lo producido no es lo que la gente consume)? ¿Y cuáles de **medición** (la serie está mal construida)?
+
+Esas cuatro casillas organizan el resto de la clase. Un investigador que salta directamente de la serie de producto a una afirmación sobre el malestar social, o sobre su ausencia, está suponiendo sin decirlo que las cuatro están vacías.
+
 ## 🎯 Propósito
 
 Pocas cifras hacen tanto trabajo argumental en historia como el producto interno bruto por habitante. Se invoca para decir que un país era rico, que una región se rezagó, que una revolución ocurrió en un momento de prosperidad o de miseria, que una política fracasó. Y pocas cifras llegan al lector tan desprovistas de su biografía: una serie que va de 1820 a hoy parece un solo objeto, cuando en realidad es una cadena de reconstrucciones distintas, empalmadas, deflactadas con precios discutibles y divididas por poblaciones estimadas.
@@ -43,31 +55,7 @@ Al finalizar la clase podrás:
 6. **Contrastar** una serie de producto con indicadores de nivel de vida que no dependen de ella, como salarios reales, mortalidad o estatura.
 7. **Redactar** la ficha de procedencia de una serie histórica: fuente, método, empalmes, unidad y margen.
 
-**Prerrequisitos:** magnitudes, tasas y unidades (C013), normalización e índices (C016) y demografía histórica (C025). Ayuda haber trabajado valores faltantes y certeza (C010).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: una economía rica con pobres | 20 |
-| 2 | Conceptos: producto, volumen, productividad, términos de intercambio | 25 |
-| 3 | Desarrollo: origen, mecanismo contable, reconstrucción y bienestar | 45 |
-| 4 | Ejemplo trabajado: descomponer una bonanza ficticia | 25 |
-| 5 | Balance de evidencia y lectura chilena y latinoamericana | 20 |
-| 6 | Cierre: asignación de la ficha de procedencia | 15 |
-| Práctica | Propagación de error en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-Sitúate en Chile hacia 1910, el año en que el país celebró el centenario de su primera junta de gobierno. Las exportaciones de salitre llevan tres décadas reordenando la economía. Tras la Guerra del Pacífico, Chile incorporó Tarapacá y Antofagasta, y con ellas los yacimientos de nitrato que abastecían de fertilizante y de insumos para explosivos a Europa y Estados Unidos. El impuesto a la exportación de salitre y yodo financió una parte muy grande del presupuesto fiscal. Se construyeron ferrocarriles, puertos, liceos, obras sanitarias y edificios públicos.
-
-Las reconstrucciones modernas de la economía chilena sitúan su producto por habitante de ese periodo entre los más altos de América Latina, por detrás de Argentina y Uruguay y claramente por encima de la mayoría de la región (Bértola y Ocampo, 2012). La recopilación estadística de José Díaz, Rolf Lüders y Gert Wagner reúne las series de largo plazo con que hoy se discute esa trayectoria (Díaz, Lüders y Wagner, 2016). Si nos quedamos ahí, el relato es el de un país exitoso.
-
-Ahora coloca al lado otra familia de textos y de cifras de la misma época. La mortalidad infantil estaba entre las más altas de los países con estadísticas, del orden de uno de cada cuatro nacidos vivos o más, según el año y la corrección por subregistro. Los conventillos de Santiago y Valparaíso eran objeto de informes médicos alarmados. En diciembre de 1907, el ejército disparó contra trabajadores del salitre y sus familias reunidos en la Escuela Santa María de Iquique; el número de muertos sigue en disputa. Y la literatura de la «cuestión social» y del centenario está atravesada por la sensación de que la riqueza del país no llegaba a la mayoría de sus habitantes. La historia de precios y salarios del periodo ha sido resumida por Mario Matus con una fórmula que da título a su libro: crecimiento sin desarrollo (Matus González, 2012).
-
-La tensión es el punto de partida de la clase. No hay contradicción lógica entre ambos cuadros, porque miden cosas distintas. Antes de seguir, escribe cuatro mecanismos por los que un producto por habitante alto podría coexistir con condiciones de vida malas para la mayoría. Luego clasifícalos. ¿Cuáles son problemas de **distribución** (el promedio es alto pero la mediana no)? ¿Cuáles de **propiedad** (el producto se genera dentro pero el ingreso se cobra fuera)? ¿Cuáles de **composición** (lo producido no es lo que la gente consume)? ¿Y cuáles de **medición** (la serie está mal construida)?
-
-Esas cuatro casillas organizan el resto de la clase. Un investigador que salta directamente de la serie de producto a una afirmación sobre el malestar social, o sobre su ausencia, está suponiendo sin decirlo que las cuatro están vacías.
+**Prerrequisitos:** magnitudes, tasas y unidades ([C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md)), normalización e índices ([C016](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md)) y demografía histórica ([C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md)). Ayuda haber trabajado valores faltantes y certeza ([C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md)).
 
 ## 🧩 Conceptos clave
 
@@ -99,11 +87,11 @@ La objeción fuerte también debe oírse entera. Morten Jerven, trabajando sobre
 
 Hay tres caminos hacia el mismo agregado. Por el **lado de la producción** se suma el valor agregado de cada sector. Por el **lado del ingreso** se suman salarios, excedentes, rentas e impuestos netos. Por el **lado del gasto** se suman consumo, inversión, gasto público en bienes y servicios y exportaciones netas. En teoría coinciden. En la práctica histórica casi nunca se dispone de los tres, y el investigador reconstruye uno con lo que hay.
 
-Para el periodo salitrero, el lado de la producción exportable está comparativamente bien documentado, porque lo que paga derechos de aduana deja registro. La agricultura de subsistencia, el pequeño comercio urbano, el trabajo doméstico y buena parte de los servicios están mal documentados. Esta asimetría tiene una consecuencia con dirección: **la serie mide mejor lo que el Estado gravaba**. Cuando un sector gravado se expande, se expande a la vez la economía y su visibilidad. Es un primo cercano del problema de detección que se estudia en C010 y en C116.
+Para el periodo salitrero, el lado de la producción exportable está comparativamente bien documentado, porque lo que paga derechos de aduana deja registro. La agricultura de subsistencia, el pequeño comercio urbano, el trabajo doméstico y buena parte de los servicios están mal documentados. Esta asimetría tiene una consecuencia con dirección: **la serie mide mejor lo que el Estado gravaba**. Cuando un sector gravado se expande, se expande a la vez la economía y su visibilidad. Es un primo cercano del problema de detección que se estudia en [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md) y en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md).
 
 El paso de valores corrientes a volúmenes introduce la segunda capa de decisiones. Supón una economía con dos bienes, nitrato y trigo. Si se valora la producción de todos los años a precios de 1880, cuando el nitrato era relativamente caro, la expansión posterior del nitrato pesará mucho en el crecimiento. Si se valora a precios de 1920, el peso será otro. Este es el clásico problema del número índice, y no tiene una solución única: hay índices con propiedades preferibles, como los encadenados, pero todos responden a la pregunta «cuánto creció la economía *ponderando de esta manera*».
 
-La tercera capa es el denominador. El producto por habitante divide por una población que entre censos está interpolada. Un censo con subenumeración del cinco por ciento infla el producto por habitante en una magnitud similar, y un cambio en la calidad censal entre dos fechas puede fabricar o borrar puntos de crecimiento. Lo aprendido en C025 sobre la ecuación compensadora es aquí parte de la medición económica.
+La tercera capa es el denominador. El producto por habitante divide por una población que entre censos está interpolada. Un censo con subenumeración del cinco por ciento infla el producto por habitante en una magnitud similar, y un cambio en la calidad censal entre dos fechas puede fabricar o borrar puntos de crecimiento. Lo aprendido en [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) sobre la ecuación compensadora es aquí parte de la medición económica.
 
 El diagrama ordena la cadena completa y marca dónde una afirmación sobre bienestar necesita información adicional.
 
@@ -135,7 +123,7 @@ $$
 \frac{Y}{P} = \frac{Y}{L}\cdot\frac{L}{A}\cdot\frac{A}{P}.
 $$
 
-El producto por habitante es productividad laboral multiplicada por tasa de ocupación multiplicada por la proporción de personas en edad de trabajar. En logaritmos, los crecimientos se suman. La identidad no explica nada por sí misma, pero obliga a preguntar por dónde entró el cambio. Un aumento de $A/P$ por transición demográfica (véase C026) es un dividendo que se agota. Un aumento de $L/A$ tiene techo. Solo $Y/L$ puede crecer durante siglos.
+El producto por habitante es productividad laboral multiplicada por tasa de ocupación multiplicada por la proporción de personas en edad de trabajar. En logaritmos, los crecimientos se suman. La identidad no explica nada por sí misma, pero obliga a preguntar por dónde entró el cambio. Un aumento de $A/P$ por transición demográfica (véase [C026](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md)) es un dividendo que se agota. Un aumento de $L/A$ tiene techo. Solo $Y/L$ puede crecer durante siglos.
 
 La productividad laboral admite a su vez una descomposición. Robert Solow propuso separar la parte atribuible a más capital por trabajador de un residuo que captura todo lo demás: técnica, organización, calidad del trabajo, errores de medición (Solow, 1957). Con una función de producción Cobb-Douglas y participación del capital $\alpha$, el crecimiento de la productividad laboral se escribe
 
@@ -157,11 +145,11 @@ $$
 \text{Ingreso interno real} = Y + X\,(T-1).
 $$
 
-El término es grande cuando $X/Y$ es grande. En una economía donde las exportaciones rondan un quinto o más del producto, un movimiento de términos de intercambio del orden de los que experimentaron los exportadores latinoamericanos puede equivaler a varios años de crecimiento. Este mecanismo reaparece en C034, donde se estudia la exposición exportadora, y en C036, donde se estudia su reverso en forma de crisis.
+El término es grande cuando $X/Y$ es grande. En una economía donde las exportaciones rondan un quinto o más del producto, un movimiento de términos de intercambio del orden de los que experimentaron los exportadores latinoamericanos puede equivaler a varios años de crecimiento. Este mecanismo reaparece en [C034](../B06-economia-historica-y-fragilidad-fiscal/C034-produccion-recursos-y-comercio.md), donde se estudia la exposición exportadora, y en [C036](../B06-economia-historica-y-fragilidad-fiscal/C036-crisis-y-ciclos-economicos.md), donde se estudia su reverso en forma de crisis.
 
 ### Del producto al nivel de vida
 
-La pregunta por el bienestar tiene al menos tres tradiciones de medición que no pasan por el producto. La primera son los **salarios reales**, objeto de C032: cuánto compra la jornada de un trabajador identificado, con una canasta explícita. La segunda es la **demografía**: esperanza de vida, mortalidad infantil, causas de muerte. La tercera es la **antropometría**: la estatura adulta resume la nutrición neta de la infancia y la adolescencia, descontados enfermedad y esfuerzo físico, y puede reconstruirse a partir de registros militares, carcelarios o esqueléticos. Richard Steckel sistematizó el uso de la estatura como indicador de nivel de vida y discutió sus límites (Steckel, 1995).
+La pregunta por el bienestar tiene al menos tres tradiciones de medición que no pasan por el producto. La primera son los **salarios reales**, objeto de [C032](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md): cuánto compra la jornada de un trabajador identificado, con una canasta explícita. La segunda es la **demografía**: esperanza de vida, mortalidad infantil, causas de muerte. La tercera es la **antropometría**: la estatura adulta resume la nutrición neta de la infancia y la adolescencia, descontados enfermedad y esfuerzo físico, y puede reconstruirse a partir de registros militares, carcelarios o esqueléticos. Richard Steckel sistematizó el uso de la estatura como indicador de nivel de vida y discutió sus límites (Steckel, 1995).
 
 Cuando los indicadores divergen, la divergencia es el hallazgo. En varios países que se industrializaron durante el siglo XIX, el producto por habitante subió mientras la estatura se estancó o cayó por periodos, un patrón que ha alimentado discusiones sobre urbanización, enfermedad y precios de los alimentos. Ninguno de los indicadores es el verdadero nivel de vida. Cada uno responde a un proceso de generación distinto y tiene su propia selección: los reclutas no son la población, los obreros con salario registrado no son todos los trabajadores, los muertos inscritos no son todos los muertos.
 
@@ -171,7 +159,7 @@ La versión normativa del problema la formuló con amplitud la comisión presidi
 
 El desarrollo metodológico más útil de las últimas décadas es modesto en apariencia: publicar la serie junto con su margen y con las variantes razonables. Tres prácticas lo hacen operativo. La primera es graduar la calidad por periodo y sector, de modo que el lector sepa que 1910 y 1840 no tienen el mismo estatuto. La segunda es entregar versiones alternativas bajo supuestos distintos (deflactor, empalme, población) y mostrar qué conclusiones sobreviven a todas. La tercera es separar el error que se cancela en tasas de crecimiento del que no se cancela: un error constante de nivel del 15 % no altera las tasas, mientras que un error que cambia en el tiempo, como la mejora gradual del registro, se convierte íntegro en crecimiento espurio.
 
-Queda abierta una discusión de fondo. Para economías preindustriales, algunas reconstrucciones infieren el producto agrícola a partir de salarios, precios y urbanización mediante una función de demanda, mientras otras lo estiman por la oferta. Las dos familias pueden dar trayectorias diferentes para el mismo país, y la controversia sobre qué significa un salario diario cuando no sabemos cuántos días se trabajaba se retoma en C032. Hasta que esa disputa se resuelva caso por caso, usar una serie preindustrial como variable dependiente de un modelo cliodinámico exige correr el modelo con más de una.
+Queda abierta una discusión de fondo. Para economías preindustriales, algunas reconstrucciones infieren el producto agrícola a partir de salarios, precios y urbanización mediante una función de demanda, mientras otras lo estiman por la oferta. Las dos familias pueden dar trayectorias diferentes para el mismo país, y la controversia sobre qué significa un salario diario cuando no sabemos cuántos días se trabajaba se retoma en [C032](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md). Hasta que esa disputa se resuelva caso por caso, usar una serie preindustrial como variable dependiente de un modelo cliodinámico exige correr el modelo con más de una.
 
 ## 🧮 Ejemplo trabajado
 
@@ -280,9 +268,9 @@ Un árbitro razonable pediría, ante cualquier argumento histórico apoyado en u
 
 Chile dispone de una infraestructura de series largas poco común en la región. Además de la recopilación de Díaz, Lüders y Wagner (2016), la historiografía económica cuenta con la síntesis de Carmen Cariola y Osvaldo Sunkel sobre el siglo que va de 1830 a 1930, escrita desde una preocupación estructuralista por los efectos del sector exportador sobre el resto de la economía (Cariola y Sunkel, 1982). Leer ambas tradiciones juntas es instructivo: comparten muchos datos y no necesariamente la pregunta.
 
-El enclave salitrero obliga a tomar en serio la distinción entre producto interno e ingreso nacional. Una proporción importante de la propiedad de las oficinas, de la comercialización y del transporte estuvo en manos extranjeras, con un peso británico destacado. Parte de la renta se quedó en el país por la vía del impuesto de exportación, que es precisamente lo que vuelve fiscal la historia y conecta esta clase con C035. Preguntar «cuánto creció Chile gracias al salitre» sin decir si se habla del territorio, de los residentes o del fisco es hacer tres preguntas a la vez.
+El enclave salitrero obliga a tomar en serio la distinción entre producto interno e ingreso nacional. Una proporción importante de la propiedad de las oficinas, de la comercialización y del transporte estuvo en manos extranjeras, con un peso británico destacado. Parte de la renta se quedó en el país por la vía del impuesto de exportación, que es precisamente lo que vuelve fiscal la historia y conecta esta clase con [C035](../B06-economia-historica-y-fragilidad-fiscal/C035-fragilidad-fiscal-y-deuda.md). Preguntar «cuánto creció Chile gracias al salitre» sin decir si se habla del territorio, de los residentes o del fisco es hacer tres preguntas a la vez.
 
-Hay también una advertencia sobre fronteras. Las series «de Chile» antes y después de la Guerra del Pacífico se refieren a territorios distintos. Un salto del producto por habitante que coincide con la incorporación de provincias mineras mezcla crecimiento con anexión, y para Perú y Bolivia el mismo episodio es pérdida. El problema de unidades territoriales cambiantes se trató en C011.
+Hay también una advertencia sobre fronteras. Las series «de Chile» antes y después de la Guerra del Pacífico se refieren a territorios distintos. Un salto del producto por habitante que coincide con la incorporación de provincias mineras mezcla crecimiento con anexión, y para Perú y Bolivia el mismo episodio es pérdida. El problema de unidades territoriales cambiantes se trató en [C011](../B02-fuentes-historia-y-datos/C011-territorios-mapas-y-fronteras.md).
 
 Finalmente, buena parte de América Latina carece de cuentas comparables antes del siglo XX. Para esos casos conviene invertir el orden habitual: empezar por lo que sí se puede medir bien (exportaciones, ingresos fiscales, algunos precios, población con correcciones) y formular la hipótesis en esas variables, sin pasar por un producto por habitante interpolado.
 
@@ -347,7 +335,7 @@ Primero, comprobar la selección de los reclutas: si cambiaron los criterios de 
 
 **Usar el producto como variable de control universal.** Incluir el producto por habitante en una regresión sobre conflicto y declarar «controlado el desarrollo» importa al modelo todo su error de medición, que puede estar correlacionado con la capacidad estatal y por tanto con el propio conflicto.
 
-**Saltar del promedio a la persona.** Ninguna cifra por habitante describe a un habitante. La frase «los chilenos eran más ricos» requiere evidencia distributiva, que se trabaja en C033.
+**Saltar del promedio a la persona.** Ninguna cifra por habitante describe a un habitante. La frase «los chilenos eran más ricos» requiere evidencia distributiva, que se trabaja en [C033](../B06-economia-historica-y-fragilidad-fiscal/C033-pobreza-desigualdad-y-movilidad.md).
 
 ## ✅ Autoevaluación y rúbrica
 

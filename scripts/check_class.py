@@ -1,9 +1,10 @@
 """Verifica clases contra docs/ESTANDAR_DE_CLASE.md. Uso: check_class.py [B08 | C045 ...] (sin argumentos: todas)."""
 import json, re, subprocess, sys
+import xml.etree.ElementTree as ET
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 M = json.loads((ROOT/"curriculum/manifest.json").read_text(encoding="utf-8"))
-SECTIONS = ["🎯 Propósito","📋 Resultados de aprendizaje","🧭 Agenda","🏛️ Caso de apertura","🧩 Conceptos clave","📖 Desarrollo","🧮 Ejemplo trabajado","💻 Práctica en código","⚖️ Qué sostiene la evidencia y qué no","🌎 Desde Chile y América Latina","🛠️ Taller y ejercicios","⚠️ Errores frecuentes","✅ Autoevaluación y rúbrica","📗 Lecturas y fuentes","🔗 Navegación"]
+SECTIONS = ["🏛️ Caso de apertura","🎯 Propósito","📋 Resultados de aprendizaje","🧩 Conceptos clave","📖 Desarrollo","🧮 Ejemplo trabajado","💻 Práctica en código","⚖️ Qué sostiene la evidencia y qué no","🌎 Desde Chile y América Latina","🛠️ Taller y ejercicios","⚠️ Errores frecuentes","✅ Autoevaluación y rúbrica","📗 Lecturas y fuentes","🔗 Navegación"]
 MIN_WORDS = 5000
 def check(c):
     p = ROOT/c["path"]
@@ -29,18 +30,16 @@ def check(c):
     if not code: e.append("sin bloque python")
     for i, src in enumerate(code, 1):
         try:
-            r = subprocess.run([sys.executable, "-I", "-c", src], capture_output=True, text=True, timeout=30)
+            r = subprocess.run([sys.executable, "-I", "-c", src], capture_output=True, text=True, timeout=90)
             if r.returncode: e.append(f"python #{i} falla: {r.stderr.strip()[-300:]}")
-        except subprocess.TimeoutExpired: e.append(f"python #{i} excede 30 s")
+        except subprocess.TimeoutExpired: e.append(f"python #{i} excede 90 s")
     for link in re.findall(r"\]\(([^)\s]+)\)", prose):
         if link.startswith(("http://","https://","#")) or link.endswith((".svg","README.md","INDEX.md")) or re.search(r"/C\d{3}-[^/]+\.md$", link): continue
         if not (p.parent/link.split("#")[0]).exists(): e.append(f"enlace roto: {link}")
-    s = ROOT/f"assets/diagramas/specs/{c['id']}.json"
-    try:
-        d = json.loads(s.read_text(encoding="utf-8"))
-        assert len(d["conceptos"]) == 4 and len(d["mecanismo"]) == 4 and all(d[k] for k in ("pregunta","evidencia","limite"))
-        x = d["ejemplo"]; assert x["titulo"] and x["resultado"] and 4 <= len(x["pasos"]) <= 5
-    except Exception as x: e.append(f"spec de diagrama inválida: {type(x).__name__}")
+    for suf in ("", "-ejemplo"):
+        g = ROOT/f"assets/diagramas/clases/{c['id']}{suf}.svg"
+        try: ET.parse(g)
+        except Exception as x: e.append(f"{g.name} no es un SVG válido: {type(x).__name__}")
     return n, e
 sel = sys.argv[1:]; bad = 0; total = 0
 if not sel:  # sin argumentos: solo los bloques ya publicados

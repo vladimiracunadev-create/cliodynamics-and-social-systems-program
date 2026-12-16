@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** formular una afirmación causal precisa, con su mecanismo, y elegir qué evidencia permitiría distinguirla de la explicación rival.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+El 7 de julio de 1647, en Nápoles, un conflicto en torno a una gabela sobre la fruta desencadenó un levantamiento que puso en cabeza a un pescadero, Tommaso Aniello, conocido como Masaniello, y que abrió meses de revolución contra el gobierno virreinal. Algunas semanas antes había habido desórdenes graves en Palermo, en un contexto de escasez y carestía.
+
+Supongamos que quieres explicar el episodio napolitano. Tienes a mano, al menos, estos hechos: una ciudad muy grande y con población pobre numerosa; años de presión fiscal para financiar las guerras de la Monarquía Hispánica; impuestos sobre bienes de consumo; una coyuntura de subsistencias difícil; tensiones entre nobleza y representantes populares; noticias de otras revueltas; un incidente en el mercado un día concreto.
+
+Ahora intenta responder, uno por uno, a cuatro interrogadores. El primero pregunta: **¿sin cuál de esos hechos no habría habido revuelta?** Te pide causas necesarias y descubrirás que casi ninguno lo es con certeza. El segundo pregunta: **¿cuál de ellos, por sí solo, la habría producido?** Te pide causas suficientes y ninguno lo es. El tercero pregunta: **¿cuál elevó más la probabilidad de revuelta en esa década?** Aquí la presión fiscal parece mejor candidata que el incidente del mercado. El cuarto pregunta: **¿por qué ocurrió en julio de 1647 y no en otro momento?** Ahora el incidente del mercado sube al primer puesto y la presión fiscal, que llevaba años allí, explica mal la fecha.
+
+Los mismos hechos han producido cuatro jerarquías causales distintas sin que hayamos descubierto nada nuevo. J. H. Elliott advirtió que las revoluciones de ese periodo no pueden entenderse sin atender a cómo concebían su situación quienes actuaron, a las lealtades corporativas y al horizonte de lo imaginable (Elliott, 1969), lo que añade un quinto interrogador: qué creían estar haciendo. Antes de discutir qué causó algo conviene saber cuál de estas preguntas está sobre la mesa. El resto de la clase da herramientas para contestarlas sin cambiarlas de contrabando a mitad del argumento.
+
 ## 🎯 Propósito
 
 «¿Qué causó la revolución inglesa?» es una pregunta que se ha contestado con la religión, los impuestos, la torpeza de Carlos I, la gentry en ascenso, la gentry en descenso, la población y el clima. Una parte del desacuerdo es empírica. Otra parte, mayor de lo que parece, proviene de que los participantes usan la palabra *causa* para cosas distintas: una condición sin la cual no habría ocurrido, un factor que elevó la probabilidad, el detonante que fijó la fecha, el proceso que llevó de una situación a otra.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Actualizar** la credibilidad de dos mecanismos rivales mediante razones de verosimilitud y analizar su sensibilidad.
 7. **Redactar** una conclusión causal graduada, con su supuesto más débil a la vista.
 
-**Prerrequisitos:** C001 a C003. Probabilidad elemental; la regla de Bayes se explica en el ejemplo. La inferencia causal estadística se profundiza en C078.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el pan caro y la plaza llena | 20 |
-| 2 | Conceptos: contrafactual, mecanismo, confusor, huella diagnóstica | 25 |
-| 3 | Desarrollo: tipos de causa, grafos, mecanismos, rastreo de procesos, frontera | 45 |
-| 4 | Ejemplo trabajado: dos mecanismos y tres documentos | 30 |
-| 5 | Balance de evidencia y el terremoto de 1647 | 20 |
-| 6 | Cierre: instrucciones del taller | 10 |
-| Práctica | Confusión en Python, taller y ejercicios | 120 |
-
-## 🏛️ Caso de apertura
-
-El 7 de julio de 1647, en Nápoles, un conflicto en torno a una gabela sobre la fruta desencadenó un levantamiento que puso en cabeza a un pescadero, Tommaso Aniello, conocido como Masaniello, y que abrió meses de revolución contra el gobierno virreinal. Algunas semanas antes había habido desórdenes graves en Palermo, en un contexto de escasez y carestía.
-
-Supongamos que quieres explicar el episodio napolitano. Tienes a mano, al menos, estos hechos: una ciudad muy grande y con población pobre numerosa; años de presión fiscal para financiar las guerras de la Monarquía Hispánica; impuestos sobre bienes de consumo; una coyuntura de subsistencias difícil; tensiones entre nobleza y representantes populares; noticias de otras revueltas; un incidente en el mercado un día concreto.
-
-Ahora intenta responder, uno por uno, a cuatro interrogadores. El primero pregunta: **¿sin cuál de esos hechos no habría habido revuelta?** Te pide causas necesarias y descubrirás que casi ninguno lo es con certeza. El segundo pregunta: **¿cuál de ellos, por sí solo, la habría producido?** Te pide causas suficientes y ninguno lo es. El tercero pregunta: **¿cuál elevó más la probabilidad de revuelta en esa década?** Aquí la presión fiscal parece mejor candidata que el incidente del mercado. El cuarto pregunta: **¿por qué ocurrió en julio de 1647 y no en otro momento?** Ahora el incidente del mercado sube al primer puesto y la presión fiscal, que llevaba años allí, explica mal la fecha.
-
-Los mismos hechos han producido cuatro jerarquías causales distintas sin que hayamos descubierto nada nuevo. J. H. Elliott advirtió que las revoluciones de ese periodo no pueden entenderse sin atender a cómo concebían su situación quienes actuaron, a las lealtades corporativas y al horizonte de lo imaginable (Elliott, 1969), lo que añade un quinto interrogador: qué creían estar haciendo. Antes de discutir qué causó algo conviene saber cuál de estas preguntas está sobre la mesa. El resto de la clase da herramientas para contestarlas sin cambiarlas de contrabando a mitad del argumento.
+**Prerrequisitos:** [C001](../B01-fundamentos-y-epistemologia/C001-introduccion-a-la-cliodinamica.md) a [C003](../B01-fundamentos-y-epistemologia/C003-periodizacion-y-escalas-temporales.md). Probabilidad elemental; la regla de Bayes se explica en el ejemplo. La inferencia causal estadística se profundiza en [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md).
 
 ## 🧩 Conceptos clave
 
@@ -142,7 +130,7 @@ Tres problemas siguen abiertos y conviene conocerlos desde el principio.
 
 El primero es **comparar causas de distinto tipo**. ¿Cuánto del desorden del XVII se debe al clima y cuánto a la fiscalidad de guerra? Si el resultado requiere la conjunción de ambas, la pregunta por porcentajes no tiene respuesta única: quitando cualquiera desaparece el efecto, de modo que cada una «explica el cien por cien» en sentido contrafactual. Parker construye su síntesis como interacción entre shocks naturales y decisiones políticas que los agravaron (Parker, 2013), y esa estructura se resiste por principio a un reparto aditivo.
 
-El segundo es la **retroalimentación**. Los grafos anteriores no tienen ciclos, pero los procesos históricos sí: la guerra eleva la presión fiscal, la presión fiscal provoca rebelión y la rebelión es guerra. Puede recuperarse la aciclicidad fechando las variables, de modo que la guerra de 1635 cause el impuesto de 1638, que cause la rebelión de 1640. Eso exige datos con resolución mejor que los retardos, el problema de C003. La alternativa es modelar el sistema dinámico entero, que es el camino del bloque B09.
+El segundo es la **retroalimentación**. Los grafos anteriores no tienen ciclos, pero los procesos históricos sí: la guerra eleva la presión fiscal, la presión fiscal provoca rebelión y la rebelión es guerra. Puede recuperarse la aciclicidad fechando las variables, de modo que la guerra de 1635 cause el impuesto de 1638, que cause la rebelión de 1640. Eso exige datos con resolución mejor que los retardos, el problema de [C003](../B01-fundamentos-y-epistemologia/C003-periodizacion-y-escalas-temporales.md). La alternativa es modelar el sistema dinámico entero, que es el camino del bloque [B09](../B09-dinamica-de-sistemas-y-simulacion/README.md).
 
 El tercero es la relación entre **generalización y caso**. Un diseño con muchos casos puede estimar que la presión fiscal eleva en promedio el riesgo de revuelta sin decir nada seguro sobre Nápoles. Un rastreo de procesos puede mostrar que en Nápoles operó la vía fiscal sin decir con qué frecuencia opera. Ninguna de las dos inferencias sustituye a la otra. Los trabajos más convincentes suelen encadenarlas: el patrón agregado sugiere dónde mirar, el caso comprueba si los eslabones existen y los casos desviados obligan a revisar el grafo.
 

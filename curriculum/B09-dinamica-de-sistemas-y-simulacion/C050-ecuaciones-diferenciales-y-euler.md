@@ -23,9 +23,27 @@
 > **Al terminar vas a poder** recibir el gráfico de una simulación y comprobar si lo llamativo viene del modelo o del tamaño del paso con que se calculó.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Una estudiante presenta, en un seminario **ficticio**, un modelo de población limitada por recursos. La ecuación es la logística, la misma de [C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md):
+
+$$
+\frac{dN}{dt}=rN\left(1-\frac{N}{K}\right),
+$$
+
+con $N$ en millones de habitantes, $t$ en décadas, una capacidad de carga $K=1$ millón y una tasa $r=2{,}8$ por década. Muestra un gráfico: la población crece, sobrepasa la capacidad de carga, se desploma, vuelve a subir, sobrepasa otra vez. Comenta que el resultado es notable, porque sin añadir ningún mecanismo de retraso ni ningún Estado el modelo genera ciclos de auge y crisis demográfica. Propone leer con él tres siglos de historia agraria.
+
+Alguien en la sala le pregunta con qué paso integró. Responde que con paso uno, es decir, una década, porque sus datos son decenales. Le piden que lo repita con paso un décimo. El nuevo gráfico es una curva en forma de S que sube hasta un millón y se queda allí. No hay sobrepaso, no hay crisis, no hay ciclos.
+
+La ecuación logística en tiempo continuo, con una sola variable, **no puede oscilar**. Su solución es monótona para cualquier condición inicial positiva. Lo que la estudiante había simulado era otra cosa: la recurrencia $N_{t+1}=N_t+rN_t(1-N_t)$, que es pariente del mapa logístico y que para ese valor de $r$ tiene, en efecto, conducta oscilatoria compleja. Robert May había mostrado décadas antes lo rica que puede ser la conducta de ecuaciones en diferencias de esta familia (May, 1976). El hallazgo era real como hecho matemático sobre la recurrencia y falso como hecho sobre la ecuación que ella había escrito en la diapositiva.
+
+El caso tiene una segunda vuelta, que es la que lo hace interesante. Cuando se le objeta, la estudiante responde que quizá la versión discreta sea la correcta: si la reproducción depende de la cosecha anterior, el mundo tiene un retraso de una estación y la recurrencia lo captura. Es un argumento legítimo. Pero entonces el paso no es libre: tiene que ser el que dicta el mecanismo, una cosecha, y no el que dicta la periodicidad del censo. Con paso anual, la tasa por paso sería $0{,}28$ y la oscilación desaparecería de nuevo.
+
+Anota las tres preguntas que salen de aquí, porque organizan la clase: ¿estoy resolviendo una ecuación diferencial o proponiendo una recurrencia?, ¿cómo sé que mi paso es suficientemente pequeño?, ¿qué rasgos del gráfico sobreviven cuando lo achico?
+
 ## 🎯 Propósito
 
-En C049 aprendiste a escribir un argumento histórico como stocks y flujos y a hacerlo avanzar a saltos. Quedó sin resolver una pregunta incómoda: el tamaño del salto. En el ejemplo de Puerto Ejemplo avanzábamos de década en década. ¿Habría sido igual avanzar de año en año? ¿Y de medio siglo en medio siglo? Si la respuesta cambia la historia que cuenta el modelo, parte de esa historia la escribió la aritmética.
+En [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md) aprendiste a escribir un argumento histórico como stocks y flujos y a hacerlo avanzar a saltos. Quedó sin resolver una pregunta incómoda: el tamaño del salto. En el ejemplo de Puerto Ejemplo avanzábamos de década en década. ¿Habría sido igual avanzar de año en año? ¿Y de medio siglo en medio siglo? Si la respuesta cambia la historia que cuenta el modelo, parte de esa historia la escribió la aritmética.
 
 Esta clase enseña el puente entre la ecuación que dice cómo cambia algo en cada instante y el programa que solo sabe sumar en pasos finitos. El método de Euler es el puente más simple que existe. Se entiende en diez minutos, se programa en cinco líneas y falla de maneras muy instructivas: acumula error, puede producir oscilaciones que no están en la ecuación, puede volver negativa una población y puede explotar cuando la solución verdadera se apaga mansamente.
 
@@ -45,37 +63,7 @@ Al finalizar la clase podrás:
 6. **Comparar** Euler con un método de Runge-Kutta de cuarto orden a igual costo computacional.
 7. **Redactar** la sección de verificación numérica de un informe de modelación.
 
-**Prerrequisitos:** crecimiento exponencial (C014), funciones logísticas (C015) y dinámica de sistemas (C049). Basta saber qué es una derivada como tasa de cambio instantánea; no se exige saber resolver ecuaciones diferenciales analíticamente.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el colapso que desapareció al cambiar el paso | 20 |
-| 2 | Conceptos: estado, paso, errores, orden, estabilidad | 25 |
-| 3 | Desarrollo: derivación, error, estabilidad, mejores métodos, informe | 45 |
-| 4 | Ejemplo trabajado: decaimiento de una guarnición, a mano | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del estudio de convergencia | 15 |
-| Práctica | Laboratorio en Python y taller de verificación | 120 |
-
-## 🏛️ Caso de apertura
-
-Una estudiante presenta, en un seminario **ficticio**, un modelo de población limitada por recursos. La ecuación es la logística, la misma de C015:
-
-$$
-\frac{dN}{dt}=rN\left(1-\frac{N}{K}\right),
-$$
-
-con $N$ en millones de habitantes, $t$ en décadas, una capacidad de carga $K=1$ millón y una tasa $r=2{,}8$ por década. Muestra un gráfico: la población crece, sobrepasa la capacidad de carga, se desploma, vuelve a subir, sobrepasa otra vez. Comenta que el resultado es notable, porque sin añadir ningún mecanismo de retraso ni ningún Estado el modelo genera ciclos de auge y crisis demográfica. Propone leer con él tres siglos de historia agraria.
-
-Alguien en la sala le pregunta con qué paso integró. Responde que con paso uno, es decir, una década, porque sus datos son decenales. Le piden que lo repita con paso un décimo. El nuevo gráfico es una curva en forma de S que sube hasta un millón y se queda allí. No hay sobrepaso, no hay crisis, no hay ciclos.
-
-La ecuación logística en tiempo continuo, con una sola variable, **no puede oscilar**. Su solución es monótona para cualquier condición inicial positiva. Lo que la estudiante había simulado era otra cosa: la recurrencia $N_{t+1}=N_t+rN_t(1-N_t)$, que es pariente del mapa logístico y que para ese valor de $r$ tiene, en efecto, conducta oscilatoria compleja. Robert May había mostrado décadas antes lo rica que puede ser la conducta de ecuaciones en diferencias de esta familia (May, 1976). El hallazgo era real como hecho matemático sobre la recurrencia y falso como hecho sobre la ecuación que ella había escrito en la diapositiva.
-
-El caso tiene una segunda vuelta, que es la que lo hace interesante. Cuando se le objeta, la estudiante responde que quizá la versión discreta sea la correcta: si la reproducción depende de la cosecha anterior, el mundo tiene un retraso de una estación y la recurrencia lo captura. Es un argumento legítimo. Pero entonces el paso no es libre: tiene que ser el que dicta el mecanismo, una cosecha, y no el que dicta la periodicidad del censo. Con paso anual, la tasa por paso sería $0{,}28$ y la oscilación desaparecería de nuevo.
-
-Anota las tres preguntas que salen de aquí, porque organizan la clase: ¿estoy resolviendo una ecuación diferencial o proponiendo una recurrencia?, ¿cómo sé que mi paso es suficientemente pequeño?, ¿qué rasgos del gráfico sobreviven cuando lo achico?
+**Prerrequisitos:** crecimiento exponencial ([C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md)), funciones logísticas ([C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md)) y dinámica de sistemas ([C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md)). Basta saber qué es una derivada como tasa de cambio instantánea; no se exige saber resolver ecuaciones diferenciales analíticamente.
 
 ## 🧩 Conceptos clave
 
@@ -103,7 +91,7 @@ $$
 x_{n+1}=x_n+h\,f(x_n,t_n).
 $$
 
-Obsérvese que es exactamente la ecuación de actualización de stocks de C049, con $f$ en el lugar de «entradas menos salidas». La diferencia es conceptual: allí el paso formaba parte de la descripción; aquí es un artificio que querríamos llevar a cero.
+Obsérvese que es exactamente la ecuación de actualización de stocks de [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md), con $f$ en el lugar de «entradas menos salidas». La diferencia es conceptual: allí el paso formaba parte de la descripción; aquí es un artificio que querríamos llevar a cero.
 
 Obsérvese también la unidad. Si $x$ se mide en personas y $t$ en años, $f$ se mide en personas por año y $h$ en años. Cambiar la unidad de tiempo del modelo sin cambiar el valor de las tasas es un error frecuente y silencioso: una tasa de 0,02 por año es 0,2 por década en la ecuación diferencial, y en una recurrencia decenal sería $1{,}02^{10}-1\approx 0{,}219$.
 
@@ -280,7 +268,7 @@ for h in (1.0, 0.5, 0.1):
 
 Las dos primeras tablas muestran el orden observado: valores cercanos a 1 para Euler y cercanos a 4 para Runge-Kutta, con desviaciones en los pasos gruesos porque la fórmula del orden es asintótica. La línea de igual costo responde a la objeción de que Runge-Kutta «hace más trabajo por paso»: con el mismo número de evaluaciones de la función, su error es mucho menor. El último bloque es el caso de apertura: con paso de una década hay máximos por encima de la capacidad de carga y numerosas caídas; con paso de un décimo, el máximo no pasa de uno y no hay ninguna caída.
 
-Tres extensiones. Primera: integra el decaimiento de la guarnición con $h=3{,}9$ y con $h=4{,}1$ durante cien pasos y observa la frontera de estabilidad. Segunda: añade a la logística una cosecha constante que se apague cuando $N<0{,}3$ mediante un `if`, mide otra vez el orden de Runge-Kutta y comprueba qué le hace la discontinuidad. Tercera: toma la función `simular` de C049, córrela con `dt` igual a 1, 0,5, 0,25 y 0,125 y decide cuál es el mayor paso con el que informarías la fecha del primer máximo demográfico.
+Tres extensiones. Primera: integra el decaimiento de la guarnición con $h=3{,}9$ y con $h=4{,}1$ durante cien pasos y observa la frontera de estabilidad. Segunda: añade a la logística una cosecha constante que se apague cuando $N<0{,}3$ mediante un `if`, mide otra vez el orden de Runge-Kutta y comprueba qué le hace la discontinuidad. Tercera: toma la función `simular` de [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md), córrela con `dt` igual a 1, 0,5, 0,25 y 0,125 y decide cuál es el mayor paso con el que informarías la fecha del primer máximo demográfico.
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
@@ -308,7 +296,7 @@ Hay además un punto de formación. Buena parte de la capacidad de auditar model
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): auditoría numérica.** Recibe de otra pareja el modelo de dos stocks que construyó en el taller de C049, con su código. Sin modificar las ecuaciones, produce un informe de verificación de una página que contenga: el tiempo característico más corto estimado; una tabla con una magnitud de interés calculada con cuatro pasos sucesivamente divididos por dos; el orden observado; la comparación con Runge-Kutta; la lista de líneas del código que introducen discontinuidades o recortes; y un veredicto sobre cada afirmación cualitativa del informe original con una de tres etiquetas: sobrevive, depende del paso, no se pudo determinar. Devuelve el informe a los autores, que tienen quince minutos para responder.
+**Taller (120 minutos, en parejas): auditoría numérica.** Recibe de otra pareja el modelo de dos stocks que construyó en el taller de [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md), con su código. Sin modificar las ecuaciones, produce un informe de verificación de una página que contenga: el tiempo característico más corto estimado; una tabla con una magnitud de interés calculada con cuatro pasos sucesivamente divididos por dos; el orden observado; la comparación con Runge-Kutta; la lista de líneas del código que introducen discontinuidades o recortes; y un veredicto sobre cada afirmación cualitativa del informe original con una de tres etiquetas: sobrevive, depende del paso, no se pudo determinar. Devuelve el informe a los autores, que tienen quince minutos para responder.
 
 **Ejercicio 1 (básico).** Para $dx/dt=0{,}1x$ con $x(0)=200$, haz tres pasos de Euler con $h=1$ y compara con la solución exacta en $t=3$.
 

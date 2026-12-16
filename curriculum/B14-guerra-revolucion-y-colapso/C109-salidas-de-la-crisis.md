@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** explicar el problema de compromiso y evaluar un acuerdo teniendo en cuenta por qué se aplicó ahí, si se cumplió y a qué costo.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Las guerras de independencia hispanoamericanas terminaron de maneras distintas. En México, el Plan de Iguala de febrero de 1821 reunió a un jefe que había combatido por la Corona con jefes insurgentes alrededor de un programa que prometía algo a casi todos: independencia, monarquía constitucional, preservación de la religión católica y unión entre europeos y americanos. Fue, en lo esencial, una salida por coalición y pacto. En el Perú, la batalla de Ayacucho, en diciembre de 1824, fue seguida de una capitulación que fijó condiciones para los vencidos: una victoria militar con términos. En Venezuela, por contraste, la guerra incluyó desde 1813 la proclamación de guerra a muerte por Bolívar, y solo en 1820 los armisticios y el tratado de regularización de la guerra firmados con Morillo en Trujillo restablecieron reglas sobre prisioneros y población.
+
+Ahora mira lo que vino después. La coalición de Iguala se deshizo en muy poco tiempo: el imperio de Iturbide cayó en 1823 y México vivió décadas de inestabilidad. El Perú posterior a Ayacucho tampoco conoció una paz interna prolongada. Chile, que consolidó la independencia con victorias y campañas largas en el sur contra realistas y guerrillas, tuvo en 1829-1830 una guerra civil resuelta en Lircay por la victoria de una coalición que construyó después un orden relativamente estable y marcadamente excluyente.
+
+El caso sugiere tres preguntas que ordenan la clase. Primera, ¿qué se entiende por «terminar»? La guerra de independencia puede haber concluido mientras comenzaba otra entre quienes la ganaron. Segunda, ¿qué hace creíble lo prometido? El Plan de Iguala prometía garantías cuyo cumplimiento dependía de actores que, una vez desmovilizados los rivales, ya no tenían razones para cumplir. Tercera, ¿para quién hubo paz? El orden posterior a Lircay fue estable para la élite que lo diseñó y supuso otra cosa para vencidos políticos, sectores populares y, más tarde, para el pueblo mapuche, sobre quien el mismo Estado llevó una guerra de ocupación estudiada en [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md).
+
+Antes de seguir, escribe cómo codificarías «éxito» en cada uno de esos finales. Si tu respuesta depende de a cuántos años mires, ya encontraste el problema de censura.
+
 ## 🎯 Propósito
 
 El bloque ha estudiado cómo se rompe un orden: guerra, revolución, golpe, colapso, contagio. Falta la pregunta que más importa a quien vive dentro: **cómo se sale**. Hay crisis que terminan con la victoria de una parte, otras con un acuerdo entre enemigos, otras con una reforma que se adelanta a la ruptura y muchas que no terminan, sino que bajan de intensidad hasta que vuelven. Entre esas salidas hay diferencias de vidas, de derechos y de lo que le queda a la generación siguiente.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** la paz por su duración, su calidad y la distribución de sus costos.
 7. **Elaborar** la anatomía de un conflicto con cronología, cifras con rangos, dos teorías y su salida.
 
-**Prerrequisitos:** medición de la guerra (C102), guerras civiles (C104), revoluciones (C105), golpes (C106) y análisis de supervivencia (C079).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: tres maneras de terminar una guerra de independencia | 20 |
-| 2 | Conceptos: compromiso, reparto de poder, pacto, censura, calidad de la paz | 25 |
-| 3 | Desarrollo: victoria y acuerdo, garantías, transiciones, reforma, justicia | 45 |
-| 4 | Ejemplo trabajado: ¿dura más la paz pactada? | 25 |
-| 5 | Balance de evidencia y lectura desde Chile y la región | 20 |
-| 6 | Cierre: la anatomía de un conflicto | 15 |
-| Práctica | Misiones y selección en Python, y taller final | 120 |
-
-## 🏛️ Caso de apertura
-
-Las guerras de independencia hispanoamericanas terminaron de maneras distintas. En México, el Plan de Iguala de febrero de 1821 reunió a un jefe que había combatido por la Corona con jefes insurgentes alrededor de un programa que prometía algo a casi todos: independencia, monarquía constitucional, preservación de la religión católica y unión entre europeos y americanos. Fue, en lo esencial, una salida por coalición y pacto. En el Perú, la batalla de Ayacucho, en diciembre de 1824, fue seguida de una capitulación que fijó condiciones para los vencidos: una victoria militar con términos. En Venezuela, por contraste, la guerra incluyó desde 1813 la proclamación de guerra a muerte por Bolívar, y solo en 1820 los armisticios y el tratado de regularización de la guerra firmados con Morillo en Trujillo restablecieron reglas sobre prisioneros y población.
-
-Ahora mira lo que vino después. La coalición de Iguala se deshizo en muy poco tiempo: el imperio de Iturbide cayó en 1823 y México vivió décadas de inestabilidad. El Perú posterior a Ayacucho tampoco conoció una paz interna prolongada. Chile, que consolidó la independencia con victorias y campañas largas en el sur contra realistas y guerrillas, tuvo en 1829-1830 una guerra civil resuelta en Lircay por la victoria de una coalición que construyó después un orden relativamente estable y marcadamente excluyente.
-
-El caso sugiere tres preguntas que ordenan la clase. Primera, ¿qué se entiende por «terminar»? La guerra de independencia puede haber concluido mientras comenzaba otra entre quienes la ganaron. Segunda, ¿qué hace creíble lo prometido? El Plan de Iguala prometía garantías cuyo cumplimiento dependía de actores que, una vez desmovilizados los rivales, ya no tenían razones para cumplir. Tercera, ¿para quién hubo paz? El orden posterior a Lircay fue estable para la élite que lo diseñó y supuso otra cosa para vencidos políticos, sectores populares y, más tarde, para el pueblo mapuche, sobre quien el mismo Estado llevó una guerra de ocupación estudiada en C094.
-
-Antes de seguir, escribe cómo codificarías «éxito» en cada uno de esos finales. Si tu respuesta depende de a cuántos años mires, ya encontraste el problema de censura.
+**Prerrequisitos:** medición de la guerra ([C102](../B14-guerra-revolucion-y-colapso/C102-medir-la-guerra.md)), guerras civiles ([C104](../B14-guerra-revolucion-y-colapso/C104-guerras-civiles.md)), revoluciones ([C105](../B14-guerra-revolucion-y-colapso/C105-teorias-de-la-revolucion-en-cuatro-generaciones.md)), golpes ([C106](../B14-guerra-revolucion-y-colapso/C106-golpes-de-estado-y-quiebre-democratico.md)) y análisis de supervivencia ([C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md)).
 
 ## 🧩 Conceptos clave
 
@@ -85,7 +73,7 @@ Antes de seguir, escribe cómo codificarías «éxito» en cada uno de esos fina
 
 Roy Licklider planteó de manera sistemática la comparación entre guerras civiles terminadas por victoria y por acuerdo negociado, y encontró que las terminadas por acuerdo recaían con mayor frecuencia, con la observación incómoda de que las victorias podían ir asociadas a violencia posterior de gran escala contra los vencidos (Licklider, 1995). Monica Duffy Toft defendió después que las victorias, en particular las rebeldes, produjeron paces más duraderas y argumentó que el mecanismo clave era el control del sector de seguridad (Toft, 2010). La base de terminaciones de UCDP, presentada por Joakim Kreutz, amplió el cuadro: muchos conflictos no terminan ni por victoria ni por acuerdo de paz, sino por ceses al fuego o por caída de la actividad bajo el umbral de codificación, y esas terminaciones son particularmente frágiles (Kreutz, 2010).
 
-De ahí una advertencia metodológica. Si la categoría «terminado» incluye conflictos que simplemente bajaron de 25 muertes en batalla al año, una parte de las «recaídas» es el mismo conflicto oscilando alrededor de un umbral. Es la lección de C102 reapareciendo al final del bloque.
+De ahí una advertencia metodológica. Si la categoría «terminado» incluye conflictos que simplemente bajaron de 25 muertes en batalla al año, una parte de las «recaídas» es el mismo conflicto oscilando alrededor de un umbral. Es la lección de [C102](../B14-guerra-revolucion-y-colapso/C102-medir-la-guerra.md) reapareciendo al final del bloque.
 
 ### Hacer creíble lo prometido
 
@@ -129,7 +117,7 @@ Terry Lynn Karl examinó los dilemas resultantes en América Latina y advirtió 
 
 La tercera salida es no llegar. Daron Acemoglu y James Robinson formalizaron la idea de que élites enfrentadas a una amenaza revolucionaria creíble pueden extender derechos políticos porque las promesas de redistribución sin cambio institucional no son creíbles: la democratización funciona como dispositivo de compromiso (Acemoglu y Robinson, 2006). Es el mismo problema de Walter, visto antes de que empiece la guerra.
 
-La hipótesis tiene contraevidencia y competidores. Muchas ampliaciones del sufragio respondieron a competencia entre élites, a guerras externas o a cálculos partidistas sin amenaza revolucionaria visible. Ben Ansell y David Samuels, por ejemplo, argumentan que la democratización es con frecuencia empujada por grupos en ascenso que buscan protección frente a la expropiación por una élite autoritaria, lo que predice relaciones con la desigualdad distintas de las del modelo de Acemoglu y Robinson (Ansell y Samuels, 2014). Para la teoría estructural-demográfica de B08, la pregunta equivalente es qué reformas reducen de verdad la presión —acceso de contraélites, alivio popular, solvencia fiscal— y cuáles solo la desplazan en el tiempo.
+La hipótesis tiene contraevidencia y competidores. Muchas ampliaciones del sufragio respondieron a competencia entre élites, a guerras externas o a cálculos partidistas sin amenaza revolucionaria visible. Ben Ansell y David Samuels, por ejemplo, argumentan que la democratización es con frecuencia empujada por grupos en ascenso que buscan protección frente a la expropiación por una élite autoritaria, lo que predice relaciones con la desigualdad distintas de las del modelo de Acemoglu y Robinson (Ansell y Samuels, 2014). Para la teoría estructural-demográfica de [B08](../B08-teoria-estructural-demografica/README.md), la pregunta equivalente es qué reformas reducen de verdad la presión —acceso de contraélites, alivio popular, solvencia fiscal— y cuáles solo la desplazan en el tiempo.
 
 ### Verdad, justicia y reparación
 

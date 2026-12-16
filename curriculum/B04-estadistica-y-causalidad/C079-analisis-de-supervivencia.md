@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** analizar duraciones con casos que siguen abiertos y reconocer los sesgos típicos de las cifras de longevidad.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Una estudiante quiere saber cuánto duraban en el cargo los intendentes de la provincia sintética. Reúne ocho mandatos, **ficticios**, con sus duraciones en años. Cinco terminaron en remoción: a los 2, 3, 5, 7 y 9 años. De los otros tres, uno seguía en funciones a los 3 años cuando se quema el archivo, otro seguía a los 6 cuando la provincia es suprimida por una reorganización administrativa y el tercero seguía a los 10 cuando termina el período de estudio.
+
+Su primer cálculo es el promedio de los mandatos que vio terminar: $(2+3+5+7+9)/5=5{,}2$ años. Escribe: «Un intendente permanecía unos cinco años en el cargo».
+
+Su director le señala que ha tirado tres mandatos, uno de ellos de diez años. Ella corrige: promedia los ocho, tomando las duraciones observadas como si fueran completas, y obtiene $45/8\approx 5{,}6$. El director le señala que ahora ha supuesto que el intendente que seguía en funciones a los diez años fue removido a los diez años, algo que sabe que es falso.
+
+El tercer cálculo, el que aprenderemos hoy, da una duración **mediana** de 7 años. La diferencia con los dos anteriores no viene de datos nuevos. Viene de usar correctamente la frase «seguía en funciones cuando dejamos de mirar».
+
+El problema escala. Imagina la misma operación hecha sobre una lista de Estados del mundo para concluir que «los Estados duran en promedio dos siglos». Los Estados que existen hoy no han terminado. Si se los excluye, el promedio describe solo a los que murieron, y si la lista tiene más Estados recientes, la proporción de vivos es mayor entre ellos, de modo que el sesgo será distinto según la época. Comparar la longevidad de los Estados antiguos con la de los modernos sin tratar la censura puede producir una «aceleración de la historia» perfectamente artificial.
+
 ## 🎯 Propósito
 
 Hay una familia entera de preguntas históricas cuya variable de interés es un tiempo de espera. ¿Cuánto dura un imperio? ¿Son más frágiles los Estados viejos? ¿Caen antes los gobiernos que enfrentan una carestía? ¿Cuántos años pasan entre una reforma fiscal y la siguiente rebelión? ¿Dura más la paz cuando hubo pacto?
@@ -45,31 +57,7 @@ Al finalizar la clase podrás:
 6. **Programar** en Python una comparación entre estimadores ingenuos y Kaplan-Meier sobre regímenes sintéticos.
 7. **Redactar** la ficha de fechado que debe acompañar a cualquier base de duraciones políticas.
 
-**Prerrequisitos:** probabilidad, inferencia e intervalos (C022), panel y efectos fijos (C023), diseños cuasiexperimentales (C078). Ayudan el crecimiento exponencial de C014 y los procesos estocásticos de C076.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el promedio que rejuvenece | 20 |
-| 2 | Conceptos: censura, supervivencia, riesgo, truncamiento | 25 |
-| 3 | Desarrollo: origen, Kaplan-Meier, Cox, sesgos, imperios | 45 |
-| 4 | Ejemplo trabajado: ocho intendencias | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación de la ficha de fechado | 15 |
-| Práctica | Simulación en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-Una estudiante quiere saber cuánto duraban en el cargo los intendentes de la provincia sintética. Reúne ocho mandatos, **ficticios**, con sus duraciones en años. Cinco terminaron en remoción: a los 2, 3, 5, 7 y 9 años. De los otros tres, uno seguía en funciones a los 3 años cuando se quema el archivo, otro seguía a los 6 cuando la provincia es suprimida por una reorganización administrativa y el tercero seguía a los 10 cuando termina el período de estudio.
-
-Su primer cálculo es el promedio de los mandatos que vio terminar: $(2+3+5+7+9)/5=5{,}2$ años. Escribe: «Un intendente permanecía unos cinco años en el cargo».
-
-Su director le señala que ha tirado tres mandatos, uno de ellos de diez años. Ella corrige: promedia los ocho, tomando las duraciones observadas como si fueran completas, y obtiene $45/8\approx 5{,}6$. El director le señala que ahora ha supuesto que el intendente que seguía en funciones a los diez años fue removido a los diez años, algo que sabe que es falso.
-
-El tercer cálculo, el que aprenderemos hoy, da una duración **mediana** de 7 años. La diferencia con los dos anteriores no viene de datos nuevos. Viene de usar correctamente la frase «seguía en funciones cuando dejamos de mirar».
-
-El problema escala. Imagina la misma operación hecha sobre una lista de Estados del mundo para concluir que «los Estados duran en promedio dos siglos». Los Estados que existen hoy no han terminado. Si se los excluye, el promedio describe solo a los que murieron, y si la lista tiene más Estados recientes, la proporción de vivos es mayor entre ellos, de modo que el sesgo será distinto según la época. Comparar la longevidad de los Estados antiguos con la de los modernos sin tratar la censura puede producir una «aceleración de la historia» perfectamente artificial.
+**Prerrequisitos:** probabilidad, inferencia e intervalos ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)), panel y efectos fijos ([C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md)), diseños cuasiexperimentales ([C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md)). Ayudan el crecimiento exponencial de [C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md) y los procesos estocásticos de [C076](../B03-matematicas-para-sistemas-sociales/C076-procesos-estocasticos-y-cadenas-de-markov.md).
 
 ## 🧩 Conceptos clave
 
@@ -113,7 +101,7 @@ Muchas preguntas sustantivas son preguntas sobre la forma del riesgo.
 
 Un **riesgo constante** significa que un régimen de doscientos años tiene la misma probabilidad de caer el año próximo que uno de veinte. Produce duraciones con distribución exponencial (o geométrica en tiempo discreto). Samuel Arbesman examinó las duraciones de una lista de imperios y encontró que se ajustaban razonablemente a una distribución exponencial, lo que es compatible con ausencia de envejecimiento (Arbesman, 2011).
 
-Un **riesgo creciente** significa envejecimiento: algo se acumula que hace más frágiles a las unidades viejas, sea deuda, sobreproducción de élites (C045), rigidez institucional o desgaste ecológico. Scheffer y coautores analizaron la duración de cientos de Estados premodernos y reportaron que el riesgo de término aumenta durante aproximadamente los dos primeros siglos y después se estabiliza, resultado que interpretan como evidencia de pérdida de resiliencia con la edad (Scheffer et al., 2023).
+Un **riesgo creciente** significa envejecimiento: algo se acumula que hace más frágiles a las unidades viejas, sea deuda, sobreproducción de élites ([C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md)), rigidez institucional o desgaste ecológico. Scheffer y coautores analizaron la duración de cientos de Estados premodernos y reportaron que el riesgo de término aumenta durante aproximadamente los dos primeros siglos y después se estabiliza, resultado que interpretan como evidencia de pérdida de resiliencia con la edad (Scheffer et al., 2023).
 
 Un **riesgo decreciente** significa consolidación, o bien **heterogeneidad**. Esta segunda posibilidad es una trampa clásica. Si hay regímenes frágiles y regímenes robustos, cada uno con riesgo constante, los frágiles caen primero, la población sobreviviente se va enriqueciendo en robustos y el riesgo *agregado* baja con la edad, aunque ningún régimen individual se haya consolidado. De la forma del riesgo agregado no se infiere sin más lo que le pasa a una unidad cuando envejece.
 
@@ -129,7 +117,7 @@ $$
 
 donde $h_0(t)$ es el riesgo basal, sin forma impuesta, y $x$ puede ser, por ejemplo, un indicador de año caro. La cantidad de interés es $\exp(\beta)$, la **razón de riesgos**. Un valor de 2 significa que, entre intendentes con la misma antigüedad en el cargo, el riesgo de remoción en un año caro es el doble que en uno corriente.
 
-Tres notas de lectura. Primera: la razón de riesgos es relativa; duplicar un riesgo de 2 % anual y duplicar uno de 20 % son cosas muy distintas, así que conviene informar también el nivel basal. Segunda: el supuesto de **proporcionalidad** exige que esa razón sea la misma a lo largo de la duración; si la carestía es letal para un intendente recién llegado e inocua para uno con diez años de clientelas, el supuesto falla y hay que modelar la interacción con el tiempo. Tercera: las covariables pueden **cambiar en el tiempo**, y en historia casi todas lo hacen. Entonces cada mandato se parte en años-mandato, cada uno con su valor de $x$, lo que conecta directamente con los paneles de C023 y con sus advertencias sobre confusores variables.
+Tres notas de lectura. Primera: la razón de riesgos es relativa; duplicar un riesgo de 2 % anual y duplicar uno de 20 % son cosas muy distintas, así que conviene informar también el nivel basal. Segunda: el supuesto de **proporcionalidad** exige que esa razón sea la misma a lo largo de la duración; si la carestía es letal para un intendente recién llegado e inocua para uno con diez años de clientelas, el supuesto falla y hay que modelar la interacción con el tiempo. Tercera: las covariables pueden **cambiar en el tiempo**, y en historia casi todas lo hacen. Entonces cada mandato se parte en años-mandato, cada uno con su valor de $x$, lo que conecta directamente con los paneles de [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md) y con sus advertencias sobre confusores variables.
 
 ### Los sesgos propios del pasado
 
@@ -165,7 +153,7 @@ Cinco problemas merecen nombre propio.
 
 ### Duración y supervivencia política como estrategia
 
-Los gobernantes saben que pueden caer y actúan en consecuencia. Bueno de Mesquita y coautores construyeron una teoría general en torno a esa idea: el tamaño de la coalición que un gobernante necesita para mantenerse condiciona qué políticas adopta y cuánto dura (Bueno de Mesquita et al., 2003). Para el análisis empírico, la lección es incómoda: muchas covariables de interés, como el gasto en abasto o la presencia de tropas, son respuestas del gobernante a su propio riesgo percibido. Un intendente que se siente frágil compra grano. Si después observamos que los intendentes que compraron grano caen más, habremos medido su olfato. Es causalidad inversa en versión de duraciones, y se trata con los diseños de C078 o se declara.
+Los gobernantes saben que pueden caer y actúan en consecuencia. Bueno de Mesquita y coautores construyeron una teoría general en torno a esa idea: el tamaño de la coalición que un gobernante necesita para mantenerse condiciona qué políticas adopta y cuánto dura (Bueno de Mesquita et al., 2003). Para el análisis empírico, la lección es incómoda: muchas covariables de interés, como el gasto en abasto o la presencia de tropas, son respuestas del gobernante a su propio riesgo percibido. Un intendente que se siente frágil compra grano. Si después observamos que los intendentes que compraron grano caen más, habremos medido su olfato. Es causalidad inversa en versión de duraciones, y se trata con los diseños de [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md) o se declara.
 
 ## 🧮 Ejemplo trabajado
 

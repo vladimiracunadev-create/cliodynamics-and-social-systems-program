@@ -23,6 +23,20 @@
 > **Al terminar vas a poder** reconocer de qué tradición viene un argumento cuantitativo sobre el pasado y qué debilidades típicas trae consigo.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Cuatro personas leen la misma frase: «La crisis del siglo XVII fue provocada por el derrumbe del comercio».
+
+La primera es una historiadora social. Pregunta quién usa la palabra *derrumbe* y desde dónde. Un mercader sevillano que ve reducirse la Carrera de Indias, un tejedor de Leiden y un arriero de Potosí habitan coyunturas distintas. Sospecha que la frase ha tomado el punto de vista de unas fuentes —las de la fiscalidad y el gran comercio atlántico— y lo ha convertido en el punto de vista del siglo. Su exigencia es de crítica de fuentes y de contexto.
+
+El segundo es un cliómetra. Quiere saber qué proporción del producto representaba ese comercio. Si el comercio de larga distancia equivalía a una fracción pequeña de una economía abrumadoramente agraria, incluso una caída muy fuerte tendría un efecto directo limitado sobre el ingreso total, y quien sostenga la frase debe proponer un multiplicador o un canal fiscal que la rescate. Su exigencia es de magnitudes y de contrafactual: qué habría ocurrido con el comercio intacto. Jan de Vries formuló objeciones de este tipo al revisar medio siglo de debate, subrayando que la imagen de contracción general convive mal con trayectorias regionales muy divergentes (de Vries, 2009).
+
+La tercera es una socióloga comparativista. Le interesa la variación: por qué unas monarquías sufrieron revoluciones y otras absorbieron el golpe. Si el comercio cayó para Francia, para Inglaterra y para otros, la caída común no puede explicar resultados diferentes sin una variable que distinga a los casos. Su exigencia es de diseño comparado. J. H. Elliott, desde la historia, había planteado una advertencia afín: revoluciones y continuidades deben explicarse atendiendo a las condiciones políticas y a lo que los propios actores creían posible (Elliott, 1969).
+
+El cuarto es un cliodinamista. Desconfía de la causa única y quiere saber si el comercio, los precios, la población, la fiscalidad y la competencia entre élites se realimentaban. Le interesa además si la misma configuración aparece en otros siglos, porque entonces el XVII sería una instancia de algo más general (Goldstone, 1991). Su exigencia es de mecanismo dinámico y de generalización contrastable.
+
+Ninguno de los cuatro está confundido. Cada exigencia detecta una manera distinta en que la frase original puede ser falsa. La clase consiste en aprender a hacer las cuatro preguntas y a reconocer cuál es la que manda en un problema dado.
+
 ## 🎯 Propósito
 
 La cliodinámica llegó tarde a una conversación que ya tenía medio siglo. Antes de que alguien escribiera ciclos seculares como sistemas de ecuaciones, la cliometría había llevado la teoría económica y la estadística al archivo, la historia serial francesa había construido series de precios y diezmos, y la sociología histórica había comparado revoluciones con métodos explícitos. Cada una de esas tradiciones resolvió algunos problemas, creó otros y sostuvo polémicas cuyas lecciones son baratas de aprender leyendo y muy caras de aprender cometiéndolas de nuevo.
@@ -43,33 +57,7 @@ Al finalizar la clase podrás:
 6. **Asignar** un diseño de investigación a una pregunta histórica dada y justificar la elección frente a la mejor alternativa.
 7. **Redactar** la objeción más fuerte que un historiador haría a un resultado cuantitativo concreto.
 
-**Prerrequisitos:** C001. No se requiere formación en economía; la noción de curva de demanda se explica cuando aparece.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: cuatro lectores de la misma crisis | 20 |
-| 2 | Conceptos: serie, contrafactual, comparación, dependencia del supuesto | 25 |
-| 3 | Desarrollo: historia serial, cliometría, polémicas, comparación, síntesis | 45 |
-| 4 | Ejemplo trabajado: ahorro social de un ferrocarril ficticio | 30 |
-| 5 | Balance de evidencia y tradición latinoamericana | 20 |
-| 6 | Cierre: asignación del taller | 10 |
-| Práctica | Sensibilidad en Python, taller y ejercicios | 120 |
-
-## 🏛️ Caso de apertura
-
-Cuatro personas leen la misma frase: «La crisis del siglo XVII fue provocada por el derrumbe del comercio».
-
-La primera es una historiadora social. Pregunta quién usa la palabra *derrumbe* y desde dónde. Un mercader sevillano que ve reducirse la Carrera de Indias, un tejedor de Leiden y un arriero de Potosí habitan coyunturas distintas. Sospecha que la frase ha tomado el punto de vista de unas fuentes —las de la fiscalidad y el gran comercio atlántico— y lo ha convertido en el punto de vista del siglo. Su exigencia es de crítica de fuentes y de contexto.
-
-El segundo es un cliómetra. Quiere saber qué proporción del producto representaba ese comercio. Si el comercio de larga distancia equivalía a una fracción pequeña de una economía abrumadoramente agraria, incluso una caída muy fuerte tendría un efecto directo limitado sobre el ingreso total, y quien sostenga la frase debe proponer un multiplicador o un canal fiscal que la rescate. Su exigencia es de magnitudes y de contrafactual: qué habría ocurrido con el comercio intacto. Jan de Vries formuló objeciones de este tipo al revisar medio siglo de debate, subrayando que la imagen de contracción general convive mal con trayectorias regionales muy divergentes (de Vries, 2009).
-
-La tercera es una socióloga comparativista. Le interesa la variación: por qué unas monarquías sufrieron revoluciones y otras absorbieron el golpe. Si el comercio cayó para Francia, para Inglaterra y para otros, la caída común no puede explicar resultados diferentes sin una variable que distinga a los casos. Su exigencia es de diseño comparado. J. H. Elliott, desde la historia, había planteado una advertencia afín: revoluciones y continuidades deben explicarse atendiendo a las condiciones políticas y a lo que los propios actores creían posible (Elliott, 1969).
-
-El cuarto es un cliodinamista. Desconfía de la causa única y quiere saber si el comercio, los precios, la población, la fiscalidad y la competencia entre élites se realimentaban. Le interesa además si la misma configuración aparece en otros siglos, porque entonces el XVII sería una instancia de algo más general (Goldstone, 1991). Su exigencia es de mecanismo dinámico y de generalización contrastable.
-
-Ninguno de los cuatro está confundido. Cada exigencia detecta una manera distinta en que la frase original puede ser falsa. La clase consiste en aprender a hacer las cuatro preguntas y a reconocer cuál es la que manda en un problema dado.
+**Prerrequisitos:** [C001](../B01-fundamentos-y-epistemologia/C001-introduccion-a-la-cliodinamica.md). No se requiere formación en economía; la noción de curva de demanda se explica cuando aparece.
 
 ## 🧩 Conceptos clave
 
@@ -131,7 +119,7 @@ Dos desarrollos amplían el cuadro. El primero es la **historia económica insti
 
 El segundo es la **sociología histórica comparada**. Theda Skocpol comparó Francia, Rusia y China para argumentar que las revoluciones sociales resultan de la conjunción de crisis estatales bajo presión internacional con estructuras agrarias y de clase que facilitan la revuelta campesina (Skocpol, 1979). Su inferencia descansa en la elección de casos positivos y de contraste. Charles Tilly ordenó los usos de la comparación según lo que buscan: mostrar la particularidad de un caso, encontrar una regla común, explicar variaciones o situar casos como partes de un mismo sistema mayor (Tilly, 1984). Y Adam Przeworski y Henry Teune plantearon un ideal más exigente, en el que los nombres propios de los países deberían poder sustituirse por las variables que explican en qué difieren (Przeworski y Teune, 1970).
 
-La distinción tiene consecuencias prácticas para nuestro caso conductor. Si trato la crisis del XVII como un solo sistema conectado por plata, guerra y comercio, Castilla y el Perú son partes de un mismo objeto y no pueden contarse como dos confirmaciones independientes. Si la trato como una muestra de sociedades sometidas a presiones parecidas, puedo comparar variaciones, pero debo responder por la dependencia entre ellas, el problema que desarrolla C080.
+La distinción tiene consecuencias prácticas para nuestro caso conductor. Si trato la crisis del XVII como un solo sistema conectado por plata, guerra y comercio, Castilla y el Perú son partes de un mismo objeto y no pueden contarse como dos confirmaciones independientes. Si la trato como una muestra de sociedades sometidas a presiones parecidas, puedo comparar variaciones, pero debo responder por la dependencia entre ellas, el problema que desarrolla [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md).
 
 ### Frontera: qué añade la cliodinámica y qué hereda
 
@@ -139,7 +127,7 @@ Frente a la cliometría clásica, la cliodinámica cambia tres acentos. Desplaza
 
 De la tradición anterior hereda casi todos los problemas. Hereda el de la dependencia contrafactual, porque un modelo dinámico que afirma que sin sobreproducción de élites no habría habido guerra civil está haciendo un contrafactual. Hereda el de la medición con pérdida de sentido, agravado cuando conceptos como legitimidad o cohesión se convierten en índices. Y hereda el de la autoridad: un gráfico de un modelo puede persuadir más de lo que su evidencia justifica.
 
-Hay también una oportunidad heredada. La cliometría desarrolló, a golpes de polémica, normas útiles: publicar los datos, documentar la construcción de cada serie, invitar a la réplica, separar el resultado robusto del que depende de un parámetro. Un proyecto cliodinámico que adopte esas normas desde el primer día se ahorra la mitad de las críticas merecidas. El bloque B12 y la clase C060 vuelven sobre ellas en forma de protocolo.
+Hay también una oportunidad heredada. La cliometría desarrolló, a golpes de polémica, normas útiles: publicar los datos, documentar la construcción de cada serie, invitar a la réplica, separar el resultado robusto del que depende de un parámetro. Un proyecto cliodinámico que adopte esas normas desde el primer día se ahorra la mitad de las críticas merecidas. El bloque [B12](../B12-investigacion-y-proyecto-integrador/README.md) y la clase [C060](../B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md) vuelven sobre ellas en forma de protocolo.
 
 ## 🧮 Ejemplo trabajado
 

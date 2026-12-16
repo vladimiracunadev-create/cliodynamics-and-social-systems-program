@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** diagnosticar la situación fiscal de un Estado distinguiendo iliquidez de insolvencia y sin juzgar solo por el tamaño de la deuda.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En 1878 el fisco chileno era el de una república agraria y minera en apuros. La depresión internacional de los años setenta había golpeado sus exportaciones, ese mismo año se decretó la inconvertibilidad del billete bancario y la recaudación dependía en gran medida de la aduana de importación. Un año después el país estaba en guerra con Bolivia y Perú. William Sater ha mostrado hasta qué punto la conducción de esa guerra fue también un problema de financiamiento, improvisación administrativa y política interna (Sater, 1986).
+
+La guerra se financió con emisión de papel, con endeudamiento, con nuevos tributos y, cada vez más, con lo que rendían los territorios ocupados. El derecho de exportación sobre el salitre convirtió la conquista en flujo fiscal. Richard Sicotte, Catalina Vizcarra y Kirsten Wandschneider estudiaron el impacto fiscal de ese episodio y la manera en que alteró la posición de Chile frente a sus acreedores, en contraste con la de Perú (Sicotte, Vizcarra y Wandschneider, 2008).
+
+Con la paz, ese ingreso permitió algo políticamente muy atractivo: gastar más y cobrar menos a los residentes con capacidad de resistirse. Se eliminaron o redujeron tributos internos, y los impuestos directos sobre patrimonios e ingresos locales tuvieron un papel menor durante décadas. En muchos años del periodo que va de la década de 1890 a la Primera Guerra Mundial, los derechos sobre salitre y yodo aportaron del orden de la mitad de los ingresos fiscales ordinarios, con oscilaciones fuertes (Mamalakis, 1976). El impuesto a la renta solo se estableció en 1924. Cuando la base salitrera se derrumbó con la sustitución técnica y la Depresión, la recaudación cayó de manera dramática y en 1931 Chile suspendió el servicio de su deuda externa.
+
+Plantéate ahora cuatro fechas: 1879, 1895, 1913 y 1928. Para cada una, escribe si llamarías «frágil» al fisco chileno y con qué indicador. En 1879 hay guerra y emisión, pero detrás viene una expansión de ingresos. En 1895 hay superávits posibles y un intento de volver a la convertibilidad. En 1913 la recaudación es alta y está concentrada en un producto para el que se desarrolla un sustituto. En 1928 el gobierno de Carlos Ibáñez financia un programa de obras con crédito externo abundante y las cifras de actividad se ven bien.
+
+Es probable que tu indicador de fragilidad ordene las fechas de manera distinta según mires el déficit, la deuda, la concentración de ingresos o la dependencia del crédito nuevo. Ese desacuerdo entre indicadores es el objeto de la clase.
+
 ## 🎯 Propósito
 
 Los Estados mueren pocas veces de pobreza y con cierta frecuencia de falta de caja. Un gobierno puede presidir una economía en crecimiento y ser incapaz de pagar a sus soldados el mes que viene; puede deber poco y depender de acreedores que mañana no renovarán; puede deber mucho durante un siglo sin sobresaltos. Entender esas diferencias es indispensable para cualquier teoría que asigne al estrés fiscal un papel en la inestabilidad política, desde Ibn Jaldún hasta la teoría estructural-demográfica.
@@ -43,31 +55,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** críticamente afirmaciones sobre umbrales universales de deuda.
 7. **Formular** una variable de estrés fiscal para un modelo de inestabilidad sin definirla por el desenlace.
 
-**Prerrequisitos:** magnitudes, tasas y unidades (C013), PIB, productividad y nivel de vida (C031) y producción, recursos y comercio (C034).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el fisco que dejó de cobrar a los de dentro | 20 |
-| 2 | Conceptos: resultado primario, solvencia, liquidez, base tributaria | 25 |
-| 3 | Desarrollo: tradición, identidad, medición, umbrales y política | 45 |
-| 4 | Ejemplo trabajado: descomponer cinco años ficticios | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del diagnóstico fiscal | 15 |
-| Práctica | Prueba de estrés en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-En 1878 el fisco chileno era el de una república agraria y minera en apuros. La depresión internacional de los años setenta había golpeado sus exportaciones, ese mismo año se decretó la inconvertibilidad del billete bancario y la recaudación dependía en gran medida de la aduana de importación. Un año después el país estaba en guerra con Bolivia y Perú. William Sater ha mostrado hasta qué punto la conducción de esa guerra fue también un problema de financiamiento, improvisación administrativa y política interna (Sater, 1986).
-
-La guerra se financió con emisión de papel, con endeudamiento, con nuevos tributos y, cada vez más, con lo que rendían los territorios ocupados. El derecho de exportación sobre el salitre convirtió la conquista en flujo fiscal. Richard Sicotte, Catalina Vizcarra y Kirsten Wandschneider estudiaron el impacto fiscal de ese episodio y la manera en que alteró la posición de Chile frente a sus acreedores, en contraste con la de Perú (Sicotte, Vizcarra y Wandschneider, 2008).
-
-Con la paz, ese ingreso permitió algo políticamente muy atractivo: gastar más y cobrar menos a los residentes con capacidad de resistirse. Se eliminaron o redujeron tributos internos, y los impuestos directos sobre patrimonios e ingresos locales tuvieron un papel menor durante décadas. En muchos años del periodo que va de la década de 1890 a la Primera Guerra Mundial, los derechos sobre salitre y yodo aportaron del orden de la mitad de los ingresos fiscales ordinarios, con oscilaciones fuertes (Mamalakis, 1976). El impuesto a la renta solo se estableció en 1924. Cuando la base salitrera se derrumbó con la sustitución técnica y la Depresión, la recaudación cayó de manera dramática y en 1931 Chile suspendió el servicio de su deuda externa.
-
-Plantéate ahora cuatro fechas: 1879, 1895, 1913 y 1928. Para cada una, escribe si llamarías «frágil» al fisco chileno y con qué indicador. En 1879 hay guerra y emisión, pero detrás viene una expansión de ingresos. En 1895 hay superávits posibles y un intento de volver a la convertibilidad. En 1913 la recaudación es alta y está concentrada en un producto para el que se desarrolla un sustituto. En 1928 el gobierno de Carlos Ibáñez financia un programa de obras con crédito externo abundante y las cifras de actividad se ven bien.
-
-Es probable que tu indicador de fragilidad ordene las fechas de manera distinta según mires el déficit, la deuda, la concentración de ingresos o la dependencia del crédito nuevo. Ese desacuerdo entre indicadores es el objeto de la clase.
+**Prerrequisitos:** magnitudes, tasas y unidades ([C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md)), PIB, productividad y nivel de vida ([C031](../B06-economia-historica-y-fragilidad-fiscal/C031-pib-productividad-y-nivel-de-vida.md)) y producción, recursos y comercio ([C034](../B06-economia-historica-y-fragilidad-fiscal/C034-produccion-recursos-y-comercio.md)).
 
 ## 🧩 Conceptos clave
 
@@ -143,7 +131,7 @@ flowchart TD
 
 Para el siglo XIX latinoamericano suelen existir memorias de Hacienda, leyes de presupuesto y cuentas de inversión, además de cotizaciones de bonos externos en la prensa financiera europea. Con ellas es posible construir un tablero razonable, con advertencias.
 
-El **perímetro** es la primera decisión. Gobierno central no es lo mismo que sector público: municipalidades, ferrocarriles fiscales, garantías a bancos hipotecarios o a empresas pueden contener obligaciones grandes. La **diferencia entre presupuesto y ejecución** es la segunda: la ley dice lo que se planeó. La **moneda** es la tercera: un fisco que recauda derechos en oro y paga sueldos en papel tiene una posición que cambia con el tipo de cambio de una manera que la suma en una sola unidad esconde. Y el **denominador** es la cuarta: la razón deuda/producto hereda todo el error de la serie de producto discutido en C031. Para muchos años conviene usar como denominador alterno los ingresos ordinarios o las exportaciones, que se observan mejor.
+El **perímetro** es la primera decisión. Gobierno central no es lo mismo que sector público: municipalidades, ferrocarriles fiscales, garantías a bancos hipotecarios o a empresas pueden contener obligaciones grandes. La **diferencia entre presupuesto y ejecución** es la segunda: la ley dice lo que se planeó. La **moneda** es la tercera: un fisco que recauda derechos en oro y paga sueldos en papel tiene una posición que cambia con el tipo de cambio de una manera que la suma en una sola unidad esconde. Y el **denominador** es la cuarta: la razón deuda/producto hereda todo el error de la serie de producto discutido en [C031](../B06-economia-historica-y-fragilidad-fiscal/C031-pib-productividad-y-nivel-de-vida.md). Para muchos años conviene usar como denominador alterno los ingresos ordinarios o las exportaciones, que se observan mejor.
 
 Un tablero mínimo para un Estado histórico contiene cinco indicadores: deuda sobre ingresos ordinarios; servicio de la deuda sobre ingresos ordinarios; resultado primario sobre ingresos; participación de la fuente tributaria principal; y diferencial de rendimiento de sus bonos frente a una referencia de bajo riesgo. Los cuatro primeros describen la posición; el quinto registra qué creían los acreedores, que es información distinta y puede estar equivocada.
 
@@ -165,7 +153,7 @@ Una alternativa más defendible consiste en preguntar por la **reacción**. Henn
 
 ### Frontera: estrés fiscal como variable cliodinámica
 
-En la teoría estructural-demográfica, el estrés estatal es uno de los componentes de la inestabilidad (véase C046). El riesgo metodológico es la circularidad: llamar fiscalmente estresado al Estado que después cayó. Para evitarla, la variable debe cumplir tres condiciones. Debe construirse con información anterior al desenlace. Debe calcularse igual para episodios sin crisis política. Y debe separar el componente exógeno, como una caída de precios mundiales, del endógeno, como la huida de acreedores ante la propia inestabilidad que se quiere predecir.
+En la teoría estructural-demográfica, el estrés estatal es uno de los componentes de la inestabilidad (véase [C046](../B08-teoria-estructural-demografica/C046-estres-estatal.md)). El riesgo metodológico es la circularidad: llamar fiscalmente estresado al Estado que después cayó. Para evitarla, la variable debe cumplir tres condiciones. Debe construirse con información anterior al desenlace. Debe calcularse igual para episodios sin crisis política. Y debe separar el componente exógeno, como una caída de precios mundiales, del endógeno, como la huida de acreedores ante la propia inestabilidad que se quiere predecir.
 
 Queda además una pregunta abierta de mecanismo. Los problemas fiscales se vuelven políticos a través de decisiones concretas de ajuste: a quién se deja de pagar primero. Atrasar sueldos militares, gravar a terratenientes, emitir o suspender el servicio externo producen coaliciones opositoras diferentes. Un modelo que trate el déficit como un escalar pierde esa información, que probablemente es la parte más predictiva.
 
@@ -262,11 +250,11 @@ Para extender el ejercicio, haz que la tasa de interés suba con la razón de de
 
 ## 🌎 Desde Chile y América Latina
 
-La trayectoria chilena permite ver la economía política de la base tributaria con nitidez. Un impuesto de exportación cobrado en pocos puertos a unas compañías, muchas extranjeras, es administrativamente barato y políticamente cómodo. No exige catastrar la tierra, ni conocer el ingreso de los notables, ni negociar con ellos. La consecuencia de largo plazo puede ser una capacidad de extracción interna atrofiada: cuando la renta desaparece, no existe el aparato para reemplazarla deprisa. Esta hipótesis conecta directamente con la discusión sobre capacidad estatal de C037.
+La trayectoria chilena permite ver la economía política de la base tributaria con nitidez. Un impuesto de exportación cobrado en pocos puertos a unas compañías, muchas extranjeras, es administrativamente barato y políticamente cómodo. No exige catastrar la tierra, ni conocer el ingreso de los notables, ni negociar con ellos. La consecuencia de largo plazo puede ser una capacidad de extracción interna atrofiada: cuando la renta desaparece, no existe el aparato para reemplazarla deprisa. Esta hipótesis conecta directamente con la discusión sobre capacidad estatal de [C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md).
 
 El contraste con Perú es obligado. Décadas antes, el Estado peruano había obtenido ingresos enormes del guano, se había endeudado contra ellos y llegó a la década de 1870 en crisis de pagos, antes de perder en la guerra el salitre de Tarapacá. Dos rentas exportadoras, dos fiscos dependientes, desenlaces inmediatos muy distintos, en los que la guerra misma fue decisiva. Para Bolivia, la pérdida del litoral reordenó su economía hacia la plata y después hacia el estaño, con un fisco dependiente de otra manera.
 
-Para el conjunto de la región, Miguel Ángel Centeno ha argumentado que las guerras latinoamericanas del siglo XIX tendieron a financiarse con deuda, emisión y rentas aduaneras o de recursos, y que por eso no produjeron, en general, el efecto de construcción de capacidad tributaria interna asociado al modelo europeo (Centeno, 2002). Es una hipótesis comparada fuerte, con contraejemplos y matices nacionales que se discuten en C037.
+Para el conjunto de la región, Miguel Ángel Centeno ha argumentado que las guerras latinoamericanas del siglo XIX tendieron a financiarse con deuda, emisión y rentas aduaneras o de recursos, y que por eso no produjeron, en general, el efecto de construcción de capacidad tributaria interna asociado al modelo europeo (Centeno, 2002). Es una hipótesis comparada fuerte, con contraejemplos y matices nacionales que se discuten en [C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md).
 
 Finalmente, Chile ofrece también el reverso institucional posterior. Frente a la renta del cobre, el país adoptó a comienzos del siglo XXI una regla de balance estructural y fondos soberanos de ahorro. Leídos históricamente, son una respuesta al problema de esta clase: separar el gasto permanente del ingreso transitorio. Su evaluación es materia de investigación contemporánea y excede este bloque.
 

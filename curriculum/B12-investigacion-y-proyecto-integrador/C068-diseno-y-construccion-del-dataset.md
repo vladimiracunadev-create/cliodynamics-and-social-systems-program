@@ -23,9 +23,19 @@
 > **Al terminar vas a poder** organizar tus datos en capas (lo copiado, lo clasificado, lo calculado), definir cada columna y volver desde cualquier celda hasta su fuente.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En 2010 Carmen Reinhart y Kenneth Rogoff publicaron un artículo breve que relacionaba la deuda pública con el crecimiento económico en la larga duración (Reinhart y Rogoff, 2010). Uno de sus resultados tuvo una vida política extraordinaria: en economías avanzadas, los años con deuda superior al 90 % del producto aparecían asociados a un crecimiento promedio marcadamente bajo, de −0,1 % en la cifra más citada. El número circuló en ministerios, parlamentos y editoriales durante los debates sobre austeridad.
+
+Tres años más tarde, Thomas Herndon, entonces estudiante de doctorado en la Universidad de Massachusetts Amherst, intentó reproducir el cálculo para un curso. No pudo, hasta que obtuvo la planilla de los autores. Junto con Michael Ash y Robert Pollin documentó lo que encontró (Herndon et al., 2014): un rango de celdas que dejaba fuera del promedio a cinco países por un error de selección; la exclusión de años de posguerra disponibles para algunos países; y un esquema de ponderación que daba a un episodio de un solo año en un país el mismo peso que a casi dos décadas en otro, sin justificarlo. Con sus correcciones, el crecimiento promedio en la categoría superior pasaba a **2,2 %**.
+
+Conviene leer el episodio con precisión. No hubo acusación fundada de fraude. Reinhart y Rogoff reconocieron el error de planilla y disputaron la importancia de las otras decisiones. La asociación negativa entre deuda alta y crecimiento no desapareció; desapareció el umbral dramático. Y la discusión sobre la dirección causal era independiente de todo ello.
+
+Mira ahora qué tipo de cosas fallaron. Una operación de selección invisible dentro de una fórmula. Una regla de inclusión que no estaba escrita en un lugar donde pudiera revisarse. Una decisión de ponderación indistinguible de un detalle. **Ninguno de los tres problemas es estadístico en el sentido de un curso de econometría. Los tres son de construcción del dataset.** Antes de seguir, escribe qué validación automática de tres líneas habría detectado el primero.
+
 ## 🎯 Propósito
 
-En C067 escribiste qué querías averiguar. Ahora hay que fabricar aquello con lo que se va a averiguar. La palabra es deliberada: un dataset histórico se fabrica. Entre el folio de un libro de hacienda y la celda `ingresos_reales` hay una veintena de decisiones —qué ramos sumar, en qué moneda, con qué deflactor, qué hacer con el año que falta, qué territorio contar— y cada una puede mover el resultado final más que cualquier elección de modelo estadístico.
+En [C067](../B12-investigacion-y-proyecto-integrador/C067-pregunta-revision-sistematica-y-protocolo.md) escribiste qué querías averiguar. Ahora hay que fabricar aquello con lo que se va a averiguar. La palabra es deliberada: un dataset histórico se fabrica. Entre el folio de un libro de hacienda y la celda `ingresos_reales` hay una veintena de decisiones —qué ramos sumar, en qué moneda, con qué deflactor, qué hacer con el año que falta, qué territorio contar— y cada una puede mover el resultado final más que cualquier elección de modelo estadístico.
 
 Esta clase enseña a tomar esas decisiones de manera que queden a la vista. Los instrumentos son pocos: un esquema de tablas que separe lo transcrito de lo derivado, un diccionario que defina cada columna, un registro de linaje que permita volver de cualquier celda a su fuente, un conjunto de validaciones automáticas, una medida del acuerdo entre codificadores y una ficha que diga para qué sirve y para qué no sirve el resultado.
 
@@ -45,29 +55,7 @@ Al finalizar la clase podrás:
 6. **Codificar** por separado valor, ausencia, desconocimiento y desacuerdo.
 7. **Redactar** la ficha del dataset con composición, procedimientos, licencias y usos desaconsejados.
 
-**Prerrequisitos:** protocolo de investigación (C067), paneles sociedad-tiempo (C009), valores faltantes y certeza (C010), ETL, calidad y licencias (C012). Son afines Seshat (C008) y la soberanía sobre los datos (C094).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: cinco filas que faltaban en una planilla | 20 |
-| 2 | Conceptos: capas, formato ordenado, linaje, acuerdo | 25 |
-| 3 | Desarrollo: esquema, diccionario, faltantes, validación, ficha | 45 |
-| 4 | Ejemplo trabajado: dos codificadoras y cien episodios | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del entregable | 15 |
-| Práctica | Validador en Python y taller de intercambio de bases | 120 |
-
-## 🏛️ Caso de apertura
-
-En 2010 Carmen Reinhart y Kenneth Rogoff publicaron un artículo breve que relacionaba la deuda pública con el crecimiento económico en la larga duración (Reinhart y Rogoff, 2010). Uno de sus resultados tuvo una vida política extraordinaria: en economías avanzadas, los años con deuda superior al 90 % del producto aparecían asociados a un crecimiento promedio marcadamente bajo, de −0,1 % en la cifra más citada. El número circuló en ministerios, parlamentos y editoriales durante los debates sobre austeridad.
-
-Tres años más tarde, Thomas Herndon, entonces estudiante de doctorado en la Universidad de Massachusetts Amherst, intentó reproducir el cálculo para un curso. No pudo, hasta que obtuvo la planilla de los autores. Junto con Michael Ash y Robert Pollin documentó lo que encontró (Herndon et al., 2014): un rango de celdas que dejaba fuera del promedio a cinco países por un error de selección; la exclusión de años de posguerra disponibles para algunos países; y un esquema de ponderación que daba a un episodio de un solo año en un país el mismo peso que a casi dos décadas en otro, sin justificarlo. Con sus correcciones, el crecimiento promedio en la categoría superior pasaba a **2,2 %**.
-
-Conviene leer el episodio con precisión. No hubo acusación fundada de fraude. Reinhart y Rogoff reconocieron el error de planilla y disputaron la importancia de las otras decisiones. La asociación negativa entre deuda alta y crecimiento no desapareció; desapareció el umbral dramático. Y la discusión sobre la dirección causal era independiente de todo ello.
-
-Mira ahora qué tipo de cosas fallaron. Una operación de selección invisible dentro de una fórmula. Una regla de inclusión que no estaba escrita en un lugar donde pudiera revisarse. Una decisión de ponderación indistinguible de un detalle. **Ninguno de los tres problemas es estadístico en el sentido de un curso de econometría. Los tres son de construcción del dataset.** Antes de seguir, escribe qué validación automática de tres líneas habría detectado el primero.
+**Prerrequisitos:** protocolo de investigación ([C067](../B12-investigacion-y-proyecto-integrador/C067-pregunta-revision-sistematica-y-protocolo.md)), paneles sociedad-tiempo ([C009](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md)), valores faltantes y certeza ([C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md)), ETL, calidad y licencias ([C012](../B02-fuentes-historia-y-datos/C012-etl-calidad-y-licencias.md)). Son afines Seshat ([C008](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md)) y la soberanía sobre los datos ([C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md)).
 
 ## 🧩 Conceptos clave
 
@@ -118,7 +106,7 @@ Codificar es asignar categorías: este episodio fue un golpe intentado, este otr
 
 La codificación de la exposición y la del resultado deben hacerla personas distintas siempre que sea posible, o la misma persona en momentos separados y sin tener la otra variable delante. Es la ceguera parcial prometida en el protocolo. Quien sabe que en 1924 hubo un golpe leerá de otra manera una cuenta fiscal ambigua de 1923.
 
-El proyecto Seshat es un ejemplo a gran escala de esta capa: asistentes e investigadores traducen literatura especializada a variables codificadas, con referencias, revisión de expertos y códigos para incertidumbre y desacuerdo (Turchin et al., 2015). La controversia que se estudia en C116 muestra a la vez el valor de ese aparato y lo que ocurre cuando una decisión posterior de procesamiento borra distinciones que la codificación había conservado.
+El proyecto Seshat es un ejemplo a gran escala de esta capa: asistentes e investigadores traducen literatura especializada a variables codificadas, con referencias, revisión de expertos y códigos para incertidumbre y desacuerdo (Turchin et al., 2015). La controversia que se estudia en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) muestra a la vez el valor de ese aparato y lo que ocurre cuando una decisión posterior de procesamiento borra distinciones que la codificación había conservado.
 
 ### Cuatro cosas distintas que parecen una celda vacía
 
@@ -135,7 +123,7 @@ La distinción importa porque cada categoría admite un tratamiento diferente. D
 
 Deflactar, calcular variaciones, construir la indicadora de caída del 15 %, unir exposición y resultado: todo esto lo hace un script, de principio a fin, sin pasos manuales. El script es la documentación más fiel del procedimiento, y su existencia convierte preguntas difíciles («¿qué pasa si el umbral es 10 %?») en cambios de una línea.
 
-Dos decisiones de esta capa merecen atención histórica. La **deflactación**: una caída nominal de ingresos en un año de deflación puede ser un aumento real, y viceversa; el índice de precios elegido tiene su propia incertidumbre (C032). Y el **territorio**: si el país ganó o perdió provincias, la variación de ingresos mezcla fisco y geografía, y conviene o bien reconstruir a territorio constante o bien marcar esos años.
+Dos decisiones de esta capa merecen atención histórica. La **deflactación**: una caída nominal de ingresos en un año de deflación puede ser un aumento real, y viceversa; el índice de precios elegido tiene su propia incertidumbre ([C032](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md)). Y el **territorio**: si el país ganó o perdió provincias, la variación de ingresos mezcla fisco y geografía, y conviene o bien reconstruir a territorio constante o bien marcar esos años.
 
 ### Validar como quien espera encontrar errores
 
@@ -305,7 +293,7 @@ Construir series históricas en la región obliga a resolver algunos problemas r
 
 **Archivos fotografiados.** Buena parte del trabajo de tesis actual parte de miles de fotografías tomadas en archivos. El linaje debe incluir el nombre de la imagen y la signatura, y la política de entrega debe revisar qué permite la institución: con frecuencia se pueden publicar los datos transcritos y no las imágenes.
 
-**Personas en los registros.** Expedientes judiciales, listas de detenidos o fichas policiales pueden contener nombres de personas cuyos descendientes, o ellas mismas, viven. La legislación chilena de protección de datos personales y los criterios éticos de C006 aplican antes de subir nada a un repositorio. Para datos sobre comunidades mapuche, aymara, rapanui u otras, la conversación sobre autoridad y beneficio de C094 ocurre antes del diseño del esquema, porque decide qué columnas deben existir.
+**Personas en los registros.** Expedientes judiciales, listas de detenidos o fichas policiales pueden contener nombres de personas cuyos descendientes, o ellas mismas, viven. La legislación chilena de protección de datos personales y los criterios éticos de [C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md) aplican antes de subir nada a un repositorio. Para datos sobre comunidades mapuche, aymara, rapanui u otras, la conversación sobre autoridad y beneficio de [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md) ocurre antes del diseño del esquema, porque decide qué columnas deben existir.
 
 ## 🛠️ Taller y ejercicios
 
@@ -360,7 +348,7 @@ Primero: comparar el conjunto de identificadores de país que entra en cada agre
 
 **Corregir en la tabla analítica.** La corrección a mano desaparece en la siguiente derivación o, peor, sobrevive sin que nadie sepa por qué ese número es distinto. Corrige en la capa de origen.
 
-**Usar cero para no sé.** Convierte ignorancia en evidencia de ausencia. Es el error que organiza la controversia de C116.
+**Usar cero para no sé.** Convierte ignorancia en evidencia de ausencia. Es el error que organiza la controversia de [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md).
 
 **Codificar exposición mirando el resultado.** Las celdas ambiguas se resuelven, sin mala fe, en la dirección que hace sentido con lo que se sabe que pasó después. Separa las tareas.
 

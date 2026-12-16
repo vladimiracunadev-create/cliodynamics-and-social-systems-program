@@ -23,9 +23,25 @@
 > **Al terminar vas a poder** calcular una tasa de crecimiento anual, estimar en cuánto tiempo algo se duplica y decir cuándo ese modelo deja de servir.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En 1925 el municipio de Puerto Ejemplo celebra cien años de registros y encarga a su ingeniero jefe un plan de obras para el segundo siglo: agua potable, alcantarillado, cementerio, muelles. El ingeniero es una persona seria. Reúne los censos disponibles, que en nuestra ciudad **ficticia** dicen lo siguiente:
+
+| Año | 1825 | 1850 | 1875 | 1900 | 1925 |
+|---|---|---|---|---|---|
+| Habitantes (ficticio) | 8.000 | 13.100 | 24.500 | 52.000 | 98.000 |
+
+Observa que entre 1850 y 1875 la población se multiplicó por 1,87; entre 1875 y 1900, por 2,12; entre 1900 y 1925, por 1,88. Tres cuartos de siglo en los que, cada veinticinco años, la ciudad aproximadamente se duplicó. Calcula la tasa media del periodo 1850-1925 y obtiene un 2,7 % anual. La dibuja en papel semilogarítmico y los puntos caen casi sobre una recta. Difícilmente podría pedirse un ajuste mejor.
+
+Con esa evidencia redacta la frase central del plan: la ciudad debe prepararse para superar el millón de habitantes antes de su segundo centenario. Dimensiona un embalse, reserva terrenos para un cementerio de tamaño metropolitano y propone un empréstito cuyo servicio supone que la base de contribuyentes se duplicará cada generación.
+
+Nosotros sabemos lo que pasó después, porque la ciudad es inventada y alguien escribió su futuro: 160.000 habitantes en 1950, 221.000 en 1975, 258.000 en 2000 y 272.000 en 2025. El millón nunca llegó. La proyección a cien años se equivocó por un factor superior a cinco.
+
+Lo interesante es que **el ingeniero no cometió ningún error de cálculo**, ni usó datos malos, ni eligió un periodo tramposo. Su ajuste era excelente. Lo que falló fue un supuesto que no aparece en ninguna celda de su planilla: que la tasa de los setenta y cinco años observados seguiría vigente durante los cien siguientes. Antes de continuar, anota qué habrías exigido tú a ese plan en 1925, usando solo información disponible en 1925. Volveremos sobre tu respuesta al final del ejemplo trabajado.
+
 ## 🎯 Propósito
 
-En C013 aprendimos a comparar dos cifras. Esta clase pregunta cómo se resume **el movimiento** de una cifra a lo largo del tiempo. El modelo más simple disponible supone que la cantidad cambia en proporción a sí misma: cada año se añade un mismo porcentaje de lo que ya había. De ese único supuesto salen el interés compuesto, el tiempo de duplicación, la gráfica semilogarítmica y buena parte de las intuiciones —correctas e incorrectas— con que se habla de población, deuda, precios y ciudades.
+En [C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md) aprendimos a comparar dos cifras. Esta clase pregunta cómo se resume **el movimiento** de una cifra a lo largo del tiempo. El modelo más simple disponible supone que la cantidad cambia en proporción a sí misma: cada año se añade un mismo porcentaje de lo que ya había. De ese único supuesto salen el interés compuesto, el tiempo de duplicación, la gráfica semilogarítmica y buena parte de las intuiciones —correctas e incorrectas— con que se habla de población, deuda, precios y ciudades.
 
 La decisión de investigación que la clase habilita tiene dos partes. La primera es **descriptiva**: dados dos o más puntos de una serie histórica, calcular una tasa media de crecimiento que sea comparable entre periodos de distinta duración, y decidir si describir esa serie con una sola tasa es razonable. La segunda es **inferencial y más peligrosa**: decidir qué se puede decir sobre fechas fuera del intervalo observado. La respuesta corta es que muy poco, y la clase dedica bastante esfuerzo a cuantificar cuán poco.
 
@@ -43,35 +59,7 @@ Al finalizar la clase podrás:
 6. **Cuantificar** el error de una extrapolación mediante una prueba fuera de muestra.
 7. **Distinguir** crecimiento exponencial de crecimiento lineal, subexponencial e hiperbólico.
 
-**Prerrequisitos:** magnitudes, tasas y unidades (C013). Se usan potencias, logaritmos naturales y la función exponencial; todo se reintroduce en el punto en que se necesita. No se requiere saber resolver ecuaciones diferenciales, que llegan en C050.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el plan centenario de 1925 | 20 |
-| 2 | Conceptos: tasa discreta, tasa continua, duplicación, escala logarítmica | 25 |
-| 3 | Desarrollo: origen, mecanismo, medición, variantes, frontera | 45 |
-| 4 | Ejemplo trabajado: proyectar Puerto Ejemplo desde 1925 | 30 |
-| 5 | Balance de evidencia y lectura chilena | 15 |
-| 6 | Cierre: cómo redactar una tasa | 15 |
-| Práctica | Retroproyección en Python y taller de horizontes | 120 |
-
-## 🏛️ Caso de apertura
-
-En 1925 el municipio de Puerto Ejemplo celebra cien años de registros y encarga a su ingeniero jefe un plan de obras para el segundo siglo: agua potable, alcantarillado, cementerio, muelles. El ingeniero es una persona seria. Reúne los censos disponibles, que en nuestra ciudad **ficticia** dicen lo siguiente:
-
-| Año | 1825 | 1850 | 1875 | 1900 | 1925 |
-|---|---|---|---|---|---|
-| Habitantes (ficticio) | 8.000 | 13.100 | 24.500 | 52.000 | 98.000 |
-
-Observa que entre 1850 y 1875 la población se multiplicó por 1,87; entre 1875 y 1900, por 2,12; entre 1900 y 1925, por 1,88. Tres cuartos de siglo en los que, cada veinticinco años, la ciudad aproximadamente se duplicó. Calcula la tasa media del periodo 1850-1925 y obtiene un 2,7 % anual. La dibuja en papel semilogarítmico y los puntos caen casi sobre una recta. Difícilmente podría pedirse un ajuste mejor.
-
-Con esa evidencia redacta la frase central del plan: la ciudad debe prepararse para superar el millón de habitantes antes de su segundo centenario. Dimensiona un embalse, reserva terrenos para un cementerio de tamaño metropolitano y propone un empréstito cuyo servicio supone que la base de contribuyentes se duplicará cada generación.
-
-Nosotros sabemos lo que pasó después, porque la ciudad es inventada y alguien escribió su futuro: 160.000 habitantes en 1950, 221.000 en 1975, 258.000 en 2000 y 272.000 en 2025. El millón nunca llegó. La proyección a cien años se equivocó por un factor superior a cinco.
-
-Lo interesante es que **el ingeniero no cometió ningún error de cálculo**, ni usó datos malos, ni eligió un periodo tramposo. Su ajuste era excelente. Lo que falló fue un supuesto que no aparece en ninguna celda de su planilla: que la tasa de los setenta y cinco años observados seguiría vigente durante los cien siguientes. Antes de continuar, anota qué habrías exigido tú a ese plan en 1925, usando solo información disponible en 1925. Volveremos sobre tu respuesta al final del ejemplo trabajado.
+**Prerrequisitos:** magnitudes, tasas y unidades ([C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md)). Se usan potencias, logaritmos naturales y la función exponencial; todo se reintroduce en el punto en que se necesita. No se requiere saber resolver ecuaciones diferenciales, que llegan en [C050](../B09-dinamica-de-sistemas-y-simulacion/C050-ecuaciones-diferenciales-y-euler.md).
 
 ## 🧩 Conceptos clave
 
@@ -187,7 +175,7 @@ En el **crecimiento lineal**, se añade una cantidad fija por periodo, de modo q
 
 En el **crecimiento exponencial**, la tasa proporcional es constante. En semilogarítmica es una recta.
 
-En el **crecimiento subexponencial**, la tasa proporcional disminuye, pero la cantidad crece más que linealmente, por ejemplo como $t^2$. Puede imitar a la exponencial durante sus primeros tramos. La versión con techo —la logística— es el tema de C015, y la relación de potencia entre dos variables se estudia en C075.
+En el **crecimiento subexponencial**, la tasa proporcional disminuye, pero la cantidad crece más que linealmente, por ejemplo como $t^2$. Puede imitar a la exponencial durante sus primeros tramos. La versión con techo —la logística— es el tema de [C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md), y la relación de potencia entre dos variables se estudia en [C075](../B03-matematicas-para-sistemas-sociales/C075-leyes-de-potencia-colas-pesadas-y-escalamiento.md).
 
 En el **crecimiento hiperbólico**, la tasa proporcional *aumenta* con la cantidad. Si $dN/dt = aN^2$, la solución diverge en un tiempo finito. Heinz von Foerster y colaboradores ajustaron una curva de este tipo a las estimaciones de población mundial y titularon su artículo con la fecha de la singularidad resultante: viernes 13 de noviembre de 2026 (von Foerster et al., 1960). La fecha llegó y pasó con una población mundial finita. Michael Kremer propuso más tarde un mecanismo que genera un tramo de crecimiento de esa clase —más personas producen más ideas, y más ideas sostienen a más personas— y lo contrastó con datos de muy larga duración (Kremer, 1993). El ajuste histórico podía ser bueno y la extrapolación absurda al mismo tiempo.
 
@@ -197,7 +185,7 @@ La manera práctica de distinguir entre las cuatro es calcular la tasa logarítm
 
 El paso de la descripción a la explicación consiste en preguntar de qué depende $r$. La demografía histórica tiene para eso un marco influyente, la transición demográfica: la mortalidad cae primero, la tasa de crecimiento se dispara, la fecundidad cae después y la tasa de crecimiento vuelve a bajar. Ronald Lee ofrece una síntesis de la secuencia y de sus consecuencias (Lee, 2003). Bajo ese marco, la joroba en las tasas de Puerto Ejemplo no es una anomalía que haya que suavizar, sino la forma esperada.
 
-La cliodinámica añade otra posibilidad: que la tasa dependa de variables que a su vez dependen de la población, como los salarios, la presión sobre la tierra o la estabilidad política. Entonces $r$ deja de ser un parámetro y se vuelve parte de un sistema con retroalimentación, que puede producir oscilaciones de larga duración. Turchin desarrolla la matemática de esa idea para poblaciones animales (Turchin, 2003) y con Sergey Nefedov la aplica a ciclos históricos de sociedades agrarias (Turchin y Nefedov, 2009). Esos modelos se estudian en B08 y B09.
+La cliodinámica añade otra posibilidad: que la tasa dependa de variables que a su vez dependen de la población, como los salarios, la presión sobre la tierra o la estabilidad política. Entonces $r$ deja de ser un parámetro y se vuelve parte de un sistema con retroalimentación, que puede producir oscilaciones de larga duración. Turchin desarrolla la matemática de esa idea para poblaciones animales (Turchin, 2003) y con Sergey Nefedov la aplica a ciclos históricos de sociedades agrarias (Turchin y Nefedov, 2009). Esos modelos se estudian en [B08](../B08-teoria-estructural-demografica/README.md) y [B09](../B09-dinamica-de-sistemas-y-simulacion/README.md).
 
 Joel Cohen, al revisar siglos de intentos de calcular cuántas personas puede sostener el planeta, mostró cuán dependientes son esas respuestas de supuestos sobre tecnología, consumo e instituciones, y cuán mal han envejecido muchas proyecciones formuladas con aplomo (Cohen, 1995). La lección para esta clase es acotada y firme: una tasa es el resumen de un periodo. Para que sea también una predicción hace falta una teoría de por qué no cambiará, y esa teoría debe poder fallar.
 
@@ -248,7 +236,7 @@ El ingeniero usó 2,68 %. La diferencia, 1,66 puntos, parece pequeña sobre el p
 
 ## 💻 Práctica en código
 
-El programa trabaja sobre la serie completa, **ficticia**, de Puerto Ejemplo. Primero calcula la tasa logarítmica de cada tramo de 25 años. Después hace una prueba fuera de muestra sistemática: se sitúa en cada censo desde 1875, ajusta una recta a los logaritmos usando **solo los datos disponibles hasta esa fecha**, proyecta 25 años y compara con el censo siguiente. Esta disciplina, la de no dejar que el futuro participe en el ajuste, reaparece en C024 y en C088.
+El programa trabaja sobre la serie completa, **ficticia**, de Puerto Ejemplo. Primero calcula la tasa logarítmica de cada tramo de 25 años. Después hace una prueba fuera de muestra sistemática: se sitúa en cada censo desde 1875, ajusta una recta a los logaritmos usando **solo los datos disponibles hasta esa fecha**, proyecta 25 años y compara con el censo siguiente. Esta disciplina, la de no dejar que el futuro participe en el ajuste, reaparece en [C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md) y en [C088](../B10-agentes-redes-e-inteligencia-artificial/C088-aprendizaje-automatico-para-conflicto.md).
 
 ```python
 import math
@@ -299,7 +287,7 @@ Prueba tres modificaciones. Cambia el ajuste para que use solo los tres últimos
 
 ## 🌎 Desde Chile y América Latina
 
-Chile ofrece un buen laboratorio para esta clase. El censo de 1854 registró alrededor de 1,4 millones de habitantes y el de 2024 unos 18,5 millones: un factor cercano a trece en 170 años, lo que corresponde a una tasa continua media del orden de 1,5 % anual. Pero esa media no describe bien casi ningún tramo. El crecimiento fue moderado durante buena parte del siglo XIX y comienzos del XX, con mortalidad muy alta; se aceleró hacia mediados del siglo XX con la caída de la mortalidad; y se ha frenado con fuerza al desplomarse la fecundidad. Además, el territorio cubierto y la calidad de la cobertura censal no fueron los mismos, de modo que parte de la tasa de algunos intervalos es crecimiento del Estado que cuenta. Las series compiladas por Díaz, Lüders y Wagner permiten reconstruir la trayectoria y examinar esos empalmes (Díaz et al., 2016). La transición misma es el caso conductor de B05.
+Chile ofrece un buen laboratorio para esta clase. El censo de 1854 registró alrededor de 1,4 millones de habitantes y el de 2024 unos 18,5 millones: un factor cercano a trece en 170 años, lo que corresponde a una tasa continua media del orden de 1,5 % anual. Pero esa media no describe bien casi ningún tramo. El crecimiento fue moderado durante buena parte del siglo XIX y comienzos del XX, con mortalidad muy alta; se aceleró hacia mediados del siglo XX con la caída de la mortalidad; y se ha frenado con fuerza al desplomarse la fecundidad. Además, el territorio cubierto y la calidad de la cobertura censal no fueron los mismos, de modo que parte de la tasa de algunos intervalos es crecimiento del Estado que cuenta. Las series compiladas por Díaz, Lüders y Wagner permiten reconstruir la trayectoria y examinar esos empalmes (Díaz et al., 2016). La transición misma es el caso conductor de [B05](../B05-demografia-y-condiciones-materiales/README.md).
 
 La segunda lección regional es urbana. Muchas capitales latinoamericanas crecieron durante varias décadas del siglo XX a tasas del 3 % al 5 % anual o más, alimentadas por migración rural, y una parte de la planificación de la época tomó esas tasas como horizonte. Cuando la reserva de población rural se redujo y la fecundidad urbana cayó, las tasas bajaron, y varias proyecciones metropolitanas quedaron muy por encima de lo observado. El mecanismo es instructivo: una tasa alimentada por el vaciamiento de un stock finito no puede ser constante, porque consume su propia causa.
 
@@ -413,7 +401,7 @@ El informe del taller se evalúa así:
 - Malthus, T. R. (1798). *An Essay on the Principle of Population*. J. Johnson. — El argumento geométrico original. Bastan los dos primeros capítulos, leídos preguntando qué parte es matemática y qué parte es empírica.
 - Turchin, P. (2001). *Does population ecology have general laws?*. Oikos. — Defensa de la exponencial como ley de base. Leer con la pregunta de si el argumento se traslada a poblaciones humanas.
 - Turchin, P. (2003). *Complex Population Dynamics: A Theoretical/Empirical Synthesis*. Princeton University Press. — Qué ocurre cuando la tasa depende de la población y de otras variables. Leer los capítulos iniciales de teoría.
-- Turchin, P., Nefedov, S. A. (2009). *Secular Cycles*. Princeton University Press. — Aplicación histórica de tasas endógenas. Leer el capítulo introductorio como anticipo de B08.
+- Turchin, P., Nefedov, S. A. (2009). *Secular Cycles*. Princeton University Press. — Aplicación histórica de tasas endógenas. Leer el capítulo introductorio como anticipo de [B08](../B08-teoria-estructural-demografica/README.md).
 - von Foerster, H., Mora, P. M., Amiot, L. W. (1960). *Doomsday: Friday, 13 November, A.D. 2026*. Science. — Caso real de ajuste hiperbólico extrapolado hasta una singularidad. Leer preguntando en qué frase se pasa de describir a predecir.
 
 ## 🔗 Navegación

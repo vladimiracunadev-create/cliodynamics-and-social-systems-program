@@ -23,13 +23,23 @@
 > **Al terminar vas a poder** descomponer un aumento de la población urbana en sus causas posibles y revisar si dos cifras urbanas se pueden comparar.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Santiago tenía [unos 115.000 habitantes en 1865](https://es.wikipedia.org/wiki/Historia_de_Santiago_de_Chile); hacia 1875, en un [país de poco más de dos millones](https://es.wikipedia.org/wiki/Censo_chileno_de_1875), era probablemente una ciudad del orden de 150.000 (orden de magnitud, sin cifra censal cotejada). En [1907 superaba los 300.000](https://es.wikipedia.org/wiki/Censo_chileno_de_1907); hacia 1930, entre el [medio millón de 1920](https://es.wikipedia.org/wiki/Historia_de_Santiago_de_Chile) y el [casi millón de 1940](https://www.memoriachilena.gob.cl/602/w3-article-3414.html), su orden de magnitud eran los 700.000, y la región que hoy la contiene reúne alrededor de cuatro de cada diez habitantes de Chile. En paralelo, la fracción urbana nacional pasó de aproximadamente la mitad o algo menos hacia 1920 a alrededor de 60 % a mediados de siglo, unos tres cuartos hacia 1970 y cerca de 88 % en el censo de 2017. Todas estas cifras son aproximadas y dependen del perímetro de ciudad y de la definición censal empleados.
+
+La historiografía ha descrito con detalle la primera parte de ese proceso. Armando de Ramón reconstruye la formación de Santiago como sociedad urbana desde la fundación colonial hasta fines del siglo XX, con atención a los arrabales, la propiedad del suelo y la segregación (De Ramón, 1992). Luis Alberto Romero estudia a los sectores populares santiaguinos entre 1840 y 1895 y la manera en que la élite pasó de verlos como un paisaje conocido a percibirlos como un problema de orden, higiene y moral (Romero, 1997). La «cuestión social» chilena de fines de siglo tiene en esa ciudad uno de sus escenarios principales.
+
+Ahora supón que lees lo siguiente en un manuscrito: «Entre 1930 y 1970 la proporción urbana chilena subió unos veinticinco puntos porcentuales, lo que demuestra un éxodo rural masivo que desbordó la capacidad del Estado y explica la radicalización política del periodo». La frase contiene cuatro afirmaciones encadenadas. Que la proporción subió: razonablemente seguro, sujeto a definiciones. Que la causa fue un éxodo rural: posible en parte, pero en esas décadas las ciudades tenían además un crecimiento natural muy alto, porque su mortalidad caía y su fecundidad seguía elevada. Que ese movimiento desbordó la capacidad estatal: exige una medida de capacidad y de demanda, no solo de población. Que el desborde explica la radicalización: exige una comparación con ciudades o periodos de presión similar y política distinta.
+
+Antes de seguir, anota qué tabla pedirías para evaluar la segunda afirmación, que es la única estrictamente demográfica. Si tu respuesta incluye nacimientos y defunciones urbanos, población de las localidades que cruzaron el umbral entre ambos censos y alguna fuente sobre lugar de nacimiento de los residentes, ya tienes el programa de esta clase.
+
 ## 🎯 Propósito
 
 Pocas series históricas parecen tan fáciles de interpretar como la proporción de habitantes que vive en ciudades. Sube, y el relato se escribe solo: la gente dejó el campo, llegó a la ciudad, se concentró en barrios precarios, se organizó y presionó al sistema político. Cada uno de esos verbos es una afirmación empírica distinta, y la serie de urbanización no demuestra ninguno. La fracción urbana puede aumentar sin que una sola persona se mueva: basta con que los urbanos tengan más hijos supervivientes que los rurales, o con que un decreto o un manual censal declare urbano lo que ayer era rural.
 
 Esta clase habilita una decisión de investigación concreta: **atribuir un cambio en la fracción urbana a sus componentes —crecimiento natural diferencial, migración neta y reclasificación— y decidir si la definición de «urbano» soporta la comparación que se quiere hacer**. Sin esa operación, las frases sobre éxodo rural, macrocefalia o crisis urbana descansan sobre un cociente cuyo numerador cambió de significado.
 
-El caso conductor del bloque da el material. A lo largo de la transición demográfica chilena, el país pasó de ser mayoritariamente rural a tener cerca de nueve de cada diez habitantes en localidades clasificadas como urbanas, con una concentración excepcional en Santiago. Ese proceso se solapó con la caída de la mortalidad estudiada en C025 y con los cambios de estructura por edades de C026, y preparará la discusión sobre epidemias (C028), trabajo (C029) y migración (C030). Al terminar, deberías poder recibir dos censos y decir qué parte del cambio urbano es movimiento de personas, qué parte es reproducción y qué parte es vocabulario administrativo.
+El caso conductor del bloque da el material. A lo largo de la transición demográfica chilena, el país pasó de ser mayoritariamente rural a tener cerca de nueve de cada diez habitantes en localidades clasificadas como urbanas, con una concentración excepcional en Santiago. Ese proceso se solapó con la caída de la mortalidad estudiada en [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) y con los cambios de estructura por edades de [C026](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md), y preparará la discusión sobre epidemias ([C028](../B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md)), trabajo ([C029](../B05-demografia-y-condiciones-materiales/C029-trabajo-capital-humano-y-empleo.md)) y migración ([C030](../B05-demografia-y-condiciones-materiales/C030-migracion-recursos-y-adaptacion.md)). Al terminar, deberías poder recibir dos censos y decir qué parte del cambio urbano es movimiento de personas, qué parte es reproducción y qué parte es vocabulario administrativo.
 
 ## 📋 Resultados de aprendizaje
 
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Comparar** explicaciones de empuje rural, atracción urbana e incremento natural urbano, y decir qué evidencia discrimina entre ellas.
 7. **Redactar** una conclusión urbana que declare definición, territorio y método de atribución.
 
-**Prerrequisitos:** demografía histórica (C025), estructura por edades (C026), territorios, mapas y fronteras (C011) y desigualdad y concentración (C017). Es útil haber visto leyes de potencia y escalamiento (C075).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: Santiago y el país que se volvió urbano | 20 |
-| 2 | Conceptos: fracción urbana, definición, reclasificación, primacía, movilidad | 25 |
-| 3 | Desarrollo: origen, mecanismos, medición, mortalidad urbana y frontera | 45 |
-| 4 | Ejemplo trabajado: descomponer once puntos de urbanización | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: instrucciones del taller | 15 |
-| Práctica | Umbrales y descomposición en Python, taller y ejercicios | 120 |
-
-## 🏛️ Caso de apertura
-
-Santiago tenía [unos 115.000 habitantes en 1865](https://es.wikipedia.org/wiki/Historia_de_Santiago_de_Chile); hacia 1875, en un [país de poco más de dos millones](https://es.wikipedia.org/wiki/Censo_chileno_de_1875), era probablemente una ciudad del orden de 150.000 (orden de magnitud, sin cifra censal cotejada). En [1907 superaba los 300.000](https://es.wikipedia.org/wiki/Censo_chileno_de_1907); hacia 1930, entre el [medio millón de 1920](https://es.wikipedia.org/wiki/Historia_de_Santiago_de_Chile) y el [casi millón de 1940](https://www.memoriachilena.gob.cl/602/w3-article-3414.html), su orden de magnitud eran los 700.000, y la región que hoy la contiene reúne alrededor de cuatro de cada diez habitantes de Chile. En paralelo, la fracción urbana nacional pasó de aproximadamente la mitad o algo menos hacia 1920 a alrededor de 60 % a mediados de siglo, unos tres cuartos hacia 1970 y cerca de 88 % en el censo de 2017. Todas estas cifras son aproximadas y dependen del perímetro de ciudad y de la definición censal empleados.
-
-La historiografía ha descrito con detalle la primera parte de ese proceso. Armando de Ramón reconstruye la formación de Santiago como sociedad urbana desde la fundación colonial hasta fines del siglo XX, con atención a los arrabales, la propiedad del suelo y la segregación (De Ramón, 1992). Luis Alberto Romero estudia a los sectores populares santiaguinos entre 1840 y 1895 y la manera en que la élite pasó de verlos como un paisaje conocido a percibirlos como un problema de orden, higiene y moral (Romero, 1997). La «cuestión social» chilena de fines de siglo tiene en esa ciudad uno de sus escenarios principales.
-
-Ahora supón que lees lo siguiente en un manuscrito: «Entre 1930 y 1970 la proporción urbana chilena subió unos veinticinco puntos porcentuales, lo que demuestra un éxodo rural masivo que desbordó la capacidad del Estado y explica la radicalización política del periodo». La frase contiene cuatro afirmaciones encadenadas. Que la proporción subió: razonablemente seguro, sujeto a definiciones. Que la causa fue un éxodo rural: posible en parte, pero en esas décadas las ciudades tenían además un crecimiento natural muy alto, porque su mortalidad caía y su fecundidad seguía elevada. Que ese movimiento desbordó la capacidad estatal: exige una medida de capacidad y de demanda, no solo de población. Que el desborde explica la radicalización: exige una comparación con ciudades o periodos de presión similar y política distinta.
-
-Antes de seguir, anota qué tabla pedirías para evaluar la segunda afirmación, que es la única estrictamente demográfica. Si tu respuesta incluye nacimientos y defunciones urbanos, población de las localidades que cruzaron el umbral entre ambos censos y alguna fuente sobre lugar de nacimiento de los residentes, ya tienes el programa de esta clase.
+**Prerrequisitos:** demografía histórica ([C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md)), estructura por edades ([C026](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md)), territorios, mapas y fronteras ([C011](../B02-fuentes-historia-y-datos/C011-territorios-mapas-y-fronteras.md)) y desigualdad y concentración ([C017](../B03-matematicas-para-sistemas-sociales/C017-desigualdad-y-concentracion.md)). Es útil haber visto leyes de potencia y escalamiento ([C075](../B03-matematicas-para-sistemas-sociales/C075-leyes-de-potencia-colas-pesadas-y-escalamiento.md)).
 
 ## 🧩 Conceptos clave
 
@@ -99,7 +87,7 @@ $$
 P^{u}_{t+n}-P^{u}_t = N^{u}+R+M^{u},
 $$
 
-donde $N^u$ es el crecimiento natural urbano, $R$ la reclasificación neta y $M^u$ el saldo migratorio neto hacia áreas urbanas, rural o internacional. Es la ecuación compensadora de C025 con un término adicional para el cambio de fronteras de la categoría. El diagrama muestra cómo cada término responde a causas diferentes.
+donde $N^u$ es el crecimiento natural urbano, $R$ la reclasificación neta y $M^u$ el saldo migratorio neto hacia áreas urbanas, rural o internacional. Es la ecuación compensadora de [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) con un término adicional para el cambio de fronteras de la categoría. El diagrama muestra cómo cada término responde a causas diferentes.
 
 ```mermaid
 flowchart TD
@@ -129,7 +117,7 @@ La primera decisión es el **umbral**. De Vries trabaja con 10.000 habitantes; o
 
 La segunda es el **perímetro**. «Santiago» puede ser la comuna histórica, el conjunto de comunas contiguas edificadas, la provincia o la región metropolitana. Una serie que empiece con una definición y termine con otra atribuirá a la ciudad el crecimiento del mapa. Las soluciones habituales son reconstruir hacia atrás con el perímetro final, reconstruir hacia adelante con el inicial o trabajar con un perímetro funcional en cada fecha. Ninguna es neutral: la primera incluye como santiaguinos a campesinos de 1875, y la segunda deja fuera a la mayor parte de la ciudad de 2017.
 
-La tercera es la **fuente sobre movimiento**. El saldo residual hereda todos los errores de los otros términos, por las razones vistas en C025. La alternativa es la pregunta censal sobre lugar de nacimiento o sobre residencia cinco años antes, que observa stocks de personas nacidas en otro lugar. Esa fuente tiene sus propios límites: no ve a quien llegó y murió, a quien llegó y volvió, ni a quien se movió varias veces entre censos.
+La tercera es la **fuente sobre movimiento**. El saldo residual hereda todos los errores de los otros términos, por las razones vistas en [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md). La alternativa es la pregunta censal sobre lugar de nacimiento o sobre residencia cinco años antes, que observa stocks de personas nacidas en otro lugar. Esa fuente tiene sus propios límites: no ve a quien llegó y murió, a quien llegó y volvió, ni a quien se movió varias veces entre censos.
 
 La cuarta es la **asignación de eventos vitales**. Las defunciones en hospitales urbanos de personas residentes fuera de la ciudad pueden elevar de manera apreciable la mortalidad urbana registrada. Los nacimientos en maternidades tienen el efecto análogo. Antes de calcular crecimiento natural urbano hay que saber si el registro civil anotaba por ocurrencia o por residencia en ese periodo.
 
@@ -139,7 +127,7 @@ Uno de los debates más instructivos de la demografía urbana histórica trata d
 
 Allan Sharlin propuso una lectura rival que merece conocerse en su versión fuerte. El déficit natural, argumentó, podría ser en gran parte un efecto de composición producido por los propios migrantes: sirvientes, aprendices y jornaleros llegaban solteros, a menudo con restricciones para casarse, de modo que aportaban defunciones a la ciudad y muy pocos nacimientos. La población establecida y casada podía reproducirse con normalidad, y el déficit agregado sería consecuencia de la migración en vez de su causa (Sharlin, 1978).
 
-El intercambio es valioso porque las dos hipótesis producen el mismo agregado —más muertes que nacimientos, más inmigración— con flechas causales opuestas. Para decidir hay que desagregar: tasas por edad, estado civil y condición de residencia. Buena parte de los trabajos posteriores encontró que la mortalidad urbana de la infancia era efectivamente alta, lo que da sustento a la interpretación clásica, sin que ello elimine el componente de composición. La lección general es que una diferencia entre tasas brutas de dos poblaciones con composiciones distintas no informa sobre riesgos hasta que se descompone, asunto al que volveremos en C028.
+El intercambio es valioso porque las dos hipótesis producen el mismo agregado —más muertes que nacimientos, más inmigración— con flechas causales opuestas. Para decidir hay que desagregar: tasas por edad, estado civil y condición de residencia. Buena parte de los trabajos posteriores encontró que la mortalidad urbana de la infancia era efectivamente alta, lo que da sustento a la interpretación clásica, sin que ello elimine el componente de composición. La lección general es que una diferencia entre tasas brutas de dos poblaciones con composiciones distintas no informa sobre riesgos hasta que se descompone, asunto al que volveremos en [C028](../B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md).
 
 ### Frontera: movilidad, escala y política
 
@@ -147,7 +135,7 @@ Wilbur Zelinsky propuso, en paralelo a la transición demográfica, una transici
 
 El modelo económico que dominó la discusión sobre migración a ciudades es el de Harris y Todaro: las personas se desplazan comparando el ingreso rural con el ingreso urbano *esperado*, es decir, el salario urbano ponderado por la probabilidad de obtener empleo. De ahí se sigue un resultado incómodo: crear empleos urbanos bien pagados puede aumentar el desempleo urbano, porque atrae a más personas que puestos crea (Harris y Todaro, 1970). Sea o no correcto en un caso dado, el modelo enseña que la coexistencia de inmigración y desempleo no prueba irracionalidad de los migrantes.
 
-Para la cliodinámica, la urbanización entra sobre todo por dos vías. La primera es la capacidad de movilización: personas concentradas pueden coordinarse a menor costo, argumento que reaparece en la teoría estructural-demográfica (B08) y en los modelos de redes y difusión de C056. La segunda es la relación entre tamaño urbano y magnitudes que escalan con él, que C075 trata formalmente. En ambas, la variable relevante rara vez es la fracción urbana nacional. Para que haya coordinación importa el tamaño y la densidad de ciudades concretas, su distancia a la sede del poder y la existencia de organizaciones. Usar $U_t$ como sustituto de todo eso es cómodo y débil.
+Para la cliodinámica, la urbanización entra sobre todo por dos vías. La primera es la capacidad de movilización: personas concentradas pueden coordinarse a menor costo, argumento que reaparece en la teoría estructural-demográfica ([B08](../B08-teoria-estructural-demografica/README.md)) y en los modelos de redes y difusión de [C056](../B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md). La segunda es la relación entre tamaño urbano y magnitudes que escalan con él, que [C075](../B03-matematicas-para-sistemas-sociales/C075-leyes-de-potencia-colas-pesadas-y-escalamiento.md) trata formalmente. En ambas, la variable relevante rara vez es la fracción urbana nacional. Para que haya coordinación importa el tamaño y la densidad de ciudades concretas, su distancia a la sede del poder y la existencia de organizaciones. Usar $U_t$ como sustituto de todo eso es cómodo y débil.
 
 ## 🧮 Ejemplo trabajado
 
@@ -268,7 +256,7 @@ Para trabajo de archivo, De Ramón ofrece la entrada santiaguina y Luis Alberto 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la ciudad en dos definiciones.** Elijan una provincia o región chilena, de preferencia la misma de su ficha demográfica de C025, y dos censos. Produzcan: la fracción urbana publicada en ambas fechas, con la definición de urbano de cada censo copiada de su documentación; la lista de localidades que cambiaron de categoría, o una declaración de que no pudieron reconstruirla; la fracción urbana a definición constante o sus cotas; la descomposición del crecimiento urbano en los tres componentes, con cada término rotulado como observado, supuesto o residual; y un párrafo final de no más de 120 palabras. La pareja revisora debe intentar escribir un titular falso a partir de sus mismos datos; si lo logra sin violar ninguna frase del informe, el informe necesita otra advertencia.
+**Taller (120 minutos, en parejas): la ciudad en dos definiciones.** Elijan una provincia o región chilena, de preferencia la misma de su ficha demográfica de [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md), y dos censos. Produzcan: la fracción urbana publicada en ambas fechas, con la definición de urbano de cada censo copiada de su documentación; la lista de localidades que cambiaron de categoría, o una declaración de que no pudieron reconstruirla; la fracción urbana a definición constante o sus cotas; la descomposición del crecimiento urbano en los tres componentes, con cada término rotulado como observado, supuesto o residual; y un párrafo final de no más de 120 palabras. La pareja revisora debe intentar escribir un titular falso a partir de sus mismos datos; si lo logra sin violar ninguna frase del informe, el informe necesita otra advertencia.
 
 **Ejercicio 1 (básico).** Un territorio ficticio pasa de 60 % a 70 % de población urbana. Su población total crece de 500.000 a 600.000. ¿Cuántos habitantes urbanos ganó, en qué porcentaje creció la población urbana y en qué porcentaje la rural?
 

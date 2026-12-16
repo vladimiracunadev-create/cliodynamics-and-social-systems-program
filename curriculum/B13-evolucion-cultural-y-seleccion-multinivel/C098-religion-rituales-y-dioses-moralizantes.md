@@ -23,13 +23,23 @@
 > **Al terminar vas a poder** separar los mecanismos que se proponen para vincular religión y cooperación y decir qué predice cada uno que los otros no.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Durante el siglo XIX se fundaron en Estados Unidos decenas de comunidades utópicas que intentaban algo muy difícil: vivir con propiedad compartida, trabajo común y reparto entre no parientes. Era, en miniatura, el problema del bloque entero. Cada comuna estaba expuesta a lo que un economista llamaría polizones: personas que entran, consumen del fondo común y trabajan poco. Algunas comunas eran religiosas, como las de los *shakers*; otras eran seculares, inspiradas en Robert Owen o en Charles Fourier.
+
+Richard Sosis y Eric Bressler reunieron información sobre 83 de esas comunidades y preguntaron si las exigencias costosas impuestas a los miembros (abstinencias, restricciones alimentarias, renuncia a posesiones, normas de vestimenta, límites al contacto con el exterior) se asociaban con su duración (Sosis y Bressler, 2003). Encontraron que las comunas religiosas duraban más que las seculares y que, **entre las religiosas, más exigencias se asociaban con mayor longevidad, mientras que entre las seculares esa asociación no aparecía**.
+
+El resultado es fascinante porque permite contar al menos cuatro historias. Primera: las exigencias funcionan como filtro, porque solo quien está realmente comprometido acepta pagarlas, y el filtro deja fuera a los polizones. Segunda: el costo funciona cuando viene sacralizado, porque una regla religiosa no se renegocia en asamblea cada primavera, y eso explicaría la diferencia con las seculares. Tercera: las comunas religiosas tenían líderes, redes externas o perfiles de reclutamiento distintos, y esas variables hacían el trabajo. Cuarta: las exigencias no precedieron a la estabilidad, sino que se acumularon en las comunas que ya habían durado, porque toda organización longeva añade reglas.
+
+Ninguna de las cuatro es absurda. Las dos primeras son teorías de la religión y la cooperación. La tercera es confusión. La cuarta es causalidad inversa combinada con sesgo de supervivencia. La clase está organizada para que, al terminar, puedas decir qué dato pedirías para eliminar cada una, y por qué el mismo ejercicio se aplica a cofradías coloniales, iglesias pentecostales en poblaciones chilenas o hermandades mineras del norte salitrero.
+
 ## 🎯 Propósito
 
 Cuando se pregunta por qué cooperan millones de personas que no se conocen, la religión aparece enseguida como candidata. Congrega, ordena el calendario, define quién es de los nuestros, promete premios y castigos, administra juramentos y sobrevive a quienes la practican. La tentación es saltar de esa lista a una conclusión: la religión existe porque sostiene la cooperación. Ese salto contiene por lo menos cuatro afirmaciones distintas, y esta clase enseña a separarlas.
 
 La decisión de investigación que habilita es la siguiente: **ante una correlación entre un rasgo religioso y un resultado cooperativo, identificar qué mecanismo se está proponiendo, qué predice ese mecanismo que los otros no, y qué diseño podría contrastarlo**. Estudiaremos tres familias: el ritual como tecnología de cohesión, la conducta costosa como señal de compromiso y el castigo sobrenatural como sustituto de la vigilancia humana. Cada una opera a una escala diferente, deja huellas diferentes en las fuentes y fracasa de manera diferente.
 
-Esta clase es la de la **teoría sustantiva**. La controversia sobre la secuencia temporal entre complejidad social y dioses moralizantes, con su artículo retractado y el problema de los valores faltantes, tiene una clase propia en C116 y aquí no se reconstruye. Lo que se construye aquí es lo que hay que saber antes de poder arbitrarla: qué dicen las teorías, qué mecanismos proponen y qué evidencia distinta de la historia comparada se ha reunido sobre ellos.
+Esta clase es la de la **teoría sustantiva**. La controversia sobre la secuencia temporal entre complejidad social y dioses moralizantes, con su artículo retractado y el problema de los valores faltantes, tiene una clase propia en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) y aquí no se reconstruye. Lo que se construye aquí es lo que hay que saber antes de poder arbitrarla: qué dicen las teorías, qué mecanismos proponen y qué evidencia distinta de la historia comparada se ha reunido sobre ellos.
 
 ## 📋 Resultados de aprendizaje
 
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Identificar** problemas de traducción y de autoría en fuentes sobre religiones americanas.
 7. **Diseñar** una comparación histórica que discrimine entre dos mecanismos religiosos de cooperación.
 
-**Prerrequisitos:** herencia cultural (C095), la partición multinivel (C096), probabilidad e inferencia (C022) y análisis de supervivencia (C079). Es útil haber visto teoría de juegos y cooperación (C057).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: por qué duran unas comunas y otras no | 20 |
-| 2 | Conceptos: ritual, señal, vigilancia, subproducto | 25 |
-| 3 | Desarrollo: de Durkheim a las pruebas de campo | 50 |
-| 4 | Ejemplo trabajado: condición de separación | 25 |
-| 5 | Balance y lectura desde Chile y América Latina | 20 |
-| 6 | Cierre: encargo del taller | 10 |
-| Práctica | Simulación en Python y diseño comparado | 120 |
-
-## 🏛️ Caso de apertura
-
-Durante el siglo XIX se fundaron en Estados Unidos decenas de comunidades utópicas que intentaban algo muy difícil: vivir con propiedad compartida, trabajo común y reparto entre no parientes. Era, en miniatura, el problema del bloque entero. Cada comuna estaba expuesta a lo que un economista llamaría polizones: personas que entran, consumen del fondo común y trabajan poco. Algunas comunas eran religiosas, como las de los *shakers*; otras eran seculares, inspiradas en Robert Owen o en Charles Fourier.
-
-Richard Sosis y Eric Bressler reunieron información sobre 83 de esas comunidades y preguntaron si las exigencias costosas impuestas a los miembros (abstinencias, restricciones alimentarias, renuncia a posesiones, normas de vestimenta, límites al contacto con el exterior) se asociaban con su duración (Sosis y Bressler, 2003). Encontraron que las comunas religiosas duraban más que las seculares y que, **entre las religiosas, más exigencias se asociaban con mayor longevidad, mientras que entre las seculares esa asociación no aparecía**.
-
-El resultado es fascinante porque permite contar al menos cuatro historias. Primera: las exigencias funcionan como filtro, porque solo quien está realmente comprometido acepta pagarlas, y el filtro deja fuera a los polizones. Segunda: el costo funciona cuando viene sacralizado, porque una regla religiosa no se renegocia en asamblea cada primavera, y eso explicaría la diferencia con las seculares. Tercera: las comunas religiosas tenían líderes, redes externas o perfiles de reclutamiento distintos, y esas variables hacían el trabajo. Cuarta: las exigencias no precedieron a la estabilidad, sino que se acumularon en las comunas que ya habían durado, porque toda organización longeva añade reglas.
-
-Ninguna de las cuatro es absurda. Las dos primeras son teorías de la religión y la cooperación. La tercera es confusión. La cuarta es causalidad inversa combinada con sesgo de supervivencia. La clase está organizada para que, al terminar, puedas decir qué dato pedirías para eliminar cada una, y por qué el mismo ejercicio se aplica a cofradías coloniales, iglesias pentecostales en poblaciones chilenas o hermandades mineras del norte salitrero.
+**Prerrequisitos:** herencia cultural ([C095](../B13-evolucion-cultural-y-seleccion-multinivel/C095-herencia-cultural-y-modelos-de-transmision.md)), la partición multinivel ([C096](../B13-evolucion-cultural-y-seleccion-multinivel/C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md)), probabilidad e inferencia ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)) y análisis de supervivencia ([C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md)). Es útil haber visto teoría de juegos y cooperación ([C057](../B10-agentes-redes-e-inteligencia-artificial/C057-teoria-de-juegos-y-cooperacion.md)).
 
 ## 🧩 Conceptos clave
 
@@ -89,7 +77,7 @@ El punto de partida obligado es Émile Durkheim. En *Les formes élémentaires d
 
 A esa objeción respondieron tres programas. Uno buscó el mecanismo en la ecología y la regulación, con Roy Rappaport como figura central (Rappaport, 1999). Otro lo buscó en la mente y negó en buena medida que hiciera falta una función social: Pascal Boyer argumenta que los conceptos religiosos exitosos son aquellos que violan unas pocas expectativas intuitivas y conservan el resto, lo que los hace memorables y fértiles para la inferencia (Boyer, 2001). El tercero combinó mente y selección cultural: ciertas creencias y prácticas, disponibles por razones cognitivas, se habrían difundido diferencialmente porque mejoraban la cooperación de los grupos que las adoptaban. La síntesis programática de esta tercera línea es la de Norenzayan y colaboradores sobre la evolución cultural de las religiones prosociales (Norenzayan et al., 2016).
 
-En el vocabulario de C096, la tercera línea es una tesis sobre el componente entre grupos, y hereda todas sus exigencias: hay que decir qué se hereda, qué cuenta como descendencia de un grupo y cómo sabemos que el éxito no produjo la creencia.
+En el vocabulario de [C096](../B13-evolucion-cultural-y-seleccion-multinivel/C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md), la tercera línea es una tesis sobre el componente entre grupos, y hereda todas sus exigencias: hay que decir qué se hereda, qué cuenta como descendencia de un grupo y cómo sabemos que el éxito no produjo la creencia.
 
 ### Mecanismos: tres rutas hacia la cooperación
 
@@ -129,7 +117,7 @@ Hay explicaciones de la misma asociación que no pasan por la psicología del cr
 
 La segunda es **la religión como club que provee bienes**. Una congregación puede ofrecer crédito, cuidado de enfermos, funerales, empleo y pareja. Quien participa coopera porque perder la membresía es caro. Aquí la creencia en castigos ultraterrenos puede ser irrelevante y la predicción es que la cooperación interna responde al valor de las opciones externas: cuando el Estado o el mercado proveen seguro, la exigencia sostenible baja.
 
-La tercera es **la religión como organización de guerra**, que conecta con la frontera metaétnica de C097. La adversidad militar eleva el valor de la cohesión y la religión ofrece marcadores de lealtad. La predicción es que la intensidad de la exigencia religiosa sigue a la intensidad de la amenaza.
+La tercera es **la religión como organización de guerra**, que conecta con la frontera metaétnica de [C097](../B13-evolucion-cultural-y-seleccion-multinivel/C097-asabiya-y-la-teoria-de-la-frontera-metaetnica.md). La adversidad militar eleva el valor de la cohesión y la religión ofrece marcadores de lealtad. La predicción es que la intensidad de la exigencia religiosa sigue a la intensidad de la amenaza.
 
 Estas tres rivales no excluyen a la teoría de las religiones prosociales. Pero cada una puede generar, por su cuenta, una correlación entre religión organizada y cooperación a escala, y por eso la correlación sola no decide.
 
@@ -137,9 +125,9 @@ Estas tres rivales no excluyen a la teoría de las religiones prosociales. Pero 
 
 Tres problemas definen la frontera. El primero es **el constructo**. «Religión» es una categoría con historia, forjada en buena parte por el cristianismo europeo y aplicada después a prácticas que sus participantes no separaban de la medicina, la agricultura o la política. Codificar «dios moralizante presente» exige decidir qué es un dios y qué es moral. Dos equipos razonables pueden discrepar sobre el mismo caso, y la tasa de discrepancia debería publicarse.
 
-El segundo es **la secuencia**. La versión causal fuerte exige que ciertos rasgos religiosos estén presentes antes del aumento de escala que se les atribuye. Contrastar eso con datos históricos tropieza con que la creencia se vuelve observable cuando hay textos. Ese problema, y lo ocurrido cuando se ignoró, es la materia de C116.
+El segundo es **la secuencia**. La versión causal fuerte exige que ciertos rasgos religiosos estén presentes antes del aumento de escala que se les atribuye. Contrastar eso con datos históricos tropieza con que la creencia se vuelve observable cuando hay textos. Ese problema, y lo ocurrido cuando se ignoró, es la materia de [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md).
 
-El tercero es **la no independencia**. Unas pocas tradiciones de vocación universal cubren hoy la mayor parte de la población mundial, y llegaron a muchos lugares junto con imperios, rutas comerciales y alfabetos. Contar cada sociedad cristianizada como una observación independiente de la asociación entre dios moralizante y Estado es contar muchas veces el mismo evento histórico. Es el problema de Galton (C080) en su forma más severa.
+El tercero es **la no independencia**. Unas pocas tradiciones de vocación universal cubren hoy la mayor parte de la población mundial, y llegaron a muchos lugares junto con imperios, rutas comerciales y alfabetos. Contar cada sociedad cristianizada como una observación independiente de la asociación entre dios moralizante y Estado es contar muchas veces el mismo evento histórico. Es el problema de Galton ([C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md)) en su forma más severa.
 
 Un programa de investigación maduro respondería a los tres a la vez: unidades organizacionales medibles en lugar de «religiones», resultados definidos con independencia de la doctrina, variación dentro de una misma tradición y predicciones que separen mecanismos. El taller de esta clase es un ejercicio en esa dirección.
 
@@ -243,7 +231,7 @@ Un segundo terreno son **las cofradías coloniales y republicanas**. Combinaban 
 
 El tercero es **el crecimiento pentecostal** en Chile y en buena parte de América Latina durante el siglo XX. Congregaciones con exigencias altas (abstinencia de alcohol, asistencia frecuente, diezmo, códigos de conducta) crecieron con fuerza entre sectores populares urbanos y rurales. La predicción de señalización, la de bienes de club y la doctrinal hacen aquí apuestas distintas sobre quién se une, quién se queda y qué ocurre cuando mejora el ingreso de los hogares. Los censos chilenos con pregunta de religión, los archivos congregacionales y la historia oral permiten diseños más finos que cualquier comparación entre continentes.
 
-En los tres terrenos hay personas vivas cuya religión es el objeto de estudio. Consentimiento, devolución de resultados y derecho a no ser codificado forman parte del diseño, en la línea de C006 y C094.
+En los tres terrenos hay personas vivas cuya religión es el objeto de estudio. Consentimiento, devolución de resultados y derecho a no ser codificado forman parte del diseño, en la línea de [C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md) y [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md).
 
 ## 🛠️ Taller y ejercicios
 

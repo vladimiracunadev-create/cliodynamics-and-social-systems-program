@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** ordenar un proyecto para que otro lo ejecute con un comando, rastrear un dato hasta su fuente y distinguir un resultado repetible de uno firme.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En 2010 Carmen Reinhart y Kenneth Rogoff publicaron un artículo breve que relacionaba la deuda pública con el crecimiento a lo largo de una base histórica de países, algunos con series que se remontan a dos siglos. El mensaje que circuló fue que el crecimiento caía de manera notable cuando la deuda superaba el 90 % del producto; para la categoría de deuda más alta en la muestra de economías avanzadas de posguerra, el artículo reportaba un crecimiento medio levemente negativo (Reinhart y Rogoff, 2010). La cifra se citó en debates de política fiscal en varios continentes durante los años de la austeridad.
+
+Thomas Herndon, entonces estudiante de doctorado, intentó reproducir el resultado como ejercicio de curso y no pudo. Cuando obtuvo de los autores la planilla de trabajo, encontró tres clases de problema: un error de selección de celdas que dejaba fuera del promedio a cinco países, la exclusión de determinados años disponibles para algunos países y un esquema de ponderación que daba a un solo año de un país el mismo peso que a casi dos décadas de otro. Con esas tres cosas corregidas, el crecimiento medio en la categoría alta era de alrededor de 2,2 % en lugar de −0,1 % (Herndon, Ash y Pollin, 2014).
+
+El caso se suele contar como una historia sobre Excel, y esa versión desperdicia lo mejor. Hubo tres cosas de naturaleza distinta. La primera fue un **error** en sentido estricto: nadie quería excluir esos países por un rango mal seleccionado. La segunda fue una **decisión sobre los datos** que no estaba suficientemente documentada para el lector. La tercera fue una **decisión metodológica** defendible y discutible, el esquema de pesos. Una prueba automática habría detectado la primera. Un registro de decisiones habría expuesto la segunda. Solo un análisis de robustez habría informado sobre la tercera. Y por encima de las tres queda la pregunta causal, que ninguna de esas prácticas resuelve: si la deuda alta frena el crecimiento o el crecimiento bajo eleva la deuda.
+
+El laboratorio de sociedad artificial que hemos ido armando en este bloque se cierra aquí. Tiene un modelo ([C055](../B10-agentes-redes-e-inteligencia-artificial/C055-modelos-basados-en-agentes.md)), una red ([C056](../B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md)), interacción estratégica ([C057](../B10-agentes-redes-e-inteligencia-artificial/C057-teoria-de-juegos-y-cooperacion.md)), evaluación predictiva ([C058](../B10-agentes-redes-e-inteligencia-artificial/C058-ciencia-de-datos-e-ia.md)) y producción de textos ([C059](../B10-agentes-redes-e-inteligencia-artificial/C059-procesamiento-de-textos-y-evidencia.md)). Esta clase le pone la carcasa que lo vuelve auditable.
+
 ## 🎯 Propósito
 
 Esta es la clase eje del bloque. Todo lo que se construye en las demás (sociedades artificiales, redes, torneos, clasificadores, extractores de texto, codificación asistida por modelos de lenguaje) termina en una cifra o en una figura, y la pregunta que un lector competente hará es siempre la misma: ¿de dónde salió esto y cómo lo compruebo? Si la respuesta es «confía en mí» o «escríbeme y lo busco», el trabajo está incompleto por buena que sea la idea.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Conducir** una auditoría cruzada de dos horas sobre el proyecto de otra persona y redactar su informe.
 7. **Diseñar** un paquete de reproducción para datos que no pueden publicarse.
 
-**Prerrequisitos:** ETL, calidad y licencias (C012), Monte Carlo e incertidumbre (C053) y las clases C055 a C059 de este bloque. No se requiere experiencia previa con integración continua.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: una planilla y la deuda pública | 20 |
-| 2 | Conceptos: reproducibilidad, procedencia, prueba, semilla, entorno | 25 |
-| 3 | Desarrollo: genealogía, anatomía del paquete, pruebas, decisiones, datos cerrados | 45 |
-| 4 | Ejemplo trabajado: rastrear una discrepancia de tres puntos | 25 |
-| 5 | Balance de evidencia y lectura desde Chile | 20 |
-| 6 | Cierre: cierre del laboratorio auditable | 15 |
-| Práctica | Manifiesto de integridad y auditoría cruzada | 120 |
-
-## 🏛️ Caso de apertura
-
-En 2010 Carmen Reinhart y Kenneth Rogoff publicaron un artículo breve que relacionaba la deuda pública con el crecimiento a lo largo de una base histórica de países, algunos con series que se remontan a dos siglos. El mensaje que circuló fue que el crecimiento caía de manera notable cuando la deuda superaba el 90 % del producto; para la categoría de deuda más alta en la muestra de economías avanzadas de posguerra, el artículo reportaba un crecimiento medio levemente negativo (Reinhart y Rogoff, 2010). La cifra se citó en debates de política fiscal en varios continentes durante los años de la austeridad.
-
-Thomas Herndon, entonces estudiante de doctorado, intentó reproducir el resultado como ejercicio de curso y no pudo. Cuando obtuvo de los autores la planilla de trabajo, encontró tres clases de problema: un error de selección de celdas que dejaba fuera del promedio a cinco países, la exclusión de determinados años disponibles para algunos países y un esquema de ponderación que daba a un solo año de un país el mismo peso que a casi dos décadas de otro. Con esas tres cosas corregidas, el crecimiento medio en la categoría alta era de alrededor de 2,2 % en lugar de −0,1 % (Herndon, Ash y Pollin, 2014).
-
-El caso se suele contar como una historia sobre Excel, y esa versión desperdicia lo mejor. Hubo tres cosas de naturaleza distinta. La primera fue un **error** en sentido estricto: nadie quería excluir esos países por un rango mal seleccionado. La segunda fue una **decisión sobre los datos** que no estaba suficientemente documentada para el lector. La tercera fue una **decisión metodológica** defendible y discutible, el esquema de pesos. Una prueba automática habría detectado la primera. Un registro de decisiones habría expuesto la segunda. Solo un análisis de robustez habría informado sobre la tercera. Y por encima de las tres queda la pregunta causal, que ninguna de esas prácticas resuelve: si la deuda alta frena el crecimiento o el crecimiento bajo eleva la deuda.
-
-El laboratorio de sociedad artificial que hemos ido armando en este bloque se cierra aquí. Tiene un modelo (C055), una red (C056), interacción estratégica (C057), evaluación predictiva (C058) y producción de textos (C059). Esta clase le pone la carcasa que lo vuelve auditable.
+**Prerrequisitos:** ETL, calidad y licencias ([C012](../B02-fuentes-historia-y-datos/C012-etl-calidad-y-licencias.md)), Monte Carlo e incertidumbre ([C053](../B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md)) y las clases [C055](../B10-agentes-redes-e-inteligencia-artificial/C055-modelos-basados-en-agentes.md) a [C059](../B10-agentes-redes-e-inteligencia-artificial/C059-procesamiento-de-textos-y-evidencia.md) de este bloque. No se requiere experiencia previa con integración continua.
 
 ## 🧩 Conceptos clave
 
@@ -128,7 +116,7 @@ Las **pruebas de casos límite** ejecutan el análisis sobre entradas mínimas c
 
 Las **pruebas de regresión** guardan el resultado de una corrida aceptada y avisan si cambia. Sirven para que una modificación inocente en la limpieza no altere en silencio la tabla principal del artículo. Cuando una prueba de regresión falla, hay dos salidas legítimas: corregir el código o actualizar la cifra de referencia escribiendo por qué cambió.
 
-Las **pruebas de recuperación** son las más exigentes. Se generan datos sintéticos con parámetros conocidos, se les aplica el análisis completo y se comprueba que recupera esos parámetros. En C058 y C059 ya lo hicimos sin darle nombre. Un estimador que no encuentra lo que nosotros mismos escondimos no merece confianza con lo que escondió un archivo.
+Las **pruebas de recuperación** son las más exigentes. Se generan datos sintéticos con parámetros conocidos, se les aplica el análisis completo y se comprueba que recupera esos parámetros. En [C058](../B10-agentes-redes-e-inteligencia-artificial/C058-ciencia-de-datos-e-ia.md) y [C059](../B10-agentes-redes-e-inteligencia-artificial/C059-procesamiento-de-textos-y-evidencia.md) ya lo hicimos sin darle nombre. Un estimador que no encuentra lo que nosotros mismos escondimos no merece confianza con lo que escondió un archivo.
 
 Hay un detalle numérico que merece aviso. Las comparaciones de números en coma flotante no deben hacerse con igualdad exacta, porque la aritmética binaria redondea y la suma no es asociativa; el texto clásico de David Goldberg explica por qué (Goldberg, 1991). En la práctica, se compara con una tolerancia declarada, por ejemplo con `math.isclose`.
 
@@ -138,7 +126,7 @@ Entre una fuente y una conclusión histórica hay decenas de decisiones que ning
 
 Un registro de decisiones es una tabla con cinco columnas: identificador, decisión tomada, alternativas consideradas, razón y fecha. Escribirla toma minutos por decisión y cambia la conversación con un árbitro, que deja de tener que adivinar. La fecha importa: una decisión de excluir 1891 tomada antes de ver los resultados no es la misma que tomada después.
 
-Con el registro hecho, el paso siguiente es casi gratuito: convertir las alternativas en parámetros y correr el análisis bajo todas las combinaciones razonables. Es el análisis de multiverso que aparece en C116 a propósito de la polémica sobre dioses moralizantes. El informe deja de decir «el efecto es 0,42» y pasa a decir «el efecto es positivo en 29 de las 32 especificaciones; las tres en que se anula comparten la exclusión de la década de guerra». Esta segunda frase contiene bastante más conocimiento.
+Con el registro hecho, el paso siguiente es casi gratuito: convertir las alternativas en parámetros y correr el análisis bajo todas las combinaciones razonables. Es el análisis de multiverso que aparece en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) a propósito de la polémica sobre dioses moralizantes. El informe deja de decir «el efecto es 0,42» y pasa a decir «el efecto es positivo en 29 de las 32 especificaciones; las tres en que se anula comparten la exclusión de la década de guerra». Esta segunda frase contiene bastante más conocimiento.
 
 La economía ha recorrido este camino de manera explícita, con políticas de revistas que exigen paquetes de reproducción, registro de planes de análisis y síntesis sobre qué funciona; la revisión de Garret Christensen y Edward Miguel es un buen punto de entrada a esa discusión, incluidas sus tensiones (Christensen y Miguel, 2018).
 
@@ -152,7 +140,7 @@ Lo que ninguna restricción justifica es la opacidad sobre el procedimiento. Que
 
 ### Frontera: software que escribe software y resultados generados
 
-Cada vez más código de investigación se escribe con asistencia de modelos de lenguaje, y cada vez más pasos de análisis incluyen llamadas a esos modelos. Esto introduce dos problemas distintos. El primero es que el código generado puede ser plausible y erróneo; la respuesta es la misma que para el código humano, con más razón: pruebas de casos límite y de recuperación escritas por quien entiende la pregunta. El segundo es más difícil: un servicio remoto puede cambiar o retirarse, y su salida puede variar entre llamadas idénticas. Un paso de codificación hecho por un modelo de lenguaje no es reproducible en el sentido estricto de esta clase. La práctica razonable es tratar sus salidas como datos crudos, guardarlas íntegras con la versión del modelo y la instrucción empleada, y hacer reproducible todo lo que viene después. C089 desarrolla el protocolo.
+Cada vez más código de investigación se escribe con asistencia de modelos de lenguaje, y cada vez más pasos de análisis incluyen llamadas a esos modelos. Esto introduce dos problemas distintos. El primero es que el código generado puede ser plausible y erróneo; la respuesta es la misma que para el código humano, con más razón: pruebas de casos límite y de recuperación escritas por quien entiende la pregunta. El segundo es más difícil: un servicio remoto puede cambiar o retirarse, y su salida puede variar entre llamadas idénticas. Un paso de codificación hecho por un modelo de lenguaje no es reproducible en el sentido estricto de esta clase. La práctica razonable es tratar sus salidas como datos crudos, guardarlas íntegras con la versión del modelo y la instrucción empleada, y hacer reproducible todo lo que viene después. [C089](../B10-agentes-redes-e-inteligencia-artificial/C089-modelos-de-lenguaje-como-asistentes-de-codificacion-historica.md) desarrolla el protocolo.
 
 ## 🧮 Ejemplo trabajado
 
@@ -256,7 +244,7 @@ Para el taller, separa este guion en tres archivos, mueve el CSV y el manifiesto
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que los errores de procesamiento en trabajos publicados existen, pueden afectar conclusiones influyentes y se detectan con mucha mayor facilidad cuando datos y código están disponibles. El caso de la deuda y el crecimiento y el de los dioses moralizantes estudiado en C116 son ejemplos documentados.
+**Sostiene con firmeza** que los errores de procesamiento en trabajos publicados existen, pueden afectar conclusiones influyentes y se detectan con mucha mayor facilidad cuando datos y código están disponibles. El caso de la deuda y el crecimiento y el de los dioses moralizantes estudiado en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) son ejemplos documentados.
 
 **Sostiene con firmeza** la eficacia técnica de herramientas concretas para fines concretos: una suma criptográfica detecta alteraciones de un archivo, una prueba de regresión detecta cambios en una cifra, una semilla fija vuelve repetible una simulación en el mismo entorno.
 
@@ -272,7 +260,7 @@ En Chile existe una base favorable. La Ley 20.285 sobre acceso a la información
 
 La investigación sobre violaciones de derechos humanos en la dictadura muestra el otro extremo. Los informes de las comisiones Rettig y Valech son insumos ineludibles para cualquier análisis cuantitativo del periodo, y parte del material testimonial de la segunda quedó sujeta a una reserva legal prolongada. Un proyecto serio sobre esos temas tendrá que trabajar en los peldaños intermedios de la escalera: código público, fuentes públicas citadas con precisión, agregados con control de reidentificación y ninguna base nominal en un repositorio.
 
-A escala regional hay un problema de continuidad. Muchas bases históricas latinoamericanas se construyeron con proyectos de financiamiento corto y viven en la página personal o institucional de alguien. Cuando el enlace muere, muere la reproducibilidad de todo lo que se hizo con ellas. Depositar en repositorios con compromiso de preservación y con identificador persistente es, en este contexto, una forma de política científica. Y para materiales de pueblos originarios, la apertura debe decidirse junto con los principios de autoridad y beneficio colectivo tratados en C094.
+A escala regional hay un problema de continuidad. Muchas bases históricas latinoamericanas se construyeron con proyectos de financiamiento corto y viven en la página personal o institucional de alguien. Cuando el enlace muere, muere la reproducibilidad de todo lo que se hizo con ellas. Depositar en repositorios con compromiso de preservación y con identificador persistente es, en este contexto, una forma de política científica. Y para materiales de pueblos originarios, la apertura debe decidirse junto con los principios de autoridad y beneficio colectivo tratados en [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md).
 
 ## 🛠️ Taller y ejercicios
 
@@ -343,7 +331,7 @@ Responde por escrito, sin consultar la clase:
 
 1. ¿Qué tres clases de problema conviven en el caso de Reinhart y Rogoff y qué práctica atiende a cada una?
 2. ¿Por qué un resultado puede ser reproducible y no robusto?
-3. Escribe una prueba de invariante, una de caso límite y una de recuperación para el torneo de C057.
+3. Escribe una prueba de invariante, una de caso límite y una de recuperación para el torneo de [C057](../B10-agentes-redes-e-inteligencia-artificial/C057-teoria-de-juegos-y-cooperacion.md).
 4. ¿Qué información debe contener un registro de decisiones y por qué importa la fecha?
 5. ¿Qué harías para que sea auditable un paso que llama a un servicio remoto no determinista?
 6. Describe la escalera de soluciones para datos que no pueden publicarse.

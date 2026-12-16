@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** diagnosticar el estrés fiscal de un Estado histórico y argumentar si su problema es de insolvencia, de liquidez o de bloqueo político.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+El 20 de agosto de 1786, Charles-Alexandre de Calonne, controlador general de finanzas, entregó a Luis XVI un plan de reforma cuyo diagnóstico era alarmante. El déficit ordinario rondaba los cien millones de libras sobre ingresos del orden de cuatrocientos cincuenta a quinientos millones, una parte sustancial de la recaudación futura estaba ya anticipada y expiraban impuestos extraordinarios. Su remedio incluía un impuesto territorial general, sin las exenciones habituales de los privilegiados, asambleas provinciales y otras medidas. Para darle autoridad propuso someterlo a una Asamblea de Notables, que se reunió en febrero de 1787.
+
+Los notables no aceptaron. Cuestionaron las cuentas, atacaron al ministro, que fue destituido, y empujaron el problema hacia instancias cada vez más amplias. Su sucesor, Loménie de Brienne, chocó con los parlamentos. En agosto de 1788 la Corona, sin poder colocar más crédito en condiciones aceptables, suspendió parte de sus pagos y confirmó la convocatoria de los Estados Generales para 1789.
+
+Compárese con Gran Bretaña en los mismos años. Había perdido la guerra americana que Francia ayudó a ganar y salió de ella con una deuda de [unos 240 millones de libras esterlinas](https://en.wikipedia.org/wiki/History_of_the_English_fiscal_system), una magnitud que, con la gran imprecisión de las estimaciones del producto para esos años, era del orden del producto anual del país o superior. Pagó. El gobierno de William Pitt reorganizó impuestos, mantuvo el servicio de la deuda y conservó el acceso a crédito a tasas moderadas. John Brewer llamó «Estado fiscal-militar» a la máquina que lo hacía posible: una administración de impuestos indirectos profesional y extensa, un Parlamento que autorizaba y garantizaba la recaudación y un mercado de deuda que confiaba en ambos (Brewer, 1989).
+
+Inglaterra había vivido antes su propia versión del bloqueo. En 1640, Carlos I poseía una economía capaz de pagar mucho más impuesto del que él podía cobrar, como demostrarían pocos años después tanto el Parlamento en guerra como los regímenes posteriores. Lo que no tenía era un procedimiento aceptado para cobrarlo sin conceder poder político.
+
+Así pues, antes de leer el desarrollo, intenta clasificar tres situaciones: la Inglaterra de 1640, la Gran Bretaña de 1784 y la Francia de 1788. Para cada una decide si el problema principal era de insolvencia, de liquidez o de consentimiento, y escribe qué documento te haría cambiar de opinión.
+
 ## 🎯 Propósito
 
 En 1788 la deuda pública británica era, en proporción al tamaño de la economía, bastante mayor que la francesa. Un año después, fue la monarquía francesa la que se deshizo. Cualquier indicador de estrés estatal que se limite a la razón entre deuda y producto se equivoca en el caso más famoso de la disciplina, y por eso ese caso es un buen lugar para aprender.
@@ -31,7 +43,7 @@ El tercer componente de la teoría estructural-demográfica es la pérdida de ca
 
 La decisión de investigación que esta clase habilita es: **diagnosticar el estrés fiscal de un Estado histórico con un conjunto pequeño de magnitudes que distinga entre insolvencia, iliquidez y bloqueo político, y argumentar cuál de las tres está operando**. La distinción no es escolástica. Un Estado insolvente necesita reducir obligaciones; uno ilíquido necesita crédito puente; uno bloqueado políticamente puede tener una economía capaz de pagar y carecer del consentimiento para cobrar. Las tres situaciones pueden mostrar el mismo déficit.
 
-Trabajaremos con la aritmética de la deuda, con la comparación entre Inglaterra y Francia que organiza el bloque y con una pregunta que la teoría no siempre enfrenta de frente: cuánto del estrés estatal proviene de la presión demográfica interna y cuánto de la guerra. B06 estudió la fragilidad fiscal desde la economía histórica, sobre todo en C035 y C081; aquí la integramos en el mecanismo de C043.
+Trabajaremos con la aritmética de la deuda, con la comparación entre Inglaterra y Francia que organiza el bloque y con una pregunta que la teoría no siempre enfrenta de frente: cuánto del estrés estatal proviene de la presión demográfica interna y cuánto de la guerra. [B06](../B06-economia-historica-y-fragilidad-fiscal/README.md) estudió la fragilidad fiscal desde la economía histórica, sobre todo en [C035](../B06-economia-historica-y-fragilidad-fiscal/C035-fragilidad-fiscal-y-deuda.md) y [C081](../B06-economia-historica-y-fragilidad-fiscal/C081-dinero-credito-y-defaults-soberanos-en-la-larga-duracion.md); aquí la integramos en el mecanismo de [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md).
 
 ## 📋 Resultados de aprendizaje
 
@@ -44,31 +56,7 @@ Al finalizar la clase podrás:
 5. **Simular** la sensibilidad de dos Estados con igual deuda a un mismo choque de tasas.
 6. **Evaluar** explicaciones bélicas, institucionales y demográficas de una crisis fiscal concreta.
 
-**Prerrequisitos:** C043; fragilidad fiscal y deuda (C035); Estado, instituciones y capacidad (C037). Son útiles magnitudes, tasas y unidades (C013) y legitimidad, confianza y cohesión (C038).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el informe de agosto de 1786 | 20 |
-| 2 | Conceptos: carga, liquidez, consentimiento, legitimidad | 25 |
-| 3 | Desarrollo: tradición, mecanismo, aritmética, variantes, frontera | 45 |
-| 4 | Ejemplo trabajado: dos coronas ficticias con la misma deuda | 25 |
-| 5 | Balance de evidencia y lectura chilena | 20 |
-| 6 | Cierre: asignación del memorándum | 15 |
-| Práctica | Choque de tasas en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-El 20 de agosto de 1786, Charles-Alexandre de Calonne, controlador general de finanzas, entregó a Luis XVI un plan de reforma cuyo diagnóstico era alarmante. El déficit ordinario rondaba los cien millones de libras sobre ingresos del orden de cuatrocientos cincuenta a quinientos millones, una parte sustancial de la recaudación futura estaba ya anticipada y expiraban impuestos extraordinarios. Su remedio incluía un impuesto territorial general, sin las exenciones habituales de los privilegiados, asambleas provinciales y otras medidas. Para darle autoridad propuso someterlo a una Asamblea de Notables, que se reunió en febrero de 1787.
-
-Los notables no aceptaron. Cuestionaron las cuentas, atacaron al ministro, que fue destituido, y empujaron el problema hacia instancias cada vez más amplias. Su sucesor, Loménie de Brienne, chocó con los parlamentos. En agosto de 1788 la Corona, sin poder colocar más crédito en condiciones aceptables, suspendió parte de sus pagos y confirmó la convocatoria de los Estados Generales para 1789.
-
-Compárese con Gran Bretaña en los mismos años. Había perdido la guerra americana que Francia ayudó a ganar y salió de ella con una deuda de [unos 240 millones de libras esterlinas](https://en.wikipedia.org/wiki/History_of_the_English_fiscal_system), una magnitud que, con la gran imprecisión de las estimaciones del producto para esos años, era del orden del producto anual del país o superior. Pagó. El gobierno de William Pitt reorganizó impuestos, mantuvo el servicio de la deuda y conservó el acceso a crédito a tasas moderadas. John Brewer llamó «Estado fiscal-militar» a la máquina que lo hacía posible: una administración de impuestos indirectos profesional y extensa, un Parlamento que autorizaba y garantizaba la recaudación y un mercado de deuda que confiaba en ambos (Brewer, 1989).
-
-Inglaterra había vivido antes su propia versión del bloqueo. En 1640, Carlos I poseía una economía capaz de pagar mucho más impuesto del que él podía cobrar, como demostrarían pocos años después tanto el Parlamento en guerra como los regímenes posteriores. Lo que no tenía era un procedimiento aceptado para cobrarlo sin conceder poder político.
-
-Así pues, antes de leer el desarrollo, intenta clasificar tres situaciones: la Inglaterra de 1640, la Gran Bretaña de 1784 y la Francia de 1788. Para cada una decide si el problema principal era de insolvencia, de liquidez o de consentimiento, y escribe qué documento te haría cambiar de opinión.
+**Prerrequisitos:** [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md); fragilidad fiscal y deuda ([C035](../B06-economia-historica-y-fragilidad-fiscal/C035-fragilidad-fiscal-y-deuda.md)); Estado, instituciones y capacidad ([C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md)). Son útiles magnitudes, tasas y unidades ([C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md)) y legitimidad, confianza y cohesión ([C038](../B07-instituciones-cohesion-y-poder/C038-legitimidad-confianza-y-cohesion.md)).
 
 ## 🧩 Conceptos clave
 
@@ -115,7 +103,7 @@ flowchart TD
     I --> L[Estres decrece]
 ```
 
-El diagrama contiene dos bucles de refuerzo, el del servicio de la deuda y el de la tasa exigida por los acreedores, y un nodo de bifurcación. Ese nodo conecta el componente fiscal con el de élites de C045. Con élites relativamente unidas, la petición de consentimiento puede terminar en reforma. Con élites fracturadas, la misma petición abre una disputa sobre quién gobierna. La interacción multiplicativa propuesta en C043 encuentra aquí su justificación más clara.
+El diagrama contiene dos bucles de refuerzo, el del servicio de la deuda y el de la tasa exigida por los acreedores, y un nodo de bifurcación. Ese nodo conecta el componente fiscal con el de élites de [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md). Con élites relativamente unidas, la petición de consentimiento puede terminar en reforma. Con élites fracturadas, la misma petición abre una disputa sobre quién gobierna. La interacción multiplicativa propuesta en [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md) encuentra aquí su justificación más clara.
 
 Falta un eslabón: la coerción. Un Estado que puede pagar a su ejército sobrevive a mucha impopularidad. Cuando la tropa no cobra o duda de a quién obedecer, el costo de desafiar al gobierno cae de golpe. Parte de lo que distingue una crisis fiscal grave de una revolución ocurre en ese punto.
 
@@ -137,7 +125,7 @@ La lectura es inmediata. Si la tasa supera al crecimiento, hace falta un superá
 
 Ahora bien, para un Estado moderno temprano el denominador relevante suele ser el ingreso fiscal, porque el producto era desconocido para los contemporáneos y la capacidad de extraer fracciones de él era precisamente lo disputado. La razón entre servicio e ingresos es por eso el indicador más informativo. Hacia 1788 el servicio de la deuda absorbía aproximadamente la mitad del gasto de la monarquía francesa, con diferencias entre reconstrucciones según qué se cuente. El servicio británico después de 1783 representaba también una fracción muy alta, del orden de la mitad o más del gasto en tiempo de paz. **Las dos cifras eran comparables; la diferencia estaba en la capacidad de elevar ingresos y en el precio al que se renovaba el crédito.** François Velde y Thomas Sargent han analizado la situación fiscal francesa en esos términos, incluyendo la credibilidad y las opciones de repudio, inflación y reforma (Sargent y Velde, 1995), y Eugene White estudió la economía política de esas finanzas entre 1770 y 1815 (White, 1995).
 
-Para el componente de legitimidad las opciones son peores. Se han usado primas de riesgo, resistencia fiscal registrada, frecuencia de conflictos con asambleas y, en aplicaciones contemporáneas, encuestas de confianza en el gobierno. Cada una mide algo distinto: la prima de riesgo recoge la opinión de acreedores, la resistencia fiscal la de contribuyentes con capacidad de resistir y el conflicto parlamentario la de élites representadas. Un índice que las promedie debe decir qué teoría justifica la mezcla. C047 vuelve sobre esto.
+Para el componente de legitimidad las opciones son peores. Se han usado primas de riesgo, resistencia fiscal registrada, frecuencia de conflictos con asambleas y, en aplicaciones contemporáneas, encuestas de confianza en el gobierno. Cada una mide algo distinto: la prima de riesgo recoge la opinión de acreedores, la resistencia fiscal la de contribuyentes con capacidad de resistir y el conflicto parlamentario la de élites representadas. Un índice que las promedie debe decir qué teoría justifica la mezcla. [C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md) vuelve sobre esto.
 
 Las fuentes tienen trampas propias. Los presupuestos del Antiguo Régimen no eran cuentas consolidadas; había cajas múltiples, gastos asignados en origen y recaudadores que eran a la vez prestamistas. Cifras de déficit producidas por un ministro que quiere una reforma, o por un adversario que quiere su caída, son documentos políticos.
 
@@ -245,11 +233,11 @@ Dos ejercicios de extensión. Primero, cambia solo la estructura de vencimientos
 
 **Es materia de debate asimismo** la medición de la legitimidad. Con frecuencia se infiere de la propia resistencia que se quiere explicar, lo que produce circularidad. Un término de desconfianza que sube porque hubo conflicto no puede usarse después para explicar el conflicto.
 
-**No sostiene** que exista un umbral universal de deuda o de servicio a partir del cual un Estado colapsa. No sostiene que la austeridad reduzca el estrés estructural, ya que comprimir el gasto puede elevar el potencial de movilización popular de C044 o expulsar clientelas de élite. Tampoco sostiene que impago y ruptura política sean el mismo evento: la monarquía hispánica suspendió pagos repetidas veces entre mediados del siglo XVI y mediados del XVII y siguió existiendo.
+**No sostiene** que exista un umbral universal de deuda o de servicio a partir del cual un Estado colapsa. No sostiene que la austeridad reduzca el estrés estructural, ya que comprimir el gasto puede elevar el potencial de movilización popular de [C044](../B08-teoria-estructural-demografica/C044-potencial-de-movilizacion-popular.md) o expulsar clientelas de élite. Tampoco sostiene que impago y ruptura política sean el mismo evento: la monarquía hispánica suspendió pagos repetidas veces entre mediados del siglo XVI y mediados del XVII y siguió existiendo.
 
 ## 🌎 Desde Chile y América Latina
 
-El Estado dependiente tiene en Chile un caso de manual. Tras la guerra del Pacífico, los derechos de exportación sobre el salitre llegaron a aportar [aproximadamente la mitad de los ingresos fiscales](https://es.wikipedia.org/wiki/Historia_económica_de_Chile) en años típicos, lo que permitió financiar ferrocarriles, educación y burocracia con una tributación interna liviana, y ató esa expansión a un precio internacional. El desplome del mercado tras la Primera Guerra Mundial y, de manera terminal, la Gran Depresión quebraron el arreglo. Chile [anunció la suspensión del servicio de su deuda externa en julio de 1931](https://es.wikipedia.org/wiki/Pedro_Blanquier), el gobierno de Ibáñez cayó en julio de ese año y siguió un periodo de gobiernos de muy corta duración. Carlos Marichal sitúa ese episodio dentro de los ciclos latinoamericanos de endeudamiento e impago (Marichal, 1989); el caso conductor de B06 lo desarrolla.
+El Estado dependiente tiene en Chile un caso de manual. Tras la guerra del Pacífico, los derechos de exportación sobre el salitre llegaron a aportar [aproximadamente la mitad de los ingresos fiscales](https://es.wikipedia.org/wiki/Historia_económica_de_Chile) en años típicos, lo que permitió financiar ferrocarriles, educación y burocracia con una tributación interna liviana, y ató esa expansión a un precio internacional. El desplome del mercado tras la Primera Guerra Mundial y, de manera terminal, la Gran Depresión quebraron el arreglo. Chile [anunció la suspensión del servicio de su deuda externa en julio de 1931](https://es.wikipedia.org/wiki/Pedro_Blanquier), el gobierno de Ibáñez cayó en julio de ese año y siguió un periodo de gobiernos de muy corta duración. Carlos Marichal sitúa ese episodio dentro de los ciclos latinoamericanos de endeudamiento e impago (Marichal, 1989); el caso conductor de [B06](../B06-economia-historica-y-fragilidad-fiscal/README.md) lo desarrolla.
 
 Aplicado con la aritmética de esta clase, el caso enseña que el numerador puede permanecer quieto mientras el denominador se derrumba. La razón de servicio sobre ingresos explotó sobre todo porque los ingresos cayeron. Ninguna presión demográfica interna es necesaria para explicar ese salto, y un SFD construido para Chile en 1931 que se presente como confirmación de la TED debe declarar qué fracción corresponde al choque externo.
 

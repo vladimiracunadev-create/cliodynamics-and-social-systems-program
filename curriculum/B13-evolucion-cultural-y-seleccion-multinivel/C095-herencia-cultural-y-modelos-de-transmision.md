@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** distinguir por qué vías se transmite una conducta y explicar por qué una curva de adopción que parece contagio puede no serlo.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Piensa en la hora. No en la hora astronómica, sino en la convención según la cual millones de personas entran a trabajar, abren tribunales, inician clases y despachan trenes coordinadamente. Durante la mayor parte de la historia humana cada localidad vivió con su hora solar. La expansión del ferrocarril y del telégrafo en el siglo XIX volvió costosa esa diversidad, y entre ese siglo y el XX los Estados fueron adoptando horas oficiales de referencia, con idas, vueltas y resistencias. Chile mismo cambió varias veces su hora legal a lo largo del siglo XX y sigue discutiendo hoy su horario de verano.
+
+El caso es útil porque en él se superponen casi todos los mecanismos de esta clase. Una parte de la adopción se explica por **contenido**: coordinar trenes con una sola hora es objetivamente más fácil que con veinte. Otra parte se explica por **conformismo**: una vez que la mayoría de mis contrapartes usa la hora oficial, seguir con la solar me perjudica, cualquiera que sea mi opinión. Otra por **prestigio**: los observatorios, las capitales y las potencias marítimas fijaban referencias que otros copiaban. Otra por **transmisión oblicua**: los niños aprendieron a leer la hora oficial en la escuela, de maestros que no eran sus padres. Y otra, por último, no es transmisión en absoluto, sino **coerción**: una ley o un decreto.
+
+Ahora imagina que solo dispones de un dato: el porcentaje de municipios de un país ficticio que usa la hora oficial, medido cada cinco años, y que la serie dibuja una S limpia. ¿Cuál de las cinco explicaciones queda confirmada? Ninguna. Una S es compatible con contagio entre vecinos, con conformismo por encima de un umbral, con una ventaja constante de la práctica nueva y con una política pública que se implementa por etapas. Si escribes en tu tesis que la curva «muestra difusión por imitación», habrás afirmado más de lo que tienes.
+
+El caso conecta con la pregunta del bloque de forma directa. La cooperación a gran escala depende de que millones de personas compartan convenciones, expectativas y técnicas que ninguna inventó por su cuenta. Explicar esa cooperación exige explicar primero cómo esas piezas llegan a ser comunes y cómo se mantienen comunes cuando quienes las introdujeron ya no están. La herencia cultural es la condición de posibilidad de todo lo que viene después, desde la ecuación de Price ([C096](../B13-evolucion-cultural-y-seleccion-multinivel/C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md)) hasta el colapso de normas ([C101](../B13-evolucion-cultural-y-seleccion-multinivel/C101-normas-confianza-y-colapso-de-la-cooperacion.md)).
+
 ## 🎯 Propósito
 
 El bloque B13 se organiza alrededor de una pregunta que parece ingenua y no lo es: **¿por qué cooperan sociedades de millones de personas?** Un contribuyente en Arica financia un hospital en Punta Arenas que probablemente nunca pisará; un conductor se detiene ante un semáforo a las cuatro de la mañana; decenas de miles de funcionarios aplican reglas escritas por gente que ya murió. Ninguna explicación basada solo en el parentesco o en la reciprocidad cara a cara alcanza para esa escala. La familia de respuestas que estudia este bloque sostiene que una parte del asunto está en que los seres humanos heredan conductas, normas y técnicas por aprendizaje social, y que esa herencia tiene una dinámica propia.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Diagnosticar** cuándo una serie histórica no permite identificar el mecanismo de transmisión que la produjo.
 7. **Diseñar** una codificación de fuentes que conserve información sobre el canal y no solo sobre la frecuencia.
 
-**Prerrequisitos:** crecimiento exponencial (C014), funciones logísticas y límites (C015) y redes y difusión (C056). Conviene tener fresca la noción de identificabilidad de C054. No se requiere biología.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: cómo se vuelve obligatorio algo que nadie inventó | 20 |
-| 2 | Conceptos clave: canales, sesgos, deriva, atractores | 25 |
-| 3 | Desarrollo: origen, mecanismos, medición, rivales y frontera | 45 |
-| 4 | Ejemplo trabajado: tres reglas sobre la misma población ficticia | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: preparación del taller de identificación | 15 |
-| Práctica | Simulación en Python y taller con fuentes | 120 |
-
-## 🏛️ Caso de apertura
-
-Piensa en la hora. No en la hora astronómica, sino en la convención según la cual millones de personas entran a trabajar, abren tribunales, inician clases y despachan trenes coordinadamente. Durante la mayor parte de la historia humana cada localidad vivió con su hora solar. La expansión del ferrocarril y del telégrafo en el siglo XIX volvió costosa esa diversidad, y entre ese siglo y el XX los Estados fueron adoptando horas oficiales de referencia, con idas, vueltas y resistencias. Chile mismo cambió varias veces su hora legal a lo largo del siglo XX y sigue discutiendo hoy su horario de verano.
-
-El caso es útil porque en él se superponen casi todos los mecanismos de esta clase. Una parte de la adopción se explica por **contenido**: coordinar trenes con una sola hora es objetivamente más fácil que con veinte. Otra parte se explica por **conformismo**: una vez que la mayoría de mis contrapartes usa la hora oficial, seguir con la solar me perjudica, cualquiera que sea mi opinión. Otra por **prestigio**: los observatorios, las capitales y las potencias marítimas fijaban referencias que otros copiaban. Otra por **transmisión oblicua**: los niños aprendieron a leer la hora oficial en la escuela, de maestros que no eran sus padres. Y otra, por último, no es transmisión en absoluto, sino **coerción**: una ley o un decreto.
-
-Ahora imagina que solo dispones de un dato: el porcentaje de municipios de un país ficticio que usa la hora oficial, medido cada cinco años, y que la serie dibuja una S limpia. ¿Cuál de las cinco explicaciones queda confirmada? Ninguna. Una S es compatible con contagio entre vecinos, con conformismo por encima de un umbral, con una ventaja constante de la práctica nueva y con una política pública que se implementa por etapas. Si escribes en tu tesis que la curva «muestra difusión por imitación», habrás afirmado más de lo que tienes.
-
-El caso conecta con la pregunta del bloque de forma directa. La cooperación a gran escala depende de que millones de personas compartan convenciones, expectativas y técnicas que ninguna inventó por su cuenta. Explicar esa cooperación exige explicar primero cómo esas piezas llegan a ser comunes y cómo se mantienen comunes cuando quienes las introdujeron ya no están. La herencia cultural es la condición de posibilidad de todo lo que viene después, desde la ecuación de Price (C096) hasta el colapso de normas (C101).
+**Prerrequisitos:** crecimiento exponencial ([C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md)), funciones logísticas y límites ([C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md)) y redes y difusión ([C056](../B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md)). Conviene tener fresca la noción de identificabilidad de [C054](../B09-dinamica-de-sistemas-y-simulacion/C054-calibracion-e-identificabilidad.md). No se requiere biología.
 
 ## 🧩 Conceptos clave
 
@@ -117,7 +105,7 @@ $$
 p_{t+1}=p_t + D\,p_t(1-p_t)(2p_t-1).
 $$
 
-El factor $(2p_t-1)$ cambia de signo en $p=0{,}5$: por encima, A crece; por debajo, A decrece. Hay dos estados estables, todos A o todos B, separados por un equilibrio inestable. Esta regla puede mantener diferencias entre comunidades vecinas a pesar de la migración, propiedad que será decisiva cuando discutamos selección entre grupos en C096. También implica que **una innovación superior pero rara puede no difundirse nunca**, algo que la segunda regla excluye.
+El factor $(2p_t-1)$ cambia de signo en $p=0{,}5$: por encima, A crece; por debajo, A decrece. Hay dos estados estables, todos A o todos B, separados por un equilibrio inestable. Esta regla puede mantener diferencias entre comunidades vecinas a pesar de la migración, propiedad que será decisiva cuando discutamos selección entre grupos en [C096](../B13-evolucion-cultural-y-seleccion-multinivel/C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md). También implica que **una innovación superior pero rara puede no difundirse nunca**, algo que la segunda regla excluye.
 
 La cuarta es la **deriva**. En una población finita de $N$ personas, incluso la copia insesgada cambia las frecuencias, porque algunos modelos son copiados más veces que otros por azar. La varianza del cambio por generación es del orden de $p(1-p)/N$. En comunidades pequeñas la deriva puede eliminar variantes útiles. Sobre esa idea se construyó un argumento influyente y disputado acerca de la pérdida de tecnologías en Tasmania tras su aislamiento del continente australiano (Henrich, 2004), al que volveremos en la frontera.
 
@@ -170,7 +158,7 @@ La discusión sobre Tasmania condensa la frontera del campo. El argumento de Hen
 
 Vaesen, Collard, Cosgrove y Roebroeks cuestionaron que el tamaño poblacional explique los cambios pasados de complejidad cultural, revisando tanto los supuestos de los modelos como la evidencia etnográfica y arqueológica invocada (Vaesen et al., 2016). Entre los problemas señalados están la dificultad de medir la población efectiva en el pasado, la posibilidad de que los cambios tasmanos respondan a decisiones de subsistencia o a condiciones ambientales, y la dependencia de los resultados respecto de supuestos sobre cómo se elige al modelo. El debate continúa. Su lección para esta clase es que **un modelo matemáticamente correcto puede ser históricamente inaplicable** si sus variables no se miden o sus condiciones de frontera no se cumplen.
 
-La otra frontera es la identificación. Con la proliferación de corpus digitalizados es posible medir frecuencias de palabras, patentes o citas a escala enorme. Más observaciones de frecuencias no resuelven por sí mismas qué regla de aprendizaje operó, porque el problema no es de ruido sino de equivalencia observacional. Lo que resuelve es información de otro tipo: redes de contacto, cambios exógenos en la visibilidad de una variante, fronteras administrativas que cortan vecindades similares. Ahí la evolución cultural necesita las herramientas cuasiexperimentales de C078 y la cautela espacial de C080.
+La otra frontera es la identificación. Con la proliferación de corpus digitalizados es posible medir frecuencias de palabras, patentes o citas a escala enorme. Más observaciones de frecuencias no resuelven por sí mismas qué regla de aprendizaje operó, porque el problema no es de ruido sino de equivalencia observacional. Lo que resuelve es información de otro tipo: redes de contacto, cambios exógenos en la visibilidad de una variante, fronteras administrativas que cortan vecindades similares. Ahí la evolución cultural necesita las herramientas cuasiexperimentales de [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md) y la cautela espacial de [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md).
 
 ## 🧮 Ejemplo trabajado
 
@@ -295,7 +283,7 @@ La posición rival más fuerte merece quedar escrita. Un crítico puede argument
 
 América Latina es un laboratorio exigente para estos modelos porque gran parte de sus procesos de transmisión más estudiados ocurrieron bajo **asimetrías extremas de poder**. La expansión del castellano es el ejemplo evidente. Describirla como un sesgo de contenido (la lengua de la administración era «más útil») es circular, porque fue la administración la que volvió inútiles para muchos fines a las otras lenguas. Describirla como prestigio borra la distinción de Henrich y Gil-White entre deferencia y dominación. Un modelo honesto de ese proceso necesita un término institucional explícito y, probablemente, uno de castigo sobre la transmisión vertical, que documentan los testimonios sobre escuelas en que se sancionaba hablar mapudungun, quechua o aimara.
 
-El mismo territorio ofrece el caso inverso: persistencias que un modelo ingenuo de asimilación no anticipa. El mapudungun, el quechua y el aimara siguen vivos tras siglos de presión, con trayectorias regionales muy distintas entre sí. La comparación permite preguntar por los canales protectores: densidad de redes locales, transmisión oblicua por autoridades propias, usos rituales, escritura y radio en lengua propia. Son preguntas empíricas, y en ellas las organizaciones indígenas y sus investigadores no son solo informantes; lo tratado en C094 sobre soberanía de los datos se aplica a cualquier encuesta lingüística o panel de prácticas.
+El mismo territorio ofrece el caso inverso: persistencias que un modelo ingenuo de asimilación no anticipa. El mapudungun, el quechua y el aimara siguen vivos tras siglos de presión, con trayectorias regionales muy distintas entre sí. La comparación permite preguntar por los canales protectores: densidad de redes locales, transmisión oblicua por autoridades propias, usos rituales, escritura y radio en lengua propia. Son preguntas empíricas, y en ellas las organizaciones indígenas y sus investigadores no son solo informantes; lo tratado en [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md) sobre soberanía de los datos se aplica a cualquier encuesta lingüística o panel de prácticas.
 
 Para un proyecto chileno hay fuentes en que el canal es parcialmente observable: registros parroquiales y civiles para la elección de nombres de pila, con padrinos identificados; censos con lengua o pertenencia declarada, sujetos a cambios de pregunta entre rondas; archivos escolares con procedencia de preceptores. La recomendación es empezar por un corte donde se pueda codificar **quién pudo haber aprendido de quién** antes que por la serie más larga disponible.
 
@@ -360,7 +348,7 @@ El equilibrio iguala pagos: $1-x=1-c$, de donde $x=c=0{,}4$. En ese punto ambos 
 
 **Tratar la coerción como un sesgo más.** Incluir la violencia estatal dentro del parámetro de prestigio o de contenido produce descripciones formalmente limpias e históricamente falsas. Si hubo sanción, debe aparecer en el modelo como sanción.
 
-**Suponer que las unidades son independientes.** Cien localidades que copiaron a la misma capital no son cien pruebas de la misma regla. Es el problema de Galton, tratado en C080.
+**Suponer que las unidades son independientes.** Cien localidades que copiaron a la misma capital no son cien pruebas de la misma regla. Es el problema de Galton, tratado en [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md).
 
 ## ✅ Autoevaluación y rúbrica
 

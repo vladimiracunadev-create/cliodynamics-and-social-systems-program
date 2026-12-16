@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** leer una reconstrucción del clima pasado, hacerle buenas preguntas y decidir con razones si te sirve para un argumento histórico.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+A partir de 2010, Chile central entró en una secuencia de años secos sin interrupción que la comunidad científica chilena denominó megasequía. René Garreaud y coautores documentaron que entre 2010 y 2015 los déficits de precipitación fueron del orden de un cuarto a casi la mitad respecto del promedio, a lo largo de una franja extensa del país, con efectos amplificados sobre caudales, embalses, nieve y vegetación (Garreaud et al., 2017). Un trabajo posterior del mismo grupo examinó la dinámica atmosférica del episodio hasta 2018 y atribuyó una parte de la anomalía al cambio climático de origen humano, dejando otra parte importante a la variabilidad natural (Garreaud et al., 2020).
+
+La pregunta histórica se impone: ¿había ocurrido antes algo así? Las series instrumentales de la zona central cubren alrededor de un siglo con razonable continuidad, algo más en unas pocas estaciones. Para ir más atrás hay que preguntarles a otros testigos.
+
+Uno de ellos es el ciprés de la cordillera, *Austrocedrus chilensis*, una conífera longeva cuyo crecimiento anual responde a la humedad disponible. Carlos Le Quesne y coautores reunieron muestras de árboles muy antiguos y construyeron una cronología regional de anchos de anillo con la que reconstruyeron la precipitación de junio a diciembre en Chile central desde alrededor del año 1200 (Le Quesne et al., 2006). La reconstrucción se contrastó con referencias históricas a sequías de los siglos XVII y XVIII, y sugiere un aumento de la frecuencia de sequías desde fines del siglo XIX.
+
+El caso conductor de todo el bloque queda así planteado: la Pequeña Edad de Hielo y las megasequías de Chile central. Tenemos reconstrucciones con anillos de árboles, fuentes coloniales que hablan de rogativas, acequias secas y ganado muerto, y una sequía contemporánea medida con instrumentos contra la cual contrastar. En las clases siguientes preguntaremos qué hace una sociedad agraria con esa variabilidad ([C111](../B15-clima-ecologia-y-energia/C111-trampas-maltusianas-y-la-respuesta-de-boserup.md)), con qué energía responde ([C112](../B15-clima-ecologia-y-energia/C112-energia-y-la-escala-de-las-sociedades.md)), si la sequía produce conflicto ([C113](../B15-clima-ecologia-y-energia/C113-sequias-cosechas-y-conflicto.md)), cómo se cruza con la enfermedad ([C114](../B15-clima-ecologia-y-energia/C114-pandemias-en-la-larga-duracion.md)) y qué revela un desastre súbito sobre el Estado ([C115](../B15-clima-ecologia-y-energia/C115-desastres-terremotos-y-capacidad-estatal-en-chile.md)). Esta clase se ocupa del primer eslabón: cómo sabemos qué llovió.
+
 ## 🎯 Propósito
 
 Antes de preguntar si una sequía tumbó un gobierno hay que saber si hubo sequía. Parece obvio y se incumple con frecuencia: un historiador encuentra rogativas por lluvia en las actas de un cabildo, un modelador descarga una serie reconstruida con anillos de árboles y ambos dicen «sequía» sobre objetos distintos, medidos en lugares distintos, en estaciones distintas y con errores distintos. Cuando esa variable entra después en un análisis de revueltas, precios o mortalidad, sus supuestos viajan con ella sin que nadie los vuelva a mirar.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** el uso de etiquetas como «Pequeña Edad de Hielo» en argumentos causales.
 7. **Construir** una variable de sequía para análisis histórico con su ficha de incertidumbre.
 
-**Prerrequisitos:** regresión lineal y residuos (C021), series temporales y validación (C024) y proxies arqueológicos y paleodemográficos (C074). La crítica de fuentes documentales de C007 se usa de manera directa.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: cipreses de cordillera y una sequía del presente | 20 |
-| 2 | Conceptos: proxy, calibración, verificación, compresión, coherencia espacial | 25 |
-| 3 | Desarrollo: archivos, método, documentos, la Pequeña Edad de Hielo, frontera | 45 |
-| 4 | Ejemplo trabajado: reconstruir un invierno con diez años de calibración | 25 |
-| 5 | Balance de evidencia y lectura desde Chile | 20 |
-| 6 | Cierre: la ficha de incertidumbre del bloque | 15 |
-| Práctica | Seudoproxies en Python y taller de triangulación | 120 |
-
-## 🏛️ Caso de apertura
-
-A partir de 2010, Chile central entró en una secuencia de años secos sin interrupción que la comunidad científica chilena denominó megasequía. René Garreaud y coautores documentaron que entre 2010 y 2015 los déficits de precipitación fueron del orden de un cuarto a casi la mitad respecto del promedio, a lo largo de una franja extensa del país, con efectos amplificados sobre caudales, embalses, nieve y vegetación (Garreaud et al., 2017). Un trabajo posterior del mismo grupo examinó la dinámica atmosférica del episodio hasta 2018 y atribuyó una parte de la anomalía al cambio climático de origen humano, dejando otra parte importante a la variabilidad natural (Garreaud et al., 2020).
-
-La pregunta histórica se impone: ¿había ocurrido antes algo así? Las series instrumentales de la zona central cubren alrededor de un siglo con razonable continuidad, algo más en unas pocas estaciones. Para ir más atrás hay que preguntarles a otros testigos.
-
-Uno de ellos es el ciprés de la cordillera, *Austrocedrus chilensis*, una conífera longeva cuyo crecimiento anual responde a la humedad disponible. Carlos Le Quesne y coautores reunieron muestras de árboles muy antiguos y construyeron una cronología regional de anchos de anillo con la que reconstruyeron la precipitación de junio a diciembre en Chile central desde alrededor del año 1200 (Le Quesne et al., 2006). La reconstrucción se contrastó con referencias históricas a sequías de los siglos XVII y XVIII, y sugiere un aumento de la frecuencia de sequías desde fines del siglo XIX.
-
-El caso conductor de todo el bloque queda así planteado: la Pequeña Edad de Hielo y las megasequías de Chile central. Tenemos reconstrucciones con anillos de árboles, fuentes coloniales que hablan de rogativas, acequias secas y ganado muerto, y una sequía contemporánea medida con instrumentos contra la cual contrastar. En las clases siguientes preguntaremos qué hace una sociedad agraria con esa variabilidad (C111), con qué energía responde (C112), si la sequía produce conflicto (C113), cómo se cruza con la enfermedad (C114) y qué revela un desastre súbito sobre el Estado (C115). Esta clase se ocupa del primer eslabón: cómo sabemos qué llovió.
+**Prerrequisitos:** regresión lineal y residuos ([C021](../B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md)), series temporales y validación ([C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)) y proxies arqueológicos y paleodemográficos ([C074](../B02-fuentes-historia-y-datos/C074-proxies-arqueologicos-y-paleodemograficos.md)). La crítica de fuentes documentales de [C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md) se usa de manera directa.
 
 ## 🧩 Conceptos clave
 
@@ -144,7 +132,7 @@ A un historiador le interesan sobre todo los años terribles. Y ahí el método 
 
 La consecuencia es que los extremos se atenúan. Una sequía que redujo la lluvia a la mitad puede aparecer en la reconstrucción como un déficit de un cuarto. Si después se define «sequía severa» con un umbral calculado sobre datos instrumentales y se aplica a la serie reconstruida, se encontrarán muy pocas sequías severas en el pasado y se concluirá, falsamente, que el presente no tiene precedentes por una propiedad del método.
 
-Hans von Storch y coautores mostraron una versión influyente de este problema usando seudoproxies: tomaron la salida de un modelo climático como «verdad», fabricaron proxies ruidosos a partir de ella, aplicaron métodos de reconstrucción y comprobaron que las variaciones de baja frecuencia podían quedar gravemente subestimadas (Von Storch et al., 2004). El diseño es exactamente el de una prueba de recuperación en el sentido de C060, y lo replicaremos en miniatura en la práctica.
+Hans von Storch y coautores mostraron una versión influyente de este problema usando seudoproxies: tomaron la salida de un modelo climático como «verdad», fabricaron proxies ruidosos a partir de ella, aplicaron métodos de reconstrucción y comprobaron que las variaciones de baja frecuencia podían quedar gravemente subestimadas (Von Storch et al., 2004). El diseño es exactamente el de una prueba de recuperación en el sentido de [C060](../B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md), y lo replicaremos en miniatura en la práctica.
 
 La recomendación operativa es doble. Para preguntar si un año fue excepcional, comparar rangos dentro de la misma reconstrucción («está entre el 5 % más seco de la serie») antes que magnitudes contra el periodo instrumental. Y para usar la variable en un modelo, propagar el error de reconstrucción en lugar de tratar la serie central como observada.
 
@@ -152,7 +140,7 @@ La recomendación operativa es doble. Para preguntar si un año fue excepcional,
 
 Las fuentes coloniales chilenas hablan de sequías: procesiones y rogativas, disputas por turnos de agua, mortandad de ganado, cosechas perdidas. Cuando una mención documental coincide con un anillo angosto, la confianza aumenta, con una condición: que ambas evidencias sean independientes. No lo son si la reconstrucción fue ajustada o seleccionada mirando las crónicas, ni si la lista de sequías documentales fue compilada por alguien que tenía a la vista la serie de anillos.
 
-Hay además asimetrías. La presencia de rogativas es evidencia de preocupación por falta de lluvia en una fecha y un lugar. La ausencia de rogativas es evidencia débil de normalidad, porque depende de que se conserven las actas y de que la institución siguiera haciendo rogativas; es el problema de los faltantes informativos de C010 y C116. Y hay desfases de calendario: una mención de octubre puede referirse a un invierno fallido, mientras que una mención de marzo puede referirse al estiaje normal.
+Hay además asimetrías. La presencia de rogativas es evidencia de preocupación por falta de lluvia en una fecha y un lugar. La ausencia de rogativas es evidencia débil de normalidad, porque depende de que se conserven las actas y de que la institución siguiera haciendo rogativas; es el problema de los faltantes informativos de [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md) y [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md). Y hay desfases de calendario: una mención de octubre puede referirse a un invierno fallido, mientras que una mención de marzo puede referirse al estiaje normal.
 
 Un protocolo razonable de triangulación tiene tres columnas: qué dice la reconstrucción con su intervalo, qué dicen los documentos con su fecha y su género, y qué observación contradiría la lectura conjunta. La tercera columna es la que suele faltar.
 
@@ -274,7 +262,7 @@ Esas compilaciones históricas de fenómenos naturales son valiosas y requieren 
 
 A escala regional, la variabilidad chilena debe leerse junto con la andina y la rioplatense. El Niño-Oscilación del Sur produce con frecuencia inviernos lluviosos en Chile central y condiciones distintas en el altiplano, de modo que «año malo» puede tener signos opuestos para un arriero que cruza la cordillera y para un estanciero de Coquimbo. Para proyectos comparados, los atlas de sequía sudamericanos ofrecen un marco común.
 
-Finalmente, hay conocimientos locales e indígenas sobre variabilidad ambiental, desde el manejo de vegas y bofedales en comunidades atacameñas y aymaras hasta la memoria mapuche sobre ciclos del bosque. No son proxies en el sentido técnico de esta clase y no deben extraerse como si lo fueran; pueden orientar preguntas en proyectos construidos con las comunidades y bajo las condiciones discutidas en C094.
+Finalmente, hay conocimientos locales e indígenas sobre variabilidad ambiental, desde el manejo de vegas y bofedales en comunidades atacameñas y aymaras hasta la memoria mapuche sobre ciclos del bosque. No son proxies en el sentido técnico de esta clase y no deben extraerse como si lo fueran; pueden orientar preguntas en proyectos construidos con las comunidades y bajo las condiciones discutidas en [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md).
 
 ## 🛠️ Taller y ejercicios
 
@@ -343,7 +331,7 @@ frente a $\operatorname{Var}(P)(1-R^2)$ sin reescalar. La razón entre ambos es 
 
 **Explicar con etiquetas.** «Pequeña Edad de Hielo» no es una variable. Se necesita la anomalía local, fechada y con intervalo.
 
-**Alinear a ojo.** Superponer una curva climática y una lista de crisis y señalar las coincidencias ignora las sequías sin crisis y las crisis sin sequía. C113 convierte esa advertencia en un método.
+**Alinear a ojo.** Superponer una curva climática y una lista de crisis y señalar las coincidencias ignora las sequías sin crisis y las crisis sin sequía. [C113](../B15-clima-ecologia-y-energia/C113-sequias-cosechas-y-conflicto.md) convierte esa advertencia en un método.
 
 ## ✅ Autoevaluación y rúbrica
 

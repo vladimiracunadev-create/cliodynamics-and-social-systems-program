@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** diseñar una comparación entre países parecidos de la región y distinguir entre un Estado que gasta mucho y uno que de verdad tiene capacidad.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Entre aproximadamente 1840 y 1880, el Perú dispuso de uno de los recursos fiscales más extraordinarios del siglo XIX: el guano de las islas, de propiedad estatal, con demanda europea intensa y costos de extracción bajos. Durante años esos ingresos aportaron la mayor parte o una fracción muy grande del presupuesto. Con ellos se abolió el tributo indígena, se compensó a propietarios de personas esclavizadas, se consolidó una deuda interna en favor de acreedores bien conectados, se construyeron ferrocarriles y se tomó deuda externa garantizada con ventas futuras. A mediados de la década de 1870 el Estado cesó pagos, y en 1879 entró en una guerra que terminaría con ocupación y pérdida territorial.
+
+En esas mismas décadas y en las siguientes, Chile combinó ingresos de aduanas ligados a la plata, el cobre y el trigo, una administración relativamente continua y, después de la guerra, el derecho de exportación salitrero. También vivió de rentas externas, también se endeudó y tuvo una guerra civil en 1891. Y, sin embargo, buena parte de la literatura comparada lo clasifica como uno de los Estados de mayor capacidad de la región hacia 1900.
+
+Ryan Saylor ha argumentado que un auge exportador puede fortalecer o debilitar al Estado según la relación entre los exportadores y la coalición gobernante: cuando quienes se benefician del auge necesitan bienes públicos y están políticamente incluidos, presionan por inversión en capacidad; cuando deben ser neutralizados o comprados, la renta financia clientelismo (Saylor, 2014). Marcus Kurtz sitúa la diferencia entre Chile y el Perú más atrás, en las relaciones laborales agrarias y en el grado de conflicto intraélite en los momentos en que se consolidó el Estado (Kurtz, 2013). Hillel Soifer subraya si hubo un proyecto de construcción estatal con élites urbanas dispuestas a desplegar administradores ajenos a las localidades (Soifer, 2015).
+
+Tres explicaciones serias para el mismo par de casos. Con dos países y tres variables candidatas, cualquiera puede ajustar. Antes de seguir, escribe qué tercer país añadirías para que dos de estas explicaciones hicieran predicciones opuestas, y qué tendrías que observar en él antes de 1850.
+
 ## 🎯 Propósito
 
 América Latina reúne una combinación que incomoda a varias teorías generales. Sus Estados se formaron temprano respecto de la mayor parte de África y Asia poscolonial, han sobrevivido con fronteras notablemente estables, han librado pocas guerras interestatales grandes para los estándares europeos y, sin embargo, muchos han tenido durante dos siglos una capacidad limitada para gravar ingresos internos, para hacer presente la ley en todo el territorio y para atravesar un ciclo de precios sin crisis de deuda o de régimen. Aplicada a la región, la pregunta del bloque se vuelve: **por qué gobiernos que pueden sobrevivir tanto tiempo pueden extraer tan poco de sus propias élites y ordenar de modo tan desigual su territorio**.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** críticamente el alcance de la teoría de la dependencia y de los argumentos institucionalistas.
 7. **Redactar** una ficha comparada de tres países con equivalencias y diferencias irreductibles.
 
-**Prerrequisitos:** panel y efectos fijos (C023), fragilidad fiscal y deuda (C035), crisis y ciclos económicos (C036) y las clases C063 y C064 de este bloque.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: dos auges de exportación, dos Estados | 20 |
-| 2 | Conceptos: capacidad, presencia territorial, ingreso estructural, detención súbita | 25 |
-| 3 | Desarrollo: cinco explicaciones, medición y diseño | 45 |
-| 4 | Ejemplo trabajado: cuánto del superávit era precio | 25 |
-| 5 | Balance de evidencia y lectura desde Chile | 20 |
-| 6 | Cierre: elección de la tríada de países | 15 |
-| Práctica | Reglas de gasto en Python y taller comparativo | 120 |
-
-## 🏛️ Caso de apertura
-
-Entre aproximadamente 1840 y 1880, el Perú dispuso de uno de los recursos fiscales más extraordinarios del siglo XIX: el guano de las islas, de propiedad estatal, con demanda europea intensa y costos de extracción bajos. Durante años esos ingresos aportaron la mayor parte o una fracción muy grande del presupuesto. Con ellos se abolió el tributo indígena, se compensó a propietarios de personas esclavizadas, se consolidó una deuda interna en favor de acreedores bien conectados, se construyeron ferrocarriles y se tomó deuda externa garantizada con ventas futuras. A mediados de la década de 1870 el Estado cesó pagos, y en 1879 entró en una guerra que terminaría con ocupación y pérdida territorial.
-
-En esas mismas décadas y en las siguientes, Chile combinó ingresos de aduanas ligados a la plata, el cobre y el trigo, una administración relativamente continua y, después de la guerra, el derecho de exportación salitrero. También vivió de rentas externas, también se endeudó y tuvo una guerra civil en 1891. Y, sin embargo, buena parte de la literatura comparada lo clasifica como uno de los Estados de mayor capacidad de la región hacia 1900.
-
-Ryan Saylor ha argumentado que un auge exportador puede fortalecer o debilitar al Estado según la relación entre los exportadores y la coalición gobernante: cuando quienes se benefician del auge necesitan bienes públicos y están políticamente incluidos, presionan por inversión en capacidad; cuando deben ser neutralizados o comprados, la renta financia clientelismo (Saylor, 2014). Marcus Kurtz sitúa la diferencia entre Chile y el Perú más atrás, en las relaciones laborales agrarias y en el grado de conflicto intraélite en los momentos en que se consolidó el Estado (Kurtz, 2013). Hillel Soifer subraya si hubo un proyecto de construcción estatal con élites urbanas dispuestas a desplegar administradores ajenos a las localidades (Soifer, 2015).
-
-Tres explicaciones serias para el mismo par de casos. Con dos países y tres variables candidatas, cualquiera puede ajustar. Antes de seguir, escribe qué tercer país añadirías para que dos de estas explicaciones hicieran predicciones opuestas, y qué tendrías que observar en él antes de 1850.
+**Prerrequisitos:** panel y efectos fijos ([C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md)), fragilidad fiscal y deuda ([C035](../B06-economia-historica-y-fragilidad-fiscal/C035-fragilidad-fiscal-y-deuda.md)), crisis y ciclos económicos ([C036](../B06-economia-historica-y-fragilidad-fiscal/C036-crisis-y-ciclos-economicos.md)) y las clases [C063](../B11-historia-comparada-america-latina-y-chile/C063-sociedades-medievales-y-modernas-tempranas.md) y [C064](../B11-historia-comparada-america-latina-y-chile/C064-industrializacion-y-mundo-contemporaneo.md) de este bloque.
 
 ## 🧩 Conceptos clave
 
@@ -83,7 +71,7 @@ Tres explicaciones serias para el mismo par de casos. Con dos países y tres var
 
 ### La guerra que no construyó
 
-El punto de partida obligado es la confrontación con la tesis bélica europea vista en C063. Miguel Ángel Centeno preguntó por qué las guerras latinoamericanas no produjeron los Estados que la fórmula de Tilly haría esperar, y respondió con varias piezas: las guerras interestatales fueron relativamente pocas y limitadas; muchas guerras fueron internas, lo que divide a las élites en lugar de unirlas frente a un enemigo común; y en momentos de necesidad los gobiernos tuvieron acceso a deuda externa o a rentas de exportación, que permitían pagar la guerra sin negociar impuestos internos (Centeno, 2002).
+El punto de partida obligado es la confrontación con la tesis bélica europea vista en [C063](../B11-historia-comparada-america-latina-y-chile/C063-sociedades-medievales-y-modernas-tempranas.md). Miguel Ángel Centeno preguntó por qué las guerras latinoamericanas no produjeron los Estados que la fórmula de Tilly haría esperar, y respondió con varias piezas: las guerras interestatales fueron relativamente pocas y limitadas; muchas guerras fueron internas, lo que divide a las élites en lugar de unirlas frente a un enemigo común; y en momentos de necesidad los gobiernos tuvieron acceso a deuda externa o a rentas de exportación, que permitían pagar la guerra sin negociar impuestos internos (Centeno, 2002).
 
 El argumento tiene una estructura condicional muy útil: la guerra construye capacidad solo si no hay una vía más barata de financiarla. Eso convierte al crédito externo en una variable central. Didac Queralt ha contrastado sistemáticamente la idea, argumentando que las guerras financiadas con préstamos externos en la era de finanzas globales dejaron menor capacidad fiscal de largo plazo que las financiadas con impuestos, y que la forma en que se resolvían los impagos importa para ese resultado (Queralt, 2019).
 
@@ -123,7 +111,7 @@ flowchart TD
 
 ### Medición: fragilidad en plural
 
-«Fragilidad» nombra al menos tres cosas. La **fragilidad fiscal** es la probabilidad de no poder cumplir obligaciones ante un shock plausible, y se aproxima con la dependencia de ingresos volátiles, la estructura de la deuda y su historial de impagos; la región ocupa un lugar destacado en el catálogo de cesaciones de pagos compilado por Carmen Reinhart y Kenneth Rogoff (Reinhart y Rogoff, 2009). La **fragilidad de régimen** es la probabilidad de cambio irregular de gobierno, que se estudia en C106. La **fragilidad del orden** es la incapacidad de contener la violencia o de hacer cumplir la ley, medible con dificultad a través de homicidios, control territorial y victimización.
+«Fragilidad» nombra al menos tres cosas. La **fragilidad fiscal** es la probabilidad de no poder cumplir obligaciones ante un shock plausible, y se aproxima con la dependencia de ingresos volátiles, la estructura de la deuda y su historial de impagos; la región ocupa un lugar destacado en el catálogo de cesaciones de pagos compilado por Carmen Reinhart y Kenneth Rogoff (Reinhart y Rogoff, 2009). La **fragilidad de régimen** es la probabilidad de cambio irregular de gobierno, que se estudia en [C106](../B14-guerra-revolucion-y-colapso/C106-golpes-de-estado-y-quiebre-democratico.md). La **fragilidad del orden** es la incapacidad de contener la violencia o de hacer cumplir la ley, medible con dificultad a través de homicidios, control territorial y victimización.
 
 Las tres se separan empíricamente. Un país puede tener régimen estable y violencia alta, o impagos recurrentes con orden interno considerable. Los índices compuestos de «Estado frágil» suman dimensiones con ponderaciones discutibles y a menudo incluyen como componentes las consecuencias que se quiere explicar. Para investigación, es preferible elegir una.
 
@@ -229,7 +217,7 @@ Dos modificaciones enseñan la parte política. Primero, introduce una probabili
 
 **Sostiene moderadamente** los mecanismos de coalición: que la relación entre élites económicas y gobernantes, y el grado en que los administradores dependen de poderes locales, condicionan la construcción de capacidad. La evidencia proviene de comparaciones históricas detalladas, con pocos casos y con el riesgo de que la clasificación de coaliciones se haga conociendo el desenlace.
 
-**Es materia de debate** la magnitud del efecto de la guerra y del crédito externo; el calendario de la desigualdad latinoamericana y su papel causal; y la herencia colonial específica, incluida la de instituciones extractivas concretas, cuya persistencia se ha estimado con diseños que reciben objeciones de datos y de interpretación (véase C117).
+**Es materia de debate** la magnitud del efecto de la guerra y del crédito externo; el calendario de la desigualdad latinoamericana y su papel causal; y la herencia colonial específica, incluida la de instituciones extractivas concretas, cuya persistencia se ha estimado con diseños que reciben objeciones de datos y de interpretación (véase [C117](../B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md)).
 
 **No sostiene** que la región esté determinada a la fragilidad. Hay reversiones en ambos sentidos: países que construyeron sistemas tributarios internos considerables, países con décadas de estabilidad de régimen y países de ingreso alto para su época que perdieron posiciones. Tampoco sostiene que mayor capacidad haya sido siempre mejor para la población: algunos de los momentos de mayor expansión estatal incluyeron conquista de territorios indígenas, trabajo forzado o terrorismo de Estado. La capacidad de ejecutar decisiones no informa sobre la justicia de esas decisiones.
 

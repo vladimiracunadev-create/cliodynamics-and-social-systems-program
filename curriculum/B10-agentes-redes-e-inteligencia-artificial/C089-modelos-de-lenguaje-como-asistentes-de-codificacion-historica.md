@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** decidir si usar un modelo de lenguaje en una tarea concreta de codificación, diseñar la comprobación contra personas y dejar registro de todo.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En 2023 un artículo breve en *Proceedings of the National Academy of Sciences* llevaba por título una afirmación difícil de ignorar. Fabrizio Gilardi, Meysam Alizadeh y Maël Kubli compararon ChatGPT con trabajadores contratados en plataformas de microtareas para anotar tuits y noticias según categorías como relevancia, tema, postura y marco, y encontraron que el modelo superaba a esos trabajadores en la mayoría de las tareas, con un costo por anotación muy inferior (Gilardi, Alizadeh y Kubli, 2023). El patrón de comparación era la codificación de asistentes de investigación entrenados.
+
+Para un proyecto como Seshat (Turchin et al., 2015), o para cualquier equipo que sueñe con codificar un archivo judicial completo, la implicación parece enorme. Antes de aceptarla conviene mirar con detalle qué se demostró. Los textos eran contemporáneos y en inglés, del tipo que abunda en los datos de entrenamiento de estos modelos. Las categorías eran propias del análisis de contenido político actual. Y «mejor que trabajadores de plataforma» es una vara distinta de «tan bueno como una paleógrafa que conoce el fondo documental».
+
+Imaginemos ahora la tarea cercana. Se tiene la transcripción de una petición de 1789 en la que los indios de un pueblo solicitan rebaja de tributo alegando que «no hay más aguas que las que el hacendado nos quiere dejar». La categoría es «conflicto por recursos hídricos con un particular». Un modelo moderno probablemente acierta. Se le presenta después una petición en que la palabra *agua* aparece tres veces en una fórmula sobre el bautismo, otra en que el conflicto se narra sin nombrar el agua y una cuarta en que el escribano atribuye a los peticionarios una queja que la contraparte niega. Se le pide además el fragmento que justifica cada etiqueta, y en uno de los casos devuelve una frase perfectamente verosímil que no está en el documento.
+
+El laboratorio de sociedad artificial de este bloque termina de armarse con esta pieza: un asistente que codifica los papeles que produce nuestro mundo simulado. La ventaja del laboratorio es que conocemos la verdad. En la práctica haremos que el asistente se equivoque de maneras controladas y aprenderemos a estimar lo correcto a pesar de ello.
+
 ## 🎯 Propósito
 
 Codificar fuentes es el cuello de botella de la historia cuantitativa. Decidir, para cada polidad y cada siglo, si existía una burocracia asalariada, o para cada uno de veinte mil expedientes, si el motivo del conflicto fue agua, tierra o tributo, consume años de trabajo calificado. Un modelo de lenguaje puede leer un documento y proponer esas etiquetas en segundos. La pregunta es qué hay que hacer para que esas etiquetas puedan entrar en un argumento.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Documentar** modelo, versión, instrucción, parámetros y salidas de manera auditable.
 7. **Identificar** tareas para las que el uso es desaconsejable por razones epistémicas o éticas.
 
-**Prerrequisitos:** Seshat y codificación histórica (C008), valores faltantes y certeza (C010), procesamiento de textos (C059) y reproducibilidad (C060). La separación entre entrenamiento y prueba de C058 se da por conocida.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: la anotadora que nunca se cansa | 20 |
-| 2 | Conceptos: patrón de referencia, confabulación, error diferencial, abstención | 25 |
-| 3 | Desarrollo: qué son, tareas, protocolo, inferencia, contaminación y ética | 45 |
-| 4 | Ejemplo trabajado: dos siglos con el mismo porcentaje aparente | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: el asistente dentro del laboratorio auditable | 15 |
-| Práctica | Corrección con muestra de auditoría y taller de protocolo | 120 |
-
-## 🏛️ Caso de apertura
-
-En 2023 un artículo breve en *Proceedings of the National Academy of Sciences* llevaba por título una afirmación difícil de ignorar. Fabrizio Gilardi, Meysam Alizadeh y Maël Kubli compararon ChatGPT con trabajadores contratados en plataformas de microtareas para anotar tuits y noticias según categorías como relevancia, tema, postura y marco, y encontraron que el modelo superaba a esos trabajadores en la mayoría de las tareas, con un costo por anotación muy inferior (Gilardi, Alizadeh y Kubli, 2023). El patrón de comparación era la codificación de asistentes de investigación entrenados.
-
-Para un proyecto como Seshat (Turchin et al., 2015), o para cualquier equipo que sueñe con codificar un archivo judicial completo, la implicación parece enorme. Antes de aceptarla conviene mirar con detalle qué se demostró. Los textos eran contemporáneos y en inglés, del tipo que abunda en los datos de entrenamiento de estos modelos. Las categorías eran propias del análisis de contenido político actual. Y «mejor que trabajadores de plataforma» es una vara distinta de «tan bueno como una paleógrafa que conoce el fondo documental».
-
-Imaginemos ahora la tarea cercana. Se tiene la transcripción de una petición de 1789 en la que los indios de un pueblo solicitan rebaja de tributo alegando que «no hay más aguas que las que el hacendado nos quiere dejar». La categoría es «conflicto por recursos hídricos con un particular». Un modelo moderno probablemente acierta. Se le presenta después una petición en que la palabra *agua* aparece tres veces en una fórmula sobre el bautismo, otra en que el conflicto se narra sin nombrar el agua y una cuarta en que el escribano atribuye a los peticionarios una queja que la contraparte niega. Se le pide además el fragmento que justifica cada etiqueta, y en uno de los casos devuelve una frase perfectamente verosímil que no está en el documento.
-
-El laboratorio de sociedad artificial de este bloque termina de armarse con esta pieza: un asistente que codifica los papeles que produce nuestro mundo simulado. La ventaja del laboratorio es que conocemos la verdad. En la práctica haremos que el asistente se equivoque de maneras controladas y aprenderemos a estimar lo correcto a pesar de ello.
+**Prerrequisitos:** Seshat y codificación histórica ([C008](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md)), valores faltantes y certeza ([C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md)), procesamiento de textos ([C059](../B10-agentes-redes-e-inteligencia-artificial/C059-procesamiento-de-textos-y-evidencia.md)) y reproducibilidad ([C060](../B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md)). La separación entre entrenamiento y prueba de [C058](../B10-agentes-redes-e-inteligencia-artificial/C058-ciencia-de-datos-e-ia.md) se da por conocida.
 
 ## 🧩 Conceptos clave
 
@@ -75,7 +63,7 @@ El laboratorio de sociedad artificial de este bloque termina de armarse con esta
 
 **Error diferencial.** Es un error de clasificación cuya tasa depende de una variable que interviene en el análisis. *Definición operacional:* sensibilidad o especificidad estimadas difieren entre estratos definidos por periodo, región, lengua o grupo social. *Contraejemplo:* un modelo que se equivoca en el 15 % de los casos con igual frecuencia en todos los estratos atenúa diferencias, pero no las fabrica por sí solo.
 
-**Abstención.** Es la posibilidad de que el sistema declare que el documento no permite decidir. *Definición operacional:* el esquema de salida incluye un valor «no determinable» con reglas de uso, y esos casos se derivan a revisión humana y se cuentan. *Contraejemplo:* convertir después todas las abstenciones en «ausente» reproduce el error de recodificación a cero estudiado en C116.
+**Abstención.** Es la posibilidad de que el sistema declare que el documento no permite decidir. *Definición operacional:* el esquema de salida incluye un valor «no determinable» con reglas de uso, y esos casos se derivan a revisión humana y se cuentan. *Contraejemplo:* convertir después todas las abstenciones en «ausente» reproduce el error de recodificación a cero estudiado en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md).
 
 **Contaminación.** Es la presencia, en los datos con que se entrenó el modelo, de la respuesta a la tarea de evaluación. *Definición operacional:* el documento, su codificación publicada o la historiografía que la contiene eran públicos antes del corte de entrenamiento. *Contraejemplo:* una transcripción inédita hecha este año por el propio equipo, de un expediente no descrito en línea, es un caso de prueba razonablemente limpio.
 
@@ -165,7 +153,7 @@ La **deriva** es el cambio del instrumento. Los servicios comerciales actualizan
 
 ### Frontera y límites éticos
 
-La frontera técnica incluye modelos que leen directamente imágenes de manuscritos, asistentes que proponen consultas sobre bases documentales y sistemas de varios pasos que buscan, extraen y concilian fuentes. Cada paso añadido es un lugar más donde medir error. La regla de C060 se mantiene: las salidas de un componente no determinista se tratan como datos crudos, se guardan y todo lo posterior se hace reproducible.
+La frontera técnica incluye modelos que leen directamente imágenes de manuscritos, asistentes que proponen consultas sobre bases documentales y sistemas de varios pasos que buscan, extraen y concilian fuentes. Cada paso añadido es un lugar más donde medir error. La regla de [C060](../B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md) se mantiene: las salidas de un componente no determinista se tratan como datos crudos, se guardan y todo lo posterior se hace reproducible.
 
 Los límites éticos no son un apéndice. Enviar a un servicio externo transcripciones con nombres de víctimas de represión, expedientes de menores o materiales sobre los que una comunidad indígena ejerce autoridad puede vulnerar condiciones de archivo, leyes de datos personales y principios de soberanía de datos, aunque la finalidad sea académica. Antes de la primera llamada hay que saber dónde se procesan los datos, si se retienen y quién autorizó ese uso. Y hay una cuestión de crédito y de oficio: la codificación histórica ha formado a generaciones de investigadores en el contacto con las fuentes. Un laboratorio que sustituye toda esa lectura por revisión de salidas puede quedarse, en diez años, sin nadie capaz de construir el patrón de referencia.
 

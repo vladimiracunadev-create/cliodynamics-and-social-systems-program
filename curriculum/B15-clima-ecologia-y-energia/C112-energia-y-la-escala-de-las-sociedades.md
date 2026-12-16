@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** armar un presupuesto de energía aproximado, con rangos, y usarlo para poner a prueba un relato sobre el tamaño de una sociedad.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En las décadas centrales del siglo XIX, Chile llegó a ser uno de los principales productores mundiales de cobre. Buena parte de ese metal salió de minas y fundiciones del Norte Chico, en lo que hoy son las regiones de Atacama y Coquimbo, un territorio semiárido. Fundir cobre exige mucho calor. Y en un territorio semiárido, el calor salía de arbustos, algarrobos, espinos y otros vegetales leñosos de crecimiento lento, recogidos en radios cada vez mayores, hasta que el carbón mineral del sur o el importado fue reemplazando parte de esa base.
+
+La historiografía ambiental chilena y observadores de la época registran el retroceso de la vegetación leñosa en torno a distritos mineros. El proceso tiene una estructura que esta clase quiere volver calculable. Cada tonelada de metal implica cierta cantidad de combustible. Cada tonelada de combustible implica cierta superficie, según cuánto crezca la vegetación por hectárea y año. Y cada ampliación de la superficie implica más distancia, es decir, más mulas, más forraje y más trabajo por unidad de calor entregada. Una expansión minera financiada por precios internacionales altos puede así encontrar un límite que no está en la veta.
+
+El caso se cruza con el conductor del bloque. En un ambiente donde la productividad vegetal depende de inviernos erráticos, una secuencia seca como las estudiadas en [C110](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md) reduce al mismo tiempo el crecimiento de la leña, el forraje de los animales que la transportan y el agua para personas y faenas. Y la megasequía reciente muestra la versión contemporánea del mismo nudo: minería, agua y energía compitiendo en la misma cuenca, con la desalación de agua de mar convirtiendo un problema hídrico en un problema energético.
+
+Antes de seguir, haz una predicción por escrito. Una fundición que produce mil toneladas de cobre al año con leña de matorral semiárido, ¿necesita manejar cien hectáreas, diez mil o un millón? La mayoría de las personas no sabe en qué orden de magnitud está la respuesta. Al final de la clase deberías poder calcularla en diez minutos y decir qué supuestos la dominan.
+
 ## 🎯 Propósito
 
 Alimentar a una ciudad de cien mil habitantes, fundir el cobre de una mina, llevar trigo a un puerto a ciento cincuenta kilómetros y calentar un invierno son, antes que problemas políticos, problemas de cuánta energía puede reunirse, en qué forma y a qué costo de transporte. Durante casi toda la historia esa energía provino del flujo solar capturado por plantas, convertido por músculos o por fuego. Esa circunstancia impone una aritmética que muchos relatos sobre Estados, imperios y ciudades dan por resuelta sin mirarla.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** índices que usan captura de energía como medida de desarrollo social.
 7. **Formular** una hipótesis energética refutable sobre un caso chileno.
 
-**Prerrequisitos:** magnitudes, tasas y unidades (C013), Monte Carlo e incertidumbre (C053) y trampas maltusianas (C111). Se conecta con industrialización (C064) y con la teoría del colapso de Tainter que se discute en C107.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: cobre, leña y sequía en el Norte Chico | 20 |
-| 2 | Conceptos: unidades, economía orgánica, retorno energético, escala | 25 |
-| 3 | Desarrollo: genealogía, presupuestos, transición, rivales, frontera | 45 |
-| 4 | Ejemplo trabajado: cuánto bosque quema una fundición | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: la variable energética en el estudio del bloque | 15 |
-| Práctica | Presupuesto con incertidumbre en Python y taller de auditoría | 120 |
-
-## 🏛️ Caso de apertura
-
-En las décadas centrales del siglo XIX, Chile llegó a ser uno de los principales productores mundiales de cobre. Buena parte de ese metal salió de minas y fundiciones del Norte Chico, en lo que hoy son las regiones de Atacama y Coquimbo, un territorio semiárido. Fundir cobre exige mucho calor. Y en un territorio semiárido, el calor salía de arbustos, algarrobos, espinos y otros vegetales leñosos de crecimiento lento, recogidos en radios cada vez mayores, hasta que el carbón mineral del sur o el importado fue reemplazando parte de esa base.
-
-La historiografía ambiental chilena y observadores de la época registran el retroceso de la vegetación leñosa en torno a distritos mineros. El proceso tiene una estructura que esta clase quiere volver calculable. Cada tonelada de metal implica cierta cantidad de combustible. Cada tonelada de combustible implica cierta superficie, según cuánto crezca la vegetación por hectárea y año. Y cada ampliación de la superficie implica más distancia, es decir, más mulas, más forraje y más trabajo por unidad de calor entregada. Una expansión minera financiada por precios internacionales altos puede así encontrar un límite que no está en la veta.
-
-El caso se cruza con el conductor del bloque. En un ambiente donde la productividad vegetal depende de inviernos erráticos, una secuencia seca como las estudiadas en C110 reduce al mismo tiempo el crecimiento de la leña, el forraje de los animales que la transportan y el agua para personas y faenas. Y la megasequía reciente muestra la versión contemporánea del mismo nudo: minería, agua y energía compitiendo en la misma cuenca, con la desalación de agua de mar convirtiendo un problema hídrico en un problema energético.
-
-Antes de seguir, haz una predicción por escrito. Una fundición que produce mil toneladas de cobre al año con leña de matorral semiárido, ¿necesita manejar cien hectáreas, diez mil o un millón? La mayoría de las personas no sabe en qué orden de magnitud está la respuesta. Al final de la clase deberías poder calcularla en diez minutos y decir qué supuestos la dominan.
+**Prerrequisitos:** magnitudes, tasas y unidades ([C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md)), Monte Carlo e incertidumbre ([C053](../B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md)) y trampas maltusianas ([C111](../B15-clima-ecologia-y-energia/C111-trampas-maltusianas-y-la-respuesta-de-boserup.md)). Se conecta con industrialización ([C064](../B11-historia-comparada-america-latina-y-chile/C064-industrializacion-y-mundo-contemporaneo.md)) y con la teoría del colapso de Tainter que se discute en [C107](../B14-guerra-revolucion-y-colapso/C107-colapso.md).
 
 ## 🧩 Conceptos clave
 
@@ -153,7 +141,7 @@ Las series de consumo de energía antes del siglo XX son reconstrucciones. Para 
 
 Esta asimetría tiene un efecto perverso sobre las comparaciones. Si se mide bien la energía moderna y se omite o subestima la tradicional, la transición energética parece un aumento desde casi nada y exagera el salto. Un estudio latinoamericano útil para ver cómo se trabaja con lo disponible es el de María del Mar Rubio, César Yáñez, Mauricio Folchi y Albert Carreras, que estima el consumo aparente de energías modernas (carbón, petróleo e hidroelectricidad) para treinta países de América Latina y el Caribe entre 1890 y 1925, sobre todo a partir de estadísticas de comercio, y lo emplea como indicador de modernización (Rubio et al., 2010). El título de la variable es preciso: energías *modernas*, consumo *aparente*. Ambas palabras son parte del resultado.
 
-Para índices compuestos como el de Morris rigen además las advertencias de C047 y C120: si la energía domina el índice y los otros componentes están correlacionados con ella, el índice hereda sus errores de estimación y puede convertir una serie conjetural en la columna vertebral de una comparación de quince milenios.
+Para índices compuestos como el de Morris rigen además las advertencias de [C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md) y [C120](../B16-replicaciones-y-controversias/C120-complejidad-social-en-una-dimension.md): si la energía domina el índice y los otros componentes están correlacionados con ella, el índice hereda sus errores de estimación y puede convertir una serie conjetural en la columna vertebral de una comparación de quince milenios.
 
 ### Frontera: retorno energético, complejidad y transición actual
 
@@ -247,7 +235,7 @@ for k in RANGOS:
     print(f"  {k:18s} {100 * (1 - (h[2] - h[0]) / ancho):6.1f} %")
 ```
 
-La aserción inicial comprueba que el código reproduce el cálculo hecho a mano con los valores centrales. Es una prueba de caso conocido en el sentido de C060 y toma una línea.
+La aserción inicial comprueba que el código reproduce el cálculo hecho a mano con los valores centrales. Es una prueba de caso conocido en el sentido de [C060](../B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md) y toma una línea.
 
 Las dos primeras filas de la salida muestran el presupuesto con su incertidumbre. Nótese que los intervalos de año normal y de sequía se solapan ampliamente: con estos rangos, no podrías inferir que hubo sequía mirando solo la superficie de abastecimiento. Nótese también que el radio es mucho menos incierto, en términos relativos, que la superficie, por efecto de la raíz cuadrada.
 
@@ -271,7 +259,7 @@ La historia económica chilena puede contarse como una sucesión de problemas en
 
 Esa secuencia ofrece preguntas contrastables. ¿Adoptaron antes el carbón mineral las fundiciones más alejadas de fuentes de leña, o las más cercanas a puertos? ¿Cómo se transmitieron a la economía del norte las interrupciones del abastecimiento de carbón durante la Primera Guerra Mundial? ¿Qué le ocurrió al sistema eléctrico en años hidrológicos muy secos, como los de la sequía de fines de la década de 1990, que forzó racionamientos? Cada una admite series, fuentes identificables y grupos de comparación.
 
-A escala regional, el trabajo de Rubio y coautores muestra diferencias enormes en consumo de energías modernas entre países latinoamericanos a comienzos del siglo XX, con economías del cono sur y algunas exportadoras muy por delante de otras. Esas diferencias están ligadas a ferrocarriles, minería, puertos y disponibilidad de combustible propio. Un proyecto de cliodinámica puede preguntar cómo se relacionan con capacidad fiscal y conflicto, la pregunta común de B11.
+A escala regional, el trabajo de Rubio y coautores muestra diferencias enormes en consumo de energías modernas entre países latinoamericanos a comienzos del siglo XX, con economías del cono sur y algunas exportadoras muy por delante de otras. Esas diferencias están ligadas a ferrocarriles, minería, puertos y disponibilidad de combustible propio. Un proyecto de cliodinámica puede preguntar cómo se relacionan con capacidad fiscal y conflicto, la pregunta común de [B11](../B11-historia-comparada-america-latina-y-chile/README.md).
 
 Hay, por último, una dimensión de justicia que un presupuesto no muestra. La leña, el agua y las caídas de río se obtuvieron de territorios habitados. Las centrales en el alto Biobío, en tierras pehuenches, son el recordatorio más conocido de que el numerador de un balance energético nacional puede tener como contrapartida una pérdida local que no figura en él.
 

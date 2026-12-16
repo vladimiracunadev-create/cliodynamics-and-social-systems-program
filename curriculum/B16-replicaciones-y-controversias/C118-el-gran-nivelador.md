@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** arbitrar una afirmación de «solo ocurre si», buscando contraejemplos, tasas base y casos que quedaron fuera de la tabla.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Pon sobre la mesa dos episodios. El primero es Europa occidental después de la peste que comenzó en 1347. La mortalidad de la primera oleada se estima habitualmente entre un tercio y la mitad o más de la población, con grandes diferencias regionales y con una incertidumbre considerable. Tierra y capital no mueren de peste; los trabajadores sí. En varias regiones los salarios reales subieron y la distribución de la riqueza se volvió menos concentrada durante décadas. Los trabajos de Guido Alfani con fuentes fiscales italianas y de otras regiones europeas han documentado esa caída como una de las pocas interrupciones serias de una tendencia secular hacia mayor concentración en la Europa preindustrial (Alfani, 2021).
+
+El segundo es América Latina durante la primera década larga del siglo XXI. En la mayoría de los países de la región para los que hay encuestas de hogares comparables, el coeficiente de Gini del ingreso de los hogares cayó, en muchos casos varios puntos. No hubo guerra de movilización masiva, ni pandemia letal en ese período, ni colapso estatal generalizado, ni revolución que expropiara a las élites en la mayor parte de los países afectados. Las explicaciones propuestas combinan la reducción de la prima salarial por educación, la expansión de transferencias, políticas laborales y un ciclo favorable de precios de materias primas (López-Calva y Lustig, 2010).
+
+¿Es el segundo episodio un contraejemplo de la tesis de Scheidel? Hay al menos tres respuestas posibles. Puede decirse que **no, porque es pequeño**: unos pocos puntos de Gini desde niveles muy altos no son una «gran nivelación». Puede decirse que **no, porque está mal medido**: las encuestas capturan mal los ingresos del capital y la parte superior, y con registros tributarios la caída se atenúa o desaparece en algunos países. O puede decirse que **sí, y que la objeción del tamaño protege a la tesis de cualquier refutación**: si «sustancial» se define de modo que solo las catástrofes alcancen el umbral, la proposición se vuelve verdadera por construcción.
+
+Cada respuesta tiene algo de razón, y el trabajo de un árbitro es impedir que se alternen según convenga. Antes de continuar, escribe tu propio umbral: ¿cuántos puntos de Gini, o cuántos puntos de participación del 1 % superior, en cuántos años, contarían como nivelación sustancial? Guárdalo. Al final de la clase comprobarás cuánto del veredicto dependía de ese número.
+
 ## 🎯 Propósito
 
 En 2017 el historiador de la Antigüedad Walter Scheidel publicó una de las tesis más sombrías y mejor documentadas de la historia económica reciente: a lo largo de milenios, las reducciones grandes de la desigualdad material habrían sido producto, casi siempre, de cuatro «jinetes» —la guerra con movilización masiva, la revolución transformadora, el colapso estatal y la pandemia letal— y los períodos de paz y estabilidad habrían tendido a concentrar ingreso y riqueza (Scheidel, 2017). Si la tesis es correcta en su versión fuerte, las políticas redistributivas en tiempos normales tienen un techo bajo. Pocas proposiciones históricas tienen implicaciones políticas tan directas.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Contrastar** la tesis con la explicación política de la tributación progresiva y con la evidencia latinoamericana posterior a 2000.
 7. **Redactar** un dictamen de arbitraje sobre una afirmación histórica de necesidad.
 
-**Prerrequisitos:** desigualdad y concentración (C017), pobreza, desigualdad y movilidad (C033), probabilidad e inferencia (C022). Son útiles la bomba de riqueza (C083), la clase sobre pandemias (C114) y la de salidas de la crisis (C109).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: dos curvas que bajan | 20 |
-| 2 | Conceptos: necesidad, tasa base, medidas de desigualdad | 25 |
-| 3 | Desarrollo: tesis, mecanismos, medición, rivales | 45 |
-| 4 | Ejemplo trabajado: tabla de cuarenta períodos ficticios | 25 |
-| 5 | Balance de evidencia y lectura desde Chile | 20 |
-| 6 | Cierre y asignación del dictamen | 15 |
-| Práctica | Simulación en Python y taller de casos negativos | 120 |
-
-## 🏛️ Caso de apertura
-
-Pon sobre la mesa dos episodios. El primero es Europa occidental después de la peste que comenzó en 1347. La mortalidad de la primera oleada se estima habitualmente entre un tercio y la mitad o más de la población, con grandes diferencias regionales y con una incertidumbre considerable. Tierra y capital no mueren de peste; los trabajadores sí. En varias regiones los salarios reales subieron y la distribución de la riqueza se volvió menos concentrada durante décadas. Los trabajos de Guido Alfani con fuentes fiscales italianas y de otras regiones europeas han documentado esa caída como una de las pocas interrupciones serias de una tendencia secular hacia mayor concentración en la Europa preindustrial (Alfani, 2021).
-
-El segundo es América Latina durante la primera década larga del siglo XXI. En la mayoría de los países de la región para los que hay encuestas de hogares comparables, el coeficiente de Gini del ingreso de los hogares cayó, en muchos casos varios puntos. No hubo guerra de movilización masiva, ni pandemia letal en ese período, ni colapso estatal generalizado, ni revolución que expropiara a las élites en la mayor parte de los países afectados. Las explicaciones propuestas combinan la reducción de la prima salarial por educación, la expansión de transferencias, políticas laborales y un ciclo favorable de precios de materias primas (López-Calva y Lustig, 2010).
-
-¿Es el segundo episodio un contraejemplo de la tesis de Scheidel? Hay al menos tres respuestas posibles. Puede decirse que **no, porque es pequeño**: unos pocos puntos de Gini desde niveles muy altos no son una «gran nivelación». Puede decirse que **no, porque está mal medido**: las encuestas capturan mal los ingresos del capital y la parte superior, y con registros tributarios la caída se atenúa o desaparece en algunos países. O puede decirse que **sí, y que la objeción del tamaño protege a la tesis de cualquier refutación**: si «sustancial» se define de modo que solo las catástrofes alcancen el umbral, la proposición se vuelve verdadera por construcción.
-
-Cada respuesta tiene algo de razón, y el trabajo de un árbitro es impedir que se alternen según convenga. Antes de continuar, escribe tu propio umbral: ¿cuántos puntos de Gini, o cuántos puntos de participación del 1 % superior, en cuántos años, contarían como nivelación sustancial? Guárdalo. Al final de la clase comprobarás cuánto del veredicto dependía de ese número.
+**Prerrequisitos:** desigualdad y concentración ([C017](../B03-matematicas-para-sistemas-sociales/C017-desigualdad-y-concentracion.md)), pobreza, desigualdad y movilidad ([C033](../B06-economia-historica-y-fragilidad-fiscal/C033-pobreza-desigualdad-y-movilidad.md)), probabilidad e inferencia ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)). Son útiles la bomba de riqueza ([C083](../B08-teoria-estructural-demografica/C083-la-bomba-de-riqueza-y-la-redistribucion-del-ingreso.md)), la clase sobre pandemias ([C114](../B15-clima-ecologia-y-energia/C114-pandemias-en-la-larga-duracion.md)) y la de salidas de la crisis ([C109](../B14-guerra-revolucion-y-colapso/C109-salidas-de-la-crisis.md)).
 
 ## 🧩 Conceptos clave
 
@@ -267,7 +255,7 @@ La región es un banco de pruebas privilegiado porque combina desigualdad alta y
 
 Chile ofrece una secuencia especialmente útil. La reconstrucción de largo plazo de Javier Rodríguez Weber describe ciclos de aumento y descenso de la desigualdad entre 1850 y 2009, ligados a la economía política, al poder relativo de las élites y a la acción estatal, con una fase de reducción en las décadas centrales del siglo XX y una reversión fuerte bajo la dictadura iniciada en 1973 (Rodríguez Weber, 2017). Obsérvese qué le hace esa secuencia a la tesis. La fase igualadora, con sindicalización, ampliación del electorado y, hacia su final, reforma agraria bajo los gobiernos de Frei Montalva y Allende, ocurrió en buena medida por vías institucionales y en un contexto de movilización social intensa. Y el choque violento mayor del período, el golpe de 1973, **reconcentró**. Un defensor de Scheidel dirá que una contrarrevolución no es una revolución transformadora en su sentido; un crítico dirá que la dirección del efecto de la violencia depende de quién la ejerce, que es exactamente la variable política que la tesis relega.
 
-Para un trabajo de investigación desde Chile, tres tareas son productivas: reconstruir participaciones de la propiedad agraria antes y después de la reforma y la contrarreforma con catastros y roles de avalúos; comparar Gini de encuestas con estimaciones que integren datos tributarios; y examinar terremotos mayores como choques destructivos sin componente bélico, donde la pregunta por el efecto distributivo se cruza con la capacidad estatal estudiada en C115.
+Para un trabajo de investigación desde Chile, tres tareas son productivas: reconstruir participaciones de la propiedad agraria antes y después de la reforma y la contrarreforma con catastros y roles de avalúos; comparar Gini de encuestas con estimaciones que integren datos tributarios; y examinar terremotos mayores como choques destructivos sin componente bélico, donde la pregunta por el efecto distributivo se cruza con la capacidad estatal estudiada en [C115](../B15-clima-ecologia-y-energia/C115-desastres-terremotos-y-capacidad-estatal-en-chile.md).
 
 ## 🛠️ Taller y ejercicios
 

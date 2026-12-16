@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** explicar cómo funcionaba la extracción mexica e inca, calcular por qué la distancia limita lo que se puede cobrar en alimentos y leer con cuidado las fuentes coloniales.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+El Códice Mendoza, pintado en la Ciudad de México alrededor de 1541 por artistas indígenas y anotado en castellano, contiene una sección que parece el sueño de un historiador fiscal: provincia por provincia, los pueblos tributarios del dominio mexica y lo que debían entregar. Mantas por cientos, trajes de guerrero, cacao, plumas, algodón, maíz y frijol, con glifos de cantidad y de periodicidad. Frances Berdan y Patricia Anawalt prepararon la edición que sigue siendo punto de partida para leerlo (Berdan y Anawalt, 1997).
+
+A más de tres mil kilómetros al sur, en Huánuco Pampa, en la sierra central del Perú, los incas levantaron un centro administrativo con una gran plaza y varios centenares de depósitos ordenados en hileras sobre la ladera. No conservamos un códice que diga qué entraba y qué salía. Conservamos la arquitectura de la capacidad de almacenar, restos materiales, descripciones coloniales, visitas administrativas a grupos de la región y, para otros lugares, khipus.
+
+Pon los dos objetos uno junto al otro y haz la pregunta del bloque. El folio sugiere un sistema cuyo problema central era **hacer que otros entregaran bienes**, muchos de ellos livianos y valiosos, con periodicidad. Los depósitos sugieren un sistema cuyo problema central era **hacer que otros trabajaran** —en campos estatales, en textiles, en caminos, en campañas— y disponer en el lugar de lo necesario para alimentarlos y equiparlos.
+
+Ahora haz la pregunta del árbitro. El folio fue hecho dos décadas después de la conquista, para lectores del nuevo régimen, a partir de documentación anterior cuya relación exacta con lo que se cobraba se discute; puede mezclar momentos y representar obligaciones normativas más que entregas. Los depósitos vacíos no dicen con qué frecuencia estuvieron llenos ni con qué. Antes de continuar, escribe una afirmación cuantitativa que te atreverías a sostener a partir de cada objeto por separado, y una que solo te atreverías a sostener con ambos tipos de evidencia para un mismo lugar.
+
 ## 🎯 Propósito
 
 Cuando los españoles llegaron a Tenochtitlan y luego a los Andes encontraron dos de los sistemas políticos más extensos que se hayan construido sin caballos, sin bueyes, sin vehículos de rueda para el transporte y, en el caso andino, sin escritura de tipo glotográfico reconocida con seguridad. Esas ausencias no los hacen versiones incompletas de un imperio euroasiático. Los hacen extraordinariamente informativos para la pregunta del bloque, porque obligan a separar lo que un Estado necesita de lo que los Estados más estudiados casualmente tenían.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Convertir** obligaciones heterogéneas a jornadas por hogar con intervalos de incertidumbre.
 7. **Situar** la expansión inca en el actual Chile y sus límites.
 
-**Prerrequisitos:** fuentes primarias y secundarias (C007), territorios y fronteras (C011), proxies arqueológicos (C074) de manera recomendable y el marco de equivalencias funcionales de C061. El caso conductor de B02 sobre tributo colonial andino es un antecedente directo.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: un folio de tributo y un depósito vacío | 20 |
-| 2 | Conceptos: hegemonía, trabajo por turnos, fricción, fuente colonial | 25 |
-| 3 | Desarrollo: México central, Andes, mayas, fuentes y comparación | 45 |
-| 4 | Ejemplo trabajado: jornadas por hogar en dos provincias ficticias | 25 |
-| 5 | Balance de evidencia y lectura desde Chile | 20 |
-| 6 | Cierre: asignación del dossier de fuentes | 15 |
-| Práctica | Transporte y radio de extracción en Python, más taller | 120 |
-
-## 🏛️ Caso de apertura
-
-El Códice Mendoza, pintado en la Ciudad de México alrededor de 1541 por artistas indígenas y anotado en castellano, contiene una sección que parece el sueño de un historiador fiscal: provincia por provincia, los pueblos tributarios del dominio mexica y lo que debían entregar. Mantas por cientos, trajes de guerrero, cacao, plumas, algodón, maíz y frijol, con glifos de cantidad y de periodicidad. Frances Berdan y Patricia Anawalt prepararon la edición que sigue siendo punto de partida para leerlo (Berdan y Anawalt, 1997).
-
-A más de tres mil kilómetros al sur, en Huánuco Pampa, en la sierra central del Perú, los incas levantaron un centro administrativo con una gran plaza y varios centenares de depósitos ordenados en hileras sobre la ladera. No conservamos un códice que diga qué entraba y qué salía. Conservamos la arquitectura de la capacidad de almacenar, restos materiales, descripciones coloniales, visitas administrativas a grupos de la región y, para otros lugares, khipus.
-
-Pon los dos objetos uno junto al otro y haz la pregunta del bloque. El folio sugiere un sistema cuyo problema central era **hacer que otros entregaran bienes**, muchos de ellos livianos y valiosos, con periodicidad. Los depósitos sugieren un sistema cuyo problema central era **hacer que otros trabajaran** —en campos estatales, en textiles, en caminos, en campañas— y disponer en el lugar de lo necesario para alimentarlos y equiparlos.
-
-Ahora haz la pregunta del árbitro. El folio fue hecho dos décadas después de la conquista, para lectores del nuevo régimen, a partir de documentación anterior cuya relación exacta con lo que se cobraba se discute; puede mezclar momentos y representar obligaciones normativas más que entregas. Los depósitos vacíos no dicen con qué frecuencia estuvieron llenos ni con qué. Antes de continuar, escribe una afirmación cuantitativa que te atreverías a sostener a partir de cada objeto por separado, y una que solo te atreverías a sostener con ambos tipos de evidencia para un mismo lugar.
+**Prerrequisitos:** fuentes primarias y secundarias ([C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md)), territorios y fronteras ([C011](../B02-fuentes-historia-y-datos/C011-territorios-mapas-y-fronteras.md)), proxies arqueológicos ([C074](../B02-fuentes-historia-y-datos/C074-proxies-arqueologicos-y-paleodemograficos.md)) de manera recomendable y el marco de equivalencias funcionales de [C061](../B11-historia-comparada-america-latina-y-chile/C061-civilizaciones-antiguas-y-surgimiento-estatal.md). El caso conductor de [B02](../B02-fuentes-historia-y-datos/README.md) sobre tributo colonial andino es un antecedente directo.
 
 ## 🧩 Conceptos clave
 
@@ -121,7 +109,7 @@ Las predicciones que se derivan son contrastables. Un sistema de tributo en bien
 
 Incluir solo los dos imperios de 1500 sesgaría la comparación hacia la concentración. Durante el periodo Clásico, aproximadamente entre 250 y 900, las tierras bajas mayas estuvieron organizadas en decenas de reinos con capitales propias, dinastías, escritura y guerra. El desciframiento permitió a Simon Martin y Nikolai Grube reconstruir historias dinásticas y, sobre todo, relaciones de jerarquía entre reinos, con redes de subordinación encabezadas en distintos momentos por Calakmul y por Tikal (Martin y Grube, 2000). Robert Sharer y Loa Traxler ofrecen la síntesis arqueológica amplia (Sharer y Traxler, 2006).
 
-La pregunta fiscal se responde aquí a otra escala: tributo y trabajo movilizados por cortes reales, control de bienes de prestigio y de rutas, con un alcance limitado por la competencia. El orden se sostenía con una legitimidad dinástica muy ligada a la persona del gobernante, lo que ayuda a entender la fragilidad política del Clásico terminal, tema de C107. Y recuerda que la fuente escrita nativa tiene su propio sesgo: los monumentos celebran a reyes y callan derrotas propias.
+La pregunta fiscal se responde aquí a otra escala: tributo y trabajo movilizados por cortes reales, control de bienes de prestigio y de rutas, con un alcance limitado por la competencia. El orden se sostenía con una legitimidad dinástica muy ligada a la persona del gobernante, lo que ayuda a entender la fragilidad política del Clásico terminal, tema de [C107](../B14-guerra-revolucion-y-colapso/C107-colapso.md). Y recuerda que la fuente escrita nativa tiene su propio sesgo: los monumentos celebran a reyes y callan derrotas propias.
 
 ### Fuentes: tres archivos y sus sesgos
 
@@ -141,7 +129,7 @@ Hay una variable de orden que la contabilidad de jornadas no registra y que resu
 
 En los Andes no existía una regla de primogenitura, y la disputa armada entre candidatos era un modo recurrente de resolver la sucesión. Además, el patrimonio de un Inca muerto permanecía vinculado a su grupo de descendientes y al culto de su cuerpo, de manera que cada nuevo gobernante necesitaba construir recursos propios, un arreglo que algunos autores han relacionado con la presión expansiva. La guerra entre Huáscar y Atahualpa, abierta tras la muerte de Huayna Cápac en un contexto de epidemia, dejó al Estado dividido en el momento preciso de la llegada de Pizarro.
 
-Para la comparación, esto sugiere añadir a la ficha de cada sistema tres campos: quién podía aspirar legítimamente, quién decidía y qué ocurría con la coalición fiscal durante la transición. Son observables, al menos en parte, y permiten formular una hipótesis que conecta este caso con la duración de gobernantes de C092 y con los golpes de C106: cuanto más dependa la extracción de compromisos personales con el gobernante vigente, mayor debería ser la caída de recursos asociada a una sucesión disputada.
+Para la comparación, esto sugiere añadir a la ficha de cada sistema tres campos: quién podía aspirar legítimamente, quién decidía y qué ocurría con la coalición fiscal durante la transición. Son observables, al menos en parte, y permiten formular una hipótesis que conecta este caso con la duración de gobernantes de [C092](../B11-historia-comparada-america-latina-y-chile/C092-el-mundo-islamico-e-ibn-jaldun-puesto-a-prueba.md) y con los golpes de [C106](../B14-guerra-revolucion-y-colapso/C106-golpes-de-estado-y-quiebre-democratico.md): cuanto más dependa la extracción de compromisos personales con el gobernante vigente, mayor debería ser la caída de recursos asociada a una sucesión disputada.
 
 ## 🧮 Ejemplo trabajado
 
@@ -219,7 +207,7 @@ Chile fue la frontera sur del Tawantinsuyu, y eso lo hace un laboratorio para el
 
 Ese gradiente invita a un diseño concreto: codificar, valle por valle, indicadores de infraestructura imperial, cambio en la producción local, presencia de poblaciones trasladadas y dataciones, y preguntar qué variables —densidad previa, minería, distancia, tipo de organización política local— predicen la intensidad del dominio. La predicción del argumento de la fricción es que el control territorial decaiga con la distancia; la predicción de un argumento por recursos es que forme islas alrededor de minas.
 
-Hay además una lección para las series coloniales chilenas. Cuando documentos españoles del siglo XVI hablan de «caciques», «pueblos de indios» o tributos que se daban al Inca, están traduciendo arreglos previos a categorías útiles para repartir encomiendas. Usarlos para reconstruir la organización prehispánica sin ese filtro proyecta hacia atrás la sociedad que la encomienda estaba creando. El tratamiento de las comunidades descendientes y de su derecho a intervenir en esta reconstrucción es materia de C094.
+Hay además una lección para las series coloniales chilenas. Cuando documentos españoles del siglo XVI hablan de «caciques», «pueblos de indios» o tributos que se daban al Inca, están traduciendo arreglos previos a categorías útiles para repartir encomiendas. Usarlos para reconstruir la organización prehispánica sin ese filtro proyecta hacia atrás la sociedad que la encomienda estaba creando. El tratamiento de las comunidades descendientes y de su derecho a intervenir en esta reconstrucción es materia de [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md).
 
 ## 🛠️ Taller y ejercicios
 

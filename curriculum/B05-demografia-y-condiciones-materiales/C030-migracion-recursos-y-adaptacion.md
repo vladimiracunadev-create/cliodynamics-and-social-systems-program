@@ -23,40 +23,6 @@
 > **Al terminar vas a poder** evaluar una afirmación sobre migración distinguiendo volumen, selección y efecto, y separando el movimiento elegido del forzado.
 <!-- /intro -->
 
-## 🎯 Propósito
-
-Cuando las condiciones materiales se deterioran, las personas no tienen una sola respuesta disponible. Pueden trabajar más horas, cambiar de cultivo, postergar el matrimonio, endeudarse, organizarse, protestar o irse. La migración es una de esas respuestas, y ocupa un lugar peculiar en la explicación histórica: se la ha tratado como válvula que alivia las crisis, como mecha que las enciende y como síntoma que las delata. Las tres lecturas pueden documentarse con casos, lo que debería volvernos cautelosos con cualquiera de ellas.
-
-La decisión de investigación que esta clase habilita es **evaluar una afirmación que vincule presión sobre los recursos, migración y un resultado social, separando tres preguntas: cuánta gente se movió, quiénes se movieron y qué habría ocurrido sin el movimiento**. La primera es contable y se resuelve con la ecuación compensadora de C025 y sus variantes. La segunda es un problema de selección y cambia la interpretación de casi todas las comparaciones entre migrantes y no migrantes. La tercera es un problema causal, con contrafactuales en origen y en destino.
-
-Esta clase cierra el bloque sobre la transición demográfica chilena. Reúne la contabilidad (C025), las edades (C026), las ciudades (C027), los shocks sanitarios (C028) y el trabajo (C029), y añade el componente más volátil de la población. Al terminar deberías poder completar la ficha demográfica de una provincia chilena en dos fechas y escribir, con la sobriedad debida, qué papel pudo tener el movimiento de personas en su historia. Deberías poder hacerlo, además, sin tratar a quienes se movieron como un fluido ni como una amenaza.
-
-## 📋 Resultados de aprendizaje
-
-Al finalizar la clase podrás:
-
-1. **Distinguir** flujos, stocks de personas nacidas en otro lugar y saldos netos, y decir qué fuente observa cada uno.
-2. **Estimar** la migración neta de una cohorte por el método de razones de supervivencia intercensal, con análisis de sensibilidad.
-3. **Comparar** las principales teorías de la migración por sus predicciones y no solo por su vocabulario.
-4. **Identificar** el sesgo de selección en comparaciones entre migrantes y no migrantes y reproducirlo en una simulación.
-5. **Presentar** un debate empírico sobre efectos de la inmigración en los salarios, con las razones técnicas del desacuerdo.
-6. **Evaluar** explicaciones ambientales o malthusianas de la migración distinguiendo presión, capacidad y alternativas.
-7. **Redactar** la sección migratoria de una ficha demográfica con definiciones, incertidumbre y cuidado ético.
-
-**Prerrequisitos:** demografía histórica (C025), estructura por edades (C026), urbanización y movilidad (C027) y trabajo, capital humano y empleo (C029). Ayuda conocer los diseños cuasiexperimentales (C078) y la ética de la investigación histórica (C006).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: tres movimientos en el Chile de la transición | 20 |
-| 2 | Conceptos: flujo y stock, selección, redes, salida y voz, adaptación | 25 |
-| 3 | Desarrollo: teorías, mecanismos, medición, efectos y frontera | 45 |
-| 4 | Ejemplo trabajado: una cohorte que falta | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: entrega de la ficha demográfica del bloque | 15 |
-| Práctica | Simulación de selección en Python, taller y ejercicios | 120 |
-
 ## 🏛️ Caso de apertura
 
 Considera tres movimientos de población ocurridos en Chile dentro de un mismo siglo.
@@ -70,6 +36,28 @@ El tercero es el ciclo salitrero. Decenas de miles de trabajadores, chilenos del
 Ahora lee esta frase de un manuscrito ficticio: «La presión demográfica sobre la tierra produjo migración, y la migración funcionó como válvula de escape que postergó la crisis social chilena». Prueba aplicarla a cada uno de los tres casos. En el primero no hay presión demográfica local que alivie nada. En el segundo, la escasez de tierra para los mapuches fue *producida* por la conquista y el despojo, de modo que tratarla como presión demográfica invierte la causalidad. En el tercero hay algo parecido a una válvula durante los auges y algo parecido a una bomba de retorno durante las crisis.
 
 Una misma frase general resulta inaplicable, equívoca y ambivalente en tres casos del mismo país. Antes de seguir, anota qué información pedirías sobre cada movimiento para poder decir algo causal: quiénes podían irse, quiénes no, con qué costo y con qué alternativa.
+
+## 🎯 Propósito
+
+Cuando las condiciones materiales se deterioran, las personas no tienen una sola respuesta disponible. Pueden trabajar más horas, cambiar de cultivo, postergar el matrimonio, endeudarse, organizarse, protestar o irse. La migración es una de esas respuestas, y ocupa un lugar peculiar en la explicación histórica: se la ha tratado como válvula que alivia las crisis, como mecha que las enciende y como síntoma que las delata. Las tres lecturas pueden documentarse con casos, lo que debería volvernos cautelosos con cualquiera de ellas.
+
+La decisión de investigación que esta clase habilita es **evaluar una afirmación que vincule presión sobre los recursos, migración y un resultado social, separando tres preguntas: cuánta gente se movió, quiénes se movieron y qué habría ocurrido sin el movimiento**. La primera es contable y se resuelve con la ecuación compensadora de [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) y sus variantes. La segunda es un problema de selección y cambia la interpretación de casi todas las comparaciones entre migrantes y no migrantes. La tercera es un problema causal, con contrafactuales en origen y en destino.
+
+Esta clase cierra el bloque sobre la transición demográfica chilena. Reúne la contabilidad ([C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md)), las edades ([C026](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md)), las ciudades ([C027](../B05-demografia-y-condiciones-materiales/C027-urbanizacion-y-movilidad.md)), los shocks sanitarios ([C028](../B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md)) y el trabajo ([C029](../B05-demografia-y-condiciones-materiales/C029-trabajo-capital-humano-y-empleo.md)), y añade el componente más volátil de la población. Al terminar deberías poder completar la ficha demográfica de una provincia chilena en dos fechas y escribir, con la sobriedad debida, qué papel pudo tener el movimiento de personas en su historia. Deberías poder hacerlo, además, sin tratar a quienes se movieron como un fluido ni como una amenaza.
+
+## 📋 Resultados de aprendizaje
+
+Al finalizar la clase podrás:
+
+1. **Distinguir** flujos, stocks de personas nacidas en otro lugar y saldos netos, y decir qué fuente observa cada uno.
+2. **Estimar** la migración neta de una cohorte por el método de razones de supervivencia intercensal, con análisis de sensibilidad.
+3. **Comparar** las principales teorías de la migración por sus predicciones y no solo por su vocabulario.
+4. **Identificar** el sesgo de selección en comparaciones entre migrantes y no migrantes y reproducirlo en una simulación.
+5. **Presentar** un debate empírico sobre efectos de la inmigración en los salarios, con las razones técnicas del desacuerdo.
+6. **Evaluar** explicaciones ambientales o malthusianas de la migración distinguiendo presión, capacidad y alternativas.
+7. **Redactar** la sección migratoria de una ficha demográfica con definiciones, incertidumbre y cuidado ético.
+
+**Prerrequisitos:** demografía histórica ([C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md)), estructura por edades ([C026](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md)), urbanización y movilidad ([C027](../B05-demografia-y-condiciones-materiales/C027-urbanizacion-y-movilidad.md)) y trabajo, capital humano y empleo ([C029](../B05-demografia-y-condiciones-materiales/C029-trabajo-capital-humano-y-empleo.md)). Ayuda conocer los diseños cuasiexperimentales ([C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md)) y la ética de la investigación histórica ([C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md)).
 
 ## 🧩 Conceptos clave
 
@@ -116,7 +104,7 @@ flowchart TD
     I --> M[Protesta, deterioro o dependencia]
 ```
 
-Tres nodos merecen comentario. El nodo `B` obliga a preguntar de dónde viene la escasez, porque la misma cantidad de hectáreas por familia puede resultar de generaciones de partición hereditaria o de un remate de tierras. El nodo `E` recoge la objeción de Ester Boserup a Malthus, que C111 desarrolla: la presión puede inducir intensificación. Y el nodo `I` es el que más se olvida: quienes peor están pueden ser precisamente quienes no logran irse. Si eso ocurre, las regiones más golpeadas mostrarán poca emigración, y un análisis que use la emigración como indicador de sufrimiento leerá el mapa al revés.
+Tres nodos merecen comentario. El nodo `B` obliga a preguntar de dónde viene la escasez, porque la misma cantidad de hectáreas por familia puede resultar de generaciones de partición hereditaria o de un remate de tierras. El nodo `E` recoge la objeción de Ester Boserup a Malthus, que [C111](../B15-clima-ecologia-y-energia/C111-trampas-maltusianas-y-la-respuesta-de-boserup.md) desarrolla: la presión puede inducir intensificación. Y el nodo `I` es el que más se olvida: quienes peor están pueden ser precisamente quienes no logran irse. Si eso ocurre, las regiones más golpeadas mostrarán poca emigración, y un análisis que use la emigración como indicador de sufrimiento leerá el mapa al revés.
 
 ### Medición: cómo se cuenta a quien se fue
 
@@ -126,7 +114,7 @@ Hay cuatro familias de métodos, con errores distintos.
 
 **Preguntas censales sobre lugar de nacimiento o residencia anterior.** Observan stocks de personas vivas y presentes en la fecha censal. No ven retornos anteriores al censo, muertes en destino ni traslados múltiples.
 
-**Residuo de la ecuación compensadora.** Da el saldo total y hereda los errores de censos y registros vitales, como se demostró en C025.
+**Residuo de la ecuación compensadora.** Da el saldo total y hereda los errores de censos y registros vitales, como se demostró en [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md).
 
 **Razones de supervivencia intercensal.** Es la variante por edad del residuo, y suele ser la más útil en historia. Se toma a una cohorte en el primer censo, se le aplica la probabilidad de sobrevivir hasta el segundo y se compara el número esperado con el observado diez años después, cuando la cohorte tiene diez años más:
 
@@ -134,7 +122,7 @@ $$
 \widehat{M}_{a}=P_{a+10,\,t+10}-S_a\,P_{a,\,t},
 $$
 
-donde $S_a$ es la razón de supervivencia de la edad $a$ a la edad $a+10$, tomada de una tabla de vida o de la población nacional si puede considerarse aproximadamente cerrada. El método no necesita nacimientos, porque sigue a personas ya nacidas, y permite ver la firma por edad de la migración. Sus puntos débiles son la elección de $S_a$, la diferencia de cobertura censal por edad y la mala declaración de edades discutida en C026. El manual de Preston, Heuveline y Guillot presenta el marco general de estas estimaciones (Preston, Heuveline y Guillot, 2001).
+donde $S_a$ es la razón de supervivencia de la edad $a$ a la edad $a+10$, tomada de una tabla de vida o de la población nacional si puede considerarse aproximadamente cerrada. El método no necesita nacimientos, porque sigue a personas ya nacidas, y permite ver la firma por edad de la migración. Sus puntos débiles son la elección de $S_a$, la diferencia de cobertura censal por edad y la mala declaración de edades discutida en [C026](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md). El manual de Preston, Heuveline y Guillot presenta el marco general de estas estimaciones (Preston, Heuveline y Guillot, 2001).
 
 ### Efectos: válvulas, salarios y un desacuerdo instructivo
 
@@ -148,11 +136,11 @@ Sobre efectos en destino, el desacuerdo más estudiado se refiere a la llegada a
 
 Una parte creciente de la literatura vincula migración con sequías, inundaciones y cambio climático, y la tentación de la explicación directa es fuerte. Richard Black y colaboradores propusieron un marco que ha resultado influyente: el cambio ambiental actúa sobre la migración principalmente alterando factores económicos, sociales, políticos y demográficos que ya la impulsan, y su efecto neto puede ser de cualquier signo, puesto que un mismo deterioro puede aumentar el deseo de partir y destruir los medios para hacerlo (Black et al., 2011).
 
-Para la historia, el marco se traduce en una disciplina de diseño. Ante una sequía seguida de emigración hay que establecer que la emigración superó la que habría ocurrido sin sequía, que el canal propuesto (cosechas, precios, empleo) se movió en la dirección requerida y que las zonas con sequía similar y distinta estructura de propiedad o de apoyo estatal respondieron de manera diferente. Los problemas de reconstrucción ambiental se tratan en C110 y la evidencia sobre sequías y conflicto en C113.
+Para la historia, el marco se traduce en una disciplina de diseño. Ante una sequía seguida de emigración hay que establecer que la emigración superó la que habría ocurrido sin sequía, que el canal propuesto (cosechas, precios, empleo) se movió en la dirección requerida y que las zonas con sequía similar y distinta estructura de propiedad o de apoyo estatal respondieron de manera diferente. Los problemas de reconstrucción ambiental se tratan en [C110](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md) y la evidencia sobre sequías y conflicto en [C113](../B15-clima-ecologia-y-energia/C113-sequias-cosechas-y-conflicto.md).
 
 ### Frontera: migración en los modelos cliodinámicos
 
-En los modelos estructural-demográficos de B08, la migración aparece de varias maneras: como alivio de la presión poblacional sobre los salarios, como componente del potencial de movilización en ciudades receptoras y como salida para aspirantes a posiciones de élite. En modelos de dinámica de sistemas como los de B09 suele entrar como un flujo que responde a una diferencia entre regiones, con una elasticidad constante.
+En los modelos estructural-demográficos de [B08](../B08-teoria-estructural-demografica/README.md), la migración aparece de varias maneras: como alivio de la presión poblacional sobre los salarios, como componente del potencial de movilización en ciudades receptoras y como salida para aspirantes a posiciones de élite. En modelos de dinámica de sistemas como los de [B09](../B09-dinamica-de-sistemas-y-simulacion/README.md) suele entrar como un flujo que responde a una diferencia entre regiones, con una elasticidad constante.
 
 Lo aprendido en esta clase sugiere tres exigencias para esos modelos. Primera, la elasticidad no debería ser simétrica ni monótona: la capacidad de partir puede caer cuando el deterioro es severo. Segunda, la composición importa: si parten los jóvenes, la región de origen envejece y la de destino rejuvenece, con efectos sobre cualquier variable que dependa de la estructura por edades. Tercera, el desplazamiento coercitivo debe entrar como decisión de un actor con poder, porque modelarlo como respuesta de equilibrio atribuye a las víctimas la causalidad de su propia expulsión. Un modelo puede ser matemáticamente correcto y contener ese error en la definición de una flecha.
 
@@ -187,7 +175,7 @@ $$
 
 una pérdida neta de 2.800 personas, equivalente a 14 % de la cohorte inicial. La mortalidad da cuenta de 1.400 de las 4.200 personas que «faltan»; el resto se atribuye a migración neta.
 
-**Paso 4. Variar la supervivencia.** Con $S=0{,}90$ se esperan 18.000 y el saldo es $-2\,200$; con $S=0{,}95$ se esperan 19.000 y el saldo es $-3\,200$. El signo es robusto al rango de mortalidad y la magnitud varía en mil personas. A diferencia del caso de Río Sintético en C025, aquí la conclusión cualitativa sobrevive, porque al seguir una cohorte ya nacida desaparece la incertidumbre sobre los nacimientos.
+**Paso 4. Variar la supervivencia.** Con $S=0{,}90$ se esperan 18.000 y el saldo es $-2\,200$; con $S=0{,}95$ se esperan 19.000 y el saldo es $-3\,200$. El signo es robusto al rango de mortalidad y la magnitud varía en mil personas. A diferencia del caso de Río Sintético en [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md), aquí la conclusión cualitativa sobrevive, porque al seguir una cohorte ya nacida desaparece la incertidumbre sobre los nacimientos.
 
 **Paso 5. Añadir cobertura censal diferencial.** Supón que el censo final omitió entre 0 % y 8 % de las personas de 20–29 años, un grupo móvil, y que el inicial fue completo para los de 10–19. El número verdadero en el censo final está entre 15.800 y $15\,800/0{,}92\approx 17\,174$. Combinando los extremos,
 
@@ -262,7 +250,7 @@ América Latina ha sido, en momentos distintos, gran región receptora, gran reg
 
 Chile recibió comparativamente poca inmigración europea frente a sus vecinos atlánticos: hacia comienzos del siglo XX los nacidos en el extranjero representaban del orden de 4 % de la población. Esa proporción descendió durante buena parte del siglo y cambió de escala recientemente: el censo de 2017 registró alrededor de 750.000 personas nacidas fuera del país, y el de 2024 alrededor de 1,6 millones, cerca de 9 % de la población. Entre ambos momentos cambiaron también los orígenes, con un peso grande de Venezuela, Perú, Colombia, Haití y Bolivia.
 
-Tres advertencias para investigar estos procesos. La primera es distinguir migración de despojo. La historia mapuche posterior a la ocupación incluye una fuerte migración hacia las ciudades, y describirla como respuesta a la escasez de tierra sin nombrar el origen de esa escasez es un error causal además de ético (Bengoa, 1985). Quién define las categorías y controla los datos sobre pueblos originarios se discute en C094.
+Tres advertencias para investigar estos procesos. La primera es distinguir migración de despojo. La historia mapuche posterior a la ocupación incluye una fuerte migración hacia las ciudades, y describirla como respuesta a la escasez de tierra sin nombrar el origen de esa escasez es un error causal además de ético (Bengoa, 1985). Quién define las categorías y controla los datos sobre pueblos originarios se discute en [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md).
 
 La segunda es incorporar el exilio. Tras el golpe de 1973 salieron de Chile personas perseguidas, en números sobre los que las estimaciones difieren ampliamente. Un saldo demográfico no distingue a un exiliado de un trabajador que aceptó un contrato, y para cualquier pregunta política esa distinción lo es todo.
 
@@ -270,7 +258,7 @@ La tercera es la protección de personas vivas. Los microdatos sobre migración 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): cerrar la ficha demográfica.** Este taller entrega el producto del bloque. Reúnan la ficha iniciada en C025 y complétenla para su provincia o región en dos fechas: población y cambio intercensal con cobertura; estructura por edades con denominadores; fracción urbana con definición; mayor crisis de mortalidad documentable; estructura ocupacional con definición de trabajo, y, desde hoy, migración neta de al menos una cohorte por razones de supervivencia con análisis de sensibilidad. Cierren con una página titulada «Lo que esta ficha no permite afirmar». Intercámbienla con otra pareja, que debe verificar a mano tres cifras elegidas por ella y señalar la frase con mayor distancia entre fuente y conclusión.
+**Taller (120 minutos, en parejas): cerrar la ficha demográfica.** Este taller entrega el producto del bloque. Reúnan la ficha iniciada en [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) y complétenla para su provincia o región en dos fechas: población y cambio intercensal con cobertura; estructura por edades con denominadores; fracción urbana con definición; mayor crisis de mortalidad documentable; estructura ocupacional con definición de trabajo, y, desde hoy, migración neta de al menos una cohorte por razones de supervivencia con análisis de sensibilidad. Cierren con una página titulada «Lo que esta ficha no permite afirmar». Intercámbienla con otra pareja, que debe verificar a mano tres cifras elegidas por ella y señalar la frase con mayor distancia entre fuente y conclusión.
 
 **Ejercicio 1 (básico).** Dos provincias ficticias tienen 100.000 habitantes. En diez años, a la primera llegan 3.000 personas y se van 2.000; a la segunda llegan 40.000 y se van 39.000. Calcula el saldo y la tasa de recambio (entradas más salidas, sobre la población). Discute qué diría un análisis basado solo en saldos.
 
@@ -286,7 +274,7 @@ Ambas tienen saldo de $+1\,000$. El recambio es de 5 % en la primera y de 79 % e
 <details>
 <summary>Solución</summary>
 
-Una respuesta posible. Vivienda: viviendas terminadas en el periodo por cada mil nuevos residentes; induce a error si no distingue precio. Educación: matriculados por aula disponible; induce a error si se abren aulas sin docentes. Salud: horas médicas de atención primaria por mil habitantes; induce a error si el denominador usa el censo anterior a la llegada. Trabajo: tasa de ocupación por lugar de nacimiento y sexo; induce a error si mejora por desaliento de otros grupos o ignora informalidad, según lo visto en C029. Una buena respuesta agrega quién carga con los costos de cada déficit.
+Una respuesta posible. Vivienda: viviendas terminadas en el periodo por cada mil nuevos residentes; induce a error si no distingue precio. Educación: matriculados por aula disponible; induce a error si se abren aulas sin docentes. Salud: horas médicas de atención primaria por mil habitantes; induce a error si el denominador usa el censo anterior a la llegada. Trabajo: tasa de ocupación por lugar de nacimiento y sexo; induce a error si mejora por desaliento de otros grupos o ignora informalidad, según lo visto en [C029](../B05-demografia-y-condiciones-materiales/C029-trabajo-capital-humano-y-empleo.md). Una buena respuesta agrega quién carga con los costos de cada déficit.
 
 </details>
 

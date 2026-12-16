@@ -23,13 +23,23 @@
 > **Al terminar vas a poder** explicar la cooperación condicional, por qué puede haber más de un equilibrio y por qué quitar la causa de un deterioro no siempre lo revierte.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Pagar el pasaje en un bus urbano es un problema de cooperación casi puro. El servicio se financia en parte con lo que pagan los usuarios. Cada usuario individual que deja de pagar no altera perceptiblemente el servicio y ahorra dinero. La fiscalización es cara e intermitente. Si el razonamiento de cada uno fuera solo ese, nadie pagaría. Durante mucho tiempo y en muchas ciudades, la gran mayoría paga.
+
+En Santiago de Chile, la evasión en los buses del sistema de transporte público ha sido alta y muy variable desde la implementación de Transantiago en 2007. Las mediciones del Directorio de Transporte Público Metropolitano han registrado durante años tasas del orden de un cuarto de los pasajeros o más (por ejemplo, [23,7 % a fines de 2017](https://www.t13.cl/noticia/nacional/la-evasion-del-transantiago-baja-109-puntos-2017-y-se-ubica-237), [32,7 % a fines de 2019](https://www.pauta.cl/actualidad/2020/02/27/ministerio-transportes-evasion-transantiago-32-7-por-ciento-estallido-18-o.html) y [44 % en el segundo semestre de 2022](https://www.emol.com/noticias/Nacional/2023/03/28/1090543/evasion-buses-llego-al-44.html)), con fluctuaciones considerables: a fines de 2016 había llegado a 34,6 %, antes del estallido social de octubre de 2019 y de la pandemia. En octubre de 2019, además, las evasiones colectivas del pasaje del Metro protagonizadas por estudiantes secundarios, tras un alza de tarifa, fueron el preludio de una de las crisis políticas más profundas de la historia reciente del país.
+
+El episodio admite al menos cuatro lecturas. **Incentivos:** subió el precio o bajó la probabilidad efectiva de sanción, y más personas encontraron conveniente no pagar. **Preferencias:** cambió lo que la gente considera justo, y pagar por un servicio percibido como malo o por un orden percibido como abusivo dejó de parecer obligatorio. **Expectativas:** ver a otros evadir sin consecuencias cambió lo que cada persona cree que hacen y esperan los demás, sin que cambiaran mucho sus valores. **Coordinación política:** la evasión colectiva dejó de ser ahorro y pasó a ser un acto de protesta, cuyo valor aumenta precisamente cuando lo hacen muchos.
+
+Cada lectura recomienda políticas distintas: fiscalizar, mejorar el servicio o la tarifa, restaurar la visibilidad del cumplimiento, o negociar. Un analista que no pueda separarlas elegirá según su temperamento. La clase construye las herramientas para hacerlo mejor, y conecta con la pregunta del bloque por su reverso: si millones de personas cooperan en parte porque creen que las demás lo harán, **la cooperación a gran escala es también una creencia a gran escala**.
+
 ## 🎯 Propósito
 
 Las clases anteriores del bloque preguntaron cómo llega a existir la cooperación a gran escala: por herencia cultural, por competencia entre grupos, por fronteras, por religión, por guerra, por capacidad de registrar. Esta última pregunta lo inverso: **¿cómo deja de existir?** Y, en particular, por qué puede deteriorarse de golpe después de parecer estable durante mucho tiempo, sin que las preferencias de la mayoría hayan cambiado gran cosa.
 
 La idea central es que gran parte de la cooperación humana es **condicional**: muchas personas cumplen mientras creen que suficientes otras cumplen. Si eso es así, la variable de estado relevante incluye las expectativas, y los sistemas con expectativas pueden tener más de un equilibrio. Una sociedad en que casi todos pagan sus impuestos y otra en que casi nadie lo hace pueden estar compuestas por personas parecidas.
 
-La decisión de investigación que habilita la clase es esta: ante un episodio de quiebre de la cooperación (evasión masiva, corrida, abandono de un bien común, ola de desobediencia), poder distinguir entre **un cambio de preferencias, un cambio de incentivos y un cambio de expectativas**, escribir qué observaría cada explicación y reconocer cuándo el relato de «pérdida de confianza» está renombrando el resultado en lugar de explicarlo. Con ello se cierra el caso conductor del bloque y se abre el camino hacia la guerra, la revolución y el colapso de B14.
+La decisión de investigación que habilita la clase es esta: ante un episodio de quiebre de la cooperación (evasión masiva, corrida, abandono de un bien común, ola de desobediencia), poder distinguir entre **un cambio de preferencias, un cambio de incentivos y un cambio de expectativas**, escribir qué observaría cada explicación y reconocer cuándo el relato de «pérdida de confianza» está renombrando el resultado en lugar de explicarlo. Con ello se cierra el caso conductor del bloque y se abre el camino hacia la guerra, la revolución y el colapso de [B14](../B14-guerra-revolucion-y-colapso/README.md).
 
 ## 📋 Resultados de aprendizaje
 
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Detectar** circularidad en explicaciones por pérdida de confianza o de capital social.
 7. **Redactar** un diagnóstico de un episodio latinoamericano separando preferencias, incentivos y expectativas.
 
-**Prerrequisitos:** legitimidad, confianza y cohesión (C038), teoría de juegos y cooperación (C057), no linealidad y bifurcación (C052) y las clases C095 y C096 de este bloque.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el torniquete | 20 |
-| 2 | Conceptos: normas, condicionalidad, umbrales | 25 |
-| 3 | Desarrollo: laboratorio, modelos, instituciones, rivales | 50 |
-| 4 | Ejemplo trabajado: un umbral que se mueve | 25 |
-| 5 | Balance y lectura latinoamericana | 20 |
-| 6 | Cierre: síntesis del bloque | 10 |
-| Práctica | Simulación en Python y diagnóstico de un caso | 120 |
-
-## 🏛️ Caso de apertura
-
-Pagar el pasaje en un bus urbano es un problema de cooperación casi puro. El servicio se financia en parte con lo que pagan los usuarios. Cada usuario individual que deja de pagar no altera perceptiblemente el servicio y ahorra dinero. La fiscalización es cara e intermitente. Si el razonamiento de cada uno fuera solo ese, nadie pagaría. Durante mucho tiempo y en muchas ciudades, la gran mayoría paga.
-
-En Santiago de Chile, la evasión en los buses del sistema de transporte público ha sido alta y muy variable desde la implementación de Transantiago en 2007. Las mediciones del Directorio de Transporte Público Metropolitano han registrado durante años tasas del orden de un cuarto de los pasajeros o más (por ejemplo, [23,7 % a fines de 2017](https://www.t13.cl/noticia/nacional/la-evasion-del-transantiago-baja-109-puntos-2017-y-se-ubica-237), [32,7 % a fines de 2019](https://www.pauta.cl/actualidad/2020/02/27/ministerio-transportes-evasion-transantiago-32-7-por-ciento-estallido-18-o.html) y [44 % en el segundo semestre de 2022](https://www.emol.com/noticias/Nacional/2023/03/28/1090543/evasion-buses-llego-al-44.html)), con fluctuaciones considerables: a fines de 2016 había llegado a 34,6 %, antes del estallido social de octubre de 2019 y de la pandemia. En octubre de 2019, además, las evasiones colectivas del pasaje del Metro protagonizadas por estudiantes secundarios, tras un alza de tarifa, fueron el preludio de una de las crisis políticas más profundas de la historia reciente del país.
-
-El episodio admite al menos cuatro lecturas. **Incentivos:** subió el precio o bajó la probabilidad efectiva de sanción, y más personas encontraron conveniente no pagar. **Preferencias:** cambió lo que la gente considera justo, y pagar por un servicio percibido como malo o por un orden percibido como abusivo dejó de parecer obligatorio. **Expectativas:** ver a otros evadir sin consecuencias cambió lo que cada persona cree que hacen y esperan los demás, sin que cambiaran mucho sus valores. **Coordinación política:** la evasión colectiva dejó de ser ahorro y pasó a ser un acto de protesta, cuyo valor aumenta precisamente cuando lo hacen muchos.
-
-Cada lectura recomienda políticas distintas: fiscalizar, mejorar el servicio o la tarifa, restaurar la visibilidad del cumplimiento, o negociar. Un analista que no pueda separarlas elegirá según su temperamento. La clase construye las herramientas para hacerlo mejor, y conecta con la pregunta del bloque por su reverso: si millones de personas cooperan en parte porque creen que las demás lo harán, **la cooperación a gran escala es también una creencia a gran escala**.
+**Prerrequisitos:** legitimidad, confianza y cohesión ([C038](../B07-instituciones-cohesion-y-poder/C038-legitimidad-confianza-y-cohesion.md)), teoría de juegos y cooperación ([C057](../B10-agentes-redes-e-inteligencia-artificial/C057-teoria-de-juegos-y-cooperacion.md)), no linealidad y bifurcación ([C052](../B09-dinamica-de-sistemas-y-simulacion/C052-no-linealidad-bifurcacion-y-caos.md)) y las clases [C095](../B13-evolucion-cultural-y-seleccion-multinivel/C095-herencia-cultural-y-modelos-de-transmision.md) y [C096](../B13-evolucion-cultural-y-seleccion-multinivel/C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md) de este bloque.
 
 ## 🧩 Conceptos clave
 
@@ -109,7 +97,7 @@ $$
 
 y los equilibrios son los puntos fijos $r=F(r)$. Un equilibrio es estable si $F$ cruza la diagonal con pendiente menor que uno e inestable si la cruza con pendiente mayor que uno. Con una $F$ en forma de S puede haber tres: uno bajo estable, uno intermedio inestable y uno alto estable.
 
-De ahí salen tres consecuencias que la historia social conoce bien. La primera: **el agregado no revela las preferencias**; dos poblaciones con distribuciones de umbrales casi idénticas pueden terminar una en calma y otra en rebelión. La segunda: cambios pequeños y graduales pueden eliminar el equilibrio bajo y producir un salto, que es la bifurcación de pliegue estudiada en C052. La tercera: **histéresis**, porque revertir la causa que provocó el salto no devuelve al sistema a su estado anterior.
+De ahí salen tres consecuencias que la historia social conoce bien. La primera: **el agregado no revela las preferencias**; dos poblaciones con distribuciones de umbrales casi idénticas pueden terminar una en calma y otra en rebelión. La segunda: cambios pequeños y graduales pueden eliminar el equilibrio bajo y producir un salto, que es la bifurcación de pliegue estudiada en [C052](../B09-dinamica-de-sistemas-y-simulacion/C052-no-linealidad-bifurcacion-y-caos.md). La tercera: **histéresis**, porque revertir la causa que provocó el salto no devuelve al sistema a su estado anterior.
 
 ```mermaid
 flowchart TD
@@ -146,9 +134,9 @@ Hay además un problema de circularidad. «La cooperación colapsó porque se pe
 
 La posición rival más fuerte viene de dos lados. Desde la economía institucional se puede sostener que la llamada cooperación condicional es, fuera del laboratorio, interés propio bajo interacción repetida, reputación y sanción esperada, y que hablar de normas añade poco. Desde la propia economía experimental, Guala ha argumentado que la evidencia de castigo costoso en el laboratorio se ha extrapolado en exceso a la cooperación real: en los registros etnográficos e históricos la sanción material costosa e individual parece rara, y la cooperación se sostiene con mecanismos de bajo costo como el chisme, la exclusión y la delegación (Guala, 2012). La distinción importa para la historia, porque cambia qué hay que buscar en el archivo.
 
-Una segunda variante desplaza el foco hacia **los choques que aumentan la cooperación**: guerras o desastres que elevan la participación comunitaria. Ello conecta con C096 y C097, porque un mismo choque puede elevar la cooperación hacia adentro y destruirla hacia afuera, de modo que «más cooperación» no es un resultado completo sin decir entre quiénes. Un diseño que solo mida la conducta hacia miembros del propio grupo puede contar como ganancia lo que es un cierre de filas.
+Una segunda variante desplaza el foco hacia **los choques que aumentan la cooperación**: guerras o desastres que elevan la participación comunitaria. Ello conecta con [C096](../B13-evolucion-cultural-y-seleccion-multinivel/C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md) y [C097](../B13-evolucion-cultural-y-seleccion-multinivel/C097-asabiya-y-la-teoria-de-la-frontera-metaetnica.md), porque un mismo choque puede elevar la cooperación hacia adentro y destruirla hacia afuera, de modo que «más cooperación» no es un resultado completo sin decir entre quiénes. Un diseño que solo mida la conducta hacia miembros del propio grupo puede contar como ganancia lo que es un cierre de filas.
 
-La frontera del campo está en pasar de modelos a predicciones. La literatura de señales de alerta temprana, tratada en C087, sugiere que la cercanía a una bifurcación podría detectarse por recuperación cada vez más lenta tras perturbaciones pequeñas. Aplicado a series de cumplimiento, eso es una hipótesis atractiva y todavía poco validada. El riesgo de reconocer cascadas solo después de ocurridas, y de no contar las veces en que los mismos indicadores se encendieron sin que pasara nada, es alto.
+La frontera del campo está en pasar de modelos a predicciones. La literatura de señales de alerta temprana, tratada en [C087](../B09-dinamica-de-sistemas-y-simulacion/C087-senales-de-alerta-temprana-y-puntos-de-inflexion.md), sugiere que la cercanía a una bifurcación podría detectarse por recuperación cada vez más lenta tras perturbaciones pequeñas. Aplicado a series de cumplimiento, eso es una hipótesis atractiva y todavía poco validada. El riesgo de reconocer cascadas solo después de ocurridas, y de no contar las veces en que los mismos indicadores se encendieron sin que pasara nada, es alto.
 
 ## 🧮 Ejemplo trabajado
 
@@ -262,7 +250,7 @@ Lee la salida en orden. Alrededor de un tercio de las ciudades se estabiliza cer
 
 La región ha sido productora de teoría sobre este problema además de proveedora de casos. Larissa Adler de Lomnitz, antropóloga de larga trayectoria entre Chile y México, mostró con trabajo de campo en una barriada de Ciudad de México que la supervivencia de hogares sin seguridad económica descansaba en redes de intercambio recíproco, sostenidas por cercanía y por una **confianza** que ella trató como categoría analítica central, susceptible de construirse y de agotarse (Lomnitz, 1975). Su hallazgo anticipa una distinción crucial: cooperación densa hacia adentro y confianza escasa hacia instituciones y extraños pueden coexistir sin contradicción.
 
-Para Chile hay al menos tres campos de aplicación con datos. El primero es el **cumplimiento cotidiano**: evasión en transporte, licencias médicas impugnadas, mora en créditos, pago de cuotas en comités de agua potable rural. Estos últimos son instituciones de uso común en sentido estricto, miles de ellas, con variación en tamaño, edad y desempeño, y se prestan a un diagnóstico con los principios de Ostrom. El segundo es la **cooperación en emergencia**: ollas comunes en la crisis de los años ochenta y de nuevo en la pandemia, organización vecinal tras el terremoto de 2010, asuntos que conectan con C115. El tercero es el **quiebre político**: la secuencia de 1970 a 1973 y el estallido de 2019 invitan a la modelación por umbrales y exigen la máxima cautela, porque en el primer caso hubo actores armados, intervención extranjera y un golpe de Estado, hechos que una cascada de expectativas no explica.
+Para Chile hay al menos tres campos de aplicación con datos. El primero es el **cumplimiento cotidiano**: evasión en transporte, licencias médicas impugnadas, mora en créditos, pago de cuotas en comités de agua potable rural. Estos últimos son instituciones de uso común en sentido estricto, miles de ellas, con variación en tamaño, edad y desempeño, y se prestan a un diagnóstico con los principios de Ostrom. El segundo es la **cooperación en emergencia**: ollas comunes en la crisis de los años ochenta y de nuevo en la pandemia, organización vecinal tras el terremoto de 2010, asuntos que conectan con [C115](../B15-clima-ecologia-y-energia/C115-desastres-terremotos-y-capacidad-estatal-en-chile.md). El tercero es el **quiebre político**: la secuencia de 1970 a 1973 y el estallido de 2019 invitan a la modelación por umbrales y exigen la máxima cautela, porque en el primer caso hubo actores armados, intervención extranjera y un golpe de Estado, hechos que una cascada de expectativas no explica.
 
 En el resto de la región, las rondas campesinas peruanas, las juntas de acción comunal colombianas y los sistemas de cargos en comunidades mexicanas y andinas ofrecen variación en sanción, escala y relación con el Estado. Los experimentos de campo colombianos citados arriba muestran además que es posible llevar el instrumento del laboratorio a usuarios reales de recursos comunes, con resultados que corrigen la teoría.
 
@@ -379,7 +367,7 @@ El diagnóstico del taller se evalúa con esta rúbrica:
 - Bicchieri, C. (2006). *The Grammar of Society: The Nature and Dynamics of Social Norms*. Cambridge University Press. — Definición operativa de norma social. Leer el primer capítulo antes de diseñar una encuesta.
 - Cárdenas, J. C., Stranlund, J., Willis, C. (2000). *Local Environmental Control and Institutional Crowding-Out*. World Development. — Experimentos de campo en Colombia. Leer la comparación entre regulación externa y comunicación.
 - Guala, F. (2012). *Reciprocity: Weak or strong? What punishment experiments do (and do not) demonstrate*. Behavioral and Brain Sciences. — Crítica de la extrapolación desde el laboratorio. Leer con los comentarios que acompañan el artículo.
-- Lomnitz, L. A. (1975). *Cómo sobreviven los marginados*. Siglo XXI. — Redes de reciprocidad y confianza en una barriada mexicana. Leer los capítulos sobre intercambio y confianza con C038 al lado.
+- Lomnitz, L. A. (1975). *Cómo sobreviven los marginados*. Siglo XXI. — Redes de reciprocidad y confianza en una barriada mexicana. Leer los capítulos sobre intercambio y confianza con [C038](../B07-instituciones-cohesion-y-poder/C038-legitimidad-confianza-y-cohesion.md) al lado.
 
 ## 🔗 Navegación
 

@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** evaluar si alguien que explica una crisis con «se cruzó un umbral» o «fue caótico» está diciendo algo comprobable.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En 1991 Timur Kuran publicó un artículo sobre una pregunta que atormentaba a la ciencia política del momento: por qué la caída de los regímenes de Europa del Este en 1989 había tomado por sorpresa a casi todos, incluidos especialistas, gobernantes y los propios manifestantes (Kuran, 1991). Su respuesta combinaba la falsificación de preferencias —la gente oculta en público su rechazo al régimen— con un mecanismo de umbrales que Mark Granovetter había formalizado años antes (Granovetter, 1978).
+
+El ejemplo de Granovetter es de una economía notable. Cien personas están en una plaza. Cada una se sumará a un disturbio si ya participan al menos tantas otras como indica su umbral personal. Si los umbrales son 0, 1, 2, 3, y así hasta 99, el primero empieza solo, el segundo se suma porque hay uno, el tercero porque hay dos, y en poco tiempo participan los cien. Ahora cambia **una sola persona**: la que tenía umbral 1 pasa a tener umbral 2. El primero empieza, nadie más cumple su condición y el disturbio consiste en un individuo rompiendo una vidriera.
+
+Las dos poblaciones son casi indistinguibles. Tienen prácticamente el mismo umbral promedio, la misma dispersión, el mismo grado de descontento. Un periódico informaría, en el primer caso, que una multitud de radicales saqueó la plaza y, en el segundo, que un desequilibrado causó daños ante ciudadanos pacíficos. La inferencia desde el resultado agregado hacia las disposiciones de la gente falla por completo.
+
+El caso plantea la promesa y el peligro del bloque. La promesa: hay mecanismos que generan discontinuidades enormes a partir de diferencias pequeñas, de modo que no hace falta postular una causa del tamaño del efecto. El peligro: una vez que se admite esto, **cualquier** acontecimiento brusco puede explicarse después de ocurrido diciendo que se cruzó un umbral que nadie observó. Si el umbral solo se conoce porque hubo estallido, la explicación no prohíbe nada.
+
+Antes de seguir, escribe qué dato, obtenido *antes* de 1989 en cualquier país de la región, habría contado a favor o en contra de que ese país estuviera cerca de un umbral. Si no se te ocurre ninguno, has encontrado el problema central de la clase.
+
 ## 🎯 Propósito
 
 Tres palabras de esta clase han tenido un éxito retórico muy superior a su uso riguroso. Se dice que una crisis fue «no lineal» para indicar que sorprendió, que un año fue una «bifurcación» para indicar que fue importante y que la política es «caótica» para indicar que es desordenada. Ninguno de esos usos corresponde a lo que los términos significan, y la diferencia tiene consecuencias: cada concepto técnico hace predicciones distintas sobre qué se debería observar.
@@ -45,31 +57,7 @@ Al finalizar la clase podrás:
 6. **Contrastar** la hipótesis de bifurcación con los rivales de choque grande, tendencia acelerada y artefacto de medición.
 7. **Redactar** una afirmación histórica sobre umbrales con sus condiciones de refutación.
 
-**Prerrequisitos:** dinámica de sistemas (C049), integración numérica (C050) y equilibrios y estabilidad (C051). Es útil haber visto series temporales y validación (C024).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: la revolución que nadie vio venir | 20 |
-| 2 | Conceptos: umbral, bifurcación, histéresis, caos | 25 |
-| 3 | Desarrollo: silla-nodo, mapa logístico, Lyapunov, rivales | 45 |
-| 4 | Ejemplo trabajado: un pliegue en la participación en la protesta | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del peritaje | 15 |
-| Práctica | Diagramas de bifurcación en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-En 1991 Timur Kuran publicó un artículo sobre una pregunta que atormentaba a la ciencia política del momento: por qué la caída de los regímenes de Europa del Este en 1989 había tomado por sorpresa a casi todos, incluidos especialistas, gobernantes y los propios manifestantes (Kuran, 1991). Su respuesta combinaba la falsificación de preferencias —la gente oculta en público su rechazo al régimen— con un mecanismo de umbrales que Mark Granovetter había formalizado años antes (Granovetter, 1978).
-
-El ejemplo de Granovetter es de una economía notable. Cien personas están en una plaza. Cada una se sumará a un disturbio si ya participan al menos tantas otras como indica su umbral personal. Si los umbrales son 0, 1, 2, 3, y así hasta 99, el primero empieza solo, el segundo se suma porque hay uno, el tercero porque hay dos, y en poco tiempo participan los cien. Ahora cambia **una sola persona**: la que tenía umbral 1 pasa a tener umbral 2. El primero empieza, nadie más cumple su condición y el disturbio consiste en un individuo rompiendo una vidriera.
-
-Las dos poblaciones son casi indistinguibles. Tienen prácticamente el mismo umbral promedio, la misma dispersión, el mismo grado de descontento. Un periódico informaría, en el primer caso, que una multitud de radicales saqueó la plaza y, en el segundo, que un desequilibrado causó daños ante ciudadanos pacíficos. La inferencia desde el resultado agregado hacia las disposiciones de la gente falla por completo.
-
-El caso plantea la promesa y el peligro del bloque. La promesa: hay mecanismos que generan discontinuidades enormes a partir de diferencias pequeñas, de modo que no hace falta postular una causa del tamaño del efecto. El peligro: una vez que se admite esto, **cualquier** acontecimiento brusco puede explicarse después de ocurrido diciendo que se cruzó un umbral que nadie observó. Si el umbral solo se conoce porque hubo estallido, la explicación no prohíbe nada.
-
-Antes de seguir, escribe qué dato, obtenido *antes* de 1989 en cualquier país de la región, habría contado a favor o en contra de que ese país estuviera cerca de un umbral. Si no se te ocurre ninguno, has encontrado el problema central de la clase.
+**Prerrequisitos:** dinámica de sistemas ([C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md)), integración numérica ([C050](../B09-dinamica-de-sistemas-y-simulacion/C050-ecuaciones-diferenciales-y-euler.md)) y equilibrios y estabilidad ([C051](../B09-dinamica-de-sistemas-y-simulacion/C051-sistemas-acoplados-y-equilibrio.md)). Es útil haber visto series temporales y validación ([C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)).
 
 ## 🧩 Conceptos clave
 
@@ -103,7 +91,7 @@ $$
 
 Si $\mu>0$, hay dos equilibrios: $x=+\sqrt{\mu}$, estable, y $x=-\sqrt{\mu}$, inestable. Si $\mu$ disminuye, ambos se acercan. En $\mu=0$ se funden. Para $\mu<0$ no hay ningún equilibrio y $x$ cae sin detenerse.
 
-Lee lo que esto implica si $x$ es la capacidad de un Estado y $\mu$ una base fiscal que se erosiona lentamente. Durante décadas, $\mu$ baja y la capacidad de equilibrio baja poco a poco, sin nada alarmante. Luego, en un intervalo pequeño de $\mu$, el equilibrio deja de existir y la capacidad se desploma. **La causa fue gradual y el efecto fue súbito**, sin ningún choque. Además, la velocidad de retorno al equilibrio estable es $2\sqrt{\mu}$, que tiende a cero al acercarse al pliegue: el sistema se vuelve perezoso antes de caer. Ese hecho es la base de las señales de alerta temprana de C087.
+Lee lo que esto implica si $x$ es la capacidad de un Estado y $\mu$ una base fiscal que se erosiona lentamente. Durante décadas, $\mu$ baja y la capacidad de equilibrio baja poco a poco, sin nada alarmante. Luego, en un intervalo pequeño de $\mu$, el equilibrio deja de existir y la capacidad se desploma. **La causa fue gradual y el efecto fue súbito**, sin ningún choque. Además, la velocidad de retorno al equilibrio estable es $2\sqrt{\mu}$, que tiende a cero al acercarse al pliegue: el sistema se vuelve perezoso antes de caer. Ese hecho es la base de las señales de alerta temprana de [C087](../B09-dinamica-de-sistemas-y-simulacion/C087-senales-de-alerta-temprana-y-puntos-de-inflexion.md).
 
 Un ejemplo clásico con más estructura es el modelo de brotes del gusano del abeto de Ludwig, Jones y Holling (Ludwig et al., 1978), donde el bosque crece lentamente y, al cruzar cierta madurez, la población del insecto salta de un equilibrio bajo a uno de plaga. Marten Scheffer y colaboradores reunieron después evidencia de cambios de régimen de este tipo en lagos, arrecifes, desiertos y otros ecosistemas (Scheffer et al., 2001). En ecología, donde hay experimentos y réplicas, el concepto ha podido contrastarse de maneras que en historia rara vez están disponibles.
 
@@ -177,7 +165,7 @@ El **artefacto de medición** es el más humilde y uno de los más frecuentes: c
 
 ### Frontera: modelos con umbrales y datos
 
-La investigación actual sobre protesta, contagio y colapso usa extensamente modelos de umbral sobre redes (C056, C108), y la cuestión empírica se ha desplazado hacia cómo medir umbrales sin inferirlos del resultado. Hay estrategias prometedoras: encuestas que preguntan por disposición condicional a participar, registros de adopción con información sobre cuántos contactos habían adoptado antes, experimentos en plataformas. Cada una tiene problemas serios —homofilia, choques comunes, validez externa— y ninguna autoriza hoy a anunciar que un país está «cerca de su punto crítico». Esa frase, pronunciada sobre un caso vivo, debería venir siempre acompañada de la pregunta por la tasa de falsas alarmas.
+La investigación actual sobre protesta, contagio y colapso usa extensamente modelos de umbral sobre redes ([C056](../B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md), [C108](../B14-guerra-revolucion-y-colapso/C108-contagio-regional-y-olas-de-protesta.md)), y la cuestión empírica se ha desplazado hacia cómo medir umbrales sin inferirlos del resultado. Hay estrategias prometedoras: encuestas que preguntan por disposición condicional a participar, registros de adopción con información sobre cuántos contactos habían adoptado antes, experimentos en plataformas. Cada una tiene problemas serios —homofilia, choques comunes, validez externa— y ninguna autoriza hoy a anunciar que un país está «cerca de su punto crítico». Esa frase, pronunciada sobre un caso vivo, debería venir siempre acompañada de la pregunta por la tasa de falsas alarmas.
 
 ## 🧮 Ejemplo trabajado
 
@@ -288,7 +276,7 @@ Extensiones. Primera: repite el barrido con el 0,8 del término de imitación re
 
 **Sostiene moderadamente** que algunos sistemas socioecológicos y algunos procesos de movilización presentan dinámicas compatibles con equilibrios múltiples. Hay evidencia sólida de cambios de régimen en ecosistemas y evidencia sugerente de complementariedades fuertes en participación política. «Compatible con» es la expresión exacta: en historia rara vez se puede excluir a los rivales del choque grande o de la causa omitida.
 
-**Es materia de debate** cuánto aporta la teoría de umbrales a la explicación de revoluciones concretas. Sus defensores señalan que resuelve la paradoja de la sorpresa. Sus críticos responden que, sin medición independiente de los umbrales, explica por igual que haya revolución y que no la haya, y que puede desplazar la atención desde organizaciones, coaliciones y fuerzas armadas, que sí son observables (C105).
+**Es materia de debate** cuánto aporta la teoría de umbrales a la explicación de revoluciones concretas. Sus defensores señalan que resuelve la paradoja de la sorpresa. Sus críticos responden que, sin medición independiente de los umbrales, explica por igual que haya revolución y que no la haya, y que puede desplazar la atención desde organizaciones, coaliciones y fuerzas armadas, que sí son observables ([C105](../B14-guerra-revolucion-y-colapso/C105-teorias-de-la-revolucion-en-cuatro-generaciones.md)).
 
 **Es débil** la evidencia de caos determinista en series históricas o sociales agregadas. Las series son cortas, ruidosas y no estacionarias, y las pruebas disponibles tienen poco poder en esas condiciones.
 
@@ -361,7 +349,7 @@ Se comparan ciudades que alcanzan el mismo nivel de desempleo por dos caminos: s
 
 **Confundir irregularidad con caos.** Un proceso lineal y estable golpeado por choques produce series tan irregulares como se quiera. La irregularidad visual no tiene valor diagnóstico.
 
-**Trasladar resultados de tiempo discreto a tiempo continuo.** La cascada del mapa logístico no tiene análogo en una ecuación diferencial de una variable. Antes de citar el mapa, comprueba qué clase de modelo corresponde al proceso, con la disciplina de C050.
+**Trasladar resultados de tiempo discreto a tiempo continuo.** La cascada del mapa logístico no tiene análogo en una ecuación diferencial de una variable. Antes de citar el mapa, comprueba qué clase de modelo corresponde al proceso, con la disciplina de [C050](../B09-dinamica-de-sistemas-y-simulacion/C050-ecuaciones-diferenciales-y-euler.md).
 
 **Buscar la bifurcación con un solo barrido.** Partir siempre de la misma condición inicial puede ocultar el segundo equilibrio. Barre en ambos sentidos y desde varias condiciones iniciales.
 

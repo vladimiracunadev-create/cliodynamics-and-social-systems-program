@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** diseñar cómo medir la sobreproducción de élites en un caso: quién compite, por qué puestos y en cuánto tiempo deberían verse los efectos.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En mayo de 1781, el ministerio de la Guerra francés, encabezado por el marqués de Ségur, dictó una norma que exigía a la mayor parte de los candidatos a subteniente probar cuatro generaciones de nobleza por línea paterna. A primera vista parece el gesto de una aristocracia cerrando la puerta a la burguesía en vísperas de la Revolución, y así fue leído durante mucho tiempo, dentro de la tesis de una «reacción señorial».
+
+Mírese de nuevo con la hipótesis de esta clase en la mano. Las plazas de oficial eran un bien escaso. Una parte de la nobleza provincial, antigua y de medios modestos, tenía en el servicio militar casi su única carrera honorable. Frente a ella competían familias ennoblecidas recientemente, a menudo a través de la compra de cargos, con mucho más dinero. La regla de las cuatro generaciones excluía a plebeyos ricos, sí, y sobre todo excluía a *nobles recientes*. Puede leerse como un episodio de competencia dentro de una élite sobrepoblada: cuando hay más candidatos que plazas, un grupo de incumbentes intenta redefinir quién es candidato.
+
+El ejemplo es valioso porque admite varias lecturas con predicciones distintas. Si se trata de sobreproducción numérica, deberíamos observar que la razón entre familias elegibles o solicitantes y plazas había crecido en las décadas anteriores. Si se trata de un conflicto de estatus independiente del número, la razón podría haber permanecido estable. Si se trata de una política de profesionalización del ejército después de las derrotas de la guerra de los Siete Años, con la creencia de que los hijos de familias militares serían mejores oficiales, la norma debería acompañarse de otras reformas de formación y disciplina. La historiografía ha encontrado argumentos para más de una. Guy Chaussinand-Nogaret describió una nobleza del siglo XVIII atravesada por la tensión entre nacimiento, mérito y dinero (Chaussinand-Nogaret, 1985), y Colin Lucas había cuestionado ya que nobles y burgueses acomodados formaran antes de 1789 dos clases nítidamente opuestas, situando el conflicto en fricciones de movilidad dentro de un mismo estrato superior (Lucas, 1973).
+
+Inglaterra ofrece el caso paralelo, siglo y medio antes. Entre 1560 y 1640 se expandió con fuerza el ingreso de jóvenes a Oxford, Cambridge y las Inns of Court, en lo que Lawrence Stone llamó una revolución educativa (Stone, 1964). Muchos esperaban beneficios eclesiásticos, cargos o clientelas que no se multiplicaron al mismo ritmo.
+
+Antes de continuar, responde por escrito: si tuvieras acceso a un solo archivo para decidir entre las tres lecturas del edicto de Ségur, ¿qué legajo pedirías? Sé específico: tipo de documento, años y columna que tabularías.
+
 ## 🎯 Propósito
 
 La sobreproducción de élites es probablemente la idea más citada y la peor usada de la cliodinámica. Ha saltado a columnas de opinión, pódcast y discusiones sobre universidades en la forma de un eslogan: hay demasiados titulados y por eso hay radicalismo. En esa forma no es contrastable, porque «demasiados» no tiene denominador, «titulados» no equivale a élite y «por eso» se da por probado.
@@ -31,7 +43,7 @@ En su versión técnica, la idea es más precisa y más interesante. Afirma que 
 
 La decisión de investigación que esta clase habilita es: **diseñar la medición de la sobreproducción de élites en un caso concreto, fijando la frontera del grupo, el inventario de posiciones y el rezago temporal, de modo que el resultado pudiera haber salido negativo**. Para ello estudiaremos el mecanismo como un problema de existencias y flujos, lo mediremos con fuentes de la Inglaterra y la Francia modernas, y compararemos la explicación con alternativas que predicen conflictos de élite sin recurrir a números de aspirantes.
 
-Esta clase desarrolla uno de los tres componentes presentados en C043. Presupone C039, donde se estudian élites y movilidad en general, y prepara C083, donde se examina de dónde salen los recursos que permiten a la élite crecer.
+Esta clase desarrolla uno de los tres componentes presentados en [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md). Presupone [C039](../B07-instituciones-cohesion-y-poder/C039-elites-movilidad-y-competencia.md), donde se estudian élites y movilidad en general, y prepara [C083](../B08-teoria-estructural-demografica/C083-la-bomba-de-riqueza-y-la-redistribucion-del-ingreso.md), donde se examina de dónde salen los recursos que permiten a la élite crecer.
 
 ## 📋 Resultados de aprendizaje
 
@@ -44,31 +56,7 @@ Al finalizar la clase podrás:
 5. **Simular** un sistema de carreras con retiro lento y leer el papel del rezago.
 6. **Contrastar** la hipótesis numérica con explicaciones por exclusión, por ideología y por coordinación.
 
-**Prerrequisitos:** C043; élites, movilidad y competencia (C039); magnitudes, tasas y unidades (C013). Es útil haber visto retardos o crecimiento exponencial (C014).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el edicto de Ségur | 20 |
-| 2 | Conceptos: frontera, posición, existencias, contraélite | 25 |
-| 3 | Desarrollo: origen, mecanismo, fuentes, variantes, frontera | 45 |
-| 4 | Ejemplo trabajado: una magistratura ficticia | 25 |
-| 5 | Balance de evidencia y lectura chilena | 20 |
-| 6 | Cierre: asignación del taller prosopográfico | 15 |
-| Práctica | Simulación de carreras en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-En mayo de 1781, el ministerio de la Guerra francés, encabezado por el marqués de Ségur, dictó una norma que exigía a la mayor parte de los candidatos a subteniente probar cuatro generaciones de nobleza por línea paterna. A primera vista parece el gesto de una aristocracia cerrando la puerta a la burguesía en vísperas de la Revolución, y así fue leído durante mucho tiempo, dentro de la tesis de una «reacción señorial».
-
-Mírese de nuevo con la hipótesis de esta clase en la mano. Las plazas de oficial eran un bien escaso. Una parte de la nobleza provincial, antigua y de medios modestos, tenía en el servicio militar casi su única carrera honorable. Frente a ella competían familias ennoblecidas recientemente, a menudo a través de la compra de cargos, con mucho más dinero. La regla de las cuatro generaciones excluía a plebeyos ricos, sí, y sobre todo excluía a *nobles recientes*. Puede leerse como un episodio de competencia dentro de una élite sobrepoblada: cuando hay más candidatos que plazas, un grupo de incumbentes intenta redefinir quién es candidato.
-
-El ejemplo es valioso porque admite varias lecturas con predicciones distintas. Si se trata de sobreproducción numérica, deberíamos observar que la razón entre familias elegibles o solicitantes y plazas había crecido en las décadas anteriores. Si se trata de un conflicto de estatus independiente del número, la razón podría haber permanecido estable. Si se trata de una política de profesionalización del ejército después de las derrotas de la guerra de los Siete Años, con la creencia de que los hijos de familias militares serían mejores oficiales, la norma debería acompañarse de otras reformas de formación y disciplina. La historiografía ha encontrado argumentos para más de una. Guy Chaussinand-Nogaret describió una nobleza del siglo XVIII atravesada por la tensión entre nacimiento, mérito y dinero (Chaussinand-Nogaret, 1985), y Colin Lucas había cuestionado ya que nobles y burgueses acomodados formaran antes de 1789 dos clases nítidamente opuestas, situando el conflicto en fricciones de movilidad dentro de un mismo estrato superior (Lucas, 1973).
-
-Inglaterra ofrece el caso paralelo, siglo y medio antes. Entre 1560 y 1640 se expandió con fuerza el ingreso de jóvenes a Oxford, Cambridge y las Inns of Court, en lo que Lawrence Stone llamó una revolución educativa (Stone, 1964). Muchos esperaban beneficios eclesiásticos, cargos o clientelas que no se multiplicaron al mismo ritmo.
-
-Antes de continuar, responde por escrito: si tuvieras acceso a un solo archivo para decidir entre las tres lecturas del edicto de Ségur, ¿qué legajo pedirías? Sé específico: tipo de documento, años y columna que tabularías.
+**Prerrequisitos:** [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md); élites, movilidad y competencia ([C039](../B07-instituciones-cohesion-y-poder/C039-elites-movilidad-y-competencia.md)); magnitudes, tasas y unidades ([C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md)). Es útil haber visto retardos o crecimiento exponencial ([C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md)).
 
 ## 🧩 Conceptos clave
 
@@ -102,7 +90,7 @@ $$
 A_{t+1}=A_t+g_t-c_t-r_t.
 $$
 
-Tres consecuencias se siguen de esta identidad. La primera es que la existencia de aspirantes frustrados puede seguir creciendo mucho después de que se frene la entrada, porque la salida depende de vacantes y de envejecimiento, ambos lentos. La segunda es que las vacantes dependen de cuándo fueron ocupadas las posiciones: un sistema que incorporó a muchos jóvenes de golpe, por ejemplo tras una guerra, ofrecerá muy pocas vacantes durante una generación. La tercera es que crear posiciones alivia la presión hoy a costa del presupuesto o del valor de cada posición, lo que conecta este canal con el fiscal de C046.
+Tres consecuencias se siguen de esta identidad. La primera es que la existencia de aspirantes frustrados puede seguir creciendo mucho después de que se frene la entrada, porque la salida depende de vacantes y de envejecimiento, ambos lentos. La segunda es que las vacantes dependen de cuándo fueron ocupadas las posiciones: un sistema que incorporó a muchos jóvenes de golpe, por ejemplo tras una guerra, ofrecerá muy pocas vacantes durante una generación. La tercera es que crear posiciones alivia la presión hoy a costa del presupuesto o del valor de cada posición, lo que conecta este canal con el fiscal de [C046](../B08-teoria-estructural-demografica/C046-estres-estatal.md).
 
 El diagrama sigue la cadena desde la entrada hasta la conducta política, e incluye las salidas no conflictivas.
 
@@ -158,7 +146,7 @@ La primera alternativa es la **exclusión sin crecimiento**. El conflicto de él
 
 La segunda es la **división ideológica o confesional**. Para 1642, la lectura de Conrad Russell da un peso central a la religión y a la política de tres reinos (Russell, 1990). En esta versión, las élites se dividieron por aquello en lo que creían y por lo que temían del rey, y la frustración de carreras fue secundaria. El contraste: comparar la alineación de miembros de la élite en la guerra con su historial de éxito o fracaso en la competencia por cargos, controlando por confesión.
 
-La tercera es la **falla de coordinación**. La sociología estatista de la revolución, que se discute en C048, sitúa la capacidad de obstrucción de clases dominantes con bases institucionales propias en el centro de la crisis francesa. Lo decisivo sería qué instrumentos tienen las élites para bloquear al Estado, y no cuántas son. El contraste: dos sociedades con igual saturación deberían diferir según existan o no asambleas, tribunales o milicias controladas por élites.
+La tercera es la **falla de coordinación**. La sociología estatista de la revolución, que se discute en [C048](../B08-teoria-estructural-demografica/C048-criticas-y-alternativas-teoricas.md), sitúa la capacidad de obstrucción de clases dominantes con bases institucionales propias en el centro de la crisis francesa. Lo decisivo sería qué instrumentos tienen las élites para bloquear al Estado, y no cuántas son. El contraste: dos sociedades con igual saturación deberían diferir según existan o no asambleas, tribunales o milicias controladas por élites.
 
 Ninguna de las tres excluye a la sobreproducción. Las tres obligan a formular su aporte marginal: dado lo que ya explican exclusión, ideología e instituciones, ¿cuánto añade conocer la razón de aspirantes por posición? Esa pregunta, con datos prosopográficos y codificación ciega al resultado, es la frontera empírica del tema.
 

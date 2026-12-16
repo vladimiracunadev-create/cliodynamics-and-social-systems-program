@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** contar las dos ideas como mecanismos, decir qué datos las distinguen y no confundir más producción con vivir mejor.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Tomemos un valle del Chile central en algún momento del periodo en que la agricultura de cereales dependía de la lluvia invernal, de canales de riego de alcance limitado y de la fuerza de personas y animales. La clase anterior nos dejó una manera de saber, con incertidumbre, que hubo en esos siglos inviernos muy secos y secuencias de años malos. Ahora preguntamos qué le pasa a la gente.
+
+Una lectura maltusiana es inmediata. En los años buenos la población del valle crece: hay más hijos que sobreviven, llegan peones, se ocupan laderas peores. Con más brazos sobre la misma tierra, el producto por persona baja. Cuando llega una secuencia seca, una población ya ajustada a la capacidad de los años normales no tiene margen: suben los precios, aumenta la mortalidad, se venden animales de trabajo, parte de la gente se va. El valle vuelve, más pobre por un tiempo, a una población compatible con su producto.
+
+Una lectura boserupiana mira el mismo valle y ve otra cosa. La escasez de tierra por habitante vuelve rentable lo que antes no lo era: prolongar una acequia, construir un tranque, pasar de dos años de descanso del suelo a uno, introducir legumbres en la rotación, aterrazar. La población del valle no choca contra un techo fijo porque empuja el techo hacia arriba, al precio de trabajar más horas.
+
+Y hay una tercera lectura que ninguna de las dos hace por sí sola. La historia agraria del valle central chileno está atravesada por la hacienda, el inquilinaje y la orientación exportadora de parte del periodo: la demanda externa de trigo, los precios y la estructura de la propiedad determinaron qué se sembraba, quién capturaba una mejora de riego y si un campesino podía responder a la escasez intensificando una tierra que no era suya (Bauer, 1975).
+
+El caso conductor del bloque plantea la Pequeña Edad de Hielo y las megasequías. Esta clase aporta el aparato para convertir esas tres lecturas en predicciones distintas. Si no difieren en ninguna observación disponible, no tendremos tres explicaciones, sino tres maneras de narrar.
+
 ## 🎯 Propósito
 
 Dos frases organizan buena parte de lo que se ha escrito sobre la relación entre población y recursos. La primera dice que cuando la población crece sobre una tierra dada, cada persona termina comiendo menos, hasta que el hambre, la enfermedad o la continencia detienen el crecimiento. La segunda dice que cuando la población crece, la gente cambia la manera de producir y saca más de la misma tierra. Se las suele enseñar como doctrinas rivales, con Thomas Robert Malthus en una esquina y Ester Boserup en la otra, y se suele pedir al estudiante que elija.
@@ -43,31 +55,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** diseños empíricos que explotan cambios exógenos en la capacidad productiva.
 7. **Aplicar** el marco a la agricultura de Chile central sin omitir la estructura de propiedad.
 
-**Prerrequisitos:** crecimiento exponencial (C014), demografía histórica (C025) y dinámica de sistemas (C049). Se apoya en paleoclima (C110) y conecta con ciclos seculares (C082) y con depredador-presa (C085).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el mismo valle, menos agua | 20 |
-| 2 | Conceptos: rendimientos decrecientes, trampa, intensificación, frenos, capacidad de carga | 25 |
-| 3 | Desarrollo: Malthus, Boserup, síntesis, evidencia, frontera | 45 |
-| 4 | Ejemplo trabajado: una mejora de riego en una aldea de papel | 25 |
-| 5 | Balance de evidencia y lectura chilena | 20 |
-| 6 | Cierre: predicciones para el estudio del bloque | 15 |
-| Práctica | Simulación con sequías y taller de predicciones cruzadas | 120 |
-
-## 🏛️ Caso de apertura
-
-Tomemos un valle del Chile central en algún momento del periodo en que la agricultura de cereales dependía de la lluvia invernal, de canales de riego de alcance limitado y de la fuerza de personas y animales. La clase anterior nos dejó una manera de saber, con incertidumbre, que hubo en esos siglos inviernos muy secos y secuencias de años malos. Ahora preguntamos qué le pasa a la gente.
-
-Una lectura maltusiana es inmediata. En los años buenos la población del valle crece: hay más hijos que sobreviven, llegan peones, se ocupan laderas peores. Con más brazos sobre la misma tierra, el producto por persona baja. Cuando llega una secuencia seca, una población ya ajustada a la capacidad de los años normales no tiene margen: suben los precios, aumenta la mortalidad, se venden animales de trabajo, parte de la gente se va. El valle vuelve, más pobre por un tiempo, a una población compatible con su producto.
-
-Una lectura boserupiana mira el mismo valle y ve otra cosa. La escasez de tierra por habitante vuelve rentable lo que antes no lo era: prolongar una acequia, construir un tranque, pasar de dos años de descanso del suelo a uno, introducir legumbres en la rotación, aterrazar. La población del valle no choca contra un techo fijo porque empuja el techo hacia arriba, al precio de trabajar más horas.
-
-Y hay una tercera lectura que ninguna de las dos hace por sí sola. La historia agraria del valle central chileno está atravesada por la hacienda, el inquilinaje y la orientación exportadora de parte del periodo: la demanda externa de trigo, los precios y la estructura de la propiedad determinaron qué se sembraba, quién capturaba una mejora de riego y si un campesino podía responder a la escasez intensificando una tierra que no era suya (Bauer, 1975).
-
-El caso conductor del bloque plantea la Pequeña Edad de Hielo y las megasequías. Esta clase aporta el aparato para convertir esas tres lecturas en predicciones distintas. Si no difieren en ninguna observación disponible, no tendremos tres explicaciones, sino tres maneras de narrar.
+**Prerrequisitos:** crecimiento exponencial ([C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md)), demografía histórica ([C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md)) y dinámica de sistemas ([C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md)). Se apoya en paleoclima ([C110](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md)) y conecta con ciclos seculares ([C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md)) y con depredador-presa ([C085](../B09-dinamica-de-sistemas-y-simulacion/C085-depredador-presa-y-modelos-de-poblacion-y-estado.md)).
 
 ## 🧩 Conceptos clave
 
@@ -107,7 +95,7 @@ $$
 N^*=T\left(\frac{A}{\bar y}\right)^{1/\alpha}.
 $$
 
-De aquí salen tres predicciones. Una mejora de $A$ de una sola vez eleva el ingreso en el corto plazo y, en el largo, deja el ingreso igual y aumenta la población. Una epidemia que elimina a una parte de la población eleva el ingreso de los sobrevivientes por un tiempo, hasta que la población se recupera; volveremos sobre esto en C114. Y un progreso técnico continuo a tasa $g$ produce un estado con ingreso constante por encima de $\bar y$ y población creciendo a tasa $g/\alpha$. Esta última importa: observar población en crecimiento con salario estancado es compatible con la trampa, incluso es su firma.
+De aquí salen tres predicciones. Una mejora de $A$ de una sola vez eleva el ingreso en el corto plazo y, en el largo, deja el ingreso igual y aumenta la población. Una epidemia que elimina a una parte de la población eleva el ingreso de los sobrevivientes por un tiempo, hasta que la población se recupera; volveremos sobre esto en [C114](../B15-clima-ecologia-y-energia/C114-pandemias-en-la-larga-duracion.md). Y un progreso técnico continuo a tasa $g$ produce un estado con ingreso constante por encima de $\bar y$ y población creciendo a tasa $g/\alpha$. Esta última importa: observar población en crecimiento con salario estancado es compatible con la trampa, incluso es su firma.
 
 Quamrul Ashraf y Oded Galor llevaron esas predicciones a datos entre países para la época preindustrial: encontraron que una mayor productividad de la tierra y un comienzo más temprano de la agricultura se asocian con mayor densidad de población y tienen poca o ninguna asociación con el ingreso por persona, patrón consistente con el modelo (Ashraf y Galor, 2011).
 
@@ -165,7 +153,7 @@ Tres preguntas siguen activas. La primera es la **fuerza del freno**: en varias 
 
 La segunda es el **origen de la innovación**. La presión puede inducir intensificación con técnicas ya conocidas; que induzca técnicas nuevas es una afirmación más fuerte. Los casos de sociedades densas y estancadas y de innovaciones surgidas en contextos de salarios altos hablan contra una relación simple.
 
-La tercera es la **salida**. Por qué el vínculo maltusiano se rompió, primero en algunas economías y luego en la mayoría, admite respuestas que combinan energía fósil (materia de C112), transición de la fecundidad, instituciones y ciencia, con pesos muy discutidos. Ninguno de los dos modelos de esta clase, por sí solo, predice la salida.
+La tercera es la **salida**. Por qué el vínculo maltusiano se rompió, primero en algunas economías y luego en la mayoría, admite respuestas que combinan energía fósil (materia de [C112](../B15-clima-ecologia-y-energia/C112-energia-y-la-escala-de-las-sociedades.md)), transición de la fecundidad, instituciones y ciencia, con pesos muy discutidos. Ninguno de los dos modelos de esta clase, por sí solo, predice la salida.
 
 ## 🧮 Ejemplo trabajado
 

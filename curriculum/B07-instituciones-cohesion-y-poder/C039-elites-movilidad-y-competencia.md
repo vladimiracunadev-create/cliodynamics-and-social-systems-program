@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** definir una élite para un caso concreto, medir qué tan abierta es y cuánta competencia hay por sus puestos.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Recorre la lista de ministros, senadores y diputados chilenos entre 1831 y 1891 y ocurre algo que ha impresionado a generaciones de lectores: los apellidos se repiten. Errázuriz, Larraín, Vial, Ossa, Irarrázaval, Valdés. Presidentes emparentados con presidentes. Familias con un pie en la hacienda, otro en el comercio o la banca, otro en la minería y otro en el Congreso.
+
+De esa observación se han derivado tesis muy distintas. Maurice Zeitlin y Richard Ratcliff estudiaron la clase dominante chilena, con materiales sobre todo del siglo XX, y argumentaron que terratenientes y capitalistas no eran dos grupos rivales sino segmentos fundidos por parentesco y propiedad en torno a unidades familiares que cruzaban sectores (Zeitlin y Ratcliff, 1988). Diana Balmori, Stuart Voss y Miles Wortman situaron casos latinoamericanos en una interpretación de redes de familias notables que se forman, se consolidan a lo largo de tres generaciones y se entrelazan con la construcción de los Estados (Balmori, Voss y Wortman, 1984). Maria Rosaria Stabili examinó, a su vez, cómo las élites chilenas se representaron a sí mismas entre 1860 y 1960, con atención a la memoria familiar y a un ideal aristocrático que formaba parte de su reproducción (Stabili, 2003).
+
+Ahora la pregunta incómoda. ¿Qué demuestra la repetición de apellidos? Supón que en un parlamento de cien miembros, treinta llevan uno de diez apellidos célebres. Para saber si eso es mucho hay que responder al menos cuatro cosas. ¿Qué proporción de los hombres *elegibles* llevaba esos apellidos? ¿Qué tan grandes eran esas familias, en un mundo de diez hijos por matrimonio y primos numerosos? ¿Llevar el apellido implicaba compartir recursos y posición, o había ramas empobrecidas? ¿Y esos diez apellidos fueron elegidos como célebres *porque* aparecen mucho en el parlamento?
+
+La última pregunta es la peor. Si la lista de familias de élite se construye mirando quién ocupó cargos, el hallazgo de que las familias de élite ocuparon cargos es una tautología. Antes de seguir, escribe cómo definirías la élite chilena de 1860 sin usar ni el Congreso ni los ministerios. Esa definición alternativa es la que te permitiría descubrir algo sobre el Congreso y los ministerios.
+
 ## 🎯 Propósito
 
 Todas las sociedades con Estado tienen un grupo relativamente pequeño que ocupa las posiciones desde las que se decide sobre los demás. Cómo se entra en ese grupo, cuántos aspiran a entrar y qué hacen quienes quedan fuera son preguntas que atraviesan la sociología política desde finales del siglo XIX y que la cliodinámica ha puesto en el centro de una teoría de la inestabilidad.
@@ -31,7 +41,7 @@ La decisión de investigación que esta clase habilita es **definir una élite d
 
 El caso del bloque aporta una élite muy estudiada. La clase dirigente chilena del siglo XIX ha sido descrita como notablemente compacta, entrelazada por parentesco, tierra, comercio, minería y cargos públicos, y a la vez capaz de incorporar fortunas nuevas y apellidos extranjeros. También se dividió hasta la guerra civil. Al terminar la clase deberías poder decir qué datos hacen falta para sostener cualquiera de esas tres afirmaciones.
 
-Esta clase prepara el terreno para C045, donde la sobreproducción de élites se estudia como componente de la teoría estructural-demográfica. Aquí nos ocupan los conceptos y la medición; allí, la teoría completa.
+Esta clase prepara el terreno para [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md), donde la sobreproducción de élites se estudia como componente de la teoría estructural-demográfica. Aquí nos ocupan los conceptos y la medición; allí, la teoría completa.
 
 ## 📋 Resultados de aprendizaje
 
@@ -44,29 +54,7 @@ Al finalizar la clase podrás:
 5. **Derivar** predicciones rivales sobre las consecuencias de un exceso de aspirantes.
 6. **Diseñar** una prosopografía pequeña con reglas de inclusión, fuentes por campo y tratamiento de ausencias.
 
-**Prerrequisitos:** pobreza, desigualdad y movilidad (C033), Estado, instituciones y capacidad (C037). Es útil haber visto matrices y redes sociales (C018).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: los apellidos del Congreso | 20 |
-| 2 | Conceptos: posición, apertura, rotación, competencia | 25 |
-| 3 | Desarrollo: tradiciones, reclutamiento, redes, competencia | 45 |
-| 4 | Ejemplo trabajado: dos parlamentos ficticios | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación de la prosopografía | 15 |
-| Práctica | Torneo por cargos en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-Recorre la lista de ministros, senadores y diputados chilenos entre 1831 y 1891 y ocurre algo que ha impresionado a generaciones de lectores: los apellidos se repiten. Errázuriz, Larraín, Vial, Ossa, Irarrázaval, Valdés. Presidentes emparentados con presidentes. Familias con un pie en la hacienda, otro en el comercio o la banca, otro en la minería y otro en el Congreso.
-
-De esa observación se han derivado tesis muy distintas. Maurice Zeitlin y Richard Ratcliff estudiaron la clase dominante chilena, con materiales sobre todo del siglo XX, y argumentaron que terratenientes y capitalistas no eran dos grupos rivales sino segmentos fundidos por parentesco y propiedad en torno a unidades familiares que cruzaban sectores (Zeitlin y Ratcliff, 1988). Diana Balmori, Stuart Voss y Miles Wortman situaron casos latinoamericanos en una interpretación de redes de familias notables que se forman, se consolidan a lo largo de tres generaciones y se entrelazan con la construcción de los Estados (Balmori, Voss y Wortman, 1984). Maria Rosaria Stabili examinó, a su vez, cómo las élites chilenas se representaron a sí mismas entre 1860 y 1960, con atención a la memoria familiar y a un ideal aristocrático que formaba parte de su reproducción (Stabili, 2003).
-
-Ahora la pregunta incómoda. ¿Qué demuestra la repetición de apellidos? Supón que en un parlamento de cien miembros, treinta llevan uno de diez apellidos célebres. Para saber si eso es mucho hay que responder al menos cuatro cosas. ¿Qué proporción de los hombres *elegibles* llevaba esos apellidos? ¿Qué tan grandes eran esas familias, en un mundo de diez hijos por matrimonio y primos numerosos? ¿Llevar el apellido implicaba compartir recursos y posición, o había ramas empobrecidas? ¿Y esos diez apellidos fueron elegidos como célebres *porque* aparecen mucho en el parlamento?
-
-La última pregunta es la peor. Si la lista de familias de élite se construye mirando quién ocupó cargos, el hallazgo de que las familias de élite ocuparon cargos es una tautología. Antes de seguir, escribe cómo definirías la élite chilena de 1860 sin usar ni el Congreso ni los ministerios. Esa definición alternativa es la que te permitiría descubrir algo sobre el Congreso y los ministerios.
+**Prerrequisitos:** pobreza, desigualdad y movilidad ([C033](../B06-economia-historica-y-fragilidad-fiscal/C033-pobreza-desigualdad-y-movilidad.md)), Estado, instituciones y capacidad ([C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md)). Es útil haber visto matrices y redes sociales ([C018](../B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md)).
 
 ## 🧩 Conceptos clave
 
@@ -124,7 +112,7 @@ El instrumento básico es la biografía colectiva. Un diseño mínimo requiere d
 
 Tres sesgos aparecen siempre. El de **documentación diferencial**: se sabe más de quienes tuvieron carreras largas y familias con genealogista, de modo que la ausencia de parientes conocidos no equivale a ausencia de parientes. El de **ascenso retrospectivo**: las biografías conmemorativas ennoblecen orígenes modestos o inventan modestias edificantes. Y el de **género**: las mujeres, por las que pasaba una parte central de las alianzas y de la transmisión de propiedad, desaparecen de las listas de cargos y con frecuencia de los campos. Un código que registre suegros y cuñados recupera parte de esa información.
 
-El tratamiento correcto de los desconocidos es el de C010: mantenerlos como desconocidos y reportar cotas. Si de 100 diputados, 40 tienen parientes documentados en la élite, 35 no los tienen y 25 son desconocidos, la proporción con parientes está entre 40 % y 65 %.
+El tratamiento correcto de los desconocidos es el de [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md): mantenerlos como desconocidos y reportar cotas. Si de 100 diputados, 40 tienen parientes documentados en la élite, 35 no los tienen y 25 son desconocidos, la proporción con parientes está entre 40 % y 65 %.
 
 ### Medición II: redes
 
@@ -144,7 +132,7 @@ Discriminar exige casos con sobreoferta y sin crisis, medidos con la misma regla
 
 Una línea prometedora cruza esta clase con el bloque económico. La renta salitrera permitió expandir empleo público y alivió tributos a propietarios, dos formas de comprar paz entre élites y con capas medias. Si esa lectura es correcta, predice que la presión faccional aumente cuando cae la capacidad de distribuir cargos y que la composición del empleo público sea políticamente sensible. La guerra civil de 1891, que estalló en plena bonanza, advierte que la relación no puede ser simple: allí estuvieron en disputa la sucesión presidencial, la intervención electoral y el equilibrio entre Ejecutivo y Congreso, es decir, las reglas mismas de acceso al poder.
 
-Una segunda frontera es temporal. Los indicadores de esta clase suelen calcularse por legislatura o por década, mientras que la experiencia de un aspirante se mide en años de su propia vida. Quien termina sus estudios a los veintidós y sigue sin posición a los treinta y cinco pertenece a una cohorte, y dos sociedades con la misma razón anual de aspirantes por vacante pueden diferir mucho en el tiempo de espera. Si las vacantes se abren en tandas, por un cambio de régimen o por la creación de un ministerio, la cohorte que llega justo después puede encontrar ocupados los puestos durante una generación. Modelar esa cola de espera, con las herramientas de supervivencia de C079, convierte la frustración de un supuesto en una cantidad observable: la proporción de cada cohorte que no ha accedido a cierto nivel a cierta edad.
+Una segunda frontera es temporal. Los indicadores de esta clase suelen calcularse por legislatura o por década, mientras que la experiencia de un aspirante se mide en años de su propia vida. Quien termina sus estudios a los veintidós y sigue sin posición a los treinta y cinco pertenece a una cohorte, y dos sociedades con la misma razón anual de aspirantes por vacante pueden diferir mucho en el tiempo de espera. Si las vacantes se abren en tandas, por un cambio de régimen o por la creación de un ministerio, la cohorte que llega justo después puede encontrar ocupados los puestos durante una generación. Modelar esa cola de espera, con las herramientas de supervivencia de [C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md), convierte la frustración de un supuesto en una cantidad observable: la proporción de cada cohorte que no ha accedido a cierto nivel a cierta edad.
 
 Esa reformulación tiene además una ventaja inferencial. Permite predecir qué cohortes deberían estar sobrerrepresentadas entre los organizadores de oposición, con fechas, y comprobarlo contra nóminas de partidos, clubes o conspiraciones. Si los dirigentes proceden por igual de cohortes holgadas y bloqueadas, la tesis de la frustración pierde apoyo aunque la razón agregada haya subido.
 
@@ -233,7 +221,7 @@ En perspectiva latinoamericana conviene evitar la figura única de «la oligarqu
 <details>
 <summary>Solución</summary>
 
-(a) Posicional; puede omitir a gerentes de compañías sin cargo municipal. (b) Reputacional; puede omitir a quien ejerce influencia discreta y sobrerrepresentar a figuras pintorescas o polémicas. (c) Decisional; puede omitir a quien tiene poder suficiente para que ciertas disputas nunca lleguen a plantearse, problema que se retoma en C040.
+(a) Posicional; puede omitir a gerentes de compañías sin cargo municipal. (b) Reputacional; puede omitir a quien ejerce influencia discreta y sobrerrepresentar a figuras pintorescas o polémicas. (c) Decisional; puede omitir a quien tiene poder suficiente para que ciertas disputas nunca lleguen a plantearse, problema que se retoma en [C040](../B07-instituciones-cohesion-y-poder/C040-distribucion-de-poder-y-representacion.md).
 
 </details>
 

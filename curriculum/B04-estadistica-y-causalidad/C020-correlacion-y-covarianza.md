@@ -23,9 +23,21 @@
 > **Al terminar vas a poder** calcular e interpretar una correlación, y sospechar cuando sale alta solo porque dos series tienen la misma tendencia.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Llega a tus manos el borrador de una tesis ficticia. Su capítulo central reúne, para Trigales, seis observaciones decenales: el precio medio de la fanega de trigo y el número de motines de subsistencia registrados en cada década. El precio pasa de 10 a 24 reales, con un pequeño retroceso por el camino. Los motines pasan de 0 a 6. El autor calcula el coeficiente de Pearson, obtiene 0,91 y escribe: «El encarecimiento del pan explica la mayor parte del aumento de la conflictividad».
+
+La frase contiene tres afirmaciones. Que hay una asociación lineal fuerte en esta muestra: es verdad. Que la asociación refleja una relación entre fluctuaciones del precio y fluctuaciones de la protesta: eso no se ha mostrado. Y que el precio *explica*, en el sentido de que produce, el aumento de los motines: eso no se ha examinado siquiera.
+
+Haz un experimento mental. Sustituye la columna de precios por cualquier otra cantidad que haya crecido de manera parecida en Trigales durante esos sesenta años: los folios conservados en el archivo municipal, los bautizos en la parroquia, el número de regidores. Con alta probabilidad obtendrás otra correlación cercana a 0,9. Si la correlación con los folios del archivo es igual de alta, ¿diremos que el papel explica los motines? Curiosamente, esa hipótesis no es tan absurda: más folios pueden significar más motines *registrados*.
+
+Ahora una operación mínima. En vez de correlacionar niveles, correlacionamos cambios: cuánto subió el precio de una década a la siguiente contra cuánto subió el número de motines de esa década a la siguiente. Con los mismos seis puntos, el coeficiente resulta ser 0,14. Lo calcularemos a mano en el ejemplo trabajado.
+
+¿Significa eso que el precio no tiene nada que ver con los motines? No. Con cinco cambios no se puede estimar casi nada, la agregación decenal puede haber borrado una relación anual y un efecto de umbral no se vería como correlación lineal. Lo que significa es más modesto y más útil: **la evidencia presentada a favor de la frase era evidencia de que ambas series subieron**. Toda la clase es aprender a ver esa diferencia antes de escribir la frase.
+
 ## 🎯 Propósito
 
-En C019 miramos doce años de precios y motines en Trigales y nos prohibimos decir más que «coincidieron». Ahora queremos decir algo más preciso: cuánto se mueven juntas dos series. La herramienta es la correlación, probablemente el número más citado y peor leído de las ciencias sociales.
+En [C019](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md) miramos doce años de precios y motines en Trigales y nos prohibimos decir más que «coincidieron». Ahora queremos decir algo más preciso: cuánto se mueven juntas dos series. La herramienta es la correlación, probablemente el número más citado y peor leído de las ciencias sociales.
 
 El problema específico del material histórico es que casi todo crece. La población, los precios nominales, el número de funcionarios, la cantidad de documentos conservados y el número de protestas registradas tienen tendencias de largo plazo. Dos series con tendencia estarán correlacionadas aunque no tengan absolutamente nada que ver, y lo estarán con coeficientes que en otro contexto parecerían espectaculares. Un investigador que correlaciona niveles en un panel secular puede «descubrir» que el precio del trigo explica los motines, la alfabetización, la longitud de las catedrales o cualquier otra cosa que haya subido.
 
@@ -45,31 +57,7 @@ Al finalizar la clase podrás:
 6. **Simular** la distribución de correlaciones entre series independientes persistentes y compararla con la de series sin memoria.
 7. **Redactar** un hallazgo correlacional con su unidad, su transformación, su ventana y sus rivales.
 
-**Prerrequisitos:** estadística descriptiva (C019), crecimiento exponencial (C014) y procesos estocásticos y cadenas de Markov (C076) para la intuición de caminata aleatoria. La idea de mecanismo causal se introdujo en C004.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: un coeficiente de 0,91 | 20 |
-| 2 | Conceptos: covarianza, Pearson, Spearman, causa común, rezago | 25 |
-| 3 | Desarrollo: origen, matemática, tendencias, estructuras causales | 45 |
-| 4 | Ejemplo trabajado: seis años en niveles y en diferencias | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del taller de placebos | 15 |
-| Práctica | Simulación en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-Llega a tus manos el borrador de una tesis ficticia. Su capítulo central reúne, para Trigales, seis observaciones decenales: el precio medio de la fanega de trigo y el número de motines de subsistencia registrados en cada década. El precio pasa de 10 a 24 reales, con un pequeño retroceso por el camino. Los motines pasan de 0 a 6. El autor calcula el coeficiente de Pearson, obtiene 0,91 y escribe: «El encarecimiento del pan explica la mayor parte del aumento de la conflictividad».
-
-La frase contiene tres afirmaciones. Que hay una asociación lineal fuerte en esta muestra: es verdad. Que la asociación refleja una relación entre fluctuaciones del precio y fluctuaciones de la protesta: eso no se ha mostrado. Y que el precio *explica*, en el sentido de que produce, el aumento de los motines: eso no se ha examinado siquiera.
-
-Haz un experimento mental. Sustituye la columna de precios por cualquier otra cantidad que haya crecido de manera parecida en Trigales durante esos sesenta años: los folios conservados en el archivo municipal, los bautizos en la parroquia, el número de regidores. Con alta probabilidad obtendrás otra correlación cercana a 0,9. Si la correlación con los folios del archivo es igual de alta, ¿diremos que el papel explica los motines? Curiosamente, esa hipótesis no es tan absurda: más folios pueden significar más motines *registrados*.
-
-Ahora una operación mínima. En vez de correlacionar niveles, correlacionamos cambios: cuánto subió el precio de una década a la siguiente contra cuánto subió el número de motines de esa década a la siguiente. Con los mismos seis puntos, el coeficiente resulta ser 0,14. Lo calcularemos a mano en el ejemplo trabajado.
-
-¿Significa eso que el precio no tiene nada que ver con los motines? No. Con cinco cambios no se puede estimar casi nada, la agregación decenal puede haber borrado una relación anual y un efecto de umbral no se vería como correlación lineal. Lo que significa es más modesto y más útil: **la evidencia presentada a favor de la frase era evidencia de que ambas series subieron**. Toda la clase es aprender a ver esa diferencia antes de escribir la frase.
+**Prerrequisitos:** estadística descriptiva ([C019](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md)), crecimiento exponencial ([C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md)) y procesos estocásticos y cadenas de Markov ([C076](../B03-matematicas-para-sistemas-sociales/C076-procesos-estocasticos-y-cadenas-de-markov.md)) para la intuición de caminata aleatoria. La idea de mecanismo causal se introdujo en [C004](../B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md).
 
 ## 🧩 Conceptos clave
 
@@ -149,7 +137,7 @@ flowchart TD
     F --> L[Predice falla fuera de muestra]
 ```
 
-La columna inferior es la parte importante. Cada historia deja una huella distinta, y el trabajo empírico consiste en ir a buscar esas huellas. Judea Pearl y Dana Mackenzie han popularizado la formulación general: ninguna cantidad de información sobre la distribución conjunta de $P$ y $M$ decide por sí sola entre estructuras causales que producen esa misma distribución; hacen falta supuestos causales o variación de otro tipo (Pearl y Mackenzie, 2018). Las clases C078 y C023 tratan dos maneras de obtener esa variación.
+La columna inferior es la parte importante. Cada historia deja una huella distinta, y el trabajo empírico consiste en ir a buscar esas huellas. Judea Pearl y Dana Mackenzie han popularizado la formulación general: ninguna cantidad de información sobre la distribución conjunta de $P$ y $M$ decide por sí sola entre estructuras causales que producen esa misma distribución; hacen falta supuestos causales o variación de otro tipo (Pearl y Mackenzie, 2018). Las clases [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md) y [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md) tratan dos maneras de obtener esa variación.
 
 Nótese la quinta historia, la de selección. Si la existencia del dato depende de ambas variables, por ejemplo porque los cabildos anotaban el precio con cuidado cuando necesitaban justificar medidas ante un desorden, la correlación en la muestra conservada puede ser fuerte aun cuando en la población de años no exista. Condicionar por «este año tiene documentación» es condicionar por una consecuencia común, y crea asociación donde no la había.
 
@@ -161,7 +149,7 @@ $$
 \rho_k=\operatorname{corr}(\Delta x_t,\,\Delta y_{t+k}).
 $$
 
-Si $\rho_1$ es alta y $\rho_{-1}$ es baja, los saltos de precio tienden a ir seguidos de aumentos en la protesta y no precedidos por ellos. Es información valiosa, con cuatro cautelas. La primera: si se examinan veinte rezagos y se informa el mejor, el coeficiente está inflado por la búsqueda (C022 cuantifica ese efecto). La segunda: la datación debe ser más fina que el rezago de interés; con cosecha en verano y motines en primavera, el «año» calendario puede poner la causa después del efecto. La tercera: la agregación temporal destruye rezagos cortos, y por eso datos decenales no pueden contestar una pregunta sobre semanas. La cuarta: la anticipación por parte de los actores invierte el orden sin invertir la causalidad.
+Si $\rho_1$ es alta y $\rho_{-1}$ es baja, los saltos de precio tienden a ir seguidos de aumentos en la protesta y no precedidos por ellos. Es información valiosa, con cuatro cautelas. La primera: si se examinan veinte rezagos y se informa el mejor, el coeficiente está inflado por la búsqueda ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md) cuantifica ese efecto). La segunda: la datación debe ser más fina que el rezago de interés; con cosecha en verano y motines en primavera, el «año» calendario puede poner la causa después del efecto. La tercera: la agregación temporal destruye rezagos cortos, y por eso datos decenales no pueden contestar una pregunta sobre semanas. La cuarta: la anticipación por parte de los actores invierte el orden sin invertir la causalidad.
 
 ### Qué hacer con una correlación que sobrevive
 
@@ -171,7 +159,7 @@ El primero es una **prueba placebo**: correlacionar la misma serie de motines co
 
 El segundo es una **prueba de réplica interna**: partir el período en dos mitades fijadas antes de mirar y ver si el signo y el orden de magnitud se conservan.
 
-El tercero es **traducir el coeficiente a unidades**. «$r=0{,}45$» no significa nada para quien quiere saber algo de Trigales. «En los años posteriores a un alza superior a diez reales hubo motín cuatro de cada diez veces; en el resto, una de cada diez» sí. Esa traducción prepara el terreno para la regresión de C021.
+El tercero es **traducir el coeficiente a unidades**. «$r=0{,}45$» no significa nada para quien quiere saber algo de Trigales. «En los años posteriores a un alza superior a diez reales hubo motín cuatro de cada diez veces; en el resto, una de cada diez» sí. Esa traducción prepara el terreno para la regresión de [C021](../B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md).
 
 ### Cómo se escribe el resultado
 
@@ -368,7 +356,7 @@ Las cuatro combinaciones tienen probabilidad 0,25 cada una. La combinación sin 
 
 **Elegir la transformación por el resultado.** Probar niveles, diferencias, logaritmos y tres ventanas, y publicar la combinación más favorable, produce hallazgos que no sobreviven a otra muestra. La transformación se decide por la hipótesis y se declara antes.
 
-**Leer $r$ como tamaño de efecto.** Un coeficiente no dice cuántos motines más siguen a un alza de cinco reales. Para eso hace falta una pendiente, con sus unidades, y esa es materia de C021.
+**Leer $r$ como tamaño de efecto.** Un coeficiente no dice cuántos motines más siguen a un alza de cinco reales. Para eso hace falta una pendiente, con sus unidades, y esa es materia de [C021](../B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md).
 
 **Interpretar $r\approx 0$ como ausencia de relación.** Los umbrales, las relaciones en U y los efectos que solo aparecen en ciertos regímenes políticos pueden dar correlaciones lineales nulas. Grafica antes de archivar la hipótesis.
 

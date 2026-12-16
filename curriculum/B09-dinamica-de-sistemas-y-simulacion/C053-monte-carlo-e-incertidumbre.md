@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** ver si la conclusión de un modelo aguanta la incertidumbre de sus datos y, si no aguanta, decir qué convendría medir mejor.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Un equipo **ficticio** presenta un modelo fiscal de una provincia colonial. La pregunta es cuántos años habría resistido el tesoro provincial tras perder su principal ramo de ingresos. El modelo es transparente: hay unas reservas iniciales, un déficit anual y la respuesta es el cociente. Con los valores centrales —reservas de 600 mil pesos, déficit de 100 mil pesos anuales— el tesoro dura seis años. El informe concluye: «la provincia podía sostenerse seis años sin reformas».
+
+Un revisor pide los rangos. Las reservas provienen de un arqueo incompleto y los autores admiten que podrían estar entre 300 y 900 mil. El déficit se reconstruye a partir de cartas de pago y podría estar entre 40 y 160 mil. Ambos rangos están centrados en los valores usados. ¿Cambia algo la conclusión?
+
+La intuición habitual dice que no mucho: si los valores centrales son correctos, seis años debería seguir siendo la respuesta típica y la incertidumbre lo correría un poco hacia arriba o hacia abajo. Haz la cuenta en los extremos. Con 300 mil de reservas y 160 mil de déficit, el tesoro dura menos de dos años. Con 900 mil y 40 mil, dura veintidós años y medio. El intervalo de respuestas va de 1,9 a 22,5, y **no es simétrico alrededor de seis**: hacia abajo hay cuatro años de margen y hacia arriba, dieciséis.
+
+Si se sortean ambas entradas uniformemente en sus rangos y se calcula el cociente miles de veces, la mediana queda cerca de seis, pero el promedio queda apreciablemente por encima, y alrededor de cuatro de cada diez corridas caen fuera del tramo entre cuatro y diez años. La frase «podía sostenerse seis años» era el resultado de evaluar el modelo en un punto. Sam Savage dio a esta familia de errores un nombre pegadizo, la falacia de los promedios, y dedicó un libro a sus variantes (Savage, 2009).
+
+Fíjate en qué cambia la pregunta útil. Ya no es cuántos años resistía el tesoro. Es algo como: ¿con qué fracción de las combinaciones razonables el tesoro se agotaba antes de que pudiera llegar auxilio desde la capital, digamos en tres años?, ¿y qué deberíamos ir a buscar al archivo para estrechar esa fracción, las reservas o el déficit? Esas dos preguntas estructuran la clase.
+
 ## 🎯 Propósito
 
 Un modelo dinámico recibe números y devuelve números. Cuando los números que recibe se conocen mal —una tasa de crecimiento que podría ser la mitad o el doble, una población inicial reconstruida a partir de un padrón incompleto, una elasticidad tomada de otro país— devolver una sola trayectoria es afirmar más de lo que se sabe. La línea única en el gráfico es el modo más común de mentir sin decir nada falso.
@@ -31,7 +43,7 @@ El método de Monte Carlo ofrece una respuesta directa: describir cada entrada i
 
 La decisión de investigación que esta clase habilita es: **determinar si la conclusión de un modelo sobrevive a la incertidumbre razonable sobre sus entradas y, si no sobrevive, identificar qué entrada convendría medir mejor**. Al terminar deberías poder diseñar un experimento de Monte Carlo para un modelo de pocas variables, informar cuantiles con su error de muestreo, distinguir incertidumbre paramétrica de estructural, ordenar parámetros por su contribución a la varianza del resultado y escribir la leyenda honesta de un gráfico con bandas.
 
-En el caso del bloque, este es el momento de preguntarle al modelo de ciclo secular cuánto de lo que dice depende de números que inventamos en C049.
+En el caso del bloque, este es el momento de preguntarle al modelo de ciclo secular cuánto de lo que dice depende de números que inventamos en [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md).
 
 ## 📋 Resultados de aprendizaje
 
@@ -45,31 +57,7 @@ Al finalizar la clase podrás:
 6. **Ordenar** parámetros por importancia con un análisis de sensibilidad global y contrastarlo con la variación de uno en uno.
 7. **Redactar** la leyenda y la frase de conclusión de un gráfico de incertidumbre simulada sin atribuirle cobertura que no tiene.
 
-**Prerrequisitos:** probabilidad, inferencia e intervalos (C022), dinámica de sistemas (C049), integración numérica (C050). Son afines los procesos estocásticos (C076) y los índices compuestos con sensibilidad (C047).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: la crisis que llega en 2.0 generaciones | 20 |
-| 2 | Conceptos: propagación, tipos de incertidumbre, sensibilidad | 25 |
-| 3 | Desarrollo: diseño, muestreo, resumen, sensibilidad global, leyendas | 45 |
-| 4 | Ejemplo trabajado: tiempo hasta agotar un tesoro | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del informe de incertidumbre | 15 |
-| Práctica | Experimento en Python y taller de elicitación | 120 |
-
-## 🏛️ Caso de apertura
-
-Un equipo **ficticio** presenta un modelo fiscal de una provincia colonial. La pregunta es cuántos años habría resistido el tesoro provincial tras perder su principal ramo de ingresos. El modelo es transparente: hay unas reservas iniciales, un déficit anual y la respuesta es el cociente. Con los valores centrales —reservas de 600 mil pesos, déficit de 100 mil pesos anuales— el tesoro dura seis años. El informe concluye: «la provincia podía sostenerse seis años sin reformas».
-
-Un revisor pide los rangos. Las reservas provienen de un arqueo incompleto y los autores admiten que podrían estar entre 300 y 900 mil. El déficit se reconstruye a partir de cartas de pago y podría estar entre 40 y 160 mil. Ambos rangos están centrados en los valores usados. ¿Cambia algo la conclusión?
-
-La intuición habitual dice que no mucho: si los valores centrales son correctos, seis años debería seguir siendo la respuesta típica y la incertidumbre lo correría un poco hacia arriba o hacia abajo. Haz la cuenta en los extremos. Con 300 mil de reservas y 160 mil de déficit, el tesoro dura menos de dos años. Con 900 mil y 40 mil, dura veintidós años y medio. El intervalo de respuestas va de 1,9 a 22,5, y **no es simétrico alrededor de seis**: hacia abajo hay cuatro años de margen y hacia arriba, dieciséis.
-
-Si se sortean ambas entradas uniformemente en sus rangos y se calcula el cociente miles de veces, la mediana queda cerca de seis, pero el promedio queda apreciablemente por encima, y alrededor de cuatro de cada diez corridas caen fuera del tramo entre cuatro y diez años. La frase «podía sostenerse seis años» era el resultado de evaluar el modelo en un punto. Sam Savage dio a esta familia de errores un nombre pegadizo, la falacia de los promedios, y dedicó un libro a sus variantes (Savage, 2009).
-
-Fíjate en qué cambia la pregunta útil. Ya no es cuántos años resistía el tesoro. Es algo como: ¿con qué fracción de las combinaciones razonables el tesoro se agotaba antes de que pudiera llegar auxilio desde la capital, digamos en tres años?, ¿y qué deberíamos ir a buscar al archivo para estrechar esa fracción, las reservas o el déficit? Esas dos preguntas estructuran la clase.
+**Prerrequisitos:** probabilidad, inferencia e intervalos ([C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)), dinámica de sistemas ([C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md)), integración numérica ([C050](../B09-dinamica-de-sistemas-y-simulacion/C050-ecuaciones-diferenciales-y-euler.md)). Son afines los procesos estocásticos ([C076](../B03-matematicas-para-sistemas-sociales/C076-procesos-estocasticos-y-cadenas-de-markov.md)) y los índices compuestos con sensibilidad ([C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md)).
 
 ## 🧩 Conceptos clave
 
@@ -260,7 +248,7 @@ for nombre, metodo in (("simple", muestra_simple), ("hipercubo", hipercubo)):
 
 Lee primero la distancia entre el valor en el centro y el promedio simulado: es la falacia de los promedios en tus datos. Después compara los cuantiles 5 y 95 con la mediana y observa la asimetría. La probabilidad de durar tres años o menos viene acompañada de su error de Monte Carlo, que es pequeño con veinte mil corridas; ese error no dice nada sobre si los rangos eran correctos. Los índices reparten la varianza entre reservas y déficit, con el resto para la interacción y el error de estimación. El último bloque repite trescientas veces un experimento de cien corridas con cada esquema de muestreo: el hipercubo latino da promedios notablemente menos variables de semilla a semilla por el mismo costo.
 
-Tres extensiones. Primera: sustituye la uniforme del déficit por una log-uniforme entre los mismos extremos y anota qué conclusiones cambian. Segunda: introduce correlación negativa entre reservas y déficit ordenando una columna al revés respecto de la otra con probabilidad 0,7, y mide el efecto sobre la probabilidad de peligro. Tercera: toma la función `simular` de C049, sortea `r`, `muerte` y `gasto` en un rango de ±40 % y estima en qué fracción de las corridas la población tiene al menos dos máximos separados en seiscientos años: esa fracción es lo que honestamente puedes decir sobre «el modelo produce ciclos».
+Tres extensiones. Primera: sustituye la uniforme del déficit por una log-uniforme entre los mismos extremos y anota qué conclusiones cambian. Segunda: introduce correlación negativa entre reservas y déficit ordenando una columna al revés respecto de la otra con probabilidad 0,7, y mide el efecto sobre la probabilidad de peligro. Tercera: toma la función `simular` de [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md), sortea `r`, `muerte` y `gasto` en un rango de ±40 % y estima en qué fracción de las corridas la población tiene al menos dos máximos separados en seiscientos años: esa fracción es lo que honestamente puedes decir sobre «el modelo produce ciclos».
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
@@ -268,7 +256,7 @@ Tres extensiones. Primera: sustituye la uniforme del déficit por una log-unifor
 
 **Sostiene moderadamente** la superioridad de los métodos de sensibilidad global sobre la variación de uno en uno para modelos con interacciones. El argumento es sólido y está ampliamente ilustrado; en modelos casi aditivos, la diferencia práctica puede ser pequeña.
 
-**Es materia de debate** cómo asignar distribuciones cuando la única fuente es el juicio. Algunos autores defienden distribuciones subjetivas explícitas como la representación honesta de lo que se sabe; otros prefieren intervalos sin distribución o análisis de cotas, del tipo visto en C116, porque una distribución inventada introduce precisión que nadie posee. Ambas posiciones tienen casos a favor y es buena práctica comprobar si la conclusión depende de la elección.
+**Es materia de debate** cómo asignar distribuciones cuando la única fuente es el juicio. Algunos autores defienden distribuciones subjetivas explícitas como la representación honesta de lo que se sabe; otros prefieren intervalos sin distribución o análisis de cotas, del tipo visto en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md), porque una distribución inventada introduce precisión que nadie posee. Ambas posiciones tienen casos a favor y es buena práctica comprobar si la conclusión depende de la elección.
 
 **Es débil** la interpretación de bandas de simulación como probabilidades sobre el pasado real. Faltan la incertidumbre estructural, los errores en las series de calibración y cualquier comprobación de cobertura.
 
@@ -280,13 +268,13 @@ La historia cuantitativa latinoamericana trabaja con entradas cuya incertidumbre
 
 Para Chile, la compilación de Díaz, Lüders y Wagner (Díaz et al., 2016) es un punto de partida valioso precisamente porque documenta fuentes y procedimientos de construcción, lo que permite asignar incertidumbres diferenciadas: estrechas para series de comercio exterior registradas en aduana, más anchas para producto sectorial reconstruido en décadas tempranas. Un ejercicio de tesis que se limitara a clasificar diez series chilenas del siglo XIX según la anchura de incertidumbre que merecen, con argumentos, sería un aporte.
 
-El caso del salitre, que organiza B06, muestra por qué importan las correlaciones. Los ingresos fiscales por derechos de exportación, el valor de las exportaciones y el nivel de actividad interna se movían juntos porque compartían una causa externa, el mercado mundial de nitratos. Un Monte Carlo que sortease de manera independiente la recaudación y el producto de 1919 generaría combinaciones de auge fiscal con depresión exportadora que el sistema no podía producir, y subestimaría la probabilidad de que todo fallara a la vez. La regla general es que **la diversificación ficticia produce tranquilidad ficticia**.
+El caso del salitre, que organiza [B06](../B06-economia-historica-y-fragilidad-fiscal/README.md), muestra por qué importan las correlaciones. Los ingresos fiscales por derechos de exportación, el valor de las exportaciones y el nivel de actividad interna se movían juntos porque compartían una causa externa, el mercado mundial de nitratos. Un Monte Carlo que sortease de manera independiente la recaudación y el producto de 1919 generaría combinaciones de auge fiscal con depresión exportadora que el sistema no podía producir, y subestimaría la probabilidad de que todo fallara a la vez. La regla general es que **la diversificación ficticia produce tranquilidad ficticia**.
 
 Hay también un uso cívico. En Chile, el riesgo sísmico, la sequía prolongada de la zona central y la dependencia del precio del cobre hacen que buena parte de la discusión pública sobre política sea, o debiera ser, discusión sobre distribuciones de resultados. Una estudiante que aprende aquí a escribir «en uno de cada cinco supuestos razonables el fondo se agota antes de tres años», en lugar de «el fondo dura seis años», ha aprendido algo que sirve fuera de la historia.
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de cuatro): elicitación y propagación.** Cada grupo toma el modelo de dos stocks producido en C049 y sigue tres fases. En la primera, de 35 minutos, cada integrante escribe por separado, sin conversar, su mínimo, su máximo y su valor más plausible para tres parámetros, con una frase de justificación. En la segunda, de 45 minutos, comparan, discuten las discrepancias mayores, acuerdan distribuciones y registran los desacuerdos que persistan. En la tercera, de 40 minutos, propagan con mil corridas, estiman índices de primer orden y repiten el experimento con las distribuciones del integrante más discrepante. El entregable es una página con un gráfico, su leyenda y un párrafo titulado «Qué iríamos a buscar al archivo».
+**Taller (120 minutos, en grupos de cuatro): elicitación y propagación.** Cada grupo toma el modelo de dos stocks producido en [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md) y sigue tres fases. En la primera, de 35 minutos, cada integrante escribe por separado, sin conversar, su mínimo, su máximo y su valor más plausible para tres parámetros, con una frase de justificación. En la segunda, de 45 minutos, comparan, discuten las discrepancias mayores, acuerdan distribuciones y registran los desacuerdos que persistan. En la tercera, de 40 minutos, propagan con mil corridas, estiman índices de primer orden y repiten el experimento con las distribuciones del integrante más discrepante. El entregable es una página con un gráfico, su leyenda y un párrafo titulado «Qué iríamos a buscar al archivo».
 
 **Ejercicio 1 (básico).** Se estima por simulación que un tesoro se agota antes de cinco años con probabilidad 0,12, usando 400 corridas. Calcula el error de Monte Carlo y el número de corridas necesario para reducirlo a 0,005.
 
@@ -341,7 +329,7 @@ Si cada corrida oscila con período o fase distintos, la mediana calculada año 
 
 **Elegir los rangos mirando el resultado.** Si se estrecha un rango porque los valores extremos producían trayectorias incómodas, la conclusión está incorporada en la entrada. Los rangos se fijan antes y se registran.
 
-**Descartar en silencio las corridas que fallan.** Las combinaciones que producen poblaciones negativas o desbordamientos numéricos suelen concentrarse en una región del espacio de parámetros. Informa cuántas fueron y por qué, y revisa primero el integrador con lo aprendido en C050.
+**Descartar en silencio las corridas que fallan.** Las combinaciones que producen poblaciones negativas o desbordamientos numéricos suelen concentrarse en una región del espacio de parámetros. Informa cuántas fueron y por qué, y revisa primero el integrador con lo aprendido en [C050](../B09-dinamica-de-sistemas-y-simulacion/C050-ecuaciones-diferenciales-y-euler.md).
 
 **Informar solo el promedio.** Para salidas asimétricas o bimodales, el promedio puede corresponder a una situación que casi nunca ocurre en las corridas.
 
@@ -356,7 +344,7 @@ Responde por escrito, sin consultar la clase:
 3. ¿Qué pregunta responde el índice de Sobol' de primer orden?
 4. ¿Por qué una mediana año por año puede no parecerse a ninguna trayectoria simulada?
 5. Da un ejemplo de incertidumbre estructural en un modelo fiscal que ningún sorteo de parámetros revelaría.
-6. Escribe la leyenda de un gráfico con mediana y banda 5-95 para el modelo de C049.
+6. Escribe la leyenda de un gráfico con mediana y banda 5-95 para el modelo de [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md).
 
 El entregable del taller se evalúa con esta rúbrica:
 

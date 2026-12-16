@@ -23,6 +23,18 @@
 > **Al terminar vas a poder** reconocer un experimento natural creíble, nombrar el supuesto del que depende y decir qué lo echaría abajo.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+En la provincia sintética de nuestro bloque, la Corona terminó en 1760 un camino carretero que conectó doce villas con el puerto. Otras doce villas, parecidas en tamaño, quedaron fuera. La hipótesis es atractiva: un camino permite traer grano en años de mala cosecha, amortigua los picos de precio y, si la escasez causa motines, debería reducirlos.
+
+Los datos ficticios parecen darle la razón. En la década de 1750, las villas que recibirían el camino tenían motín en el 30 % de los años-villa. En la de 1760, en el 15 %. Se redujo a la mitad.
+
+Una primera objeción es inmediata: tal vez los años sesenta fueron mejores para todos. Miramos las villas sin camino y, en efecto, pasaron de 25 % a 22 %. De la caída de quince puntos en las villas con camino, tres habrían ocurrido igual. Quedan doce. Acabamos de hacer diferencias en diferencias.
+
+Una segunda objeción es menos cómoda. ¿Por qué esas doce villas recibieron el camino? Un intendente podría haberlo trazado hacia las villas que ya se estaban pacificando, porque eran más seguras para las cuadrillas. O hacia villas cuyos comerciantes estaban ganando influencia, lo cual podría estar cambiando por sí solo su abasto. Si es así, las villas con camino ya venían bajando antes de 1760. Vamos a la década de 1740 y encontramos que sí: tenían motín en el 36 % de los años-villa, contra 27 % en las otras. Antes de que hubiera camino, ya caían seis puntos mientras las otras caían dos.
+
+¿Cuál es ahora el efecto del camino? Quizá ocho puntos, si la tendencia previa habría continuado al mismo ritmo. Quizá doce, si se habría detenido. Quizá cero, si se habría acelerado. Los datos no eligen entre esos mundos. Lo que elige es un supuesto sobre qué habría pasado sin camino, y toda la clase consiste en aprender a poner ese supuesto sobre la mesa.
+
 ## 🎯 Propósito
 
 Llevamos varias clases repitiendo la misma advertencia. La correlación no identifica dirección, la regresión no elimina confusores omitidos, los efectos fijos no tocan lo que varía por villa y año, la anticipación no es causalidad. Es hora de preguntar qué sí podría sostener una afirmación causal sobre el pasado, donde nadie puede asignar al azar malas cosechas a unas villas y no a otras.
@@ -45,31 +57,7 @@ Al finalizar la clase podrás:
 6. **Programar** en Python una simulación donde diferencias en diferencias acierta y otra donde falla.
 7. **Auditar** un argumento de experimento natural con una lista de control de seis preguntas.
 
-**Prerrequisitos:** regresión lineal y residuos (C021), panel y efectos fijos (C023), series temporales y validación (C024). Se usará la noción de mecanismo de C004.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: el camino real y los motines | 20 |
-| 2 | Conceptos: contrafactual, tendencias paralelas, instrumento, discontinuidad | 25 |
-| 3 | Desarrollo: origen, cuatro diseños, auditoría | 45 |
-| 4 | Ejemplo trabajado: diferencias en diferencias con placebo | 25 |
-| 5 | Balance de evidencia y lectura latinoamericana | 20 |
-| 6 | Cierre: asignación del arbitraje | 15 |
-| Práctica | Simulación en Python y taller | 120 |
-
-## 🏛️ Caso de apertura
-
-En la provincia sintética de nuestro bloque, la Corona terminó en 1760 un camino carretero que conectó doce villas con el puerto. Otras doce villas, parecidas en tamaño, quedaron fuera. La hipótesis es atractiva: un camino permite traer grano en años de mala cosecha, amortigua los picos de precio y, si la escasez causa motines, debería reducirlos.
-
-Los datos ficticios parecen darle la razón. En la década de 1750, las villas que recibirían el camino tenían motín en el 30 % de los años-villa. En la de 1760, en el 15 %. Se redujo a la mitad.
-
-Una primera objeción es inmediata: tal vez los años sesenta fueron mejores para todos. Miramos las villas sin camino y, en efecto, pasaron de 25 % a 22 %. De la caída de quince puntos en las villas con camino, tres habrían ocurrido igual. Quedan doce. Acabamos de hacer diferencias en diferencias.
-
-Una segunda objeción es menos cómoda. ¿Por qué esas doce villas recibieron el camino? Un intendente podría haberlo trazado hacia las villas que ya se estaban pacificando, porque eran más seguras para las cuadrillas. O hacia villas cuyos comerciantes estaban ganando influencia, lo cual podría estar cambiando por sí solo su abasto. Si es así, las villas con camino ya venían bajando antes de 1760. Vamos a la década de 1740 y encontramos que sí: tenían motín en el 36 % de los años-villa, contra 27 % en las otras. Antes de que hubiera camino, ya caían seis puntos mientras las otras caían dos.
-
-¿Cuál es ahora el efecto del camino? Quizá ocho puntos, si la tendencia previa habría continuado al mismo ritmo. Quizá doce, si se habría detenido. Quizá cero, si se habría acelerado. Los datos no eligen entre esos mundos. Lo que elige es un supuesto sobre qué habría pasado sin camino, y toda la clase consiste en aprender a poner ese supuesto sobre la mesa.
+**Prerrequisitos:** regresión lineal y residuos ([C021](../B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md)), panel y efectos fijos ([C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md)), series temporales y validación ([C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)). Se usará la noción de mecanismo de [C004](../B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md).
 
 ## 🧩 Conceptos clave
 
@@ -133,7 +121,7 @@ $$
 \hat{\delta}=(\bar{Y}_{T,\text{después}}-\bar{Y}_{T,\text{antes}})-(\bar{Y}_{C,\text{después}}-\bar{Y}_{C,\text{antes}}).
 $$
 
-La primera resta elimina diferencias permanentes entre villas, como los efectos fijos de unidad de C023. La segunda elimina lo que les pasó a todas, como los efectos fijos de tiempo. De hecho, con dos grupos y dos períodos, $\hat{\delta}$ es el coeficiente de la interacción «tratada por después» en un modelo de dos vías.
+La primera resta elimina diferencias permanentes entre villas, como los efectos fijos de unidad de [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md). La segunda elimina lo que les pasó a todas, como los efectos fijos de tiempo. De hecho, con dos grupos y dos períodos, $\hat{\delta}$ es el coeficiente de la interacción «tratada por después» en un modelo de dos vías.
 
 El supuesto de tendencias paralelas se refiere a un contrafactual y por tanto **no se puede probar**. Lo que se puede hacer es examinar si los grupos evolucionaban de manera paralela *antes*. Tendencias previas divergentes son mala noticia. Tendencias previas paralelas son buena noticia modesta: no garantizan que lo hubieran seguido siendo, y con pocos años ruidosos la prueba puede no detectar divergencias relevantes.
 
@@ -151,7 +139,7 @@ es decir, cuánto mueve $Z$ al resultado dividido por cuánto mueve $Z$ a la cau
 
 El ejemplo moderno más influyente en el estudio del conflicto es el de Miguel, Satyanath y Sergenti, que instrumentan el crecimiento económico de países africanos con la variación de las lluvias y encuentran que los choques negativos aumentan la probabilidad de conflicto civil (Miguel, Satyanath y Sergenti, 2004). El artículo es también el mejor lugar para aprender a criticar el diseño. La **exclusión** exige que la lluvia no afecte al conflicto por otra vía, y hay candidatas obvias: caminos intransitables, costo de movilizar combatientes, migración. La **relevancia** exige que el instrumento mueva la causa con fuerza; si la mueve poco, el denominador es pequeño y el estimador se vuelve inestable y sensible a cualquier violación menor de la exclusión.
 
-Hay además una cuestión de interpretación. Angrist, Imbens y Rubin mostraron que, cuando los efectos difieren entre unidades y bajo una condición de monotonía, el estimador recupera el efecto promedio **para aquellas unidades cuya causa fue movida por el instrumento** (Angrist, Imbens y Rubin, 1996). El efecto de un alza de precio debida a una mala cosecha local puede no ser el efecto de un alza debida a una prohibición real o a una guerra. Para la economía moral de C019, esa diferencia es casi toda la teoría.
+Hay además una cuestión de interpretación. Angrist, Imbens y Rubin mostraron que, cuando los efectos difieren entre unidades y bajo una condición de monotonía, el estimador recupera el efecto promedio **para aquellas unidades cuya causa fue movida por el instrumento** (Angrist, Imbens y Rubin, 1996). El efecto de un alza de precio debida a una mala cosecha local puede no ser el efecto de un alza debida a una prohibición real o a una guerra. Para la economía moral de [C019](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md), esa diferencia es casi toda la teoría.
 
 ### Discontinuidades, incluidas las geográficas
 
@@ -159,7 +147,7 @@ Si una ordenanza obligó a mantener pósito a las villas de más de mil vecinos,
 
 Las amenazas propias son dos. La **manipulación**: si las villas podían declarar menos vecinos para eludir la obligación, habrá una acumulación sospechosa justo por debajo del corte y las de un lado no serán comparables con las del otro. Y la **flexibilidad funcional**: ajustando polinomios de grado alto a cada lado se puede fabricar un salto casi donde se quiera, razón por la cual Gelman e Imbens recomiendan no usarlos y preferir ajustes locales lineales o de bajo orden (Gelman y Imbens, 2019).
 
-La versión geográfica usa una frontera administrativa como umbral. Es la favorita de la historia económica reciente y la más delicada. En una frontera pueden saltar a la vez muchas cosas; la posición de la frontera pudo elegirse precisamente por diferencias preexistentes; y las observaciones vecinas están correlacionadas en el espacio, de modo que los errores estándar convencionales pueden ser muy optimistas, problema al que se dedica C080.
+La versión geográfica usa una frontera administrativa como umbral. Es la favorita de la historia económica reciente y la más delicada. En una frontera pueden saltar a la vez muchas cosas; la posición de la frontera pudo elegirse precisamente por diferencias preexistentes; y las observaciones vecinas están correlacionadas en el espacio, de modo que los errores estándar convencionales pueden ser muy optimistas, problema al que se dedica [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md).
 
 ### Control sintético
 
@@ -294,7 +282,7 @@ No saques de ahí la regla de restar siempre el placebo. Funciona porque program
 
 **Sostiene moderadamente** que los choques económicos negativos aumentan el riesgo de violencia o protesta en economías agrarias. Hay resultados en esa dirección con diseños distintos, incluidos choques climáticos y de precios. La magnitud varía mucho, y el signo puede depender de si el choque reduce ingresos del trabajo o aumenta el valor de lo que se puede capturar.
 
-**Es materia de debate** una parte importante de la literatura de persistencia histórica, que atribuye resultados actuales a instituciones o episodios de hace siglos mediante instrumentos o fronteras. La controversia sobre los orígenes coloniales del desarrollo se estudia en C117, y la crítica por autocorrelación espacial, en C080.
+**Es materia de debate** una parte importante de la literatura de persistencia histórica, que atribuye resultados actuales a instituciones o episodios de hace siglos mediante instrumentos o fronteras. La controversia sobre los orígenes coloniales del desarrollo se estudia en [C117](../B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md), y la crítica por autocorrelación espacial, en [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md).
 
 **No sostiene** que un diseño limpio identifique el mecanismo. Saber que el camino redujo los motines no dice si lo hizo abaratando el pan, facilitando el paso de tropas o permitiendo emigrar a los descontentos.
 
@@ -308,7 +296,7 @@ El artículo es un excelente ejercicio de auditoría con las seis preguntas. ¿Q
 
 Para la relación entre choques y violencia, Dube y Vargas ofrecen un diseño colombiano de gran claridad: comparan municipios con distinta especialización antes y después de movimientos en los precios internacionales, que Colombia no controla por entero. La caída del precio del café se asocia con más violencia en municipios cafeteros, y el alza del petróleo, con más violencia en municipios petroleros, lo que encaja con la distinción entre ingreso del trabajo y botín disputable (Dube y Vargas, 2013).
 
-Para Chile hay candidatos a experimento natural que conviene mirar con escepticismo entrenado: la llegada escalonada del ferrocarril, la incorporación de provincias tras la Guerra del Pacífico, terremotos con intensidad variable en el territorio. Cada uno falla alguna de las seis preguntas de manera interesante. El trazado ferroviario respondió a intereses productivos; la anexión cambió todo a la vez; los terremotos son ajenos a la política, pero la capacidad de registrar sus consecuencias no lo es. C115 vuelve sobre el último.
+Para Chile hay candidatos a experimento natural que conviene mirar con escepticismo entrenado: la llegada escalonada del ferrocarril, la incorporación de provincias tras la Guerra del Pacífico, terremotos con intensidad variable en el territorio. Cada uno falla alguna de las seis preguntas de manera interesante. El trazado ferroviario respondió a intereses productivos; la anexión cambió todo a la vez; los terremotos son ajenos a la política, pero la capacidad de registrar sus consecuencias no lo es. [C115](../B15-clima-ecologia-y-energia/C115-desastres-terremotos-y-capacidad-estatal-en-chile.md) vuelve sobre el último.
 
 ## 🛠️ Taller y ejercicios
 

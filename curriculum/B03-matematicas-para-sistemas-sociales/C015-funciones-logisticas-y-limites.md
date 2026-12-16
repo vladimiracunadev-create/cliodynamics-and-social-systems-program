@@ -23,6 +23,24 @@
 > **Al terminar vas a poder** explicar la curva en S, distinguirla del crecimiento exponencial y decir cuánta incertidumbre tiene un techo estimado.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+El archivo municipal de Puerto Ejemplo —ciudad **ficticia**, con datos inventados para este bloque— conserva cinco informes técnicos sobre la misma pregunta: ¿cuánta gente llegará a vivir aquí? Los firman cinco ingenieros de cinco generaciones. Todos usaron la curva logística y el mismo procedimiento: tomar los tres censos más convenientes, separados por cincuenta años, y calcular el techo implícito.
+
+El primero, escrito en 1925 con los censos de 1825, 1875 y 1925, concluye que el método «no da resultado». En rigor, da un techo de unos **menos 137.000 habitantes**. El ingeniero atribuyó el absurdo a un error de imprenta en sus tablas y archivó el cálculo.
+
+El segundo, de 1950, usa 1850, 1900 y 1950, y obtiene un techo de unos **411.000** habitantes. Recomienda reservar suelo urbano hasta la línea de cerros orientales.
+
+El tercero, de 1975, con 1875, 1925 y 1975, obtiene unos **309.000** y acusa a su antecesor de imprudencia.
+
+El cuarto, de 2000, con 1900, 1950 y 2000, obtiene unos **299.000** y celebra la convergencia de la estimación.
+
+El quinto, de 2025, con 1925, 1975 y 2025, obtiene unos **283.000**, cuando la ciudad tiene ya 272.000 habitantes, y escribe que la saturación está prácticamente consumada.
+
+Es la misma ciudad, el mismo método y, en gran parte, los mismos censos. El techo pasó de no existir a valer 411.000 y luego a bajar paso a paso. Hay dos lecturas posibles. Según la primera, el techo siempre estuvo ahí y los ingenieros lo fueron estimando cada vez mejor a medida que llegaban datos informativos. Según la segunda, no había ningún techo que descubrir: la ciudad dejó de crecer por una combinación de caída de la fecundidad, emigración y pérdida de funciones portuarias, y la logística se limitó a llamar $K$ al nivel en que eso ocurrió.
+
+Antes de seguir, decide cuál de las dos lecturas te parece más plausible y escribe **qué observación futura las distinguiría**. Si no se te ocurre ninguna, ese es ya un hallazgo sobre el modelo.
+
 ## 🎯 Propósito
 
 La clase anterior terminó con un problema: la tasa de crecimiento de Puerto Ejemplo subió, alcanzó un máximo y después cayó hasta casi cero. Ninguna exponencial describe eso. La manera más económica de modificarla para que sí pueda hacerlo es suponer que existe un techo y que la tasa proporcional disminuye a medida que la cantidad se acerca a él. El resultado es la función logística, la curva en S, probablemente la segunda forma funcional más usada en las ciencias sociales después de la recta.
@@ -43,37 +61,7 @@ Al finalizar la clase podrás:
 6. **Comparar** la logística con modelos rivales que producen curvas en S por otros mecanismos.
 7. **Argumentar** cuándo un techo debe tratarse como variable y no como parámetro.
 
-**Prerrequisitos:** tasas y unidades (C013) y crecimiento exponencial (C014). Se usa la idea de derivada como velocidad de cambio; no hace falta integrar. La resolución numérica general se estudia en C050 y la estabilidad de sistemas con más de una variable en C051.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: cinco ingenieros y cinco techos | 20 |
-| 2 | Conceptos: techo, equilibrio, inflexión, identificabilidad | 25 |
-| 3 | Desarrollo: historia, mecanismo, estimación, rivales, techos móviles | 50 |
-| 4 | Ejemplo trabajado: el techo de Puerto Ejemplo con tres puntos | 25 |
-| 5 | Balance de evidencia y lectura chilena | 15 |
-| 6 | Cierre: cómo informar un límite | 15 |
-| Práctica | Sensibilidad en Python y taller de curvas rivales | 120 |
-
-## 🏛️ Caso de apertura
-
-El archivo municipal de Puerto Ejemplo —ciudad **ficticia**, con datos inventados para este bloque— conserva cinco informes técnicos sobre la misma pregunta: ¿cuánta gente llegará a vivir aquí? Los firman cinco ingenieros de cinco generaciones. Todos usaron la curva logística y el mismo procedimiento: tomar los tres censos más convenientes, separados por cincuenta años, y calcular el techo implícito.
-
-El primero, escrito en 1925 con los censos de 1825, 1875 y 1925, concluye que el método «no da resultado». En rigor, da un techo de unos **menos 137.000 habitantes**. El ingeniero atribuyó el absurdo a un error de imprenta en sus tablas y archivó el cálculo.
-
-El segundo, de 1950, usa 1850, 1900 y 1950, y obtiene un techo de unos **411.000** habitantes. Recomienda reservar suelo urbano hasta la línea de cerros orientales.
-
-El tercero, de 1975, con 1875, 1925 y 1975, obtiene unos **309.000** y acusa a su antecesor de imprudencia.
-
-El cuarto, de 2000, con 1900, 1950 y 2000, obtiene unos **299.000** y celebra la convergencia de la estimación.
-
-El quinto, de 2025, con 1925, 1975 y 2025, obtiene unos **283.000**, cuando la ciudad tiene ya 272.000 habitantes, y escribe que la saturación está prácticamente consumada.
-
-Es la misma ciudad, el mismo método y, en gran parte, los mismos censos. El techo pasó de no existir a valer 411.000 y luego a bajar paso a paso. Hay dos lecturas posibles. Según la primera, el techo siempre estuvo ahí y los ingenieros lo fueron estimando cada vez mejor a medida que llegaban datos informativos. Según la segunda, no había ningún techo que descubrir: la ciudad dejó de crecer por una combinación de caída de la fecundidad, emigración y pérdida de funciones portuarias, y la logística se limitó a llamar $K$ al nivel en que eso ocurrió.
-
-Antes de seguir, decide cuál de las dos lecturas te parece más plausible y escribe **qué observación futura las distinguiría**. Si no se te ocurre ninguna, ese es ya un hallazgo sobre el modelo.
+**Prerrequisitos:** tasas y unidades ([C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md)) y crecimiento exponencial ([C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md)). Se usa la idea de derivada como velocidad de cambio; no hace falta integrar. La resolución numérica general se estudia en [C050](../B09-dinamica-de-sistemas-y-simulacion/C050-ecuaciones-diferenciales-y-euler.md) y la estabilidad de sistemas con más de una variable en [C051](../B09-dinamica-de-sistemas-y-simulacion/C051-sistemas-acoplados-y-equilibrio.md).
 
 ## 🧩 Conceptos clave
 
@@ -107,7 +95,7 @@ $$
 \frac{dN}{dt} = rN\left(1 - \frac{N}{K}\right).
 $$
 
-Revisemos las unidades, como manda C013. $N$ y $K$ se miden en personas, de modo que $N/K$ es adimensional y el paréntesis también. $r$ se mide en 1/año. El lado derecho tiene unidades de personas/año, igual que el izquierdo.
+Revisemos las unidades, como manda [C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md). $N$ y $K$ se miden en personas, de modo que $N/K$ es adimensional y el paréntesis también. $r$ se mide en 1/año. El lado derecho tiene unidades de personas/año, igual que el izquierdo.
 
 El comportamiento se lee sin resolver nada. Si $N$ es pequeño frente a $K$, el paréntesis vale casi 1 y el crecimiento es casi exponencial. Si $N = K/2$, la tasa proporcional se ha reducido a $r/2$. Si $N = K$, el cambio es cero. Si $N > K$, el paréntesis es negativo y la cantidad disminuye. Hay dos equilibrios: $N = 0$, inestable, porque cualquier población positiva pequeña crece y se aleja, y $N = K$, estable, porque se regresa a él desde ambos lados.
 
@@ -165,7 +153,7 @@ Más importante que la asimetría es la diversidad de mecanismos. Considera cuat
 
 Distinguirlas exige datos que no están en la curva agregada: perfiles por cohorte, diferencias entre barrios con y sin escuela, microdatos de ingreso, instrucciones a los empadronadores. La regla general es que **la forma funcional agregada subdetermina el mecanismo**.
 
-Hay además una variante matemática que sorprende. Si el ajuste ocurre en pasos discretos, con la población de una generación determinando la de la siguiente, la versión en tiempo discreto de la logística puede producir oscilaciones regulares e incluso caos determinista cuando la tasa es alta. Robert May llamó la atención sobre ello en un artículo muy influyente (May, 1976). La misma idea —un freno— puede generar convergencia suave o inestabilidad violenta según la rapidez con que actúe. Ese terreno se recorre en C052 y, con retardos, en C086.
+Hay además una variante matemática que sorprende. Si el ajuste ocurre en pasos discretos, con la población de una generación determinando la de la siguiente, la versión en tiempo discreto de la logística puede producir oscilaciones regulares e incluso caos determinista cuando la tasa es alta. Robert May llamó la atención sobre ello en un artículo muy influyente (May, 1976). La misma idea —un freno— puede generar convergencia suave o inestabilidad violenta según la rapidez con que actúe. Ese terreno se recorre en [C052](../B09-dinamica-de-sistemas-y-simulacion/C052-no-linealidad-bifurcacion-y-caos.md) y, con retardos, en [C086](../B09-dinamica-de-sistemas-y-simulacion/C086-retardos-oscilaciones-y-ciclos-endogenos.md).
 
 ### Frontera: techos que se mueven
 
@@ -175,7 +163,7 @@ Existen extensiones formales que permiten techos variables. Meyer y Ausubel estu
 
 Joel Cohen ha argumentado, a propósito del planeta entero, que la capacidad de carga humana no es una constante natural, porque depende de elecciones sobre nivel de vida, tecnología, instituciones y valores, además de restricciones físicas (Cohen, 1995). La posición no niega que existan límites; niega que puedan expresarse como un número independiente de esas elecciones.
 
-En cliodinámica la idea reaparece con un desplazamiento interesante. En los modelos de ciclos seculares, el techo relevante para la estabilidad no es el nivel en que la gente muere de hambre, sino aquel en que caen los salarios, suben las rentas y se deteriora la capacidad fiscal, mucho antes de cualquier límite biológico (Turchin y Nefedov, 2009). Lo que satura puede ser la capacidad de una configuración institucional para absorber personas. Esa hipótesis se estudia en C082.
+En cliodinámica la idea reaparece con un desplazamiento interesante. En los modelos de ciclos seculares, el techo relevante para la estabilidad no es el nivel en que la gente muere de hambre, sino aquel en que caen los salarios, suben las rentas y se deteriora la capacidad fiscal, mucho antes de cualquier límite biológico (Turchin y Nefedov, 2009). Lo que satura puede ser la capacidad de una configuración institucional para absorber personas. Esa hipótesis se estudia en [C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md).
 
 ## 🧮 Ejemplo trabajado
 
@@ -277,7 +265,7 @@ Como extensión, sustituye la serie por una logística exacta generada por ti y 
 
 ## 🌎 Desde Chile y América Latina
 
-El ciclo del salitre ofrece a Chile un ejemplo mayor de techo que se derrumba. La producción y la exportación de nitrato crecieron con fuerza desde las últimas décadas del siglo XIX, sostuvieron a ciudades, puertos y oficinas en el desierto y financiaron una parte sustantiva del Estado; la competencia del nitrato sintético y la crisis de 1929 destruyeron esa capacidad en pocos años. Patricio Meller ofrece una narración económica del periodo y de sus consecuencias (Meller, 1996). Un ingeniero que hubiera ajustado una logística a la población de un cantón salitrero antes de la Primera Guerra Mundial habría estimado un techo. La trayectoria verdadera terminó cerca de cero, en pueblos abandonados. El $K$ relevante dependía de un precio internacional y de un laboratorio en otro continente. El caso se desarrolla en B06.
+El ciclo del salitre ofrece a Chile un ejemplo mayor de techo que se derrumba. La producción y la exportación de nitrato crecieron con fuerza desde las últimas décadas del siglo XIX, sostuvieron a ciudades, puertos y oficinas en el desierto y financiaron una parte sustantiva del Estado; la competencia del nitrato sintético y la crisis de 1929 destruyeron esa capacidad en pocos años. Patricio Meller ofrece una narración económica del periodo y de sus consecuencias (Meller, 1996). Un ingeniero que hubiera ajustado una logística a la población de un cantón salitrero antes de la Primera Guerra Mundial habría estimado un techo. La trayectoria verdadera terminó cerca de cero, en pueblos abandonados. El $K$ relevante dependía de un precio internacional y de un laboratorio en otro continente. El caso se desarrolla en [B06](../B06-economia-historica-y-fragilidad-fiscal/README.md).
 
 La urbanización latinoamericana aporta la versión acotada del problema. El porcentaje de población urbana no puede superar el 100 %, de modo que algún aplanamiento está garantizado por aritmética, y en varios países de la región, Chile incluido, la proporción supera hoy el 80 %. Ajustar una logística a esa proporción funciona bien y enseña poco. Las preguntas interesantes son las de Griliches: por qué unos países iniciaron antes, por qué unos subieron más rápido y qué determinó el nivel en que se aplanaron, incluidas las definiciones censales de lo urbano, que difieren entre países.
 
@@ -393,7 +381,7 @@ El informe del taller se evalúa con esta rúbrica:
 - Meyer, P. S., Ausubel, J. H. (1999). *Carrying capacity: A model with logistically varying limits*. Technological Forecasting and Social Change. — Extensión con techo variable. Leer preguntando cuántos parámetros se añadieron.
 - Pearl, R., Reed, L. J. (1920). *On the Rate of Growth of the Population of the United States since 1790 and Its Mathematical Representation*. Proceedings of the National Academy of Sciences. — El ajuste clásico. Leer buscando la frase en que se interpreta el techo.
 - Rogers, E. M. (1962). *Diffusion of Innovations*. Free Press. — La curva de adopción como marco general. Leer los capítulos sobre categorías de adoptantes y contrastar con la explicación por umbrales.
-- Turchin, P., Nefedov, S. A. (2009). *Secular Cycles*. Princeton University Press. — Techos socioeconómicos en sociedades agrarias. Leer la introducción teórica como anticipo de C082.
+- Turchin, P., Nefedov, S. A. (2009). *Secular Cycles*. Princeton University Press. — Techos socioeconómicos en sociedades agrarias. Leer la introducción teórica como anticipo de [C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md).
 - Verhulst, P.-F. (1838). *Notice sur la loi que la population suit dans son accroissement*. Correspondance mathématique et physique. — Texto fundacional, breve. Leer con la pregunta de qué datos tenía el autor para elegir la forma del freno.
 
 ## 🔗 Navegación

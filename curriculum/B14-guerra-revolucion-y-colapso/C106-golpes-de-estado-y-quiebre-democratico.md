@@ -23,6 +23,16 @@
 > **Al terminar vas a poder** codificar un quiebre político con una definición explícita, sin que dependa de tu simpatía por sus protagonistas.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+El golpe de Estado no esperó a que terminaran las independencias hispanoamericanas: fue uno de sus instrumentos desde el comienzo. En Chile, José Miguel Carrera llegó al poder en 1811 mediante una sucesión de movimientos militares, entre septiembre y diciembre, que terminó con la disolución del primer Congreso Nacional. En el Río de la Plata, el movimiento de octubre de 1812 encabezado, entre otros, por San Martín y la Logia Lautaro derribó al Primer Triunvirato. En México, la independencia se consumó con un jefe realista que cambió de bando y fue después proclamado emperador en medio de presión militar, y que disolvió el Congreso en 1822.
+
+Aplica a estos episodios la pregunta de definición. Para que haya golpe contra un ejecutivo tiene que haber un ejecutivo reconocible. ¿Lo era una junta formada meses antes en nombre de un rey cautivo? Para que la acción sea ilegal tiene que haber una legalidad vigente. ¿Cuál, en 1811: la monárquica, la de la junta, la del Congreso recién reunido? Para que los autores pertenezcan al aparato estatal tiene que haber distinción entre ejército del Estado y facción armada. ¿Existía?
+
+Ahora aplica la pregunta de mecanismo. Lo que se observa en 1811 es reconocible en golpes de siglo y medio después: un grupo pequeño de oficiales ocupa o amenaza puntos clave de la capital, exige cambios antes de que otros puedan organizarse y apuesta a que las demás unidades, al verlo en marcha, preferirán no resistir. El resultado depende menos de cuántos soldados tiene que de cuántos creen los demás que van a obedecerle.
+
+Antes de seguir, escribe dos cosas: cómo codificarías los movimientos de Carrera en una base de golpes, con una regla que estarías dispuesto a aplicar igual a un episodio del siglo XX que te resulte políticamente antipático o simpático; y qué observación, hecha la noche anterior, te habría permitido estimar la probabilidad de que triunfaran.
+
 ## 🎯 Propósito
 
 Una revolución intenta cambiar quién gobierna con la multitud en la calle. Una guerra civil, con ejércitos enfrentados. Un golpe de Estado intenta hacerlo con personas que ya están dentro del Estado, normalmente armadas, y aspira a que todo termine antes de que haya que combatir. Y hay, además, democracias que dejan de serlo sin que ningún día concreto merezca la portada: un gobierno elegido desmantela por partes los controles que podrían sacarlo. Esta clase estudia los dos caminos hacia el quiebre y la relación entre ellos.
@@ -43,29 +53,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** la evidencia sobre qué regímenes siguen a un golpe.
 7. **Analizar** 1973 en Chile con hipótesis rivales y fuentes identificadas.
 
-**Prerrequisitos:** distribución de poder y representación (C040), panel y efectos fijos (C023), análisis de supervivencia (C079) de manera recomendable, teorías de la revolución (C105) y el caso chileno longitudinal (C066).
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: un Congreso disuelto a bayoneta | 20 |
-| 2 | Conceptos: golpe, coordinación, autogolpe, erosión, trampa | 25 |
-| 3 | Desarrollo: definiciones, mecanismos, quiebre, después del golpe | 45 |
-| 4 | Ejemplo trabajado: el dilema de tres comandantes | 25 |
-| 5 | Balance de evidencia y lectura desde Chile | 20 |
-| 6 | Cierre: codificación de casos de frontera | 15 |
-| Práctica | La trampa aparente en Python y taller de codificación | 120 |
-
-## 🏛️ Caso de apertura
-
-El golpe de Estado no esperó a que terminaran las independencias hispanoamericanas: fue uno de sus instrumentos desde el comienzo. En Chile, José Miguel Carrera llegó al poder en 1811 mediante una sucesión de movimientos militares, entre septiembre y diciembre, que terminó con la disolución del primer Congreso Nacional. En el Río de la Plata, el movimiento de octubre de 1812 encabezado, entre otros, por San Martín y la Logia Lautaro derribó al Primer Triunvirato. En México, la independencia se consumó con un jefe realista que cambió de bando y fue después proclamado emperador en medio de presión militar, y que disolvió el Congreso en 1822.
-
-Aplica a estos episodios la pregunta de definición. Para que haya golpe contra un ejecutivo tiene que haber un ejecutivo reconocible. ¿Lo era una junta formada meses antes en nombre de un rey cautivo? Para que la acción sea ilegal tiene que haber una legalidad vigente. ¿Cuál, en 1811: la monárquica, la de la junta, la del Congreso recién reunido? Para que los autores pertenezcan al aparato estatal tiene que haber distinción entre ejército del Estado y facción armada. ¿Existía?
-
-Ahora aplica la pregunta de mecanismo. Lo que se observa en 1811 es reconocible en golpes de siglo y medio después: un grupo pequeño de oficiales ocupa o amenaza puntos clave de la capital, exige cambios antes de que otros puedan organizarse y apuesta a que las demás unidades, al verlo en marcha, preferirán no resistir. El resultado depende menos de cuántos soldados tiene que de cuántos creen los demás que van a obedecerle.
-
-Antes de seguir, escribe dos cosas: cómo codificarías los movimientos de Carrera en una base de golpes, con una regla que estarías dispuesto a aplicar igual a un episodio del siglo XX que te resulte políticamente antipático o simpático; y qué observación, hecha la noche anterior, te habría permitido estimar la probabilidad de que triunfaran.
+**Prerrequisitos:** distribución de poder y representación ([C040](../B07-instituciones-cohesion-y-poder/C040-distribucion-de-poder-y-representacion.md)), panel y efectos fijos ([C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md)), análisis de supervivencia ([C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md)) de manera recomendable, teorías de la revolución ([C105](../B14-guerra-revolucion-y-colapso/C105-teorias-de-la-revolucion-en-cuatro-generaciones.md)) y el caso chileno longitudinal ([C066](../B11-historia-comparada-america-latina-y-chile/C066-chile-caso-longitudinal.md)).
 
 ## 🧩 Conceptos clave
 

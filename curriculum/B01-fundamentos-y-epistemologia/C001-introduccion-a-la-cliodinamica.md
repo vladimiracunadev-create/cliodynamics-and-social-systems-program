@@ -23,6 +23,14 @@
 > **Al terminar vas a poder** tomar una explicación histórica contada en palabras y separar qué quiere explicar, sobre quiénes, con qué causa y contra qué explicación rival.
 <!-- /intro -->
 
+## 🏛️ Caso de apertura
+
+Entre aproximadamente 1618 y 1680 ocurrieron, en una franja muy ancha del mundo, demasiadas cosas graves. La Guerra de los Treinta Años devastó regiones enteras del Sacro Imperio. Cataluña y Portugal se levantaron contra la Monarquía Hispánica en 1640; Nápoles lo hizo en 1647. En las islas británicas hubo guerras civiles y un rey fue juzgado y decapitado en 1649. Francia atravesó la Fronda entre 1648 y 1653. En 1648 estalló la gran sublevación cosaca en la Mancomunidad polaco-lituana. En China, la dinastía Ming cayó en 1644 entre rebeliones, epidemias e invasión, y la conquista Qing se prolongó durante décadas. El Imperio otomano vivió deposiciones de sultanes, incluido el asesinato de Osmán II en 1622.
+
+La coincidencia llamó la atención de los historiadores de mediados del siglo XX. Eric Hobsbawm la leyó como una crisis general de la economía europea, un momento en la transición hacia el capitalismo (Hobsbawm, 1954). Hugh Trevor-Roper respondió que era ante todo una crisis de las relaciones entre sociedad y Estado, producida por cortes renacentistas costosas y parasitarias (Trevor-Roper, 1959). Jack Goldstone propuso una explicación estructural-demográfica: el crecimiento de la población habría presionado a la vez los precios, las finanzas estatales, la competencia entre élites y el nivel de vida popular (Goldstone, 1991). Geoffrey Parker amplió el foco al globo y otorgó un papel central al enfriamiento climático y a los fenómenos extremos, interactuando con decisiones políticas desastrosas (Parker, 2013). Y no faltan quienes dudan de que exista un objeto unitario que explicar: la etiqueta reuniría episodios distintos, seleccionados porque encajan (Dewald, 2008).
+
+Tenemos, entonces, cinco posiciones serias, sostenidas por historiadores competentes que leyeron en gran parte los mismos materiales. Haz el siguiente experimento antes de continuar. Imagina que mañana alguien descubre una región europea cuya población se mantuvo estable entre 1550 y 1630 y que, sin embargo, tuvo una rebelión mayor en la década de 1640. ¿A cuál de las cinco posiciones le hace daño ese descubrimiento? Imagina ahora una región con fuerte presión demográfica, malas cosechas y ninguna rebelión. ¿A cuál le hace daño esta otra? Si descubres que puedes acomodar ambos hallazgos dentro de cualquiera de las explicaciones añadiendo una cláusula, has tocado el problema central de la clase. Una explicación que sobrevive a todo resultado posible no nos ha dicho todavía qué debía ocurrir. La cliodinámica es, en su mejor versión, una manera de obligar a las explicaciones a decirlo.
+
 ## 🎯 Propósito
 
 Esta es la primera clase del programa y tiene que responder una pregunta previa a todas las técnicas: **qué clase de cosa se hace cuando se hace cliodinámica, y cuándo vale la pena hacerla**. La palabra nombra un programa de investigación que intenta explicar procesos históricos de largo plazo —formación y quiebre de Estados, olas de guerra interna, expansiones y contracciones demográficas, crisis fiscales— construyendo modelos explícitos de sus mecanismos y contrastándolos con datos de muchas sociedades. Peter Turchin propuso el término y lo presentó a un público amplio en un ensayo breve en *Nature* (Turchin, 2008); el armazón teórico venía de antes (Turchin, 2003).
@@ -43,27 +51,7 @@ Al finalizar la clase podrás:
 6. **Identificar** circularidades, en particular las hipótesis que contienen el resultado en la definición de la causa.
 7. **Redactar** una ficha de hipótesis de una página para un problema histórico propio.
 
-**Prerrequisitos:** ninguno formal. Basta con aritmética, disposición a leer una tabla y haber ejecutado alguna vez un programa en Python. Las herramientas matemáticas se desarrollan en el bloque B03 y las estadísticas en el B04.
-
-## 🧭 Agenda
-
-| Tramo | Actividad | Minutos |
-|---|---|---|
-| 1 | Caso de apertura: un siglo en llamas y cinco explicaciones | 20 |
-| 2 | Conceptos: fenómeno, unidad, mecanismo, modelo, rival, alcance | 25 |
-| 3 | Desarrollo: origen, ciclo de trabajo, medición, variantes, frontera | 45 |
-| 4 | Ejemplo trabajado: dos hipótesis sobre la conflictividad de un reino ficticio | 30 |
-| 5 | Balance de evidencia y lectura desde Chile | 20 |
-| 6 | Cierre: presentación de la ficha de hipótesis | 10 |
-| Práctica | Programa en Python, taller y ejercicios | 120 |
-
-## 🏛️ Caso de apertura
-
-Entre aproximadamente 1618 y 1680 ocurrieron, en una franja muy ancha del mundo, demasiadas cosas graves. La Guerra de los Treinta Años devastó regiones enteras del Sacro Imperio. Cataluña y Portugal se levantaron contra la Monarquía Hispánica en 1640; Nápoles lo hizo en 1647. En las islas británicas hubo guerras civiles y un rey fue juzgado y decapitado en 1649. Francia atravesó la Fronda entre 1648 y 1653. En 1648 estalló la gran sublevación cosaca en la Mancomunidad polaco-lituana. En China, la dinastía Ming cayó en 1644 entre rebeliones, epidemias e invasión, y la conquista Qing se prolongó durante décadas. El Imperio otomano vivió deposiciones de sultanes, incluido el asesinato de Osmán II en 1622.
-
-La coincidencia llamó la atención de los historiadores de mediados del siglo XX. Eric Hobsbawm la leyó como una crisis general de la economía europea, un momento en la transición hacia el capitalismo (Hobsbawm, 1954). Hugh Trevor-Roper respondió que era ante todo una crisis de las relaciones entre sociedad y Estado, producida por cortes renacentistas costosas y parasitarias (Trevor-Roper, 1959). Jack Goldstone propuso una explicación estructural-demográfica: el crecimiento de la población habría presionado a la vez los precios, las finanzas estatales, la competencia entre élites y el nivel de vida popular (Goldstone, 1991). Geoffrey Parker amplió el foco al globo y otorgó un papel central al enfriamiento climático y a los fenómenos extremos, interactuando con decisiones políticas desastrosas (Parker, 2013). Y no faltan quienes dudan de que exista un objeto unitario que explicar: la etiqueta reuniría episodios distintos, seleccionados porque encajan (Dewald, 2008).
-
-Tenemos, entonces, cinco posiciones serias, sostenidas por historiadores competentes que leyeron en gran parte los mismos materiales. Haz el siguiente experimento antes de continuar. Imagina que mañana alguien descubre una región europea cuya población se mantuvo estable entre 1550 y 1630 y que, sin embargo, tuvo una rebelión mayor en la década de 1640. ¿A cuál de las cinco posiciones le hace daño ese descubrimiento? Imagina ahora una región con fuerte presión demográfica, malas cosechas y ninguna rebelión. ¿A cuál le hace daño esta otra? Si descubres que puedes acomodar ambos hallazgos dentro de cualquiera de las explicaciones añadiendo una cláusula, has tocado el problema central de la clase. Una explicación que sobrevive a todo resultado posible no nos ha dicho todavía qué debía ocurrir. La cliodinámica es, en su mejor versión, una manera de obligar a las explicaciones a decirlo.
+**Prerrequisitos:** ninguno formal. Basta con aritmética, disposición a leer una tabla y haber ejecutado alguna vez un programa en Python. Las herramientas matemáticas se desarrollan en el bloque [B03](../B03-matematicas-para-sistemas-sociales/README.md) y las estadísticas en el [B04](../B04-estadistica-y-causalidad/README.md).
 
 ## 🧩 Conceptos clave
 
@@ -83,13 +71,13 @@ Tenemos, entonces, cinco posiciones serias, sostenidas por historiadores compete
 
 ### Origen intelectual: tres tradiciones que convergen
 
-La aspiración a encontrar regularidades en la historia es antigua y su genealogía ocupa la clase C073. Lo específico de la cliodinámica es la confluencia de tres tradiciones que se desarrollaron por separado durante buena parte del siglo XX.
+La aspiración a encontrar regularidades en la historia es antigua y su genealogía ocupa la clase [C073](../B01-fundamentos-y-epistemologia/C073-de-ibn-jaldun-a-turchin.md). Lo específico de la cliodinámica es la confluencia de tres tradiciones que se desarrollaron por separado durante buena parte del siglo XX.
 
-La primera es la **historia social y económica de larga duración**, que acostumbró a los historiadores a trabajar con precios, poblaciones, salarios y estructuras cuyo movimiento excede la vida de cualquier actor. Sin ese trabajo de archivo acumulado durante generaciones no habría nada que modelar. La segunda es la **historia cuantitativa y la cliometría**, que introdujeron estimación estadística, teoría explícita y razonamiento contrafactual; su trayectoria se estudia en C002. La tercera, menos familiar para un historiador, es la **modelización matemática de sistemas dinámicos** tal como se practica en ecología de poblaciones y epidemiología: sistemas de pocas variables que se afectan mutuamente, con retroalimentaciones y retardos, capaces de generar oscilaciones sin que ninguna causa externa oscile.
+La primera es la **historia social y económica de larga duración**, que acostumbró a los historiadores a trabajar con precios, poblaciones, salarios y estructuras cuyo movimiento excede la vida de cualquier actor. Sin ese trabajo de archivo acumulado durante generaciones no habría nada que modelar. La segunda es la **historia cuantitativa y la cliometría**, que introdujeron estimación estadística, teoría explícita y razonamiento contrafactual; su trayectoria se estudia en [C002](../B01-fundamentos-y-epistemologia/C002-historia-cliometria-y-ciencias-sociales.md). La tercera, menos familiar para un historiador, es la **modelización matemática de sistemas dinámicos** tal como se practica en ecología de poblaciones y epidemiología: sistemas de pocas variables que se afectan mutuamente, con retroalimentaciones y retardos, capaces de generar oscilaciones sin que ninguna causa externa oscile.
 
 Turchin venía de esa tercera tradición, pues era ecólogo de poblaciones. Su apuesta consistió en tomar teorías históricas existentes —la de Goldstone en primer lugar, pero también ideas de Ibn Jaldún sobre la cohesión de los grupos— y preguntar qué ocurre cuando se escriben como sistemas dinámicos (Turchin, 2003). Más tarde, junto a Sergey Nefedov, las contrastó con historias de caso de Inglaterra, Francia, Roma y Rusia (Turchin y Nefedov, 2009), y contribuyó a construir Seshat, una base de datos comparada que permite preguntas sobre cientos de entidades políticas (Turchin et al., 2018).
 
-Conviene notar lo que esta genealogía implica. La cliodinámica depende por completo del trabajo de los historiadores para sus datos y para buena parte de sus hipótesis. Lo que añade es un conjunto de exigencias sobre la forma en que se enuncian y se ponen a prueba. Cuando pretende sustituir al conocimiento especializado, suele producir sus peores resultados, como muestra el caso estudiado en C116.
+Conviene notar lo que esta genealogía implica. La cliodinámica depende por completo del trabajo de los historiadores para sus datos y para buena parte de sus hipótesis. Lo que añade es un conjunto de exigencias sobre la forma en que se enuncian y se ponen a prueba. Cuando pretende sustituir al conocimiento especializado, suele producir sus peores resultados, como muestra el caso estudiado en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md).
 
 ### El mecanismo del método: un ciclo de cinco pasos
 
@@ -122,7 +110,7 @@ Volvamos a la crisis del siglo XVII e intentemos medir la parte aparentemente m�
 
 Pero el problema más interesante viene después. «Presión demográfica» no es lo mismo que «población». El mecanismo malthusiano habla de la relación entre personas y capacidad de sostenerlas, que depende de tierra cultivable, técnica, acceso a importaciones y distribución. Un país puede duplicar su población sin aumentar la presión si crece su productividad. De modo que hay que elegir un indicador: salario real, renta de la tierra sobre salario, proporción de hogares sin tierra, estatura. Cada uno captura una cara distinta, tiene su propio proceso de registro y puede dar una datación diferente del «máximo de presión».
 
-Esta cadena —concepto, indicador, fuente, regla de codificación, celda— es donde se gana o se pierde la mayor parte de la validez de un estudio. El bloque B02 está dedicado a ella. Por ahora basta con una regla: **toda variable de un modelo cliodinámico debe poder remontarse hasta un tipo de documento o de resto material, y debe poder decirse quién tomó cada decisión intermedia**. Cuando esa remontada se interrumpe, la variable se rotula como supuesta.
+Esta cadena —concepto, indicador, fuente, regla de codificación, celda— es donde se gana o se pierde la mayor parte de la validez de un estudio. El bloque [B02](../B02-fuentes-historia-y-datos/README.md) está dedicado a ella. Por ahora basta con una regla: **toda variable de un modelo cliodinámico debe poder remontarse hasta un tipo de documento o de resto material, y debe poder decirse quién tomó cada decisión intermedia**. Cuando esa remontada se interrumpe, la variable se rotula como supuesta.
 
 Existe además una trampa específica de este campo, la circularidad. Supón que se codifica la «sobreproducción de élites» de un reino consultando a especialistas que saben que ese reino tuvo una guerra civil, y que ellos, razonablemente, recuerdan las facciones nobiliarias que la protagonizaron. La causa habrá sido codificada con conocimiento del efecto. El ajuste posterior entre ambas variables medirá, en parte, la coherencia del relato retrospectivo. El remedio es cegar la codificación respecto del resultado cuando sea posible, usar indicadores fijados por reglas externas y, cuando nada de eso sea factible, declararlo.
 
@@ -130,13 +118,13 @@ Existe además una trampa específica de este campo, la circularidad. Supón que
 
 Bajo el mismo nombre conviven al menos cuatro estilos de trabajo, que conviene no evaluar con la misma vara.
 
-El **modelado teórico** escribe sistemas dinámicos y estudia qué trayectorias pueden generar. Su producto típico es una proposición condicional: *si* los supuestos valen, *entonces* el sistema oscila con periodos de cierto orden. Se evalúa por la claridad y la robustez de la derivación, y por sí solo no dice que el pasado haya funcionado así. Es el asunto del bloque B09.
+El **modelado teórico** escribe sistemas dinámicos y estudia qué trayectorias pueden generar. Su producto típico es una proposición condicional: *si* los supuestos valen, *entonces* el sistema oscila con periodos de cierto orden. Se evalúa por la claridad y la robustez de la derivación, y por sí solo no dice que el pasado haya funcionado así. Es el asunto del bloque [B09](../B09-dinamica-de-sistemas-y-simulacion/README.md).
 
 El **contraste por estudios de caso estructurados** toma una teoría y recorre en detalle unas pocas sociedades preguntando si la secuencia de indicadores es la prevista. *Secular Cycles* es el ejemplo canónico (Turchin y Nefedov, 2009). Se evalúa por la seriedad con que se buscan discrepancias y por el tratamiento de la selección de casos.
 
 El **análisis comparado de gran N** usa paneles de muchas entidades políticas y técnicas estadísticas. Se evalúa por la calidad de la codificación, el manejo de datos faltantes y de la no independencia entre casos.
 
-El **pronóstico** toma un modelo y lo aplica hacia adelante. Turchin publicó en 2010 la expectativa de un pico de inestabilidad política en Estados Unidos hacia 2020 (Turchin, 2010), y diez años después evaluó ese pronóstico junto a Andrey Korotayev, concluyendo que se había cumplido en lo esencial (Turchin y Korotayev, 2020). Qué demuestra y qué no demuestra ese episodio se discute en C005 y, con detalle, en C084.
+El **pronóstico** toma un modelo y lo aplica hacia adelante. Turchin publicó en 2010 la expectativa de un pico de inestabilidad política en Estados Unidos hacia 2020 (Turchin, 2010), y diez años después evaluó ese pronóstico junto a Andrey Korotayev, concluyendo que se había cumplido en lo esencial (Turchin y Korotayev, 2020). Qué demuestra y qué no demuestra ese episodio se discute en [C005](../B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md) y, con detalle, en [C084](../B08-teoria-estructural-demografica/C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md).
 
 Una cadena de inferencia puede atravesar los cuatro estilos, pero la fuerza de uno no se transfiere automáticamente a otro. Que un modelo sea matemáticamente elegante no mejora la codificación del panel. Que un pronóstico acierte una vez no valida cada eslabón del mecanismo.
 
