@@ -1,0 +1,28 @@
+{
+  "pregunta": "¿Obtendría otra persona tu resultado y tu conclusión?",
+  "conceptos": [
+    "Reproducción computacional",
+    "Reanálisis de robustez",
+    "Curva de especificaciones",
+    "Corrección del registro"
+  ],
+  "mecanismo": [
+    "Entregar un paquete que corra sin ayuda",
+    "Reproducir y clasificar las discrepancias",
+    "Correr variaciones declaradas de antemano",
+    "Responder, revisar el texto y publicar"
+  ],
+  "evidencia": "Proyectos de replicación sistemática y estudios con muchos analistas sobre los mismos datos",
+  "limite": "Un resultado no replicado no prueba fraude ni falsedad; uno reproducido no prueba corrección",
+  "ejemplo": {
+    "titulo": "Diego replica a Valentina (cifras ficticias)",
+    "pasos": [
+      "El manuscrito afirma un aumento de 9 puntos",
+      "El código da 6,2 puntos",
+      "La diferencia es una exclusión manual de 25 países-año",
+      "Veinticuatro especificaciones van de 1,2 a 11,2, todas positivas",
+      "El umbral de caída es la decisión que más mueve el resultado"
+    ],
+    "resultado": "El signo es estable y la magnitud depende de decisiones que ahora están declaradas"
+  }
+}

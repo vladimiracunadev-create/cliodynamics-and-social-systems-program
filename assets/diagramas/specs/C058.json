@@ -1,0 +1,18 @@
+{
+  "pregunta": "¿Qué sabe del pasado un modelo que dice predecirlo bien?",
+  "conceptos": ["Generalización", "Fuga de información", "Línea base", "Calibración"],
+  "mecanismo": ["Definir la tarea con fecha de corte", "Separar por tiempo o por región", "Comparar contra la tasa base", "Desagregar y buscar fugas"],
+  "evidencia": "Kapoor y Narayanan (2023), Salganik et al. (2020), evaluación de Ithaca (2022)",
+  "limite": "Predecir bien no identifica causas ni garantiza transferir a otro siglo",
+  "ejemplo": {
+    "titulo": "Evaluar un clasificador de motines con prevalencia del 5 % (cifras sintéticas)",
+    "pasos": [
+      "Responder siempre que no hay motín da 95 % de exactitud y detecta cero",
+      "El modelo emite 100 alarmas con 30 aciertos: precisión 30 %, exhaustividad 60 %",
+      "Brier 0,040 frente a 0,0475 de la tasa base: mejora cercana al 15 %",
+      "Por subgrupo detecta 77 % de los motines con prensa local y 20 % sin ella",
+      "Al retirar una variable posterior al motín, la precisión cae a 14 %"
+    ],
+    "resultado": "Queda una ganancia modesta y desigual; gran parte del desempeño inicial venía de leer la respuesta"
+  }
+}

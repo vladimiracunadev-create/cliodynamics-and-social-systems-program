@@ -6,7 +6,7 @@
 
 > *Simular sociedades y usar IA sin perder la capacidad de auditar*
 
-**8 clases** · 🚧 en desarrollo · [Laboratorio](../../labs/B10.md) · [Notebook](../../notebooks/B10.ipynb)
+**8 clases** · ✅ publicado · [Laboratorio](../../labs/B10.md) · [Notebook](../../notebooks/B10.ipynb)
 
 ## 🗺️ Mapa del bloque
 
@@ -16,14 +16,14 @@
 
 | ID | Clase | Evidencia |
 |---|---|---|
-| C055 | Modelos basados en agentes | 🚧 en desarrollo |
-| C056 | Redes y difusión | 🚧 en desarrollo |
-| C057 | Teoría de juegos y cooperación | 🚧 en desarrollo |
-| C058 | Ciencia de datos e IA | 🚧 en desarrollo |
-| C059 | Procesamiento de textos y evidencia | 🚧 en desarrollo |
-| C060 | Reproducibilidad, software y auditoría | 🚧 en desarrollo |
-| C088 | Aprendizaje automático para conflicto: validación y fuga de información | 🚧 en desarrollo |
-| C089 | Modelos de lenguaje como asistentes de codificación histórica | 🚧 en desarrollo |
+| C055 | [Modelos basados en agentes](C055-modelos-basados-en-agentes.md) | `METODO` |
+| C056 | [Redes y difusión](C056-redes-y-difusion.md) | `MODERADA` |
+| C057 | [Teoría de juegos y cooperación](C057-teoria-de-juegos-y-cooperacion.md) | `MODERADA` |
+| C058 | [Ciencia de datos e IA](C058-ciencia-de-datos-e-ia.md) | `METODO` |
+| C059 | [Procesamiento de textos y evidencia](C059-procesamiento-de-textos-y-evidencia.md) | `MODERADA` |
+| C060 | [Reproducibilidad, software y auditoría](C060-reproducibilidad-software-y-auditoria.md) | `METODO` |
+| C088 | [Aprendizaje automático para conflicto: validación y fuga de información](C088-aprendizaje-automatico-para-conflicto.md) | `DEBATIDA` |
+| C089 | [Modelos de lenguaje como asistentes de codificación histórica](C089-modelos-de-lenguaje-como-asistentes-de-codificacion-historica.md) | `EXPLORATORIA` |
 
 Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_DE_EVIDENCIA.md). Práctica del bloque: [laboratorio B10](../../labs/B10.md).
 

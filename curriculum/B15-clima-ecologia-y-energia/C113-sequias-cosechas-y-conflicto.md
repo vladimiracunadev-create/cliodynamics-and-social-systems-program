@@ -1,0 +1,365 @@
+<!-- nav -->
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C112 · Energía y la escala de las sociedades](../B15-clima-ecologia-y-energia/C112-energia-y-la-escala-de-las-sociedades.md) | [Bloque B15](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C114 · Pandemias en la larga duración →](../B15-clima-ecologia-y-energia/C114-pandemias-en-la-larga-duracion.md) |
+<!-- /nav -->
+
+# C113 · Sequías, cosechas y conflicto: qué muestra la evidencia
+
+> **Bloque:** [B15 · Clima, ecología y energía](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
+> **Estado de la evidencia:** `DEBATIDA` — muchos estudios encuentran asociaciones entre anomalías climáticas y violencia, pero su tamaño, su generalidad y sus mecanismos se disputan, y el clima parece ser un factor menor que otros en la mayoría de los conflictos armados.
+
+![Mapa de la clase C113](../../assets/diagramas/clases/C113.svg)
+
+## 🎯 Propósito
+
+Pocas cadenas causales son tan fáciles de narrar. No llueve, se pierde la cosecha, sube el pan, la gente se amotina, cae el gobierno. Cada eslabón es plausible y la secuencia ha ocurrido. De ahí a decir que la sequía *causó* la rebelión hay varios pasos que casi nunca se dan: contar las sequías que no produjeron rebelión, contar las rebeliones sin sequía, distinguir el efecto del clima del de las instituciones que mediaron y establecer que la fecha de la crisis no fue elegida porque sabíamos que había sido seca.
+
+La decisión de investigación que esta clase habilita es **diseñar y arbitrar una prueba de la relación entre un shock climático y un desenlace conflictivo en un contexto histórico**. Aprenderemos a construir el panel completo, a usar la variación interanual dentro de un mismo lugar, a hacer pruebas placebo con adelantos, a examinar mecanismos por separado y a leer la controversia contemporánea, donde equipos muy competentes llegan a conclusiones de énfasis muy distinto con datos en parte comunes.
+
+El riesgo que domina esta literatura tiene nombre en el bloque: alinear a ojo una crisis con una sequía. Al terminar deberías poder transformar esa operación en una tabla de dos por dos, esa tabla en un estimador y ese estimador en una frase que diga cuánto, dónde, con qué incertidumbre y por qué vía.
+
+## 📋 Resultados de aprendizaje
+
+Al finalizar la clase podrás:
+
+1. **Construir** un panel región-año que incluya años secos sin conflicto y conflictos en años no secos.
+2. **Calcular** riesgo relativo y diferencia de riesgos, y explicar por qué pueden sugerir lecturas distintas.
+3. **Estimar** un efecto con desviaciones dentro de región y ejecutar una prueba placebo con sequía futura.
+4. **Distinguir** mecanismos de ingreso, de precios, fiscales y de movilidad, con la evidencia propia de cada uno.
+5. **Identificar** selección de casos sobre la variable dependiente y sesgo de disponibilidad en la literatura.
+6. **Resumir** con equidad la controversia contemporánea sobre clima y conflicto.
+7. **Diseñar** un estudio de sequía en Chile con un caso comparable sin crisis.
+
+**Prerrequisitos:** panel y efectos fijos (C023), diseños cuasiexperimentales (C078) y paleoclima y reconstrucción ambiental (C110). Se apoya en trampas maltusianas (C111) y dialoga con guerras civiles (C104) y con la predicción de conflicto (C088).
+
+## 🧭 Agenda
+
+| Tramo | Actividad | Minutos |
+|---|---|---|
+| 1 | Caso de apertura: Siria y la sequía que se volvió explicación | 20 |
+| 2 | Conceptos: selección, shock, placebo, mecanismo, magnitud | 25 |
+| 3 | Desarrollo: genealogía, diseños, controversia, mecanismos, historia | 45 |
+| 4 | Ejemplo trabajado: cien años de sequías y motines en papel | 25 |
+| 5 | Balance de evidencia y lectura chilena | 20 |
+| 6 | Cierre: elección del caso sin crisis | 15 |
+| Práctica | Panel sintético con placebo y taller de diseño | 120 |
+
+## 🏛️ Caso de apertura
+
+Entre aproximadamente 2007 y 2010, Siria sufrió una sequía muy severa, que golpeó con fuerza la agricultura del noreste. En marzo de 2011 comenzaron las protestas que derivaron en una de las guerras civiles más destructivas de este siglo. En 2015, Colin Kelley y coautores publicaron un artículo que conectaba las dos cosas: argumentaron que el cambio climático de origen humano había hecho más probable una sequía de esa severidad, y que la sequía, sumada a políticas agrarias y de agua deficientes, había contribuido a la pérdida de medios de vida y a una migración interna hacia las ciudades que alimentó el descontento (Kelley et al., 2015).
+
+El relato tuvo una difusión enorme. Y fue sometido a un examen detallado. Jan Selby, Omar Dahi, Christiane Fröhlich y Mike Hulme revisaron la evidencia eslabón por eslabón y concluyeron que era débil en puntos decisivos: cuestionaron la solidez de la atribución para la zona relevante, el tamaño de la migración inducida por la sequía, con cifras muy repetidas que tenían respaldo frágil, y sobre todo el papel de esos migrantes en el comienzo de las protestas (Selby et al., 2017). La discusión incluyó réplicas, y los autores cuestionados defendieron su argumento en una versión de factor contribuyente.
+
+Este caso es la mejor entrada posible a la clase porque contiene todo. Hay un shock ambiental real y medido. Hay un conflicto real. Hay mecanismos plausibles. Hay políticas públicas que mediaron, incluida la reducción de subsidios. Hay un régimen cuya respuesta a las protestas fue una variable causal de primer orden. Y hay un problema de diseño: se trata de **un caso elegido porque terminó en guerra**. Otros países de la región sufrieron sequías en años cercanos con desenlaces distintos.
+
+El conductor del bloque nos ofrece el contraste natural. Chile central vive desde 2010 una megasequía excepcional. Hubo conflictos por el agua, algunos muy duros, y en 2019 un estallido social de gran magnitud. No hubo guerra civil. ¿Qué frase sobre sequía y conflicto es compatible con ambos casos a la vez? Esa es la pregunta que organiza las tres horas.
+
+## 🧩 Conceptos clave
+
+**Shock climático.** Es una desviación de una variable meteorológica respecto de lo habitual en el mismo lugar. *Definición operacional:* anomalía estandarizada con la media y la desviación de la propia región en un periodo de referencia declarado, para la estación relevante. *Contraejemplo:* que una región sea árida no es un shock; comparar regiones áridas con húmedas mezcla el efecto de la sequía con todo lo que distingue a esos lugares.
+
+**Selección sobre la variable dependiente.** Es la elección de casos en función del desenlace que se quiere explicar. *Definición operacional:* la probabilidad de que una región-año entre al análisis depende de que haya habido conflicto. *Contraejemplo:* estudiar en profundidad un motín para reconstruir su mecanismo es legítimo; lo que no puede obtenerse de ese motín solo es la diferencia que hace la sequía en la probabilidad de amotinarse.
+
+**Prueba placebo con adelantos.** Es la estimación del «efecto» de un shock futuro sobre un desenlace presente. *Definición operacional:* se sustituye la sequía del año $t$ por la del año $t+k$, con $k$ suficiente para excluir anticipación, y se verifica que el coeficiente sea cercano a cero. *Contraejemplo:* si el desenlace es el precio de futuros agrícolas, la sequía prevista puede afectarlo por anticipación, y el placebo no sería válido.
+
+**Mecanismo de costo de oportunidad.** Es la vía por la cual una caída del ingreso agrícola reduce lo que una persona pierde al dedicarse a actividades violentas. *Definición operacional:* el shock reduce ingresos o empleo y el aumento de violencia se concentra donde esa reducción es mayor. *Contraejemplo:* si la sequía reduce también lo que hay para saquear y los caminos por donde se mueve una fuerza armada, la violencia puede caer aunque el costo de oportunidad haya bajado.
+
+**Multiplicador de amenazas.** Es la idea de que el clima agrava riesgos generados por otras causas. *Definición operacional:* el efecto del shock depende de un moderador medido antes, como exclusión política, conflicto previo o dependencia agrícola, lo que se contrasta con una interacción. *Contraejemplo:* llamar multiplicador a cualquier caso en que la sequía fue seguida de problemas vuelve la hipótesis irrefutable.
+
+**Riesgo relativo y diferencia de riesgos.** Son dos maneras de expresar la magnitud de una asociación. *Definición operacional:* el primero es el cociente entre la probabilidad del desenlace con y sin shock; la segunda, su resta. *Contraejemplo:* informar que la sequía «duplica el riesgo» sin decir que lo lleva de 1 % a 2 % permite que el lector imagine un fenómeno muy distinto del estimado.
+
+## 📖 Desarrollo
+
+### Origen intelectual: de la subsistencia al panel
+
+Que el hambre produzca desorden es una idea tan antigua como la política de abastos. En la historiografía del siglo XX, el motín de subsistencia se volvió objeto central, con una advertencia temprana de la historia social: la escasez por sí sola no explica quién protesta ni cómo, porque median ideas sobre el precio justo, sobre las obligaciones de la autoridad y sobre lo que es tolerable. Esa advertencia sigue siendo la mejor crítica de muchas regresiones.
+
+La versión cuantitativa moderna tiene dos raíces. Una es económica. Edward Miguel, Shanker Satyanath y Ernest Sergenti usaron variaciones en la lluvia como instrumento para el crecimiento económico en países de África subsahariana y estimaron que caídas del ingreso aumentan de manera considerable la probabilidad de conflicto civil (Miguel, Satyanath y Sergenti, 2004). El artículo definió una plantilla: variación climática interanual como fuente de variación plausiblemente exógena dentro de países. La estrategia instrumental requiere que la lluvia afecte al conflicto solo a través del ingreso, supuesto que después se cuestionó, entre otras razones porque la lluvia afecta directamente a caminos y operaciones.
+
+La otra raíz es de larga duración. David Zhang y coautores correlacionaron reconstrucciones de temperatura con series de guerras, precios y población durante varios siglos y argumentaron que los periodos fríos se asociaron con más guerra y con declive demográfico, por la vía de la producción agrícola (Zhang et al., 2007). Es cliodinámica en sentido pleno, con sus virtudes y con sus riesgos: series muy agregadas, suavizadas y autocorrelacionadas, en las que dos curvas pueden parecerse por muchas razones.
+
+### La controversia contemporánea
+
+En 2009, Marshall Burke y coautores reportaron que los años más cálidos se asociaban con mayor incidencia de guerra civil en África y proyectaron aumentos sustanciales con el calentamiento futuro (Burke et al., 2009). Halvard Buhaug respondió al año siguiente mostrando que el resultado era sensible a la definición del conflicto, a la muestra y a la especificación, y sostuvo que la guerra civil africana se explica por factores políticos y económicos, con poca señal climática robusta (Buhaug, 2010).
+
+En 2013, Solomon Hsiang, Marshall Burke y Edward Miguel publicaron en *Science* un metaanálisis de decenas de estudios cuantitativos, desde violencia interpersonal hasta colapso institucional, y concluyeron que desviaciones climáticas de una desviación estándar se asocian con aumentos apreciables tanto de la violencia interpersonal como, con mayor magnitud, del conflicto entre grupos (Hsiang, Burke y Miguel, 2013). La respuesta fue un comentario firmado por un grupo amplio de investigadores, que cuestionó la selección de estudios, la mezcla de desenlaces y escalas heterogéneas, la dependencia entre muestras y la interpretación de un efecto promedio único (Buhaug et al., 2014).
+
+Años después, Katharine Mach y coautores organizaron un ejercicio de elicitación estructurada que reunió a especialistas de posiciones opuestas. El resultado es probablemente la mejor fotografía disponible del estado de la cuestión: acuerdo en que la variabilidad y el cambio climático han influido en el riesgo de conflicto armado dentro de los países, juicio de que esa influencia ha sido pequeña en comparación con otros factores, como capacidad estatal baja o desarrollo insuficiente, y mucha incertidumbre sobre los mecanismos (Mach et al., 2019).
+
+Hay un problema adicional sobre qué se estudia. Courtland Adams y coautores mostraron que la literatura sobre clima y conflicto se concentra desproporcionadamente en lugares que ya tienen conflicto, en países accesibles en inglés y en pocas regiones, mientras que sitios muy vulnerables al clima y pacíficos reciben poca atención (Adams et al., 2018). Es selección sobre la variable dependiente a escala de un campo entero.
+
+### Mecanismos: cuatro vías y sus firmas
+
+Que un coeficiente exista no dice por qué. Conviene separar al menos cuatro vías, porque cada una deja huellas distintas.
+
+La vía del **ingreso agrícola** predice que el efecto se concentre en la estación de crecimiento de los cultivos relevantes, en regiones de secano y en población dependiente de la agricultura. La vía de los **precios urbanos** predice protesta en ciudades, fechada después de alzas del pan o del grano, y atenuada donde hay importación o control de precios. La vía **fiscal** predice que el conflicto siga a intentos de mantener la recaudación en un año malo: la violencia aparece cuando llega el cobrador. La vía de la **movilidad** predice tensión en los lugares de destino de población desplazada o en corredores pastoriles, con retardo.
+
+El diagrama ordena las vías y añade los moderadores que deciden si se activan.
+
+```mermaid
+flowchart TD
+    S[Sequia en la estacion relevante] --> C[Caida de la cosecha]
+    R[Riego, existencias, importacion] -->|amortiguan| C
+    C --> I[Menor ingreso rural]
+    C --> P[Alza de precios urbanos]
+    C --> F[Menor base tributaria]
+    I --> M[Desplazamiento de poblacion]
+    I --> V1[Costo de oportunidad menor]
+    P --> V2[Motin de subsistencia]
+    F --> V3[Conflicto en torno a la recaudacion]
+    M --> V4[Tension en lugares de destino]
+    V1 --> X{Capacidad estatal, representacion y conflicto previo}
+    V2 --> X
+    V3 --> X
+    V4 --> X
+    X -->|Respuesta eficaz| N[Malestar sin violencia organizada]
+    X -->|Represion o ausencia| K[Violencia colectiva]
+```
+
+El nodo de la última bifurcación es la razón por la que Siria y Chile pueden figurar en la misma teoría. La misma caída de recursos pasa por Estados con capacidades, coaliciones y repertorios de respuesta muy distintos.
+
+### Evidencia histórica con buen diseño
+
+La historia ofrece algunos de los mejores diseños, porque permite observar mediadores que cambian. Ruixue Jia estudió revueltas campesinas en China durante varios siglos y preguntó si el efecto de los shocks meteorológicos cambió con la introducción del camote, un cultivo más resistente a la sequía. Encontró que las sequías aumentaban la probabilidad de revuelta y que ese efecto se redujo de manera sustancial donde y cuando el camote estaba disponible (Jia, 2014).
+
+El diseño merece atención porque contrasta el mecanismo. Una correlación entre sequía y revuelta podría deberse a muchas cosas. Que la correlación se debilite precisamente con una tecnología que protege la cosecha en años secos es difícil de explicar sin la vía agrícola. Es el tipo de predicción arriesgada que un estudio histórico debería buscar: un moderador que la teoría señala de antemano y cuya variación es observable.
+
+### Medición: seis decisiones que cambian el resultado
+
+Quien construya un estudio propio tomará, lo quiera o no, seis decisiones. La **unidad espacial**: provincias grandes diluyen sequías locales y municipios pequeños multiplican errores de asignación. La **estación**: la lluvia anual puede ser normal y haber fallado el mes decisivo. El **umbral o la forma funcional**: déficit continuo, decil seco, duración acumulada. El **rezago**: conflicto en el mismo año, en el siguiente o tras varios años. El **desenlace**: motín, pleito por agua, bandolerismo y guerra civil no son intensidades de una misma cosa. Y la **fuente del desenlace**: actas judiciales, prensa o correspondencia militar registran violencias distintas y con distinta probabilidad.
+
+Con seis decisiones y tres opciones razonables en cada una hay 729 especificaciones posibles. Un investigador que pruebe veinte y publique la mejor encontrará un efecto del clima en datos sin ninguno. Las defensas son las de C060 y C116: registro de decisiones con fecha, especificación principal fijada antes de ver el desenlace y multiverso reportado.
+
+### Frontera: duración, adaptación y lo que no ocurrió
+
+Tres preguntas abiertas interesan especialmente a la cliodinámica. La primera es la **duración**. La mayor parte de los diseños de panel identifica efectos de años anómalos. Una megasequía de diez o quince años es otro tratamiento: agota amortiguadores, induce adaptación, cambia la propiedad y puede seleccionar quién se queda. No es obvio que su efecto sea la suma de diez efectos anuales, ni siquiera que tenga el mismo signo.
+
+La segunda es la **interacción con ciclos seculares**. Una hipótesis estructural-demográfica diría que la misma sequía tiene consecuencias distintas en una fase de expansión y en una fase de presión alta con élites en competencia y fisco débil (C082). Es contrastable en principio con un moderador medido antes del shock, y muy fácil de arruinar clasificando la fase después de conocer el desenlace.
+
+La tercera es el **archivo de los no eventos**. Las sequías sin crisis dejan menos literatura que las sequías con crisis. Encontrarlas exige partir de la reconstrucción climática y después ir a preguntar qué pasó, en ese orden. Buena parte del valor de un historiador en este campo está ahí: documentar cómo se evitó algo.
+
+## 🧮 Ejemplo trabajado
+
+![Ejemplo trabajado de C113](../../assets/diagramas/clases/C113-ejemplo.svg)
+
+Partamos como suele partir la investigación: con una lista de motines. Los datos son **ficticios** y corresponden a cien años de una provincia imaginaria.
+
+**Paso 1. La evidencia seductora.** Un archivo registra 20 años con motín de subsistencia. Se revisa la reconstrucción climática y resulta que 8 de esos 20 años fueron secos. Titular provisional: «El 40 % de los motines ocurrió en años de sequía».
+
+**Paso 2. Completar la tabla.** La cifra no significa nada hasta saber cuántos años secos hubo en total. Se cuenta: 25 de los 100 años fueron secos.
+
+| (ficticio) | Con motín | Sin motín | Total |
+|---|---|---|---|
+| Año seco | 8 | 17 | 25 |
+| Año no seco | 12 | 63 | 75 |
+| Total | 20 | 80 | 100 |
+
+**Paso 3. Calcular riesgos.** La probabilidad de motín en año seco es $8/25=32\%$ y en año no seco, $12/75=16\%$. El riesgo relativo es 2 y la diferencia de riesgos, 16 puntos porcentuales.
+
+**Paso 4. Leer las dos magnitudes.** «La sequía duplica el riesgo de motín» es verdadero en esta tabla. También es verdadero que dos de cada tres años secos pasaron sin motín y que la mayoría de los motines ocurrió en años no secos. Una redacción honesta contiene las tres frases.
+
+**Paso 5. Poner un intervalo.** El error estándar aproximado del logaritmo del riesgo relativo es
+
+$$
+\sqrt{\frac1{8}-\frac1{25}+\frac1{12}-\frac1{75}}\approx\sqrt{0{,}155}\approx 0{,}394.
+$$
+
+El intervalo de 95 % es $\exp(\ln 2\pm 1{,}96\cdot 0{,}394)$, es decir, aproximadamente **de 0,92 a 4,3**. Con un siglo de datos, el intervalo incluye la ausencia de efecto y también un efecto de cuadruplicación. Además, este cálculo trata los años como independientes, lo que probablemente lo hace demasiado estrecho.
+
+**Paso 6. Hacer el placebo.** Se repite la tabla usando la sequía de tres años *después* de cada año. Supongamos que el riesgo de motín resulta 28 % cuando tres años más tarde habrá sequía y 17 % cuando no. Una sequía futura no puede causar un motín presente. Que el placebo dé un riesgo relativo de 1,6 advierte que hay algo más: quizá décadas enteras con más sequías y más motines por razones comunes.
+
+**Paso 7. Comparar dentro de décadas.** Se calcula la diferencia de riesgos dentro de cada década y se promedia. Supongamos que baja de 16 a 7 puntos y que el placebo dentro de décadas cae a 1 punto. La parte de la asociación que se debía a que ciertas décadas fueron a la vez secas y turbulentas ha desaparecido.
+
+**Paso 8. Redactar.** «En esta provincia ficticia, dentro de una misma década, la probabilidad de motín de subsistencia es unos 7 puntos mayor en años secos, con gran incertidumbre. La asociación bruta de 16 puntos incluye variación entre décadas que un placebo con sequías futuras también detecta. La mayoría de los años secos transcurrió sin motín». Comparada con el titular del paso 1, esta frase contiene menos drama y bastante más conocimiento.
+
+## 💻 Práctica en código
+
+El programa fabrica un panel sintético de 40 provincias durante 120 años en el que la sequía tiene un efecto verdadero conocido: suma 5 puntos a la probabilidad de motín. Hay además un confusor: épocas de crisis política que elevan el riesgo de motín y coinciden con periodos más secos. Se comparan tres estimaciones y se ejecuta un placebo con la sequía de tres años después.
+
+```python
+import random
+from statistics import mean
+
+rng = random.Random(113)
+EFECTO, P, T = 0.05, 40, 120
+epoca_mala = [1 if (t // 15) % 3 == 1 else 0 for t in range(T)]
+datos = []
+for p in range(P):
+    base = rng.uniform(0.03, 0.15)
+    for t in range(T):
+        seco = 1 if rng.random() < (0.40 if epoca_mala[t] else 0.17) else 0
+        prob = base + EFECTO * seco + 0.12 * epoca_mala[t]
+        motin = 1 if rng.random() < prob else 0
+        datos.append({"p": p, "t": t, "seco": seco, "motin": motin})
+
+indice = {(d["p"], d["t"]): d for d in datos}
+for d in datos:
+    f = indice.get((d["p"], d["t"] + 3))
+    d["seco_futuro"] = f["seco"] if f else None
+
+def diferencia(filas, x):
+    a = [d["motin"] for d in filas if d[x] == 1]
+    b = [d["motin"] for d in filas if d[x] == 0]
+    return (mean(a) - mean(b), len(filas)) if a and b else (None, 0)
+
+def dentro(filas, x, clave):
+    grupos = {}
+    for d in filas:
+        grupos.setdefault(clave(d), []).append(d)
+    num = den = 0.0
+    for g in grupos.values():
+        dif, n = diferencia(g, x)
+        if dif is not None:
+            share = mean(d[x] for d in g)
+            w = n * share * (1 - share)        # peso de efectos fijos
+            num += w * dif; den += w
+    return num / den
+
+con_futuro = [d for d in datos if d["seco_futuro"] is not None]
+assert len(datos) == P * T and len(con_futuro) == P * (T - 3), "panel incompleto"
+
+esp = [
+    ("diferencia bruta",        lambda f, x: diferencia(f, x)[0]),
+    ("dentro de provincia",     lambda f, x: dentro(f, x, lambda d: d["p"])),
+    ("dentro de periodo (15)",  lambda f, x: dentro(f, x, lambda d: d["t"] // 15)),
+]
+print(f"efecto verdadero: {100*EFECTO:4.1f} puntos")
+print(f"{'especificacion':24s} {'sequia':>7s} {'placebo t+3':>12s}")
+for nombre, est in esp:
+    print(f"{nombre:24s} {100*est(datos, 'seco'):7.1f} {100*est(con_futuro, 'seco_futuro'):12.1f}")
+```
+
+Lee la tabla por filas. La diferencia bruta sobrestima con claridad el efecto verdadero, porque atribuye a la sequía parte de lo que hicieron las épocas de crisis. Comparar dentro de provincia apenas ayuda: el confusor es temporal y común a todas, de modo que los efectos fijos de provincia no lo tocan. Comparar dentro de periodos de quince años lleva la estimación mucho más cerca de los 5 puntos.
+
+La columna del placebo cuenta la misma historia de otra manera. Donde la sequía futura «explica» motines presentes, la especificación está captando algo que no es sequía. Donde el placebo se acerca a cero, hay más razones para confiar. El placebo no coincidirá exactamente con cero en ninguna fila, porque hay ruido muestral, y por eso en un trabajo real se lo acompaña de su intervalo.
+
+Para el taller, cambia tres cosas por separado. Pon `EFECTO` en cero y comprueba qué habría publicado quien use la diferencia bruta. Desalinea los bloques de estimación, usando periodos de 25 años en lugar de 15, y observa cuánto confusor vuelve a entrar. Y conserva en el panel solo las diez provincias con más motines, que es lo que hace un investigador atraído por los casos famosos.
+
+## ⚖️ Qué sostiene la evidencia y qué no
+
+**Sostiene con firmeza** que las sequías severas reducen cosechas en agriculturas de secano y pueden producir daño económico y humano grave, y que en contextos históricos específicos han formado parte de la cadena que llevó a motines y revueltas.
+
+**Sostiene moderadamente** que la variabilidad climática se asocia con aumentos del riesgo de violencia colectiva en sociedades agrarias con poca capacidad de amortiguación. Estudios históricos con moderadores bien definidos, como la disponibilidad de cultivos resistentes, refuerzan la interpretación causal por la vía agrícola en sus contextos.
+
+**Es materia de debate** el tamaño de un efecto general del clima sobre el conflicto armado contemporáneo, si tiene sentido promediarlo entre desenlaces y escalas, y qué mecanismos predominan. El juicio de especialistas de distintas posiciones es que su contribución hasta ahora ha sido pequeña frente a otros determinantes, con incertidumbre considerable.
+
+**Es débil** la evidencia sobre cadenas largas que pasan por migración inducida por sequía hasta el inicio de una guerra civil concreta. El caso sirio ilustra la distancia entre plausibilidad y demostración.
+
+**Permanece abierto** el efecto de sequías de muy larga duración, para las que hay pocos casos comparables y mucha adaptación endógena.
+
+**No sostiene** que una sequía anterior a una crisis la explique; que la ausencia de conflicto en una sequía demuestre irrelevancia del clima; que las poblaciones de regiones secas sean propensas a la violencia; ni que invocar el clima reduzca la responsabilidad de gobiernos y actores armados por sus decisiones.
+
+## 🌎 Desde Chile y América Latina
+
+La megasequía chilena ha estado acompañada de conflictos por agua con nombres propios. La provincia de Petorca se volvió símbolo nacional de la disputa entre comunidades sin agua para consumo, agricultura intensiva de exportación y un régimen de derechos de aprovechamiento transables. La reforma al Código de Aguas promulgada en 2022 reforzó la prioridad del consumo humano tras una larga discusión legislativa. Estos conflictos han tomado formas sobre todo judiciales, administrativas, electorales y de protesta, con episodios de violencia, y muy lejos de una guerra interna.
+
+Para esta clase, el valor del caso está en la estructura comparativa. La sequía cubrió muchas cuencas, mientras que los conflictos intensos se concentraron en algunas. Eso permite preguntar por moderadores observables: concentración de derechos, superficie de frutales en laderas, existencia de juntas de vigilancia operativas, cobertura de agua potable rural. Un diseño razonable compararía provincias con déficits de precipitación similares y distinta estructura de derechos. Ese es el «caso comparable sin crisis» que exige el producto del bloque.
+
+Hacia atrás, el archivo chileno permite ejercicios análogos con sequías coloniales y decimonónicas, combinando reconstrucciones dendroclimáticas con actas de cabildos, pleitos por turnos de agua y registros de precios. La precaución principal es la producción documental: un cabildo conflictivo genera más papeles en años secos *y* más papeles sobre desórdenes.
+
+En el resto de América Latina hay casos que presionan la teoría en direcciones distintas. Las grandes sequías del nordeste brasileño produjeron mortalidad, migración masiva, bandolerismo y movimientos religiosos, con respuestas estatales que incluyeron campos de concentración de retirantes. En México, los años de mala cosecha en torno a 1785-1786 y a 1809 se han discutido en relación con la tensión social anterior a la independencia. En ambos, la pregunta productiva es por qué la misma clase de shock tomó esa forma en ese régimen de propiedad y de autoridad.
+
+## 🛠️ Taller y ejercicios
+
+**Taller (120 minutos, en grupos de tres): diseñar antes de mirar.** Cada grupo recibe o elige una región chilena y un periodo. En 30 minutos redacta un protocolo de una página que fije unidad, variable de sequía, estación, rezago, desenlace, fuente y especificación principal, *antes* de consultar ninguna cronología de conflictos. En 30 escribe el registro de dos alternativas razonables por decisión. En 30 adapta el programa de la práctica para que implemente su especificación sobre datos sintéticos y compruebe que recupera un efecto plantado. En los 30 finales identifica un año o una provincia con sequía comparable y sin crisis, y redacta qué fuente consultaría para documentar cómo se evitó. El protocolo se sella con fecha y constituye el plan del estudio de shock ambiental del bloque.
+
+**Ejercicio 1 (básico).** En 200 años hay 40 secos. Hubo revuelta en 10 años secos y en 24 no secos. Calcula el riesgo de revuelta en cada grupo, el riesgo relativo y la diferencia de riesgos.
+
+<details>
+<summary>Solución</summary>
+
+Riesgo en años secos: $10/40=25\%$. En años no secos: $24/160=15\%$. Riesgo relativo: $1{,}67$. Diferencia de riesgos: 10 puntos porcentuales. Tres cuartas partes de los años secos no tuvieron revuelta, y 24 de las 34 revueltas ocurrieron en años no secos.
+
+</details>
+
+**Ejercicio 2 (básico-intermedio).** Un libro estudia siete colapsos políticos y muestra que seis estuvieron precedidos por una sequía en la década anterior. Las sequías, según la misma fuente, ocurren en promedio una vez cada doce años de manera aproximadamente independiente. ¿Qué probabilidad hay de que una década cualquiera contenga al menos una sequía? Comenta.
+
+<details>
+<summary>Solución</summary>
+
+Con probabilidad anual $1/12$, la probabilidad de ninguna sequía en diez años es $(11/12)^{10}\approx 0{,}42$, de modo que la de al menos una es alrededor de 58 %. Se esperarían unos cuatro colapsos de siete precedidos por sequía aunque no hubiera ninguna relación. Observar seis es sugerente y débil, y la debilidad aumenta si la definición de sequía o la longitud de la ventana se eligieron después de conocer las fechas.
+
+</details>
+
+**Ejercicio 3 (intermedio).** Dos provincias tienen 50 años de datos cada una. En la provincia A hay 30 años secos con 15 motines y 20 no secos con 10. En la B hay 10 años secos con 1 motín y 40 no secos con 4. Calcula la diferencia de riesgos agregando ambas y dentro de cada una.
+
+<details>
+<summary>Solución</summary>
+
+Agregado: en años secos, $16/40=40\%$; en no secos, $14/60\approx 23\%$; diferencia de unos 17 puntos. Dentro de A: $15/30-10/20=0$. Dentro de B: $1/10-4/40=0$. No hay ninguna asociación dentro de las provincias. La diferencia agregada se debe por completo a que A es a la vez más seca y más conflictiva. Es el argumento a favor de efectos fijos por unidad, en su versión mínima.
+
+</details>
+
+**Ejercicio 4 (intermedio-avanzado).** Para la hipótesis «la sequía produce motines por la vía del precio urbano del pan», formula tres predicciones que la distinguirían de la vía fiscal y señala qué hallazgo te haría abandonarla.
+
+<details>
+<summary>Solución</summary>
+
+Primera: los motines se concentran en ciudades y villas con mercado de grano y siguen, con semanas o meses de retardo, a alzas documentadas del precio. Segunda: el efecto es menor en puertos que pudieron importar o en ciudades con pósito abastecido. Tercera: los blancos son panaderos, molinos, acaparadores o autoridades de abastos, mientras que en la vía fiscal serían cobradores, estancos o padrones. Se abandonaría la hipótesis si los motines ocurrieran sobre todo en el campo, coincidieran con fechas de cobro tributario y no mostraran relación con el precio.
+
+</details>
+
+**Ejercicio 5 (avanzado).** Un investigador prueba 20 especificaciones independientes sobre datos en los que la sequía no tiene ningún efecto, con nivel de significación de 5 %, y publica si alguna resulta significativa. Calcula la probabilidad de que publique. ¿Qué nivel por prueba mantendría esa probabilidad en 5 %? Comenta el supuesto de independencia.
+
+<details>
+<summary>Solución</summary>
+
+La probabilidad de que ninguna sea significativa es $0{,}95^{20}\approx 0{,}358$, de modo que publica con probabilidad aproximada de 64 %. Para mantener la tasa conjunta en 5 % con pruebas independientes se requiere un nivel $1-0{,}95^{1/20}\approx 0{,}00256$ por prueba, cercano al $0{,}05/20=0{,}0025$ de Bonferroni. En la práctica, las especificaciones de un mismo estudio están correlacionadas, lo que reduce el número efectivo de pruebas; la probabilidad de falso hallazgo sería menor que 64 % y todavía muy superior a 5 %.
+
+</details>
+
+## ⚠️ Errores frecuentes
+
+**Partir de la lista de crisis.** Si la muestra se construye desde los conflictos, faltan los años secos tranquilos, que son la mitad de la información. El orden correcto va del clima a lo que ocurrió después.
+
+**Informar solo el riesgo relativo.** Sin la tasa base, «duplica» puede significar cualquier cosa. Se reportan ambos riesgos.
+
+**Elegir ventana y umbral después.** Una sequía «en la década anterior», con umbral flexible, precede a casi todo. Las definiciones se fijan antes.
+
+**Tratar todos los conflictos como uno.** Motines, pleitos, bandolerismo y guerras civiles responden a mecanismos distintos. Sumarlos puede producir un coeficiente sin interpretación.
+
+**Confundir mecanismo plausible con mecanismo demostrado.** Cada eslabón requiere evidencia propia, fechada y localizada. Que la historia cierre no es evidencia.
+
+**Naturalizar la crisis.** Atribuir al clima una hambruna o una guerra puede borrar decisiones de exportación, de cobro o de represión. El diseño debe incluir la respuesta institucional como parte de lo que se explica.
+
+## ✅ Autoevaluación y rúbrica
+
+Responde por escrito, sin consultar la clase:
+
+1. ¿Qué cuatro celdas necesita, como mínimo, una afirmación de que la sequía aumenta el riesgo de motín?
+2. ¿Qué detecta una prueba placebo con sequías futuras?
+3. Resume en un párrafo la posición de Hsiang, Burke y Miguel y la objeción de Buhaug y coautores, cada una en su versión fuerte.
+4. ¿Por qué el hallazgo de Jia informa sobre el mecanismo y no solo sobre la asociación?
+5. ¿Qué sesgo documentan Adams y coautores y cómo afectaría a un metaanálisis?
+6. Formula una frase sobre sequía y conflicto que sea compatible a la vez con lo que se sabe de Siria y con lo que se sabe de Chile central.
+
+El protocolo del taller se evalúa con esta rúbrica:
+
+| Criterio | Peso | Insuficiente | Logrado | Destacado |
+|---|---|---|---|---|
+| Definición previa | 30 % | Decisiones abiertas | Seis decisiones fijadas | Fijadas, fechadas y con alternativas registradas |
+| Construcción de la muestra | 25 % | Parte de los conflictos | Panel completo | Incluye plan para documentar no eventos |
+| Identificación | 20 % | Correlación bruta | Comparación dentro de unidad o periodo | Añade placebo y prueba de efecto plantado |
+| Mecanismo | 15 % | Narrativo | Una vía con predicción | Dos vías con predicciones que difieren |
+| Redacción del alcance | 10 % | Causalidad plena | Magnitud con incertidumbre | Magnitud, tasa base y papel de la respuesta institucional |
+
+## 📗 Lecturas y fuentes
+
+- Miguel, E., Satyanath, S., Sergenti, E. (2004). *Economic shocks and civil conflict: An instrumental variables approach*. Journal of Political Economy. — Plantilla moderna del diseño con lluvia. Leer la defensa de la restricción de exclusión y pensar cómo podría fallar.
+- Zhang, D. D., Brecke, P., Lee, H. F., et al. (2007). *Global climate change, war, and population decline in recent human history*. Proceedings of the National Academy of Sciences. — Versión de larga duración. Leer atendiendo al suavizado y la autocorrelación de las series.
+- Burke, M. B., Miguel, E., Satyanath, S., et al. (2009). *Warming increases the risk of civil war in Africa*. Proceedings of the National Academy of Sciences. — Resultado influyente sobre temperatura y guerra civil. Leer junto con la respuesta siguiente.
+- Buhaug, H. (2010). *Climate not to blame for African civil wars*. Proceedings of the National Academy of Sciences. — Réplica sobre robustez. Leer identificando qué decisiones cambia.
+- Hsiang, S. M., Burke, M., Miguel, E. (2013). *Quantifying the influence of climate on human conflict*. Science. — Metaanálisis de referencia. Leer preguntando qué desenlaces se agregan.
+- Buhaug, H., Nordkvelle, J., Bernauer, T., et al. (2014). *One effect to rule them all? A comment on climate and conflict*. Climatic Change. — Crítica colectiva al metaanálisis. Leer los argumentos sobre selección e independencia de estudios.
+- Mach, K. J., Kraan, C. M., Adger, W. N., et al. (2019). *Climate as a risk factor for armed conflict*. Nature. — Juicio estructurado de especialistas con posiciones opuestas. Buena primera lectura del campo.
+- Adams, C., Ide, T., Barnett, J., et al. (2018). *Sampling bias in climate–conflict research*. Nature Climate Change. — Selección de lugares estudiados. Leer antes de escoger un caso propio.
+- Jia, R. (2014). *Weather shocks, sweet potatoes and peasant revolts in historical China*. Economic Journal. — Diseño histórico con moderador tecnológico. Leer como modelo para el taller.
+- Kelley, C. P., Mohtadi, S., Cane, M. A., et al. (2015). *Climate change in the Fertile Crescent and implications of the recent Syrian drought*. Proceedings of the National Academy of Sciences. — Tesis del caso sirio. Leer separando la parte climática de la parte social del argumento.
+- Selby, J., Dahi, O. S., Fröhlich, C., et al. (2017). *Climate change and the Syrian civil war revisited*. Political Geography. — Examen eslabón por eslabón. Leer como ejemplo de auditoría de una cadena causal.
+
+## 🔗 Navegación
+
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C112 · Energía y la escala de las sociedades](../B15-clima-ecologia-y-energia/C112-energia-y-la-escala-de-las-sociedades.md) | [Bloque B15](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C114 · Pandemias en la larga duración →](../B15-clima-ecologia-y-energia/C114-pandemias-en-la-larga-duracion.md) |

@@ -6,7 +6,7 @@
 
 > *Las sociedades también ocurren en un lugar físico*
 
-**6 clases** · 🚧 en desarrollo · [Laboratorio](../../labs/B15.md) · [Notebook](../../notebooks/B15.ipynb)
+**6 clases** · ✅ publicado · [Laboratorio](../../labs/B15.md) · [Notebook](../../notebooks/B15.ipynb)
 
 ## 🗺️ Mapa del bloque
 
@@ -16,12 +16,12 @@
 
 | ID | Clase | Evidencia |
 |---|---|---|
-| C110 | Paleoclima y reconstrucción ambiental | 🚧 en desarrollo |
-| C111 | Trampas maltusianas y la respuesta de Boserup | 🚧 en desarrollo |
-| C112 | Energía y la escala de las sociedades | 🚧 en desarrollo |
-| C113 | Sequías, cosechas y conflicto: qué muestra la evidencia | 🚧 en desarrollo |
-| C114 | Pandemias en la larga duración | 🚧 en desarrollo |
-| C115 | Desastres, terremotos y capacidad estatal en Chile | 🚧 en desarrollo |
+| C110 | [Paleoclima y reconstrucción ambiental](C110-paleoclima-y-reconstruccion-ambiental.md) | `MODERADA` |
+| C111 | [Trampas maltusianas y la respuesta de Boserup](C111-trampas-maltusianas-y-la-respuesta-de-boserup.md) | `DEBATIDA` |
+| C112 | [Energía y la escala de las sociedades](C112-energia-y-la-escala-de-las-sociedades.md) | `MODERADA` |
+| C113 | [Sequías, cosechas y conflicto: qué muestra la evidencia](C113-sequias-cosechas-y-conflicto.md) | `DEBATIDA` |
+| C114 | [Pandemias en la larga duración](C114-pandemias-en-la-larga-duracion.md) | `MODERADA` |
+| C115 | [Desastres, terremotos y capacidad estatal en Chile](C115-desastres-terremotos-y-capacidad-estatal-en-chile.md) | `MODERADA` |
 
 Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_DE_EVIDENCIA.md). Práctica del bloque: [laboratorio B15](../../labs/B15.md).
 

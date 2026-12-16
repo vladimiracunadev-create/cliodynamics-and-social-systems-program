@@ -6,7 +6,7 @@
 
 > *Cómo se comportan los sistemas cuyos efectos vuelven sobre sus causas*
 
-**9 clases** · 🚧 en desarrollo · [Laboratorio](../../labs/B09.md) · [Notebook](../../notebooks/B09.ipynb)
+**9 clases** · ✅ publicado · [Laboratorio](../../labs/B09.md) · [Notebook](../../notebooks/B09.ipynb)
 
 ## 🗺️ Mapa del bloque
 
@@ -16,15 +16,15 @@
 
 | ID | Clase | Evidencia |
 |---|---|---|
-| C049 | Dinámica de sistemas | 🚧 en desarrollo |
-| C050 | Ecuaciones diferenciales y Euler | 🚧 en desarrollo |
-| C051 | Sistemas acoplados y equilibrio | 🚧 en desarrollo |
-| C052 | No linealidad, bifurcación y caos | 🚧 en desarrollo |
-| C053 | Monte Carlo e incertidumbre | 🚧 en desarrollo |
-| C054 | Calibración e identificabilidad | 🚧 en desarrollo |
-| C085 | Depredador-presa y modelos de población y Estado | 🚧 en desarrollo |
-| C086 | Retardos, oscilaciones y ciclos endógenos | 🚧 en desarrollo |
-| C087 | Señales de alerta temprana y puntos de inflexión | 🚧 en desarrollo |
+| C049 | [Dinámica de sistemas](C049-dinamica-de-sistemas.md) | `METODO` |
+| C050 | [Ecuaciones diferenciales y Euler](C050-ecuaciones-diferenciales-y-euler.md) | `METODO` |
+| C051 | [Sistemas acoplados y equilibrio](C051-sistemas-acoplados-y-equilibrio.md) | `METODO` |
+| C052 | [No linealidad, bifurcación y caos](C052-no-linealidad-bifurcacion-y-caos.md) | `METODO` |
+| C053 | [Monte Carlo e incertidumbre](C053-monte-carlo-e-incertidumbre.md) | `METODO` |
+| C054 | [Calibración e identificabilidad](C054-calibracion-e-identificabilidad.md) | `METODO` |
+| C085 | [Depredador-presa y modelos de población y Estado](C085-depredador-presa-y-modelos-de-poblacion-y-estado.md) | `EXPLORATORIA` |
+| C086 | [Retardos, oscilaciones y ciclos endógenos](C086-retardos-oscilaciones-y-ciclos-endogenos.md) | `DEBATIDA` |
+| C087 | [Señales de alerta temprana y puntos de inflexión](C087-senales-de-alerta-temprana-y-puntos-de-inflexion.md) | `DEBATIDA` |
 
 Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_DE_EVIDENCIA.md). Práctica del bloque: [laboratorio B09](../../labs/B09.md).
 

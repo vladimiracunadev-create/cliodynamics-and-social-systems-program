@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Obedecen porque reconocen el derecho a mandar o porque hay un cuartel cerca?",
+  "conceptos": ["Legitimidad", "Acatamiento", "Apoyo difuso y específico", "Falsificación de preferencias"],
+  "mecanismo": ["Cuatro motivos producen la misma obediencia", "Un shock retira fuerza o beneficio", "El cumplimiento cae de manera desigual", "La diferencia revela su fundamento"],
+  "evidencia": "Cumplimiento bajo perturbaciones, estudios de trato justo y crítica de fuentes",
+  "limite": "La estabilidad o la ausencia de protesta no prueban legitimidad",
+  "ejemplo": {
+    "titulo": "Cumplimiento tributario ficticio cuando se retiran guarniciones",
+    "pasos": ["Antes de la guerra, las regiones A y B cumplen 91 % y 89 %", "Con guarnición mantenida, el cumplimiento cae 3 puntos", "Tras el retiro cae 36 puntos en A: efecto neto de -33", "En B cae 8 puntos: efecto neto de -5"],
+    "resultado": "Niveles iguales descansaban en fundamentos distintos; en B la coerción privada sigue sin descartarse"
+  }
+}

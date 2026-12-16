@@ -1,0 +1,28 @@
+{
+  "pregunta": "¿Qué estás dispuesto a afirmar con tu nombre sobre el pasado?",
+  "conceptos": [
+    "Trazabilidad",
+    "Matriz de afirmaciones",
+    "Escalera de inferencia",
+    "Análisis de fallo previo"
+  ],
+  "mecanismo": [
+    "Ensamblar los entregables en un solo argumento",
+    "Auditar cada frase contra su evidencia",
+    "Anticipar las objeciones más dañinas",
+    "Defender en veinte minutos y corregir"
+  ],
+  "evidencia": "Estándares documentados de trazabilidad y reproducibilidad aplicados a una entrega completa",
+  "limite": "Un capstone aprobado no establece la verdad de sus conclusiones",
+  "ejemplo": {
+    "titulo": "Auditar el resumen de un capstone (datos ficticios)",
+    "pasos": [
+      "Extraer las cuatro afirmaciones del resumen",
+      "Situar cada una en la escalera de inferencia",
+      "Bajar la causal y eliminar la proyección sin sustento",
+      "Añadir objeto correcto e intervalo: pleitos registrados, +15 % a +68 %",
+      "Subir al resumen el hallazgo preespecificado sobre comuneros"
+    ],
+    "resultado": "Menos afirmaciones, todas defendibles, y la siguiente fuente por revisar identificada"
+  }
+}

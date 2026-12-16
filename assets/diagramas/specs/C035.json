@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Cuándo es frágil un fisco que recauda mucho?",
+  "conceptos": ["Resultado primario", "Diferencial interés-crecim.", "Iliquidez y solvencia", "Fragilidad de la base"],
+  "mecanismo": ["Los ingresos dependen de pocas fuentes", "Un shock reduce ingresos y producto", "La depreciación revalúa la deuda externa", "El ajuste exigido supera lo factible"],
+  "evidencia": "Identidad contable, historia fiscal chilena 1879-1932 y literatura comparada",
+  "limite": "No existe un umbral universal de deuda peligrosa",
+  "ejemplo": {
+    "titulo": "Descomponer el salto de deuda de una república ficticia",
+    "pasos": ["En bonanza la razón deuda/producto baja de 0,400 a 0,379", "En la crisis salta a 0,567: un aumento de 18,8 puntos", "Atribución: producto 6,7; revaluación 6,0; intereses 3,1; primario 3,0", "Estabilizar con i=7 % y g=2 % exige un superávit primario de 2,8 %"],
+    "resultado": "El déficit explica cerca de un sexto del salto; el ajuste requerido es de casi seis puntos del producto"
+  }
+}

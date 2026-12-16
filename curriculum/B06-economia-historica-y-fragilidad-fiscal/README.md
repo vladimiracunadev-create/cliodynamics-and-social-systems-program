@@ -6,7 +6,7 @@
 
 > *De qué vive una sociedad y de qué vive su Estado, que no es lo mismo*
 
-**7 clases** · 🚧 en desarrollo · [Laboratorio](../../labs/B06.md) · [Notebook](../../notebooks/B06.ipynb)
+**7 clases** · ✅ publicado · [Laboratorio](../../labs/B06.md) · [Notebook](../../notebooks/B06.ipynb)
 
 ## 🗺️ Mapa del bloque
 
@@ -16,13 +16,13 @@
 
 | ID | Clase | Evidencia |
 |---|---|---|
-| C031 | PIB, productividad y nivel de vida | 🚧 en desarrollo |
-| C032 | Inflación y salarios reales | 🚧 en desarrollo |
-| C033 | Pobreza, desigualdad y movilidad | 🚧 en desarrollo |
-| C034 | Producción, recursos y comercio | 🚧 en desarrollo |
-| C035 | Fragilidad fiscal y deuda | 🚧 en desarrollo |
-| C036 | Crisis y ciclos económicos | 🚧 en desarrollo |
-| C081 | Dinero, crédito y defaults soberanos en la larga duración | 🚧 en desarrollo |
+| C031 | [PIB, productividad y nivel de vida](C031-pib-productividad-y-nivel-de-vida.md) | `MODERADA` |
+| C032 | [Inflación y salarios reales](C032-inflacion-y-salarios-reales.md) | `MODERADA` |
+| C033 | [Pobreza, desigualdad y movilidad](C033-pobreza-desigualdad-y-movilidad.md) | `MODERADA` |
+| C034 | [Producción, recursos y comercio](C034-produccion-recursos-y-comercio.md) | `DEBATIDA` |
+| C035 | [Fragilidad fiscal y deuda](C035-fragilidad-fiscal-y-deuda.md) | `MODERADA` |
+| C036 | [Crisis y ciclos económicos](C036-crisis-y-ciclos-economicos.md) | `DEBATIDA` |
+| C081 | [Dinero, crédito y defaults soberanos en la larga duración](C081-dinero-credito-y-defaults-soberanos-en-la-larga-duracion.md) | `DEBATIDA` |
 
 Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_DE_EVIDENCIA.md). Práctica del bloque: [laboratorio B06](../../labs/B06.md).
 

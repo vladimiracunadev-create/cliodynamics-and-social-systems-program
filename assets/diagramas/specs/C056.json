@@ -1,0 +1,18 @@
+{
+  "pregunta": "¿Se difundió por la red o solo ocurrió en lugares que estaban conectados?",
+  "conceptos": ["Intermediación", "Mundo pequeño", "Contagio complejo", "Homofilia"],
+  "mecanismo": ["Definir lazo, dirección y fecha", "Elegir la regla de adopción", "Comparar el orden con redes permutadas", "Descartar parecido previo y golpe común"],
+  "evidencia": "Modelos de umbrales y mundos pequeños; Florencia de los Médici",
+  "limite": "Homofilia e influencia están confundidas en datos observacionales",
+  "ejemplo": {
+    "titulo": "Contagio simple y complejo en anillos de pueblos ficticios",
+    "pasos": [
+      "Ocho pueblos, un foco, basta un vecino adoptante: llega a todos en 2 semanas",
+      "Misma red y foco, se exigen dos vecinos: se detiene en 1 de 8",
+      "Dos focos contiguos, umbral dos: llega a los 8 en 3 semanas",
+      "Dieciséis pueblos, focos opuestos 1 y 9: se detiene en 2 de 16",
+      "Dieciséis pueblos, focos contiguos 1 y 2: llega a los 16 en 7 semanas"
+    ],
+    "resultado": "La misma red acelera o bloquea según la regla; el ritmo observado no identifica por sí solo el mecanismo"
+  }
+}

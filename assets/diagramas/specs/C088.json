@@ -1,0 +1,18 @@
+{
+  "pregunta": "¿Se puede anticipar el inicio de un conflicto o solo constatar que continúa?",
+  "conceptos": ["Inicio e incidencia", "Persistencia", "Origen móvil", "Fuga por imputación"],
+  "mecanismo": ["Definir inicio y conjunto en riesgo", "Congelar datos hasta la fecha de pronóstico", "Comparar con persistencia", "Evaluar inicios, calibración y utilidad"],
+  "evidencia": "Ward et al. (2010), Kapoor y Narayanan (2023), sistema ViEWS (2019)",
+  "limite": "Un AUC alto en incidencia no implica capacidad de alerta temprana",
+  "ejemplo": {
+    "titulo": "Un AUC de 0,875 que no anticipa nada (diez países ficticios)",
+    "pasos": [
+      "Tres países siguen en guerra y uno la inicia en el año evaluado",
+      "La persistencia obtiene AUC de incidencia 0,875",
+      "Un modelo sofisticado obtiene el mismo 0,875",
+      "Restringido a los siete países en paz, el AUC de inicio es 0,50",
+      "Con una variable imputada usando el futuro, el AUC de inicio sube a 1,00"
+    ],
+    "resultado": "El desempeño aparente venía de la persistencia y el perfecto, de una fuga; con un solo inicio no hay veredicto firme"
+  }
+}

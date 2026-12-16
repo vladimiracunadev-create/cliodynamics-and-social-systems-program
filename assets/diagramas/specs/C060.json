@@ -1,0 +1,18 @@
+{
+  "pregunta": "¿Qué hay que entregar para que otra persona pueda contradecir un resultado?",
+  "conceptos": ["Reproducibilidad", "Robustez", "Procedencia", "Prueba automática"],
+  "mecanismo": ["Fijar datos crudos con manifiesto", "Comprobar invariantes antes de analizar", "Regenerar resultados con un comando", "Variar las decisiones registradas"],
+  "evidencia": "Reexamen de Reinhart y Rogoff por Herndon, Ash y Pollin; literatura de prácticas",
+  "limite": "Un resultado reproducible puede ser falso, frágil o no causal",
+  "ejemplo": {
+    "titulo": "Rastrear la tasa de ocupación de una cárcel provincial (datos ficticios)",
+    "pasos": [
+      "La suma SHA-256 coincide: la discrepancia no está en el archivo de entrada",
+      "Un filtro no documentado elimina 1874 y un cambio posterior sustituye el denominador: sale 115 %",
+      "La versión publicada mezclaba plazas y capacidad de emergencia: 117,4 %, redondeado a 118 %",
+      "Con una sola definición y los cinco años: 124,2 % como media de tasas",
+      "Como cociente agregado, con los mismos datos: 125,0 %"
+    ],
+    "resultado": "Se sostiene la sobreocupación persistente y debe corregirse su magnitud"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Es un ciclo o es lo que produce suavizar ruido?",
+  "conceptos": ["Punto de giro", "Profundidad", "Histéresis", "Modelo nulo"],
+  "mecanismo": ["Fechar picos y valles con una regla previa", "Medir caída, duración y recuperación", "Aplicar el mismo filtro a un modelo nulo", "Probar la periodicidad fuera de muestra"],
+  "evidencia": "Resultados sobre periodicidad espuria e historia de la Depresión en Chile",
+  "limite": "La periodicidad pasada no permite fechar la próxima crisis",
+  "ejemplo": {
+    "titulo": "Medir la crisis de una república exportadora ficticia",
+    "pasos": ["Pico de 108 en el año 2 y valle de 72 en el año 5", "Profundidad 33,3 %; volver exige subir 50 %", "El nivel del pico se recupera en el año 10", "Pérdida contra el nivel del pico: 1,32 años de producto", "Pérdida contra la tendencia previa: 2,94 años de producto"],
+    "resultado": "La caída es segura; la pérdida acumulada se duplica según la referencia contrafactual elegida"
+  }
+}

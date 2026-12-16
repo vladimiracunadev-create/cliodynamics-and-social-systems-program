@@ -6,7 +6,7 @@
 
 > *Hacer una investigación entera y defenderla*
 
-**6 clases** · 🚧 en desarrollo · [Laboratorio](../../labs/B12.md) · [Notebook](../../notebooks/B12.ipynb)
+**6 clases** · ✅ publicado · [Laboratorio](../../labs/B12.md) · [Notebook](../../notebooks/B12.ipynb)
 
 ## 🗺️ Mapa del bloque
 
@@ -16,12 +16,12 @@
 
 | ID | Clase | Evidencia |
 |---|---|---|
-| C067 | Pregunta, revisión sistemática y protocolo | 🚧 en desarrollo |
-| C068 | Diseño y construcción del dataset | 🚧 en desarrollo |
-| C069 | Proyecto comparativo y modelos rivales | 🚧 en desarrollo |
-| C070 | Escenarios, incertidumbre y comunicación | 🚧 en desarrollo |
-| C071 | Replicación crítica y publicación | 🚧 en desarrollo |
-| C072 | Capstone: investigación cliodinámica | 🚧 en desarrollo |
+| C067 | [Pregunta, revisión sistemática y protocolo](C067-pregunta-revision-sistematica-y-protocolo.md) | `METODO` |
+| C068 | [Diseño y construcción del dataset](C068-diseno-y-construccion-del-dataset.md) | `METODO` |
+| C069 | [Proyecto comparativo y modelos rivales](C069-proyecto-comparativo-y-modelos-rivales.md) | `METODO` |
+| C070 | [Escenarios, incertidumbre y comunicación](C070-escenarios-incertidumbre-y-comunicacion.md) | `MODERADA` |
+| C071 | [Replicación crítica y publicación](C071-replicacion-critica-y-publicacion.md) | `MODERADA` |
+| C072 | [Capstone: investigación cliodinámica](C072-capstone-investigacion-cliodinamica.md) | `METODO` |
 
 Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_DE_EVIDENCIA.md). Práctica del bloque: [laboratorio B12](../../labs/B12.md).
 

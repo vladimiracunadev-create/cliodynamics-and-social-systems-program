@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Quién entra a la élite y qué hacen quienes quedan fuera?",
+  "conceptos": ["Élite posicional", "Apertura", "Rotación", "Competencia por cargos"],
+  "mecanismo": ["Crecen los aspirantes elegibles", "Aumenta la razón de aspirantes por cargo", "Se abren salidas: cargos, cierre o reforma", "Sin árbitros aceptados crece el riesgo"],
+  "evidencia": "Prosopografías, redes de parentesco e historia comparada del reclutamiento",
+  "limite": "Exceso de aspirantes no implica violencia ni apellidos repetidos prueban cierre",
+  "ejemplo": {
+    "titulo": "Rotación, apertura y competencia en dos legislaturas ficticias",
+    "pasos": ["La rotación sube de 40 % a 60 %", "La apertura en la primera está entre 25,0 % y 37,5 %", "En la segunda está entre 19,4 % y 44,4 % por los desconocidos", "Los candidatos por escaño pasan de 1,58 a 3,0"],
+    "resultado": "Aumentan rotación y competencia; con estos datos no puede inferirse un cambio de apertura"
+  }
+}

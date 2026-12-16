@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Puede bajar la pobreza mientras sube la concentración?",
+  "conceptos": ["Línea y brecha de pobreza", "Coeficiente de Gini", "Tabla social", "Movilidad relativa"],
+  "mecanismo": ["Declarar la hipótesis y su tramo relevante", "Elegir la medida que ve ese tramo", "Comprobar qué estructura exigen los datos", "Contrastar sin cambiar de medida"],
+  "evidencia": "Tablas sociales, fuentes fiscales y registros vinculados entre fechas o generaciones",
+  "limite": "Dos cortes transversales no informan sobre trayectorias individuales",
+  "ejemplo": {
+    "titulo": "Una bonanza en la provincia ficticia de San Caliche",
+    "pasos": ["1.000 perceptores: el 2 % superior recibe 30 % del ingreso; Gini entre grupos 0,504", "Con línea 300: incidencia 0,60, brecha 0,20, severidad 0,067", "Tras la bonanza, el 2 % superior pasa a recibir 40 %", "La incidencia sigue en 0,60 y la brecha baja a 0,12"],
+    "resultado": "Sube la concentración, baja la brecha y no se mueve la incidencia; de movilidad no se sabe nada"
+  }
+}

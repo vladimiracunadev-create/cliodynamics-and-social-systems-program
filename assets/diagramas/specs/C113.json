@@ -1,0 +1,18 @@
+{
+  "pregunta": "¿Cuánto aumenta una sequía el riesgo de conflicto, dónde y por qué vía?",
+  "conceptos": ["Shock climático", "Selección de casos", "Placebo con adelantos", "Multiplicador de amenazas"],
+  "mecanismo": ["La sequía reduce la cosecha", "Caen ingresos o suben precios", "Se activan vías fiscales o de movilidad", "El Estado media entre malestar y violencia"],
+  "evidencia": "Paneles, estudios históricos con moderadores y juicio experto de Mach et al. (2019)",
+  "limite": "Una sequía anterior a una crisis no la explica; el efecto general se disputa",
+  "ejemplo": {
+    "titulo": "Cien años de sequías y motines en una provincia ficticia",
+    "pasos": [
+      "De 20 años con motín, 8 fueron secos; hubo 25 años secos en total",
+      "Riesgo de motín: 32 % en años secos y 16 % en años no secos",
+      "Riesgo relativo 2, con intervalo aproximado de 0,92 a 4,3",
+      "Un placebo con la sequía de tres años después también muestra asociación",
+      "Dentro de una misma década la diferencia baja de 16 a 7 puntos"
+    ],
+    "resultado": "Puede haber un efecto modesto e incierto; la mayoría de los años secos pasó sin motín"
+  }
+}

@@ -63,11 +63,11 @@ América Latina, y termina auditando resultados famosos del propio campo.
 
 ## ✅ Estado verificable
 
-El programa se está publicando bloque a bloque. **Hoy: 8 de 16 bloques y 59 de 120 clases.**
+El programa se está publicando bloque a bloque. **Hoy: 14 de 16 bloques y 101 de 120 clases.**
 
 | Superficie | Estado |
 |---|---|
-| 📚 Clases | 59 de 120 publicadas; el resto en desarrollo |
+| 📚 Clases | 101 de 120 publicadas; el resto en desarrollo |
 | 🗺️ Diagramas | 2 SVG por clase publicada, 16 mapas de bloque y portada |
 | 🧪 Laboratorios | 16 de 16, deterministas, ejecutados en CI |
 | 📓 Notebooks | 16 de 16 |
@@ -128,16 +128,16 @@ Cada bloque tiene su propio README: de qué trata, caso, resultados, clases, rie
 | B03 | [Matemáticas para sistemas sociales](curriculum/B03-matematicas-para-sistemas-sociales/README.md) | 8 | ✅ publicado |
 | B04 | [Estadística y causalidad](curriculum/B04-estadistica-y-causalidad/README.md) | 10 | ✅ publicado |
 | B05 | [Demografía y condiciones materiales](curriculum/B05-demografia-y-condiciones-materiales/README.md) | 6 | ✅ publicado |
-| B06 | [Economía histórica y fragilidad fiscal](curriculum/B06-economia-historica-y-fragilidad-fiscal/README.md) | 7 | 🚧 en desarrollo |
-| B07 | [Instituciones, cohesión y poder](curriculum/B07-instituciones-cohesion-y-poder/README.md) | 6 | 🚧 en desarrollo |
+| B06 | [Economía histórica y fragilidad fiscal](curriculum/B06-economia-historica-y-fragilidad-fiscal/README.md) | 7 | ✅ publicado |
+| B07 | [Instituciones, cohesión y poder](curriculum/B07-instituciones-cohesion-y-poder/README.md) | 6 | ✅ publicado |
 | B08 | [Teoría estructural-demográfica](curriculum/B08-teoria-estructural-demografica/README.md) | 9 | ✅ publicado |
-| B09 | [Dinámica de sistemas y simulación](curriculum/B09-dinamica-de-sistemas-y-simulacion/README.md) | 9 | 🚧 en desarrollo |
-| B10 | [Agentes, redes e inteligencia artificial](curriculum/B10-agentes-redes-e-inteligencia-artificial/README.md) | 8 | 🚧 en desarrollo |
+| B09 | [Dinámica de sistemas y simulación](curriculum/B09-dinamica-de-sistemas-y-simulacion/README.md) | 9 | ✅ publicado |
+| B10 | [Agentes, redes e inteligencia artificial](curriculum/B10-agentes-redes-e-inteligencia-artificial/README.md) | 8 | ✅ publicado |
 | B11 | [Historia comparada, América Latina y Chile](curriculum/B11-historia-comparada-america-latina-y-chile/README.md) | 11 | 🚧 en desarrollo |
-| B12 | [Investigación y proyecto integrador](curriculum/B12-investigacion-y-proyecto-integrador/README.md) | 6 | 🚧 en desarrollo |
+| B12 | [Investigación y proyecto integrador](curriculum/B12-investigacion-y-proyecto-integrador/README.md) | 6 | ✅ publicado |
 | B13 | [Evolución cultural y selección multinivel](curriculum/B13-evolucion-cultural-y-seleccion-multinivel/README.md) | 7 | ✅ publicado |
 | B14 | [Guerra, revolución y colapso](curriculum/B14-guerra-revolucion-y-colapso/README.md) | 8 | 🚧 en desarrollo |
-| B15 | [Clima, ecología y energía](curriculum/B15-clima-ecologia-y-energia/README.md) | 6 | 🚧 en desarrollo |
+| B15 | [Clima, ecología y energía](curriculum/B15-clima-ecologia-y-energia/README.md) | 6 | ✅ publicado |
 | B16 | [Replicaciones y controversias](curriculum/B16-replicaciones-y-controversias/README.md) | 5 | ✅ publicado |
 
 ➡️ **[Ver la malla completa con las 120 clases](curriculum/INDEX.md)**

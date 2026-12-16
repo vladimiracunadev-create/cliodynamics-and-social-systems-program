@@ -1,0 +1,372 @@
+<!-- nav -->
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C110 · Paleoclima y reconstrucción ambiental](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md) | [Bloque B15](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C112 · Energía y la escala de las sociedades →](../B15-clima-ecologia-y-energia/C112-energia-y-la-escala-de-las-sociedades.md) |
+<!-- /nav -->
+
+# C111 · Trampas maltusianas y la respuesta de Boserup
+
+> **Bloque:** [B15 · Clima, ecología y energía](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
+> **Estado de la evidencia:** `DEBATIDA` — hay evidencia de rendimientos decrecientes y de intensificación inducida en sociedades agrarias, pero se discute la fuerza del freno maltusiano, el momento en que dejó de operar y si la presión demográfica causa innovación.
+
+![Mapa de la clase C111](../../assets/diagramas/clases/C111.svg)
+
+## 🎯 Propósito
+
+Dos frases organizan buena parte de lo que se ha escrito sobre la relación entre población y recursos. La primera dice que cuando la población crece sobre una tierra dada, cada persona termina comiendo menos, hasta que el hambre, la enfermedad o la continencia detienen el crecimiento. La segunda dice que cuando la población crece, la gente cambia la manera de producir y saca más de la misma tierra. Se las suele enseñar como doctrinas rivales, con Thomas Robert Malthus en una esquina y Ester Boserup en la otra, y se suele pedir al estudiante que elija.
+
+La decisión de investigación que esta clase habilita es otra: **determinar, para una región y un periodo concretos, qué observaciones permitirían decir que operaba un freno maltusiano, una respuesta boserupiana, ambos o ninguno**. Para eso hay que escribir los dos argumentos como mecanismos con predicciones sobre variables distintas: salario real, rendimiento por hectárea, rendimiento por hora de trabajo, periodo de barbecho, edad al matrimonio, mortalidad. Muchas series históricas que se exhiben como prueba de una tesis son igual de compatibles con la otra.
+
+Al terminar deberías poder simular ambos modelos, explicar por qué una población creciente con salario constante no refuta a Malthus, por qué un aumento del rendimiento por hectárea no confirma a Boserup y qué le hace a todo esto una sequía de varios años, que es el enlace con el caso conductor del bloque.
+
+## 📋 Resultados de aprendizaje
+
+Al finalizar la clase podrás:
+
+1. **Formular** el modelo maltusiano con función de producción, rendimientos decrecientes y respuesta demográfica, y hallar su estado estacionario.
+2. **Predecir** el efecto de largo plazo de una mejora técnica de una sola vez, de una epidemia y de progreso técnico continuo.
+3. **Reconstruir** el argumento de Boserup, distinguiendo productividad de la tierra y productividad del trabajo.
+4. **Simular** en Python una economía agraria con y sin intensificación inducida, sometida a sequías.
+5. **Distinguir** causalidad de población a técnica, de técnica a población y de un tercer factor a ambas.
+6. **Evaluar** diseños empíricos que explotan cambios exógenos en la capacidad productiva.
+7. **Aplicar** el marco a la agricultura de Chile central sin omitir la estructura de propiedad.
+
+**Prerrequisitos:** crecimiento exponencial (C014), demografía histórica (C025) y dinámica de sistemas (C049). Se apoya en paleoclima (C110) y conecta con ciclos seculares (C082) y con depredador-presa (C085).
+
+## 🧭 Agenda
+
+| Tramo | Actividad | Minutos |
+|---|---|---|
+| 1 | Caso de apertura: el mismo valle, menos agua | 20 |
+| 2 | Conceptos: rendimientos decrecientes, trampa, intensificación, frenos, capacidad de carga | 25 |
+| 3 | Desarrollo: Malthus, Boserup, síntesis, evidencia, frontera | 45 |
+| 4 | Ejemplo trabajado: una mejora de riego en una aldea de papel | 25 |
+| 5 | Balance de evidencia y lectura chilena | 20 |
+| 6 | Cierre: predicciones para el estudio del bloque | 15 |
+| Práctica | Simulación con sequías y taller de predicciones cruzadas | 120 |
+
+## 🏛️ Caso de apertura
+
+Tomemos un valle del Chile central en algún momento del periodo en que la agricultura de cereales dependía de la lluvia invernal, de canales de riego de alcance limitado y de la fuerza de personas y animales. La clase anterior nos dejó una manera de saber, con incertidumbre, que hubo en esos siglos inviernos muy secos y secuencias de años malos. Ahora preguntamos qué le pasa a la gente.
+
+Una lectura maltusiana es inmediata. En los años buenos la población del valle crece: hay más hijos que sobreviven, llegan peones, se ocupan laderas peores. Con más brazos sobre la misma tierra, el producto por persona baja. Cuando llega una secuencia seca, una población ya ajustada a la capacidad de los años normales no tiene margen: suben los precios, aumenta la mortalidad, se venden animales de trabajo, parte de la gente se va. El valle vuelve, más pobre por un tiempo, a una población compatible con su producto.
+
+Una lectura boserupiana mira el mismo valle y ve otra cosa. La escasez de tierra por habitante vuelve rentable lo que antes no lo era: prolongar una acequia, construir un tranque, pasar de dos años de descanso del suelo a uno, introducir legumbres en la rotación, aterrazar. La población del valle no choca contra un techo fijo porque empuja el techo hacia arriba, al precio de trabajar más horas.
+
+Y hay una tercera lectura que ninguna de las dos hace por sí sola. La historia agraria del valle central chileno está atravesada por la hacienda, el inquilinaje y la orientación exportadora de parte del periodo: la demanda externa de trigo, los precios y la estructura de la propiedad determinaron qué se sembraba, quién capturaba una mejora de riego y si un campesino podía responder a la escasez intensificando una tierra que no era suya (Bauer, 1975).
+
+El caso conductor del bloque plantea la Pequeña Edad de Hielo y las megasequías. Esta clase aporta el aparato para convertir esas tres lecturas en predicciones distintas. Si no difieren en ninguna observación disponible, no tendremos tres explicaciones, sino tres maneras de narrar.
+
+## 🧩 Conceptos clave
+
+**Rendimientos decrecientes.** Es la propiedad por la cual añadir unidades sucesivas de un factor, manteniendo fijos los demás, aumenta el producto cada vez menos. *Definición operacional:* el producto marginal del trabajo disminuye con el número de trabajadores para una superficie y una técnica dadas. *Contraejemplo:* si el aumento de trabajadores viene acompañado de la apertura de tierra nueva de igual calidad, el producto por persona puede mantenerse y no se ha observado nada sobre rendimientos.
+
+**Trampa maltusiana.** Es la dinámica en que las mejoras del ingreso por persona inducen crecimiento demográfico que las elimina. *Definición operacional:* existen dos relaciones, ingreso decreciente en la población y crecimiento demográfico creciente en el ingreso, cuya combinación produce un ingreso de estado estacionario independiente del nivel técnico. *Contraejemplo:* una sociedad pobre no está por ello en una trampa maltusiana; puede ser pobre por extracción tributaria con fecundidad insensible al ingreso.
+
+**Frenos positivos y preventivos.** Son las dos vías por las que la población se ajusta. *Definición operacional:* los positivos actúan elevando la mortalidad (hambre, enfermedad) y los preventivos, reduciendo la natalidad (matrimonio tardío, celibato, control de la fecundidad). *Contraejemplo:* una caída de población por deportación militar no es ninguno de los dos, porque no está inducida por el ingreso per cápita.
+
+**Intensificación inducida.** Es la adopción de técnicas que aumentan el producto por unidad de superficie en respuesta a la escasez relativa de tierra. *Definición operacional:* disminuye el periodo de barbecho o aumenta la inversión por hectárea tras un aumento de la densidad, controlando por cambios de precios o de disponibilidad técnica. *Contraejemplo:* la adopción de un cultivo nuevo traído por el comercio, que se difunde también en regiones de baja densidad, es cambio técnico sin ser inducido por presión.
+
+**Productividad de la tierra y del trabajo.** Son dos cocientes distintos. *Definición operacional:* la primera es producto por hectárea y año, incluidos en el denominador los años de barbecho; la segunda es producto por hora trabajada. *Contraejemplo:* informar que el rendimiento por hectárea se duplicó no dice que los campesinos vivieran mejor, porque las horas pudieron triplicarse.
+
+**Capacidad de carga.** Es la población que un territorio puede sostener de manera persistente con una técnica, un régimen de consumo y un acceso al exterior dados. *Definición operacional:* se calcula dividiendo el producto sostenible por el consumo por persona, declarando los tres condicionantes. *Contraejemplo:* atribuir a un valle «una capacidad de 20.000 habitantes» sin decir técnica ni comercio convierte una variable en una constante natural.
+
+## 📖 Desarrollo
+
+### Origen intelectual: el argumento de 1798
+
+Malthus publicó la primera versión de su *Ensayo* en 1798, de manera anónima, en polémica con autores que confiaban en una mejora ilimitada de la sociedad. El argumento descansa en dos postulados (el alimento es necesario y la pasión entre los sexos es constante) y en una asimetría: la población puede crecer de manera geométrica, mientras que la producción de alimentos sobre una tierra limitada crecería, en el mejor de los casos, de manera aritmética (Malthus, 1798). En ediciones posteriores amplió la evidencia y dio más espacio a los frenos preventivos, en particular al retraso del matrimonio.
+
+Conviene leer el argumento en su versión fuerte, que es dinámica y no una profecía de hambre permanente. Malthus no niega que la producción aumente. Sostiene que, si la fecundidad o la supervivencia responden al bienestar, cualquier aumento de la producción será absorbido por más personas, de modo que el nivel de vida de la mayoría tiende a volver a un nivel modesto. La predicción característica es, entonces, extraña: en una economía maltusiana, una mejora técnica se ve en la *densidad de población* y no se ve, a largo plazo, en el *salario*.
+
+### El modelo en tres ecuaciones
+
+La versión didáctica estándar cabe en tres líneas. Sea $N$ la población, $T$ la tierra, $A$ el nivel técnico e $y$ el producto por persona:
+
+$$
+Y=A\,T^{\alpha}N^{1-\alpha},\qquad y=\frac{Y}{N}=A\left(\frac{T}{N}\right)^{\alpha},\qquad \frac{\dot N}{N}=\gamma\,(y-\bar y),
+$$
+
+con $0<\alpha<1$, $\gamma>0$ e $\bar y$ el ingreso al cual la población se reproduce exactamente. Es un modelo didáctico: no pretende ser la formulación de Malthus, que no escribió estas ecuaciones.
+
+El estado estacionario se obtiene imponiendo $\dot N=0$, lo que exige $y^*=\bar y$, y por tanto
+
+$$
+N^*=T\left(\frac{A}{\bar y}\right)^{1/\alpha}.
+$$
+
+De aquí salen tres predicciones. Una mejora de $A$ de una sola vez eleva el ingreso en el corto plazo y, en el largo, deja el ingreso igual y aumenta la población. Una epidemia que elimina a una parte de la población eleva el ingreso de los sobrevivientes por un tiempo, hasta que la población se recupera; volveremos sobre esto en C114. Y un progreso técnico continuo a tasa $g$ produce un estado con ingreso constante por encima de $\bar y$ y población creciendo a tasa $g/\alpha$. Esta última importa: observar población en crecimiento con salario estancado es compatible con la trampa, incluso es su firma.
+
+Quamrul Ashraf y Oded Galor llevaron esas predicciones a datos entre países para la época preindustrial: encontraron que una mayor productividad de la tierra y un comienzo más temprano de la agricultura se asocian con mayor densidad de población y tienen poca o ninguna asociación con el ingreso por persona, patrón consistente con el modelo (Ashraf y Galor, 2011).
+
+### Boserup: invertir la flecha
+
+En 1965 Ester Boserup publicó un libro breve que invertía la dirección causal. Donde la tradición maltusiana tomaba la técnica agrícola como dada y la población como variable de ajuste, ella tomaba el crecimiento de la población como el factor que induce cambios en la técnica (Boserup, 1965). Su instrumento era una secuencia de sistemas de uso del suelo ordenados por frecuencia de cultivo: barbecho forestal largo, barbecho arbustivo, barbecho corto, cosecha anual y cosecha múltiple.
+
+La parte más importante del argumento, y la que más se pierde, es su contabilidad del trabajo. Acortar el barbecho aumenta el producto por hectárea y año, pero exige desmalezar, abonar, arar, regar y cuidar animales, de modo que el producto por hora tiende a *bajar*. Por eso la gente no intensifica mientras le sobre tierra: intensificar es caro en esfuerzo. La presión demográfica es lo que vuelve preferible trabajar más. Boserup no es, por tanto, una optimista simple: su campesino responde a la escasez trabajando más horas.
+
+En un libro posterior extendió el razonamiento a la relación entre densidad, infraestructura, urbanización y técnica a largo plazo (Boserup, 1981). Y una línea de la teoría del crecimiento tomó una idea emparentada por otro camino: si cada persona tiene alguna probabilidad de producir una idea útil y las ideas pueden compartirse, poblaciones mayores generan más progreso técnico. Michael Kremer argumentó que eso es consistente con la aceleración conjunta de población y técnica a escala de milenios (Kremer, 1993). Nótese que el mecanismo es distinto: en Boserup opera la necesidad; en Kremer, el número de cabezas.
+
+### Síntesis: dos bucles en el mismo diagrama
+
+Los dos argumentos se integran sin dificultad como bucles de retroalimentación. El primero es de balance: más población reduce el ingreso y el menor ingreso frena la población. El segundo conecta la presión con la técnica, con un retardo y con un costo en horas. Qué bucle domina depende de parámetros: la sensibilidad de la técnica a la presión, el retardo de la respuesta, el techo de intensificación disponible y la frecuencia de los shocks.
+
+```mermaid
+flowchart TD
+    N[Poblacion] -->|mas brazos sobre la misma tierra| P[Presion sobre la tierra]
+    P -->|rendimientos decrecientes| Y[Ingreso por persona]
+    Y -->|frenos positivos y preventivos| N
+    P -->|induce, con retardo| I[Intensificacion: riego, menos barbecho]
+    I -->|mas producto por hectarea| Y
+    I -->|mas horas por unidad de producto| H[Carga de trabajo]
+    S[Sequia plurianual] -->|reduce la cosecha| Y
+    S -->|puede destruir capital y animales| I
+    Q[Propiedad, tributo y precios externos] -->|deciden quien captura la mejora| Y
+    Q -->|deciden quien puede invertir| I
+```
+
+El último nodo no pertenece a ninguno de los dos modelos originales en su forma elemental y es indispensable para la historia. Una mejora de riego financiada por un hacendado y capturada como renta puede elevar el producto por hectárea, aumentar la población de inquilinos y dejar su ingreso igual. Los datos agregados se verán maltusianos por una razón institucional.
+
+La síntesis más conocida en economía es la teoría unificada del crecimiento, en la que una fase maltusiana larga, con progreso técnico lento alimentado por la escala, da paso a una etapa en que la demanda de capital humano induce a las familias a tener menos hijos y más educados, rompiendo el vínculo entre ingreso y fecundidad (Galor y Weil, 2000). Y en cliodinámica, el componente maltusiano es la base demográfica de los ciclos seculares de Peter Turchin y Sergey Nefedov, donde la presión sobre la tierra se combina con la dinámica de élites y la fiscalidad para producir fases de expansión, estanflación y crisis (Turchin y Nefedov, 2009).
+
+### Medición: cómo se contrasta
+
+El contraste enfrenta un problema de simultaneidad: población, técnica e ingreso se determinan juntos. Correlacionar densidad y rendimiento no dice en qué dirección corre la flecha. Hay tres estrategias principales.
+
+La primera explota **shocks a la capacidad productiva** que no fueron inducidos por la población local. El ejemplo más citado es la llegada de la papa al Viejo Mundo. Nathan Nunn y Nancy Qian compararon regiones con distinta aptitud del suelo para el cultivo antes y después de su adopción y estimaron que la papa explica alrededor de una cuarta parte del crecimiento de población y de urbanización del Viejo Mundo entre 1700 y 1900 (Nunn y Qian, 2011). El diseño identifica el efecto de técnica a población, la flecha maltusiana, sin decir nada en contra de la otra.
+
+La segunda explota **shocks a la población** no inducidos por la técnica local, como epidemias o guerras, y pregunta si después de una despoblación se *desintensifica*: se alargan barbechos, se abandonan terrazas, se sustituye cultivo por pastoreo. Si la intensificación es inducida por presión, debería ser en parte reversible. La evidencia arqueológica de sistemas intensivos abandonados en América tras el colapso demográfico posterior a la conquista es relevante aquí; William Denevan ha documentado la extensión y variedad de campos elevados, terrazas y sistemas de riego prehispánicos, así como su historia posterior (Denevan, 2001).
+
+La tercera compara **series largas de salarios y población**. Gregory Clark ha defendido que Inglaterra fue esencialmente maltusiana hasta alrededor de 1800, con salarios reales que se mueven inversamente a la población durante siglos (Clark, 2007). Otros historiadores económicos cuestionan sus series salariales, en particular por lo que omiten sobre días trabajados, y encuentran señales de crecimiento del ingreso antes de esa fecha. Esta disputa recuerda que la variable «ingreso por persona» antes de la estadística moderna es ella misma una reconstrucción.
+
+### Variantes: la trampa bajo un clima variable
+
+Para el caso del bloque importa qué hace la variabilidad. Con cosechas que fluctúan, la población relevante no es la que alimenta el año medio, porque los años malos matan y los buenos no resucitan. Aparecen tres consecuencias.
+
+Primera, el nivel de población sostenible es menor cuanto mayor es la varianza del rendimiento, a igual media, si la mortalidad responde de manera no lineal al déficit. Segunda, la **autocorrelación** importa más que la intensidad de un año aislado: los graneros, el ganado y el crédito amortiguan una mala cosecha y se agotan en la tercera consecutiva. Una megasequía es peligrosa por su duración. Tercera, la intensificación puede aumentar o disminuir la vulnerabilidad: un tranque protege contra un año seco y puede concentrar población que queda expuesta a una sequía de ocho años que vacía el tranque.
+
+Esta última posibilidad, que la respuesta boserupiana prepare una crisis maltusiana mayor, es una hipótesis interesante y fácil de abusar. Para sostenerla en un caso hay que mostrar que la población creció *a causa* de la infraestructura, que la sequía excedió su capacidad de amortiguación y que valles comparables sin esa infraestructura sufrieron menos en proporción.
+
+### Frontera: qué queda abierto
+
+Tres preguntas siguen activas. La primera es la **fuerza del freno**: en varias poblaciones históricas, la respuesta de la mortalidad y de la nupcialidad a los precios de corto plazo existe y es moderada, de modo que el ajuste pudo ser mucho más lento de lo que sugiere el modelo, con décadas o siglos fuera del estado estacionario.
+
+La segunda es el **origen de la innovación**. La presión puede inducir intensificación con técnicas ya conocidas; que induzca técnicas nuevas es una afirmación más fuerte. Los casos de sociedades densas y estancadas y de innovaciones surgidas en contextos de salarios altos hablan contra una relación simple.
+
+La tercera es la **salida**. Por qué el vínculo maltusiano se rompió, primero en algunas economías y luego en la mayoría, admite respuestas que combinan energía fósil (materia de C112), transición de la fecundidad, instituciones y ciencia, con pesos muy discutidos. Ninguno de los dos modelos de esta clase, por sí solo, predice la salida.
+
+## 🧮 Ejemplo trabajado
+
+![Ejemplo trabajado de C111](../../assets/diagramas/clases/C111-ejemplo.svg)
+
+Calculemos el efecto de una mejora de riego en una aldea **ficticia**, primero con lentes maltusianos y después con la contabilidad de Boserup. Usamos $\alpha=0{,}5$, lo que vuelve la aritmética transparente.
+
+**Paso 1. Situación inicial.** La aldea tiene $T=400$ hectáreas, técnica $A=10$ y un ingreso de reproducción $\bar y=10$ quintales por persona y año. Entonces $y=A\sqrt{T/N}$ y el estado estacionario es
+
+$$
+N^*=T\left(\frac{A}{\bar y}\right)^2=400\cdot 1=400\text{ personas},
+$$
+
+con $Y=10\cdot\sqrt{400\cdot 400}=4.000$ quintales.
+
+**Paso 2. Llega el canal.** Una acequia nueva eleva $A$ de 10 a 12. El primer año, con la misma población, $y=12\cdot\sqrt{1}=12$ quintales por persona, un 20 % más. Es la fotografía que vería un visitante entusiasta.
+
+**Paso 3. El largo plazo maltusiano.** La población crece hasta que el ingreso vuelve a 10:
+
+$$
+N^{**}=400\left(\frac{12}{10}\right)^2=400\cdot 1{,}44=576.
+$$
+
+La aldea tiene ahora un 44 % más de habitantes, produce $Y=5.760$ quintales y cada persona recibe, otra vez, 10. El rendimiento por hectárea pasó de 10 a 14,4 quintales. El ingreso no cambió.
+
+**Paso 4. Introducir un propietario.** Supongamos que el canal es del hacendado, que cobra como renta el aumento de producto por persona desde el primer año. Los inquilinos siguen recibiendo 10, de modo que no hay impulso demográfico: la población permanece en 400 y la renta es $2\cdot 400=800$ quintales anuales. Mismo canal, resultado opuesto en población. Un historiador que observara «mejora de riego sin crecimiento demográfico» no habría refutado a Malthus.
+
+**Paso 5. La contabilidad de Boserup.** Volvamos a la aldea sin propietario en su estado final, pero supongamos ahora que la técnica regada exige más trabajo. Antes, cada persona trabajaba 1.500 horas al año. Con riego, limpieza de acequias y doble labor, trabaja 2.100. El producto por hora era $10/1500\approx 6{,}67$ quintales por cada mil horas y pasa a $10/2100\approx 4{,}76$, una caída de alrededor de 29 %.
+
+**Paso 6. Tabular.**
+
+| Indicador (ficticio) | Antes | Canal, largo plazo | Canal con renta |
+|---|---|---|---|
+| Población | 400 | 576 | 400 |
+| Producto (quintales) | 4.000 | 5.760 | 4.800 |
+| Quintales por hectárea | 10 | 14,4 | 12 |
+| Ingreso campesino por persona | 10 | 10 | 10 |
+| Renta (quintales) | 0 | 0 | 800 |
+
+**Paso 7. Añadir la sequía.** En la aldea de 576 personas llega una secuencia seca que seca el canal: $A$ vuelve a 10. El ingreso cae a $10\sqrt{400/576}=10\cdot 20/24\approx 8{,}33$, un 17 % bajo el nivel de reproducción. En la aldea con renta, si el hacendado suspende el cobro, los 400 inquilinos obtienen $10\sqrt{1}=10$: la misma sequía no los lleva bajo el umbral.
+
+**Paso 8. Qué aprender.** El rendimiento por hectárea subió en ambos escenarios con canal, de modo que no discrimina entre ellos. Discriminan la población, la renta y la vulnerabilidad posterior. Para un estudio real, la lista de compras documental es: padrones antes y después, arriendos, días de trabajo exigidos y mortalidad en la primera secuencia seca posterior.
+
+## 💻 Práctica en código
+
+El programa simula 400 años de una economía agraria con tres variantes: maltusiana pura, con intensificación inducida por la presión y la misma intensificación bajo un clima con sequías persistentes. La cosecha se multiplica por un factor climático que sigue un proceso autorregresivo; la técnica crece solo cuando el ingreso está bajo un umbral de incomodidad y hasta un techo. Se informan población final, ingreso medio y la peor caída de población en veinticinco años.
+
+```python
+import math, random
+
+def simular(induccion, persistencia, sigma, anios=400, semilla=111):
+    rng = random.Random(semilla)
+    T, alfa, ybar = 400.0, 0.5, 10.0
+    A, A_max, N, clima = 10.0, 16.0, 300.0, 0.0
+    pob, ing = [], []
+    for _ in range(anios):
+        clima = persistencia * clima + rng.gauss(0, sigma)
+        y = A * math.exp(clima) * (T / N) ** alfa
+        r = 0.04 * (y - ybar) / ybar
+        if r < 0:
+            r *= 2.5                       # la mortalidad responde mas que la natalidad
+        N *= math.exp(max(-0.25, min(0.03, r)))
+        if y < 1.05 * ybar:                # presion: se invierte en intensificar
+            A += induccion * (A_max - A)
+        assert N > 0 and A <= A_max + 1e-9, "invariante roto"
+        pob.append(N); ing.append(y)
+    peor = min(pob[t + 25] / pob[t] - 1 for t in range(100, anios - 25))
+    return pob[-1], sum(ing[-200:]) / 200, A, 100 * peor
+
+casos = [
+    ("maltusiano, sin clima",     0.000, 0.0, 0.00),
+    ("boserup, sin clima",        0.010, 0.0, 0.00),
+    ("boserup, anios sueltos",    0.010, 0.0, 0.18),
+    ("boserup, sequias largas",   0.010, 0.9, 0.0785),
+]
+print(f"{'escenario':26s} {'poblacion':>9s} {'ingreso':>8s} {'tecnica':>8s} {'peor 25 anios':>14s}")
+for nombre, ind, rho, sig in casos:
+    N, y, A, peor = simular(ind, rho, sig)
+    print(f"{nombre:26s} {N:9.0f} {y:8.2f} {A:8.2f} {peor:13.1f}%")
+```
+
+La primera fila es la trampa en estado puro: la población sube hasta alrededor de 400 y se queda, con ingreso pegado a 10 y técnica inmóvil. En la segunda se activa la intensificación: la técnica sube hacia su techo y la población se multiplica, mientras el ingreso medio sigue cerca del nivel de reproducción. Quien mirase solo el salario no distinguiría estas dos economías.
+
+Las dos últimas filas comparan dos climas construidos para tener una varianza incondicional parecida: en una, los años malos llegan sueltos; en la otra, se agrupan en secuencias porque el proceso es muy persistente. Fíjate en la última columna. La peor caída de población en un cuarto de siglo depende mucho de cómo se organizan en el tiempo los años secos. Es la versión computacional de la diferencia entre un año seco y una megasequía.
+
+Los parámetros son didácticos y varios resultados dependen de ellos. Tres ejercicios de robustez: cambia la semilla en veinte réplicas y reporta la distribución de la última columna; iguala la respuesta de la mortalidad y de la natalidad quitando el factor 2,5; y haz que la técnica pueda *bajar* cuando el ingreso es alto, para simular desintensificación tras una despoblación.
+
+## ⚖️ Qué sostiene la evidencia y qué no
+
+**Sostiene con firmeza** que en sociedades agrarias preindustriales la capacidad productiva de la tierra condicionó la densidad de población, y que mejoras exógenas de esa capacidad, como la difusión de cultivos de alto rendimiento calórico, fueron seguidas de crecimiento demográfico considerable.
+
+**Sostiene con firmeza** que existe intensificación agraria con costos crecientes en trabajo e inversión, documentada en campos elevados, terrazas, sistemas de riego y acortamiento del barbecho en muchas regiones.
+
+**Sostiene moderadamente** que la presión demográfica indujo parte de esa intensificación. Hay casos convincentes y la identificación causal es difícil, porque mercados, tributos y poder político también empujan a producir más por hectárea.
+
+**Es materia de debate** si el nivel de vida estuvo efectivamente estancado durante milenios o si hubo fases largas de crecimiento del ingreso por persona antes de la industrialización; la respuesta depende de series salariales y de producto cuya construcción se disputa. Se discute igualmente la fuerza y la velocidad de los frenos, y si la escala de población causa innovación.
+
+**No sostiene** que la pobreza de una sociedad sea prueba de sobrepoblación; que una hambruna demuestre que se había excedido la capacidad de carga, ya que muchas hambrunas ocurren con alimento disponible y fallas de acceso; que la presión siempre encuentre una respuesta técnica; ni que el marco maltusiano justifique políticas coercitivas sobre la fecundidad, una extrapolación con una historia grave. Tampoco sostiene que una sequía reconstruida permita inferir por sí sola una crisis demográfica.
+
+## 🌎 Desde Chile y América Latina
+
+América ofrece el mayor experimento involuntario sobre la flecha inversa. El colapso de la población indígena tras la invasión europea, causado por epidemias, guerra, trabajo forzado y desarticulación de las economías locales, fue seguido en muchas regiones por abandono de terrazas, canales y campos elevados. Una lectura boserupiana predice desintensificación al caer la densidad, y algo de eso se observa. Pero la caída vino acompañada de despojo de tierras, tributo, ganado europeo y reasentamientos forzados, de modo que atribuir el abandono solo a la falta de presión demográfica sería absolver a las instituciones.
+
+En Chile central, la historia de la hacienda pone a prueba ambos modelos. La demanda externa de trigo, primero desde Perú y en el siglo XIX desde mercados del Pacífico y del Atlántico, expandió superficies y justificó obras de riego, mientras la población rural permanecía ligada a la tierra mediante el inquilinaje y otras formas de trabajo dependiente (Bauer, 1975). La intensificación y la expansión respondieron en parte a precios externos, que es una causa distinta de la presión local, y la distribución de sus frutos dependió de la propiedad. Es el escenario «canal con renta» del ejemplo trabajado, con todas las complicaciones de un caso real.
+
+Hacia el norte, los sistemas de terrazas y riego atacameños y aymaras muestran intensificación en ambientes donde el factor limitante es el agua antes que la tierra. Allí la variable de presión debe definirse como personas por unidad de caudal aprovechable, y la competencia contemporánea con usos mineros y urbanos cambia el problema. Hacia el sur, leer la sociedad mapuche prerreduccional como economía «extensiva» a la espera de intensificación sería reproducir el argumento con que se justificó ocupar sus tierras. La densidad y el uso del suelo tienen que describirse con sus propios objetivos productivos.
+
+## 🛠️ Taller y ejercicios
+
+**Taller (120 minutos, en grupos de cuatro): predicciones cruzadas.** El grupo elige una región chilena o latinoamericana y un periodo de al menos cincuenta años. En 30 minutos escribe tres explicaciones de su trayectoria agraria: maltusiana, boserupiana e institucional. En 40 llena una matriz con seis observables (población, producto por hectárea, horas por persona, salario o ración, renta o arriendo, respuesta a la peor sequía del periodo) y el signo que cada explicación predice para cada uno. En 30 identifica las dos celdas en que más discrepan y busca qué fuente podría informarlas. En los 20 finales modifica la simulación de la práctica para representar la explicación institucional con una tasa de extracción. El entregable es la matriz con fuentes y el script, insumos para el estudio de shock ambiental del bloque.
+
+**Ejercicio 1 (básico).** Con $\alpha=0{,}5$, $T=900$, $A=8$ e $\bar y=12$, calcula la población y el producto de estado estacionario.
+
+<details>
+<summary>Solución</summary>
+
+$N^*=900\,(8/12)^2=900\cdot 4/9=400$ personas. El producto es $Y^*=\bar y N^*=4.800$ unidades, que puede comprobarse con $8\sqrt{900\cdot 400}=8\cdot 600=4.800$.
+
+</details>
+
+**Ejercicio 2 (básico-intermedio).** Una epidemia mata a un 36 % de la población de la aldea del ejercicio anterior sin alterar tierra ni técnica. ¿Cuánto sube el ingreso por persona inmediatamente después? ¿Cuál es el ingreso de largo plazo?
+
+<details>
+<summary>Solución</summary>
+
+La población cae a 256. El ingreso pasa a $8\sqrt{900/256}=8\cdot 30/16=15$, un 25 % más que antes. En el largo plazo, sin otros cambios, la población vuelve a 400 y el ingreso a 12. El auge salarial posepidémico es transitorio en este modelo.
+
+</details>
+
+**Ejercicio 3 (intermedio).** Muestra que, si la técnica crece a tasa constante $g$, el modelo tiene una trayectoria con ingreso constante. Calcula ese ingreso para $g=0{,}002$, $\alpha=0{,}5$, $\gamma=0{,}002$ por unidad de ingreso e $\bar y=10$.
+
+<details>
+<summary>Solución</summary>
+
+De $y=A(T/N)^\alpha$, la tasa de crecimiento del ingreso es $g-\alpha\dot N/N$. Ingreso constante exige $\dot N/N=g/\alpha$. Sustituyendo la ecuación demográfica, $\gamma(y-\bar y)=g/\alpha$, de donde
+
+$$
+y=\bar y+\frac{g}{\alpha\gamma}=10+\frac{0{,}002}{0{,}5\cdot 0{,}002}=12.
+$$
+
+La población crece a $0{,}4\%$ anual y el ingreso se mantiene 20 % por encima del nivel de reproducción. Un salario estable con población creciente es la firma de este régimen.
+
+</details>
+
+**Ejercicio 4 (intermedio-avanzado).** Un historiador muestra que en un valle andino la densidad y el número de hectáreas aterrazadas están fuertemente correlacionados a lo largo de cuatro siglos y concluye intensificación inducida por presión. Propón dos explicaciones alternativas y una observación para cada una.
+
+<details>
+<summary>Solución</summary>
+
+Primera: causalidad inversa maltusiana, en que las terrazas, construidas por otras razones, elevaron la capacidad y la población creció después; se esperaría que la construcción preceda al aumento demográfico, lo que exige datar ambos con resolución suficiente. Segunda: un tercer factor, como un Estado que exige tributo en maíz, moviliza trabajo para aterrazar y reasienta población; se esperaría que terrazas y población aumenten juntas tras la incorporación política, con arquitectura estatal y depósitos asociados, también en valles de baja densidad previa.
+
+</details>
+
+**Ejercicio 5 (avanzado).** Sea la cosecha por persona $y$ una variable aleatoria con media $\bar y$ y sea la tasa de crecimiento demográfico $r(y)=a(y-\bar y)$ si $y\ge\bar y$ y $r(y)=b(y-\bar y)$ si $y<\bar y$, con $b>a>0$. Demuestra que la tasa esperada es negativa. Calcúlala si $y-\bar y$ toma los valores $+2$ y $-2$ con igual probabilidad, $a=0{,}004$ y $b=0{,}010$.
+
+<details>
+<summary>Solución</summary>
+
+Sea $x=y-\bar y$, con $E[x]=0$. Escribimos $E[r]=aE[x^+]-bE[x^-]$, donde $x^+=\max(x,0)$ y $x^-=\max(-x,0)$. Como $E[x]=0$, se tiene $E[x^+]=E[x^-]=m>0$ si $x$ no es degenerada, y por tanto $E[r]=(a-b)m<0$. En el caso numérico, $m=1$ y $E[r]=0{,}004-0{,}010=-0{,}006$, es decir, $-0{,}6\%$ anual, aunque la cosecha media sea exactamente la de reproducción. Para sostener la población, la cosecha media debe ser mayor: la variabilidad reduce la capacidad de carga efectiva.
+
+</details>
+
+## ⚠️ Errores frecuentes
+
+**Leer salario estancado como ausencia de progreso.** En un régimen maltusiano el progreso se manifiesta en densidad. Hay que mirar población y salario juntos.
+
+**Leer rendimiento por hectárea como bienestar.** La intensificación puede elevar el producto por superficie mientras cae el producto por hora. Sin datos de trabajo no hay conclusión sobre el nivel de vida.
+
+**Tratar la capacidad de carga como constante natural.** Depende de técnica, dieta, comercio e instituciones. Una cifra sin esos condicionantes no significa nada.
+
+**Inferir dirección causal de una correlación de largo plazo.** Densidad e intensidad de uso del suelo crecen juntas bajo ambas teorías y bajo varias terceras causas.
+
+**Omitir quién captura el excedente.** Renta, tributo y términos de intercambio pueden producir series de aspecto maltusiano por razones distributivas.
+
+**Ignorar la autocorrelación climática.** Modelar la sequía como años malos independientes subestima el riesgo de crisis, porque los amortiguadores se agotan con la duración.
+
+## ✅ Autoevaluación y rúbrica
+
+Responde por escrito, sin consultar la clase:
+
+1. ¿Por qué el nivel técnico no aparece en el ingreso de estado estacionario del modelo maltusiano?
+2. ¿Qué dice Boserup sobre el producto por hora y por qué eso explica que la gente no intensifique antes?
+3. ¿Qué diferencia hay entre el mecanismo de Boserup y el de Kremer?
+4. ¿Qué identifica el diseño de Nunn y Qian y qué no identifica?
+5. Da un escenario institucional en que una mejora de riego no produzca crecimiento demográfico.
+6. ¿Por qué una sequía de seis años puede ser mucho más letal que seis sequías separadas?
+
+La matriz del taller se evalúa con esta rúbrica:
+
+| Criterio | Peso | Insuficiente | Logrado | Destacado |
+|---|---|---|---|---|
+| Formulación de mecanismos | 25 % | Etiquetas sin mecanismo | Tres mecanismos explícitos | Cada uno con sus supuestos institucionales |
+| Predicciones | 30 % | Coinciden en todo | Signos por observable | Identifica celdas discriminantes y magnitudes |
+| Fuentes | 20 % | Genéricas | Serie o fondo identificado | Fuente con su sesgo y su cobertura temporal |
+| Tratamiento del clima | 15 % | Ausente | Peor sequía incluida | Duración y persistencia consideradas |
+| Simulación | 10 % | No corre | Corre | Incluye extracción y réplicas con semillas |
+
+## 📗 Lecturas y fuentes
+
+- Malthus, T. R. (1798). *An Essay on the Principle of Population*. J. Johnson. — Formulación original. Leer los dos primeros capítulos, preguntando qué variables responden a cuáles.
+- Boserup, E. (1965). *The Conditions of Agricultural Growth*. Allen & Unwin. — La inversión causal. Leer los capítulos sobre tipos de barbecho y sobre productividad del trabajo.
+- Boserup, E. (1981). *Population and Technological Change*. University of Chicago Press. — Extensión a la larga duración. Leer preguntando qué técnicas considera inducidas y cuáles difundidas.
+- Kremer, M. (1993). *Population growth and technological change: One million B.C. to 1990*. Quarterly Journal of Economics. — Escala de población e ideas. Leer el modelo y después pensar qué datos de población antigua lo sostienen.
+- Galor, O., Weil, D. N. (2000). *Population, technology, and growth: From Malthusian stagnation to the demographic transition and beyond*. American Economic Review. — Síntesis en teoría del crecimiento. Leer la introducción y la descripción de los tres regímenes.
+- Ashraf, Q., Galor, O. (2011). *Dynamics and stagnation in the Malthusian epoch*. American Economic Review. — Contraste entre países de las predicciones sobre densidad e ingreso. Leer atendiendo a cómo se miden ambas.
+- Clark, G. (2007). *A Farewell to Alms: A Brief Economic History of the World*. Princeton University Press. — Defensa fuerte de la tesis maltusiana. Leer la primera parte junto con alguna reseña crítica.
+- Nunn, N., Qian, N. (2011). *The potato's contribution to population and urbanization: Evidence from a historical experiment*. Quarterly Journal of Economics. — Shock exógeno a la capacidad productiva. Leer la estrategia de identificación.
+- Turchin, P., Nefedov, S. A. (2009). *Secular Cycles*. Princeton University Press. — Componente maltusiano dentro de ciclos con élites y Estado. Leer el capítulo teórico.
+- Denevan, W. M. (2001). *Cultivated Landscapes of Native Amazonia and the Andes*. Oxford University Press. — Intensificación prehispánica y su historia posterior. Leer los capítulos andinos con la pregunta por el abandono.
+- Bauer, A. J. (1975). *Chilean Rural Society from the Spanish Conquest to 1930*. Cambridge University Press. — Historia agraria del valle central. Leer sobre trigo, riego e inquilinaje antes de modelar el caso chileno.
+
+## 🔗 Navegación
+
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C110 · Paleoclima y reconstrucción ambiental](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md) | [Bloque B15](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C112 · Energía y la escala de las sociedades →](../B15-clima-ecologia-y-energia/C112-energia-y-la-escala-de-las-sociedades.md) |

@@ -1,0 +1,18 @@
+{
+  "pregunta": "¿Qué escala social hace posible, cara o imposible la energía disponible?",
+  "conceptos": ["Economía orgánica", "Densidad de potencia", "Retorno energético", "Cuello de botella"],
+  "mecanismo": ["La actividad demanda calor y trabajo", "La biomasa exige superficie", "El acarreo crece más que la demanda", "El combustible fósil desplaza el límite"],
+  "evidencia": "Presupuestos físicos, Wrigley (2010) y sus rivales, series de energía moderna",
+  "limite": "Que la energía acote la escala no prueba que causara una crisis concreta",
+  "ejemplo": {
+    "titulo": "Cuánto matorral quema una fundición ficticia de cobre",
+    "pasos": [
+      "Mil toneladas de cobre a 20 toneladas de leña por tonelada: 20.000 toneladas al año",
+      "Con 0,5 toneladas por hectárea y año se requieren 40.000 hectáreas",
+      "Con la mitad del terreno útil, el radio de abastecimiento es de unos 16 km",
+      "Duplicar la producción multiplica el trabajo de acarreo por 2,83",
+      "Con 40 % menos de crecimiento por sequía se requieren unas 66.700 hectáreas"
+    ],
+    "resultado": "Decenas de miles de hectáreas bajo estos supuestos; el combustible se encarece mucho antes de agotarse"
+  }
+}

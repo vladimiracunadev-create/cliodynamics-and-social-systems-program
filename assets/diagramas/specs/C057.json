@@ -1,0 +1,18 @@
+{
+  "pregunta": "¿Qué tendría que ser cierto para que una institución sostenga la cooperación?",
+  "conceptos": ["Equilibrio de Nash", "Sombra del futuro", "Reputación", "Recurso de uso común"],
+  "mecanismo": ["Identificar el dilema que se enfrenta", "Derivar la condición de sostenibilidad", "Escribir instituciones rivales", "Buscar la evidencia en que difieren"],
+  "evidencia": "Juegos repetidos, casos de Ostrom (1990) y el debate sobre los magrebíes",
+  "limite": "Que una institución pueda ser equilibrio no prueba que existiera",
+  "ejemplo": {
+    "titulo": "Cuándo le conviene a un agente comercial no robar (cifras ficticias)",
+    "pasos": [
+      "Comisión 40, desvío 100, empleo alternativo 15",
+      "Con detección perfecta, honestidad si la continuación es al menos 0,706",
+      "Con detección 0,5 el umbral sube a 0,828; con 0,2, a 0,923",
+      "Una coalición que baja la opción exterior a 5 deja el umbral en 0,774",
+      "Un juez que reduce la tentación a 70 lo baja a 0,706 con detección 0,5"
+    ],
+    "resultado": "Coalición y juez producen honestidad por vías distintas; decide el archivo: cartas de exclusión o pleitos"
+  }
+}

@@ -69,24 +69,24 @@
 
 **Caso del bloque:** El ciclo del salitre y la dependencia fiscal chilena
 
-- C031 · PIB, productividad y nivel de vida — 🚧 en desarrollo
-- C032 · Inflación y salarios reales — 🚧 en desarrollo
-- C033 · Pobreza, desigualdad y movilidad — 🚧 en desarrollo
-- C034 · Producción, recursos y comercio — 🚧 en desarrollo
-- C035 · Fragilidad fiscal y deuda — 🚧 en desarrollo
-- C036 · Crisis y ciclos económicos — 🚧 en desarrollo
-- C081 · Dinero, crédito y defaults soberanos en la larga duración — 🚧 en desarrollo
+- [C031 · PIB, productividad y nivel de vida](B06-economia-historica-y-fragilidad-fiscal/C031-pib-productividad-y-nivel-de-vida.md)
+- [C032 · Inflación y salarios reales](B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md)
+- [C033 · Pobreza, desigualdad y movilidad](B06-economia-historica-y-fragilidad-fiscal/C033-pobreza-desigualdad-y-movilidad.md)
+- [C034 · Producción, recursos y comercio](B06-economia-historica-y-fragilidad-fiscal/C034-produccion-recursos-y-comercio.md)
+- [C035 · Fragilidad fiscal y deuda](B06-economia-historica-y-fragilidad-fiscal/C035-fragilidad-fiscal-y-deuda.md)
+- [C036 · Crisis y ciclos económicos](B06-economia-historica-y-fragilidad-fiscal/C036-crisis-y-ciclos-economicos.md)
+- [C081 · Dinero, crédito y defaults soberanos en la larga duración](B06-economia-historica-y-fragilidad-fiscal/C081-dinero-credito-y-defaults-soberanos-en-la-larga-duracion.md)
 
 ## [B07 · Instituciones, cohesión y poder](B07-instituciones-cohesion-y-poder/README.md)
 
 **Caso del bloque:** La construcción del Estado chileno en el siglo XIX en perspectiva comparada
 
-- C037 · Estado, instituciones y capacidad — 🚧 en desarrollo
-- C038 · Legitimidad, confianza y cohesión — 🚧 en desarrollo
-- C039 · Élites, movilidad y competencia — 🚧 en desarrollo
-- C040 · Distribución de poder y representación — 🚧 en desarrollo
-- C041 · Conflicto, cooperación y prevención — 🚧 en desarrollo
-- C042 · Políticas públicas y evaluación — 🚧 en desarrollo
+- [C037 · Estado, instituciones y capacidad](B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md)
+- [C038 · Legitimidad, confianza y cohesión](B07-instituciones-cohesion-y-poder/C038-legitimidad-confianza-y-cohesion.md)
+- [C039 · Élites, movilidad y competencia](B07-instituciones-cohesion-y-poder/C039-elites-movilidad-y-competencia.md)
+- [C040 · Distribución de poder y representación](B07-instituciones-cohesion-y-poder/C040-distribucion-de-poder-y-representacion.md)
+- [C041 · Conflicto, cooperación y prevención](B07-instituciones-cohesion-y-poder/C041-conflicto-cooperacion-y-prevencion.md)
+- [C042 · Políticas públicas y evaluación](B07-instituciones-cohesion-y-poder/C042-politicas-publicas-y-evaluacion.md)
 
 ## [B08 · Teoría estructural-demográfica](B08-teoria-estructural-demografica/README.md)
 
@@ -106,28 +106,28 @@
 
 **Caso del bloque:** Construir, romper y calibrar un modelo de ciclo secular
 
-- C049 · Dinámica de sistemas — 🚧 en desarrollo
-- C050 · Ecuaciones diferenciales y Euler — 🚧 en desarrollo
-- C051 · Sistemas acoplados y equilibrio — 🚧 en desarrollo
-- C052 · No linealidad, bifurcación y caos — 🚧 en desarrollo
-- C053 · Monte Carlo e incertidumbre — 🚧 en desarrollo
-- C054 · Calibración e identificabilidad — 🚧 en desarrollo
-- C085 · Depredador-presa y modelos de población y Estado — 🚧 en desarrollo
-- C086 · Retardos, oscilaciones y ciclos endógenos — 🚧 en desarrollo
-- C087 · Señales de alerta temprana y puntos de inflexión — 🚧 en desarrollo
+- [C049 · Dinámica de sistemas](B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md)
+- [C050 · Ecuaciones diferenciales y Euler](B09-dinamica-de-sistemas-y-simulacion/C050-ecuaciones-diferenciales-y-euler.md)
+- [C051 · Sistemas acoplados y equilibrio](B09-dinamica-de-sistemas-y-simulacion/C051-sistemas-acoplados-y-equilibrio.md)
+- [C052 · No linealidad, bifurcación y caos](B09-dinamica-de-sistemas-y-simulacion/C052-no-linealidad-bifurcacion-y-caos.md)
+- [C053 · Monte Carlo e incertidumbre](B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md)
+- [C054 · Calibración e identificabilidad](B09-dinamica-de-sistemas-y-simulacion/C054-calibracion-e-identificabilidad.md)
+- [C085 · Depredador-presa y modelos de población y Estado](B09-dinamica-de-sistemas-y-simulacion/C085-depredador-presa-y-modelos-de-poblacion-y-estado.md)
+- [C086 · Retardos, oscilaciones y ciclos endógenos](B09-dinamica-de-sistemas-y-simulacion/C086-retardos-oscilaciones-y-ciclos-endogenos.md)
+- [C087 · Señales de alerta temprana y puntos de inflexión](B09-dinamica-de-sistemas-y-simulacion/C087-senales-de-alerta-temprana-y-puntos-de-inflexion.md)
 
 ## [B10 · Agentes, redes e inteligencia artificial](B10-agentes-redes-e-inteligencia-artificial/README.md)
 
 **Caso del bloque:** Un laboratorio de sociedad artificial auditable
 
-- C055 · Modelos basados en agentes — 🚧 en desarrollo
-- C056 · Redes y difusión — 🚧 en desarrollo
-- C057 · Teoría de juegos y cooperación — 🚧 en desarrollo
-- C058 · Ciencia de datos e IA — 🚧 en desarrollo
-- C059 · Procesamiento de textos y evidencia — 🚧 en desarrollo
-- C060 · Reproducibilidad, software y auditoría — 🚧 en desarrollo
-- C088 · Aprendizaje automático para conflicto: validación y fuga de información — 🚧 en desarrollo
-- C089 · Modelos de lenguaje como asistentes de codificación histórica — 🚧 en desarrollo
+- [C055 · Modelos basados en agentes](B10-agentes-redes-e-inteligencia-artificial/C055-modelos-basados-en-agentes.md)
+- [C056 · Redes y difusión](B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md)
+- [C057 · Teoría de juegos y cooperación](B10-agentes-redes-e-inteligencia-artificial/C057-teoria-de-juegos-y-cooperacion.md)
+- [C058 · Ciencia de datos e IA](B10-agentes-redes-e-inteligencia-artificial/C058-ciencia-de-datos-e-ia.md)
+- [C059 · Procesamiento de textos y evidencia](B10-agentes-redes-e-inteligencia-artificial/C059-procesamiento-de-textos-y-evidencia.md)
+- [C060 · Reproducibilidad, software y auditoría](B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md)
+- [C088 · Aprendizaje automático para conflicto: validación y fuga de información](B10-agentes-redes-e-inteligencia-artificial/C088-aprendizaje-automatico-para-conflicto.md)
+- [C089 · Modelos de lenguaje como asistentes de codificación histórica](B10-agentes-redes-e-inteligencia-artificial/C089-modelos-de-lenguaje-como-asistentes-de-codificacion-historica.md)
 
 ## [B11 · Historia comparada, América Latina y Chile](B11-historia-comparada-america-latina-y-chile/README.md)
 
@@ -149,12 +149,12 @@
 
 **Caso del bloque:** Una investigación completa, de la pregunta a la defensa
 
-- C067 · Pregunta, revisión sistemática y protocolo — 🚧 en desarrollo
-- C068 · Diseño y construcción del dataset — 🚧 en desarrollo
-- C069 · Proyecto comparativo y modelos rivales — 🚧 en desarrollo
-- C070 · Escenarios, incertidumbre y comunicación — 🚧 en desarrollo
-- C071 · Replicación crítica y publicación — 🚧 en desarrollo
-- C072 · Capstone: investigación cliodinámica — 🚧 en desarrollo
+- [C067 · Pregunta, revisión sistemática y protocolo](B12-investigacion-y-proyecto-integrador/C067-pregunta-revision-sistematica-y-protocolo.md)
+- [C068 · Diseño y construcción del dataset](B12-investigacion-y-proyecto-integrador/C068-diseno-y-construccion-del-dataset.md)
+- [C069 · Proyecto comparativo y modelos rivales](B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md)
+- [C070 · Escenarios, incertidumbre y comunicación](B12-investigacion-y-proyecto-integrador/C070-escenarios-incertidumbre-y-comunicacion.md)
+- [C071 · Replicación crítica y publicación](B12-investigacion-y-proyecto-integrador/C071-replicacion-critica-y-publicacion.md)
+- [C072 · Capstone: investigación cliodinámica](B12-investigacion-y-proyecto-integrador/C072-capstone-investigacion-cliodinamica.md)
 
 ## [B13 · Evolución cultural y selección multinivel](B13-evolucion-cultural-y-seleccion-multinivel/README.md)
 
@@ -185,12 +185,12 @@
 
 **Caso del bloque:** La Pequeña Edad de Hielo y las megasequías de Chile central
 
-- C110 · Paleoclima y reconstrucción ambiental — 🚧 en desarrollo
-- C111 · Trampas maltusianas y la respuesta de Boserup — 🚧 en desarrollo
-- C112 · Energía y la escala de las sociedades — 🚧 en desarrollo
-- C113 · Sequías, cosechas y conflicto: qué muestra la evidencia — 🚧 en desarrollo
-- C114 · Pandemias en la larga duración — 🚧 en desarrollo
-- C115 · Desastres, terremotos y capacidad estatal en Chile — 🚧 en desarrollo
+- [C110 · Paleoclima y reconstrucción ambiental](B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md)
+- [C111 · Trampas maltusianas y la respuesta de Boserup](B15-clima-ecologia-y-energia/C111-trampas-maltusianas-y-la-respuesta-de-boserup.md)
+- [C112 · Energía y la escala de las sociedades](B15-clima-ecologia-y-energia/C112-energia-y-la-escala-de-las-sociedades.md)
+- [C113 · Sequías, cosechas y conflicto: qué muestra la evidencia](B15-clima-ecologia-y-energia/C113-sequias-cosechas-y-conflicto.md)
+- [C114 · Pandemias en la larga duración](B15-clima-ecologia-y-energia/C114-pandemias-en-la-larga-duracion.md)
+- [C115 · Desastres, terremotos y capacidad estatal en Chile](B15-clima-ecologia-y-energia/C115-desastres-terremotos-y-capacidad-estatal-en-chile.md)
 
 ## [B16 · Replicaciones y controversias](B16-replicaciones-y-controversias/README.md)
 

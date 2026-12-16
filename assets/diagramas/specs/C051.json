@@ -1,0 +1,28 @@
+{
+  "pregunta": "¿Un orden quieto era un orden estable?",
+  "conceptos": [
+    "Nulclina",
+    "Equilibrio",
+    "Matriz jacobiana",
+    "Resiliencia"
+  ],
+  "mecanismo": [
+    "Dos variables reaccionan una a la otra",
+    "Las nulclinas se cruzan en un equilibrio",
+    "El jacobiano dice cómo evoluciona una desviación",
+    "Los autovalores fijan retorno, escape u oscilación"
+  ],
+  "evidencia": "Teoría matemática de equilibrios y linealización, con cálculos reproducibles a mano",
+  "limite": "La duración de un régimen o una década agitada no establecen estabilidad ni inestabilidad",
+  "ejemplo": {
+    "titulo": "Tributo y guarnición en una provincia ficticia",
+    "pasos": [
+      "Nulclinas: T = 4G - 0,5G² y T = 2G",
+      "Equilibrios: sin Estado (0, 0) y con Estado (T = 8, G = 4)",
+      "El origen es una silla; el equilibrio con Estado, un nodo estable",
+      "Con deserción 0,75 el retorno pasa de 2 a 6,4 años",
+      "Con deserción 0,95 el retorno tarda unos 38 años"
+    ],
+    "resultado": "El orden sigue siendo técnicamente estable mientras su recuperación se vuelve históricamente inobservable"
+  }
+}

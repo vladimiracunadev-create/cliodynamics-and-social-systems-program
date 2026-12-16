@@ -1,0 +1,28 @@
+{
+  "pregunta": "¿Qué hay que añadir a un argumento circular para poder simularlo?",
+  "conceptos": [
+    "Stock y flujo",
+    "Bucle de retroalimentación",
+    "Frontera del modelo",
+    "Ficha de supuestos"
+  ],
+  "mecanismo": [
+    "La población crece y amplía la base tributaria",
+    "El gasto crece más que el ingreso al agotarse la tierra",
+    "Las reservas se consumen con retraso",
+    "El orden cae y la población se contrae"
+  ],
+  "evidencia": "Resultado matemático reproducible: reglas simples con acumulación generan sobrepaso y ciclos",
+  "limite": "Que un modelo cicle no prueba que una sociedad histórica tenga esos bucles",
+  "ejemplo": {
+    "titulo": "El tesoro de Puerto Ejemplo, década a década (datos ficticios)",
+    "pasos": [
+      "Comprobar que recaudación y gasto comparten unidades",
+      "Hallar el punto de quiebre: el saldo se vuelve negativo sobre 750 mil habitantes",
+      "Iterar: las reservas suben hasta 1.800 y se agotan en la década 10",
+      "Con el tesoro vacío la población cae 20 % por década",
+      "El saldo vuelve a ser positivo en la década 13 y recomienza la acumulación"
+    ],
+    "resultado": "Un ciclo sin causa externa, que depende de supuestos que el párrafo original no contenía"
+  }
+}

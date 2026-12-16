@@ -1,7 +1,7 @@
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← C083 · La bomba de riqueza y la redistribución del ingreso](../B08-teoria-estructural-demografica/C083-la-bomba-de-riqueza-y-la-redistribucion-del-ingreso.md) | [Bloque B08](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C049 · Dinámica de sistemas 🚧 →](../B09-dinamica-de-sistemas-y-simulacion/README.md) |
+| [← C083 · La bomba de riqueza y la redistribución del ingreso](../B08-teoria-estructural-demografica/C083-la-bomba-de-riqueza-y-la-redistribucion-del-ingreso.md) | [Bloque B08](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C049 · Dinámica de sistemas →](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md) |
 <!-- /nav -->
 
 # C084 · Estados Unidos y el pronóstico de 2010 para la década de 2020
@@ -346,4 +346,4 @@ El pronóstico del taller se evalúa con esta rúbrica:
 
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← C083 · La bomba de riqueza y la redistribución del ingreso](../B08-teoria-estructural-demografica/C083-la-bomba-de-riqueza-y-la-redistribucion-del-ingreso.md) | [Bloque B08](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C049 · Dinámica de sistemas 🚧 →](../B09-dinamica-de-sistemas-y-simulacion/README.md) |
+| [← C083 · La bomba de riqueza y la redistribución del ingreso](../B08-teoria-estructural-demografica/C083-la-bomba-de-riqueza-y-la-redistribucion-del-ingreso.md) | [Bloque B08](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C049 · Dinámica de sistemas →](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md) |

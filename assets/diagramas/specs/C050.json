@@ -1,0 +1,28 @@
+{
+  "pregunta": "¿El rasgo está en la ecuación o en el método con que se resolvió?",
+  "conceptos": [
+    "Paso de integración",
+    "Error de truncamiento",
+    "Orden de convergencia",
+    "Estabilidad numérica"
+  ],
+  "mecanismo": [
+    "La ecuación da la pendiente en cada estado",
+    "Euler supone la pendiente constante durante un paso",
+    "El error de cada paso se acumula",
+    "Con pasos grandes aparecen oscilaciones espurias"
+  ],
+  "evidencia": "Teoremas de orden y estabilidad, comprobables con un estudio de convergencia",
+  "limite": "Verificar la integración no valida el modelo social integrado",
+  "ejemplo": {
+    "titulo": "Decaimiento de una guarnición a los 4 años (datos ficticios)",
+    "pasos": [
+      "Solución exacta: 135,34 soldados",
+      "Euler con h = 1 año: 62,5 soldados",
+      "Euler con h = 0,125 años: 126,79 soldados",
+      "Al dividir h por dos el error se divide por dos: orden 1",
+      "Extrapolación de Richardson: 135,51 soldados"
+    ],
+    "resultado": "Solo se interpreta lo que sobrevive a reducir el paso; con h = 5 la guarnición explotaría"
+  }
+}

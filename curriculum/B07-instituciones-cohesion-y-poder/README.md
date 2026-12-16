@@ -6,7 +6,7 @@
 
 > *Por qué la gente obedece, coopera o deja de hacerlo*
 
-**6 clases** · 🚧 en desarrollo · [Laboratorio](../../labs/B07.md) · [Notebook](../../notebooks/B07.ipynb)
+**6 clases** · ✅ publicado · [Laboratorio](../../labs/B07.md) · [Notebook](../../notebooks/B07.ipynb)
 
 ## 🗺️ Mapa del bloque
 
@@ -16,12 +16,12 @@
 
 | ID | Clase | Evidencia |
 |---|---|---|
-| C037 | Estado, instituciones y capacidad | 🚧 en desarrollo |
-| C038 | Legitimidad, confianza y cohesión | 🚧 en desarrollo |
-| C039 | Élites, movilidad y competencia | 🚧 en desarrollo |
-| C040 | Distribución de poder y representación | 🚧 en desarrollo |
-| C041 | Conflicto, cooperación y prevención | 🚧 en desarrollo |
-| C042 | Políticas públicas y evaluación | 🚧 en desarrollo |
+| C037 | [Estado, instituciones y capacidad](C037-estado-instituciones-y-capacidad.md) | `DEBATIDA` |
+| C038 | [Legitimidad, confianza y cohesión](C038-legitimidad-confianza-y-cohesion.md) | `DEBATIDA` |
+| C039 | [Élites, movilidad y competencia](C039-elites-movilidad-y-competencia.md) | `DEBATIDA` |
+| C040 | [Distribución de poder y representación](C040-distribucion-de-poder-y-representacion.md) | `MODERADA` |
+| C041 | [Conflicto, cooperación y prevención](C041-conflicto-cooperacion-y-prevencion.md) | `DEBATIDA` |
+| C042 | [Políticas públicas y evaluación](C042-politicas-publicas-y-evaluacion.md) | `METODO` |
 
 Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_DE_EVIDENCIA.md). Práctica del bloque: [laboratorio B07](../../labs/B07.md).
 

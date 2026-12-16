@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Cambió algo por la política o habría cambiado igual?",
+  "conceptos": ["Teoría de cambio", "Contrafactual", "Tendencias paralelas", "Corrupción del indicador"],
+  "mecanismo": ["Se escribe la cadena causal de la política", "Se fija una comparación antes de mirar", "Se examinan tendencias previas y placebos", "Se descartan shocks diferenciales"],
+  "evidencia": "Diseños de evaluación establecidos e historia de la educación primaria chilena",
+  "limite": "Tendencias previas paralelas no descartan otros cambios posteriores",
+  "ejemplo": {
+    "titulo": "Evaluar una ley de obligatoriedad escolar ficticia",
+    "pasos": ["Antes-después en el sur: la asistencia sube de 34 a 48, 14 puntos", "Comparación transversal en 1915: 48 contra 52, un falso -4", "Diferencias en diferencias: 14 - 6 = 8 puntos", "Placebo con fecha ficticia en 1905: efecto 0"],
+    "resultado": "Ocho puntos atribuibles bajo tendencias paralelas; un ferrocarril simultáneo invalidaría la lectura"
+  }
+}

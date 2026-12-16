@@ -1,0 +1,28 @@
+{
+  "pregunta": "¿Es un ciclo endógeno, un eco de choques o un artefacto?",
+  "conceptos": [
+    "Retardo",
+    "Ciclo endógeno",
+    "Oscilación excitada",
+    "Efecto Slutzky-Yule"
+  ],
+  "mecanismo": [
+    "Un choque crea un desequilibrio",
+    "La corrección se decide con información vieja",
+    "Lo ya encargado llega junto y causa sobrepaso",
+    "La corrección en sentido contrario repite el error"
+  ],
+  "evidencia": "Resultados analíticos sobre retardos y evidencia experimental de sobrerreacción",
+  "limite": "Ruido suavizado produce ciclos aparentes y pocos ciclos no fijan una periodicidad",
+  "ejemplo": {
+    "titulo": "Escribanos para una burocracia (datos ficticios)",
+    "pasos": [
+      "Una epidemia deja 800 escribanos de los 1.000 necesarios",
+      "Se corrige 80 % del déficit mirando información atrasada",
+      "A los veinte años hay 1.152: plétora de letrados",
+      "A los treinta y cinco años hay 890: nueva escasez",
+      "Descontar a quienes ya estudian elimina la oscilación"
+    ],
+    "resultado": "Un choque único generó un ciclo amortiguado de unos 32 años sin ninguna causa nueva"
+  }
+}

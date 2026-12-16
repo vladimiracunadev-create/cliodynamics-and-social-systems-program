@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Cuánto de un derrumbe exportador es precio, cantidad o decisión política?",
+  "conceptos": ["Concentración exportadora", "Sector en auge", "Encadenamiento fiscal", "Contrafactual"],
+  "mecanismo": ["Un precio alto infla la renta exportadora", "El gasto encarece bienes no transables", "El fisco sustituye impuestos por renta", "Un sustituto o una caída expone la dependencia"],
+  "evidencia": "Series de comercio, casos latinoamericanos y literatura comparada sobre recursos",
+  "limite": "No demuestra que exportar materias primas impida desarrollarse",
+  "ejemplo": {
+    "titulo": "Descomponer el derrumbe de un mineral en una república ficticia",
+    "pasos": ["El valor exportado cae de 250 a 70 millones: -72 %", "En niveles: precio -75, cantidad -150, interacción +45", "En logaritmos, la cantidad explica 72 % de la caída y el precio 28 %", "El HHI baja de 0,688 a 0,514 solo porque se hundió el sector principal", "Con derecho por tonelada, la recaudación total cae 41,5 %"],
+    "resultado": "El episodio fue sobre todo de cantidades; la menor concentración no indica diversificación"
+  }
+}

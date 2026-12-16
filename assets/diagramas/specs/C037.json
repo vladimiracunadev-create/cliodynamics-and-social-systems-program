@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Cómo medir un Estado fuerte sin mirar si sobrevivió?",
+  "conceptos": ["Poder infraestructural", "Capacidad estatal", "Legibilidad", "Circularidad"],
+  "mecanismo": ["El Estado produce información", "Con ella extrae recursos", "Los recursos pagan administración y coerción", "De ambas depende el cumplimiento cotidiano"],
+  "evidencia": "Historia comparada latinoamericana e indicadores por dimensión, fecha y territorio",
+  "limite": "Más capacidad no implica mejor gobierno ni admite un único ranking",
+  "ejemplo": {
+    "titulo": "Dos repúblicas ficticias con el mismo índice y perfiles opuestos",
+    "pasos": ["Con pesos iguales, Austral y Cordillera obtienen 55 puntos", "La distancia media entre ambas por dimensión es de 37,5 puntos", "Con pesos para la guerra: Austral 46 y Cordillera 61,25", "Con pesos para salud pública: Austral 66,75 y Cordillera 47,75"],
+    "resultado": "El orden depende de la tarea que se quiere explicar; no existe un ranking agregado robusto"
+  }
+}

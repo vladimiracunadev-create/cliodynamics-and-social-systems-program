@@ -1,0 +1,28 @@
+{
+  "pregunta": "¿Puede una serie avisar de una crisis antes de que ocurra?",
+  "conceptos": [
+    "Enlentecimiento crítico",
+    "Modelo nulo",
+    "Tasa base",
+    "Falacia del fiscal"
+  ],
+  "mecanismo": [
+    "Un parámetro lento acerca el sistema a un umbral",
+    "La recuperación tras golpes pequeños se hace lenta",
+    "Suben la autocorrelación y la varianza",
+    "Una regla congelada decide cuándo suena la alarma"
+  ],
+  "evidencia": "Resultado matemático confirmado en simulaciones y experimentos controlados",
+  "limite": "No hay indicador genérico validado prospectivamente para crisis políticas",
+  "ejemplo": {
+    "titulo": "El valor de una alarma de disturbios (cifras ficticias)",
+    "pasos": [
+      "Sensibilidad 0,83, falsas alarmas 0,30, tasa base 4 %",
+      "En 1.000 ciudades-bienio suenan 321 alarmas y 33 son verdaderas",
+      "Con respuesta dialogante el beneficio neto es +174 unidades",
+      "Con despliegue policial que puede provocar episodios es -363",
+      "Bajo una tasa base de 2,5 % el sistema deja de convenir"
+    ],
+    "resultado": "El valor de una alarma depende de la tasa base y de la respuesta que activa"
+  }
+}
