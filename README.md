@@ -22,7 +22,7 @@
 ## 🚧 Estado
 
 El programa se publica **bloque a bloque**: un bloque entra a `main` solo cuando todas sus clases
-pasan la verificación. Ahora mismo: **0 de 16 bloques · 0 de 120 clases publicadas.**
+pasan la verificación. Ahora mismo: **1 de 16 bloques · 5 de 120 clases publicadas.**
 
 | # | Bloque | Clases | Estado |
 |---|---|---:|---|
@@ -41,7 +41,7 @@ pasan la verificación. Ahora mismo: **0 de 16 bloques · 0 de 120 clases public
 | B13 | [Evolución cultural y selección multinivel](curriculum/B13-evolucion-cultural-y-seleccion-multinivel/README.md) | 7 | 🚧 en desarrollo |
 | B14 | [Guerra, revolución y colapso](curriculum/B14-guerra-revolucion-y-colapso/README.md) | 8 | 🚧 en desarrollo |
 | B15 | [Clima, ecología y energía](curriculum/B15-clima-ecologia-y-energia/README.md) | 6 | 🚧 en desarrollo |
-| B16 | [Replicaciones y controversias](curriculum/B16-replicaciones-y-controversias/README.md) | 5 | 🚧 en desarrollo |
+| B16 | [Replicaciones y controversias](curriculum/B16-replicaciones-y-controversias/README.md) | 5 | ✅ publicado |
 
 ## 🎯 Qué tiene cada clase
 

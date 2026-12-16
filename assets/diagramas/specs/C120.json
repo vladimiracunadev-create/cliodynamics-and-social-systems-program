@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Qué demuestra que un componente explique tres cuartos de la varianza?",
+  "conceptos": ["Componente principal", "Factor de tamaño", "Imputación múltiple", "Invarianza de medición"],
+  "mecanismo": ["Se codifican rasgos de polidades históricas", "Los rasgos covarían fuertemente", "Un primer componente resume la varianza", "Se contrastan tamaño, tiempo y codificación"],
+  "evidencia": "Covariación fuerte en Seshat con capacidad predictiva entre regiones",
+  "limite": "No demuestra que la evolución social ocurra a lo largo de un único eje",
+  "ejemplo": {
+    "titulo": "Dos mundos con el mismo 76 % de varianza en el primer componente (modelo didáctico)",
+    "pasos": ["Nueve variables con correlación 0,73 dan un primer componente de 76 %", "Mundo A: carga de población 0,80 deja una correlación residual de 0,25", "Sin población, el primer componente de A explica 33,3 %", "Mundo B: carga de población 0,40 deja una correlación residual de 0,679", "Sin población, el primer componente de B explica 71,4 %"],
+    "resultado": "El porcentaje en niveles no distingue un factor de tamaño de un eje organizacional; hay que condicionar en población"
+  }
+}

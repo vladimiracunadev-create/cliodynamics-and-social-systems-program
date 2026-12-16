@@ -196,8 +196,8 @@
 
 **Caso conductor:** Auditar cinco resultados famosos como si fuésemos árbitros
 
-- C116 · Dioses moralizantes: publicación, retractación y debate — 🚧 en desarrollo
-- C117 · Orígenes coloniales del desarrollo: Acemoglu, Johnson, Robinson y Albouy — 🚧 en desarrollo
-- C118 · El gran nivelador: ¿solo la catástrofe reduce la desigualdad? — 🚧 en desarrollo
-- C119 · ¿Ha disminuido la violencia? Pinker, Cirillo y Taleb y sus críticos — 🚧 en desarrollo
-- C120 · Complejidad social en una dimensión: el componente principal de Seshat — 🚧 en desarrollo
+- [C116 · Dioses moralizantes: publicación, retractación y debate](B16-replicaciones-y-controversias/C116-dioses-moralizantes.md)
+- [C117 · Orígenes coloniales del desarrollo: Acemoglu, Johnson, Robinson y Albouy](B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md)
+- [C118 · El gran nivelador: ¿solo la catástrofe reduce la desigualdad?](B16-replicaciones-y-controversias/C118-el-gran-nivelador.md)
+- [C119 · ¿Ha disminuido la violencia? Pinker, Cirillo y Taleb y sus críticos](B16-replicaciones-y-controversias/C119-ha-disminuido-la-violencia-pinker-cirillo-y-taleb-y-sus-criticos.md)
+- [C120 · Complejidad social en una dimensión: el componente principal de Seshat](B16-replicaciones-y-controversias/C120-complejidad-social-en-una-dimension.md)
