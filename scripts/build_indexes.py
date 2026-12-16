@@ -77,7 +77,10 @@ Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_D
 """)
 write("curriculum/INDEX.md", "".join(idx))
 n = sum(c["block"] in PUB for c in M["classes"])
-table = "".join(f"| {b['id']} | [{b['title']}](curriculum/{b['dir']}/README.md) | {sum(c['block']==b['id'] for c in M['classes'])} |\n" for b in M["blocks"])
+ETAPAS = [("🟢 A · Preguntar", ["B01","B02"]), ("🔵 B · Medir", ["B03","B04"]), ("🟣 C · Explicar", ["B05","B06","B07","B08"]), ("🟠 D · Simular", ["B09","B10"]), ("🔴 E · Comparar", ["B11","B13","B14","B15"]), ("🟤 F · Investigar", ["B12","B16"])]
+VE = {"B01":"Qué es explicar el pasado, causalidad, falsación, sesgos","B02":"Archivos, censos, arqueología, bases de datos históricas","B03":"Tasas, crecimiento, ecuaciones, matrices, sistemas que oscilan","B04":"Incertidumbre, regresión, series de tiempo, causas y correlaciones","B05":"Población, edades, ciudades, migración, salarios y alimentos","B06":"Producto, precios, deuda, impuestos, el salitre","B07":"Estado, legitimidad, confianza, élites, políticas públicas","B08":"Por qué se juntan pobreza, élites en pugna y un Estado sin plata","B09":"Modelos de stocks y flujos, simulación, sensibilidad","B10":"Modelos de agentes, redes, IA para leer y codificar fuentes","B11":"Roma, China, el mundo islámico, los Andes, América Latina y Chile","B12":"Diseñar, ejecutar, escribir y defender una investigación propia","B13":"Cooperación, normas, religión, selección entre grupos","B14":"Guerras, revoluciones, golpes, colapsos y recuperaciones","B15":"Sequías, terremotos, epidemias, energía","B16":"Resultados famosos que fueron cuestionados, y qué se aprende de eso"}
+by = {b["id"]: b for b in M["blocks"]}
+table = "".join(f"| | **{e}** | | |\n" + "".join(f"| {i[1:]} | [{by[i]['title']}](curriculum/{by[i]['dir']}/README.md) | {sum(c['block']==i for c in M['classes'])} | {VE[i]} |\n" for i in ids) for e, ids in ETAPAS)
 write("README.md", (ROOT/"scripts/README.plantilla.md").read_text(encoding="utf-8").replace("{{N}}", str(n)).replace("{{B}}", str(len(PUB))).replace("{{TABLA}}", table))
 with (ROOT/"knowledge/corpus.jsonl").open("w", encoding="utf-8") as f:
     for c in M["classes"]:
