@@ -1,0 +1,18 @@
+{
+  "pregunta": "¿Puede la cooperación bajar en cada grupo y subir en la población total?",
+  "conceptos": ["Covarianza rasgo-aptitud", "Entre grupos", "Dentro de grupos", "Término de transmisión"],
+  "mecanismo": ["Cooperar cuesta dentro de cada grupo", "Los grupos cooperadores crecen más", "Cambian los pesos de cada grupo", "Sube o baja la media según ambos términos"],
+  "evidencia": "Identidad de Price (1970, 1972) y medidas de diferenciación cultural entre poblaciones",
+  "limite": "Una identidad contable no prueba que la pertenencia al grupo haya causado el cambio",
+  "ejemplo": {
+    "titulo": "Dos canales de riego ficticios con 80 % y 20 % de regantes cumplidores",
+    "pasos": [
+      "Cumplir cuesta 0,4; la aptitud base de cada canal es 1 + 2Z",
+      "Dentro: la cooperación cae de 80 % a 77,2 % en Alto y de 20 % a 15,2 % en Bajo",
+      "En el valle completo sube de 50 % a 54,4 %",
+      "Price: componente entre grupos 0,144 y dentro -0,064, sobre aptitud media 1,80",
+      "Si ambos canales partieran en 50 %, el término entre grupos sería cero y la cooperación caería"
+    ],
+    "resultado": "El alza total depende de la varianza entre canales; la contabilidad no dice por sí sola qué la causó"
+  }
+}

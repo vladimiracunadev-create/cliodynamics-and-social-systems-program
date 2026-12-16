@@ -15,4 +15,5 @@ jobs:
       - run: uv run python -m unittest discover -s tests -v
       - run: uv run python scripts/validate_curriculum.py
       - run: uv run python scripts/check_class.py
+      - run: uv run python scripts/check_blocks.py
       - run: uv run python labs/python/run.py all

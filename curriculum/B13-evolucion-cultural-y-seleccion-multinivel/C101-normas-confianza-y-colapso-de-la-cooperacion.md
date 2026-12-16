@@ -1,0 +1,360 @@
+<!-- nav -->
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C100 · Escritura, información y complejidad social](../B13-evolucion-cultural-y-seleccion-multinivel/C100-escritura-informacion-y-complejidad-social.md) | [Bloque B13](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C102 · Medir la guerra: bases de datos y conteo de muertes 🚧 →](../B14-guerra-revolucion-y-colapso/README.md) |
+<!-- /nav -->
+
+# C101 · Normas, confianza y colapso de la cooperación
+
+> **Bloque:** [B13 · Evolución cultural y selección multinivel](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
+> **Estado de la evidencia:** `MODERADA` — la cooperación condicional y su deterioro sin sanción están bien documentados en experimentos, y los modelos de umbral son sólidos como lógica; su extensión a quiebres de cooperación en sociedades enteras es menos segura.
+
+![Mapa de la clase C101](../../assets/diagramas/clases/C101.svg)
+
+## 🎯 Propósito
+
+Las clases anteriores del bloque preguntaron cómo llega a existir la cooperación a gran escala: por herencia cultural, por competencia entre grupos, por fronteras, por religión, por guerra, por capacidad de registrar. Esta última pregunta lo inverso: **¿cómo deja de existir?** Y, en particular, por qué puede deteriorarse de golpe después de parecer estable durante mucho tiempo, sin que las preferencias de la mayoría hayan cambiado gran cosa.
+
+La idea central es que gran parte de la cooperación humana es **condicional**: muchas personas cumplen mientras creen que suficientes otras cumplen. Si eso es así, la variable de estado relevante incluye las expectativas, y los sistemas con expectativas pueden tener más de un equilibrio. Una sociedad en que casi todos pagan sus impuestos y otra en que casi nadie lo hace pueden estar compuestas por personas parecidas.
+
+La decisión de investigación que habilita la clase es esta: ante un episodio de quiebre de la cooperación (evasión masiva, corrida, abandono de un bien común, ola de desobediencia), poder distinguir entre **un cambio de preferencias, un cambio de incentivos y un cambio de expectativas**, escribir qué observaría cada explicación y reconocer cuándo el relato de «pérdida de confianza» está renombrando el resultado en lugar de explicarlo. Con ello se cierra el caso conductor del bloque y se abre el camino hacia la guerra, la revolución y el colapso de B14.
+
+## 📋 Resultados de aprendizaje
+
+Al finalizar la clase podrás:
+
+1. **Distinguir** entre regularidad de conducta, norma descriptiva, norma social en el sentido de Bicchieri y regla legal.
+2. **Interpretar** la evidencia de juegos de bienes públicos con y sin castigo, incluido el castigo antisocial.
+3. **Resolver** un modelo de umbral de Granovetter y localizar sus equilibrios.
+4. **Simular** cascadas y mostrar que distribuciones casi idénticas de umbrales pueden producir resultados opuestos.
+5. **Aplicar** los principios de diseño de Ostrom al diagnóstico de una institución de uso común.
+6. **Detectar** circularidad en explicaciones por pérdida de confianza o de capital social.
+7. **Redactar** un diagnóstico de un episodio latinoamericano separando preferencias, incentivos y expectativas.
+
+**Prerrequisitos:** legitimidad, confianza y cohesión (C038), teoría de juegos y cooperación (C057), no linealidad y bifurcación (C052) y las clases C095 y C096 de este bloque.
+
+## 🧭 Agenda
+
+| Tramo | Actividad | Minutos |
+|---|---|---|
+| 1 | Caso de apertura: el torniquete | 20 |
+| 2 | Conceptos: normas, condicionalidad, umbrales | 25 |
+| 3 | Desarrollo: laboratorio, modelos, instituciones, rivales | 50 |
+| 4 | Ejemplo trabajado: un umbral que se mueve | 25 |
+| 5 | Balance y lectura latinoamericana | 20 |
+| 6 | Cierre: síntesis del bloque | 10 |
+| Práctica | Simulación en Python y diagnóstico de un caso | 120 |
+
+## 🏛️ Caso de apertura
+
+Pagar el pasaje en un bus urbano es un problema de cooperación casi puro. El servicio se financia en parte con lo que pagan los usuarios. Cada usuario individual que deja de pagar no altera perceptiblemente el servicio y ahorra dinero. La fiscalización es cara e intermitente. Si el razonamiento de cada uno fuera solo ese, nadie pagaría. Durante mucho tiempo y en muchas ciudades, la gran mayoría paga.
+
+En Santiago de Chile, la evasión en los buses del sistema de transporte público ha sido alta y muy variable desde la implementación de Transantiago en 2007. Las mediciones del Directorio de Transporte Público Metropolitano han registrado durante años tasas del orden de un cuarto de los pasajeros o más (por ejemplo, [23,7 % en 2017](https://www.t13.cl/noticia/nacional/la-evasion-del-transantiago-baja-109-puntos-2017-y-se-ubica-237), [32,7 % a fines de 2019](https://www.pauta.cl/actualidad/2020/02/27/ministerio-transportes-evasion-transantiago-32-7-por-ciento-estallido-18-o.html) y [44 % en 2022](https://www.emol.com/noticias/Nacional/2023/03/28/1090543/evasion-buses-llego-al-44.html)), con fluctuaciones considerables y con niveles aún mayores alrededor del estallido social de octubre de 2019 y en el periodo de la pandemia. En octubre de 2019, además, las evasiones colectivas del pasaje del Metro protagonizadas por estudiantes secundarios, tras un alza de tarifa, fueron el preludio de una de las crisis políticas más profundas de la historia reciente del país.
+
+El episodio admite al menos cuatro lecturas. **Incentivos:** subió el precio o bajó la probabilidad efectiva de sanción, y más personas encontraron conveniente no pagar. **Preferencias:** cambió lo que la gente considera justo, y pagar por un servicio percibido como malo o por un orden percibido como abusivo dejó de parecer obligatorio. **Expectativas:** ver a otros evadir sin consecuencias cambió lo que cada persona cree que hacen y esperan los demás, sin que cambiaran mucho sus valores. **Coordinación política:** la evasión colectiva dejó de ser ahorro y pasó a ser un acto de protesta, cuyo valor aumenta precisamente cuando lo hacen muchos.
+
+Cada lectura recomienda políticas distintas: fiscalizar, mejorar el servicio o la tarifa, restaurar la visibilidad del cumplimiento, o negociar. Un analista que no pueda separarlas elegirá según su temperamento. La clase construye las herramientas para hacerlo mejor, y conecta con la pregunta del bloque por su reverso: si millones de personas cooperan en parte porque creen que las demás lo harán, **la cooperación a gran escala es también una creencia a gran escala**.
+
+## 🧩 Conceptos clave
+
+**Norma social.** En la definición de Cristina Bicchieri, una regla de conducta que una persona prefiere seguir a condición de creer que suficientes otros la siguen y de creer que suficientes otros esperan que ella la siga, pudiendo sancionar su incumplimiento (Bicchieri, 2006). *Definición operacional:* se miden por separado expectativas empíricas y normativas, y la conducta responde a manipularlas. *Contraejemplo:* que todos usen paraguas cuando llueve es una regularidad; nadie condiciona su paraguas a lo que hagan los demás.
+
+**Cooperación condicional.** Disposición a contribuir más a un bien común cuanto más contribuyen los otros. *Definición operacional:* en un diseño que pide la contribución propia para cada posible contribución media ajena, la función es creciente. *Contraejemplo:* quien dona lo mismo hagan lo que hagan los demás es cooperador incondicional, y su conducta no transmite el deterioro.
+
+**Castigo altruista y castigo antisocial.** El primero es sancionar, con costo propio y sin ganancia material, a quien contribuye poco; el segundo, sancionar a quien contribuye igual o más que uno. *Definición operacional:* se clasifica cada acto de castigo según la contribución relativa del castigado. *Contraejemplo:* una multa impuesta por un funcionario pagado para ello no es castigo altruista.
+
+**Umbral de participación.** Número o proporción de otros que deben adoptar una conducta para que una persona dada la adopte. *Definición operacional:* se caracteriza a la población por la distribución de esos umbrales, en la línea de Granovetter (1978). *Contraejemplo:* si cada persona decide solo según el precio, sin mirar a los demás, no hay umbrales sociales y el agregado responde de forma continua.
+
+**Confianza generalizada.** Expectativa de que personas desconocidas no se aprovecharán de uno cuando tengan la oportunidad. *Definición operacional:* conducta en situaciones donde depositar algo de valor en un desconocido es costoso si falla; las preguntas de encuesta son un indicador, con problemas conocidos. *Contraejemplo:* cumplir un contrato porque existe un juez eficaz y barato es compatible con muy poca confianza en la contraparte.
+
+## 📖 Desarrollo
+
+### Origen intelectual: de la tragedia a los comunes gobernados
+
+La formulación que dominó durante décadas es la de Garrett Hardin: un recurso de acceso común será sobreexplotado, porque cada usuario captura el beneficio de añadir un animal al pastizal y comparte con todos el costo (Hardin, 1968). De ahí se derivaban dos salidas, privatizar o someter a una autoridad externa.
+
+Elinor Ostrom cambió la pregunta. Reunió casos de pastos, bosques, pesquerías y sistemas de riego gobernados por sus usuarios, algunos durante siglos, y también casos de fracaso, y preguntó qué distinguía a unos de otros. De esa comparación salieron sus principios de diseño: límites claros del recurso y de la membresía, correspondencia entre reglas y condiciones locales, participación de los afectados en modificarlas, monitoreo por personas responsables ante los usuarios, sanciones graduadas, mecanismos baratos de resolución de conflictos, reconocimiento externo del derecho a organizarse y, para sistemas grandes, organización en capas anidadas (Ostrom, 1990).
+
+En paralelo, la ciencia política había planteado una versión histórica y regional del problema. Robert Putnam argumentó que las diferencias de desempeño entre gobiernos regionales italianos se explicaban por tradiciones de asociación y confianza de larga duración, lo que puso en circulación el concepto de capital social (Putnam, 1993). Su tesis ha recibido críticas importantes, entre ellas la de leer hacia atrás, desde el resultado, qué tradiciones contaban como cívicas. Esa crítica reaparecerá más abajo como problema general.
+
+### Mecanismo I: cooperación condicional y erosión
+
+El juego de bienes públicos es el instrumento básico. Un grupo pequeño de personas recibe una dotación; cada una decide cuánto poner en un fondo común; el fondo se multiplica por un factor mayor que uno y menor que el tamaño del grupo y se reparte por igual. Contribuir todo maximiza el total y no contribuir maximiza el pago propio.
+
+El resultado típico, repetido en muchos laboratorios, es que las contribuciones empiezan en un nivel intermedio y **decaen con la repetición**. Fehr y Gächter mostraron que, cuando se permite a los participantes castigar a otros pagando un costo, lo hacen y la cooperación se sostiene en niveles altos, incluso cuando los grupos se recomponen de modo que castigar no trae beneficio futuro claro (Fehr y Gächter, 2000).
+
+¿Por qué el decaimiento sin castigo? Una explicación elegante combina dos hechos. Fischbacher, Gächter y Fehr midieron la función de contribución condicional de los participantes y encontraron que aproximadamente la mitad eran cooperadores condicionales y alrededor de un tercio, polizones (Fischbacher, Gächter y Fehr, 2001). Si los condicionales ajustan hacia la contribución media pero con un sesgo a la baja, y los polizones bajan la media, **cada ronda revela menos cooperación de la esperada y la siguiente responde a esa revelación**. No hace falta que nadie cambie de carácter. El deterioro es un proceso de actualización de expectativas.
+
+### Mecanismo II: umbrales y cascadas
+
+Mark Granovetter dio a la intuición su forma más económica. Supón que cada persona participa en una conducta colectiva (un disturbio, en su ejemplo clásico) cuando el número de participantes alcanza su umbral personal. Ordena a la población por umbrales y pregunta dónde se detiene la cadena (Granovetter, 1978).
+
+Si $F(x)$ es la proporción de personas cuyo umbral es menor o igual que $x$, y $r_t$ la proporción que participa en el periodo $t$, la dinámica es
+
+$$
+r_{t+1}=F(r_t),
+$$
+
+y los equilibrios son los puntos fijos $r=F(r)$. Un equilibrio es estable si $F$ cruza la diagonal con pendiente menor que uno e inestable si la cruza con pendiente mayor que uno. Con una $F$ en forma de S puede haber tres: uno bajo estable, uno intermedio inestable y uno alto estable.
+
+De ahí salen tres consecuencias que la historia social conoce bien. La primera: **el agregado no revela las preferencias**; dos poblaciones con distribuciones de umbrales casi idénticas pueden terminar una en calma y otra en rebelión. La segunda: cambios pequeños y graduales pueden eliminar el equilibrio bajo y producir un salto, que es la bifurcación de pliegue estudiada en C052. La tercera: **histéresis**, porque revertir la causa que provocó el salto no devuelve al sistema a su estado anterior.
+
+```mermaid
+flowchart TD
+    A[Choque: precio, escandalo o sancion fallida] --> B[Algunas personas de umbral bajo incumplen]
+    B --> C[Otros observan el incumplimiento]
+    C --> D{Se cruza el equilibrio inestable}
+    D -->|No| E[Retorno al cumplimiento alto]
+    D -->|Si| F[Cascada de incumplimiento]
+    F --> G[La sancion se diluye entre mas infractores]
+    G --> H[Baja el costo esperado de incumplir]
+    H --> F
+    F --> I[Histeresis: quitar el choque no basta]
+```
+
+El lazo entre `G` y `H` merece atención. Con capacidad de fiscalización fija, la probabilidad de ser sancionado cae cuando aumenta el número de infractores. Es un segundo mecanismo de refuerzo, de incentivos, que opera junto al de expectativas y que produce una curva parecida.
+
+### Mecanismo III: el castigo no es siempre cooperativo
+
+Sería cómodo concluir que la solución es permitir sancionar. Herrmann, Thöni y Gächter repitieron el juego con castigo en dieciséis poblaciones de participantes de distintos países y encontraron algo menos cómodo: en algunas era frecuente el **castigo antisocial**, dirigido contra quienes contribuían mucho, y donde eso ocurría la posibilidad de castigar no elevaba la cooperación o la perjudicaba. La prevalencia del castigo antisocial se asociaba con normas cívicas débiles y con un estado de derecho débil (Herrmann, Thöni y Gächter, 2008).
+
+El resultado tiene una lectura institucional inmediata. Una capacidad de sanción es un recurso que puede usarse contra los cumplidores: el funcionario honesto hostigado, el vecino que denuncia y sufre represalias, el dirigente que organiza la limpieza del canal y es amenazado. La pregunta deja de ser cuánta sanción hay y pasa a ser **quién la controla y ante quién responde**, que es uno de los principios de Ostrom.
+
+Hay un matiz adicional. Los incentivos externos pueden desplazar motivaciones cooperativas. Cárdenas, Stranlund y Willis realizaron experimentos de extracción de un recurso común con habitantes de zonas rurales de Colombia y encontraron que una regulación externa con fiscalización imperfecta podía empeorar la conducta, en comparación con la posibilidad de comunicarse cara a cara, volviendo a los participantes más orientados a su interés propio (Cárdenas, Stranlund y Willis, 2000). Una política que informa a todos de que la relación es ahora de policía e infractor puede destruir la norma que pretendía apoyar.
+
+### Medición: qué se puede observar
+
+La cooperación deja mejores huellas que la confianza. Tasas de evasión, mora, asistencia a faenas, contribuciones voluntarias, devolución de préstamos grupales y abandono de cargos son conductas fechables. La confianza se mide habitualmente con encuestas, cuya pregunta estándar mezcla creencias sobre otros, disposición a asumir riesgos y radio de personas en que piensa quien responde. Para la historia, las encuestas sencillamente no existen antes del siglo XX y hay que recurrir a indicadores indirectos: tasas de interés en préstamos sin garantía, uso de fianzas, litigiosidad, extensión del crédito a desconocidos.
+
+La cautela transcultural es indispensable. El proyecto de Henrich y colaboradores con juegos económicos en quince sociedades de pequeña escala mostró una variación en la conducta mucho mayor que la observada entre poblaciones universitarias, asociada con la importancia de la cooperación en la producción y con la integración al mercado (Henrich et al., 2001). Los parámetros de un laboratorio no son constantes humanas.
+
+Hay además un problema de circularidad. «La cooperación colapsó porque se perdió la confianza» suele ser una paráfrasis: la pérdida de confianza se infiere del colapso. La explicación adquiere contenido cuando las expectativas se miden antes del desenlace, o cuando se identifica un choque que cambió lo que la gente sabía sobre los demás sin cambiar sus costos y beneficios materiales.
+
+### Variantes, rivales y frontera
+
+La posición rival más fuerte viene de dos lados. Desde la economía institucional se puede sostener que la llamada cooperación condicional es, fuera del laboratorio, interés propio bajo interacción repetida, reputación y sanción esperada, y que hablar de normas añade poco. Desde la propia economía experimental, Guala ha argumentado que la evidencia de castigo costoso en el laboratorio se ha extrapolado en exceso a la cooperación real: en los registros etnográficos e históricos la sanción material costosa e individual parece rara, y la cooperación se sostiene con mecanismos de bajo costo como el chisme, la exclusión y la delegación (Guala, 2012). La distinción importa para la historia, porque cambia qué hay que buscar en el archivo.
+
+Una segunda variante desplaza el foco hacia **los choques que aumentan la cooperación**: guerras o desastres que elevan la participación comunitaria. Ello conecta con C096 y C097, porque un mismo choque puede elevar la cooperación hacia adentro y destruirla hacia afuera, de modo que «más cooperación» no es un resultado completo sin decir entre quiénes. Un diseño que solo mida la conducta hacia miembros del propio grupo puede contar como ganancia lo que es un cierre de filas.
+
+La frontera del campo está en pasar de modelos a predicciones. La literatura de señales de alerta temprana, tratada en C087, sugiere que la cercanía a una bifurcación podría detectarse por recuperación cada vez más lenta tras perturbaciones pequeñas. Aplicado a series de cumplimiento, eso es una hipótesis atractiva y todavía poco validada. El riesgo de reconocer cascadas solo después de ocurridas, y de no contar las veces en que los mismos indicadores se encendieron sin que pasara nada, es alto.
+
+## 🧮 Ejemplo trabajado
+
+![Ejemplo trabajado de C101](../../assets/diagramas/clases/C101-ejemplo.svg)
+
+Trabajaremos con una ciudad **ficticia** y un problema de pago de pasaje. La población se divide en cuatro tipos según su umbral de evasión, es decir, la proporción de evasores observada a partir de la cual dejan de pagar.
+
+| Tipo | Proporción de la población | Deja de pagar si la evasión observada es al menos |
+|---|---|---|
+| A: oportunistas | 10 % | 0 % |
+| B: sensibles | 15 % | 15 % |
+| C: condicionales | 50 % | 35 % |
+| D: firmes | 25 % | nunca |
+
+**Paso 1. La función de respuesta.** $F(r)$ suma los tipos cuyo umbral es menor o igual que $r$: vale 0,10 para $r<0{,}15$; 0,25 para $0{,}15\le r<0{,}35$; y 0,75 para $r\ge0{,}35$.
+
+**Paso 2. Equilibrio inicial.** Partimos con $r_0=0$. Entonces $r_1=F(0)=0{,}10$ y $r_2=F(0{,}10)=0{,}10$. El sistema se detiene: **la evasión es del 10 %** y es estable. Los sensibles necesitan ver 15 % para moverse.
+
+**Paso 3. Un choque pequeño.** Un alza de tarifa convierte en oportunistas a 6 puntos porcentuales de los sensibles. Ahora el tipo A es el 16 % y el B, el 9 %. Recalculamos desde el equilibrio anterior:
+
+$$
+r_1 = 0{,}16,\qquad r_2=F(0{,}16)=0{,}16+0{,}09=0{,}25 .
+$$
+
+Con 25 % de evasión observada, los condicionales (umbral 35 %) no se mueven. **Nuevo equilibrio: 25 %.** Un choque de 6 puntos produjo un aumento de 15.
+
+**Paso 4. Un segundo choque, igual de pequeño.** Un escándalo de corrupción en la empresa baja el umbral de los condicionales de 35 % a 24 %. Desde $r=0{,}25$:
+
+$$
+r_1=F(0{,}25)=0{,}16+0{,}09+0{,}50=0{,}75 .
+$$
+
+La evasión salta a **75 %** y se queda allí. Nadie de tipo C cambió sus valores sobre la tarifa; cambió en 11 puntos la evasión que estaba dispuesto a tolerar antes de sumarse.
+
+**Paso 5. Histéresis.** La autoridad revierte por completo ambos choques: baja la tarifa y sanciona a los responsables del escándalo, de modo que vuelven la tabla y los umbrales originales. Partiendo de $r=0{,}75$,
+
+$$
+F(0{,}75)=0{,}10+0{,}15+0{,}50=0{,}75 .
+$$
+
+**La evasión sigue en 75 %.** Las mismas personas, con las mismas reglas del comienzo, están ahora en otro equilibrio. Para salir es preciso llevar la evasión *observada* por debajo del umbral de los condicionales, 35 %, por ejemplo con una campaña de fiscalización transitoria e intensa.
+
+**Paso 6. Dimensionar la intervención.** Si la fiscalización logra que, temporalmente, solo evadan oportunistas y sensibles, la evasión baja a 25 %. Como $F(0{,}25)=0{,}25$, **la fiscalización puede retirarse y el sistema permanece en 25 %**. No vuelve al 10 % original, porque 25 % sostiene a los sensibles, cuyo umbral es 15 %. Para recuperar el 10 % habría que empujar la evasión observada por debajo de 15 %.
+
+**Paso 7. Lectura.** Tres explicaciones políticas distintas («subió la tarifa», «se perdió la confianza», «falta fiscalización») contienen cada una una parte, en momentos distintos. El modelo no dice cuál es la distribución real de umbrales en ninguna ciudad. Dice qué habría que medir: conducta condicional a la evasión percibida, antes y después.
+
+## 💻 Práctica en código
+
+El programa muestra la fragilidad de predecir desde las preferencias. Genera 2.000 ciudades sintéticas de 400 personas cada una. Todas extraen los umbrales de sus habitantes **de la misma distribución**, de modo que en promedio son idénticas. Luego deja correr la dinámica de Granovetter desde una evasión inicial nula y mira dónde termina cada ciudad.
+
+```python
+import bisect, random
+
+def umbrales(rng, n=400):
+    u = []
+    for _ in range(n):
+        x = rng.random()
+        if x < 0.14:
+            u.append(0.0 if x < 0.08 else rng.uniform(0.0, 0.20))
+        elif x < 0.80:
+            u.append(rng.gauss(0.255, 0.07))
+        else:
+            u.append(2.0)          # nunca evade
+    return sorted(u)
+
+def equilibrio(u):
+    n, r = len(u), 0.0
+    while True:
+        nuevo = bisect.bisect_right(u, r) / n
+        if nuevo <= r:
+            return r
+        r = nuevo
+
+rng = random.Random(101)
+finales, tempranos = [], []
+for _ in range(2000):
+    u = umbrales(rng)
+    finales.append(equilibrio(u))
+    tempranos.append(bisect.bisect_right(u, 0.05) / len(u))
+
+bajos = [f for f in finales if f < 0.40]
+altos = [f for f in finales if f >= 0.40]
+print(f"Ciudades que se quedan en evasion baja: {len(bajos):4d}")
+print(f"Ciudades que caen en evasion alta:      {len(altos):4d}")
+for nombre, grupo in (("baja", bajos), ("alta", altos)):
+    if grupo:
+        print(f"Evasion final media en el grupo de evasion {nombre}: "
+              f"{100*sum(grupo)/len(grupo):5.1f} %")
+ta = [t for t, f in zip(tempranos, finales) if f >= 0.40]
+tb = [t for t, f in zip(tempranos, finales) if f < 0.40]
+if ta and tb:
+    print(f"Personas con umbral <= 5 %: {100*sum(tb)/len(tb):4.1f} % en las bajas, "
+          f"{100*sum(ta)/len(ta):4.1f} % en las altas")
+```
+
+Lee la salida en orden. Alrededor de un tercio de las ciudades se estabiliza cerca del 10 % de evasión y los otros dos tercios terminan cerca del 80 %, a pesar de haber sido generadas con la misma regla. La última línea compara la proporción de personas con umbral muy bajo en ambos grupos: la diferencia es de unos dos puntos porcentuales, frente a unos setenta puntos de distancia entre los resultados finales. Esa es la lección: **pequeñas diferencias de muestreo en la cola que inicia el proceso pueden decidir el equilibrio**, y por eso una encuesta de valores puede predecir mal una cascada. Cambia `n` a 40 y a 4.000 para ver cómo el tamaño de la población altera el papel del azar.
+
+## ⚖️ Qué sostiene la evidencia y qué no
+
+**Tiene apoyo sólido** que, en juegos de bienes públicos, muchas personas cooperan de manera condicional, que la cooperación tiende a decaer con la repetición en ausencia de instituciones y que la posibilidad de sancionar puede sostenerla. Está igualmente bien documentado que el efecto de la sanción depende del contexto, incluido el castigo antisocial.
+
+**Tiene apoyo moderado** que los rasgos institucionales identificados por Ostrom se asocian con la persistencia de sistemas de uso común. La evidencia proviene en gran parte de estudios de caso comparados, con riesgos de selección y de codificación a la luz del resultado.
+
+**Es sólida como lógica y débil como estimación** la teoría de umbrales. Sabemos qué se sigue de una distribución de umbrales. Casi nunca conocemos la distribución antes de un episodio real, de modo que el modelo explica bien después y predice mal antes.
+
+**Está en disputa** la relevancia externa del castigo altruista de laboratorio y el poder explicativo del capital social como tradición de larga duración. También se disputa cuánto de la covariación entre confianza y buen gobierno va en cada dirección.
+
+**No sostiene** que todo incumplimiento masivo sea un fallo de cooperación que deba corregirse. La desobediencia civil, la huelga o el boicot a una institución injusta son también cooperación, entre quienes desobedecen. Un modelo que codifica obediencia como «cooperar» ha introducido un juicio político en el nombre de la variable. **Tampoco sostiene** que la solución general sea más castigo, ni que las sociedades con baja confianza medida tengan un defecto cultural: la desconfianza puede ser una inferencia correcta acerca de instituciones que han fallado o abusado.
+
+## 🌎 Desde Chile y América Latina
+
+La región ha sido productora de teoría sobre este problema además de proveedora de casos. Larissa Adler de Lomnitz, antropóloga de larga trayectoria entre Chile y México, mostró con trabajo de campo en una barriada de Ciudad de México que la supervivencia de hogares sin seguridad económica descansaba en redes de intercambio recíproco, sostenidas por cercanía y por una **confianza** que ella trató como categoría analítica central, susceptible de construirse y de agotarse (Lomnitz, 1975). Su hallazgo anticipa una distinción crucial: cooperación densa hacia adentro y confianza escasa hacia instituciones y extraños pueden coexistir sin contradicción.
+
+Para Chile hay al menos tres campos de aplicación con datos. El primero es el **cumplimiento cotidiano**: evasión en transporte, licencias médicas impugnadas, mora en créditos, pago de cuotas en comités de agua potable rural. Estos últimos son instituciones de uso común en sentido estricto, miles de ellas, con variación en tamaño, edad y desempeño, y se prestan a un diagnóstico con los principios de Ostrom. El segundo es la **cooperación en emergencia**: ollas comunes en la crisis de los años ochenta y de nuevo en la pandemia, organización vecinal tras el terremoto de 2010, asuntos que conectan con C115. El tercero es el **quiebre político**: la secuencia de 1970 a 1973 y el estallido de 2019 invitan a la modelación por umbrales y exigen la máxima cautela, porque en el primer caso hubo actores armados, intervención extranjera y un golpe de Estado, hechos que una cascada de expectativas no explica.
+
+En el resto de la región, las rondas campesinas peruanas, las juntas de acción comunal colombianas y los sistemas de cargos en comunidades mexicanas y andinas ofrecen variación en sanción, escala y relación con el Estado. Los experimentos de campo colombianos citados arriba muestran además que es posible llevar el instrumento del laboratorio a usuarios reales de recursos comunes, con resultados que corrigen la teoría.
+
+## 🛠️ Taller y ejercicios
+
+**Taller (120 minutos, grupos de cuatro): diagnóstico de un quiebre.** Elijan un episodio latinoamericano de deterioro de la cooperación que puedan documentar con fuentes secundarias serias: una corrida bancaria, el abandono de un sistema de riego comunitario, una ola de no pago de servicios. Entreguen cuatro páginas con: (1) la serie o cronología de la conducta, con sus lagunas; (2) una explicación por preferencias, una por incentivos y una por expectativas, cada una en su versión más fuerte; (3) para cada una, una observación que la contradiría; (4) una evaluación con los principios de Ostrom que sean aplicables, declarando cuáles no lo son; (5) un párrafo sobre si codificar la conducta como «no cooperación» prejuzga el caso. Defiendan el documento ante otro grupo que tiene la tarea de encontrar una circularidad.
+
+**Ejercicio 1 (básico).** Cuatro personas reciben 20 fichas cada una. El fondo común se multiplica por 1,6 y se reparte por igual. Calcula el pago de cada una si todas aportan 20 y el pago de una persona que aporta 0 mientras las otras tres aportan 20.
+
+<details>
+<summary>Solución</summary>
+
+Si todas aportan 20, el fondo es $80\cdot1{,}6=128$ y cada una recibe 32. Si una no aporta, el fondo es $60\cdot1{,}6=96$ y cada una recibe 24: quien no aportó termina con $20+24=44$ y cada contribuyente con 24. Cada ficha aportada devuelve 0,4 a quien la pone, por lo que no aportar domina individualmente aunque el óptimo grupal sea aportar todo.
+
+</details>
+
+**Ejercicio 2 (básico-intermedio).** Cien personas tienen umbrales $0,1,2,\dots,99$: cada una participa cuando ve participar al menos a ese número de otras. ¿Cuántas terminan participando? ¿Qué ocurre si la persona de umbral 1 se reemplaza por otra de umbral 2?
+
+<details>
+<summary>Solución</summary>
+
+En el primer caso participan las 100: la de umbral 0 inicia, activa a la de umbral 1, esta a la de umbral 2 y así hasta el final. En el segundo, inicia la de umbral 0 y con un solo participante no hay nadie cuyo umbral sea 1; las dos de umbral 2 no se mueven. Participa una persona. Es el ejemplo de Granovetter: un cambio en un solo individuo transforma el resultado de disturbio total a incidente aislado.
+
+</details>
+
+**Ejercicio 3 (intermedio).** En la ciudad del ejemplo trabajado, con la tabla original y la evasión atrapada en 75 %, la autoridad puede lograr transitoriamente una evasión observada de 40 % o de 30 %. ¿Qué ocurre en cada caso cuando retira la campaña?
+
+<details>
+<summary>Solución</summary>
+
+Con 40 %, $F(0{,}40)=0{,}75$, porque se supera el umbral de 35 % de los condicionales: el sistema vuelve a 75 % y la campaña se desperdició. Con 30 %, $F(0{,}30)=0{,}25$ y luego $F(0{,}25)=0{,}25$: el sistema se estabiliza en 25 %. La diferencia de diez puntos en el alcance de la campaña decide entre fracaso completo y éxito permanente.
+
+</details>
+
+**Ejercicio 4 (intermedio-avanzado).** Un informe afirma que la mora en un banco comunal ficticio se disparó «porque se erosionó el capital social». Propón tres mediciones que darían contenido a la frase y una explicación alternativa que no lo mencione.
+
+<details>
+<summary>Solución</summary>
+
+Mediciones: expectativas declaradas sobre la probabilidad de pago de los demás, tomadas antes del alza de mora; asistencia a reuniones y uso de avales cruzados en los meses previos; respuesta de la mora de cada socio al incumplimiento de socios de su mismo grupo, controlando por choques comunes. Explicación alternativa: una caída del precio del principal producto local redujo simultáneamente la capacidad de pago de todos; la correlación entre incumplimientos sería alta sin ningún contagio de expectativas.
+
+</details>
+
+**Ejercicio 5 (avanzado).** Sea $F(r)=a+(1-a-b)\,r^2(3-2r)$, con $a$ la proporción que evade siempre y $b$ la que nunca evade. Con $a=0$ y $b=0$, halla los puntos fijos en $[0,1]$ y determina su estabilidad.
+
+<details>
+<summary>Solución</summary>
+
+La ecuación es $r=3r^2-2r^3$, es decir $2r^3-3r^2+r=0$, que factoriza como $r(2r-1)(r-1)=0$. Los puntos fijos son 0, $1/2$ y 1. La derivada es $F'(r)=6r(1-r)$: vale 0 en $r=0$ y en $r=1$, que son estables, y $1{,}5$ en $r=1/2$, que es inestable. El punto $1/2$ separa las cuencas de atracción. Al aumentar $a$, la curva sube y el equilibrio bajo se aproxima al inestable hasta colisionar con él y desaparecer: una bifurcación de pliegue.
+
+</details>
+
+## ⚠️ Errores frecuentes
+
+**Explicar el colapso con su propio nombre.** «Dejaron de cooperar porque se perdió la confianza», sin medición independiente de la confianza, es una tautología.
+
+**Inferir valores desde equilibrios.** Una tasa alta de incumplimiento no prueba que la población valore poco cumplir. El ejemplo trabajado muestra a las mismas personas en 10 %, 25 % y 75 %.
+
+**Suponer que revertir la causa revierte el efecto.** Con histéresis, deshacer el choque inicial puede no hacer nada, y una política evaluada solo por esa reversión parecerá inútil.
+
+**Recetar castigo sin preguntar quién castiga.** La evidencia sobre castigo antisocial y sobre desplazamiento de motivaciones muestra que la sanción puede empeorar el problema.
+
+**Extrapolar coeficientes de laboratorio.** Proporciones de cooperadores condicionales medidas con estudiantes europeos no son parámetros para calibrar una comunidad de regantes del siglo XIX.
+
+**Llamar cooperación a la obediencia.** El signo normativo de «cumplir» depende de qué se cumple. Un análisis que no lo discute puede terminar describiendo como patología la resistencia a un abuso.
+
+## ✅ Autoevaluación y rúbrica
+
+Responde por escrito, sin consultar la clase:
+
+1. ¿Qué dos creencias exige la definición de norma social de Bicchieri?
+2. ¿Por qué decaen las contribuciones en un juego de bienes públicos aunque la mitad de los participantes sean cooperadores condicionales?
+3. Dibuja una función de respuesta con tres equilibrios y señala cuál es inestable.
+4. ¿Qué es la histéresis y qué implica para evaluar una política de fiscalización?
+5. Formula la objeción de Guala y di qué buscarías en un archivo de regantes para evaluarla.
+6. Volviendo al caso conductor del bloque: escribe en menos de 200 palabras por qué cooperan sociedades de millones de personas, usando al menos tres clases de B13 y señalando qué parte de tu respuesta está peor sostenida.
+
+El diagnóstico del taller se evalúa con esta rúbrica:
+
+| Criterio | Peso | Insuficiente | Logrado | Destacado |
+|---|---|---|---|---|
+| Documentación de la conducta | 20 % | Relato sin fechas | Cronología con fuentes | Cronología con lagunas y sesgos declarados |
+| Explicaciones rivales | 30 % | Una sola | Tres explicaciones | Tres en su versión fuerte y con predicción propia |
+| Refutabilidad | 25 % | Sin observaciones contrarias | Una por explicación | Observaciones factibles con fuentes existentes |
+| Análisis institucional | 15 % | Lista de principios | Principios aplicados | Declara cuáles no aplican y por qué |
+| Juicio normativo explícito | 10 % | Ausente | Mencionado | Examina quién define qué es cooperar |
+
+## 📗 Lecturas y fuentes
+
+- Hardin, G. (1968). *The Tragedy of the Commons*. Science. — La formulación que la clase toma como punto de partida. Leer preguntando qué instituciones locales quedan fuera del argumento.
+- Ostrom, E. (1990). *Governing the Commons: The Evolution of Institutions for Collective Action*. Cambridge University Press. — Principios de diseño y casos de riego, bosques y pesca. Leer el capítulo sobre instituciones perdurables y uno sobre fracasos.
+- Granovetter, M. (1978). *Threshold Models of Collective Behavior*. American Journal of Sociology. — Fuente del modelo de umbral. Leer reproduciendo a mano el ejemplo de los cien individuos.
+- Putnam, R. D. (1993). *Making Democracy Work: Civic Traditions in Modern Italy*. Princeton University Press. — Tesis del capital social de larga duración. Leer atendiendo a cómo se codifica el pasado cívico.
+- Fehr, E., Gächter, S. (2000). *Cooperation and Punishment in Public Goods Experiments*. American Economic Review. — Experimento central sobre sanción. Leer primero el diseño con recomposición de grupos.
+- Fischbacher, U., Gächter, S., Fehr, E. (2001). *Are people conditionally cooperative? Evidence from a public goods experiment*. Economics Letters. — Medición de tipos de contribuyentes. Artículo breve; leer la elicitación condicional.
+- Henrich, J., Boyd, R., Bowles, S., et al. (2001). *In Search of Homo Economicus: Behavioral Experiments in 15 Small-Scale Societies*. American Economic Review. — Variación transcultural. Leer preguntando qué parámetros no pueden trasladarse.
+- Herrmann, B., Thöni, C., Gächter, S. (2008). *Antisocial Punishment Across Societies*. Science. — Muestra que la sanción puede dirigirse contra cooperadores. Leer la asociación con normas cívicas y estado de derecho.
+- Bicchieri, C. (2006). *The Grammar of Society: The Nature and Dynamics of Social Norms*. Cambridge University Press. — Definición operativa de norma social. Leer el primer capítulo antes de diseñar una encuesta.
+- Cárdenas, J. C., Stranlund, J., Willis, C. (2000). *Local Environmental Control and Institutional Crowding-Out*. World Development. — Experimentos de campo en Colombia. Leer la comparación entre regulación externa y comunicación.
+- Guala, F. (2012). *Reciprocity: Weak or strong? What punishment experiments do (and do not) demonstrate*. Behavioral and Brain Sciences. — Crítica de la extrapolación desde el laboratorio. Leer con los comentarios que acompañan el artículo.
+- Lomnitz, L. A. (1975). *Cómo sobreviven los marginados*. Siglo XXI. — Redes de reciprocidad y confianza en una barriada mexicana. Leer los capítulos sobre intercambio y confianza con C038 al lado.
+
+## 🔗 Navegación
+
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C100 · Escritura, información y complejidad social](../B13-evolucion-cultural-y-seleccion-multinivel/C100-escritura-informacion-y-complejidad-social.md) | [Bloque B13](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C102 · Medir la guerra: bases de datos y conteo de muertes 🚧 →](../B14-guerra-revolucion-y-colapso/README.md) |

@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Qué puede sostener una cifra que viene de un documento del pasado?",
+  "conceptos": ["Procedencia", "Crítica externa e interna", "Dependencia de testimonios", "Universo de registro"],
+  "mecanismo": ["Una institución define a quién contar", "Agentes cuentan bajo intereses opuestos", "Copias y ediciones transmiten la cifra", "El analista conserva o pierde la advertencia"],
+  "evidencia": "Visitas, tasas y revisitas andinas cotejadas entre productores distintos",
+  "limite": "Un padrón tributario no equivale a un censo ni la cita repetida a confirmación",
+  "ejemplo": {
+    "titulo": "Habitantes de San Pedro de Ejemplo en 1575 (ficticio)",
+    "pasos": ["Cuatro afirmaciones, pero solo dos raíces independientes: retasa y padrón parroquial", "800 tributarios con cobertura 0,80-0,95 y 4-5,5 hab. por tributario: 3.368 a 5.500", "3.900 ánimas con fracción 0,70-0,82 y cobertura 0,90-1: 4.756 a 6.190", "Intersección de ambos intervalos: 4.756 a 5.500 habitantes", "Si el párroco infló hasta un 10 %, la cota inferior baja a unos 4.324"],
+    "resultado": "Entre unos 4.300 y 5.500 habitantes bajo supuestos declarados; la cifra de 4.000 del manual no es evidencia nueva"
+  }
+}

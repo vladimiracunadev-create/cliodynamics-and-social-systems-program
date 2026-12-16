@@ -8,6 +8,23 @@
 
 **6 clases** · 🚧 en desarrollo · [Laboratorio](../../labs/B15.md) · [Notebook](../../notebooks/B15.ipynb)
 
+## 🗺️ Mapa del bloque
+
+![Mapa del bloque B15](../../assets/diagramas/bloques/B15.svg)
+
+## 📋 Las 6 clases
+
+| ID | Clase | Evidencia |
+|---|---|---|
+| C110 | Paleoclima y reconstrucción ambiental | 🚧 en desarrollo |
+| C111 | Trampas maltusianas y la respuesta de Boserup | 🚧 en desarrollo |
+| C112 | Energía y la escala de las sociedades | 🚧 en desarrollo |
+| C113 | Sequías, cosechas y conflicto: qué muestra la evidencia | 🚧 en desarrollo |
+| C114 | Pandemias en la larga duración | 🚧 en desarrollo |
+| C115 | Desastres, terremotos y capacidad estatal en Chile | 🚧 en desarrollo |
+
+Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_DE_EVIDENCIA.md). Práctica del bloque: [laboratorio B15](../../labs/B15.md).
+
 ## 🎯 De qué trata este bloque
 
 Sequías, enfriamientos, epidemias y terremotos aparecen una y otra vez en las explicaciones históricas, a veces como causa única y a veces como decorado. Este bloque busca el punto intermedio: medir el shock ambiental y después preguntar por qué sociedades distintas respondieron distinto.
@@ -28,23 +45,6 @@ La Pequeña Edad de Hielo y las megasequías de Chile central dan el caso: hay r
 4. Evaluar críticamente la evidencia clima-conflicto
 5. Analizar un desastre como prueba de capacidad estatal
 
-## 🗺️ Mapa del bloque
-
-![Mapa del bloque B15](../../assets/diagramas/bloques/B15.svg)
-
-## 📋 Las 6 clases
-
-| ID | Clase | Evidencia |
-|---|---|---|
-| C110 | Paleoclima y reconstrucción ambiental | 🚧 en desarrollo |
-| C111 | Trampas maltusianas y la respuesta de Boserup | 🚧 en desarrollo |
-| C112 | Energía y la escala de las sociedades | 🚧 en desarrollo |
-| C113 | Sequías, cosechas y conflicto: qué muestra la evidencia | 🚧 en desarrollo |
-| C114 | Pandemias en la larga duración | 🚧 en desarrollo |
-| C115 | Desastres, terremotos y capacidad estatal en Chile | 🚧 en desarrollo |
-
-Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_DE_EVIDENCIA.md).
-
 ## ⚠️ Riesgos característicos
 
 - Determinismo ambiental
@@ -53,8 +53,6 @@ Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_D
 
 ## ✅ Para dar el bloque por cerrado
 
-- [ ] Leíste las clases y resolviste los ejercicios antes de abrir las soluciones
-- [ ] Corriste el [laboratorio B15](../../labs/B15.md) y cambiaste al menos un supuesto
 - [ ] **Producto:** Un estudio de un shock ambiental en Chile que incluya un caso comparable sin crisis.
 
 ---

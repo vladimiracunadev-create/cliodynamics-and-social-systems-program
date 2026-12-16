@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Cuánto vale haber anunciado en 2010 una década de inestabilidad creciente?",
+  "conceptos": ["Criterio de resolución", "Línea de base", "Calibración", "Acierto direccional"],
+  "mecanismo": ["Cae el salario relativo y crece la cima", "Sube la competencia intraélite y la deuda", "El índice de tensión fija riesgo de fondo", "Choques de corto plazo producen episodios"],
+  "evidencia": "Carta en Nature (2010) y evaluación con datos CNTS de Turchin y Korotayev (2020)",
+  "limite": "Un acierto direccional no valida el índice ni confirma el mecanismo causal",
+  "ejemplo": {
+    "titulo": "Puntuar cuatro pronosticadores de protesta en ocho países ficticios",
+    "pasos": ["Estructural: Brier 0,136", "Tasa histórica de 0,60: Brier 0,210; persistencia de 0,30: Brier 0,390", "Reversión a la media, sin ninguna teoría: Brier 0,079", "Habilidad del estructural: 0,35 contra la tasa histórica y 0,65 contra persistencia", "Quitar un solo país baja el Brier estructural de 0,136 a 0,113"],
+    "resultado": "Supera a la tasa histórica y pierde con la reversión; la línea de base elegida casi duplica el mérito aparente"
+  }
+}

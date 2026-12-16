@@ -54,6 +54,13 @@ for c in M["classes"]:
     for m in PAT.finditer(tail[-1]):
         r = refs.setdefault(norm(m["title"]), {"title":m["title"],"authors":m["authors"].strip(),"clases":[]})
         r["clases"].append(c["id"])
+for g in sorted((ROOT/"curriculum/bloques").glob("B*.md")):
+    if sel and g.stem not in sel: continue
+    tail = g.read_text(encoding="utf-8").split("## 📗 Fuentes del bloque")
+    if len(tail) < 2: continue
+    for m in PAT.finditer(tail[-1]):
+        r = refs.setdefault(norm(m["title"]), {"title":m["title"],"authors":m["authors"].strip(),"clases":[]})
+        r["clases"].append(g.stem)
 cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
 todo = [(r["authors"], r["title"]) for k,r in refs.items() if cache.get(k,{}).get("estado") not in ("encontrada","verificada_a_mano")]
 with ThreadPoolExecutor(3) as ex:

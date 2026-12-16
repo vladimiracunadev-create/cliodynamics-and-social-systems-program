@@ -1,0 +1,18 @@
+{
+  "pregunta": "¿Qué cambia cuando cambia la definición de trabajo?",
+  "conceptos": ["Participación", "Tasa de desocupación", "Definición de trabajo", "Capital humano"],
+  "mecanismo": ["Una regla decide qué cuenta como trabajo", "Se fijan numerador y denominador", "El desaliento saca personas de la búsqueda", "Las tasas se mueven sin empleo nuevo"],
+  "evidencia": "Identidades laborales e historia del subregistro censal (Hutchison, 2001)",
+  "limite": "Una ocupación no registrada no prueba ausencia de trabajo",
+  "ejemplo": {
+    "titulo": "Una caída de 19 puntos en la participación femenina de San Hilario (datos ficticios)",
+    "pasos": [
+      "Lectura literal: 32,0 % en el censo A y 13,0 % en el censo B",
+      "Definición estrecha constante: 13,0 % en ambas fechas, cambio cero",
+      "Definición amplia constante: el valor final queda entre 21,2 % y 32,1 %",
+      "Bajo definición amplia el cambio va de -10,8 puntos a estabilidad",
+      "Afirmar una caída de 5 puntos exige no más de 1.540 trabajadoras a domicilio o familiares"
+    ],
+    "resultado": "El desplome literal es un cambio de manual; la caída real posible se acota y requiere archivo adicional"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "pregunta": "¿Qué diseño conviene a cada tipo de pregunta histórica?",
+  "conceptos": ["Historia serial", "Contrafactual calculado", "Diseño comparativo", "Dependencia del supuesto"],
+  "mecanismo": ["Traducir la afirmación a una magnitud", "Especificar la mejor alternativa", "Calcular con y sin la causa propuesta", "Reportar la sensibilidad a los supuestos"],
+  "evidencia": "Fogel (1964), Coatsworth (1979), Summerhill (2003) y las críticas a Time on the Cross",
+  "limite": "Un ahorro social no mide por sí solo la importancia histórica de una innovación",
+  "ejemplo": {
+    "titulo": "Ahorro social de un ferrocarril minero ficticio bajo distintas elasticidades",
+    "pasos": [
+      "18 millones de t-km; 0,10 pesos en tren y 0,50 en mula; producto regional de 48 millones",
+      "Con demanda inelástica el ahorro es de 7,2 millones: 15 % del producto regional",
+      "Con elasticidad 0,5 baja a 9,3 %; con 1, a 6,0 %; con 1,5, a 4,1 %",
+      "Una interrupción del servicio acota la elasticidad en torno a 0,50"
+    ],
+    "resultado": "Cerca del 9 % con la elasticidad inferida; la cifra no incluye efectos de localización ni fiscales"
+  }
+}

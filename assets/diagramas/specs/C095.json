@@ -1,0 +1,18 @@
+{
+  "pregunta": "¿Qué le ocurre a la frecuencia de una práctica cuando la gente aprende de otros?",
+  "conceptos": ["Canal de transmisión", "Sesgo de contenido", "Sesgo conformista", "Deriva cultural"],
+  "mecanismo": ["Alguien observa variantes en otros", "Una regla decide a quién o qué copiar", "Muchas copias cambian la frecuencia", "La frecuencia cambia lo que se observa después"],
+  "evidencia": "Modelos formales, experimentos de aprendizaje social y pruebas contra deriva neutral",
+  "limite": "Una curva en S no identifica contagio: un decreto escalonado produce otra casi igual",
+  "ejemplo": {
+    "titulo": "Difusión de una medida de áridos bajo tres reglas de aprendizaje (datos ficticios)",
+    "pasos": [
+      "Copia insesgada desde 30 %: la frecuencia esperada se queda en 30 %",
+      "Sesgo de contenido b = 0,20 desde 30 %: sube a 34,2 %, 38,7 % y 43,4 %",
+      "Conformismo D = 0,20 desde 30 %: baja a 28,3 %, 26,6 % y 24,7 %",
+      "Conformismo desde 60 %: sube a 61,0 %; el umbral está en 50 %",
+      "Ambas fuerzas con b = 0,08 y D = 0,20: el umbral baja a 30 %"
+    ],
+    "resultado": "La misma práctica puede difundirse o extinguirse según la regla y la frecuencia inicial; hay que documentar ambas"
+  }
+}

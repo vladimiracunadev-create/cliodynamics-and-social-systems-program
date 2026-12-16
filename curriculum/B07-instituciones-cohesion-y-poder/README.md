@@ -8,6 +8,23 @@
 
 **6 clases** · 🚧 en desarrollo · [Laboratorio](../../labs/B07.md) · [Notebook](../../notebooks/B07.ipynb)
 
+## 🗺️ Mapa del bloque
+
+![Mapa del bloque B07](../../assets/diagramas/bloques/B07.svg)
+
+## 📋 Las 6 clases
+
+| ID | Clase | Evidencia |
+|---|---|---|
+| C037 | Estado, instituciones y capacidad | 🚧 en desarrollo |
+| C038 | Legitimidad, confianza y cohesión | 🚧 en desarrollo |
+| C039 | Élites, movilidad y competencia | 🚧 en desarrollo |
+| C040 | Distribución de poder y representación | 🚧 en desarrollo |
+| C041 | Conflicto, cooperación y prevención | 🚧 en desarrollo |
+| C042 | Políticas públicas y evaluación | 🚧 en desarrollo |
+
+Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_DE_EVIDENCIA.md). Práctica del bloque: [laboratorio B07](../../labs/B07.md).
+
 ## 🎯 De qué trata este bloque
 
 Capacidad estatal, legitimidad, cohesión, poder: son los conceptos con los que se explica casi todo en historia política y, justamente por eso, los más fáciles de usar de manera circular. Un Estado cayó porque era débil, y sabemos que era débil porque cayó.
@@ -28,23 +45,6 @@ El caso es la construcción del Estado chileno en el siglo XIX, leída junto a o
 4. Medir distribución de poder y representación
 5. Diseñar la evaluación de una intervención con un contrafactual explícito
 
-## 🗺️ Mapa del bloque
-
-![Mapa del bloque B07](../../assets/diagramas/bloques/B07.svg)
-
-## 📋 Las 6 clases
-
-| ID | Clase | Evidencia |
-|---|---|---|
-| C037 | Estado, instituciones y capacidad | 🚧 en desarrollo |
-| C038 | Legitimidad, confianza y cohesión | 🚧 en desarrollo |
-| C039 | Élites, movilidad y competencia | 🚧 en desarrollo |
-| C040 | Distribución de poder y representación | 🚧 en desarrollo |
-| C041 | Conflicto, cooperación y prevención | 🚧 en desarrollo |
-| C042 | Políticas públicas y evaluación | 🚧 en desarrollo |
-
-Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_DE_EVIDENCIA.md).
-
 ## ⚠️ Riesgos característicos
 
 - Definir la fortaleza por la supervivencia
@@ -53,8 +53,6 @@ Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_D
 
 ## ✅ Para dar el bloque por cerrado
 
-- [ ] Leíste las clases y resolviste los ejercicios antes de abrir las soluciones
-- [ ] Corriste el [laboratorio B07](../../labs/B07.md) y cambiaste al menos un supuesto
 - [ ] **Producto:** Una matriz de capacidad estatal para dos Estados en una misma década, con indicadores, fuentes y desacuerdos.
 
 ---

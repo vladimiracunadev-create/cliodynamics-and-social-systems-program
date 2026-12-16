@@ -8,6 +8,24 @@
 
 **7 clases** · 🚧 en desarrollo · [Laboratorio](../../labs/B06.md) · [Notebook](../../notebooks/B06.ipynb)
 
+## 🗺️ Mapa del bloque
+
+![Mapa del bloque B06](../../assets/diagramas/bloques/B06.svg)
+
+## 📋 Las 7 clases
+
+| ID | Clase | Evidencia |
+|---|---|---|
+| C031 | PIB, productividad y nivel de vida | 🚧 en desarrollo |
+| C032 | Inflación y salarios reales | 🚧 en desarrollo |
+| C033 | Pobreza, desigualdad y movilidad | 🚧 en desarrollo |
+| C034 | Producción, recursos y comercio | 🚧 en desarrollo |
+| C035 | Fragilidad fiscal y deuda | 🚧 en desarrollo |
+| C036 | Crisis y ciclos económicos | 🚧 en desarrollo |
+| C081 | Dinero, crédito y defaults soberanos en la larga duración | 🚧 en desarrollo |
+
+Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_DE_EVIDENCIA.md). Práctica del bloque: [laboratorio B06](../../labs/B06.md).
+
 ## 🎯 De qué trata este bloque
 
 Una economía puede crecer mientras su gente se empobrece y mientras su fisco se vuelve frágil. Este bloque separa esas tres cosas: producción, nivel de vida y solvencia estatal, y enseña a medir cada una con los datos imperfectos de la larga duración.
@@ -28,24 +46,6 @@ El salitre es el caso del bloque porque condensa el problema: una bonanza enorme
 4. Descomponer la dinámica de la deuda pública
 5. Comparar episodios de default y de crisis sin forzar un ciclo
 
-## 🗺️ Mapa del bloque
-
-![Mapa del bloque B06](../../assets/diagramas/bloques/B06.svg)
-
-## 📋 Las 7 clases
-
-| ID | Clase | Evidencia |
-|---|---|---|
-| C031 | PIB, productividad y nivel de vida | 🚧 en desarrollo |
-| C032 | Inflación y salarios reales | 🚧 en desarrollo |
-| C033 | Pobreza, desigualdad y movilidad | 🚧 en desarrollo |
-| C034 | Producción, recursos y comercio | 🚧 en desarrollo |
-| C035 | Fragilidad fiscal y deuda | 🚧 en desarrollo |
-| C036 | Crisis y ciclos económicos | 🚧 en desarrollo |
-| C081 | Dinero, crédito y defaults soberanos en la larga duración | 🚧 en desarrollo |
-
-Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_DE_EVIDENCIA.md).
-
 ## ⚠️ Riesgos característicos
 
 - Leer una reconstrucción de PIB preindustrial como si fuera cuenta nacional
@@ -54,8 +54,6 @@ Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_D
 
 ## ✅ Para dar el bloque por cerrado
 
-- [ ] Leíste las clases y resolviste los ejercicios antes de abrir las soluciones
-- [ ] Corriste el [laboratorio B06](../../labs/B06.md) y cambiaste al menos un supuesto
 - [ ] **Producto:** Un diagnóstico fiscal de un Estado y una década, con tres indicadores y una explicación rival.
 
 ---

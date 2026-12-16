@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Cuándo un aumento de restos fechados significa que hubo más gente?",
+  "conceptos": ["Proxy demográfico", "Sesgo tafonómico", "Suma de fechas calibradas", "Intensidad de muestreo"],
+  "mecanismo": ["La actividad humana produce material datable", "Solo una parte sobrevive hasta hoy", "Solo una parte se halla y se data", "La calibración y la suma dibujan la curva"],
+  "evidencia": "Simulaciones con verdad conocida, pruebas contra modelos nulos y proxies independientes",
+  "limite": "Las fechas por sí solas no entregan cifras absolutas ni causas demográficas",
+  "ejemplo": {
+    "titulo": "¿Creció la población de un valle andino ficticio en 1.500 años?",
+    "pasos": ["Lectura ingenua: de 30 a 120 fechas, población por cuatro", "Corrección tafonómica con tasa 0,0003 anual: razón 2,55", "El periodo tardío recibió el doble de muestreo: razón 1,28", "Si la producción por persona fue 1,5 veces mayor: razón 0,85", "Con rangos en los tres factores, la razón queda entre 0,50 y 2,30"],
+    "resultado": "Las fechas no identifican el signo; la superficie doméstica apoya un aumento sin fijar su magnitud"
+  }
+}

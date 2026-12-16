@@ -1,0 +1,18 @@
+{
+  "pregunta": "¿Cómo se convierte una teoría de la historia en una apuesta que pueda salir mal?",
+  "conceptos": ["Falsabilidad", "Supuesto auxiliar", "Pronóstico registrado", "Regla de puntuación"],
+  "mecanismo": ["Fijar variable, horizonte y probabilidad", "Registrar antes de ver el resultado", "Puntuar contra una línea base", "Revisar y volver a apostar"],
+  "evidencia": "Reglas propias de puntuación, Tetlock (2005) y Ward et al. (2010)",
+  "limite": "Explicar después de conocer el desenlace no acredita capacidad predictiva",
+  "ejemplo": {
+    "titulo": "Puntuar tres pronosticadores de rebelión en diez provincias ficticias",
+    "pasos": [
+      "Registrar apuestas: alarmista 0,9 siempre, tasa base 0,3 y un modelo que discrimina",
+      "Contar solo rebeliones anunciadas premia al alarmista: 3 de 3",
+      "Brier: 0,570 el alarmista, 0,210 la tasa base y 0,074 el modelo",
+      "Destreza frente a la base: -1,71 el alarmista y 0,65 el modelo",
+      "Una sola rebelión fortuita adicional baja la destreza del modelo a 0,54"
+    ],
+    "resultado": "El modelo supera a la base en esta muestra ficticia, con una estimación imprecisa por tener tres sucesos"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "pregunta": "¿Cuántos se movieron, quiénes fueron y qué habría ocurrido sin moverse?",
+  "conceptos": ["Flujo, stock y saldo", "Selección migratoria", "Salida y voz", "Migración forzada"],
+  "mecanismo": ["Se deterioran recursos o seguridad", "Se evalúan adaptación local y salida", "Parten quienes quieren y pueden", "Cambian origen y destino"],
+  "evidencia": "Censos enlazados, métodos por cohorte y episodios naturales como Mariel",
+  "limite": "Un saldo neto no revela flujos brutos, motivos ni el efecto de migrar",
+  "ejemplo": {
+    "titulo": "Migración neta de una cohorte en Quebrada Alta (datos ficticios)",
+    "pasos": [
+      "20.000 personas de 10-19 años; diez años después se cuentan 15.800 de 20-29",
+      "Con supervivencia de 0,93 se esperan 18.600: saldo de -2.800",
+      "Con supervivencia entre 0,90 y 0,95 el saldo va de -2.200 a -3.200",
+      "Con hasta 8 % de omisión en el censo final, el saldo va de -826 a -3.200",
+      "Una omisión de poco más de 12 % borraría la emigración neta"
+    ],
+    "resultado": "Emigración neta de entre unas 800 y 3.200 personas, sin información sobre destinos ni motivos"
+  }
+}

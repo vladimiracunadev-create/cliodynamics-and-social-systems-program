@@ -1,0 +1,18 @@
+{
+  "pregunta": "¿Limita la capacidad de registrar información la escala de la cooperación?",
+  "conceptos": ["Registro y transmisión", "Procesamiento", "Autenticación", "Legibilidad"],
+  "mecanismo": ["Crecen las obligaciones que recordar", "La jerarquía reduce canales y añade niveles", "Cada nivel degrada la información", "El registro cotejable permite tramos mayores"],
+  "evidencia": "Administraciones con escritura, el khipu andino y bases comparadas como Seshat",
+  "limite": "No fija la dirección causal; escribir también hace más visible la complejidad",
+  "ejemplo": {
+    "titulo": "Costo informacional de gobernar 4.096 hogares tributarios ficticios",
+    "pasos": [
+      "Vigilancia mutua completa: 8.386.560 relaciones bilaterales",
+      "Jerarquía de tramo 8: cuatro niveles, 585 cargos y 4.680 canales",
+      "Con fidelidad 0,90 por traspaso, solo 65,6 % de las cifras llega intacta",
+      "Registro cotejado: tramo 64, dos niveles, 65 cargos y 98,0 % intactas",
+      "A 16,8 millones de hogares: 96,1 % con registro y 43,0 % con tramo 8 sin él"
+    ],
+    "resultado": "El registro compra menos niveles y más fidelidad, pero el cálculo no dice si causó el Estado o fue pagado por él"
+  }
+}

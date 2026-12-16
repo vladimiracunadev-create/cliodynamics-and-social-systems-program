@@ -1,0 +1,18 @@
+{
+  "pregunta": "¿El periodo, el quiebre o el ciclo está en los datos o en la manera de mirarlos?",
+  "conceptos": ["Resolución y ventana", "Punto de quiebre", "Sincronía", "Artefacto temporal"],
+  "mecanismo": ["El registro varía y la datación tiene error", "Se eligen ventana, escala y filtro", "Aparece un quiebre, ciclo o coincidencia", "Se comprueba si sobrevive a otros cortes"],
+  "evidencia": "Slutzky (1937), Nelson y Kang (1981) y pruebas de cambio estructural",
+  "limite": "Que un filtro pueda fabricar un patrón no demuestra que el patrón sea falso",
+  "ejemplo": {
+    "titulo": "Un quiebre frente a una tendencia en doce décadas ficticias de revueltas",
+    "pasos": [
+      "Modelo sin cambio: media 5,08 y suma de cuadrados 78,92",
+      "Mejor quiebre tras la década 6: medias 2,67 y 7,50; suma de cuadrados 8,83",
+      "Rival lineal: pendiente 0,633 y suma de cuadrados residual 21,64",
+      "Contraprueba: en la serie 1 a 12, sin quiebre, el buscador explica el 76 %",
+      "El corte coincide con la creación de una intendencia obligada a informar"
+    ],
+    "resultado": "Hay un escalón en el registro, pero esta fuente no distingue más revueltas de más informes"
+  }
+}

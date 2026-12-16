@@ -6,25 +6,25 @@
 
 **Caso del bloque:** ¿Puede explicarse cuantitativamente la crisis general del siglo XVII?
 
-- C001 · Introducción a la cliodinámica — 🚧 en desarrollo
-- C002 · Historia, cliometría y ciencias sociales — 🚧 en desarrollo
-- C003 · Periodización y escalas temporales — 🚧 en desarrollo
-- C004 · Causalidad histórica y mecanismos — 🚧 en desarrollo
-- C005 · Epistemología, falsación y predicción — 🚧 en desarrollo
-- C006 · Ética, enfoque humanista y pluralismo — 🚧 en desarrollo
-- C073 · De Ibn Jaldún a Turchin: genealogía de las leyes de la historia — 🚧 en desarrollo
+- [C001 · Introducción a la cliodinámica](B01-fundamentos-y-epistemologia/C001-introduccion-a-la-cliodinamica.md)
+- [C002 · Historia, cliometría y ciencias sociales](B01-fundamentos-y-epistemologia/C002-historia-cliometria-y-ciencias-sociales.md)
+- [C003 · Periodización y escalas temporales](B01-fundamentos-y-epistemologia/C003-periodizacion-y-escalas-temporales.md)
+- [C004 · Causalidad histórica y mecanismos](B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md)
+- [C005 · Epistemología, falsación y predicción](B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md)
+- [C006 · Ética, enfoque humanista y pluralismo](B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md)
+- [C073 · De Ibn Jaldún a Turchin: genealogía de las leyes de la historia](B01-fundamentos-y-epistemologia/C073-de-ibn-jaldun-a-turchin.md)
 
 ## [B02 · Fuentes, historia y datos](B02-fuentes-historia-y-datos/README.md)
 
 **Caso del bloque:** Reconstruir la población y el tributo de los Andes centrales entre fuentes coloniales
 
-- C007 · Fuentes primarias y secundarias — 🚧 en desarrollo
-- C008 · Seshat y codificación histórica — 🚧 en desarrollo
-- C009 · Paneles sociedad-tiempo — 🚧 en desarrollo
-- C010 · Valores faltantes y certeza — 🚧 en desarrollo
-- C011 · Territorios, mapas y fronteras — 🚧 en desarrollo
-- C012 · ETL, calidad y licencias — 🚧 en desarrollo
-- C074 · Proxies arqueológicos y paleodemográficos — 🚧 en desarrollo
+- [C007 · Fuentes primarias y secundarias](B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md)
+- [C008 · Seshat y codificación histórica](B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md)
+- [C009 · Paneles sociedad-tiempo](B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md)
+- [C010 · Valores faltantes y certeza](B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md)
+- [C011 · Territorios, mapas y fronteras](B02-fuentes-historia-y-datos/C011-territorios-mapas-y-fronteras.md)
+- [C012 · ETL, calidad y licencias](B02-fuentes-historia-y-datos/C012-etl-calidad-y-licencias.md)
+- [C074 · Proxies arqueológicos y paleodemográficos](B02-fuentes-historia-y-datos/C074-proxies-arqueologicos-y-paleodemograficos.md)
 
 ## [B03 · Matemáticas para sistemas sociales](B03-matematicas-para-sistemas-sociales/README.md)
 
@@ -58,12 +58,12 @@
 
 **Caso del bloque:** La transición demográfica chilena desde el siglo XIX
 
-- C025 · Demografía histórica — 🚧 en desarrollo
-- C026 · Estructura por edades — 🚧 en desarrollo
-- C027 · Urbanización y movilidad — 🚧 en desarrollo
-- C028 · Salud, epidemias y shocks — 🚧 en desarrollo
-- C029 · Trabajo, capital humano y empleo — 🚧 en desarrollo
-- C030 · Migración, recursos y adaptación — 🚧 en desarrollo
+- [C025 · Demografía histórica](B05-demografia-y-condiciones-materiales/C025-demografia-historica.md)
+- [C026 · Estructura por edades](B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md)
+- [C027 · Urbanización y movilidad](B05-demografia-y-condiciones-materiales/C027-urbanizacion-y-movilidad.md)
+- [C028 · Salud, epidemias y shocks](B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md)
+- [C029 · Trabajo, capital humano y empleo](B05-demografia-y-condiciones-materiales/C029-trabajo-capital-humano-y-empleo.md)
+- [C030 · Migración, recursos y adaptación](B05-demografia-y-condiciones-materiales/C030-migracion-recursos-y-adaptacion.md)
 
 ## [B06 · Economía histórica y fragilidad fiscal](B06-economia-historica-y-fragilidad-fiscal/README.md)
 
@@ -92,15 +92,15 @@
 
 **Caso del bloque:** Inglaterra y Francia modernas como prueba de la teoría estructural-demográfica
 
-- C043 · Teoría estructural-demográfica — 🚧 en desarrollo
-- C044 · Potencial de movilización popular — 🚧 en desarrollo
-- C045 · Sobreproducción de élites — 🚧 en desarrollo
-- C046 · Estrés estatal — 🚧 en desarrollo
-- C047 · Índices compuestos y sensibilidad — 🚧 en desarrollo
-- C048 · Críticas y alternativas teóricas — 🚧 en desarrollo
-- C082 · Ciclos seculares: fases agrarias de expansión, estanflación y crisis — 🚧 en desarrollo
-- C083 · La bomba de riqueza y la redistribución del ingreso — 🚧 en desarrollo
-- C084 · Estados Unidos y el pronóstico de 2010 para la década de 2020 — 🚧 en desarrollo
+- [C043 · Teoría estructural-demográfica](B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md)
+- [C044 · Potencial de movilización popular](B08-teoria-estructural-demografica/C044-potencial-de-movilizacion-popular.md)
+- [C045 · Sobreproducción de élites](B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md)
+- [C046 · Estrés estatal](B08-teoria-estructural-demografica/C046-estres-estatal.md)
+- [C047 · Índices compuestos y sensibilidad](B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md)
+- [C048 · Críticas y alternativas teóricas](B08-teoria-estructural-demografica/C048-criticas-y-alternativas-teoricas.md)
+- [C082 · Ciclos seculares: fases agrarias de expansión, estanflación y crisis](B08-teoria-estructural-demografica/C082-ciclos-seculares.md)
+- [C083 · La bomba de riqueza y la redistribución del ingreso](B08-teoria-estructural-demografica/C083-la-bomba-de-riqueza-y-la-redistribucion-del-ingreso.md)
+- [C084 · Estados Unidos y el pronóstico de 2010 para la década de 2020](B08-teoria-estructural-demografica/C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md)
 
 ## [B09 · Dinámica de sistemas y simulación](B09-dinamica-de-sistemas-y-simulacion/README.md)
 
@@ -160,13 +160,13 @@
 
 **Caso del bloque:** ¿Por qué cooperan sociedades de millones de personas?
 
-- C095 · Herencia cultural y modelos de transmisión — 🚧 en desarrollo
-- C096 · La ecuación de Price y la selección multinivel — 🚧 en desarrollo
-- C097 · Asabiya y la teoría de la frontera metaétnica — 🚧 en desarrollo
-- C098 · Religión, rituales y dioses moralizantes — 🚧 en desarrollo
-- C099 · Tecnología militar y difusión de innovaciones — 🚧 en desarrollo
-- C100 · Escritura, información y complejidad social — 🚧 en desarrollo
-- C101 · Normas, confianza y colapso de la cooperación — 🚧 en desarrollo
+- [C095 · Herencia cultural y modelos de transmisión](B13-evolucion-cultural-y-seleccion-multinivel/C095-herencia-cultural-y-modelos-de-transmision.md)
+- [C096 · La ecuación de Price y la selección multinivel](B13-evolucion-cultural-y-seleccion-multinivel/C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md)
+- [C097 · Asabiya y la teoría de la frontera metaétnica](B13-evolucion-cultural-y-seleccion-multinivel/C097-asabiya-y-la-teoria-de-la-frontera-metaetnica.md)
+- [C098 · Religión, rituales y dioses moralizantes](B13-evolucion-cultural-y-seleccion-multinivel/C098-religion-rituales-y-dioses-moralizantes.md)
+- [C099 · Tecnología militar y difusión de innovaciones](B13-evolucion-cultural-y-seleccion-multinivel/C099-tecnologia-militar-y-difusion-de-innovaciones.md)
+- [C100 · Escritura, información y complejidad social](B13-evolucion-cultural-y-seleccion-multinivel/C100-escritura-informacion-y-complejidad-social.md)
+- [C101 · Normas, confianza y colapso de la cooperación](B13-evolucion-cultural-y-seleccion-multinivel/C101-normas-confianza-y-colapso-de-la-cooperacion.md)
 
 ## [B14 · Guerra, revolución y colapso](B14-guerra-revolucion-y-colapso/README.md)
 

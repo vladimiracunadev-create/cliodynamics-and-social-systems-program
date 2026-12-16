@@ -1,0 +1,18 @@
+{
+  "pregunta": "¿Qué se puede afirmar sobre lo que ocurrió entre dos censos?",
+  "conceptos": ["Stock y flujo", "Ecuación compensadora", "Cobertura", "Transición demográfica"],
+  "mecanismo": ["Dos censos fijan el cambio entre stocks", "Los registros estiman nacimientos y muertes", "La migración se despeja por residuo", "El residuo absorbe todos los errores"],
+  "evidencia": "Identidad contable, reconstrucciones documentadas y series chilenas de largo plazo",
+  "limite": "Dos censos no identifican la migración ni la causa del crecimiento",
+  "ejemplo": {
+    "titulo": "Un saldo migratorio sin signo en Río Sintético, 1907-1920 (datos ficticios)",
+    "pasos": [
+      "Censos: 120.000 y 135.000 personas; crecimiento de 0,91 % anual",
+      "Registros crudos: crecimiento natural 18.000 y saldo migratorio -3.000",
+      "Coberturas de 80-95 % y 75-95 %: crecimiento natural entre 7.720 y 30.395",
+      "El saldo migratorio queda entre -15.395 y +7.280: incluye el cero",
+      "Con cobertura de defunciones de al menos 90 %, el saldo queda entre -15.395 y -1.609"
+    ],
+    "resultado": "El signo de la migración solo se determina con información adicional sobre el registro de defunciones"
+  }
+}

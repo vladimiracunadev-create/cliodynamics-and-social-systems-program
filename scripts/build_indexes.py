@@ -3,7 +3,8 @@ import json, re
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 M = json.loads((ROOT/"curriculum/manifest.json").read_text(encoding="utf-8"))
-PUB = json.loads((ROOT/"curriculum/estado.json").read_text(encoding="utf-8"))["publicados"]
+_E = json.loads((ROOT/"curriculum/estado.json").read_text(encoding="utf-8"))
+PUB = _E["publicados"]; GUIAS = _E.get("guias", [])
 def write(p, t): (ROOT/p).write_text(t, encoding="utf-8")
 idx = [f"# Malla del programa\n\n**{len(M['blocks'])} bloques · {len(M['classes'])} clases.** [← README principal](../README.md) · [Rutas de aprendizaje](../docs/RUTAS_DE_APRENDIZAJE.md) · [Guía del estudiante](../docs/GUIA_DEL_ESTUDIANTE.md)\n"]
 for b in M["blocks"]:
@@ -24,15 +25,7 @@ for b in M["blocks"]:
     ps = "\n\n".join(D["trata"])
     res = "\n".join(f"{n}. {x}" for n, x in enumerate(D["resultados"], 1))
     rie = "\n".join(f"- {x}" for x in D["riesgos"])
-    write(f"curriculum/{b['dir']}/README.md", f"""{nav}
-
-# {b['id']} · {b['title']}
-
-> *{D['lema']}*
-
-**{len(cs)} clases** · {'✅ publicado' if pub else '🚧 en desarrollo'} · [Laboratorio](../../labs/{b['id']}.md) · [Notebook](../../notebooks/{b['id']}.ipynb)
-
-## 🎯 De qué trata este bloque
+    short = f"""## 🎯 De qué trata este bloque
 
 {ps}
 
@@ -44,6 +37,23 @@ for b in M["blocks"]:
 
 {res}
 
+## ⚠️ Riesgos característicos
+
+{rie}
+
+## ✅ Para dar el bloque por cerrado
+
+- [ ] **Producto:** {D['cierre']}"""
+    long_ = (ROOT/f"curriculum/bloques/{b['id']}.md").read_text(encoding="utf-8").strip() if b["id"] in GUIAS else None
+    body = f"## 📚 Al terminar podrás\n\n{res}\n\n{long_}" if long_ else short
+    write(f"curriculum/{b['dir']}/README.md", f"""{nav}
+
+# {b['id']} · {b['title']}
+
+> *{D['lema']}*
+
+**{len(cs)} clases** · {'✅ publicado' if pub else '🚧 en desarrollo'} · [Laboratorio](../../labs/{b['id']}.md) · [Notebook](../../notebooks/{b['id']}.ipynb)
+
 ## 🗺️ Mapa del bloque
 
 ![Mapa del bloque {b['id']}](../../assets/diagramas/bloques/{b['id']}.svg)
@@ -53,17 +63,9 @@ for b in M["blocks"]:
 | ID | Clase | Evidencia |
 |---|---|---|
 {rows}
-Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_DE_EVIDENCIA.md).
+Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_DE_EVIDENCIA.md). Práctica del bloque: [laboratorio {b['id']}](../../labs/{b['id']}.md).
 
-## ⚠️ Riesgos característicos
-
-{rie}
-
-## ✅ Para dar el bloque por cerrado
-
-- [ ] Leíste las clases y resolviste los ejercicios antes de abrir las soluciones
-- [ ] Corriste el [laboratorio {b['id']}](../../labs/{b['id']}.md) y cambiaste al menos un supuesto
-- [ ] **Producto:** {D['cierre']}
+{body}
 
 ---
 

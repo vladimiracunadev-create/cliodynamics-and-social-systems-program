@@ -1,0 +1,343 @@
+<!-- nav -->
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C099 · Tecnología militar y difusión de innovaciones](../B13-evolucion-cultural-y-seleccion-multinivel/C099-tecnologia-militar-y-difusion-de-innovaciones.md) | [Bloque B13](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C101 · Normas, confianza y colapso de la cooperación →](../B13-evolucion-cultural-y-seleccion-multinivel/C101-normas-confianza-y-colapso-de-la-cooperacion.md) |
+<!-- /nav -->
+
+# C100 · Escritura, información y complejidad social
+
+> **Bloque:** [B13 · Evolución cultural y selección multinivel](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
+> **Estado de la evidencia:** `DEBATIDA` — la asociación entre sistemas de registro y sociedades grandes es fuerte, pero se discute si la escritura fue condición, consecuencia o una de varias tecnologías sustituibles, y el propio registro escrito sesga la medición.
+
+![Mapa de la clase C100](../../assets/diagramas/clases/C100.svg)
+
+## 🎯 Propósito
+
+Cooperar entre millones exige recordar quién debe qué a quién. Exige saber cuántos contribuyentes hay, qué parcela es de quién, qué se prometió hace veinte años, cuánto grano queda en un depósito a cientos de kilómetros y qué ordenó alguien que ya murió. Ninguna memoria individual sostiene eso. De ahí una tesis antigua y plausible: **la escala de la cooperación está limitada por la capacidad de almacenar, transmitir y procesar información**, y la escritura fue la tecnología que levantó ese límite.
+
+Esta clase somete la tesis a examen. Su decisión de investigación es doble. Por un lado, cómo medir capacidad informacional de una sociedad sin reducirla a la presencia de un alfabeto, algo que dejaría fuera al Estado inca y sobrevaloraría a sociedades con escritura confinada a unos pocos usos. Por otro, cómo razonar cuando **la variable explicativa es también el instrumento de observación**: sabemos más de las sociedades que escribieron, y sabemos más sobre su complejidad precisamente porque escribieron.
+
+La clase aporta herramientas concretas: una descomposición de la capacidad informacional en funciones, un cálculo elemental de cómo crecen los costos de coordinación con el tamaño y con la jerarquía, y una simulación que muestra cómo un índice de complejidad puede inflarse por mera observabilidad. Es el complemento informacional de C008 sobre codificación histórica y el antecedente de C120 sobre la medida sintética de complejidad.
+
+## 📋 Resultados de aprendizaje
+
+Al finalizar la clase podrás:
+
+1. **Descomponer** la capacidad informacional en registro, transmisión, procesamiento y autenticación, con indicadores para cada función.
+2. **Calcular** cómo cambian los canales de coordinación al pasar de una red completa a una jerarquía.
+3. **Evaluar** el caso del *khipu* como contraejemplo a la identificación entre escritura alfabética y administración compleja.
+4. **Contrastar** la tesis de la escritura como habilitadora con la tesis de la escritura como consecuencia y con la de la sustituibilidad.
+5. **Simular** el sesgo de observabilidad en la relación entre escritura y complejidad medida.
+6. **Criticar** la lectura de umbrales informacionales en series de complejidad a gran escala.
+7. **Diseñar** una codificación de capacidad informacional para un Estado latinoamericano.
+
+**Prerrequisitos:** Seshat y codificación histórica (C008), valores faltantes y certeza (C010), matrices y redes (C018) y Estado, instituciones y capacidad (C037).
+
+## 🧭 Agenda
+
+| Tramo | Actividad | Minutos |
+|---|---|---|
+| 1 | Caso de apertura: un imperio de cuerdas | 20 |
+| 2 | Conceptos: funciones informacionales y legibilidad | 25 |
+| 3 | Desarrollo: orígenes, mecanismo, medición, umbrales | 50 |
+| 4 | Ejemplo trabajado: el costo de coordinar | 25 |
+| 5 | Balance y lectura latinoamericana | 20 |
+| 6 | Cierre: encargo del taller | 10 |
+| Práctica | Simulación en Python y codificación | 120 |
+
+## 🏛️ Caso de apertura
+
+Hacia comienzos del siglo XVI, el Tawantinsuyu coordinaba poblaciones que las estimaciones sitúan en varios millones de personas, con un margen de incertidumbre amplio, a lo largo de un territorio que iba desde el actual sur de Colombia hasta Chile central. Organizaba turnos de trabajo, mantenía caminos y puentes, abastecía depósitos, movilizaba ejércitos y trasladaba poblaciones enteras. Lo hacía sin moneda general, sin vehículos de rueda y **sin un sistema de escritura sobre superficie del tipo que conocían Europa, China o Mesoamérica**.
+
+Lo que tenía era el *khipu*: cordeles anudados en que la posición, el tipo de nudo, el color, la torsión y la relación jerárquica entre cuerdas codificaban información. Que muchos *khipus* registran cantidades en una notación decimal posicional está establecido. Cuánto más registraban, y si algunos codificaban lenguaje, es materia de investigación activa; Gary Urton ha defendido que el sistema contenía oposiciones binarias capaces de sostener una codificación más rica que la numérica (Urton, 2003). Los especialistas en esos registros, los *khipukamayuq*, siguieron siendo consultados por autoridades coloniales, y Frank Salomon documentó en una comunidad de Huarochirí la conservación de cuerdas ligadas al gobierno local hasta tiempos muy recientes (Salomon, 2004).
+
+El caso rompe dos argumentos a la vez. Si la tesis es «sin escritura no hay Estado grande», el Tawantinsuyu es un contraejemplo, salvo que se amplíe la definición de escritura hasta incluirlo, movimiento que hay que hacer abiertamente. Y si la tesis es «la escritura es irrelevante, porque los incas no la tenían», el caso tampoco la sostiene, porque tenían **una tecnología de registro sofisticada, con especialistas, formación y auditoría**.
+
+Lo que el caso sugiere es cambiar la pregunta. En lugar de «¿tenían escritura?», preguntar qué funciones informacionales necesitaba resolver esa escala de cooperación, con qué combinación de soportes, personas y rutinas se resolvieron y a qué costo. Esa reformulación organiza toda la clase.
+
+## 🧩 Conceptos clave
+
+**Escritura.** En sentido estricto, sistema de signos gráficos que representa enunciados de una lengua; en sentido amplio, cualquier sistema convencional de registro visible o táctil. *Definición operacional:* se declara cuál de los dos sentidos se usa y se codifican por separado. *Contraejemplo:* una marca de alfarero que identifica al fabricante es notación, pero no permite registrar un enunciado nuevo; contarla como escritura en sentido estricto infla la variable.
+
+**Registro.** Función de conservar información fuera de la memoria de una persona, de modo recuperable más tarde. *Definición operacional:* existe un soporte que permite reconstruir un dato tras un lapso mayor que la permanencia en el cargo de quien lo produjo. *Contraejemplo:* un heraldo que repite de memoria un mensaje al día siguiente transmite, pero no constituye registro duradero por sí solo; un colegio de recitadores con verificación cruzada podría hacerlo.
+
+**Transmisión.** Función de mover información en el espacio con fidelidad suficiente. *Definición operacional:* tiempo típico entre centro y periferia y tasa de error o alteración. *Contraejemplo:* un archivo magnífico en la capital sin correos ni caminos tiene alto registro y baja transmisión.
+
+**Procesamiento.** Función de agregar, comparar y calcular con la información reunida. *Definición operacional:* existen productos derivados, como totales provinciales, balances o proyecciones, que no estaban en ningún registro primario. *Contraejemplo:* miles de contratos privados conservados no implican capacidad estatal de saber cuánto se comercia.
+
+**Autenticación.** Función de establecer que un registro proviene de quien dice provenir y no fue alterado. *Definición operacional:* hay sellos, firmas, duplicados, testigos o procedimientos de cotejo, y un foro donde impugnar. *Contraejemplo:* una lista tributaria que cualquier funcionario puede reescribir sin dejar huella informa, pero no sostiene compromisos.
+
+**Legibilidad.** Grado en que una autoridad puede ver a su población y su territorio en categorías manejables desde el centro, en el sentido de Scott (1998). *Definición operacional:* proporción de personas, parcelas o flujos identificables en registros centrales con categorías estandarizadas. *Contraejemplo:* una comunidad que conoce perfectamente sus derechos de agua por memoria y uso es informacionalmente rica e ilegible para el Estado.
+
+## 📖 Desarrollo
+
+### Origen intelectual: la gran división y sus críticos
+
+En 1963, Jack Goody e Ian Watt publicaron un ensayo de enorme influencia sobre las consecuencias de la alfabetización, donde atribuían a la escritura alfabética efectos profundos sobre la lógica, la historia crítica y la democracia griega (Goody y Watt, 1963). Goody desarrolló después una versión más institucional del argumento: la escritura transforma religión, economía, administración y derecho porque permite listas, contratos, archivos y normas descontextualizadas (Goody, 1986).
+
+La crítica fue vigorosa. Brian Street objetó lo que llamó un modelo autónomo de la alfabetización, que trata la lectoescritura como una técnica con efectos fijos, independiente de quién la controla, con qué fines y en qué relaciones de poder, y propuso un modelo ideológico (Street, 1984). La objeción es importante para la cliodinámica porque se traduce en una advertencia de modelación: **el coeficiente de la escritura no tiene por qué ser constante entre contextos**. La misma técnica puede ampliar la participación en un lugar y concentrar el poder en otro.
+
+En paralelo, la arqueología reconstruyó orígenes. En Mesopotamia, la escritura cuneiforme temprana emerge ligada a la contabilidad, y Denise Schmandt-Besserat defendió que desciende en parte de un sistema milenario de fichas de arcilla para contar bienes, tesis influyente y discutida en sus detalles (Schmandt-Besserat, 1992). En China, los testimonios tempranos abundantes son adivinatorios; en Mesoamérica tienen fuerte componente calendárico, dinástico y monumental. No hay una única función originaria de la que deducir el resto.
+
+### Mecanismo: por qué la información limitaría la escala
+
+El argumento puede formularse en tres pasos. Primero, los intercambios de información necesarios para coordinar crecen con el tamaño. En un grupo de $n$ personas donde todos deben saber algo de todos, el número de relaciones es $n(n-1)/2$, que crece con el cuadrado. Segundo, la jerarquía reduce ese número: si cada persona informa a un superior con un tramo de control acotado, los canales crecen aproximadamente de forma lineal, a cambio de añadir niveles. Tercero, cada nivel añade retraso, pérdida y oportunidades de manipulación, y el registro duradero con autenticación reduce esos tres costos.
+
+De ahí se siguen predicciones. Las técnicas de registro deberían volverse más valiosas cuando aumenta el número de niveles. Los Estados deberían invertir primero en registrar aquello cuya pérdida es más cara, típicamente obligaciones tributarias y laborales. Y debería existir sustitución parcial: donde falta un soporte, se gasta más en personas especializadas, en redundancia o en tramos de control más cortos.
+
+El argumento tiene también una cara política. El registro que permite a un gobernante vigilar a sus recaudadores le permite vigilar a sus súbditos. James Scott ha insistido en que la legibilidad es condición de la tributación, la conscripción y muchos abusos, y en que la simplificación que exige puede destruir conocimiento local del que dependía el funcionamiento real de las cosas (Scott, 1998). En términos del bloque, **la misma capacidad informacional puede sostener cooperación y extracción**.
+
+```mermaid
+flowchart TD
+    A[Mas poblacion bajo una autoridad] --> B[Mas obligaciones que recordar]
+    B --> C{Como se resuelve}
+    C --> D[Mas niveles jerarquicos]
+    C --> E[Soportes de registro]
+    C --> F[Especialistas de memoria]
+    D --> G[Retraso y manipulacion]
+    E --> H[Menor costo de cotejar]
+    F --> I[Dependencia de personas]
+    G --> E
+    H --> J[Mayor escala sostenible]
+    H --> K[Mayor capacidad extractiva]
+    E --> L[Mas huellas para el investigador]
+    L --> M[Complejidad medida mayor]
+```
+
+El último tramo del diagrama, de `E` a `M`, no es un efecto sobre la sociedad sino sobre nuestros datos. Conviene dibujarlo siempre.
+
+### Medición: de una casilla a cuatro funciones
+
+La manera habitual de incorporar la escritura a un panel histórico es una variable binaria o una escala ordinal corta. Es barata y destruye casi toda la información pertinente. Una alternativa es codificar por separado las cuatro funciones definidas arriba, con indicadores observables:
+
+| Función | Indicadores posibles | Fuente típica | Riesgo principal |
+|---|---|---|---|
+| Registro | Listas tributarias, catastros, *khipus* censales | Archivos, hallazgos, testimonios | Conservación diferencial del soporte |
+| Transmisión | Postas, correos, tiempos de viaje | Itinerarios, caminos, correspondencia | Confundir infraestructura con uso |
+| Procesamiento | Totales agregados, presupuestos, balances | Cuentas centrales | Documentos normativos sin ejecución |
+| Autenticación | Sellos, duplicados, escribanos, pleitos | Protocolos, expedientes | Sobrerrepresentar regímenes litigiosos |
+
+Con esta descomposición, el Tawantinsuyu puntúa alto en registro numérico, alto en transmisión por caminos y corredores, sustantivo en procesamiento y discutido en autenticación, en lugar de recibir un cero en «escritura». John Murra había mostrado mucho antes que comprender la economía política andina exige entender cómo se contabilizaban y movilizaban trabajo y bienes en sus propios términos (Murra, 1975).
+
+Un segundo problema de medición es la **difusión de usos**. Que existan escribas no dice cuántas transacciones pasan por escrito. Bruce Trigger, al comparar civilizaciones tempranas, muestra que la extensión social y funcional de la escritura variaba enormemente entre ellas, y que en muchas permaneció confinada a grupos reducidos (Trigger, 2003). Una variable de presencia trata como iguales a una sociedad con cien escribas de templo y a otra con notarios en cada villa.
+
+### Variantes: habilitadora, consecuencia o sustituible
+
+La tesis **habilitadora** dice que ciertas técnicas de registro son condición para superar un umbral de tamaño. Predice que la técnica precede al aumento de escala y que, sin ella o sin un sustituto funcional, las expansiones son inestables.
+
+La tesis de la **consecuencia** invierte la flecha. Las sociedades que ya son grandes generan la demanda, el excedente para mantener especialistas y los conflictos que hacen valioso escribir. Predice que la escritura aparece tras el crecimiento y que sus usos siguen a los problemas administrativos previos.
+
+La tesis de la **sustituibilidad** dice que lo que importa es la función y que existen varias tecnologías capaces de cumplirla. Predice heterogeneidad en los soportes entre Estados de tamaño parecido y regularidad en la presencia de *alguna* solución de registro. El caso andino es su mejor argumento. Su debilidad es el riesgo de infalsabilidad: si después de ver un Estado grande siempre se puede encontrar algún «sustituto», la tesis no prohíbe nada. Para darle contenido hay que fijar de antemano qué cuenta como solución.
+
+Las tres pueden ser ciertas en tramos distintos de una misma trayectoria. Por eso el diseño informativo compara **el orden temporal dentro de casos** y la respuesta a choques: qué ocurre con el tamaño administrable cuando se pierde una capacidad informacional, o cuando se adquiere una desde fuera por razones ajenas al crecimiento local.
+
+### Frontera: umbrales informacionales en la larga duración
+
+La versión cuantitativa más ambiciosa del argumento usa bases de datos globales. Turchin y colaboradores mostraron que un conjunto amplio de variables de organización social, que incluye sistemas de información, textos y dinero junto con población, territorio y jerarquías, se deja resumir en buena parte por un solo componente principal (Turchin et al., 2018). La interpretación y la construcción de esa medida son objeto de C120.
+
+Sobre esa línea, Shin y colaboradores propusieron que la evolución social del Holoceno muestra umbrales de escala y de procesamiento de información: en su lectura, hay tramos en que las sociedades crecen principalmente en tamaño hasta alcanzar un punto donde seguir requiere desarrollar capacidades informacionales, y otros en que predominan estas últimas (Shin et al., 2020). Es una hipótesis fértil porque predice una **secuencia alternante**, más precisa que una correlación.
+
+Las cautelas son tres. Primera, las variables informacionales forman parte del índice y son a la vez condición de que otras variables se observen, de modo que la estructura encontrada puede reflejar en parte la historia de la documentación. Segunda, los faltantes no son aleatorios, problema cuya gravedad en otra pregunta se estudia en C116. Tercera, las sociedades de la base no son independientes: los alfabetos, las cancillerías y los modelos administrativos se copiaron entre ellas. La frontera del campo consiste en construir modelos de observación explícitos que separen lo que una sociedad podía hacer de lo que nosotros podemos saber que hacía.
+
+## 🧮 Ejemplo trabajado
+
+![Ejemplo trabajado de C100](../../assets/diagramas/clases/C100-ejemplo.svg)
+
+Calcularemos el costo informacional de gobernar una provincia **ficticia** de 4.096 hogares tributarios bajo distintas soluciones. Es un modelo didáctico.
+
+**Paso 1. Sin jerarquía.** Si cada hogar debiera poder verificar el cumplimiento de cada otro, el número de relaciones bilaterales sería
+
+$$
+\frac{n(n-1)}{2}=\frac{4096\cdot4095}{2}=8.386.560 .
+$$
+
+Más de ocho millones. Ninguna comunidad de ese tamaño funciona por vigilancia mutua completa.
+
+**Paso 2. Jerarquía con tramo de control 8.** Agrupamos hogares de a 8 bajo un cabecilla, cabecillas de a 8 bajo un jefe, y así sucesivamente. Como $4096=8^4$, se necesitan cuatro niveles por encima de los hogares, con $512+64+8+1=585$ cargos. Los canales de informe son uno por cada unidad subordinada: $4096+512+64+8=4.680$. Pasamos de ocho millones de relaciones a menos de cinco mil canales.
+
+**Paso 3. El precio de los niveles.** Supongamos que en cada traspaso oral la cifra informada llega intacta con probabilidad 0,90, por error o por conveniencia de quien informa. Una cifra que sube cuatro niveles llega intacta con probabilidad
+
+$$
+0{,}90^4 \approx 0{,}656 .
+$$
+
+Aproximadamente **una de cada tres cifras llega alterada** a la cúspide.
+
+**Paso 4. Acortar la jerarquía.** Con tramo de control 64, bastan dos niveles ($64^2=4096$), con 65 cargos, y la fidelidad sube a $0{,}90^2=0{,}81$. Pero un jefe que debe recordar de memoria las obligaciones de 64 subordinados y detectar discrepancias está sobrecargado. Sin soporte de registro, ese tramo probablemente no es viable.
+
+**Paso 5. Introducir un registro autenticado.** Supongamos un soporte con duplicado (un *khipu* cotejado, una tablilla sellada o un libro con contrarregistro) que eleva la fidelidad por traspaso a 0,99 y permite tramos de 64. Con dos niveles,
+
+$$
+0{,}99^2\approx 0{,}980 ,
+$$
+
+y con 65 cargos en lugar de 585. La técnica compra simultáneamente menos funcionarios y más fidelidad.
+
+**Paso 6. Escalar.** Un imperio de $64^4\approx16{,}8$ millones de hogares necesita cuatro niveles con tramo 64 y obtiene fidelidad $0{,}99^4\approx0{,}961$. El mismo imperio con tramo 8 necesita ocho niveles ($8^8=64^4$) y, sin registro, entrega cifras intactas con probabilidad $0{,}90^8\approx0{,}430$. **Más de la mitad de la información tributaria llegaría alterada.**
+
+**Paso 7. Qué no muestra el cálculo.** No muestra que la técnica causara el imperio: un Estado que ya recauda mucho puede pagar mejores registros. Tampoco distingue entre soportes: cualquier combinación que logre 0,99 sirve, que es precisamente la tesis de la sustituibilidad. Y supone errores independientes; si los funcionarios coluden, el duplicado vale mucho menos.
+
+## 💻 Práctica en código
+
+El programa construye sociedades sintéticas con diez rasgos organizativos. La complejidad verdadera de cada una es la proporción de rasgos que posee, y **la escritura se asigna al azar, sin ninguna relación con esa complejidad**. Después, un investigador observa: cada rasgo presente queda atestiguado con probabilidad alta si la sociedad escribía y baja si no, y lo no atestiguado se codifica como ausente. Comparamos la diferencia de complejidad verdadera y la diferencia de complejidad medida entre sociedades con y sin escritura, para varias capacidades de detección.
+
+```python
+import random
+
+def media(xs):
+    return sum(xs) / len(xs)
+
+def experimento(detec_sin, detec_con=0.95, n=20000, rasgos=10, semilla=100):
+    rng = random.Random(semilla)
+    real = {True: [], False: []}
+    medida = {True: [], False: []}
+    for _ in range(n):
+        escribe = rng.random() < 0.5
+        k = sum(rng.random() < 0.6 for _ in range(rasgos))
+        p = detec_con if escribe else detec_sin
+        visto = sum(rng.random() < p for _ in range(k))
+        real[escribe].append(k / rasgos)
+        medida[escribe].append(visto / rasgos)
+    return (media(real[True]) - media(real[False]),
+            media(medida[True]) - media(medida[False]))
+
+print("deteccion sin escritura | brecha verdadera | brecha medida")
+for d in (0.30, 0.50, 0.70, 0.95):
+    verdad, obs = experimento(d)
+    print(f"{d:23.2f} | {verdad:+16.3f} | {obs:+13.3f}")
+```
+
+La columna de brecha verdadera se mantiene pegada a cero en todas las filas, porque así construimos el mundo. La brecha medida, en cambio, es grande cuando la detección sin escritura es de 0,30 (cerca de 0,39 en una escala de 0 a 1) y se reduce a medida que mejora la detección, hasta desaparecer cuando ambas probabilidades se igualan. Un investigador que corriera una regresión sobre la primera fila encontraría que la escritura se asocia con un aumento enorme de complejidad social, con un valor p diminuto y con veinte mil observaciones. Ningún aumento del tamaño muestral corregiría el resultado. Extiende el programa haciendo que la escritura tenga un efecto verdadero de 0,10 y estima ese efecto usando solo rasgos con huella material robusta, para los cuales la detección no dependa de textos.
+
+## ⚖️ Qué sostiene la evidencia y qué no
+
+**Tiene apoyo sólido** que los Estados grandes y duraderos han contado con alguna tecnología organizada de registro de obligaciones y recursos, mantenida por especialistas. Es sólido también que la escritura en sentido estricto se inventó de manera independiente en más de una región, con usos iniciales distintos.
+
+**Tiene apoyo moderado** que la capacidad informacional covaría con otras dimensiones de la organización social en bases comparadas. La magnitud de esa covariación está expuesta al sesgo de observabilidad que la práctica en código hace visible, de modo que no debe leerse como tamaño de efecto.
+
+**Está en disputa** la dirección causal entre registro y escala, el grado de sustituibilidad entre soportes y la existencia de umbrales informacionales bien definidos. Está en disputa también qué codificaban los *khipus* más allá de cantidades; cualquier afirmación categórica en uno u otro sentido excede la evidencia disponible.
+
+**Es exploratorio** aplicar medidas cuantitativas de capacidad de procesamiento de información a sociedades antiguas mediante índices compuestos. Los índices pueden orientar preguntas; todavía no miden bits.
+
+**No sostiene** que las sociedades sin escritura alfabética fueran menos inteligentes, menos históricas o incapaces de abstracción. La versión fuerte de la gran división fue criticada con razón. **No sostiene** que más información en manos del Estado equivalga a más cooperación: puede equivaler a más extracción, más conscripción y persecución más eficaz. Y **no sostiene** que la ausencia de documentos pruebe ausencia de administración.
+
+La mejor posición rival merece una formulación limpia. Un historiador de orientación política puede decir que el factor limitante nunca fue poder registrar, sino poder obligar: listas perfectas sin coerción ni legitimidad no recaudan nada, y ejércitos fuertes con registros mediocres recaudan mucho. La objeción es poderosa. Predice que mejoras exógenas de la tecnología de registro tendrán efectos pequeños donde la autoridad es débil, y esa es una predicción contrastable.
+
+## 🌎 Desde Chile y América Latina
+
+América Latina permite estudiar algo infrecuente: **el encuentro entre tecnologías de registro distintas dentro de un mismo aparato de gobierno**. Durante parte del periodo colonial temprano, declaraciones basadas en *khipus* fueron leídas ante funcionarios y vertidas a documentos alfabéticos en pleitos, visitas y tasaciones. Esos expedientes son a la vez fuente sobre el registro andino y producto de su traducción. Para un proyecto como el de B02 sobre población y tributo andinos, la cadena cuerda, lector, intérprete, escribano es parte del modelo de medición.
+
+El orden colonial e hispanoamericano hizo de la escritura una forma de poder con carácter propio. Ángel Rama describió una ciudad letrada: un grupo de administradores, juristas, clérigos y escritores cuyo control de la escritura los situaba como intermediarios indispensables entre la autoridad y una sociedad mayoritariamente no letrada (Rama, 1984). La tesis es un correctivo directo a la lectura puramente funcional, porque sugiere que un grupo puede tener interés en que la capacidad informacional sea alta **y esté mal distribuida**.
+
+Para Chile, la construcción de capacidad informacional estatal en los siglos XIX y XX es un objeto medible: censos de población de regularidad creciente, una oficina de estadística, registro civil desde la década de 1880, catastros, anuarios, padrones electorales y, después, cédula de identidad y sistemas tributarios con identificador único. Cada función de la clase tiene indicadores fechables por provincia. Eso permite preguntas concretas: si la llegada del registro civil o del telégrafo a un departamento precedió o siguió a cambios en recaudación, vacunación o conscripción. En territorio mapuche, la misma legibilidad estuvo ligada a la radicación en reducciones mediante títulos de merced y a la pérdida masiva de tierras, un recordatorio de que ser hecho legible puede ser el primer paso de ser despojado.
+
+## 🛠️ Taller y ejercicios
+
+**Taller (120 minutos, en parejas): la ficha de capacidad informacional.** Elijan un Estado latinoamericano y dos cortes temporales separados por unos cincuenta años. Construyan una ficha con las cuatro funciones, dos indicadores por función, valor en cada corte, fuente y grado de certeza. Luego redacten: (1) qué cambió más; (2) qué parte del cambio observado podría deberse a que se conserva mejor la documentación del segundo corte; (3) un choque externo entre ambos cortes que permitiera discutir dirección causal; (4) a quién benefició y a quién perjudicó el aumento de legibilidad. Intercambien la ficha con otra pareja, que debe encontrar un indicador que mida existencia normativa en lugar de uso efectivo.
+
+**Ejercicio 1 (básico).** Asigna cada elemento a registro, transmisión, procesamiento o autenticación: (a) un servicio de postas; (b) un presupuesto nacional con totales por ministerio; (c) un protocolo notarial; (d) un sello de cera en una real provisión.
+
+<details>
+<summary>Solución</summary>
+
+(a) Transmisión. (b) Procesamiento, porque los totales son información derivada. (c) Registro, con un componente importante de autenticación por la fe pública del notario. (d) Autenticación. Que (c) caiga en dos funciones es normal; la codificación debe permitirlo.
+
+</details>
+
+**Ejercicio 2 (básico-intermedio).** Una administración ficticia tiene $10^6$ hogares y tramo de control 10. ¿Cuántos niveles necesita sobre los hogares y con qué probabilidad llega intacta una cifra si la fidelidad por traspaso es 0,95?
+
+<details>
+<summary>Solución</summary>
+
+Se necesitan 6 niveles: seis divisiones sucesivas por 10 reducen $10^6$ hogares a una sola unidad. La probabilidad de llegada intacta es $0{,}95^6\approx0{,}735$. Algo más de una de cada cuatro cifras llega alterada, a pesar de una fidelidad por traspaso que parece alta.
+
+</details>
+
+**Ejercicio 3 (intermedio).** Formula una predicción que separe la tesis habilitadora de la tesis de la consecuencia para un Estado que pierde súbitamente su cuerpo de escribanos por una epidemia.
+
+<details>
+<summary>Solución</summary>
+
+La tesis habilitadora predice que, tras la pérdida, disminuye la capacidad de sostener la escala: cae la recaudación por habitante sobreviviente, se descentralizan funciones o se fragmenta el territorio, en mayor medida que lo atribuible a la caída general de población. La tesis de la consecuencia predice que los escribanos se reponen mientras persista la demanda y que la escala administrada cambia poco más allá del efecto demográfico. Hace falta un grupo de comparación con mortalidad similar y menor pérdida de personal letrado.
+
+</details>
+
+**Ejercicio 4 (intermedio-avanzado).** En la simulación, deduce analíticamente la brecha medida esperada cuando la detección es $d_c=0{,}95$ con escritura y $d_s=0{,}50$ sin ella, y cada rasgo está presente con probabilidad 0,6.
+
+<details>
+<summary>Solución</summary>
+
+La proporción medida esperada en cada grupo es la probabilidad de presencia por la de detección: $0{,}6\cdot0{,}95=0{,}57$ con escritura y $0{,}6\cdot0{,}50=0{,}30$ sin ella. La brecha esperada es $0{,}6(d_c-d_s)=0{,}27$, aunque la brecha verdadera es cero. La fórmula muestra que el sesgo es proporcional a la diferencia de detección y no depende del tamaño muestral.
+
+</details>
+
+**Ejercicio 5 (avanzado).** Con $N$ hogares, tramo de control $s$ y fidelidad por traspaso $f$, escribe la probabilidad de llegada intacta como función de $N$. Demuestra que es una función potencia de $N$ e interpreta el exponente.
+
+<details>
+<summary>Solución</summary>
+
+El número de niveles es $L=\ln N/\ln s$. La probabilidad de llegada intacta es
+
+$$
+f^{L}=\exp\!\left(\ln f\cdot\frac{\ln N}{\ln s}\right)=N^{\ln f/\ln s}.
+$$
+
+Como $\ln f<0$, el exponente es negativo y la fidelidad decae como potencia del tamaño. Mejorar $f$ acerca el exponente a cero y ampliar $s$ también. Con $f=0{,}90$ y $s=8$ el exponente es aproximadamente $-0{,}051$; con $f=0{,}99$ y $s=64$ es aproximadamente $-0{,}0024$, unas veinte veces menor en valor absoluto.
+
+</details>
+
+## ⚠️ Errores frecuentes
+
+**Codificar «escritura: sí o no».** La casilla mezcla notación contable, escritura monumental, administración cotidiana y alfabetización extendida. Casi ninguna hipótesis interesante se refiere a esa mezcla.
+
+**Usar el índice que contiene la variable explicativa.** Regresar un índice de complejidad que incluye sistemas de información sobre la presencia de escritura produce una asociación parcialmente por construcción. Hay que excluir los componentes compartidos.
+
+**Tratar lo no atestiguado como ausente.** Es el mecanismo de la simulación. Lo correcto es mantener el valor desconocido, modelar la detección o restringir el análisis a rasgos con huella independiente de los textos.
+
+**Leer normas como prácticas.** Una ordenanza que manda llevar libros prueba que alguien quiso que se llevaran. La capacidad se mide con libros llevados, cuentas cerradas y discrepancias resueltas.
+
+**Resolver el caso inca por definición.** Declarar que el *khipu* es escritura para salvar la tesis habilitadora, o que no lo es para refutarla, decide con palabras una pregunta empírica. Codificar por funciones evita la trampa.
+
+**Olvidar la economía política del archivo.** Lo que se registró fue lo que interesaba a quien mandaba registrar. Un archivo tributario rico informa poco sobre la cooperación que ocurría fuera de la vista fiscal.
+
+## ✅ Autoevaluación y rúbrica
+
+Responde por escrito antes de volver al texto:
+
+1. ¿Qué cuatro funciones componen la capacidad informacional en esta clase y por qué conviene separarlas?
+2. ¿Qué objetó Street al modelo autónomo de la alfabetización y qué implica para estimar un coeficiente?
+3. ¿Por qué la jerarquía resuelve un problema de canales y crea uno de fidelidad?
+4. Formula la tesis de la sustituibilidad de manera que prohíba alguna observación.
+5. Explica cómo puede aparecer una correlación fuerte entre escritura y complejidad medida en un mundo donde no hay ninguna relación verdadera.
+6. Da un caso latinoamericano en que aumentar la legibilidad estatal haya perjudicado a la población hecha legible.
+
+La ficha del taller se evalúa con esta rúbrica:
+
+| Criterio | Peso | Insuficiente | Logrado | Destacado |
+|---|---|---|---|---|
+| Cobertura funcional | 25 % | Solo alfabetización | Cuatro funciones | Cuatro funciones con indicadores de uso efectivo |
+| Fuentes y certeza | 25 % | Valores sin fuente | Fuente por valor | Fuente, certeza y desconocidos explícitos |
+| Sesgo de observación | 20 % | No se menciona | Se identifica | Se propone un análisis que lo acote |
+| Razonamiento causal | 20 % | Secuencia narrada | Choque identificado | Choque con grupo de comparación |
+| Economía política | 10 % | Ausente | Ganadores y perdedores | Ganadores, perdedores y fuente que lo documenta |
+
+## 📗 Lecturas y fuentes
+
+- Goody, J., Watt, I. (1963). *The Consequences of Literacy*. Comparative Studies in Society and History. — Versión fuerte de los efectos de la escritura. Leer preguntando qué se atribuye al alfabeto y qué a la sociedad griega.
+- Goody, J. (1986). *The Logic of Writing and the Organization of Society*. Cambridge University Press. — Versión institucional del argumento. Leer los capítulos sobre economía y sobre Estado.
+- Street, B. V. (1984). *Literacy in Theory and Practice*. Cambridge University Press. — Crítica del modelo autónomo. Leer la primera parte junto con Goody y Watt.
+- Schmandt-Besserat, D. (1992). *Before Writing*. University of Texas Press. — Tesis sobre fichas contables y origen del cuneiforme. Leer distinguiendo el corpus de la interpretación.
+- Trigger, B. G. (2003). *Understanding Early Civilizations: A Comparative Study*. Cambridge University Press. — Comparación sistemática de siete civilizaciones tempranas. Leer lo relativo a conocimiento y escritura, atendiendo a la difusión social de su uso.
+- Urton, G. (2003). *Signs of the Inka Khipu: Binary Coding in the Andean Knotted-String Records*. University of Texas Press. — Hipótesis sobre la estructura codificadora del *khipu*. Leer preguntando qué está demostrado y qué propuesto.
+- Salomon, F. (2004). *The Cord Keepers: Khipus and Cultural Life in a Peruvian Village*. Duke University Press. — Etnografía e historia de *khipus* comunitarios. Leer pensando en qué función informacional cumplían.
+- Murra, J. V. (1975). *Formaciones económicas y políticas del mundo andino*. Instituto de Estudios Peruanos. — Economía política andina en sus propios términos. Leer los ensayos sobre control vertical y sobre fuentes administrativas.
+- Rama, Á. (1984). *La ciudad letrada*. Ediciones del Norte. — La escritura como poder de un grupo intermediario. Leer preguntando quién gana con la escasez de alfabetización.
+- Scott, J. C. (1998). *Seeing Like a State: How Certain Schemes to Improve the Human Condition Have Failed*. Yale University Press. — Teoría de la legibilidad. Leer la primera parte antes de codificar catastros o censos.
+- Turchin, P., Currie, T. E., Whitehouse, H., et al. (2018). *Quantitative historical analysis uncovers a single dimension of complexity that structures global variation in human social organization*. Proceedings of the National Academy of Sciences. — Medida sintética con componentes informacionales. Leer primero la lista de variables que entran.
+- Shin, J., Price, M. H., Wolpert, D. H., et al. (2020). *Scale and information-processing thresholds in Holocene social evolution*. Nature Communications. — Hipótesis de umbrales alternantes. Leer preguntando qué le haría a la figura principal un modelo de observación.
+
+## 🔗 Navegación
+
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C099 · Tecnología militar y difusión de innovaciones](../B13-evolucion-cultural-y-seleccion-multinivel/C099-tecnologia-militar-y-difusion-de-innovaciones.md) | [Bloque B13](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C101 · Normas, confianza y colapso de la cooperación →](../B13-evolucion-cultural-y-seleccion-multinivel/C101-normas-confianza-y-colapso-de-la-cooperacion.md) |

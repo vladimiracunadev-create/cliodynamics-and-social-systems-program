@@ -1,0 +1,18 @@
+{
+  "pregunta": "¿Qué daño puede hacer un modelo de inestabilidad y en qué eslabón se evita?",
+  "conceptos": ["Falacia ecológica", "Silencio de archivo", "Riesgo inductivo", "Gobernanza de datos"],
+  "mecanismo": ["Un actor produce y conserva la fuente", "Se codifica con categorías situadas", "El índice orienta decisiones", "Las decisiones alteran el registro futuro"],
+  "evidencia": "Robinson (1950), Trouillot (1995) y Lum e Isaac (2016)",
+  "limite": "Una ficha ética no corrige un diseño malo ni vuelve equivalentes todas las lecturas",
+  "ejemplo": {
+    "titulo": "Cuatro provincias ficticias y una inferencia étnica falsa",
+    "pasos": [
+      "Los agregados muestran más tumultos donde hay más población indígena: de 3,8 % a 16,4 %",
+      "La recta ecológica extrapola 2,1 % frente a 23,1 %: once veces más",
+      "Dentro de cada provincia la tasa indígena es menor que la no indígena",
+      "En el conjunto del reino ambas tasas coinciden en 10,5 %",
+      "El contexto, mita y guarnición, eleva la participación de todos los habitantes"
+    ],
+    "resultado": "Los datos no sostienen mayor propensión indígena, y el padrón de procesados mezcla conducta y persecución"
+  }
+}

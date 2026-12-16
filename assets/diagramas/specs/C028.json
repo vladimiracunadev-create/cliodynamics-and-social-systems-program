@@ -1,0 +1,18 @@
+{
+  "pregunta": "¿Cuántas personas habrían muerto si la epidemia no hubiese ocurrido?",
+  "conceptos": ["Mortalidad en exceso", "Línea de base", "Desplazamiento", "Estandarización por edad"],
+  "mecanismo": ["El agente llega y encuentra exposición", "Susceptibilidad y respuesta modulan la muerte", "El registro anota una parte de los muertos", "El exceso se mide contra un contrafactual"],
+  "evidencia": "Registros vitales y líneas de base estacionales (Serfling, 1963; Chowell et al., 2014)",
+  "limite": "El exceso no mide la letalidad del agente ni identifica efectos políticos",
+  "ejemplo": {
+    "titulo": "Exceso de mortalidad en Puerto Lenga, junio a septiembre (datos ficticios)",
+    "pasos": [
+      "555 defunciones observadas contra 334 esperadas: exceso bruto de 221",
+      "Déficit de 45 muertes en octubre-diciembre: exceso neto de 176",
+      "Ajustar por 10 % más de población: el exceso bruto baja a 188",
+      "Cobertura de 90 % en años normales y 80 % en la crisis: el exceso sube a 286",
+      "Sobre 44.000 habitantes: entre 4,3 y 6,5 muertes en exceso por mil"
+    ],
+    "resultado": "Los mismos libros dan 188 o 286 muertes en exceso según población y cobertura: se reporta el abanico"
+  }
+}

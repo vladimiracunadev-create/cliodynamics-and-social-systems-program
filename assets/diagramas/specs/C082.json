@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Cuándo autoriza una serie histórica larga a hablar de un ciclo secular?",
+  "conceptos": ["Expansión", "Estanflación", "Crisis y depresión", "Endogeneidad"],
+  "mecanismo": ["Tierra abundante y población en crecimiento", "Saturación: salarios bajos y más élites", "Conflicto de élites, crisis y caída", "Depuración de élites y nueva expansión"],
+  "evidencia": "Movimientos seculares de población, precios y salarios en la Europa preindustrial",
+  "limite": "No establece periodicidad: suavizar o acumular ruido también produce ondas",
+  "ejemplo": {
+    "titulo": "Clasificar en fases ocho medios siglos de un reino ficticio con reglas previas",
+    "pasos": ["Fijar umbrales sobre crecimiento y salario antes de mirar la violencia", "Secuencia obtenida: E, E, S, S, C, D, D, E", "El salario cae uno o dos periodos antes del máximo demográfico", "Violencia codificada aparte: 0,33 en expansión y 5,0 en crisis", "Con umbral de crisis en -35 %, tres de ocho periodos quedan sin clasificar"],
+    "resultado": "Hay fases reconocibles sensibles a un umbral; con una sola crisis nada puede decirse de periodicidad"
+  }
+}

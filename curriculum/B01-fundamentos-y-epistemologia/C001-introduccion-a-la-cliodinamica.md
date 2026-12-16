@@ -1,0 +1,372 @@
+<!-- nav -->
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| Inicio del programa | [Bloque B01](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C002 · Historia, cliometría y ciencias sociales →](../B01-fundamentos-y-epistemologia/C002-historia-cliometria-y-ciencias-sociales.md) |
+<!-- /nav -->
+
+# C001 · Introducción a la cliodinámica
+
+> **Bloque:** [B01 · Fundamentos y epistemología](README.md) · **Nivel:** Inicial · **Duración:** 150 min + 120 min de práctica
+> **Estado de la evidencia:** `DEBATIDA` — la utilidad de formalizar hipótesis históricas está bien establecida, pero la existencia de regularidades generales de largo plazo y el alcance predictivo de la cliodinámica siguen en disputa entre historiadores, economistas y científicos sociales.
+
+![Mapa de la clase C001](../../assets/diagramas/clases/C001.svg)
+
+## 🎯 Propósito
+
+Esta es la primera clase del programa y tiene que responder una pregunta previa a todas las técnicas: **qué clase de cosa se hace cuando se hace cliodinámica, y cuándo vale la pena hacerla**. La palabra nombra un programa de investigación que intenta explicar procesos históricos de largo plazo —formación y quiebre de Estados, olas de guerra interna, expansiones y contracciones demográficas, crisis fiscales— construyendo modelos explícitos de sus mecanismos y contrastándolos con datos de muchas sociedades. Peter Turchin propuso el término y lo presentó a un público amplio en un ensayo breve en *Nature* (Turchin, 2008); el armazón teórico venía de antes (Turchin, 2003).
+
+La decisión de investigación que la clase habilita es la siguiente: **dada una explicación histórica formulada en prosa, decidir si puede convertirse en una hipótesis cuantitativa contrastable, qué habría que medir para ello y qué se perdería en la traducción**. No toda afirmación histórica merece ese tratamiento. Saber por qué un virrey tomó una decisión concreta en una semana concreta es un problema para el archivo y la interpretación. Saber si las sociedades agrarias con población creciente y tierra fija tienden a sufrir caídas del salario real es un problema donde contar, modelar y comparar aporta algo que la lectura de un solo caso no puede dar.
+
+A lo largo del bloque B01 trabajaremos con un caso conductor: *¿puede explicarse cuantitativamente la crisis general del siglo XVII?* En esta clase lo abrimos y aprendemos a descomponerlo. Al terminar deberías poder tomar un párrafo de un libro de historia, extraer de él variables, unidades, un mecanismo, al menos una explicación rival y una observación que haría perder credibilidad a la explicación original. Ese gesto, repetido con disciplina, es la mayor parte del oficio. Las ecuaciones llegan después.
+
+## 📋 Resultados de aprendizaje
+
+Al finalizar la clase podrás:
+
+1. **Definir** la cliodinámica por sus compromisos metodológicos y distinguirla de la filosofía especulativa de la historia y de la simple historia con gráficos.
+2. **Descomponer** una explicación histórica en fenómeno, unidad de análisis, variables, mecanismo y alcance.
+3. **Distinguir** entre una regularidad empírica, un mecanismo propuesto y un modelo formal de ese mecanismo.
+4. **Formular** dos hipótesis rivales sobre un mismo resultado, con predicciones que difieran en algún punto observable.
+5. **Ejecutar e interpretar** una comparación simple fuera de muestra entre dos modelos sobre datos sintéticos.
+6. **Identificar** circularidades, en particular las hipótesis que contienen el resultado en la definición de la causa.
+7. **Redactar** una ficha de hipótesis de una página para un problema histórico propio.
+
+**Prerrequisitos:** ninguno formal. Basta con aritmética, disposición a leer una tabla y haber ejecutado alguna vez un programa en Python. Las herramientas matemáticas se desarrollan en el bloque B03 y las estadísticas en el B04.
+
+## 🧭 Agenda
+
+| Tramo | Actividad | Minutos |
+|---|---|---|
+| 1 | Caso de apertura: un siglo en llamas y cinco explicaciones | 20 |
+| 2 | Conceptos: fenómeno, unidad, mecanismo, modelo, rival, alcance | 25 |
+| 3 | Desarrollo: origen, ciclo de trabajo, medición, variantes, frontera | 45 |
+| 4 | Ejemplo trabajado: dos hipótesis sobre la conflictividad de un reino ficticio | 30 |
+| 5 | Balance de evidencia y lectura desde Chile | 20 |
+| 6 | Cierre: presentación de la ficha de hipótesis | 10 |
+| Práctica | Programa en Python, taller y ejercicios | 120 |
+
+## 🏛️ Caso de apertura
+
+Entre aproximadamente 1618 y 1680 ocurrieron, en una franja muy ancha del mundo, demasiadas cosas graves. La Guerra de los Treinta Años devastó regiones enteras del Sacro Imperio. Cataluña y Portugal se levantaron contra la Monarquía Hispánica en 1640; Nápoles lo hizo en 1647. En las islas británicas hubo guerras civiles y un rey fue juzgado y decapitado en 1649. Francia atravesó la Fronda entre 1648 y 1653. En 1648 estalló la gran sublevación cosaca en la Mancomunidad polaco-lituana. En China, la dinastía Ming cayó en 1644 entre rebeliones, epidemias e invasión, y la conquista Qing se prolongó durante décadas. El Imperio otomano vivió deposiciones de sultanes, incluido el asesinato de Osmán II en 1622.
+
+La coincidencia llamó la atención de los historiadores de mediados del siglo XX. Eric Hobsbawm la leyó como una crisis general de la economía europea, un momento en la transición hacia el capitalismo (Hobsbawm, 1954). Hugh Trevor-Roper respondió que era ante todo una crisis de las relaciones entre sociedad y Estado, producida por cortes renacentistas costosas y parasitarias (Trevor-Roper, 1959). Jack Goldstone propuso una explicación estructural-demográfica: el crecimiento de la población habría presionado a la vez los precios, las finanzas estatales, la competencia entre élites y el nivel de vida popular (Goldstone, 1991). Geoffrey Parker amplió el foco al globo y otorgó un papel central al enfriamiento climático y a los fenómenos extremos, interactuando con decisiones políticas desastrosas (Parker, 2013). Y no faltan quienes dudan de que exista un objeto unitario que explicar: la etiqueta reuniría episodios distintos, seleccionados porque encajan (Dewald, 2008).
+
+Tenemos, entonces, cinco posiciones serias, sostenidas por historiadores competentes que leyeron en gran parte los mismos materiales. Haz el siguiente experimento antes de continuar. Imagina que mañana alguien descubre una región europea cuya población se mantuvo estable entre 1550 y 1630 y que, sin embargo, tuvo una rebelión mayor en la década de 1640. ¿A cuál de las cinco posiciones le hace daño ese descubrimiento? Imagina ahora una región con fuerte presión demográfica, malas cosechas y ninguna rebelión. ¿A cuál le hace daño esta otra? Si descubres que puedes acomodar ambos hallazgos dentro de cualquiera de las explicaciones añadiendo una cláusula, has tocado el problema central de la clase. Una explicación que sobrevive a todo resultado posible no nos ha dicho todavía qué debía ocurrir. La cliodinámica es, en su mejor versión, una manera de obligar a las explicaciones a decirlo.
+
+## 🧩 Conceptos clave
+
+**Fenómeno histórico (explanandum).** Es aquello que se quiere explicar, descrito de modo que pueda reconocerse su presencia y su ausencia. *Definición operacional:* una variable con regla de codificación, por ejemplo «número de años por década en que hubo, dentro del territorio de la entidad, un enfrentamiento armado interno con más de un umbral declarado de muertes». *Contraejemplo:* «la decadencia de España» no es todavía un fenómeno operacional, porque mezcla producto, recaudación, poder militar y juicio de valor, y cada componente puede moverse en una dirección distinta.
+
+**Unidad de análisis.** Es el tipo de entidad sobre la que se predica la hipótesis, junto con su ventana temporal. *Definición operacional:* cada fila de la tabla de datos puede nombrarse sin ambigüedad, como «Castilla, 1630–1639». *Contraejemplo:* una hipótesis que habla de «Europa» para la causa, de «Inglaterra» para el mecanismo y de «Londres» para la evidencia tiene tres unidades distintas y ninguna prueba.
+
+**Mecanismo.** Es una cadena de entidades y actividades que conecta la condición inicial con el resultado y que especifica por qué el paso siguiente sigue al anterior. *Definición operacional:* puede escribirse como una secuencia de eslabones, cada uno con alguna huella observable propia. *Contraejemplo:* «el descontento acumulado terminó por estallar» nombra el resultado con una metáfora hidráulica y no añade ningún eslabón.
+
+**Modelo.** Es una representación deliberadamente simplificada del mecanismo, con variables y reglas explícitas, de la que pueden derivarse consecuencias. *Definición operacional:* dos personas que reciben el modelo por escrito obtienen las mismas consecuencias para los mismos valores de entrada. *Contraejemplo:* un diagrama con quince cajas unidas por flechas sin signo ni magnitud es compatible con trayectorias opuestas; es un mapa de temas y todavía no un modelo.
+
+**Hipótesis rival.** Es una explicación alternativa del mismo fenómeno que predice algo diferente en al menos un punto observable. *Definición operacional:* existe una observación factible cuyo resultado cambiaría la credibilidad relativa de ambas. *Contraejemplo:* «fue la economía» frente a «fue la economía, mediada por la política» no constituye rivalidad si la segunda incluye a la primera como caso particular y no prohíbe nada adicional.
+
+**Alcance.** Es el conjunto de sociedades, periodos y condiciones para los que la hipótesis pretende valer. *Definición operacional:* se declara antes de mirar los casos de prueba, por ejemplo «sociedades agrarias con Estado, escasa emigración neta y cambio técnico lento». *Contraejemplo:* descubrir que la teoría falla en Holanda y decidir entonces que Holanda nunca estuvo dentro del alcance convierte una refutación en una nota al pie. Puede haber buenas razones para excluir un caso, pero deben ser independientes de su resultado.
+
+## 📖 Desarrollo
+
+### Origen intelectual: tres tradiciones que convergen
+
+La aspiración a encontrar regularidades en la historia es antigua y su genealogía ocupa la clase C073. Lo específico de la cliodinámica es la confluencia de tres tradiciones que se desarrollaron por separado durante buena parte del siglo XX.
+
+La primera es la **historia social y económica de larga duración**, que acostumbró a los historiadores a trabajar con precios, poblaciones, salarios y estructuras cuyo movimiento excede la vida de cualquier actor. Sin ese trabajo de archivo acumulado durante generaciones no habría nada que modelar. La segunda es la **historia cuantitativa y la cliometría**, que introdujeron estimación estadística, teoría explícita y razonamiento contrafactual; su trayectoria se estudia en C002. La tercera, menos familiar para un historiador, es la **modelización matemática de sistemas dinámicos** tal como se practica en ecología de poblaciones y epidemiología: sistemas de pocas variables que se afectan mutuamente, con retroalimentaciones y retardos, capaces de generar oscilaciones sin que ninguna causa externa oscile.
+
+Turchin venía de esa tercera tradición, pues era ecólogo de poblaciones. Su apuesta consistió en tomar teorías históricas existentes —la de Goldstone en primer lugar, pero también ideas de Ibn Jaldún sobre la cohesión de los grupos— y preguntar qué ocurre cuando se escriben como sistemas dinámicos (Turchin, 2003). Más tarde, junto a Sergey Nefedov, las contrastó con historias de caso de Inglaterra, Francia, Roma y Rusia (Turchin y Nefedov, 2009), y contribuyó a construir Seshat, una base de datos comparada que permite preguntas sobre cientos de entidades políticas (Turchin et al., 2018).
+
+Conviene notar lo que esta genealogía implica. La cliodinámica depende por completo del trabajo de los historiadores para sus datos y para buena parte de sus hipótesis. Lo que añade es un conjunto de exigencias sobre la forma en que se enuncian y se ponen a prueba. Cuando pretende sustituir al conocimiento especializado, suele producir sus peores resultados, como muestra el caso estudiado en C116.
+
+### El mecanismo del método: un ciclo de cinco pasos
+
+El trabajo cliodinámico puede describirse como un ciclo. Se parte de un fenómeno que presenta alguna regularidad aparente. Se formulan dos o más mecanismos capaces de producirlo. Se traducen a modelos que hagan predicciones diferenciales. Se contrastan esas predicciones con datos que no se usaron para construirlas. Y se revisa: se descarta, se restringe el alcance o se modifica el mecanismo, dejando registro del cambio.
+
+```mermaid
+flowchart TD
+    A[Fenomeno con regla de codificacion] --> B[Mecanismo principal en prosa]
+    A --> C[Mecanismo rival en prosa]
+    B --> D[Modelo M1 con variables y signos]
+    C --> E[Modelo M2 con variables y signos]
+    D --> F{Predicen algo distinto}
+    E --> F
+    F -->|No| G[Reformular hasta que difieran]
+    G --> B
+    F -->|Si| H[Contraste con casos no usados antes]
+    H --> I{Que ocurrio}
+    I -->|Falla M1| J[Descartar o restringir con razon independiente]
+    I -->|Falla M2| K[Conservar M1 de forma provisional]
+    I -->|Fallan ambos| L[Volver al fenomeno y a los datos]
+    J --> A
+    L --> A
+```
+
+El rombo central es el que más se salta en la práctica. Muchos trabajos construyen un solo modelo, lo ajustan a la serie que inspiró la idea y celebran el parecido. Ese procedimiento tiene un defecto lógico conocido: casi cualquier par de series con tendencia se parece. Joshua Epstein ha argumentado que modelar tiene muchos propósitos además de predecir —explicar, orientar la recolección de datos, exponer supuestos ocultos, mostrar qué es posible— (Epstein, 2008), y tiene razón. Pero cada propósito tiene su propio criterio de éxito, y un modelo que se presenta como evidencia de que un mecanismo *operó* en el pasado necesita haber corrido el riesgo de fallar frente a un competidor.
+
+### Medición: el salto entre el concepto y la celda
+
+Volvamos a la crisis del siglo XVII e intentemos medir la parte aparentemente más fácil de la explicación estructural-demográfica: la presión de la población. Para Inglaterra existe una de las mejores reconstrucciones disponibles para una sociedad preindustrial, hecha a partir de registros parroquiales por E. A. Wrigley y Roger Schofield, que sitúa la población en torno a 2,8 millones hacia 1541 y algo por encima de 5 millones hacia mediados del siglo XVII (Wrigley y Schofield, 1981). Incluso ahí las cifras dependen de supuestos sobre subregistro, sobre la representatividad de las parroquias y sobre el método de retroproyección, que ha sido objeto de crítica técnica. Para gran parte del resto del mundo en el mismo periodo, los márgenes de error son mucho mayores.
+
+Pero el problema más interesante viene después. «Presión demográfica» no es lo mismo que «población». El mecanismo malthusiano habla de la relación entre personas y capacidad de sostenerlas, que depende de tierra cultivable, técnica, acceso a importaciones y distribución. Un país puede duplicar su población sin aumentar la presión si crece su productividad. De modo que hay que elegir un indicador: salario real, renta de la tierra sobre salario, proporción de hogares sin tierra, estatura. Cada uno captura una cara distinta, tiene su propio proceso de registro y puede dar una datación diferente del «máximo de presión».
+
+Esta cadena —concepto, indicador, fuente, regla de codificación, celda— es donde se gana o se pierde la mayor parte de la validez de un estudio. El bloque B02 está dedicado a ella. Por ahora basta con una regla: **toda variable de un modelo cliodinámico debe poder remontarse hasta un tipo de documento o de resto material, y debe poder decirse quién tomó cada decisión intermedia**. Cuando esa remontada se interrumpe, la variable se rotula como supuesta.
+
+Existe además una trampa específica de este campo, la circularidad. Supón que se codifica la «sobreproducción de élites» de un reino consultando a especialistas que saben que ese reino tuvo una guerra civil, y que ellos, razonablemente, recuerdan las facciones nobiliarias que la protagonizaron. La causa habrá sido codificada con conocimiento del efecto. El ajuste posterior entre ambas variables medirá, en parte, la coherencia del relato retrospectivo. El remedio es cegar la codificación respecto del resultado cuando sea posible, usar indicadores fijados por reglas externas y, cuando nada de eso sea factible, declararlo.
+
+### Variantes: qué cuenta como cliodinámica
+
+Bajo el mismo nombre conviven al menos cuatro estilos de trabajo, que conviene no evaluar con la misma vara.
+
+El **modelado teórico** escribe sistemas dinámicos y estudia qué trayectorias pueden generar. Su producto típico es una proposición condicional: *si* los supuestos valen, *entonces* el sistema oscila con periodos de cierto orden. Se evalúa por la claridad y la robustez de la derivación, y por sí solo no dice que el pasado haya funcionado así. Es el asunto del bloque B09.
+
+El **contraste por estudios de caso estructurados** toma una teoría y recorre en detalle unas pocas sociedades preguntando si la secuencia de indicadores es la prevista. *Secular Cycles* es el ejemplo canónico (Turchin y Nefedov, 2009). Se evalúa por la seriedad con que se buscan discrepancias y por el tratamiento de la selección de casos.
+
+El **análisis comparado de gran N** usa paneles de muchas entidades políticas y técnicas estadísticas. Se evalúa por la calidad de la codificación, el manejo de datos faltantes y de la no independencia entre casos.
+
+El **pronóstico** toma un modelo y lo aplica hacia adelante. Turchin publicó en 2010 la expectativa de un pico de inestabilidad política en Estados Unidos hacia 2020 (Turchin, 2010), y diez años después evaluó ese pronóstico junto a Andrey Korotayev, concluyendo que se había cumplido en lo esencial (Turchin y Korotayev, 2020). Qué demuestra y qué no demuestra ese episodio se discute en C005 y, con detalle, en C084.
+
+Una cadena de inferencia puede atravesar los cuatro estilos, pero la fuerza de uno no se transfiere automáticamente a otro. Que un modelo sea matemáticamente elegante no mejora la codificación del panel. Que un pronóstico acierte una vez no valida cada eslabón del mecanismo.
+
+### Frontera: las objeciones que hay que saber contestar
+
+Quien se inicia en el campo debe conocer pronto sus mejores objeciones, porque orientan qué trabajo vale la pena hacer.
+
+La **objeción de la heterogeneidad** sostiene que las entidades comparadas no son instancias de un mismo tipo. «Estado» designa cosas demasiado distintas en el Egipto faraónico, en la Inglaterra de los Estuardo y en el Chile de Portales, y promediarlas produce regularidades del vocabulario. La respuesta parcial consiste en restringir alcances y en mostrar que los resultados sobreviven a definiciones alternativas.
+
+La **objeción de la reflexividad y la contingencia** señala que los actores aprenden, leen teorías sobre sí mismos y que acontecimientos pequeños pueden reorientar trayectorias grandes. Esto limita severamente la predicción de eventos. Limita menos las afirmaciones sobre cómo cambia la *frecuencia* de ciertos eventos bajo ciertas condiciones, del mismo modo que no poder predecir un incendio concreto no impide estudiar qué eleva el riesgo de incendio.
+
+La **objeción de los grados de libertad** es la más técnica y quizá la más seria. Con pocas sociedades, muchas variables candidatas, ventanas temporales elegibles y retardos ajustables, es fácil encontrar un modelo que encaje con el pasado. La única defensa conocida es disciplinar la búsqueda: hipótesis fijadas de antemano, datos reservados, análisis de sensibilidad y publicación de lo que no funcionó.
+
+Y está la **objeción de la irrelevancia**: cuando el resultado cuantitativo es robusto, suele ser algo que los historiadores ya sabían. A veces es cierto. Pero saber que la presión sobre la tierra importó en algunos lugares es distinto de saber cuánto importó, en comparación con qué y en qué proporción de los casos. La frontera productiva del campo está ahí: en preguntas donde dos relatos competentes discrepan sobre magnitudes o sobre generalidad.
+
+## 🧮 Ejemplo trabajado
+
+![Ejemplo trabajado de C001](../../assets/diagramas/clases/C001-ejemplo.svg)
+
+Haremos el ciclo completo en miniatura con un reino **ficticio**, al que llamaremos Lusaria. Todos los números que siguen son inventados para la clase.
+
+**Paso 1. El párrafo de partida.** Una monografía imaginaria afirma: «En Lusaria, la presión de la población sobre la tierra degradó el nivel de vida y multiplicó los tumultos rurales». De ahí extraemos la unidad (década, reino completo), el fenómeno (número de tumultos rurales registrados por década), la causa propuesta (índice de presión, medido como población sobre superficie cultivada, con base 1,00) y el mecanismo (más brazos por hectárea, salario menor, mayor disposición a la protesta).
+
+**Paso 2. El rival.** Una segunda lectura sostiene que los tumultos responden a malas cosechas, con independencia de la tendencia demográfica. Su variable es el número de años de cosecha deficiente en cada década, contado a partir de libros de diezmos imaginarios.
+
+Disponemos de ocho décadas:
+
+| Década | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| Presión (ficticio) | 1,00 | 1,10 | 1,20 | 1,30 | 1,40 | 1,50 | 1,60 | 1,70 |
+| Años malos (ficticio) | 1 | 3 | 2 | 4 | 2 | 1 | 5 | 2 |
+| Tumultos (ficticio) | 3 | 7 | 6 | 10 | 8 | 7 | 15 | 7 |
+
+**Paso 3. Dos modelos didácticos.** Reservamos las décadas 7 y 8 para la prueba y ajustamos con las seis primeras. Escribimos
+
+$$
+M_1:\; \hat y_t = a_1 + b_1 P_t, \qquad M_2:\; \hat y_t = a_2 + b_2 A_t,
+$$
+
+donde $P_t$ es presión y $A_t$ son años malos. Mínimos cuadrados con una variable da $b=\operatorname{cov}(x,y)/\operatorname{var}(x)$ y $a=\bar y - b\bar x$.
+
+Para $M_1$, con las décadas 1 a 6: $\bar P = 1{,}25$, $\bar y = 6{,}833$. La suma de productos centrados es $1{,}35$ y la suma de cuadrados de $P$ es $0{,}175$, de modo que $b_1 \approx 7{,}714$ y $a_1 \approx -2{,}810$.
+
+Para $M_2$: $\bar A = 2{,}167$. La suma de productos centrados es $10{,}167$ y la suma de cuadrados de $A$ es $6{,}833$, de modo que $b_2 \approx 1{,}488$ y $a_2 \approx 3{,}610$.
+
+**Paso 4. Predicciones fuera de muestra.** Para la década 7, con $P=1{,}60$ y $A=5$, $M_1$ predice $9{,}53$ tumultos y $M_2$ predice $11{,}05$. Para la década 8, con $P=1{,}70$ y $A=2$, $M_1$ predice $10{,}30$ y $M_2$ predice $6{,}59$. Lo observado fue 15 y 7.
+
+**Paso 5. Comparar errores.** El error absoluto medio es
+
+$$
+\text{MAE}_1=\frac{|15-9{,}53|+|7-10{,}30|}{2}\approx 4{,}38,\qquad
+\text{MAE}_2=\frac{|15-11{,}05|+|7-6{,}59|}{2}\approx 2{,}18.
+$$
+
+El modelo de cosechas se equivoca aproximadamente la mitad, pero subestima en unos cuatro tumultos el pico de la década 7. Si combinamos las dos variables —un tercer mecanismo, en el que la presión eleva el nivel de base y la mala cosecha produce el pico— podríamos hacerlo mejor. En ese relato, una misma mala cosecha produciría más tumultos en un reino ya presionado que en uno holgado.
+
+**Paso 6. Redactar la conclusión.** «En los datos ficticios de Lusaria, los años de mala cosecha anticipan mejor que la presión sola los tumultos de las dos décadas reservadas; el pico que ese modelo subestima ocurre con presión alta, lo que sugiere examinar un mecanismo combinado en datos nuevos». Obsérvese lo que la frase evita. No dice que la presión sea irrelevante, porque dos décadas no autorizan eso. No dice que el modelo combinado esté confirmado, porque se nos ocurrió *después* de ver la prueba, y esas dos décadas ya no sirven para evaluarlo. Y no dice nada sobre el siglo XVII real.
+
+## 💻 Práctica en código
+
+El programa repite el ejercicio anterior a mayor escala. Construye muchos reinos sintéticos en los que conocemos la verdad: los tumultos dependen a la vez de una tendencia de presión y de choques de cosecha. En cada reino ajusta tres modelos con las primeras décadas y los evalúa en las últimas. Incluye un cuarto competidor deliberadamente absurdo, una variable que también crece con el tiempo pero no tiene ninguna relación causal con los tumultos (piensa en el número de campanas de iglesia).
+
+```python
+import random
+
+def ajustar(X, y):
+    # minimos cuadrados con intercepto, por ecuaciones normales y eliminacion de Gauss
+    Z = [[1.0] + fila for fila in X]
+    k = len(Z[0])
+    A = [[sum(z[i] * z[j] for z in Z) for j in range(k)] +
+         [sum(z[i] * v for z, v in zip(Z, y))] for i in range(k)]
+    for i in range(k):
+        p = max(range(i, k), key=lambda r: abs(A[r][i]))
+        A[i], A[p] = A[p], A[i]
+        for r in range(k):
+            if r != i:
+                f = A[r][i] / A[i][i]
+                A[r] = [a - f * b for a, b in zip(A[r], A[i])]
+    return [A[i][k] / A[i][i] for i in range(k)]
+
+def mae(beta, X, y):
+    err = [abs(v - beta[0] - sum(b * x for b, x in zip(beta[1:], f))) for f, v in zip(X, y)]
+    return sum(err) / len(err)
+
+rng = random.Random(1)
+R, T, corte = 600, 30, 20
+modelos = {
+    "solo presion":        lambda p, a, c: [p],
+    "solo cosechas":       lambda p, a, c: [a],
+    "presion + cosechas":  lambda p, a, c: [p, a],
+    "solo campanas":       lambda p, a, c: [c],
+}
+dentro = {m: 0.0 for m in modelos}
+fuera = {m: 0.0 for m in modelos}
+for _ in range(R):
+    pres = [1 + 0.03 * t + rng.gauss(0, 0.03) for t in range(T)]
+    malo = [rng.randint(0, 5) for _ in range(T)]
+    camp = [10 + 0.8 * t + rng.gauss(0, 1.5) for t in range(T)]
+    y = [1 + 8 * p + 1.5 * a + rng.gauss(0, 1.5) for p, a in zip(pres, malo)]
+    for nombre, f in modelos.items():
+        X = [f(p, a, c) for p, a, c in zip(pres, malo, camp)]
+        beta = ajustar(X[:corte], y[:corte])
+        dentro[nombre] += mae(beta, X[:corte], y[:corte]) / R
+        fuera[nombre] += mae(beta, X[corte:], y[corte:]) / R
+
+print(f"{'modelo':22s} {'MAE dentro':>10s} {'MAE fuera':>10s}")
+for m in modelos:
+    print(f"{m:22s} {dentro[m]:10.2f} {fuera[m]:10.2f}")
+```
+
+Lee la tabla por filas. El modelo con presión y cosechas, que coincide con el proceso generador, tiene el menor error tanto dentro como fuera de la muestra. Los modelos de una sola variable se equivocan más, cada uno por una razón distinta: al de presión le faltan los picos y al de cosechas le falta la tendencia. La fila de las campanas es la lección principal. Como la variable crece con el tiempo igual que la presión, obtiene un ajuste parecido al del modelo de presión sin tener ninguna conexión causal con el resultado. **Un buen encaje con una serie con tendencia distingue muy mal entre mecanismos.** La validación fuera de muestra ayuda, pero tampoco la elimina: mientras la tendencia continúe, las campanas seguirán «prediciendo».
+
+Prueba dos modificaciones. Haz que la presión deje de crecer a partir de la década 20 mientras las campanas siguen aumentando, y observa qué fila se derrumba: has creado un caso crítico que separa a los rivales. Después reduce `corte` a 8 y comprueba cómo el modelo verdadero pierde parte de su ventaja cuando hay pocos datos para estimar dos coeficientes.
+
+## ⚖️ Qué sostiene la evidencia y qué no
+
+**Sostiene con firmeza** que formalizar una explicación histórica revela supuestos que la prosa oculta. Este es un resultado sobre el método y puede comprobarse con cualquier argumento: al escribir variables, signos y unidades aparecen preguntas sobre magnitudes, retardos y alcance que el texto original no contestaba. También está bien establecido que existen regularidades materiales amplias en sociedades agrarias preindustriales, como la relación entre crecimiento demográfico con técnica estancada y presión a la baja sobre los salarios reales en varios episodios europeos, aunque su intensidad y sus excepciones se discuten.
+
+**Sostiene moderadamente** que la coincidencia de desórdenes en el siglo XVII no es solo un artefacto de la mirada europea. El trabajo comparado documenta crisis graves en regiones muy separadas (Parker, 2013), y hay investigación cuantitativa que asocia enfriamiento, precios y crisis humanas en Europa preindustrial (Zhang et al., 2011). La asociación no fija el mecanismo, y la selección de qué cuenta como crisis sigue pesando.
+
+**Es materia de debate** casi todo lo que hace interesante a la versión fuerte del programa: que existan ciclos seculares con una estructura causal común, que la teoría estructural-demográfica los explique mejor que sus rivales y que los índices construidos para medirla capturen sus conceptos. Los estudios de caso favorables fueron en buena parte elaborados por quienes proponen la teoría, con amplio margen en la elección de indicadores. Los historiadores críticos de la noción de crisis general señalan que la etiqueta misma condiciona qué se busca (Dewald, 2008), y los historiadores económicos discrepan sobre cuán general fue la contracción, que convivió con el dinamismo de la economía neerlandesa e inglesa (de Vries, 2009).
+
+**Es exploratorio** el uso del marco para pronosticar la inestabilidad de sociedades contemporáneas. Hay un pronóstico publicado de antemano que puede considerarse razonablemente acertado, y un solo acierto de un evento de base incierta, evaluado por sus propios autores, es evidencia débil sobre la capacidad general del método.
+
+**No sostiene** que la historia tenga leyes deterministas, que sea posible predecir revoluciones concretas con fecha y lugar, ni que la ausencia de formalización invalide el trabajo de un historiador. Tampoco sostiene la proposición inversa, que la singularidad de cada caso impida toda comparación sistemática: quien dice «esta crisis fue excepcionalmente grave» ya ha hecho una comparación.
+
+## 🌎 Desde Chile y América Latina
+
+El caso conductor tiene una versión americana que es, en sí misma, una lección de método. A mediados del siglo XX, Woodrow Borah propuso que la Nueva España había vivido un «siglo de depresión», ligado al colapso demográfico indígena y a la escasez de trabajo (Borah, 1951). La tesis encajaba bien con la idea de una crisis general. Tres décadas después, John TePaske y Herbert Klein examinaron las cuentas de las cajas reales y concluyeron que la depresión, tal como se había descrito, era difícil de sostener con esas fuentes (TePaske y Klein, 1981). Para el Perú, el trabajo de Kenneth Andrien mostró un cuadro en que la crisis de la hacienda virreinal convivía con diversificación de la economía regional (Andrien, 1985). La pregunta «¿hubo crisis?» resultó depender de **crisis de qué, medida con qué y para quién**: población indígena, recaudación remitida a la metrópoli y producción local no tienen por qué moverse juntas.
+
+El mecanismo demográfico, además, corre en América en dirección distinta que en Europa. Donde el marco malthusiano europeo parte de demasiada gente para la tierra, gran parte de la América española partía de una catástrofe poblacional por epidemias, guerra y explotación. Aplicar sin más un modelo de presión demográfica creciente a los Andes del siglo XVII sería un error de alcance.
+
+Para Chile, el siglo incluye la guerra de Arauco, la dependencia del situado enviado desde Lima y el terremoto del 13 de mayo de 1647, que destruyó Santiago. Álvaro Jara estudió la relación entre guerra, trabajo indígena y organización de la sociedad colonial (Jara, 1971). Un ejercicio valioso para estudiantes chilenos es preguntar qué predice una teoría estructural-demográfica para una frontera militarizada, subsidiada desde fuera, donde una parte decisiva de la población relevante, la sociedad mapuche independiente, no estaba sometida al Estado cuya estabilidad se quiere explicar.
+
+## 🛠️ Taller y ejercicios
+
+**Taller (120 minutos, en grupos de tres): la ficha de hipótesis.** Cada grupo elige un párrafo explicativo de un libro de historia que conozca y produce una ficha de una página con siete campos: (1) cita exacta de la afirmación original con su fuente; (2) fenómeno, con regla de codificación; (3) unidad de análisis y ventana; (4) mecanismo en cuatro eslabones, cada uno con una huella observable; (5) una hipótesis rival enunciada de modo que su autor la firmaría; (6) una observación que separaría ambas; (7) alcance y dos casos que quedan fuera, con la razón. Al final, los grupos rotan las fichas. Quien recibe una ficha ajena tiene quince minutos para inventar un resultado empírico que la hipótesis principal no pueda acomodar. Si no lo consigue, la ficha vuelve a sus autores para endurecerla.
+
+**Ejercicio 1 (básico).** Clasifica cada enunciado como fenómeno, mecanismo o modelo: (a) «el número de motines de subsistencia por década en Castilla»; (b) «$y_t = a + bP_t$, con $b>0$»; (c) «al encarecerse el pan, los hogares sin tierra destinan casi todo su ingreso a comer y pierden poco al arriesgarse a protestar».
+
+<details>
+<summary>Solución</summary>
+
+(a) Es un fenómeno, y para ser operacional necesita además la regla que define «motín de subsistencia» y el tipo de fuente. (b) Es un modelo: fija forma funcional y signo, sin decir por qué la relación existiría. (c) Es un mecanismo: nombra actores, una situación y una razón para el paso de la condición a la conducta. Nótese que (c) sugiere huellas propias, como la composición social de los participantes, que (b) no menciona.
+
+</details>
+
+**Ejercicio 2 (básico-intermedio).** Detecta la circularidad: «Los Estados con baja legitimidad son más propensos a sufrir rebeliones. Medimos la baja legitimidad por la disposición de sectores amplios de la población a levantarse contra la autoridad». Propón un indicador que la evite.
+
+<details>
+<summary>Solución</summary>
+
+El indicador de la causa es el propio resultado, de modo que la asociación está garantizada por definición. Alternativas menos circulares, medidas antes de la ventana de la rebelión: retrasos o fracasos en la recaudación de un impuesto votado, frecuencia de sustitución de funcionarios provinciales, proporción de sentencias judiciales no ejecutadas o disputas sucesorias abiertas. Ninguna es perfecta, pero todas pueden tomar un valor alto sin que haya rebelión después.
+
+</details>
+
+**Ejercicio 3 (intermedio).** Con los datos de Lusaria, calcula la predicción de $M_1$ y $M_2$ para una década hipotética 9 con $P=1{,}80$ y $A=0$, usando los coeficientes estimados en la clase. ¿Por qué esa década sería especialmente informativa?
+
+<details>
+<summary>Solución</summary>
+
+$M_1$ predice $-2{,}810+7{,}714\cdot 1{,}80\approx 11{,}08$ tumultos y $M_2$ predice $3{,}610+1{,}488\cdot 0\approx 3{,}61$. Es informativa porque los rivales discrepan por un factor cercano a tres: máxima presión y ninguna mala cosecha. Las observaciones más valiosas para elegir entre hipótesis son aquellas donde sus variables se desacoplan, mucho más que aquellas donde todo es alto a la vez.
+
+</details>
+
+**Ejercicio 4 (intermedio-avanzado).** Un colega presenta un modelo que explica las rebeliones de 1640–1652 en siete países europeos. Los siete fueron elegidos porque tuvieron rebeliones importantes. Explica qué puede y qué no puede concluir, y diseña la ampliación mínima de la muestra que corregiría el problema.
+
+<details>
+<summary>Solución</summary>
+
+Puede describir qué tenían en común los casos con rebelión, pero no puede afirmar que esos rasgos eleven la probabilidad de rebelión, porque no sabe si estaban igualmente presentes en países sin ella. Es selección por la variable dependiente. La ampliación mínima consiste en definir de antemano una población de entidades elegibles (por ejemplo, todas las unidades políticas europeas sobre cierto tamaño en 1630) e incluir las que no tuvieron rebelión mayor en la ventana, midiendo en ellas los mismos predictores con la misma regla.
+
+</details>
+
+**Ejercicio 5 (avanzado).** Escribe un mecanismo estructural-demográfico y uno climático para la crisis del XVII, cada uno en cuatro eslabones, y propón dos observaciones: una que ambos predigan igual y otra que los separe.
+
+<details>
+<summary>Solución</summary>
+
+Estructural-demográfico: crecimiento de población durante décadas; caída del salario real y aumento de aspirantes a cargos; dificultades fiscales por precios altos; coalición de élites descontentas con movilización popular. Climático: serie de veranos fríos o sequías; cosechas fallidas; alza brusca de precios y mortalidad; desborde de la capacidad de socorro y protesta. Ambos predicen precios altos antes de muchas rebeliones, de modo que esa observación no sirve para elegir. Los separa el horizonte: el primero exige deterioro sostenido durante décadas y señales específicas entre élites, mientras que el segundo predice que regiones con igual trayectoria demográfica y distinta exposición climática diverjan en el momento del estallido. Una comparación entre regiones pareadas por demografía y distintas en clima sería informativa. También cabe una versión combinada, que debe enunciar qué prohíbe para no volverse irrefutable.
+
+</details>
+
+## ⚠️ Errores frecuentes
+
+**Confundir cuantificar con explicar.** Poner una serie en un gráfico describe su movimiento. La explicación empieza cuando se propone qué la mueve y se dice qué debería verse si la propuesta fuera falsa.
+
+**Trabajar sin rival.** Un modelo evaluado en solitario casi siempre parece bueno. La pregunta útil es comparativa: mejor que qué. Como mínimo, todo modelo debe competir con una línea base ingenua, por ejemplo «la próxima década será como la anterior».
+
+**Elegir los casos por el resultado.** Reunir crisis famosas y buscar sus antecedentes comunes produce listas convincentes de causas que quizá estaban igual de presentes donde no pasó nada.
+
+**Leer el nombre de la variable en lugar de su construcción.** Una columna llamada «legitimidad» puede contener años de reinado, juicio de un codificador o frecuencia de motines. Antes de interpretar un coeficiente hay que abrir la regla de codificación.
+
+**Tomar el ajuste por confirmación.** Dos series con tendencia se parecen por tener tendencia, como mostraron las campanas de la práctica. El parecido visual entre una curva simulada y una histórica es el punto de partida de una prueba.
+
+**Responder a toda anomalía con una cláusula nueva.** Modificar una teoría ante un fallo es legítimo. Hacerlo sin registrar la modificación y sin buscar casos nuevos para la versión modificada la vuelve irrefutable por acumulación.
+
+## ✅ Autoevaluación y rúbrica
+
+Responde por escrito, sin consultar la clase:
+
+1. ¿Qué distingue a un mecanismo de una correlación acompañada de un relato?
+2. ¿Por qué la variable «campanas» de la práctica obtenía un ajuste aceptable, y qué tipo de observación la habría desenmascarado?
+3. Da un ejemplo de hipótesis circular sobre un periodo histórico que conozcas y repárala.
+4. ¿En qué sentido la discusión entre Borah y TePaske y Klein es una discusión sobre el explanandum antes que sobre la causa?
+5. ¿Cuál de las cuatro variantes del trabajo cliodinámico te parece más vulnerable a la objeción de los grados de libertad? Justifica.
+6. Enuncia una pregunta histórica para la que la cliodinámica sería una mala herramienta y explica por qué.
+
+La ficha de hipótesis del taller se evalúa con esta rúbrica:
+
+| Criterio | Peso | Insuficiente | Logrado | Destacado |
+|---|---|---|---|---|
+| Fenómeno y unidad | 20 % | Concepto sin regla de codificación | Regla y unidad explícitas | Discute además el proceso de registro de la fuente |
+| Mecanismo | 25 % | Metáfora o lista de factores | Cuatro eslabones conectados | Cada eslabón tiene una huella observable propia |
+| Hipótesis rival | 25 % | Ausente o caricaturizada | Rival seria y diferenciada | Identifica la observación que mejor separa ambas |
+| Alcance | 15 % | Universal por defecto | Alcance declarado | Exclusiones justificadas con independencia del resultado |
+| Prudencia en la conclusión | 15 % | Afirma causalidad | Distingue asociación y causa | Precisa qué dato adicional cambiaría la conclusión |
+
+## 📗 Lecturas y fuentes
+
+- Turchin, P. (2008). *Arise 'cliodynamics'*. Nature. — El manifiesto breve del programa. Leer entero, preguntando qué cuenta el autor como prueba de una teoría histórica.
+- Turchin, P. (2003). *Historical Dynamics: Why States Rise and Fall*. Princeton University Press. — El armazón teórico. Empezar por los capítulos iniciales sobre el enfoque y fijarse en cómo una teoría verbal se vuelve un modelo.
+- Turchin, P., Nefedov, S. A. (2009). *Secular Cycles*. Princeton University Press. — Contraste por estudios de caso. Leer la introducción y el capítulo inglés con la pregunta de qué observación habría contado en contra.
+- Turchin, P., Currie, T. E., Whitehouse, H., et al. (2018). *Quantitative historical analysis uncovers a single dimension of complexity that structures global variation in human social organization*. Proceedings of the National Academy of Sciences. — Ejemplo de análisis comparado de gran N. Leer los métodos preguntando quién codificó qué.
+- Goldstone, J. A. (1991). *Revolution and Rebellion in the Early Modern World*. University of California Press. — La explicación estructural-demográfica de la crisis del XVII. Empezar por el planteamiento del problema y su discusión de explicaciones rivales.
+- Parker, G. (2013). *Global Crisis: War, Climate Change and Catastrophe in the Seventeenth Century*. Yale University Press. — La síntesis global con énfasis climático. Leer la introducción y un capítulo regional, distinguiendo coincidencia de mecanismo.
+- Trevor-Roper, H. R. (1959). *The General Crisis of the Seventeenth Century*. Past & Present. — La versión política del debate. Leer preguntando qué indicador haría observable su tesis sobre el coste de las cortes.
+- Hobsbawm, E. J. (1954). *The General Crisis of the European Economy in the 17th Century*. Past & Present. — La versión económica y marxista. Útil para ver cómo la teoría de partida decide qué cuenta como síntoma.
+- de Vries, J. (2009). *The economic crisis of the seventeenth century after fifty years*. Journal of Interdisciplinary History. — Balance crítico desde la historia económica. Leer preguntando para quién y dónde hubo contracción.
+- Dewald, J. (2008). *Crisis, chronology, and the shape of European social history*. The American Historical Review. — Examen de la categoría misma de crisis general. Leer como objeción al explanandum.
+- Epstein, J. M. (2008). *Why model?*. Journal of Artificial Societies and Social Simulation. — Catálogo de propósitos del modelado distintos de la predicción. Leer antes de evaluar cualquier modelo por su capacidad de pronosticar.
+- Wrigley, E. A., Schofield, R. S. (1981). *The Population History of England, 1541-1871: A Reconstruction*. Edward Arnold. — Modelo de reconstrucción demográfica con métodos a la vista. Consultar cómo se pasa del registro parroquial a la serie nacional.
+- Zhang, D. D., Lee, H. F., Wang, C., et al. (2011). *The causality analysis of climate change and large-scale human crisis*. Proceedings of the National Academy of Sciences. — Intento cuantitativo de la vía climática. Leer preguntando qué permite concluir un análisis de series agregadas.
+- Turchin, P. (2010). *Political instability may be a contributor in the coming decade*. Nature. — El pronóstico publicado de antemano. Identificar variable, lugar y horizonte.
+- Turchin, P., Korotayev, A. (2020). *The 2010 structural-demographic forecast for the 2010–2020 decade: A retrospective assessment*. PLoS ONE. — Evaluación posterior hecha por los propios autores. Leer pensando qué habría contado como fallo.
+- Borah, W. (1951). *New Spain's Century of Depression*. University of California Press. — Formulación clásica de la crisis novohispana. Leer junto con su crítica fiscal.
+- TePaske, J. J., Klein, H. S. (1981). *The seventeenth-century crisis in New Spain: Myth or reality?*. Past & Present. — La impugnación desde las cuentas de las cajas reales. Preguntar qué mide y qué no mide la recaudación.
+- Andrien, K. J. (1985). *Crisis and Decline: The Viceroyalty of Peru in the Seventeenth Century*. University of New Mexico Press. — El caso peruano. Leer distinguiendo crisis de la hacienda y crisis de la economía.
+- Jara, A. (1971). *Guerra y sociedad en Chile*. Editorial Universitaria. — Guerra de Arauco y trabajo indígena. Punto de partida para discutir el alcance del marco en el Chile colonial.
+
+## 🔗 Navegación
+
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| Inicio del programa | [Bloque B01](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C002 · Historia, cliometría y ciencias sociales →](../B01-fundamentos-y-epistemologia/C002-historia-cliometria-y-ciencias-sociales.md) |

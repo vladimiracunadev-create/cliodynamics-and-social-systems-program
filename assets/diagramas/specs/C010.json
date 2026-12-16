@@ -1,0 +1,12 @@
+{
+  "pregunta": "¿Qué se puede concluir sobre una región cuando faltan un tercio de sus revisitas?",
+  "conceptos": ["MCAR, MAR y MNAR", "Identificación parcial", "Imputación múltiple", "Código de certeza"],
+  "mecanismo": ["Describir qué falta y dónde", "Escribir cómo pudo generarse la ausencia", "Calcular cotas sin supuestos", "Añadir supuestos uno a uno y reportarlos"],
+  "evidencia": "Teoría estadística de Rubin y Manski aplicada a registros tributarios",
+  "limite": "Los datos observados no permiten distinguir por sí solos entre MAR y MNAR",
+  "ejemplo": {
+    "titulo": "Caída tributaria 1575-1610 con 8 de 12 revisitas (ficticio)",
+    "pasos": ["Casos completos: caída media de 20 % en ocho repartimientos", "Sin supuestos (de -50 % a 100 % en ausentes): entre -3,3 % y 46,7 %", "Si ningún ausente creció: entre 13,3 % y 46,7 %", "Si además ninguno perdió más de 60 %: entre 13,3 % y 33,3 %", "Superar 25 % exige que los ausentes perdieran en promedio más de 35 %"],
+    "resultado": "Hubo caída bajo un supuesto declarado; su magnitud depende de cuatro repartimientos de puna no observados"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "pregunta": "¿Qué medida de la estructura por edades responde a cada hipótesis?",
+  "conceptos": ["Cohorte", "Razón de dependencia", "Abultamiento juvenil", "Inercia demográfica"],
+  "mecanismo": ["Cae la mortalidad infantil", "Se ensancha la base de la pirámide", "Crecen después las cohortes de jóvenes", "Empleo e instituciones modulan el resultado"],
+  "evidencia": "Aritmética de cohortes y paneles comparados (Urdal, 2006; Weber, 2019)",
+  "limite": "Una pirámide joven no permite pronosticar ni atribuir un conflicto",
+  "ejemplo": {
+    "titulo": "Misma proporción juvenil, dos sociedades: Aurora y Boreal (datos ficticios)",
+    "pasos": [
+      "Jóvenes de 15-24 sobre la población total: 20 % en ambas",
+      "Jóvenes sobre la población de 15 o más: 33,3 % en Aurora y 25,6 % en Boreal",
+      "Razón de dependencia: 78,6 en Aurora y 40,8 en Boreal",
+      "A igual empleo y productividad, producto por habitante de 39,2 y 49,7",
+      "Con 55,2 % de empleo en Boreal, la ventaja por composición desaparece"
+    ],
+    "resultado": "El denominador cambia el diagnóstico y el bono depende del empleo; dos pirámides no identifican un efecto"
+  }
+}
