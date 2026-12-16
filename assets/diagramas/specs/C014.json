@@ -1,0 +1,23 @@
+{
+  "pregunta": "¿Qué se puede decir del futuro con una tasa de crecimiento del pasado?",
+  "conceptos": ["Tasa discreta y continua", "Tiempo de duplicación", "Escala semilogarítmica", "Cambio de régimen"],
+  "mecanismo": [
+    "El cambio es proporcional a lo que ya hay",
+    "Una tasa constante compone factores",
+    "El error en la tasa crece con el horizonte",
+    "Un cambio de régimen arruina la proyección"
+  ],
+  "evidencia": "Matemática cerrada y abundantes tramos históricos de crecimiento casi geométrico",
+  "limite": "Un buen ajuste no informa sobre si la tasa seguirá siendo la misma",
+  "ejemplo": {
+    "titulo": "Proyectar Puerto Ejemplo desde 1925 y comparar con lo ocurrido (datos ficticios)",
+    "pasos": [
+      "Tasa 1850-1925: ln(98.000/13.100)/75 = 2,68 % anual",
+      "Tiempo de duplicación: cerca de 26 años",
+      "Proyección a 1950: 191.700 contra 160.000 observados (+20 %)",
+      "Proyección a 2025: 1.433.700 contra 272.000 observados (+427 %)",
+      "La tasa que habría acertado en cien años era 1,02 % anual"
+    ],
+    "resultado": "El cálculo era correcto y la proyección falló: faltaba una razón para creer que la tasa persistiría"
+  }
+}

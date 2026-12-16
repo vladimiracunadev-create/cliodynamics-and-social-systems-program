@@ -1,0 +1,23 @@
+{
+  "pregunta": "¿Cuánto de un ranking se debe a los datos y cuánto a quien lo construyó?",
+  "conceptos": ["Orientación", "Normalización", "Pesos y compensación", "Análisis de sensibilidad"],
+  "mecanismo": [
+    "Se eligen y orientan los indicadores",
+    "Se llevan a una escala común",
+    "Se ponderan y se agregan",
+    "El orden puede invertirse con otras decisiones"
+  ],
+  "evidencia": "Propiedades formales conocidas y análisis de incertidumbre sobre índices reales",
+  "limite": "La robustez de un índice no demuestra que mida el concepto que anuncia",
+  "ejemplo": {
+    "titulo": "Encontrar el peso que invierte el peor barrio de Puerto Ejemplo (datos ficticios)",
+    "pasos": [
+      "Orientar e invertir la escolarización para que más signifique más estrés",
+      "Normalizar por mínimo y máximo los tres indicadores en cuatro barrios",
+      "Pesos iguales: Alto 0,857, Puerto 0,775, Estación 0,611, Centro 0",
+      "Mortalidad al 60 %: Puerto 0,808, Estación 0,767, Alto 0,743",
+      "Alto y Puerto empatan cuando la mortalidad pesa cerca del 48 %"
+    ],
+    "resultado": "Los datos no eligen el peso: la prioridad entre Alto y Puerto es una decisión normativa que debe hacerse visible"
+  }
+}

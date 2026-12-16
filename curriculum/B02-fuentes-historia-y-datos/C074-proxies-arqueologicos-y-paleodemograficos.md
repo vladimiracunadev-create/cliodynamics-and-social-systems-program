@@ -1,7 +1,7 @@
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← C012 · ETL, calidad y licencias](../B02-fuentes-historia-y-datos/C012-etl-calidad-y-licencias.md) | [Bloque B02](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C013 · Magnitudes, tasas y unidades 🚧 →](../B03-matematicas-para-sistemas-sociales/README.md) |
+| [← C012 · ETL, calidad y licencias](../B02-fuentes-historia-y-datos/C012-etl-calidad-y-licencias.md) | [Bloque B02](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C013 · Magnitudes, tasas y unidades →](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md) |
 <!-- /nav -->
 
 # C074 · Proxies arqueológicos y paleodemográficos
@@ -358,4 +358,4 @@ El informe de peldaños del taller se evalúa con esta rúbrica:
 
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← C012 · ETL, calidad y licencias](../B02-fuentes-historia-y-datos/C012-etl-calidad-y-licencias.md) | [Bloque B02](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C013 · Magnitudes, tasas y unidades 🚧 →](../B03-matematicas-para-sistemas-sociales/README.md) |
+| [← C012 · ETL, calidad y licencias](../B02-fuentes-historia-y-datos/C012-etl-calidad-y-licencias.md) | [Bloque B02](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C013 · Magnitudes, tasas y unidades →](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md) |

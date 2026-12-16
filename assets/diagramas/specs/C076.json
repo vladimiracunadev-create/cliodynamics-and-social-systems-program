@@ -1,0 +1,23 @@
+{
+  "pregunta": "¿Qué se puede calcular si una historia se modela como saltos entre estados?",
+  "conceptos": ["Espacio de estados", "Propiedad de Markov", "Matriz de transición", "Distribución estacionaria"],
+  "mecanismo": [
+    "Se codifica cada año en un estado",
+    "Se cuentan transiciones y se divide por fila",
+    "Las potencias de la matriz dan varios pasos",
+    "Se contrastan duración y estabilidad"
+  ],
+  "evidencia": "Teoría establecida; muchos procesos sociales incumplen el supuesto en estados simples",
+  "limite": "La distribución de largo plazo solo vale si la matriz no cambia",
+  "ejemplo": {
+    "titulo": "Tres preguntas sobre doscientos años de gobierno municipal (datos ficticios)",
+    "pasos": [
+      "Dividir los conteos por fila: de calma se sigue en calma con 0,9 y se pasa a tensión con 0,1",
+      "De calma a intervención en dos años: 0,1 x 0,2 = 2 %",
+      "Distribución estacionaria: calma 0,5, tensión 0,3, intervención 0,2",
+      "Espera media hasta la primera intervención: 20 años desde calma y 10 desde tensión",
+      "Recodificar seis años de tensión alarga la espera desde calma a 30 años"
+    ],
+    "resultado": "Los cálculos son simples; su validez depende de la codificación y de que la matriz sea estable"
+  }
+}

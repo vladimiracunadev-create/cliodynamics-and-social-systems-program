@@ -30,14 +30,14 @@
 
 **Caso del bloque:** Una ciudad ficticia, Puerto Ejemplo, medida durante dos siglos
 
-- C013 · Magnitudes, tasas y unidades — 🚧 en desarrollo
-- C014 · Crecimiento exponencial — 🚧 en desarrollo
-- C015 · Funciones logísticas y límites — 🚧 en desarrollo
-- C016 · Normalización e índices — 🚧 en desarrollo
-- C017 · Desigualdad y concentración — 🚧 en desarrollo
-- C018 · Matrices y redes sociales — 🚧 en desarrollo
-- C075 · Leyes de potencia, colas pesadas y escalamiento — 🚧 en desarrollo
-- C076 · Procesos estocásticos y cadenas de Markov — 🚧 en desarrollo
+- [C013 · Magnitudes, tasas y unidades](B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md)
+- [C014 · Crecimiento exponencial](B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md)
+- [C015 · Funciones logísticas y límites](B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md)
+- [C016 · Normalización e índices](B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md)
+- [C017 · Desigualdad y concentración](B03-matematicas-para-sistemas-sociales/C017-desigualdad-y-concentracion.md)
+- [C018 · Matrices y redes sociales](B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md)
+- [C075 · Leyes de potencia, colas pesadas y escalamiento](B03-matematicas-para-sistemas-sociales/C075-leyes-de-potencia-colas-pesadas-y-escalamiento.md)
+- [C076 · Procesos estocásticos y cadenas de Markov](B03-matematicas-para-sistemas-sociales/C076-procesos-estocasticos-y-cadenas-de-markov.md)
 
 ## [B04 · Estadística y causalidad](B04-estadistica-y-causalidad/README.md)
 
