@@ -51,7 +51,7 @@ Al finalizar la clase podrás:
 
 Camila, una estudiante **ficticia**, defiende su capstone sobre sequías y conflictos por aguas de riego en un valle del norte chico entre 1900 y 1950. El trabajo es bueno. Codificó cuatrocientos expedientes, encontró que los pleitos aumentan en años secos, comparó su modelo contra la tasa base y contra la persistencia, y documentó todo.
 
-La primera pregunta de la comisión es sobre el dataset y la contesta con la ficha. La segunda es sobre la validación temporal y la contesta con la tabla. La tercera la hace una historiadora del derecho: «En 1951 cambió el Código de Aguas, pero antes hubo años en que cambió la manera de llevar estos pleitos, qué se litigaba ante la justicia y qué se resolvía en otra parte. **¿Cómo sabe que en los años secos había más conflicto, y no que en los años secos el conflicto llegaba más al tribunal?**»
+La primera pregunta de la comisión es sobre el dataset y la contesta con la ficha. La segunda es sobre la validación temporal y la contesta con la tabla. La tercera la hace una historiadora del derecho: «En 1951 entró en vigor el primer Código de Aguas, pero ya antes hubo años en que cambió la manera de llevar estos pleitos, qué se litigaba ante la justicia y qué se resolvía en otra parte. **¿Cómo sabe que en los años secos había más conflicto, y no que en los años secos el conflicto llegaba más al tribunal?**»
 
 Hay tres maneras de contestar, y las tres ocurren en defensas reales.
 

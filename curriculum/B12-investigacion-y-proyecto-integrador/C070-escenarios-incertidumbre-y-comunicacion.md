@@ -47,7 +47,7 @@ Al finalizar la clase podrás:
 
 ## 🏛️ Caso de apertura
 
-En febrero de 2010, la revista *Nature* publicó una carta breve de Peter Turchin. Sostenía que varios indicadores estructurales de Estados Unidos —salarios estancados, desigualdad creciente, sobreproducción de titulados, deuda— apuntaban a que la década de 2020 sería un período de inestabilidad política elevada, y que la inestabilidad podría contribuir de manera importante a ese decenio (Turchin, 2010). El propio título era cauto, con un *may* en el centro.
+En febrero de 2010, la revista *Nature* publicó una carta breve de Peter Turchin. Sostenía que varios indicadores estructurales de Estados Unidos —salarios estancados, desigualdad creciente, sobreproducción de titulados, deuda— apuntaban a que la década que entonces comenzaba, la de 2010 a 2020, sería probablemente un período de inestabilidad creciente en Estados Unidos y Europa occidental (Turchin, 2010). El pronóstico se asociaba a un estallido en torno a 2020. El propio título era cauto, con un *may* en el centro.
 
 Sigue la vida de esa afirmación. En su versión original es algo parecido a una **proyección condicional**: dado un modelo estructural y la continuación de ciertas tendencias, el riesgo de inestabilidad en una ventana de unos diez años es mayor. Repetida en una entrevista, se vuelve un **pronóstico**: habrá inestabilidad alrededor de 2020. En un titular, se vuelve una **profecía fechada**: un científico predijo la crisis. Y después de 2020 y 2021, en no pocas notas de prensa, se vuelve **prueba de la teoría**: la predicción se cumplió.
 

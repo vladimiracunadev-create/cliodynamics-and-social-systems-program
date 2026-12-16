@@ -48,7 +48,7 @@ Al finalizar la clase podrás:
 
 ## 🏛️ Caso de apertura
 
-En mayo de 1781, el ministerio de la Guerra francés, encabezado por el mariscal de Ségur, dictó una norma que exigía a la mayor parte de los candidatos a subteniente probar cuatro generaciones de nobleza por línea paterna. A primera vista parece el gesto de una aristocracia cerrando la puerta a la burguesía en vísperas de la Revolución, y así fue leído durante mucho tiempo, dentro de la tesis de una «reacción señorial».
+En mayo de 1781, el ministerio de la Guerra francés, encabezado por el marqués de Ségur, dictó una norma que exigía a la mayor parte de los candidatos a subteniente probar cuatro generaciones de nobleza por línea paterna. A primera vista parece el gesto de una aristocracia cerrando la puerta a la burguesía en vísperas de la Revolución, y así fue leído durante mucho tiempo, dentro de la tesis de una «reacción señorial».
 
 Mírese de nuevo con la hipótesis de esta clase en la mano. Las plazas de oficial eran un bien escaso. Una parte de la nobleza provincial, antigua y de medios modestos, tenía en el servicio militar casi su única carrera honorable. Frente a ella competían familias ennoblecidas recientemente, a menudo a través de la compra de cargos, con mucho más dinero. La regla de las cuatro generaciones excluía a plebeyos ricos, sí, y sobre todo excluía a *nobles recientes*. Puede leerse como un episodio de competencia dentro de una élite sobrepoblada: cuando hay más candidatos que plazas, un grupo de incumbentes intenta redefinir quién es candidato.
 

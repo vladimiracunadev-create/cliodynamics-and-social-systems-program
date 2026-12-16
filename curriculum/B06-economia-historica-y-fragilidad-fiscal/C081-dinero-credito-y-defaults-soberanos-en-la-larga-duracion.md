@@ -127,7 +127,7 @@ Para series de precios, la prensa financiera de Londres ofrece cotizaciones regu
 
 Los incumplimientos latinoamericanos se agrupan en el tiempo: los años veinte del siglo XIX, los setenta, los noventa en algunos casos, los treinta del XX, los ochenta del XX. Ese agrupamiento admite tres lecturas. Puede deberse a **shocks comunes**, como una caída de precios de materias primas o un alza de tasas en el centro. A **ciclos de oferta de crédito**, con fases de préstamo poco discriminante seguidas de paradas súbitas. O a **contagio**, cuando el impago de uno cambia la información o la liquidez disponible para otros. Marichal (1989) documenta la sincronía; decidir entre mecanismos requiere comparar países con distinta exposición a cada canal.
 
-Para la estadística, la consecuencia es severa. Doce defaults en 1931-1933 no son doce observaciones independientes sobre los determinantes del incumplimiento. Tratarlos así produce intervalos demasiado estrechos y atribuye a características nacionales lo que fue un evento compartido (véase C080).
+Para la estadística, la consecuencia es severa. Si doce países dejan de pagar entre 1931 y 1933, esos doce defaults no son doce observaciones independientes sobre los determinantes del incumplimiento. Tratarlos así produce intervalos demasiado estrechos y atribuye a características nacionales lo que fue un evento compartido (véase C080).
 
 ### Frontera: deuda, soberanía y cliodinámica
 

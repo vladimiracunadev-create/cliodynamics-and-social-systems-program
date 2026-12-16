@@ -13,7 +13,7 @@ Elige tres indicadores agregados de fuentes oficiales: desocupación, participac
 - 6 h adquisición y contrato de datos, diagnóstico de faltantes y comparabilidad.
 - 8 h construcción de modelo o análisis descriptivo, reproducibilidad y baseline.
 - 6 h validación, sensibilidad, análisis de incertidumbre e interpretación.
-- 6 h informe, gráficos, auditoría de fuentes y defensa de 10 min.
+- 6 h informe, gráficos, auditoría de fuentes y defensa de 20 min.
 
 ## Rúbrica (100 puntos)
 | Criterio | Puntos | Evidencia |

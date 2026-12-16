@@ -48,7 +48,7 @@ Al finalizar la clase podrás:
 
 Hasta 1958, en Chile cada partido imprimía y distribuía sus propias papeletas de votación. El detalle parece menor y es enorme. Si el patrón entrega al inquilino la papeleta de su partido antes de llevarlo a la mesa, puede saber con bastante seguridad cómo vota. Y si puede saberlo, puede condicionar a ese voto la permanencia de la familia en la tierra. En 1958 se introdujo la cédula única, confeccionada por el Estado, con todos los candidatos en una misma hoja que se marcaba en secreto.
 
-Jean-Marie Baland y James Robinson usaron esa reforma para contrastar una idea antigua: que parte del valor de la tierra provenía del poder político que daba sobre quienes la trabajaban. Su argumento predice que, tras la reforma, el voto por los partidos asociados a los hacendados caiga más en las comunas con mayor proporción de inquilinos y que baje el precio de la tierra allí donde ese control era valioso. Con datos electorales, censales y de precios, encuentran patrones consistentes con ambas predicciones (Baland y Robinson, 2008).
+Jean-Marie Baland y James Robinson usaron esa reforma para contrastar una idea antigua: que parte del valor de la tierra provenía del poder político que daba sobre quienes la trabajaban. Su argumento predice que, tras la reforma, el voto por los partidos asociados a los hacendados caiga más en las comunas con mayor proporción de inquilinos y que baje el precio de la tierra allí donde ese control era valioso. Con datos electorales encuentran patrones consistentes con la primera predicción (Baland y Robinson, 2008) y, en un trabajo posterior con precios de la tierra, con la segunda (Baland y Robinson, 2012).
 
 El estudio es ejemplar por su estructura. Una institución formal, el derecho a voto de un hombre alfabeto, estaba vigente antes y después. Lo que cambió fue la tecnología de observación del voto. Si alguien hubiese medido la representación rural contando inscritos, partidos o elecciones celebradas, no habría visto la diferencia central.
 
@@ -340,6 +340,7 @@ La ficha de representación se evalúa con esta rúbrica:
 - Posada-Carbó, E. (1996). *Elections before Democracy: The History of Elections in Europe and Latin America*. Macmillan. — Volumen comparado sobre prácticas electorales predemocráticas. Empezar por la introducción.
 - Valenzuela, J. S. (1985). *Democratización vía reforma: la expansión del sufragio en Chile*. Ediciones del IDES. — Reformas electorales chilenas y sus actores. Lectura central para el caso decimonónico.
 - Scully, T. R. (1992). *Rethinking the Center: Party Politics in Nineteenth- and Twentieth-Century Chile*. Stanford University Press. — Clivajes y partidos de centro en la larga duración chilena. Leer preguntando en torno a qué se dividía la competencia.
+- Baland, J.-M., Robinson, J. A. (2012). *The political value of land: Political reform and land prices in Chile*. American Journal of Political Science. — Extensión del diseño a los precios de la tierra. Leer después del artículo de 2008.
 - Baland, J.-M., Robinson, J. A. (2008). *Land and power: Theory and evidence from Chile*. American Economic Review. — Diseño sobre la cédula única y el control del voto rural. Leer primero las predicciones y después los resultados.
 
 ## 🔗 Navegación

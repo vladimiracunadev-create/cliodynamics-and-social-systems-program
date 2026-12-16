@@ -198,7 +198,7 @@ Esa columna sugiere una hipótesis: si la capacidad de organizar un desafío dep
 
 **Sostiene con firmeza** que en muchas sociedades históricas el acceso a posiciones altas estuvo fuertemente asociado al origen familiar, incluso bajo sistemas formalmente abiertos, y que la definición de élite cambia de manera sustancial los resultados de cualquier medición.
 
-**Sostiene moderadamente** que la clase dirigente chilena del siglo XIX y de buena parte del XX estuvo densamente conectada por parentesco y propiedad a través de sectores económicos. La convergencia entre estudios con materiales distintos es considerable (Zeitlin y Ratcliff, 1988; Balmori, Voss y Wortman, 1984). El grado de cierre comparado con otras élites latinoamericanas, medido con una misma regla, está mucho menos establecido.
+**Sostiene moderadamente** que la clase dirigente chilena del siglo XIX y de buena parte del XX estuvo densamente conectada por parentesco y propiedad a través de sectores económicos. La convergencia entre estudios con materiales distintos es considerable (Zeitlin y Ratcliff, 1988; Stabili, 2003). El grado de cierre comparado con otras élites latinoamericanas, medido con una misma regla, está mucho menos establecido.
 
 **Es materia de debate** la existencia de tendencias generales hacia la apertura o el cierre, con casos clásicos revisados en direcciones opuestas, y sobre todo la tesis de que la sobreproducción de élites sea un motor general de inestabilidad. Tiene mecanismo plausible y episodios a favor; necesita contrastes con no eventos, medición ciega al desenlace y comparación con rivales institucionales y fiscales.
 

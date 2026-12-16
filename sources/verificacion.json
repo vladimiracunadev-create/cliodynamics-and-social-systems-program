@@ -141,8 +141,10 @@
  },
  "a macrodynamic theory of business cycles": {
   "referencia": "A macrodynamic theory of business cycles",
-  "estado": "error_de_red",
-  "mejor": ""
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.2307/1905325",
+  "titulo": "A Macrodynamic Theory of Business Cycles"
  },
  "a macroscope for global history seshat global history databank a methodological overview": {
   "referencia": "A macroscope for global history. Seshat Global History Databank: a methodological overview",
@@ -165,6 +167,13 @@
   "id": "https://doi.org/10.1515/9780691226934",
   "titulo": "A Mexican Elite Family, 1820-1980"
  },
+ "a mid holocene age for monte verde challenges the timeline of human colonization of south america": {
+  "referencia": "A mid-Holocene age for Monte Verde challenges the timeline of human colonization of South America",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1126/science.adw9217",
+  "titulo": "A mid-Holocene age for Monte Verde challenges the timeline of human colonization of South America"
+ },
  "a new measure of rank correlation": {
   "referencia": "A new measure of rank correlation",
   "estado": "encontrada",
@@ -178,6 +187,13 @@
   "via": "openlibrary",
   "id": "https://openlibrary.org/works/OL6201370W",
   "titulo": "A new product growth model for consumer durables"
+ },
+ "a note on the validity of cross validation for evaluating autoregressive time series prediction": {
+  "referencia": "A note on the validity of cross-validation for evaluating autoregressive time series prediction",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1016/j.csda.2017.11.003",
+  "titulo": "A note on the validity of cross-validation for evaluating autoregressive time series prediction"
  },
  "a proportional hazards model for the subdistribution of a competing risk": {
   "referencia": "A proportional hazards model for the subdistribution of a competing risk",
@@ -240,6 +256,20 @@
   "estado": "verificada_a_mano",
   "mejor": "Ecological Models: Individual-Based Models"
  },
+ "a theory of migration": {
+  "referencia": "A theory of migration",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.2307/2060063",
+  "titulo": "A theory of migration"
+ },
+ "a theory of migration the aspirations capabilities framework": {
+  "referencia": "A theory of migration: the aspirations-capabilities framework",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1186/s40878-020-00210-4",
+  "titulo": "A theory of migration: the aspirations-capabilities framework"
+ },
  "a theory of the origin of the state": {
   "referencia": "A Theory of the Origin of the State",
   "estado": "encontrada",
@@ -284,8 +314,10 @@
  },
  "age structure and political violence a re assessment of the youth bulge hypothesis": {
   "referencia": "Age structure and political violence: A re-assessment of the \"youth bulge\" hypothesis",
-  "estado": "error_de_red",
-  "mejor": "American Film"
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1080/03050629.2019.1522310",
+  "titulo": "Age structure and political violence: a re-assessment of the “youth bulge” hypothesis"
  },
  "agent based and individual based modeling a practical introduction": {
   "referencia": "Agent-Based and Individual-Based Modeling: A Practical Introduction",
@@ -401,8 +433,10 @@
  },
  "antisocial punishment across societies": {
   "referencia": "Antisocial Punishment Across Societies",
-  "estado": "error_de_red",
-  "mejor": ""
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1126/science.1153808",
+  "titulo": "Antisocial Punishment Across Societies"
  },
  "apologie pour l histoire ou metier d historien": {
   "referencia": "Apologie pour l'histoire ou Métier d'historien",
@@ -835,6 +869,13 @@
   "via": "crossref",
   "id": "https://doi.org/10.2307/2515629",
   "titulo": "Chile and the War of the Pacific."
+ },
+ "chile in the nitrate era the evolution of economic dependence 18801930": {
+  "referencia": "Chile in the Nitrate Era: The Evolution of Economic Dependence, 1880–1930",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1163/2468-1733_shafr_sim090100003",
+  "titulo": "Chile in the Nitrate Era: The Evolution of Economic Dependence, 1880-1930"
  },
  "chile un caso de desarrollo frustrado": {
   "referencia": "Chile, un caso de desarrollo frustrado",
@@ -1387,8 +1428,10 @@
  },
  "demographic transition theory": {
   "referencia": "Demographic transition theory",
-  "estado": "error_de_red",
-  "mejor": ""
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1080/0032472031000149536",
+  "titulo": "Demographic Transition Theory"
  },
  "demographic transitions and economic miracles in emerging asia": {
   "referencia": "Demographic transitions and economic miracles in emerging Asia",
@@ -1684,6 +1727,13 @@
   "id": "https://doi.org/10.1017/s0022050713000430",
   "titulo": "Economic Development in the Americas Since 1500: Endowments and Institutions. By Stanley L. Engerman, Kenneth L. Sokoloff, Stephen Haber, Elisa V. Mariscal, and Eric M. Zolt. Cambridge: Cambridge University Press: NBER Series on Long-Term Factors in Economic Development. 2011. Pp. 444. $34.99, paper."
  },
+ "economic development with unlimited supplies of labour": {
+  "referencia": "Economic development with unlimited supplies of labour",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1111/j.1467-9957.1954.tb00021.x",
+  "titulo": "Economic Development with Unlimited Supplies of Labour"
+ },
  "economic growth and income inequality": {
   "referencia": "Economic growth and income inequality",
   "estado": "encontrada",
@@ -1940,6 +1990,13 @@
   "via": "crossref",
   "id": "https://doi.org/10.1017/s0003055403000534",
   "titulo": "Ethnicity, Insurgency, and Civil War"
+ },
+ "europe s tired poor huddled masses self selection and economic outcomes in the age of mass migration": {
+  "referencia": "Europe's tired, poor, huddled masses: Self-selection and economic outcomes in the age of mass migration",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.3386/w15684",
+  "titulo": "Europe's Tired, Poor, Huddled Masses: Self-Selection and Economic Outcomes in the Age of Mass Migration"
  },
  "european revolutions 14921992": {
   "referencia": "European Revolutions, 1492–1992",
@@ -2653,6 +2710,13 @@
   "id": "https://doi.org/10.2307/2086695",
   "titulo": "Human Behavior and the Principle of Least Effort: An Introduction to Human Ecology."
  },
+ "human capital a theoretical and empirical analysis with special reference to education": {
+  "referencia": "Human Capital: A Theoretical and Empirical Analysis, with Special Reference to Education",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.7208/chicago/9780226041223.001.0001",
+  "titulo": "Human Capital"
+ },
  "human development report 1990": {
   "referencia": "Human Development Report 1990",
   "estado": "verificada_a_mano",
@@ -2901,12 +2965,26 @@
   "id": "https://doi.org/10.2307/1912791",
   "titulo": "Investigating Causal Relations by Econometric Models and Cross-spectral Methods"
  },
+ "investment in human capital": {
+  "referencia": "Investment in human capital",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.2307/2551855",
+  "titulo": "Investment in Human Capital."
+ },
  "iterated prisoner s dilemma contains strategies that dominate any evolutionary opponent": {
   "referencia": "Iterated Prisoner's Dilemma contains strategies that dominate any evolutionary opponent",
   "estado": "encontrada",
   "via": "crossref",
   "id": "https://doi.org/10.1142/9789814602877_0029",
   "titulo": "ITERATED PRISONER'S DILEMMA CONTAINS STRATEGIES THAT DOMINATE ANY EVOLUTIONARY OPPONENT"
+ },
+ "job market signaling": {
+  "referencia": "Job market signaling",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.2307/1882010",
+  "titulo": "Job Market Signaling"
  },
  "k anonymity a model for protecting privacy": {
   "referencia": "k-anonymity: A model for protecting privacy",
@@ -3632,6 +3710,13 @@
   "id": "https://doi.org/10.1525/9780520909540",
   "titulo": "Of Rule and Revenue"
  },
+ "off the record reconstructing women s labor force participation in the european past": {
+  "referencia": "Off the record: Reconstructing women's labor force participation in the European past",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1080/13545701.2012.746465",
+  "titulo": "Off the Record: Reconstructing Women's Labor Force Participation in the European Past"
+ },
  "on a class of skew distribution functions": {
   "referencia": "On a Class of Skew Distribution Functions",
   "estado": "encontrada",
@@ -3655,8 +3740,10 @@
  },
  "on democratic backsliding": {
   "referencia": "On Democratic Backsliding",
-  "estado": "error_de_red",
-  "mejor": ""
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1353/jod.2016.0012",
+  "titulo": "On Democratic Backsliding"
  },
  "on structural identifiability": {
   "referencia": "On structural identifiability",
@@ -4032,8 +4119,10 @@
  },
  "poverty the coup trap and the seizure of executive power": {
   "referencia": "Poverty, the Coup Trap, and the Seizure of Executive Power",
-  "estado": "error_de_red",
-  "mejor": ""
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.2307/2010462",
+  "titulo": "Poverty, the Coup Trap, and the Seizure of Executive Power"
  },
  "power a radical view": {
   "referencia": "Power: A Radical View",
@@ -4189,8 +4278,10 @@
  },
  "quantifying limits to detection of early warning for critical transitions": {
   "referencia": "Quantifying limits to detection of early warning for critical transitions",
-  "estado": "error_de_red",
-  "mejor": ""
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1098/rsif.2012.0125",
+  "titulo": "Quantifying limits to detection of early warning for critical transitions"
  },
  "quantifying quantitative literacy age heaping and the history of human capital": {
   "referencia": "Quantifying quantitative literacy: Age heaping and the history of human capital",
@@ -4222,8 +4313,10 @@
  },
  "quantitative universality for a class of nonlinear transformations": {
   "referencia": "Quantitative universality for a class of nonlinear transformations",
-  "estado": "error_de_red",
-  "mejor": ""
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1007/bf01020332",
+  "titulo": "Quantitative universality for a class of nonlinear transformations"
  },
  "que hacer con los pobres elite y sectores populares en santiago de chile 1840 1895": {
   "referencia": "¿Qué hacer con los pobres? Elite y sectores populares en Santiago de Chile, 1840-1895",
@@ -5143,6 +5236,13 @@
   "id": "https://doi.org/10.1017/s0022050700088148",
   "titulo": "The Achievements of the Cliometric School"
  },
+ "the age of mass migration causes and economic impact": {
+  "referencia": "The Age of Mass Migration: Causes and Economic Impact",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1093/oso/9780195116519.001.0001",
+  "titulo": "The Age of Mass Migration Causes and Economic Impact"
+ },
  "the alienated intellectuals of early stuart england": {
   "referencia": "The alienated intellectuals of early Stuart England",
   "estado": "encontrada",
@@ -5435,6 +5535,13 @@
   "id": "https://doi.org/10.1215/9780822386179",
   "titulo": "The Cord Keepers"
  },
+ "the costs and returns of human migration": {
+  "referencia": "The costs and returns of human migration",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1007/978-1-349-15404-3_10",
+  "titulo": "The Costs and Returns of Human Migration"
+ },
  "the craft of research": {
   "referencia": "The Craft of Research",
   "estado": "encontrada",
@@ -5631,6 +5738,13 @@
   "id": "https://doi.org/10.1093/past/28.1.41",
   "titulo": "THE EDUCATIONAL REVOLUTION IN ENGLAND, 1560–1640\n                    <sup>1</sup>"
  },
+ "the effect of environmental change on human migration": {
+  "referencia": "The effect of environmental change on human migration",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1016/j.gloenvcha.2011.10.001",
+  "titulo": "The effect of environmental change on human migration"
+ },
  "the effects of implicit religious primes on dictator game allocations a preregistered replication experiment": {
   "referencia": "The effects of implicit religious primes on dictator game allocations: A preregistered replication experiment",
   "estado": "encontrada",
@@ -5824,6 +5938,13 @@
   "id": "https://openlibrary.org/works/OL11524616W",
   "titulo": "The genetical evolution of social behaviour"
  },
+ "the germans in chile immigration and colonization 18491914": {
+  "referencia": "The Germans in Chile: Immigration and Colonization, 1849–1914",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.2307/1851366",
+  "titulo": "The Germans in Chile: Immigration and Colonization, 1849-1914"
+ },
  "the gold standard as a good housekeeping seal of approval": {
   "referencia": "The gold standard as a “Good Housekeeping Seal of Approval”",
   "estado": "encontrada",
@@ -5910,8 +6031,17 @@
  },
  "the hypothesis of the mobility transition": {
   "referencia": "The hypothesis of the mobility transition",
-  "estado": "error_de_red",
-  "mejor": ""
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.2307/213996",
+  "titulo": "The Hypothesis of the Mobility Transition"
+ },
+ "the impact of the mariel boatlift on the miami labor market": {
+  "referencia": "The impact of the Mariel boatlift on the Miami labor market",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.3386/w3069",
+  "titulo": "The Impact of the Mariel Boatlift on the Miami Labor Market"
  },
  "the importance of social intervention in britain s mortality decline c 18501914 a re interpretation of the role of public health": {
   "referencia": "The importance of social intervention in Britain's mortality decline c.1850–1914: A re-interpretation of the role of public health",
@@ -5968,6 +6098,13 @@
   "id": "https://doi.org/10.1073/pnas.1903797116",
   "titulo": "The Justinianic Plague: An inconsequential pandemic?"
  },
+ "the labor market effects of refugee waves reconciling conflicting results": {
+  "referencia": "The labor market effects of refugee waves: Reconciling conflicting results",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.3386/w23433",
+  "titulo": "The Labor Market Effects of Refugee Waves: Reconciling Conflicting Results"
+ },
  "the ladder of success in imperial china aspects of social mobility 13681911": {
   "referencia": "The Ladder of Success in Imperial China: Aspects of Social Mobility, 1368–1911",
   "estado": "encontrada",
@@ -5984,8 +6121,17 @@
  },
  "the law of the primate city": {
   "referencia": "The Law of the Primate City",
-  "estado": "error_de_red",
-  "mejor": ""
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.2307/209944",
+  "titulo": "The Law of the Primate City"
+ },
+ "the laws of migration": {
+  "referencia": "The laws of migration",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.2307/2979333",
+  "titulo": "The Laws of Migration"
  },
  "the legitimation of power": {
   "referencia": "The Legitimation of Power",
@@ -6250,6 +6396,13 @@
   "via": "crossref",
   "id": "https://doi.org/10.2139/ssrn.1596425",
   "titulo": "The Persistent Effects of Peru's Mining Mita"
+ },
+ "the political value of land political reform and land prices in chile": {
+  "referencia": "The political value of land: Political reform and land prices in Chile",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1111/j.1540-5907.2012.00585.x",
+  "titulo": "The Political Value of Land: Political Reform and Land Prices in Chile"
  },
  "the politics of authoritarian rule": {
   "referencia": "The Politics of Authoritarian Rule",
@@ -6548,6 +6701,13 @@
   "id": "https://doi.org/10.1073/pnas.2218834120",
   "titulo": "The vulnerability of aging states: A survival analysis across premodern societies"
  },
+ "the wage impact of the marielitos a reappraisal": {
+  "referencia": "The wage impact of the Marielitos: A reappraisal",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.3386/w21588",
+  "titulo": "The Wage Impact of the Marielitos: A Reappraisal"
+ },
  "the who estimates of excess mortality associated with the covid 19 pandemic": {
   "referencia": "The WHO estimates of excess mortality associated with the COVID-19 pandemic",
   "estado": "encontrada",
@@ -6568,6 +6728,12 @@
   "via": "crossref",
   "id": "https://doi.org/10.2307/2553338",
   "titulo": "The World in Depression, 1929-1939."
+ },
+ "theories of international migration a review and appraisal": {
+  "referencia": "Theories of international migration: A review and appraisal",
+  "estado": "verificada_a_mano",
+  "mejor": "International encyclopedia of human geography",
+  "url": "https://doi.org/10.2307/2938462"
  },
  "thinking in systems a primer": {
   "referencia": "Thinking in Systems: A Primer",
@@ -6841,6 +7007,13 @@
   "id": "https://doi.org/10.1017/cbo9780511840630",
   "titulo": "Understanding Early Civilizations"
  },
+ "understanding the gender gap an economic history of american women": {
+  "referencia": "Understanding the Gender Gap: An Economic History of American Women",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.2307/2597576",
+  "titulo": "Understanding the Gender Gap: An Economic History of American Women."
+ },
  "unequal but fluid social mobility in chile in comparative perspective": {
   "referencia": "Unequal but fluid: Social mobility in Chile in comparative perspective",
   "estado": "encontrada",
@@ -6857,8 +7030,10 @@
  },
  "universally sloppy parameter sensitivities in systems biology models": {
   "referencia": "Universally sloppy parameter sensitivities in systems biology models",
-  "estado": "error_de_red",
-  "mejor": ""
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1371/journal.pcbi.0030189.eor",
+  "titulo": "Universally Sloppy Parameter Sensitivities in Systems Biology Models"
  },
  "universidad y nacion chile en el siglo xix": {
   "referencia": "Universidad y nación: Chile en el siglo XIX",
@@ -7021,8 +7196,10 @@
  },
  "war international finance and fiscal capacity in the long run": {
   "referencia": "War, International Finance, and Fiscal Capacity in the Long Run",
-  "estado": "error_de_red",
-  "mejor": ""
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1017/s0020818319000250",
+  "titulo": "War, International Finance, and Fiscal Capacity in the Long Run"
  },
  "war peace and human nature the convergence of evolutionary and cultural views": {
   "referencia": "War, Peace, and Human Nature: The Convergence of Evolutionary and Cultural Views",
@@ -7082,8 +7259,10 @@
  },
  "what maya collapse terminal classic variation in the maya lowlands": {
   "referencia": "What Maya Collapse? Terminal Classic Variation in the Maya Lowlands",
-  "estado": "error_de_red",
-  "mejor": ""
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1007/s10814-007-9015-x",
+  "titulo": "What Maya Collapse? Terminal Classic Variation in the Maya Lowlands"
  },
  "what to do about missing values in time series cross section data": {
   "referencia": "What to do about missing values in time-series cross-section data",
@@ -7091,6 +7270,13 @@
   "via": "crossref",
   "id": "https://doi.org/10.1037/13621-002",
   "titulo": "What to do about missing values."
+ },
+ "where has all the education gone": {
+  "referencia": "Where has all the education gone?",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1596/17434",
+  "titulo": "Where Has All the Education Gone?"
  },
  "where is the land of opportunity the geography of intergenerational mobility in the united states": {
   "referencia": "Where is the land of opportunity? The geography of intergenerational mobility in the United States",
@@ -7129,8 +7315,10 @@
  },
  "why high order polynomials should not be used in regression discontinuity designs": {
   "referencia": "Why high-order polynomials should not be used in regression discontinuity designs",
-  "estado": "error_de_red",
-  "mejor": ""
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.3386/w20405",
+  "titulo": "Why High-order Polynomials Should not be Used in Regression Discontinuity Designs"
  },
  "why men rebel": {
   "referencia": "Why Men Rebel",

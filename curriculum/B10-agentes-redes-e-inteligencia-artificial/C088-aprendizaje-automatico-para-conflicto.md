@@ -126,7 +126,7 @@ Ninguna de las tres sustituye a la línea base. La comparación relevante es sie
 
 ### Sistemas en operación y sus límites
 
-Existe hoy pronóstico de conflicto en operación y con evaluación pública. El ejemplo académico más desarrollado es ViEWS, un sistema de alerta temprana de violencia política que emite pronósticos mensuales a escala de país y de celdas geográficas, combinando muchos modelos en conjuntos y documentando su evaluación fuera de muestra (Hegre et al., 2019). Publicar pronósticos antes de conocer el resultado es la validación más severa que existe, porque elimina de raíz casi todas las fugas.
+Existe hoy pronóstico de conflicto en operación y con evaluación pública. El ejemplo académico más desarrollado es ViEWS, un sistema de alerta temprana de violencia política que emite pronósticos mensuales a escala de país y de celdas geográficas (para África en la versión descrita en 2019, y hoy con cobertura mundial), combinando muchos modelos en conjuntos y documentando su evaluación fuera de muestra (Hegre et al., 2019). Publicar pronósticos antes de conocer el resultado es la validación más severa que existe, porque elimina de raíz casi todas las fugas.
 
 Lo que esos sistemas hacen bien es señalar dónde continuará o se intensificará la violencia ya existente y ordenar el riesgo estructural. Lo que hacen mucho peor es anticipar estallidos en lugares pacíficos. Lars-Erik Cederman y Nils Weidmann argumentaron en un texto breve que conviene ajustar las expectativas: la heterogeneidad de los conflictos, la escasez de eventos, el comportamiento estratégico de los actores y los quiebres históricos ponen límites a lo que más datos y mejores algoritmos pueden lograr (Cederman y Weidmann, 2017).
 

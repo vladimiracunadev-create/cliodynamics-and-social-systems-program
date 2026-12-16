@@ -16,6 +16,7 @@
 ## Cómo se trata la evidencia
 - Cada clase lleva una [etiqueta de solidez](ESTANDARES_DE_EVIDENCIA.md).
 - Las afirmaciones sustantivas llevan cita autor-año y la obra figura en las lecturas de la clase.
+- Las cifras, fechas y atribuciones de mayor riesgo se contrastaron con fuentes; el registro por bloque, incluido lo que no se pudo comprobar, está en [sources/cotejo/](../sources/cotejo/README.md).
 - Las obras listadas se cotejan contra Crossref, Open Library o un catálogo de biblioteca; el resultado está en [sources/verificacion.json](../sources/verificacion.json).
 
 ## Cómo se elaboró
