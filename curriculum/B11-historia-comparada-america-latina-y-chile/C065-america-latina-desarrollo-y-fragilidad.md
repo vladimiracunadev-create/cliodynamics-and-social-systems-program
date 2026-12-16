@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C065](../../assets/diagramas/clases/C065.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De una paradoja de la región: Estados que han durado dos siglos, con fronteras bastante estables, y que a la vez les ha costado cobrarles impuestos a sus propias élites y hacer llegar la ley a todo el territorio. La clase te enseña a comparar países latinoamericanos entre sí en vez de hablar de un promedio.
+>
+> **Piénsalo así.** Piensa en dos hermanos que gastan lo mismo al mes. Uno lo gana trabajando y el otro recibe el arriendo de un terreno heredado. Se ven igual de solventes hasta que se cae el arriendo, y ahí descubres cuál sabía generar ingresos.
+>
+> **Al terminar vas a poder** diseñar una comparación entre países parecidos de la región y distinguir entre un Estado que gasta mucho y uno que de verdad tiene capacidad.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 América Latina reúne una combinación que incomoda a varias teorías generales. Sus Estados se formaron temprano respecto de la mayor parte de África y Asia poscolonial, han sobrevivido con fronteras notablemente estables, han librado pocas guerras interestatales grandes para los estándares europeos y, sin embargo, muchos han tenido durante dos siglos una capacidad limitada para gravar ingresos internos, para hacer presente la ley en todo el territorio y para atravesar un ciclo de precios sin crisis de deuda o de régimen. Aplicada a la región, la pregunta del bloque se vuelve: **por qué gobiernos que pueden sobrevivir tanto tiempo pueden extraer tan poco de sus propias élites y ordenar de modo tan desigual su territorio**.
@@ -316,6 +326,22 @@ La página del taller se evalúa con esta rúbrica:
 | Comparabilidad | 20 % | Sin criterio | Tabla de emparejamiento | Enumera diferencias no controladas |
 | Evaluación de teorías | 25 % | Confirma la favorita | Identifica la que sale peor | Juzga la legitimidad de sus excusas |
 | Redacción | 10 % | Generalizaciones regionales | Conclusión acotada | Verbos calibrados al diseño |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - «América Latina» como promedio esconde diferencias enormes entre sus países.
+> - La capacidad estatal tiene varias partes: cobrar, dar servicios, conocer a la población y controlar la violencia.
+> - Gastar mucho gracias a un mineral caro no demuestra capacidad.
+> - Dentro de un mismo país puede haber zonas donde la ley casi no llega.
+> - Elegir los dos países después de ver cuáles te dan la razón es hacer trampa.
+>
+> **Si te quedas con una sola idea:** para saber cuánto puede un Estado, pregunta qué podría recaudar si se le acabara la plata fácil.
+>
+> 💡 **Tip:** Lee pensando en dos países concretos de la región y ve poniéndoles cada concepto.
+>
+> 💡 **Tip:** Cuando algo se explique por «la mentalidad», sospecha: suele ser el nombre de lo que no se ha averiguado.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

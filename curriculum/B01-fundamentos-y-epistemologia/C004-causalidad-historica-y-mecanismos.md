@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C004](../../assets/diagramas/clases/C004.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De qué queremos decir cuando decimos que algo «causó» una revolución o una crisis. A veces es una condición de fondo, a veces algo que subió el riesgo y a veces solo lo que fijó la fecha. La clase te enseña a no mezclarlas y a contar el camino que va de la causa al efecto.
+>
+> **Piénsalo así.** Llegaste tarde al trabajo. ¿La causa fue el taco, haberte acostado a las dos o que no encontrabas las llaves? Las tres respuestas pueden ser ciertas, pero contestan preguntas distintas.
+>
+> **Al terminar vas a poder** formular una afirmación causal precisa, con su mecanismo, y elegir qué evidencia permitiría distinguirla de la explicación rival.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 «¿Qué causó la revolución inglesa?» es una pregunta que se ha contestado con la religión, los impuestos, la torpeza de Carlos I, la gentry en ascenso, la gentry en descenso, la población y el clima. Una parte del desacuerdo es empírica. Otra parte, mayor de lo que parece, proviene de que los participantes usan la palabra *causa* para cosas distintas: una condición sin la cual no habría ocurrido, un factor que elevó la probabilidad, el detonante que fijó la fecha, el proceso que llevó de una situación a otra.
@@ -336,6 +346,22 @@ La sentencia del taller se evalúa con esta rúbrica:
 | Valor diagnóstico de la evidencia | 25 % | Acumula ejemplos | Clasifica pruebas | Asigna verosimilitudes bajo ambas hipótesis |
 | Sensibilidad | 15 % | Ausente | Ataca un supuesto | Identifica el documento del que depende la conclusión |
 | Conclusión graduada | 15 % | Veredicto tajante | Graduada | Declara qué queda sin evaluar |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - «Causa» se usa para cosas distintas y conviene decir cuál.
+> - Una forma de pensarla es preguntarse qué habría pasado sin ella.
+> - Un mecanismo cuenta los pasos intermedios entre la causa y el efecto.
+> - Evidencia que las dos hipótesis predicen no ayuda a elegir entre ellas.
+> - Agregar todos los controles que tengas a mano puede empeorar el análisis.
+>
+> **Si te quedas con una sola idea:** antes de discutir qué causó algo, ponte de acuerdo en qué estás llamando causa.
+>
+> 💡 **Tip:** Cuando un término se ponga técnico (por ejemplo, condición INUS), vuelve a un caso cotidiano: un incendio y el fósforo que lo inició.
+>
+> 💡 **Tip:** Dibuja las flechas en un papel. Un esquema de tres cajas aclara más que releer el párrafo.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C030](../../assets/diagramas/clases/C030.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De la migración como una de las respuestas posibles cuando la vida se pone difícil. La clase separa tres preguntas que suelen mezclarse: cuánta gente se movió, quiénes fueron y qué habría pasado si no se hubieran ido.
+>
+> **Piénsalo así.** Si ves que los que se cambiaron de pega ganan más que los que se quedaron, es tentador aconsejarle a todos que renuncien. Pero quizás se fueron justamente los que ya tenían una buena oferta. La diferencia estaba antes de partir.
+>
+> **Al terminar vas a poder** evaluar una afirmación sobre migración distinguiendo volumen, selección y efecto, y separando el movimiento elegido del forzado.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Cuando las condiciones materiales se deterioran, las personas no tienen una sola respuesta disponible. Pueden trabajar más horas, cambiar de cultivo, postergar el matrimonio, endeudarse, organizarse, protestar o irse. La migración es una de esas respuestas, y ocupa un lugar peculiar en la explicación histórica: se la ha tratado como válvula que alivia las crisis, como mecha que las enciende y como síntoma que las delata. Las tres lecturas pueden documentarse con casos, lo que debería volvernos cautelosos con cualquiera de ellas.
@@ -347,6 +357,20 @@ La ficha demográfica final se evalúa con esta rúbrica:
 | Migración por cohorte | 20 % | Saldo sin método | Supervivencia intercensal con rango | Punto de quiebre identificado |
 | Límites | 20 % | Ausentes | Página de lo que no se puede afirmar | Indica qué dato cambiaría cada límite |
 | Cuidado ético y lenguaje | 15 % | Personas como recurso o amenaza | Lenguaje preciso | Distingue coerción y protege grupos identificables |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Flujo, stock y saldo son cosas distintas: un saldo cero puede esconder muchísimo movimiento.
+> - Quienes migran suelen diferir de quienes se quedan ya antes de partir.
+> - Comparar ambos grupos no mide por sí solo el efecto de migrar.
+> - Que salga poca gente no prueba que se esté bien: puede que no tengan cómo irse.
+> - El desplazamiento forzado no se analiza como una simple elección.
+>
+> **Si te quedas con una sola idea:** no sabes qué hizo la migración hasta que sabes quiénes se fueron.
+>
+> 💡 **Tip:** Cuando leas «ola» o «válvula de escape», pregunta qué se midió exactamente.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

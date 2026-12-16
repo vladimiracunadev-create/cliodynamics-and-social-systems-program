@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C061](../../assets/diagramas/clases/C061.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo saber si en una sociedad muy antigua había un Estado cuando lo único que quedó son graneros, muros, sellos y tumbas. Abre el bloque con la pregunta que se repetirá en todas sus clases: cómo consigue recursos quien manda y cómo mantiene el orden.
+>
+> **Piénsalo así.** Imagina que encuentras la cocina abandonada de unos desconocidos, con ollas enormes. ¿Era un restaurante, una olla común o una familia gigante? Las ollas solas no lo dicen, y si unos guardaban boletas y otros no, vas a creer que los primeros cocinaban más.
+>
+> **Al terminar vas a poder** comparar casos antiguos de formación del Estado sin que tu definición decida la respuesta y sin confundir mucha evidencia con mucho Estado.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Este bloque hace una sola pregunta once veces: **cómo obtiene recursos quien gobierna y cómo sostiene el orden**. La primera vez hay que hacerla en el lugar más difícil, allí donde todavía no es evidente que exista alguien que gobierne en el sentido habitual. En los valles del Tigris y el Éufrates durante el cuarto milenio antes de nuestra era, en el Nilo, en la llanura central de China, en la costa peruana o en los valles de Oaxaca, lo que encontramos primero son graneros, templos, muros, sellos, raciones, plataformas y tumbas desiguales. Que de ahí se siga «había un Estado» es una inferencia, y esta clase trata de hacerla con disciplina.
@@ -315,6 +325,22 @@ La tabla de equivalencias del taller se evalúa así:
 | Teorías rivales | 20 % | Aplica una sola | Contrasta dos | Identifica una observación que las separe |
 | Diferencias irreductibles | 15 % | Omitidas | Enumeradas | Explicadas con consecuencias para la conclusión |
 | Fuentes | 15 % | Genéricas | Una especializada por caso | Contrasta posiciones especializadas en desacuerdo |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Instituciones distintas se pueden comparar si cumplen la misma función para tu pregunta.
+> - Si defines Estado como «tener escritura», la conclusión ya venía metida en la definición.
+> - Que se conserven más documentos no significa que hubiera más gobierno.
+> - Un gran monumento muestra trabajo acumulado, pero no cuánto se cobraba ni en cuánto tiempo.
+> - También hay que mirar los lugares donde no surgió un Estado.
+>
+> **Si te quedas con una sola idea:** fíjate siempre si la causa que propones no está escondida en la definición de lo que quieres explicar.
+>
+> 💡 **Tip:** No trates de memorizar los sitios ni las culturas. Quédate con las trampas, que se repiten.
+>
+> 💡 **Tip:** Ten a mano la pregunta del bloque: ¿cómo consigue recursos quien manda y cómo sostiene el orden?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

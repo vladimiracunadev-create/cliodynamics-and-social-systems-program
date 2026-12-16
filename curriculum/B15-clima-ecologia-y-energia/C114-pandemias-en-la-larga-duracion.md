@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C114](../../assets/diagramas/clases/C114.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo evaluar la afirmación de que una epidemia cambió la historia. Para eso hay que estimar cuánta gente murió, entender cómo se mueve un contagio por sí solo y separar lo que produjo la enfermedad de lo que produjeron las decisiones humanas.
+>
+> **Piénsalo así.** Piensa en un curso que termina el año con muchos menos alumnos que en marzo. Antes de explicarlo tienes que saber cuántos se cambiaron de colegio, cuántos dejaron de matricularse y cómo era un año normal. La lista más corta, por sí sola, no dice qué pasó.
+>
+> **Al terminar vas a poder** revisar una afirmación sobre los efectos de una pandemia, distinguiendo sus distintas tasas y preguntando qué dependió de las instituciones.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Una sequía quita la cosecha y deja a la gente. Una pandemia quita a la gente y deja la tierra, las casas, las monedas y las deudas. Esa asimetría convierte a las grandes epidemias en candidatas a puntos de inflexión de la historia: cambian de golpe la razón entre trabajadores y recursos, reconfiguran herencias, vacían ejércitos y fiscos, y someten a las autoridades a una prueba para la que casi nunca están preparadas. Por eso aparecen en explicaciones del fin del mundo antiguo, del alza de salarios tras 1348, de la conquista de América y de la forma de los Estados modernos.
@@ -330,6 +340,22 @@ El entregable del taller se evalúa con esta rúbrica:
 | Separación de conceptos | 20 % | Mezcla población y muertes | Los distingue | Cuantifica otros componentes de la caída |
 | Comparación | 15 % | Sin caso de contraste | Propone uno | Caso de bajo impacto con diferencias previas descritas |
 | Reproducibilidad | 10 % | Planilla manual | Script | Script con pruebas y fuente de cada serie |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - El exceso de mortalidad compara las muertes observadas con las que se esperaban sin la epidemia.
+> - No es lo mismo el porcentaje de enfermos que muere que el porcentaje de habitantes que muere.
+> - Una población registrada que cae puede incluir huida, emigración o menos nacimientos.
+> - Una epidemia puede bajar sola, así que atribuir el descenso a una medida exige comparar.
+> - La misma mortalidad puede terminar en mejores salarios o en más coacción.
+>
+> **Si te quedas con una sola idea:** la enfermedad explica una parte; lo que vino después dependió también de quién tenía el poder.
+>
+> 💡 **Tip:** Cada vez que leas un porcentaje de muertes, pregunta: ¿de quiénes?
+>
+> 💡 **Tip:** Ten a mano los casos que nombra el propósito; te ayudan a aterrizar los conceptos.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

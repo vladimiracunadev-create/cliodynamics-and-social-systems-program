@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C115](../../assets/diagramas/clases/C115.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De qué nos dicen los terremotos sobre la capacidad del Estado chileno. Para leerlos bien hay que separar varias cosas: qué tan fuerte fue el evento, cuánta gente estaba ahí, qué tan preparada estaba y qué hizo el Estado antes y después.
+>
+> **Piénsalo así.** Es parecido a evaluar un servicio de urgencia. No basta mirar cómo terminó la noche: importa cuántas personas llegaron, en qué estado venían, con qué equipo contaba el turno y qué se había preparado meses antes.
+>
+> **Al terminar vas a poder** usar un desastre como prueba de capacidad estatal sin confundir la fuerza del evento con la calidad de la respuesta.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Chile es uno de los países sísmicamente más activos del mundo y tiene casi cinco siglos de registro escrito de sus terremotos. Esa combinación ofrece algo poco común en historia: un shock de origen exógeno, fechable al minuto, que golpea repetidamente a un mismo Estado en momentos muy distintos de su desarrollo. Ningún gobierno decide cuándo se rompe la zona de subducción. Sí decide, a lo largo de décadas, cómo se construye, quién vive dónde, qué se inspecciona y qué se hace a la mañana siguiente.
@@ -347,6 +357,22 @@ El estudio de cierre del bloque se evalúa con esta rúbrica:
 | Exposición y vulnerabilidad | 20 % | Mezcladas con el daño | Indicadores previos | Indicadores previos con fuente y sesgo |
 | Identificación | 20 % | Secuencia temporal | Diseño explícito | Diseño con placebo o rastreo de procesos y rival fuerte |
 | Alcance | 15 % | Generaliza a «los desastres» | Limita al par estudiado | Declara qué no puede decir y qué dato lo cambiaría |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Amenaza es el fenómeno físico; exposición, quiénes estaban ahí; vulnerabilidad, qué tan frágiles estaban.
+> - Las muertes se comparan en relación con la población expuesta.
+> - La magnitud describe el sismo en su origen; la intensidad, lo que se sintió en cada lugar.
+> - Buena parte de la capacidad del Estado se juega años antes de la emergencia.
+> - Que una reforma venga después de un desastre no prueba que el desastre la causara.
+>
+> **Si te quedas con una sola idea:** pocas víctimas pueden deberse a un buen Estado o a que había poca gente; hay que averiguar cuál.
+>
+> 💡 **Tip:** Haz cuatro columnas (amenaza, exposición, vulnerabilidad, respuesta) y ubica ahí cada dato que leas.
+>
+> 💡 **Tip:** Cuando aparezca una cifra de víctimas, fíjate en su rango y en de dónde sale.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

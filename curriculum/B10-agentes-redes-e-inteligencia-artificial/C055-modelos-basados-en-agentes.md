@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C055](../../assets/diagramas/clases/C055.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo poner a prueba frases del tipo «cada persona hizo lo suyo y entre todas salió algo que nadie buscaba». Para eso se programan personajes simples en el computador, con reglas claras, se los deja actuar y se mira qué aparece. Después viene lo difícil: decidir cuánto prueba eso sobre lo que pasó de verdad.
+>
+> **Piénsalo así.** Imagina un taco en la carretera. Nadie decidió hacer un taco: cada conductor solo frena cuando ve frenar al de adelante. Puedes simular autos con esa única regla y ver aparecer el taco, pero eso no demuestra que el de ayer en la tarde se armó así.
+>
+> **Al terminar vas a poder** explicar qué es un modelo basado en agentes, distinguir entre comprobar que el programa está bien hecho y comprobar que se parece a la realidad, y desconfiar de una simulación que se ve demasiado bonita.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Muchas explicaciones históricas tienen la misma forma verbal: miles de personas, cada una decidiendo con información local, produjeron entre todas un resultado que ninguna se propuso. Una ciudad se segrega, una frontera agraria se vacía, una moneda deja de aceptarse, un valle se despuebla. La frase suena razonable y ese es justamente su peligro, porque el paso desde las reglas individuales hasta el patrón colectivo casi nunca se puede hacer de cabeza. Un modelo basado en agentes (en adelante, ABM, por su sigla en inglés) es una manera de hacer ese paso a la vista: se escriben los individuos, lo que saben, lo que hacen y el lugar en que lo hacen, se deja correr el sistema y se observa qué sale.
@@ -358,6 +368,22 @@ El entregable del taller se evalúa con esta rúbrica:
 | Modelo nulo | 20 % | Ausente | Nulo definido | Nulo implementado y comparado con réplicas |
 | Procedencia de parámetros | 15 % | Valores sin origen | Cada valor rotulado | Valores con fuente o rango defendido |
 | Frase de alcance | 15 % | Afirma que así ocurrió | Se limita a suficiencia | Añade qué rival no se descartó y qué dato lo haría |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un agente es un individuo simulado, con su propio estado y sus propias reglas.
+> - Emergente es un patrón colectivo que no estaba escrito en ninguna regla individual.
+> - Verificar es ver que el programa hace lo que dijiste; validar es ver si eso se parece al mundo.
+> - Lo que usaste para ajustar el modelo ya no sirve para validarlo.
+> - Hay que correrlo muchas veces y compararlo con una versión sin el mecanismo, no mostrar la corrida más bonita.
+>
+> **Si te quedas con una sola idea:** que unas reglas puedan producir un patrón no prueba que esas reglas lo hayan producido.
+>
+> 💡 **Tip:** Ante cualquier simulación, pregunta: ¿qué habría salido si le saco el mecanismo?
+>
+> 💡 **Tip:** Cuando describas resultados, habla de variables. Si escribes que los agentes «desconfiaron», le estás agregando una historia que el modelo no contiene.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

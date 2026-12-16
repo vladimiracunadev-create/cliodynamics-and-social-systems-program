@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C102](../../assets/diagramas/clases/C102.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo se cuentan los muertos de una guerra. Cada número fue una persona, y aun así hay que construirlo con cuidado, porque «muertes en batalla», «muertes violentas» y «muertes de más por el conflicto» son cosas distintas y pueden dar cifras muy diferentes.
+>
+> **Piénsalo así.** Si se pregunta cuántas personas se atendieron por una epidemia en una comuna, la respuesta cambia según se cuente a quien llegó a urgencias, a quien tuvo diagnóstico o a quien se enfermó en su casa. Ninguna cifra es falsa por eso, pero compararlas sin decir qué cuenta cada una sí induce a error.
+>
+> **Al terminar vas a poder** elegir y reportar una estimación de muertes diciendo qué incluye, cómo se obtuvo y qué incertidumbre tiene.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Este bloque trata de cómo se rompen los órdenes políticos y cómo se vuelven a armar. Empieza por contar muertos porque casi todo lo que sigue depende de esa operación: si las guerras civiles son más letales en ciertas condiciones, si la violencia disminuye, si un pacto de paz funcionó, si una distribución de tamaños tiene cola pesada. Y porque contar muertos es un problema moral antes que estadístico. Cada unidad de la tabla fue una persona, hay familias que todavía buscan a algunas de ellas y la cifra que se publique puede ser usada para reconocer, para reparar o para negar.
@@ -323,6 +333,22 @@ El párrafo del taller se evalúa con esta rúbrica:
 | Incertidumbre | 20 % | Punto | Rango | Distingue error muestral y de supuesto |
 | Comparación | 15 % | Mezcla definiciones | Separa cifras | Explica por qué difieren |
 | Cuidado del lenguaje | 15 % | Hiriente o negador | Sobrio | Preciso sobre hechos y responsables documentados |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Muertes en batalla, muertes violentas y exceso de mortalidad responden preguntas distintas.
+> - Dos cifras solo se comparan después de comparar sus definiciones.
+> - Un conflicto bajo el umbral de una base de datos existió igual para quienes lo vivieron.
+> - Una estimación no es un conteo, y sus intervalos no capturan todos los errores posibles.
+> - Restar la población de dos censos no da un número de muertos.
+>
+> **Si te quedas con una sola idea:** nunca des una cifra de muertos sin decir qué se contó y cómo.
+>
+> 💡 **Tip:** Es una clase dura por su tema. Puedes leerla por partes y a tu ritmo.
+>
+> 💡 **Tip:** Haz una tabla de tres columnas con las definiciones; la vas a consultar durante todo el bloque.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

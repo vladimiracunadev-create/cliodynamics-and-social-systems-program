@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C057](../../assets/diagramas/clases/C057.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De situaciones en que lo que te conviene depende de lo que hagan los demás: confiarle mercadería a alguien lejano, limpiar entre todos un canal, pagar un puente que también usará el que no puso nada. La teoría de juegos sirve para escribir esos dilemas con orden y saber qué habría que encontrar en las fuentes para creerse la explicación.
+>
+> **Piénsalo así.** Piensa en la cuota para el asado de la oficina. Si todos ponen, hay asado. A cada uno le tienta no poner y comer igual. Lo que cambia todo es si se van a seguir viendo el próximo año y si se sabe quién no puso.
+>
+> **Al terminar vas a poder** tomar una explicación como «la reputación sostenía el comercio», reconocer qué juego supone y decir qué habría que comprobar para aceptarla.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Un mercader entrega mercancía a un agente que vive a dos meses de navegación. Veinte regantes comparten un canal que hay que limpiar cada primavera. Dos caudillos podrían repartirse una provincia sin guerra y van a la guerra. Un cabildo necesita que los vecinos paguen para reparar un puente que usarán también los que no paguen. Estas situaciones tienen en común que el resultado para cada uno depende de lo que hagan los demás, y que todos lo saben. La teoría de juegos es el lenguaje para razonar sobre ellas con supuestos a la vista.
@@ -373,6 +383,22 @@ El entregable del taller se evalúa con esta rúbrica:
 | Instituciones rivales | 25 % | Ninguna | Dos rivales | Dos rivales en su versión más fuerte |
 | Tabla de predicciones | 20 % | Predicciones no observables | Predicciones con fuente | Incluye el resultado que haría abandonar la tesis |
 | Simulación mínima | 10 % | No corre | Corre con semilla | Corre con semilla, errores y casos límite |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un equilibrio de Nash es una situación en la que a nadie le conviene cambiar de conducta por su cuenta.
+> - En el dilema del prisionero a cada uno le conviene no cooperar, y así terminan peor todos.
+> - La «sombra del futuro» es cuánto pesa hoy saber que se van a volver a encontrar.
+> - Lo que le espera a quien rompe el trato y se va importa tanto o más que la tentación.
+> - Cooperar no es sinónimo de bueno: un cartel también coopera.
+>
+> **Si te quedas con una sola idea:** un juego bien armado te dice qué ir a buscar en las fuentes, pero no reemplaza haberlo encontrado.
+>
+> 💡 **Tip:** Antes de decir «dilema del prisionero», revisa si no era simplemente un problema de confianza.
+>
+> 💡 **Tip:** Las letras T, R, P y S son solo cuatro premios o castigos. Ponles un ejemplo con plata y se vuelve fácil.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

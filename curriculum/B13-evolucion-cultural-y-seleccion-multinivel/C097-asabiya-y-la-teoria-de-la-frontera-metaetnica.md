@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C097](../../assets/diagramas/clases/C097.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De una teoría que dice que la capacidad de actuar unidos, lo que Ibn Jaldún llamaba asabiya, se forja viviendo mucho tiempo bajo la presión de un enemigo muy distinto. Peter Turchin la usa para explicar el surgimiento de imperios. La clase la toma en serio y mira su mayor riesgo: el razonamiento circular.
+>
+> **Piénsalo así.** Si me dices que un equipo ganó el campeonato porque tenía buen camarín, y te pregunto cómo sabes que tenía buen camarín y me contestas «porque ganó el campeonato», no hemos aprendido nada. Habría que haber mirado el camarín antes.
+>
+> **Al terminar vas a poder** explicar qué propone la teoría, medir la cohesión sin usar las victorias y detectar cuándo el argumento se muerde la cola.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 La pregunta del bloque es por qué cooperan sociedades de millones de personas. Esta clase examina una respuesta con nombre propio: cooperan, o llegaron alguna vez a cooperar, porque sus núcleos fundadores **se formaron bajo la presión prolongada de un enemigo muy distinto**. La palabra que condensa la idea es *asabiya*, tomada de Ibn Jaldún, y su reformulación contemporánea es la teoría de la frontera metaétnica de Peter Turchin.
@@ -334,6 +344,22 @@ El preregistro se evalúa con esta rúbrica:
 | Rivales | 20 % | Mencionados | Con variable asignada | Con predicción divergente explícita |
 | Fuentes | 15 % | Sin discutir | Identificadas | Discute autoría, lado y fecha de producción |
 | Resultado nulo | 15 % | Ausente | Redactado | Redactado sin cláusulas de escape |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Asabiya es la capacidad de un grupo para actuar coordinadamente, incluso cuando cuesta.
+> - La teoría la vincula con fronteras entre pueblos que se perciben como muy distintos.
+> - Haber ganado una guerra no sirve como prueba de cohesión.
+> - Que muchos imperios nacieran en fronteras no implica que las fronteras produzcan imperios.
+> - Las fuentes del vencedor tienden a exagerar lo distinto que era el enemigo.
+>
+> **Si te quedas con una sola idea:** la cohesión hay que medirla antes del desenlace que quieres explicar con ella.
+>
+> 💡 **Tip:** Cada vez que leas un indicador, pregúntate: ¿esto se podía saber antes de conocer quién ganó?
+>
+> 💡 **Tip:** No te compliques con el término árabe; léelo como «capacidad de jugársela juntos».
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

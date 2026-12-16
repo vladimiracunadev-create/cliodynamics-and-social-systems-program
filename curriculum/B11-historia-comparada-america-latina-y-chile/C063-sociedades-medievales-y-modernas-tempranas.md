@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C063](../../assets/diagramas/clases/C063.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo comparar cuántos impuestos cobraban gobiernos de hace siglos, cuando cada uno tenía su moneda, sus precios y ningún censo confiable. El truco principal es traducir todo a días de trabajo de una persona corriente, sabiendo qué se pierde en cada paso.
+>
+> **Piénsalo así.** Si un amigo en otro país te dice que su arriendo cuesta mil, no sabes si es caro. Si te dice que le cuesta diez días de pega, entiendes al tiro. Aunque después tengas que preguntarle qué pega, y si además le dan almuerzo.
+>
+> **Al terminar vas a poder** armar la cadena de conversiones para comparar la carga fiscal de dos economías antiguas y decir cuándo una diferencia es firme y cuándo la fabricaron los supuestos.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Entre aproximadamente 1300 y 1800 la pregunta del bloque se vuelve, por primera vez, medible con alguna continuidad. Tesorerías, contadurías, registros de aduana, libros de fábrica de iglesias y cuentas de hospitales permiten reconstruir cuánto recaudaban ciertos gobiernos, qué costaba el pan y cuánto ganaba un peón de la construcción. Con esas tres piezas se puede formular una comparación que sería imposible para Uruk: cuántos días de trabajo de una persona corriente capturaba el fisco central en un año.
@@ -300,6 +310,22 @@ La tabla del taller se evalúa con esta rúbrica:
 | Canales no incluidos | 20 % | Omitidos | Enumerados | Estima la dirección del sesgo que producen |
 | Contraste de explicaciones | 15 % | Una sola | Dos | Propone el dato que las separaría |
 | Redacción de la conclusión | 10 % | Ordena sin reservas | Condiciona | Dice qué error invertiría el ordenamiento |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Medir impuestos en jornales es preguntar cuántos días de trabajo por persona se llevaba el fisco.
+> - Deflactar es pasar cifras de épocas o lugares distintos a una unidad comparable.
+> - Lo que llegaba al rey no es todo lo que pagaba la gente: había diezmos, señores y recaudadores.
+> - Cada conversión tiene incertidumbre y esa incertidumbre se arrastra hasta el final.
+> - Dar decimales con una población mal conocida aparenta una precisión que no existe.
+>
+> **Si te quedas con una sola idea:** una tabla fiscal antigua es una cadena de supuestos, y es tan firme como su eslabón más débil.
+>
+> 💡 **Tip:** Sigue un solo ejemplo de principio a fin: moneda, después jornal, después población.
+>
+> 💡 **Tip:** Cuando veas un ranking de países, prueba mentalmente si cambiaría con otra manera de convertir.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

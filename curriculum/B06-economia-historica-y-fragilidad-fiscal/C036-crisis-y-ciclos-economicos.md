@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C036](../../assets/diagramas/clases/C036.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De dos cosas: cómo describir una crisis económica para poder compararla con otra, y cómo no dejarse engañar por los ciclos. Si suavizas lo suficiente una serie aparecen ondas, y es muy tentador creer que puedes predecir la próxima.
+>
+> **Piénsalo así.** Es como mirar nubes hasta que les encuentras forma de perro. Una vez que lo viste, cuesta dejar de verlo. Con las series pasa igual: la pregunta es si el ciclo estaba ahí o lo pusiste tú al procesar los datos.
+>
+> **Al terminar vas a poder** describir una crisis por profundidad, duración y recuperación, y pedirle pruebas a quien asegure haber encontrado un ciclo.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 La cliodinámica convive con una tentación específica: encontrar ciclos. Si una serie de precios, de conflictos o de producto se suaviza lo suficiente y se le resta una tendencia, aparecen ondas, y las ondas invitan a proyectar la siguiente. Al mismo tiempo, el campo tiene razones legítimas para estudiar dinámicas recurrentes, desde los ciclos agrarios hasta los seculares. Hace falta un criterio para distinguir una regularidad que existe de una que fabrica el procedimiento.
@@ -309,6 +319,20 @@ El dictamen sobre un ciclo se evalúa con esta rúbrica:
 | Prueba fuera de muestra | 20 % | No la considera | La describe | Evalúa fase y periodo por separado |
 | Mecanismo | 20 % | Invoca la onda misma | Propone un mecanismo | Deriva una implicación independiente |
 | Calificación final | 15 % | No se sigue | Coherente | Indica qué dato la cambiaría |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Una crisis se describe diciendo cuánto cayó, cuánto duró y cómo se recuperó.
+> - Las fechas de inicio y término se fijan con reglas, no con eventos políticos famosos.
+> - Suavizar o filtrar datos puede fabricar ondas.
+> - Hay que contar también las crisis que no terminaron mal.
+> - Un sector reemplazado por un sustituto no está esperando rebotar.
+>
+> **Si te quedas con una sola idea:** ver un ciclo es fácil; lo difícil es mostrar que no lo fabricaste tú.
+>
+> 💡 **Tip:** Ante cualquier gráfico con ondas, pide ver la serie sin suavizar.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

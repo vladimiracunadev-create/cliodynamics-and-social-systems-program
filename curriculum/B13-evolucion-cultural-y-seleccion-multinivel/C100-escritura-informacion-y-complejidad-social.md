@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C100](../../assets/diagramas/clases/C100.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De si la escritura fue lo que permitió gobernar a muchísima gente. Para coordinar millones hay que recordar quién debe qué, cuánto grano queda o qué se prometió. La clase examina esa tesis y el problema de medir capacidad de registrar sin reducirla a tener o no un alfabeto; si no, el Estado inca quedaría fuera.
+>
+> **Piénsalo así.** En un almacén de barrio se puede llevar el fiado en un cuaderno, con palitos en una pizarra o con fichas de colores. Si decides que solo cuenta el cuaderno, vas a concluir que los otros dos almacenes no llevaban cuentas. Y sí las llevaban.
+>
+> **Al terminar vas a poder** distinguir escritura, notación y registro, y evaluar con cuidado la afirmación de que la escritura hizo posible la complejidad.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Cooperar entre millones exige recordar quién debe qué a quién. Exige saber cuántos contribuyentes hay, qué parcela es de quién, qué se prometió hace veinte años, cuánto grano queda en un depósito a cientos de kilómetros y qué ordenó alguien que ya murió. Ninguna memoria individual sostiene eso. De ahí una tesis antigua y plausible: **la escala de la cooperación está limitada por la capacidad de almacenar, transmitir y procesar información**, y la escritura fue la tecnología que levantó ese límite.
@@ -322,6 +332,22 @@ La ficha del taller se evalúa con esta rúbrica:
 | Sesgo de observación | 20 % | No se menciona | Se identifica | Se propone un análisis que lo acote |
 | Razonamiento causal | 20 % | Secuencia narrada | Choque identificado | Choque con grupo de comparación |
 | Economía política | 10 % | Ausente | Ganadores y perdedores | Ganadores, perdedores y fuente que lo documenta |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Escritura en sentido estricto representa enunciados de una lengua; registrar es algo más amplio.
+> - Una casilla de «escritura: sí o no» mezcla cosas muy distintas.
+> - Si el índice de complejidad ya incluye la escritura, encontrar que se asocian es en parte trampa.
+> - Que algo no esté atestiguado no significa que no existiera.
+> - Una norma que manda llevar libros no prueba que se llevaran.
+>
+> **Si te quedas con una sola idea:** pregunta qué información podía guardar y recuperar esa sociedad, no solo si escribía.
+>
+> 💡 **Tip:** Ten presente el caso inca mientras lees: sirve para poner a prueba cada definición.
+>
+> 💡 **Tip:** Cuando veas una correlación, revisa primero con qué partes se armó cada variable.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

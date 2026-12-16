@@ -34,4 +34,10 @@ if len(scripts) != 6: print(f"se esperaban 6 casos ejecutables y hay {len(script
 for s in scripts:
     r = subprocess.run([sys.executable, str(s)], cwd=ROOT, env={**os.environ, "MPLBACKEND": "Agg"}, capture_output=True, text=True, timeout=180)
     print(s.name, "OK" if not r.returncode else "no corre:\n" + r.stderr[-1200:], flush=True); failed += bool(r.returncode)
+# Toda página de estudio abre con una introducción sencilla y cierra con un resumen.
+manifest = json.loads((ROOT/"curriculum/manifest.json").read_text(encoding="utf-8"))
+pages = [ROOT/c["path"] for c in manifest["classes"]] + [ROOT/"projects/hilo-conductor/README.md", *(ROOT/"casos").glob("[a-f]-*.md")]
+for d in ("curriculum/bloques", "labs", "notebooks", "evaluacion"): pages += sorted((ROOT/d).glob("B[0-9][0-9].md"))
+bare = [str(p.relative_to(ROOT)) for p in pages if any(p.read_text(encoding="utf-8").count(f"<!-- {m} -->") != 1 for m in ("intro", "resumen"))]
+print(f"introducción y resumen: {len(pages)-len(bare)}/{len(pages)} páginas", *bare, sep="\n"); failed += bool(bare)
 sys.exit(bool(failed))

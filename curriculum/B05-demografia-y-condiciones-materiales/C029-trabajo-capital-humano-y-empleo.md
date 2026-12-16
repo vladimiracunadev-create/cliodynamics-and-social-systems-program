@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C029](../../assets/diagramas/clases/C029.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De lo que esconden frases como «bajó el desempleo» o «subió la educación». Pueden venir con cifras correctas y contar una historia falsa, porque depende de a quién se cuenta, a qué se le llama trabajo y quiénes forman el total.
+>
+> **Piénsalo así.** Imagina que en un grupo de amigos había tres buscando pareja sin suerte, y este año dos se aburrieron y dejaron de buscar. Bajó muchísimo la cantidad de gente buscando sin encontrar. Nadie diría que les fue mejor.
+>
+> **Al terminar vas a poder** elegir el indicador laboral o educativo que responde tu pregunta y notar cuándo una serie salta porque cambió la definición.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 «Bajó el desempleo», «las mujeres se incorporaron al trabajo», «la educación formó una fuerza laboral moderna». Son tres frases habituales en la historia social y económica, y las tres pueden ser falsas siendo verdaderas las cifras que las acompañan. La tasa de desocupación puede caer porque la gente dejó de buscar empleo. La participación femenina puede subir porque un censo empezó a contar como trabajo lo que el anterior llamaba quehaceres domésticos. Y la escolaridad media puede aumentar sin que ningún adulto haya estudiado un día más, solo porque murieron cohortes mayores menos escolarizadas.
@@ -351,6 +361,20 @@ El informe del taller se evalúa con esta rúbrica:
 | Fuentes complementarias | 15 % | Ninguna | Tres fuentes pertinentes | Indica el sesgo de cada una |
 | Conclusión robusta | 25 % | Repite el titular | Identifica qué sobrevive | Formula qué dato decidiría el resto |
 | Contexto social | 10 % | Ausente | Describe el régimen de trabajo | Lo integra en la interpretación |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - La desocupación puede bajar porque la gente dejó de buscar trabajo.
+> - Por eso se lee junto con la ocupación y la participación.
+> - Cambiar la definición de trabajo entre censos crea saltos que no ocurrieron.
+> - «Inactiva» no quiere decir ociosa: incluye cuidado, estudio y trabajo no reconocido.
+> - Los años de escuela promedio no miden lo mismo que la habilidad.
+>
+> **Si te quedas con una sola idea:** antes de creerle a una tasa, averigua quién quedó contado y quién quedó fuera.
+>
+> 💡 **Tip:** Para cada indicador, di en voz alta su numerador y su denominador: qué se cuenta y entre cuántos.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

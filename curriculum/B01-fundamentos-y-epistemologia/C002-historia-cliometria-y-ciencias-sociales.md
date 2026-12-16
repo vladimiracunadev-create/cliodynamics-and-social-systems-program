@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C002](../../assets/diagramas/clases/C002.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De quiénes intentaron esto antes: historiadores que armaron series largas de precios, economistas que llevaron la estadística al archivo y sociólogos que compararon revoluciones. La clase revisa qué les resultó y en qué se cayeron, para que no repitas sus tropiezos.
+>
+> **Piénsalo así.** Es como entrar a trabajar a una panadería con cincuenta años de historia. Antes de inventar tu receta te conviene preguntar qué probaron los anteriores, qué se les quemó y por qué dejaron de hacer ciertas cosas.
+>
+> **Al terminar vas a poder** reconocer de qué tradición viene un argumento cuantitativo sobre el pasado y qué debilidades típicas trae consigo.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 La cliodinámica llegó tarde a una conversación que ya tenía medio siglo. Antes de que alguien escribiera ciclos seculares como sistemas de ecuaciones, la cliometría había llevado la teoría económica y la estadística al archivo, la historia serial francesa había construido series de precios y diezmos, y la sociología histórica había comparado revoluciones con métodos explícitos. Cada una de esas tradiciones resolvió algunos problemas, creó otros y sostuvo polémicas cuyas lecciones son baratas de aprender leyendo y muy caras de aprender cometiéndolas de nuevo.
@@ -322,6 +332,20 @@ El diseño del taller se evalúa con esta rúbrica:
 | Fuentes y medición | 20 % | Cifras sin procedencia | Procedencia y regla declaradas | Distingue valores observados de reconstruidos |
 | Sensibilidad | 15 % | Un solo valor | Rango del resultado | Identifica el supuesto que más conviene investigar |
 | Trato de la objeción rival | 15 % | Caricatura | Objeción seria | Objeción que su autor firmaría, con respuesta parcial |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - La cliodinámica no partió de cero: se apoya en al menos tres tradiciones anteriores.
+> - Una serie exige que los datos midan lo mismo a lo largo del tiempo; juntar cifras sueltas no basta.
+> - La cliometría es historia económica con teoría y medición explícitas.
+> - Que algo ahorre poca plata no significa que haya importado poco.
+> - Un resultado obtenido en un país no se traslada automáticamente a otro.
+>
+> **Si te quedas con una sola idea:** casi todos los errores caros de este oficio ya los cometió alguien y están por escrito.
+>
+> 💡 **Tip:** No trates de memorizar autores. Para cada tradición quédate con dos cosas: qué aportó y qué le criticaron.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C110](../../assets/diagramas/clases/C110.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo podemos saber si llovió poco en un año en que nadie midió la lluvia. Se hace con pistas, como los anillos de los árboles o los documentos de la época. La clase te enseña a preguntar qué mide de verdad cada pista, dónde, en qué estación y con cuánto error, antes de decir «hubo sequía».
+>
+> **Piénsalo así.** Imagina que quieres saber cómo fue el verano en que nació tu abuela y lo único que tienes es la libreta del heladero del barrio. Algo te dice, pero también vendía menos si estaba enfermo o si subía la leche. Antes de creerle, la comparas con años en que sí sabes qué tiempo hizo.
+>
+> **Al terminar vas a poder** leer una reconstrucción del clima pasado, hacerle buenas preguntas y decidir con razones si te sirve para un argumento histórico.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Antes de preguntar si una sequía tumbó un gobierno hay que saber si hubo sequía. Parece obvio y se incumple con frecuencia: un historiador encuentra rogativas por lluvia en las actas de un cabildo, un modelador descarga una serie reconstruida con anillos de árboles y ambos dicen «sequía» sobre objetos distintos, medidos en lugares distintos, en estaciones distintas y con errores distintos. Cuando esa variable entra después en un análisis de revueltas, precios o mortalidad, sus supuestos viajan con ella sin que nadie los vuelva a mirar.
@@ -355,6 +365,22 @@ La ficha y el párrafo del taller se evalúan con esta rúbrica:
 | Crítica documental | 20 % | Menciones sin fecha | Dos menciones fechadas | Género, productor y dependencia respecto del proxy |
 | Observación contraria | 15 % | Ausente | Se enuncia | Se busca activamente y se reporta el resultado |
 | Redacción | 10 % | Lenguaje causal | Lenguaje descriptivo | Cada afirmación rastreable a una fila de la ficha |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un proxy es una pista que se conservó y que respondía al clima de su época.
+> - La pista se calibra con años medidos y se comprueba con otros años que no se usaron.
+> - La línea del gráfico es una estimación y trae error.
+> - Estas series tienden a suavizar los extremos, así que pueden esconder sequías fuertes.
+> - Una pista de temperatura en una región no te habla de la lluvia en otra.
+>
+> **Si te quedas con una sola idea:** antes de decir que una sequía causó algo, asegúrate de que hubo sequía, ahí y en esa estación.
+>
+> 💡 **Tip:** Ante cualquier serie pregunta tres cosas: ¿qué mide?, ¿dónde?, ¿con cuánto error?
+>
+> 💡 **Tip:** Lee primero el propósito: la frase honesta que aparece ahí resume a dónde va toda la clase.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

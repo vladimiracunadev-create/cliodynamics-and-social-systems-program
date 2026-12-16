@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C091](../../assets/diagramas/clases/C091.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De China y Asia oriental, que ofrecen dos milenios de registros estatales y una trampa: quienes los escribieron ya creían que las dinastías nacen, brillan, se pudren y caen. La clase enseña a preguntar si ese ciclo existe en los hechos o solo en la forma de contarlo, y cómo se gobernaba a distancia con funcionarios.
+>
+> **Piénsalo así.** Piensa en las parejas que terminan. Contadas después, todas «venían mal hace rato». Para saber si las relaciones se desgastan con los años tienes que mirar si es más probable terminar en el año veinte que en el cinco, y no preguntarle al que ya sabe el final.
+>
+> **Al terminar vas a poder** poner a prueba una hipótesis de ciclos con fuentes que ya creían en ellos y explicar el problema de delegar poder en funcionarios que están lejos.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Ninguna otra región ofrece a la pregunta del bloque un archivo comparable en longitud: dos milenios de registros sobre hogares, tierras, impuestos, funcionarios, hambrunas y rebeliones, producidos por Estados que se concebían a sí mismos en continuidad con sus predecesores. Para un programa cliodinámico, China es a la vez una oportunidad extraordinaria y una trampa particular, porque el propio archivo viene organizado según una teoría: la del ciclo dinástico, en la que una casa virtuosa funda, prospera, se corrompe y pierde el mandato.
@@ -299,6 +309,22 @@ El preregistro del taller se evalúa con esta rúbrica:
 | Amenazas de fuente | 25 % | No las menciona | Dos amenazas | Propone una fuente producida antes del desenlace |
 | Criterios de decisión | 20 % | Ausentes | Apoyo y rechazo definidos | Incluye región de indecisión |
 | Alcance | 10 % | Extrapola al presente | Limita a la muestra | Señala un caso fuera de China para validar |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Que todas las dinastías hayan terminado con problemas no prueba que haya un ciclo.
+> - La pregunta útil es si la probabilidad de caer aumenta con la edad del régimen.
+> - El azar por sí solo produce regímenes muy largos y muy cortos.
+> - Delegar tiene un problema: el funcionario sabe cosas que el centro no ve y tiene intereses propios.
+> - China no representa a toda Asia.
+>
+> **Si te quedas con una sola idea:** una historia puede tener forma de ciclo porque así la contaron, sin que así haya ocurrido.
+>
+> 💡 **Tip:** «Función de riesgo» suena pesado y es simple: si llegaste hasta este año, qué tan probable es que se acabe ahora.
+>
+> 💡 **Tip:** Cuando leas «el último emperador era corrupto», pregúntate quién lo escribió.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

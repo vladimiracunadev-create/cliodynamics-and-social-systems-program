@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C070](../../assets/diagramas/clases/C070.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De qué contestas cuando alguien te pregunta «ya, ¿y qué va a pasar?». La clase distingue tres cosas que se suelen mezclar: un pronóstico (le pone probabilidad a algo), un escenario (dice qué pasaría si se cumplen ciertas condiciones) y una proyección (estira un modelo bajo supuestos). Y enseña a comunicar la duda sin esconderla.
+>
+> **Piénsalo así.** Si le preguntas a un mecánico por tu auto, no es lo mismo «hay harta probabilidad de que falle la batería este invierno», que «si lo dejas un mes parado, no va a partir», que «al ritmo que lo usas, toca cambiar neumáticos el próximo año». Las tres sirven, pero prometen cosas distintas.
+>
+> **Al terminar vas a poder** distinguir pronóstico, escenario y proyección, y escribir una página para público general en la que la incertidumbre no se pierda.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 En algún momento alguien que no ha leído tu informe te hará la única pregunta que le importa: «entonces, ¿qué va a pasar?». Puede ser una periodista, un diputado, un jurado o tu abuela. Lo que contestes en los treinta segundos siguientes es, para la mayor parte del mundo, tu investigación.
@@ -343,6 +353,22 @@ El entregable se evalúa con esta rúbrica:
 | Incertidumbre | 20 % | Oculta o en nota | Visible | Directa e indirecta diferenciadas |
 | Gráfico | 15 % | Depende del color o de la leyenda | Cinco reglas cumplidas | Se entiende sin el texto |
 | Prueba de lectura | 20 % | No se hizo | Tres lectores y correcciones | Segunda ronda documentada |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un pronóstico necesita un evento, un plazo, una probabilidad y una forma de saber después si ocurrió.
+> - Un escenario dice «si pasa esto, se sigue esto otro», sin afirmar que vaya a pasar.
+> - La condición importante va en la misma frase que la conclusión, no en una nota al pie.
+> - Dos advertencias que cambien una decisión valen más que doce genéricas.
+> - Un texto se prueba con lectores reales: tú eres la persona menos indicada para saber si se entiende.
+>
+> **Si te quedas con una sola idea:** di qué crees, con qué probabilidad y bajo qué condiciones, en ese mismo aliento.
+>
+> 💡 **Tip:** Lee tu conclusión cortándola en la primera coma. Si lo que queda promete demasiado, reescríbela.
+>
+> 💡 **Tip:** Prueba tu página con alguien de tu casa y pídele que te cuente qué entendió, sin ayudarle.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

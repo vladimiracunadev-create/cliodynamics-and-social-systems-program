@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C032](../../assets/diagramas/clases/C032.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo se averigua si la gente puede comprar más o menos que antes con su sueldo. «Los salarios reales cayeron» parece un hecho, pero es una división entre dos series, y el resultado depende de qué salario tomas y de qué precios le pones abajo.
+>
+> **Piénsalo así.** Te suben el sueldo, contento. Llegas a la feria y con un billete te llevas menos que el año pasado. Ahora, cuánto peor estás depende de lo que comes: si subió la carne y tú vives a porotos, tu inflación no es la del vecino.
+>
+> **Al terminar vas a poder** calcular un salario real sencillo y revisar si una afirmación sobre poder de compra resiste otra canasta u otro índice.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Una parte considerable de las teorías sobre malestar social descansa sobre una frase del tipo «los salarios reales cayeron». Es una pieza central de la teoría estructural-demográfica que se estudia en C043 y C044, de muchas explicaciones de motines de subsistencia y de casi toda historia de la «cuestión social». La frase parece describir un hecho. En realidad resume el cociente entre dos series construidas, cada una con decisiones propias: qué salario, de quién, por cuánto tiempo de trabajo, dividido por el precio de qué cosas, compradas por qué hogar.
@@ -324,6 +334,20 @@ El informe del taller se evalúa con esta rúbrica:
 | Análisis de sensibilidad | 25 % | No propone alternativas | Tres alternativas pertinentes | Predice dirección y jerarquiza su importancia |
 | Pertinencia social | 15 % | Habla de «la población» | Delimita ocupación y lugar | Señala quién queda fuera de la serie |
 | Recomendación | 15 % | No se sigue del análisis | Coherente con la evidencia | Indica qué fuente cambiaría el dictamen |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - El salario real es el salario dividido por los precios.
+> - Restar la inflación al aumento de sueldo da mal, sobre todo cuando la inflación es alta.
+> - La canasta elegida cambia el resultado, porque la gente sustituye productos.
+> - El pago por día puede subir y el ingreso caer si se trabajan menos días.
+> - El año base se justifica antes de mirar qué gráfico sale más vistoso.
+>
+> **Si te quedas con una sola idea:** no importa cuánto ganas sino qué alcanzas a comprar con eso.
+>
+> 💡 **Tip:** No memorices Laspeyres y Paasche: recuerda que uno usa la canasta del comienzo y el otro la del final.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

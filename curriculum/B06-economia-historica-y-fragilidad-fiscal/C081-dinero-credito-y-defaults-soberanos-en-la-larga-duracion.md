@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C081](../../assets/diagramas/clases/C081.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo es posible prestarle plata a un Estado, que no se puede embargar y que puede cambiar la moneda en que debe. La clase muestra que «no pagar» puede significar cosas muy distintas, desde atrasarse unos meses hasta desconocer la deuda.
+>
+> **Piénsalo así.** Un amigo te debe cien lucas. No es lo mismo que te diga «te pago en marzo», «te pago sesenta y quedamos a mano», «te las paso en puntos del supermercado» o «no sé de qué me hablas». En todas te falló, pero tú pierdes cantidades muy distintas.
+>
+> **Al terminar vas a poder** reconstruir un episodio de incumplimiento soberano distinguiendo su forma, quién perdió cuánto y qué explicaciones compiten.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Un Estado soberano es un deudor extraño. No se le puede embargar el territorio, no hay tribunal que liquide sus activos y puede cambiar por ley la unidad en que debe. Y sin embargo se le presta, a veces durante siglos y después de incumplimientos repetidos. Esta clase se ocupa de esa paradoja y de sus dos instrumentos: el dinero, que el soberano emite, y el crédito, que otros le conceden.
@@ -321,6 +331,20 @@ El expediente del taller se evalúa con esta rúbrica:
 | Comparación | 20 % | Caso aislado | Dos comparables | Trata la dependencia entre casos |
 | Explicaciones rivales | 25 % | Una sola | Tres rivales | Predicción distintiva contrastada con evidencia |
 | Balance de fuentes | 15 % | Una sola perspectiva | Lado deudor y acreedor | Discute cómo cambia el relato entre ambas |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - «Default» agrupa cosas diferentes: mora, reestructuración, pago en moneda devaluada, inflación o repudio.
+> - La pérdida del acreedor depende también de cuándo le pagan.
+> - Toda cifra de recorte necesita declarar la tasa de descuento (cuánto vale hoy la plata futura).
+> - Un Estado puede cumplir afuera y trasladar el costo adentro con inflación.
+> - Los incumplimientos vienen en oleadas y no son casos independientes.
+>
+> **Si te quedas con una sola idea:** antes de explicar por qué un Estado no pagó, aclara qué fue exactamente lo que hizo.
+>
+> 💡 **Tip:** Si te enredas con el valor presente, piensa solo esto: cobrar lo mismo veinte años más tarde es cobrar menos.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

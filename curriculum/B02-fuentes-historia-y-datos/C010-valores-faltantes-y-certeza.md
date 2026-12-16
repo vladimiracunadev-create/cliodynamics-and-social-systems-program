@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C010](../../assets/diagramas/clases/C010.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De qué hacer con las casillas vacías, que en historia son lo normal. La clase propone no inventar ni paralizarse: mirar qué falta, pensar por qué falta y ver cuánto se puede concluir antes de suponer nada.
+>
+> **Piénsalo así.** Preguntas en la oficina quién está contento con su sueldo y la mitad no contesta. Si justo callan los más enojados, el promedio de los que respondieron te va a pintar una oficina feliz que no existe.
+>
+> **Al terminar vas a poder** elegir y defender qué hacer con los datos que faltan, y mostrar cuánto depende tu conclusión de esa elección.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 En historia cuantitativa la celda vacía es la norma. La pregunta productiva es qué hacer con ella sin inventar y sin paralizarse, y esta clase ofrece un procedimiento: describir el patrón de ausencias, formular por escrito cómo pudieron generarse, calcular qué se puede concluir sin supuestos, añadir supuestos uno a uno y reportar cuánto aporta cada uno a la conclusión.
@@ -343,6 +353,20 @@ El protocolo de faltantes del taller se evalúa con esta rúbrica:
 | Cotas y supuestos | 25 % | Un solo número imputado | Cotas con dos supuestos | Atribuye a cada supuesto su aporte al estrechamiento |
 | Punto de quiebre | 15 % | Ausente | Bien calculado | Traducido a una búsqueda de archivo concreta |
 | Redacción | 15 % | Mezcla observado y supuesto | Los separa | Comprensible sin vocabulario estadístico |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Una casilla vacía no es un cero.
+> - Importa más por qué falta un dato que cuántos faltan.
+> - Puede faltar por azar, por algo que sí observas o por el propio valor que falta.
+> - A lo que no aplica no se le inventa un número.
+> - Conviene calcular primero entre qué mínimo y qué máximo podría estar la respuesta.
+>
+> **Si te quedas con una sola idea:** lo que falta casi nunca falta por casualidad, y rellenarlo es siempre suponer algo.
+>
+> 💡 **Tip:** Las siglas MCAR y MAR asustan más de lo que valen. Tradúcelas cada vez a la pregunta: ¿por qué no tengo este dato?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

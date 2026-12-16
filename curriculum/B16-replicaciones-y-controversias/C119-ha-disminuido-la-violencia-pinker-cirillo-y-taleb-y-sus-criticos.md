@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C119](../../assets/diagramas/clases/C119.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De una discusión grande: ¿el mundo se ha vuelto menos violento? Pinker dice que sí; Cirillo y Taleb responden que, cuando unos pocos eventos gigantes concentran gran parte de las muertes, unas décadas de calma dicen muy poco. La clase te enseña a ordenar ese debate.
+>
+> **Piénsalo así.** Piensa en alguien que lleva muchos años manejando sin chocar y concluye que ya no hay riesgo. Para los topones chicos su historial sirve. Para el accidente muy grave y muy raro, esos años limpios informan bastante menos de lo que parece.
+>
+> **Al terminar vas a poder** separar la frase «la violencia ha disminuido» en afirmaciones comprobables y explicar por qué los eventos raros y enormes complican hablar de tendencias.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 En 2011 el psicólogo Steven Pinker publicó *The Better Angels of Our Nature*, un libro de unas ochocientas páginas cuya tesis central es que la violencia, en casi todas sus formas y medida en relación con la población, ha disminuido de manera profunda a escalas de milenios, siglos y décadas (Pinker, 2011). La réplica más dura desde la estadística vino de Pasquale Cirillo y Nassim Nicholas Taleb: con distribuciones de víctimas de colas extremadamente pesadas, unas décadas sin una guerra gigantesca no informan casi nada sobre el riesgo de que ocurra (Cirillo y Taleb, 2016). Alrededor de ambos polos hay historiadores, criminólogos, politólogos, antropólogos y médicos que discuten denominadores, fuentes, mecanismos y hasta la definición de violencia.
@@ -340,6 +350,22 @@ Rúbrica del dictamen:
 | Potencia | 20 % | Lee la no significación como ausencia | Menciona baja potencia | Cuantifica qué cambio sería detectable |
 | Medición | 20 % | Acepta denominadores dados | Discute denominador y medicina | Propone series alternativas y compara |
 | Calibración y tono | 15 % | Veredicto optimista o pesimista en bloque | Gradúa por proposición | Declara qué evidencia cambiaría cada grado |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - El resultado depende de qué muertes cuentas y por qué población divides.
+> - Una cola pesada significa que unos pocos eventos extremos pesan muchísimo en el total.
+> - Una racha larga de paz es evidencia débil de que el riesgo haya bajado.
+> - No detectar un cambio tampoco prueba que no lo haya.
+> - Cambiar la definición de violencia a mitad del argumento arruina la discusión.
+>
+> **Si te quedas con una sola idea:** una temporada larga sin catástrofe no demuestra que la catástrofe se haya vuelto menos probable.
+>
+> 💡 **Tip:** Cada vez que leas «la violencia», detente y pregunta: ¿homicidio, guerra u otra cosa?
+>
+> 💡 **Tip:** Lee los dos errores centrales, el del optimista y el del escéptico, uno al lado del otro.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

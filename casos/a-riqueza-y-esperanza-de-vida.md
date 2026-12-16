@@ -4,6 +4,16 @@
 
 [Volver al índice de casos](README.md) · [Volver al programa](../README.md)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De una pregunta que parece obvia: ¿vive más la gente cuando su país se enriquece? Con datos reales del Banco Mundial vas a ver que en realidad son varias preguntas, y que la respuesta cambia según cuál hagas.
+>
+> **Piénsalo así.** Si comparas a un niño año a año, mientras más alto está, más palabras sabe. Pero el año en que pegó el estirón más grande no tiene por qué ser el año en que aprendió más palabras. Los dos simplemente van creciendo.
+>
+> **Al terminar vas a poder** distinguir entre dos series que suben juntas y dos cambios que ocurren juntos, y calcular ambas cosas.
+<!-- /intro -->
+
 ## La pregunta
 
 «¿Vive más la gente cuando su país se enriquece?» parece una sola pregunta. Son por lo menos tres, y te conviene separarlas antes de mirar ningún número:
@@ -155,6 +165,20 @@ La mayor ganancia (6,84 años, en los setenta) ocurrió en una de las dos décad
 Dos rivales posibles. *Rendimientos decrecientes:* cuanto más alta es la esperanza de vida de partida, más cuesta sumar un año. La debilitaría encontrar países que partían igual de alto y ganaron mucho más. *Políticas sanitarias acumuladas:* los programas materno-infantiles y de nutrición iniciados antes de 1970 rindieron en los setenta. La debilitaría que la mortalidad infantil ya cayera al mismo ritmo antes de esos programas. Si escribiste «la causa fue X» sin una observación que pudiera contradecirte, vuelve a [C005](../curriculum/B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md).
 
 </details>
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Primero separas la pregunta en preguntas distintas.
+> - Unes ingreso y esperanza de vida por país y año.
+> - Miras la relación en niveles, junta y país por país.
+> - Después miras cambios por década, que es otra pregunta.
+> - Cierras mirando una década rara y diciendo qué se puede concluir.
+>
+> **Si te quedas con una sola idea:** dos cosas que suben durante décadas van a parecer relacionadas aunque una no empuje a la otra.
+>
+> 💡 **Tip:** Escribe tu respuesta intuitiva antes de correr el script y compárala al final.
+<!-- /resumen -->
 
 ## Para seguir
 

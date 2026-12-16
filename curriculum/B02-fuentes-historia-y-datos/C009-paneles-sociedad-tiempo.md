@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C009](../../assets/diagramas/clases/C009.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo armar la tabla cuando quieres seguir varios lugares a lo largo del tiempo. A esa tabla se le llama panel: cada fila es un lugar en un momento. Parece puro orden, pero si defines mal qué es «el mismo lugar», todo lo que calcules después queda chueco.
+>
+> **Piénsalo así.** Es como llevar las notas de un curso durante cuatro años. Si dos alumnos se llaman igual, o se van los que tenían peores notas, el promedio del curso puede subir sin que nadie haya aprendido más.
+>
+> **Al terminar vas a poder** diseñar una tabla de lugares y fechas antes de llenarla, con una forma segura de identificar cada fila y atención a quién entra y quién sale.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Una pregunta cliodinámica casi siempre tiene dos ejes. Queremos saber si las provincias que soportaban más presión tributaria perdieron más gente, si la población cayó antes en la costa que en la sierra, si la recuperación fue más lenta donde había mita. Cada una de esas frases compara unidades entre sí y compara cada unidad consigo misma en otro momento. La estructura de datos que permite hacer ambas cosas es el panel: una tabla en la que cada fila corresponde a una unidad en un momento.
@@ -351,6 +361,20 @@ La ficha de diseño del taller se evalúa con esta rúbrica:
 | Correspondencias | 20 % | No hay tabla | Tabla con eventos y fechas | Distingue reparto observado de reparto supuesto |
 | Mecanismos de salida | 25 % | Menciona «datos faltantes» | Tres mecanismos con dirección | Propone qué dato permitiría distinguirlos |
 | Frase de alcance | 15 % | Generaliza a «la región» | Limita a unidades observadas | Declara además el nivel de inferencia admisible |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - En un panel, cada fila es una unidad en un momento.
+> - Hay que poder decir que el lugar de una fecha es el mismo de la otra.
+> - Los nombres de los pueblos son malos identificadores: se repiten y cambian.
+> - Un promedio puede moverse solo porque cambiaron los lugares que lo componen.
+> - Si dos fuentes chocan, no se resuelve quedándose con la primera fila.
+>
+> **Si te quedas con una sola idea:** antes de preguntar qué cambió, asegúrate de estar mirando lo mismo dos veces.
+>
+> 💡 **Tip:** Dibuja en papel una tabla de tres pueblos y tres fechas y ve probando ahí cada problema que aparece en la clase.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

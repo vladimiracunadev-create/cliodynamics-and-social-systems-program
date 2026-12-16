@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C011](../../assets/diagramas/clases/C011.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De una pregunta que solemos saltarnos: cuando una cifra dice «tanta gente en tal lugar», ¿qué es ese lugar? En el pasado la autoridad podía ser sobre personas más que sobre un pedazo de tierra, y los límites cambiaban. La clase enseña a no meter esos datos a la fuerza en un mapa de hoy.
+>
+> **Piénsalo así.** Piensa en la clientela de un peluquero de barrio. Algunos clientes se cambiaron de ciudad y siguen yendo. Si dibujas «su territorio» con una línea en el mapa y divides clientes por cuadras, el resultado no significa mucho.
+>
+> **Al terminar vas a poder** definir la unidad espacial de un análisis histórico y comprobar cuánto cambia el resultado si la defines de otra manera.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Toda cifra histórica de población o de tributo es una cifra *de algún lugar*, y el lugar suele entrar en la base de datos como si fuera obvio. Se escribe «Chucuito», se busca Chucuito en un mapa actual, se toma un polígono distrital o provincial y se divide gente por kilómetros cuadrados. En esa secuencia de tres gestos se han tomado al menos tres decisiones historiográficas fuertes, ninguna de ellas registrada.
@@ -330,6 +340,20 @@ La gaceta y los mapas del taller se evalúan con esta rúbrica:
 | Incertidumbre | 20 % | Coordenadas desnudas | Radio y certeza | Propaga la incertidumbre a una magnitud calculada |
 | Mapa engañoso | 15 % | Contiene datos falsos | Datos correctos, límites sesgados | Explota escala o zonificación de forma difícil de detectar |
 | Diagnóstico | 15 % | «El mapa está mal» | Nombra la decisión responsable | Propone la comprobación que lo habría evitado |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - No toda unidad histórica es un área con bordes: algunas se definen por las personas adscritas.
+> - Los límites actuales no sirven sin más para datos antiguos.
+> - Todo mapa histórico necesita fecha.
+> - Buscar un lugar por su nombre puede mandarte a otro que se llama igual.
+> - La misma información agrupada en zonas distintas puede dar resultados distintos.
+>
+> **Si te quedas con una sola idea:** un mapa es una decisión más, y puede cambiar tu resultado sin avisar.
+>
+> 💡 **Tip:** Lee la clase con un mapa de los Andes abierto al lado. Ubicar los lugares hace todo mucho más fácil.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

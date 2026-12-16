@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C021](../../assets/diagramas/clases/C021.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De pasar de «estas dos cosas se mueven juntas» a «cuando una sube tanto, la otra suele subir cuánto». Para eso se ajusta una recta a los datos. Y después se mira lo que la recta no logra explicar, los residuos, que suele ser lo más interesante.
+>
+> **Piénsalo así.** Piensa en tu cuenta de la luz. Puedes estimar cuánto sube por cada día de frío y te va a ir bastante bien. Hasta que llega un mes tibio con una cuenta enorme: ese mes que se escapa de la regla es el que te avisa que el refrigerador está fallando.
+>
+> **Al terminar vas a poder** ajustar una recta, leer su pendiente con sus unidades y usar los errores del modelo para descubrir qué se te está quedando fuera.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 La correlación de C020 nos dijo si precio y motines se mueven juntos. No nos dijo *cuánto*. Si un alcalde de Trigales preguntara qué puede esperar cuando la fanega suba diez reales, un coeficiente de 0,45 no le serviría de nada. La regresión lineal contesta esa pregunta: estima una pendiente, con unidades, y deja a la vista lo que la pendiente no logra reproducir.
@@ -404,6 +414,22 @@ El informe de residuos se evalúa con esta rúbrica:
 | Influencia | 20 % | No la examina | Reajusta sin los puntos extremos | Informa el rango de pendientes y lo interpreta |
 | Omisiones | 15 % | Lista genérica | Dos variables con signo del sesgo | Distingue omisiones de malos controles |
 | Redacción | 15 % | Lenguaje causal | Descripción condicional | Incluye qué evidencia cambiaría el modelo |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - La pendiente dice cuánto cambia una variable por cada unidad de la otra.
+> - El residuo es lo que pasó menos lo que la recta decía que iba a pasar.
+> - Los años mal explicados suelen ser donde está la historia.
+> - Un ajuste muy bueno en el papel puede deberse a la tendencia o a un solo dato.
+> - Una pendiente no prueba que mover una cosa cause la otra.
+>
+> **Si te quedas con una sola idea:** lee la recta, pero después mira con calma todo lo que se le escapó.
+>
+> 💡 **Tip:** Ante cada regresión, pide el gráfico de residuos antes que el R² (el porcentaje que el modelo dice explicar).
+>
+> 💡 **Tip:** Si te cuesta una fórmula, traduce primero la pendiente a una frase con unidades.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

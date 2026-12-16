@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C020](../../assets/diagramas/clases/C020.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo medir si dos cosas se mueven juntas, por ejemplo el precio del trigo y los motines. Ese número se llama correlación, se cita muchísimo y se lee mal con la misma facilidad, sobre todo cuando las dos series vienen subiendo hace décadas.
+>
+> **Piénsalo así.** Imagina que anotas cada año cuánto mide tu hijo y cuánto cuesta el pasaje de micro. Las dos cosas suben, así que la correlación va a salir altísima. Nadie pensaría que el niño está encareciendo la micro: simplemente ambas crecen con el tiempo.
+>
+> **Al terminar vas a poder** calcular e interpretar una correlación, y sospechar cuando sale alta solo porque dos series tienen la misma tendencia.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 En C019 miramos doce años de precios y motines en Trigales y nos prohibimos decir más que «coincidieron». Ahora queremos decir algo más preciso: cuánto se mueven juntas dos series. La herramienta es la correlación, probablemente el número más citado y peor leído de las ciencias sociales.
@@ -386,6 +396,20 @@ El informe del taller se evalúa con esta rúbrica:
 | Estructuras rivales | 25 % | Una sola historia | Tres historias posibles | Cada historia con una predicción que la distingue |
 | Límites | 15 % | Declara todo clasificado | Señala un caso ambiguo | Precisa qué dato resolvería la ambigüedad |
 | Redacción | 15 % | Verbos causales | Lenguaje de asociación | Frase reproducible, con unidad, ventana y transformación |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - La correlación dice si dos cosas se mueven juntas, no si una causa la otra.
+> - Dos series que suben con los años van a correlacionar aunque no tengan nada que ver.
+> - Una correlación cercana a cero no descarta que haya relación: puede no ser en línea recta.
+> - No te dice cuánto cambia una cosa cuando cambia la otra.
+> - Probar muchas versiones y mostrar solo la que resultó es hacer trampa sin querer.
+>
+> **Si te quedas con una sola idea:** que dos líneas suban juntas puede no decir nada más que las dos subieron.
+>
+> 💡 **Tip:** Ante una correlación alta, lo primero es preguntar: ¿estas dos cosas venían creciendo de todas formas?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

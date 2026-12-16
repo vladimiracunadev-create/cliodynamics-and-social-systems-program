@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C085](../../assets/diagramas/clases/C085.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De un modelo que nació para estudiar animales que se comen a otros y que se ha usado para pensar ciclos entre población y Estado. La clase muestra qué predice, por qué es tan tentador y en qué puntos la analogía se cae.
+>
+> **Piénsalo así.** Cuando un barrio se llena de clientes, abren cafeterías. Cuando hay demasiadas cafeterías, a ninguna le alcanzan los clientes y cierran. Con pocas, vuelve a ser negocio abrir. Una variable sube, la otra la sigue con atraso, y así dan vueltas.
+>
+> **Al terminar vas a poder** evaluar si un argumento de ciclos entre población y Estado calza con un modelo depredador-presa y qué evidencia lo distinguiría de otras explicaciones.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Dos ecuaciones escritas hace un siglo para explicar fluctuaciones de poblaciones animales se han convertido en la plantilla de una parte considerable de la modelación cliodinámica. La idea es atractiva: una variable crece por sí sola, otra crece a costa de la primera, y de esa dependencia asimétrica salen oscilaciones en las que cada auge prepara la caída siguiente. Cámbiense conejos por campesinos y zorros por recaudadores, o población por inestabilidad, y aparece un candidato a teoría de los ciclos políticos de larga duración.
@@ -353,6 +363,20 @@ El diseño discriminante se evalúa con esta rúbrica:
 | Predicción de intervención | 25 % | Ausente | Predicción refutable | Identifica un episodio concreto y su fuente |
 | Modelo rival | 20 % | Sin rival | Rival con causa común | Rival en su versión más fuerte |
 | Tabla discriminante | 15 % | Filas que no separan | Cuatro filas discriminantes | Ordenadas por costo de obtener el dato |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Una variable crece sola y la otra crece a costa de la primera.
+> - De eso pueden salir oscilaciones, con una variable siguiendo a la otra con atraso.
+> - El modelo clásico es frágil: con cambios razonables deja de oscilar igual.
+> - Dos series desfasadas no prueban que una actúe sobre la otra.
+> - Poner muertes en una ecuación no debe borrar a quienes tomaron las decisiones.
+>
+> **Si te quedas con una sola idea:** una analogía que genera buenas preguntas no es todavía una explicación.
+>
+> 💡 **Tip:** Sigue primero la historia con palabras (quién sube, quién baja después) y solo entonces mira las ecuaciones.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

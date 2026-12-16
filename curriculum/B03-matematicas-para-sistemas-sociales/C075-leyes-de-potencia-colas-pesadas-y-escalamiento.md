@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C075](../../assets/diagramas/clases/C075.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De esas situaciones donde unos pocos casos se llevan casi todo: unas pocas guerras concentran la mayoría de las muertes, unas pocas ciudades la mayoría de la población urbana. Eso se llama cola pesada, y ahí el promedio deja de describir lo típico.
+>
+> **Piénsalo así.** Piensa en las reproducciones de canciones subidas a internet. La inmensa mayoría la escuchan cuatro personas y unas pocas se escuchan millones de veces. Hablar de «la canción promedio» no te dice nada útil.
+>
+> **Al terminar vas a poder** reconocer una distribución de cola pesada, resumirla sin engañarte con el promedio y desconfiar de quien anuncia una ley de potencia por un gráfico.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 En C014 la cantidad crecía en proporción a sí misma a lo largo del tiempo, y en C015 ese crecimiento encontraba un techo. Esta clase trata de otra clase de regularidad, que no necesita tiempo: la forma en que se distribuyen los tamaños, y la forma en que una cantidad cambia cuando otra se multiplica. Unas pocas guerras concentran la mayoría de las muertes, unas pocas fortunas la mayoría del patrimonio, unas pocas ciudades la mayoría de la población urbana. Cuando eso ocurre, muchas intuiciones aprendidas con la campana de Gauss dejan de funcionar, empezando por la idea de que el promedio describe el caso típico.
@@ -366,6 +376,20 @@ El veredicto del taller se evalúa con esta rúbrica:
 | Rivales | 25 % | Ninguno | Dos mecanismos | Dos mecanismos con dato discriminante disponible |
 | Fuente y unidad | 15 % | No se discuten | Identifica umbral de registro o definición | Cuantifica su posible efecto |
 | Veredicto | 15 % | Anuncia una ley sin reservas | Categoría justificada | Declara rango de validez y qué no puede extrapolarse |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - En una cola pesada, los valores enormes son mucho más comunes de lo que uno esperaría.
+> - El promedio puede estar dominado por el caso más grande.
+> - La mediana suele describir mejor lo típico.
+> - El caso gigante no se borra por raro: suele ser parte central del fenómeno.
+> - Una recta en un gráfico logarítmico no prueba que haya una ley de potencia.
+>
+> **Si te quedas con una sola idea:** cuando pocos casos se llevan casi todo, el promedio deja de hablar de la mayoría.
+>
+> 💡 **Tip:** Las fórmulas con exponentes se pueden saltar al comienzo. Quédate primero con la pregunta: ¿cuánto del total aporta el caso más grande?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

@@ -8,6 +8,16 @@
 
 **7 clases** · [Laboratorio](../../labs/B13.md) · [Notebook](../../notebooks/B13.ipynb)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De por qué cooperan sociedades de millones de personas que no se conocen. El bloque prueba varias respuestas: que las conductas se heredan aprendiendo de otros, que los grupos compiten, que las fronteras, la religión, la guerra o la escritura ayudan. Y termina preguntando cómo esa cooperación puede deshacerse.
+>
+> **Piénsalo así.** Piensa en una feria libre que funciona cada semana sin que nadie la dirija del todo: cada puesto respeta su lugar, se cree en la pesa del otro, se limpia al final. Preguntarse qué sostiene eso, y qué pasaría si se quebrara, es la versión pequeña de este bloque.
+>
+> **Al terminar vas a poder** comparar las principales explicaciones evolutivas de la cooperación a gran escala y exigirle a cada una evidencia que no contenga ya la respuesta.
+<!-- /intro -->
+
 ## 🗺️ Mapa del bloque
 
 ![Mapa del bloque B13](../../assets/diagramas/bloques/B13.svg)
@@ -210,6 +220,22 @@ El producto es un ensayo, de unas tres mil palabras, que explique **un caso conc
 6. Incluyes un caso comparable en el que la cooperación no se sostuvo.
 
 Como prueba oral, intenta explicar en cinco minutos a alguien ajeno al programa por qué la proporción de cooperadores puede bajar en todos los grupos y subir en el total. Si lo logras sin notación, has entendido el bloque.
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Las conductas y normas se transmiten por aprendizaje, con dinámica propia.
+> - La ecuación de Price separa lo que pasa dentro de los grupos de lo que pasa entre ellos.
+> - Asabiya, religión y competencia militar son mecanismos propuestos, cada uno con sus trampas.
+> - Registrar información puede poner límites a la escala en que se coopera.
+> - La cooperación depende de expectativas, y por eso puede caer de golpe.
+>
+> **Si te quedas con una sola idea:** una historia convincente sobre por qué cooperamos todavía no es una hipótesis puesta a prueba.
+>
+> 💡 **Tip:** Empieza por C095 y C096: el resto del bloque se apoya en esas dos.
+>
+> 💡 **Tip:** Arma una tabla con cada mecanismo y la evidencia que lo desmentiría; la vas a completar clase a clase.
+<!-- /resumen -->
 
 ## 📗 Fuentes del bloque
 

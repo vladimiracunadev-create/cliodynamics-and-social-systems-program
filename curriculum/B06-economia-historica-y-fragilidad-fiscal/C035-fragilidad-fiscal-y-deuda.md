@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C035](../../assets/diagramas/clases/C035.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De por qué un Estado puede quedarse sin caja aunque su economía crezca, o deber mucho por largo tiempo sin problemas. Vas a aprender a separar cuánto debe, cómo evoluciona esa deuda, si tiene plata a mano y de dónde saca sus ingresos.
+>
+> **Piénsalo así.** Dos personas deben diez millones. Una tiene sueldo estable, tasa baja y veinte años para pagar. La otra tiene pega a honorarios y le vence todo en marzo. El monto es el mismo y su situación no se parece en nada.
+>
+> **Al terminar vas a poder** diagnosticar la situación fiscal de un Estado distinguiendo iliquidez de insolvencia y sin juzgar solo por el tamaño de la deuda.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Los Estados mueren pocas veces de pobreza y con cierta frecuencia de falta de caja. Un gobierno puede presidir una economía en crecimiento y ser incapaz de pagar a sus soldados el mes que viene; puede deber poco y depender de acreedores que mañana no renovarán; puede deber mucho durante un siglo sin sobresaltos. Entender esas diferencias es indispensable para cualquier teoría que asigne al estrés fiscal un papel en la inestabilidad política, desde Ibn Jaldún hasta la teoría estructural-demográfica.
@@ -343,6 +353,20 @@ El diagnóstico fiscal del taller se evalúa con esta rúbrica:
 | Tipo de fragilidad | 20 % | Etiqueta genérica | Distingue flujo, base y estructura | Muestra cómo se combinan en el caso |
 | Explicación rival | 15 % | Ausente | Una rival no fiscal | Indica qué observación decidiría |
 | Prudencia inferencial | 15 % | Define por el desenlace | Usa información anterior | Compara con un año o Estado sin crisis |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - El resultado primario es ingresos menos gastos, sin contar los intereses.
+> - La deuda como porcentaje del PIB depende también de la tasa de interés y del crecimiento.
+> - No tener plata hoy (iliquidez) no es lo mismo que no poder pagar nunca (insolvencia).
+> - La moneda en que se debe puede ser el riesgo principal.
+> - En una crisis, varias variables empeoran juntas.
+>
+> **Si te quedas con una sola idea:** el tamaño de la deuda dice poco si no sabes a qué tasa, en qué moneda y con qué ingresos se paga.
+>
+> 💡 **Tip:** Hay una identidad con letras: antes de despejarla, di en palabras qué empuja la deuda hacia arriba y qué hacia abajo.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

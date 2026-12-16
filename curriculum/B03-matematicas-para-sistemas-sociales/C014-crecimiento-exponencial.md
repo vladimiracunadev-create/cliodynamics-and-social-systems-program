@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C014](../../assets/diagramas/clases/C014.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo se resume el movimiento de una cifra que crece un mismo porcentaje cada año, sobre lo que ya había. Es la idea detrás del interés compuesto. La clase te enseña a calcular esa tasa bien y a desconfiar cuando alguien la prolonga hacia el futuro como si nada.
+>
+> **Piénsalo así.** Es la deuda de la tarjeta que no pagas: el interés de este mes se calcula sobre una deuda que ya incluye el interés del mes pasado. Al comienzo casi no se nota, y por eso sorprende después.
+>
+> **Al terminar vas a poder** calcular una tasa de crecimiento anual, estimar en cuánto tiempo algo se duplica y decir cuándo ese modelo deja de servir.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 En C013 aprendimos a comparar dos cifras. Esta clase pregunta cómo se resume **el movimiento** de una cifra a lo largo del tiempo. El modelo más simple disponible supone que la cantidad cambia en proporción a sí misma: cada año se añade un mismo porcentaje de lo que ya había. De ese único supuesto salen el interés compuesto, el tiempo de duplicación, la gráfica semilogarítmica y buena parte de las intuiciones —correctas e incorrectas— con que se habla de población, deuda, precios y ciudades.
@@ -378,6 +388,20 @@ El informe del taller se evalúa así:
 | Prueba fuera de muestra | 25 % | Ajusta con todos los datos | Respeta la fecha de corte | Reporta error por horizonte |
 | Mecanismo | 15 % | No propone ninguno | Uno plausible con fuente | Dos rivales y qué dato los separaría |
 | Redacción prudente | 15 % | Promete el futuro | Declara horizonte | Declara horizonte, condición y regla de retiro |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Crecer a un porcentaje fijo es multiplicar, no sumar.
+> - Dividir el aumento total por la cantidad de años infla la tasa.
+> - En una escala logarítmica, el crecimiento a tasa constante se ve como una recta.
+> - Hay tasas discretas y continuas, y no se mezclan.
+> - Toda proyección necesita un horizonte declarado.
+>
+> **Si te quedas con una sola idea:** lo que crece en porcentaje se acumula sobre sí mismo, y ninguna cosa real lo hace para siempre.
+>
+> 💡 **Tip:** Ten una calculadora a mano y rehaz un ejemplo con tus propios números. Los logaritmos pueden esperar a la segunda lectura.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

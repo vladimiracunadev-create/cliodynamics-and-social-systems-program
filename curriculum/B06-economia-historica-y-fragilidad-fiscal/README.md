@@ -8,6 +8,16 @@
 
 **7 clases** · [Laboratorio](../../labs/B06.md) · [Notebook](../../notebooks/B06.ipynb)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De la plata en la historia: cuánto produce un país, qué puede comprar la gente, cómo se reparte, de qué vive y cuándo el Estado se queda sin recursos. El caso que lo recorre es el ciclo del salitre y la dependencia fiscal chilena.
+>
+> **Piénsalo así.** Piensa en una familia con un negocio. Al negocio le puede estar yendo estupendo, los sueldos de la casa alcanzar para menos y haber un crédito que vence y nadie sabe cómo pagar. Las tres cosas a la vez, y ninguna desmiente a las otras.
+>
+> **Al terminar vas a poder** leer por separado crecimiento, nivel de vida y salud fiscal, sin usar un indicador como prueba de otro.
+<!-- /intro -->
+
 ## 🗺️ Mapa del bloque
 
 ![Mapa del bloque B06](../../assets/diagramas/bloques/B06.svg)
@@ -229,6 +239,22 @@ El producto es un diagnóstico fiscal de un Estado y una década, en unas cinco 
 Antes de entregarlo, comprueba que puedes responder sin consultar: cómo sube un salario nominal mientras cae el real; cómo se reduce la pobreza sin que cambie el Gini; por qué una caída de 10 % no se compensa con una subida de 10 %; qué hace estable una razón de deuda con interés mayor que crecimiento, y por qué una media móvil puede inventar un ciclo.
 
 Si alguna de las cinco te obliga a volver a la clase, vuelve. Es barato ahora y caro en B08.
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - El PIB mide producción, que no es lo mismo que bienestar.
+> - El salario real depende de qué precios se usen.
+> - Pobreza, desigualdad y movilidad son preguntas distintas.
+> - Vivir de un producto exportable trae una exposición que se puede medir.
+> - La fragilidad fiscal depende de tasas, moneda, plazos e ingresos, no solo del monto de la deuda.
+>
+> **Si te quedas con una sola idea:** una economía puede crecer, la gente pasarlo mal y el Estado estar en peligro, todo al mismo tiempo.
+>
+> 💡 **Tip:** Haz C031, C032 y C033 seguidas: se entienden mejor juntas.
+>
+> 💡 **Tip:** Antes de recalcular un ejemplo cambiándole un número, escribe qué esperas ver.
+<!-- /resumen -->
 
 ## 📗 Fuentes del bloque
 

@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C072](../../assets/diagramas/clases/C072.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** Del cierre del proyecto. Ya tienes protocolo, datos, comparación de modelos, comunicación y réplica; ahora hay que convertirlos en un solo informe con un argumento y defenderlo de viva voz ante gente que va a buscar por dónde se rompe.
+>
+> **Piénsalo así.** Es como preparar una mudanza y después recibir a quien te ayuda a revisar la casa nueva. No basta con haber trasladado todas las cajas: tienes que saber qué hay en cada una, de dónde vino y poder abrir la que te pidan.
+>
+> **Al terminar vas a poder** ensamblar un informe en el que cada afirmación se pueda seguir hasta su fuente y defenderlo en veinte minutos, incluidas sus debilidades.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Si hiciste los entregables de las cinco clases anteriores, la investigación está terminada. Tienes un protocolo fechado, un dataset documentado, un torneo de modelos, una página que la gente entiende y un informe de replicación con tu respuesta. Falta convertir esas piezas en un solo objeto coherente y defenderlo de viva voz ante personas cuyo trabajo consiste en encontrar por dónde se rompe.
@@ -379,6 +389,22 @@ El capstone se evalúa con esta rúbrica. La dirección del resultado, positiva 
 | Reproducibilidad | 15 % | No corre | Paquete que un tercero ejecuta | Cifras del texto verificadas por código |
 | Alcance y ética | 10 % | Sobreafirma | Conclusiones acordes a la evidencia | Límites de uso y devolución planificada |
 | Defensa oral | 20 % | Lee o excede el tiempo | 20 minutos claros y respuestas pertinentes | Convierte una objeción fuerte en un diseño mejor |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Pegar los entregables uno tras otro no hace un informe; hay que reescribirlos al servicio de un argumento.
+> - Cada afirmación debe poder seguirse hacia atrás: análisis, dato, fuente.
+> - Una matriz de afirmaciones es una tabla que pone cada frase fuerte junto a su evidencia y su rival pendiente.
+> - Si no encontraste la relación que buscabas, ese es el hallazgo y va primero.
+> - En la defensa se evalúa qué se puede concluir, no cuánto trabajaste.
+>
+> **Si te quedas con una sola idea:** ninguna frase de tu informe debería ser más fuerte que la evidencia que la sostiene.
+>
+> 💡 **Tip:** Elige una cifra de tu resumen y cronometra cuánto te demoras en llegar hasta su fuente.
+>
+> 💡 **Tip:** Para ensayar la defensa, pídele a alguien que solo te pregunte «¿y cómo sabes eso?».
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

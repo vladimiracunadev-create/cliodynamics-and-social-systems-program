@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C077](../../assets/diagramas/clases/C077.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De qué hacer cuando tienes poquísimos casos, que en historia es lo normal. La inferencia bayesiana propone escribir con claridad qué creías antes de ver los datos y luego actualizarlo con ellos, mostrando cuánto depende la respuesta de ese punto de partida.
+>
+> **Piénsalo así.** Se abre una panadería nueva y vas dos veces: las dos el pan está malo. No concluyes que siempre es malo, porque sabes cómo suelen ser las panaderías, pero tampoco sigues igual de confiado. Ajustas tu opinión, y la seguirás ajustando con cada visita.
+>
+> **Al terminar vas a poder** combinar conocimiento previo con pocos datos de forma explícita, y mostrar cuánto cambia la conclusión si partes de otro supuesto.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 La clase C024 nos dejó en una situación incómoda. Tenemos un método de evaluación exigente y muy pocos episodios con qué alimentarlo. Este es el estado normal de la investigación histórica: una villa con tres años de carestía documentados, una dinastía con cinco sucesiones, un yacimiento con nueve fechas de radiocarbono. Las herramientas de C022, pensadas alrededor de lo que ocurriría en muchas repeticiones, tienen poco que ofrecer ahí.
@@ -387,6 +397,20 @@ El párrafo y la tabla del taller se evalúan con esta rúbrica:
 | Sensibilidad | 25 % | Una sola previa | Tres previas distintas | Incluye la del crítico y explica de qué depende el resultado |
 | Selección de datos | 15 % | No se menciona | Supuesto de conservación declarado | Dirección probable del sesgo argumentada |
 | Redacción | 15 % | Confunde credibilidad y confianza | Interpretación correcta | Indica qué dato adicional reduciría más la incertidumbre |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - La previa es lo que crees antes de ver los datos, escrito y justificado.
+> - La posterior es lo que crees después de combinarla con los datos.
+> - No existe una previa neutra: hasta la plana afirma algo.
+> - Definir la previa mirando los datos cuenta la misma evidencia dos veces.
+> - Con pocos casos, mostrar qué pasa con otras previas es parte central del resultado.
+>
+> **Si te quedas con una sola idea:** con pocos datos igual se puede decir algo, siempre que muestres de dónde partiste.
+>
+> 💡 **Tip:** No te asustes con la regla de Bayes: sigue primero el ejemplo en palabras y después vuelve a la fórmula.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

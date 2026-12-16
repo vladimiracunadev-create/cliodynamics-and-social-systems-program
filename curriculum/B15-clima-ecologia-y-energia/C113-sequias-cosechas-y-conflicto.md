@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C113](../../assets/diagramas/clases/C113.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De una historia muy fácil de contar: no llueve, se pierde la cosecha, sube el pan y la gente se amotina. La clase te muestra qué falta para poder decir que la sequía causó el conflicto, empezando por contar también las sequías en que no pasó nada.
+>
+> **Piénsalo así.** Imagina que dices que te resfrías cada vez que sales sin chaqueta. Para saberlo no basta acordarte de los resfríos: tienes que contar también los días en que saliste sin chaqueta y no te pasó nada, y las veces que te resfriaste bien abrigado.
+>
+> **Al terminar vas a poder** diseñar una prueba de si una sequía aumenta el conflicto y reconocer cuándo alguien solo alineó fechas a ojo.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Pocas cadenas causales son tan fáciles de narrar. No llueve, se pierde la cosecha, sube el pan, la gente se amotina, cae el gobierno. Cada eslabón es plausible y la secuencia ha ocurrido. De ahí a decir que la sequía *causó* la rebelión hay varios pasos que casi nunca se dan: contar las sequías que no produjeron rebelión, contar las rebeliones sin sequía, distinguir el efecto del clima del de las instituciones que mediaron y establecer que la fecha de la crisis no fue elegida porque sabíamos que había sido seca.
@@ -345,6 +355,22 @@ El protocolo del taller se evalúa con esta rúbrica:
 | Identificación | 20 % | Correlación bruta | Comparación dentro de unidad o periodo | Añade placebo y prueba de efecto plantado |
 | Mecanismo | 15 % | Narrativo | Una vía con predicción | Dos vías con predicciones que difieren |
 | Redacción del alcance | 10 % | Causalidad plena | Magnitud con incertidumbre | Magnitud, tasa base y papel de la respuesta institucional |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Hay que partir del clima y mirar qué vino después, no de la lista de crisis.
+> - Los años secos y tranquilos son la mitad de la información.
+> - Un «duplica el riesgo» no dice nada sin saber cuál era el riesgo normal.
+> - Una prueba placebo revisa que una sequía futura no «cause» un conflicto de hoy.
+> - Lo que hicieron autoridades e instituciones es parte de la explicación.
+>
+> **Si te quedas con una sola idea:** para decir que la sequía causó una crisis tienes que mirar también las sequías sin crisis.
+>
+> 💡 **Tip:** Dibuja la tabla de cuatro casillas (con y sin sequía, con y sin conflicto) y tenla al lado mientras lees.
+>
+> 💡 **Tip:** Si un método te cuesta, quédate con la pregunta que responde y vuelve a la técnica después.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

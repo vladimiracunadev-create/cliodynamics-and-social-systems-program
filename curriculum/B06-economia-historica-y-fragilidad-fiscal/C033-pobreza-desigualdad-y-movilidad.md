@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C033](../../assets/diagramas/clases/C033.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De tres cosas que se suelen meter en el mismo saco: pobreza, desigualdad y movilidad. Una pregunta cuántos no alcanzan, otra cómo se reparte el total y la tercera si se puede cambiar de lugar. Cada una necesita datos y medidas distintas.
+>
+> **Piénsalo así.** Piensa en una maratón. Puedes preguntar cuántos no lograron llegar, cuánta distancia hay entre los primeros y los últimos, o si los que iban atrás el año pasado van adelante este año. Con la respuesta a una no sabes las otras dos.
+>
+> **Al terminar vas a poder** elegir entre medidas de pobreza, desigualdad y movilidad según lo que quieras averiguar, y saber qué datos exige cada una.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Pobreza, desigualdad y movilidad se usan como si fueran grados de una misma cosa. Son tres preguntas distintas. La pobreza pregunta cuántas personas están por debajo de un umbral y a qué distancia. La desigualdad pregunta cómo se reparte el total. La movilidad pregunta si quienes ocupan una posición en un momento, o sus hijos, ocupan la misma después. Una sociedad puede reducir su pobreza mientras aumenta su desigualdad, mantener constante su desigualdad con mucha rotación interna o exhibir alta movilidad relativa con una distancia enorme entre peldaños.
@@ -334,6 +344,20 @@ La nota de medición se evalúa con esta rúbrica:
 | Fuente y sesgo | 20 % | No nombra fuentes | Fuente y sesgo por hipótesis | Indica la dirección probable del sesgo |
 | Refutabilidad | 15 % | Ningún resultado adverso | Un resultado que la refutaría | Añade una explicación rival |
 | Redacción | 15 % | Esencializa grupos | Neutral y precisa | Distingue dato, estimación e interpretación |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - La pobreza se mide contra un umbral; importa cuántos están debajo y también qué tan lejos.
+> - La desigualdad mira cómo se reparte el total.
+> - El Gini resume desigualdad, pero no informa sobre pobreza ni movilidad.
+> - Para hablar de movilidad hay que seguir a personas o a familias.
+> - Muchas cifras históricas de distribución contienen celdas que son supuestos.
+>
+> **Si te quedas con una sola idea:** menos pobreza no significa menos desigualdad, y ninguna de las dos te dice si se puede subir.
+>
+> 💡 **Tip:** Ante cada medida, pregúntate qué podría empeorar sin que ese número se entere.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

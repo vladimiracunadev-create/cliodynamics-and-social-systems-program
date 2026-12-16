@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C083](../../assets/diagramas/clases/C083.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De una pregunta directa: si los de arriba se enriquecen mucho más rápido de lo que crece la economía, ¿de dónde sale esa plata? Turchin llama a ese traspaso la bomba de riqueza. La clase enseña la aritmética para medirlo y separa lo que los números muestran de lo que se les hace decir.
+>
+> **Piénsalo así.** Cuatro amigos se reparten una pizza. La próxima semana compran una un poco más grande, pero uno se lleva la mitad. Los otros tres pueden terminar con una tajada de tamaño parecido y, al mismo tiempo, con una parte bastante menor de la pizza.
+>
+> **Al terminar vas a poder** calcular cómo cambió el reparto del ingreso entre grupos, proponer causas posibles y distinguir qué parte del argumento está probada.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 C045 estudió qué ocurre cuando hay demasiados aspirantes para las posiciones disponibles y dejó pendiente una pregunta: ¿con qué se paga el crecimiento de una élite? Una familia no se vuelve rica por decreto. Si el producto total crece poco y la porción de la cima crece mucho, alguien está recibiendo una porción menor.
@@ -332,6 +342,20 @@ El taller se evalúa con esta rúbrica:
 | Atribución de la diferencia | 30 % | «Metodologías distintas» | Separa concepto y datos | Cuantifica cada parte aproximadamente |
 | Vínculo con la TED | 25 % | Elige por conveniencia | Justifica serie por mecanismo | Muestra cómo cambia cada componente |
 | Alcance | 20 % | Infiere conflicto | Se limita a distribución | Formula el contraste que faltaría |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Importa qué parte del ingreso total se lleva cada grupo.
+> - Que baje la parte de los trabajadores no significa automáticamente que se hayan empobrecido.
+> - El mismo traspaso puede presionar por abajo y multiplicar aspirantes por arriba.
+> - Si la élite crece en número, su ingreso total puede subir y el de cada miembro bajar.
+> - Que haya desigualdad no basta para deducir que vendrá una crisis.
+>
+> **Si te quedas con una sola idea:** una cosa es cuán grande es la torta y otra es qué parte te toca.
+>
+> 💡 **Tip:** Haz las cuentas con números chicos inventados, tipo una economía de 100, antes de meterte con las series reales.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

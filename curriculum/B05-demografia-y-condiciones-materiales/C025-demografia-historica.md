@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C025](../../assets/diagramas/clases/C025.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De por qué cambia la cantidad de gente que vive en un lugar. La cuenta es simple: nacen, mueren, llegan y se van. Lo difícil es qué puedes afirmar cuando tienes dos censos y los registros de lo que pasó entre medio están incompletos.
+>
+> **Piénsalo así.** Es como mirar tu saldo del banco en enero y en diciembre, sin la cartola. Sabes que tienes más plata, pero no si ganaste mucho, gastaste poco o te cayó un préstamo. Y si despejas lo que falta por resta, también le estás metiendo todos tus errores.
+>
+> **Al terminar vas a poder** usar la cuenta demográfica básica entre dos censos y distinguir lo que se observó de lo que se dedujo restando.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Casi toda explicación histórica de una crisis contiene, en alguna parte, una frase demográfica. Se dice que había demasiada gente para la tierra disponible, que la población se derrumbó, que los campos se vaciaron, que el norte absorbió a los trabajadores del centro, que la caída de la mortalidad desató un crecimiento que las instituciones no pudieron acomodar. Esas frases suelen llegar con la autoridad de lo evidente, y sin embargo cada una es una afirmación cuantitativa sobre nacimientos, muertes o desplazamientos que alguien tuvo que registrar, que alguien pudo registrar mal y que, con frecuencia, nadie registró.
@@ -368,6 +378,20 @@ La ficha demográfica del taller se evalúa con esta rúbrica:
 | Incertidumbre | 25 % | Un solo número | Rangos de cobertura propagados | Identifica qué dato decidiría el signo |
 | Interpretación | 15 % | Causalidad sin apoyo | Frases proporcionadas a la evidencia | Presenta una explicación rival |
 | Reproducibilidad | 10 % | Cálculos opacos | Cálculos verificables a mano | Incluye el código y sus supuestos |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - La población final es la inicial más nacimientos, menos muertes, más llegadas, menos partidas.
+> - Una cosa es la cantidad de gente en una fecha y otra lo que ocurre durante un período.
+> - Solo se pueden sumar cifras del mismo territorio e intervalo.
+> - La migración calculada por resta carga con todos los errores de las otras cifras.
+> - La esperanza de vida no es la edad a la que muere la persona típica.
+>
+> **Si te quedas con una sola idea:** una cifra obtenida restando no es algo que alguien haya visto ocurrir.
+>
+> 💡 **Tip:** Haz el ejemplo de la ecuación con lápiz antes de seguir leyendo.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

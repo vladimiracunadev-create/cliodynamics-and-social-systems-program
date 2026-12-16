@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C008](../../assets/diagramas/clases/C008.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo se hace para comparar muchas sociedades distintas haciéndoles a todas la misma pregunta. Algo como «¿tenía funcionarios?» obliga a definir qué es un funcionario, qué fechas se miran y qué se anota cuando no se sabe. A ese trabajo se le llama codificar.
+>
+> **Piénsalo así.** Imagina que con un amigo quieren hacer un ranking de picadas para almorzar. Si no acuerdan antes qué cuenta como «barato» o como «porción grande», cada uno va a llenar la tabla a su manera y el ranking no va a decir nada.
+>
+> **Al terminar vas a poder** escribir una regla de codificación que otra persona pueda aplicar sin preguntarte, y distinguir lo ausente de lo desconocido.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Para comparar cien sociedades hay que hacerles a todas la misma pregunta. Esa frase parece trivial y contiene casi todos los problemas de esta clase. ¿Tenía el Estado inca funcionarios de tiempo completo? Para responder «presente» o «ausente» hay que haber decidido qué es un funcionario, qué cuenta como tiempo completo en una economía sin salarios, qué territorio y qué décadas abarca «el Estado inca», qué evidencia basta y qué se anota cuando dos especialistas competentes no están de acuerdo. Codificar es tomar esas decisiones de manera explícita, repetible y revisable.
@@ -359,6 +369,20 @@ El producto del taller se evalúa con esta rúbrica:
 | Medición del acuerdo | 20 % | Solo porcentaje | Tabla, $p_o$ y $\kappa$ | Discute prevalencia y número de celdas |
 | Diagnóstico de desacuerdos | 20 % | Los resuelve sin clasificar | Los clasifica en tres tipos | Vincula cada tipo con una reparación distinta |
 | Versionado | 10 % | Sobrescribe la regla | Conserva ambas versiones | Lista las celdas afectadas por el cambio |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - La unidad que se compara es una entidad política con fechas y espacio definidos.
+> - Las reglas se escriben en un libro de códigos antes de codificar.
+> - «No existía» y «no sabemos» son respuestas distintas.
+> - Lo inferido no debe mezclarse en silencio con lo observado.
+> - Que dos personas coincidan mucho no basta por sí solo para confiar en la codificación.
+>
+> **Si te quedas con una sola idea:** codificar es tomar decisiones, y esas decisiones tienen que quedar escritas para que otro pueda discutirlas.
+>
+> 💡 **Tip:** Seshat es el nombre de una base de datos histórica; no necesitas conocerla de antes. Concéntrate en el tipo de decisiones que exige.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

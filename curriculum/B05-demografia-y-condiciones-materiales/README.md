@@ -8,6 +8,16 @@
 
 **6 clases** · [Laboratorio](../../labs/B05.md) · [Notebook](../../notebooks/B05.ipynb)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De la gente detrás de las grandes explicaciones históricas: cuántos eran, qué edades tenían, dónde vivían, de qué morían, en qué trabajaban y por qué se movían. El caso que lo acompaña es la transición demográfica chilena desde el siglo XIX.
+>
+> **Piénsalo así.** Es como llegar a administrar un colegio. Antes de opinar por qué van mal las cosas, necesitas saber cuántos alumnos hay, de qué edades, cuántos entraron y cuántos se fueron. Muchas teorías ingeniosas se caen cuando alguien pasa la lista.
+>
+> **Al terminar vas a poder** leer con criterio una frase demográfica en una explicación histórica y revisar si las cifras la sostienen.
+<!-- /intro -->
+
 ## 🗺️ Mapa del bloque
 
 ![Mapa del bloque B05](../../assets/diagramas/bloques/B05.svg)
@@ -204,6 +214,22 @@ El producto de cierre es una ficha demográfica de una provincia o región chile
 Sabrás que dominas el bloque si puedes responder sin apuntes a cinco preguntas. ¿Por qué puede subir la tasa bruta de mortalidad mientras mejora la salud? ¿Cómo puede bajar el desempleo sin que se cree un solo puesto? ¿Qué tres procesos pueden elevar la fracción urbana? ¿Qué supuesto contiene toda estimación de mortalidad en exceso? ¿Qué evidencia te haría rechazar que un abultamiento juvenil contribuyó a una crisis concreta?
 
 La última página de la ficha debe decir qué no pudiste averiguar. Una ficha sin esa página no está terminada.
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - La población cambia por nacimientos, muertes, llegadas y partidas.
+> - La composición por edades importa tanto como el total.
+> - La urbanización puede subir por razones distintas de la migración.
+> - Mortalidad, empleo y educación dependen mucho de denominadores y definiciones.
+> - La presión demográfica por sí sola no explica una crisis: hay que mostrar cómo actúa.
+>
+> **Si te quedas con una sola idea:** antes de interpretar una cifra de población, pregúntate sobre quiénes está calculada.
+>
+> 💡 **Tip:** Estudia con una hoja de cálculo abierta y rehaz los ejemplos.
+>
+> 💡 **Tip:** Sigue las clases en orden: la cuenta de C025 reaparece en las siguientes.
+<!-- /resumen -->
 
 ## 📗 Fuentes del bloque
 

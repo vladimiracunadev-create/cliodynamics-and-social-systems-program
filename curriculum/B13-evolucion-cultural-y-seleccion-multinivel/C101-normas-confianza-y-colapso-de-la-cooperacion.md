@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C101](../../assets/diagramas/clases/C101.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo se deshace la cooperación, a veces de golpe. Mucha gente cumple mientras cree que los demás también cumplen. Si eso es así, las expectativas importan tanto como los valores, y la misma sociedad puede quedarse en una situación buena o en una mala con las mismas personas.
+>
+> **Piénsalo así.** Piensa en la cocina compartida de una oficina. Mientras está limpia, casi todos lavan su taza. Cuando aparecen tres tazas sucias, aparecen diez. Nadie cambió de opinión sobre la limpieza: cambió lo que cada uno espera de los demás.
+>
+> **Al terminar vas a poder** explicar la cooperación condicional, por qué puede haber más de un equilibrio y por qué quitar la causa de un deterioro no siempre lo revierte.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Las clases anteriores del bloque preguntaron cómo llega a existir la cooperación a gran escala: por herencia cultural, por competencia entre grupos, por fronteras, por religión, por guerra, por capacidad de registrar. Esta última pregunta lo inverso: **¿cómo deja de existir?** Y, en particular, por qué puede deteriorarse de golpe después de parecer estable durante mucho tiempo, sin que las preferencias de la mayoría hayan cambiado gran cosa.
@@ -339,6 +349,22 @@ El diagnóstico del taller se evalúa con esta rúbrica:
 | Refutabilidad | 25 % | Sin observaciones contrarias | Una por explicación | Observaciones factibles con fuentes existentes |
 | Análisis institucional | 15 % | Lista de principios | Principios aplicados | Declara cuáles no aplican y por qué |
 | Juicio normativo explícito | 10 % | Ausente | Mencionado | Examina quién define qué es cooperar |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Una norma social depende de lo que crees que otros hacen y de lo que crees que esperan de ti.
+> - Cooperación condicional es aportar más cuando los otros aportan más.
+> - Un nivel alto de incumplimiento no prueba que a la gente le importe poco cumplir.
+> - Histéresis es que deshacer el golpe inicial no devuelva las cosas a como estaban.
+> - Castigar puede ayudar o empeorar el problema, según quién castigue y cómo.
+>
+> **Si te quedas con una sola idea:** la cooperación puede caerse sin que la gente se haya vuelto peor, solo porque dejó de confiar en que el resto cumple.
+>
+> 💡 **Tip:** Haz el ejemplo trabajado con calma: muestra a las mismas personas llegando a resultados muy distintos.
+>
+> 💡 **Tip:** Si alguien explica algo con «se perdió la confianza», pregúntale cómo la midió.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

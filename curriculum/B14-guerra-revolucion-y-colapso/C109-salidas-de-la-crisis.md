@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C109](../../assets/diagramas/clases/C109.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo se sale de una crisis política o de una guerra: por victoria, por acuerdo, por reforma, o sin salir del todo. La pregunta es qué hace que una salida dure, sabiendo que los acuerdos no se reparten al azar y que durar no es lo mismo que ser buena.
+>
+> **Piénsalo así.** Si las parejas que van a terapia se separan más, no significa que la terapia separe: es que van las que ya estaban peor. Con los acuerdos de paz y las misiones internacionales pasa algo parecido, porque se aplican a conflictos elegidos por algo.
+>
+> **Al terminar vas a poder** explicar el problema de compromiso y evaluar un acuerdo teniendo en cuenta por qué se aplicó ahí, si se cumplió y a qué costo.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 El bloque ha estudiado cómo se rompe un orden: guerra, revolución, golpe, colapso, contagio. Falta la pregunta que más importa a quien vive dentro: **cómo se sale**. Hay crisis que terminan con la victoria de una parte, otras con un acuerdo entre enemigos, otras con una reforma que se adelanta a la ruptura y muchas que no terminan, sino que bajan de intensidad hasta que vuelven. Entre esas salidas hay diferencias de vidas, de derechos y de lo que le queda a la generación siguiente.
@@ -321,6 +331,22 @@ La anatomía del conflicto se evalúa con esta rúbrica:
 | Clasificación | 15 % | Etiqueta suelta | Con criterio | Con sujeto institucional y casos de frontera |
 | Dos teorías | 25 % | Enumeradas | Aplicadas | Con predicción que podría fallar |
 | Salida y calidad | 20 % | Solo fecha final | Duración y calidad | Distribución de costos y objeción situada |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un acuerdo puede no sostenerse porque una parte no puede prometer de forma creíble que no abusará después.
+> - Comparar casos con y sin acuerdo mezcla su efecto con la razón por la que se firmó.
+> - Firmar no es lo mismo que implementar.
+> - Una paz que sigue vigente hoy todavía puede romperse.
+> - Si solo mides duración, el orden más represivo puede parecer el mejor.
+>
+> **Si te quedas con una sola idea:** antes de decir que una salida funcionó, pregunta cuánto duró, para quién y quién la pagó.
+>
+> 💡 **Tip:** Lee primero el problema de compromiso; casi todo lo demás se ordena desde ahí.
+>
+> 💡 **Tip:** Elige un acuerdo que conozcas y pásalo por los errores frecuentes del final.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

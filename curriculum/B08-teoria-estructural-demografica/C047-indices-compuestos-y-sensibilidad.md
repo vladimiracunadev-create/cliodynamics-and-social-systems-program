@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C047](../../assets/diagramas/clases/C047.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De lo que pasa cuando juntas varias presiones en un solo número y dibujas una curva. Entre los datos y la curva hay muchas decisiones, y cambiarlas puede cambiar la conclusión. La clase te enseña a mostrar cuánto depende tu resultado de cómo lo armaste.
+>
+> **Piénsalo así.** Piensa en el promedio de notas de un colegio. Según cuánto pese cada ramo, y si un rojo se puede compensar con un siete, la mejor alumna del curso puede ser una u otra. Nadie mintió: cambió la receta.
+>
+> **Al terminar vas a poder** construir un índice compuesto, probarlo con otras decisiones razonables y señalar cuál de esas decisiones es la que mueve la conclusión.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Las tres clases anteriores construyeron los componentes de la teoría estructural-demográfica: potencial de movilización popular, competencia de élites y estrés fiscal. Esta se ocupa del momento en que alguien los junta en un solo número, dibuja una curva que sube antes de una revolución y la muestra en una conferencia.
@@ -367,6 +377,20 @@ El taller se evalúa con esta rúbrica:
 | Cantidad de interés | 20 % | «Ver la curva» | Afirmación evaluable | Afirmación con condición de fracaso |
 | Conjunto de especificaciones | 25 % | Solo cambia pesos | Varía medición y cálculo | Separa además lo conceptual |
 | Ataque cruzado | 30 % | Crítica genérica | Dos especificaciones en conflicto | Localiza fuga temporal o dominancia trivial |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un índice es una receta: variables, escala, pesos y forma de combinar.
+> - Con los mismos datos se pueden armar muchísimos índices defendibles.
+> - Promediar permite que un valor alto tape uno bajo; otras reglas no lo permiten.
+> - Si usas información posterior a una fecha, no puedes decir que anticipaste nada.
+> - Hay que mostrar qué habría visto el lector con las otras opciones.
+>
+> **Si te quedas con una sola idea:** una curva convincente puede estar hablando de tus decisiones y no de la historia.
+>
+> 💡 **Tip:** No te asustes con la cantidad de técnicas. Todas responden la misma pregunta: ¿qué pasa si esto lo hubiera hecho de otra manera?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

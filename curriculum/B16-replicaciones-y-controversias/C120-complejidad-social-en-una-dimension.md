@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C120](../../assets/diagramas/clases/C120.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De un resultado muy ambicioso: que sociedades de todo el mundo, a lo largo de milenios, se pueden ordenar casi en un solo eje llamado complejidad. La clase te muestra qué hace la técnica que produce ese eje y qué parte del hallazgo podría venir simplemente del tamaño o de las variables elegidas.
+>
+> **Piénsalo así.** Si mides a muchos niños el largo del pie, el del brazo y la estatura, todo te va a salir en un solo eje. Eso no significa que pies y brazos sean la misma cosa: en buena parte estás viendo que algunos niños son más grandes.
+>
+> **Al terminar vas a poder** explicar qué es un componente principal con tus palabras y arbitrar la afirmación de que algo complejo cabe en una sola dimensión.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 En 2018 un equipo encabezado por Peter Turchin publicó en *Proceedings of the National Academy of Sciences* un resultado de una ambición poco común. Con datos codificados sobre 414 sociedades de 30 regiones del mundo, a lo largo de unos diez mil años, resumieron 51 variables en nueve características —población, territorio, jerarquía, gobierno, infraestructura, sistemas de información, escritura, textos y dinero, entre los aspectos cubiertos— y encontraron que un solo componente principal capturaba alrededor de tres cuartas partes de la variación ([77,2 % en el texto del artículo](https://pmc.ncbi.nlm.nih.gov/articles/PMC5777031); Turchin et al., 2018). La lectura propuesta: la organización social humana ha variado, en lo fundamental, a lo largo de una dimensión común de complejidad, y sociedades sin contacto entre sí recorrieron esa dimensión de maneras semejantes.
@@ -368,6 +378,22 @@ El dictamen final del taller se evalúa con esta rúbrica:
 | Datos y constructo | 25 % | Acepta variables dadas | Discute codificación e invarianza | Propone recodificación o caso de extensión |
 | Criterios de decisión | 20 % | Sin umbrales | Indica qué pediría | Indica qué resultado llevaría a rechazar y cuál a aceptar |
 | Equidad con los autores | 15 % | Caricatura | Resume su mejor argumento | Identifica qué debe publicarse en cualquier caso |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un componente principal es un resumen que junta variables que se mueven juntas.
+> - Ese método siempre entrega un primer componente, así que encontrarlo no sorprende.
+> - El porcentaje explicado se refiere solo a las variables que se incluyeron.
+> - Parte del eje puede ser un factor de tamaño: todo crece con la población.
+> - Una buena crítica dice qué análisis resolvería la duda.
+>
+> **Si te quedas con una sola idea:** que muchas medidas quepan en un eje no prueba que las sociedades tengan una sola manera de cambiar.
+>
+> 💡 **Tip:** Prueba releer las conclusiones cambiando la palabra «complejidad» por «componente 1».
+>
+> 💡 **Tip:** Es la síntesis del bloque: ten presentes los problemas de datos faltantes de la primera clase.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

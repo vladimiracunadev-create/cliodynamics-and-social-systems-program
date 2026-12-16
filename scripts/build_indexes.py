@@ -45,6 +45,10 @@ for b in M["blocks"]:
 
 - [ ] **Producto:** {D['cierre']}"""
     long_ = (ROOT/f"curriculum/bloques/{b['id']}.md").read_text(encoding="utf-8").strip() if b["id"] in GUIAS else None
+    intro = ""
+    if long_:
+        m = re.search(r"<!-- intro -->.*?<!-- /intro -->\n\n", long_, re.S)
+        if m: intro = m.group(0); long_ = long_.replace(intro, "")
     body = f"## 📚 Al terminar podrás\n\n{res}\n\n{long_}" if long_ else short
     write(f"curriculum/{b['dir']}/README.md", f"""{nav}
 
@@ -54,7 +58,7 @@ for b in M["blocks"]:
 
 **{len(cs)} clases** · [Laboratorio](../../labs/{b['id']}.md) · [Notebook](../../notebooks/{b['id']}.ipynb)
 
-## 🗺️ Mapa del bloque
+{intro}## 🗺️ Mapa del bloque
 
 ![Mapa del bloque {b['id']}](../../assets/diagramas/bloques/{b['id']}.svg)
 

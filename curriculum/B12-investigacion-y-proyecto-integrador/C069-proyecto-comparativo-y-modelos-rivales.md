@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C069](../../assets/diagramas/clases/C069.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo saber si tu explicación es mejor que otras. Un modelo presentado solo siempre parece bueno, porque no compite con nadie. Acá aprendes a ponerle rivales: uno muy simple, que no sabe casi nada, y otro que defienda en serio una idea distinta, todos evaluados con la misma vara.
+>
+> **Piénsalo así.** Alguien te dice que tiene un método infalible para elegir la fila más rápida del banco. Antes de creerle, compáralo con ponerse en la más corta. Si no le gana a eso, el método no aporta nada, por sofisticado que suene.
+>
+> **Al terminar vas a poder** elegir una comparación humilde y un rival serio, fijar de antemano cómo vas a medir y leer el resultado sin exagerarlo.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Tienes un protocolo y un dataset. Ahora toca la pregunta que da sentido a ambos: si tu explicación es mejor que las otras. «Mejor» es una relación entre al menos dos cosas, y sin embargo la forma más común de presentar un resultado cuantitativo es un modelo solo, con sus coeficientes, sus asteriscos y ningún adversario. Un modelo sin rival siempre gana.
@@ -371,6 +381,22 @@ El informe comparativo se evalúa con esta rúbrica:
 | Métricas | 20 % | Exactitud | Brier y habilidad | Calibración y número de eventos |
 | Incertidumbre | 20 % | Puntos sin intervalo | Intervalo por bloques | Comparado con umbral de relevancia |
 | Conclusión | 15 % | Causal o triunfal | Acotada | Separa desempeño, mecanismo y alcance |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Sin un punto de comparación no se sabe si un resultado es bueno.
+> - La línea de base es la regla más simple razonable, como suponer que mañana será igual a hoy.
+> - El rival debe estar tan bien hecho que alguien que crea en él lo firmaría.
+> - Los datos de examen se usan una vez; si ajustas mirándolos, dejan de ser examen.
+> - Predecir mejor no demuestra haber encontrado la causa.
+>
+> **Si te quedas con una sola idea:** un modelo sin rival siempre gana, así que ponle uno.
+>
+> 💡 **Tip:** Antes de entrar en las métricas, escribe cuál sería tu «regla tonta» para tu propio tema.
+>
+> 💡 **Tip:** Si un puntaje te confunde, pregunta primero si en esa métrica es mejor que el número sea alto o bajo.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

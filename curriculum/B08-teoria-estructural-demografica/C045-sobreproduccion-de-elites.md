@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C045](../../assets/diagramas/clases/C045.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De una idea muy citada: que las sociedades se desestabilizan cuando hay demasiada gente preparada para mandar y pocos puestos de mando. La clase saca esa idea del eslogan y la convierte en algo que se puede medir y que podría resultar falso.
+>
+> **Piénsalo así.** Es como el juego de las sillas musicales. Con diez personas y nueve sillas se juega con humor. Con treinta personas y nueve sillas empiezan los codazos, alguien hace trampa y algunos de los que quedan parados proponen cambiar las reglas.
+>
+> **Al terminar vas a poder** diseñar cómo medir la sobreproducción de élites en un caso: quién compite, por qué puestos y en cuánto tiempo deberían verse los efectos.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 La sobreproducción de élites es probablemente la idea más citada y la peor usada de la cliodinámica. Ha saltado a columnas de opinión, pódcast y discusiones sobre universidades en la forma de un eslogan: hay demasiados titulados y por eso hay radicalismo. En esa forma no es contrastable, porque «demasiados» no tiene denominador, «titulados» no equivale a élite y «por eso» se da por probado.
@@ -322,6 +332,20 @@ El informe del taller se evalúa con esta rúbrica:
 | Muestra y fuentes | 25 % | Nombres sin procedencia | Veinte casos con fuente por campo | Evalúa sesgo de supervivencia |
 | Cálculo | 20 % | Sin unidades | Mediana de espera correcta | Distingue existencia y flujo |
 | Alcance | 30 % | Infiere conflicto desde el número | Limita la conclusión a saturación | Propone dato que refutaría la lectura |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Tener un título no convierte a nadie en élite ni en aspirante.
+> - Lo que importa es la relación entre aspirantes y puestos disponibles, y cómo cambia.
+> - Algunos de los que pierden pueden convertirse en líderes contra el orden existente.
+> - Hay que fijar de antemano cuántos años puede tardar el efecto.
+> - De esta teoría no se sigue que convenga educar a menos gente.
+>
+> **Si te quedas con una sola idea:** el problema no es que haya mucha gente preparada, es que la fila crezca más rápido que los puestos.
+>
+> 💡 **Tip:** Cuando leas «hay demasiados profesionales», pregunta: ¿demasiados para cuáles puestos?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

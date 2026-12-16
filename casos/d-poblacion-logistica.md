@@ -4,6 +4,16 @@
 
 [Volver al índice de casos](README.md) · [Volver al programa](../README.md)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De preguntarle a un modelo clásico de crecimiento cuál es el techo de población de Chile. Lo vas a ajustar como si estuvieras en distintos años del pasado y a comparar lo que habría pronosticado con lo que ocurrió.
+>
+> **Piénsalo así.** Es como predecir la estatura final de un adolescente mirando solo cómo ha crecido hasta hoy. Si le preguntas a distintas edades, te va a dar adultos muy distintos, aunque uses la misma fórmula.
+>
+> **Al terminar vas a poder** ajustar una curva logística, evaluarla con años que no vio y explicar por qué un buen ajuste puede dar un mal pronóstico.
+<!-- /intro -->
+
 ## La pregunta
 
 Tienes el modelo de crecimiento con límite más famoso que existe, la curva logística, y una serie de población excelente. **Si hubieras ajustado el modelo en 1980, en 1990, en 2000 o en 2010, ¿qué techo demográfico le habrías anunciado a Chile y cuánto te habrías equivocado sobre 2024?**
@@ -131,6 +141,22 @@ Con 1960-2024 sale **K ≈ 3,58 millones**, con un RMSE de unas 16.000 personas;
 La curva da **23,82 millones en 2050**, unos cuatro millones más que hoy. El supuesto menos creíble es que el crecimiento sea siempre no negativo y dependa solo del tamaño actual. La dinámica futura depende de la estructura por edades, de la fecundidad y de la migración. El reemplazo natural es un modelo de cohortes y componentes (ver [C026, estructura por edades](../curriculum/B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md)), con escenarios explícitos y bandas de incertidumbre como en [C053](../curriculum/B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md).
 
 </details>
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - La curva logística supone un crecimiento que se frena al acercarse a un techo.
+> - Buscas ese techo probando muchos valores posibles.
+> - Repites lo mismo cortando los datos en distintas fechas.
+> - El techo estimado cambia mucho según cuánto pasado le muestres.
+> - La prueba que importa es cómo le va con años que no participaron del ajuste.
+>
+> **Si te quedas con una sola idea:** que una curva pase bonito por los datos pasados no quiere decir que sepa hacia dónde van.
+>
+> 💡 **Tip:** Antes de ver los resultados, anota qué corte crees que va a pronosticar mejor.
+>
+> 💡 **Tip:** La ecuación se puede saltar al principio: quédate con la idea de la curva en S con techo.
+<!-- /resumen -->
 
 ## Para seguir
 

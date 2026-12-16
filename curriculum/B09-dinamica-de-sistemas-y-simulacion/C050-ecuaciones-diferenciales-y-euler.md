@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C050](../../assets/diagramas/clases/C050.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De un problema que parece técnico y no lo es tanto: el computador no calcula el tiempo de corrido, avanza a saltos. Si los saltos son muy grandes, puede inventar oscilaciones o derrumbes que no están en el modelo. La clase enseña el método más simple para avanzar, el de Euler, y cómo saber cuándo creerle.
+>
+> **Piénsalo así.** Vas manejando por un camino con curvas y solo puedes mirar y corregir el volante cada diez segundos. Entre mirada y mirada te pasas de largo, corriges de más y terminas zigzagueando. El camino no zigzagueaba: fue tu manera de manejarlo.
+>
+> **Al terminar vas a poder** recibir el gráfico de una simulación y comprobar si lo llamativo viene del modelo o del tamaño del paso con que se calculó.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 En C049 aprendiste a escribir un argumento histórico como stocks y flujos y a hacerlo avanzar a saltos. Quedó sin resolver una pregunta incómoda: el tamaño del salto. En el ejemplo de Puerto Ejemplo avanzábamos de década en década. ¿Habría sido igual avanzar de año en año? ¿Y de medio siglo en medio siglo? Si la respuesta cambia la historia que cuenta el modelo, parte de esa historia la escribió la aritmética.
@@ -379,6 +389,20 @@ El informe de auditoría del taller se evalúa con esta rúbrica:
 | Comparación entre métodos | 15 % | Ausente | Euler contra Runge-Kutta | Comparación a igual costo |
 | Tratamiento de discontinuidades | 15 % | No se detectan | Se listan | Se mide su efecto sobre las fechas informadas |
 | Veredicto sobre afirmaciones | 20 % | Juicio global | Cada afirmación etiquetada | Propone la redacción corregida |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Una ecuación diferencial dice a qué velocidad cambia algo en cada momento.
+> - Euler la resuelve avanzando en pasos pequeños.
+> - Un paso demasiado grande puede inventar ciclos o dar poblaciones negativas.
+> - La prueba básica es achicar el paso y ver si el resultado se mantiene.
+> - Que el cálculo esté bien hecho no prueba que el modelo sea cierto.
+>
+> **Si te quedas con una sola idea:** si el resultado cambia cuando achicas el paso, todavía no es un resultado.
+>
+> 💡 **Tip:** No necesitas dominar el cálculo para seguir la clase. Haz a mano dos o tres pasos de Euler y el resto se vuelve mucho más claro.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

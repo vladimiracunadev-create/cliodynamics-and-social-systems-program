@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C048](../../assets/diagramas/clases/C048.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De poner a prueba en serio la teoría que venías aprendiendo. La clase la enfrenta con cuatro críticos distintos y enseña a criticar bien: sin caricaturas, sin contraejemplos que no tocan la teoría y comparándola con explicaciones rivales, incluidas las más simples.
+>
+> **Piénsalo así.** Un amigo dice que sabe cuándo va a llover porque le duele la rodilla. Para saber si sirve no basta recordar las veces que acertó: cuentas también las veces que le dolió y hubo sol, y lo comparas con alguien que simplemente dice «es invierno, va a llover».
+>
+> **Al terminar vas a poder** diseñar una comparación justa entre la teoría estructural-demográfica y una rival, diciendo de antemano qué resultado te haría preferir a la rival.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 A estas alturas del bloque sabes construir los tres componentes de la teoría estructural-demográfica y combinarlos en un índice. Esta clase intenta quitártelos de las manos. La pregunta es qué quedaría de la teoría después de pasar por cuatro adversarios competentes: un historiador que cree en la contingencia, una socióloga del Estado, un especialista en acción colectiva y un estadístico que solo se fía de la predicción fuera de muestra.
@@ -343,6 +353,20 @@ El protocolo adversarial se evalúa con esta rúbrica:
 | Predicciones divergentes | 30 % | Coinciden en todo | Tres casos de desacuerdo | Desacuerdos con probabilidades declaradas |
 | Métrica y pisos | 20 % | Sin métrica | Métrica fija y tasa base | Añade persistencia y evaluación fuera de muestra |
 | Cláusulas de derrota | 25 % | Escapables | Una por teoría, verificable | Resiste el intento de doble victoria |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Hay objeciones distintas: que no prohíbe nada, que mide mal, que atribuye mal o que no agrega nada.
+> - Estudiar solo casos donde hubo crisis no permite decir que algo predice crisis.
+> - Los aciertos no valen sin contar las falsas alarmas.
+> - La primera rival a vencer es una regla simple, como la frecuencia histórica.
+> - Si la teoría pierde con los datos, hay que decirlo.
+>
+> **Si te quedas con una sola idea:** una teoría se gana la confianza cuando pudo perder y no perdió.
+>
+> 💡 **Tip:** Lleva la cuenta de qué crítico habla en cada parte. Si sabes qué le molesta a cada uno, la clase se ordena sola.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

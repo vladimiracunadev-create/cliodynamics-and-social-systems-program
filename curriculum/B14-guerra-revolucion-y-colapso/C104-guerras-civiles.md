@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C104](../../assets/diagramas/clases/C104.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De por qué personas que comparten un país terminan enfrentándose con armas. Hay tres grandes respuestas: porque se les ha tratado injustamente (agravio), porque rebelarse se puede financiar o rinde (codicia) y porque el Estado no puede impedirlo (oportunidad). La clase enseña a compararlas sin cargar los dados.
+>
+> **Piénsalo así.** Cuando un grupo de socios rompe una empresa, se puede decir que se sentían estafados, que veían negocio en irse o que el contrato no los amarraba. Si decides de antemano qué papel mirar, vas a encontrar la razón que buscabas. El mismo cuidado hace falta aquí, con consecuencias mucho más graves.
+>
+> **Al terminar vas a poder** distinguir las tres explicaciones, pensar con qué indicador se mediría cada una y notar cuándo el indicador ya decidió quién gana.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 ¿Por qué personas que comparten un Estado terminan matándose de manera organizada? Durante tres décadas, la respuesta cuantitativa se ha ordenado alrededor de tres palabras. **Agravio**: se rebelan porque se les ha tratado injustamente. **Codicia**: se rebelan porque la rebelión es rentable. **Oportunidad**: se rebelan cuando el Estado no puede impedírselo. Las tres tienen teoría, datos y defensores, y la manera en que se formulan decide en buena medida qué políticas parecen razonables después: reformar, cerrar el grifo de financiamiento o fortalecer la coerción.
@@ -301,6 +311,22 @@ La matriz del taller se evalúa con esta rúbrica:
 | Separación de preguntas | 20 % | Todo es «causa» | Inicio y violencia separados | Incluye organización |
 | Evaluación comparada | 20 % | Declara ganadora | Juzga riesgo y acomodación | Propone test discriminante |
 | Lenguaje | 10 % | Categorías de parte | Neutral | Justifica cada categoría disputada |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Agravio colectivo es injusticia percibida hacia un grupo, y no se mide con la desigualdad entre individuos.
+> - La explicación por codicia mira si la rebelión puede financiarse.
+> - La de oportunidad mira la capacidad del Estado para impedirla.
+> - Que una variable prediga guerras no revela los motivos de quienes pelean.
+> - Explicar cómo empieza una guerra no explica dónde ocurren las masacres.
+>
+> **Si te quedas con una sola idea:** una variable que predice una guerra no te dice qué quería la gente que la peleó.
+>
+> 💡 **Tip:** Fíjate en las palabras con que se nombra a cada bando; heredar esas etiquetas ya es tomar partido.
+>
+> 💡 **Tip:** Lleva las tres preguntas en paralelo: ¿qué les hicieron?, ¿con qué se paga?, ¿quién podía frenarlo?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

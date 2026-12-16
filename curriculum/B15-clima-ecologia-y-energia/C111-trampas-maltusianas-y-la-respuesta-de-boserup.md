@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C111](../../assets/diagramas/clases/C111.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De qué pasa cuando hay más gente para la misma tierra. Malthus dice que a cada persona le toca menos; Boserup, que la gente inventa maneras de producir más. En vez de pedirte que elijas un bando, la clase te enseña qué tendrías que observar para saber cuál estaba operando.
+>
+> **Piénsalo así.** Piensa en una casa donde llegan más primos a almorzar los domingos. Una posibilidad es que los platos salgan cada vez más chicos. Otra es que alguien se levante más temprano y cocine el doble. En el segundo caso todos comen igual, pero alguien está trabajando mucho más.
+>
+> **Al terminar vas a poder** contar las dos ideas como mecanismos, decir qué datos las distinguen y no confundir más producción con vivir mejor.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Dos frases organizan buena parte de lo que se ha escrito sobre la relación entre población y recursos. La primera dice que cuando la población crece sobre una tierra dada, cada persona termina comiendo menos, hasta que el hambre, la enfermedad o la continencia detienen el crecimiento. La segunda dice que cuando la población crece, la gente cambia la manera de producir y saca más de la misma tierra. Se las suele enseñar como doctrinas rivales, con Thomas Robert Malthus en una esquina y Ester Boserup en la otra, y se suele pedir al estudiante que elija.
@@ -352,6 +362,22 @@ La matriz del taller se evalúa con esta rúbrica:
 | Fuentes | 20 % | Genéricas | Serie o fondo identificado | Fuente con su sesgo y su cobertura temporal |
 | Tratamiento del clima | 15 % | Ausente | Peor sequía incluida | Duración y persistencia consideradas |
 | Simulación | 10 % | No corre | Corre | Incluye extracción y réplicas con semillas |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Con la tierra fija, cada trabajador adicional agrega menos cosecha.
+> - En la trampa maltusiana, las mejoras se las come el crecimiento de la población.
+> - Boserup plantea que la presión empuja a trabajar la tierra de forma más intensa.
+> - Producir más por hectárea puede significar ganar menos por hora de trabajo.
+> - También importa quién se queda con el excedente: la pobreza puede venir del reparto.
+>
+> **Si te quedas con una sola idea:** que se produzca más en la misma tierra no quiere decir que la gente viva mejor.
+>
+> 💡 **Tip:** Cada vez que veas una serie, pregúntate si es por persona, por hectárea o por hora.
+>
+> 💡 **Tip:** Sigue los modelos primero con palabras; las ecuaciones se entienden mucho mejor después.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

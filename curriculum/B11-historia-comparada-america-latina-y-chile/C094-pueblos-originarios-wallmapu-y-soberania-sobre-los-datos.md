@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C094](../../assets/diagramas/clases/C094.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** Del pueblo mapuche, de cómo sostuvo orden, justicia y defensa sin un Estado centralizado y de lo que le ocurrió cuando dos Estados tomaron su territorio. Y de una pregunta dirigida a quien investiga: quién tiene derecho a decidir qué se cuenta sobre un pueblo, dónde se guarda y para qué se usa.
+>
+> **Piénsalo así.** Piensa en la ficha médica de tu familia. Que exista en algún archivo no autoriza a cualquiera a cruzarla con tu dirección y publicarla en un mapa. Y esperarías que te preguntaran antes de hacer el estudio, no que te avisen cuando ya salió.
+>
+> **Al terminar vas a poder** diseñar un proyecto con datos que involucren a pueblos indígenas, con reglas explícitas sobre quién aprueba su uso, qué se publica y qué riesgos hay.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 El bloque ha preguntado diez veces cómo obtiene recursos quien gobierna y cómo sostiene el orden. Esta última clase hace dos cosas con esa pregunta. Primero, la formula desde el otro lado: cómo sostuvo orden, justicia y defensa un pueblo que durante siglos no tuvo un Estado centralizado, y qué le ocurrió cuando dos Estados obtuvieron recursos tomando su territorio. Segundo, la vuelve sobre quien investiga: **quién tiene derecho a decidir qué se cuenta, cómo se codifica, dónde se guarda y para qué se usa la información sobre ese pueblo**.
@@ -325,6 +335,22 @@ El protocolo del taller se evalúa con esta rúbrica:
 | Evaluación de riesgos | 25 % | Solo anonimización | Cuatro componentes | Resiste el ataque del grupo adversario |
 | Verificación científica | 15 % | Ignorada o todo abierto | Régimen alternativo | Ejecutable por un tercero |
 | Condiciones de detención | 15 % | Ausentes | Definidas | Con responsables, plazos y destino de los datos |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Wallmapu es el territorio histórico mapuche a ambos lados de la cordillera y no equivale a La Araucanía.
+> - Soberanía de datos es el derecho de un pueblo a decidir sobre la información que se produce sobre él.
+> - FAIR pide que los datos se puedan encontrar y reutilizar; CARE agrega para quién y bajo la autoridad de quién.
+> - Que un dato sea público o anónimo no lo hace inofensivo.
+> - Consultar cuando el proyecto ya está cerrado no es consultar.
+>
+> **Si te quedas con una sola idea:** que puedas acceder a un dato no significa que te corresponda decidir qué se hace con él.
+>
+> 💡 **Tip:** Fíjate en los tiempos verbales: se trata de un pueblo vivo.
+>
+> 💡 **Tip:** Lee pensando en una decisión concreta: si tuvieras un mapa con estos datos, ¿qué capa no publicarías?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

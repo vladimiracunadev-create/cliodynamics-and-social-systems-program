@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C039](../../assets/diagramas/clases/C039.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De quiénes forman el grupo que manda, cómo se entra ahí y qué hacen los que se quedan afuera. La clase enseña a definir una élite antes de contarla y a no confundir que cambien las caras con que se abra la puerta, mirando a la clase dirigente chilena del siglo XIX.
+>
+> **Piénsalo así.** En un club de fútbol de barrio cambian de presidente todos los años y parece muy abierto. Después te fijas en que se turnan el cargo dos hermanos, un cuñado y un primo. Hubo mucho recambio y no entró nadie nuevo.
+>
+> **Al terminar vas a poder** definir una élite para un caso concreto, medir qué tan abierta es y cuánta competencia hay por sus puestos.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Todas las sociedades con Estado tienen un grupo relativamente pequeño que ocupa las posiciones desde las que se decide sobre los demás. Cómo se entra en ese grupo, cuántos aspiran a entrar y qué hacen quienes quedan fuera son preguntas que atraviesan la sociología política desde finales del siglo XIX y que la cliodinámica ha puesto en el centro de una teoría de la inestabilidad.
@@ -297,6 +307,20 @@ La prosopografía del taller se evalúa con esta rúbrica:
 | Tratamiento de ausencias | 25 % | Desconocido igual a no | Código propio | Reporta cotas en los indicadores |
 | Acuerdo entre codificadores | 15 % | No se mide | Porcentaje por campo | Revisa el codebook a partir del resultado |
 | Alcance de la conclusión | 15 % | Tesis general desde treinta casos | Conclusión acotada | Propone el contraste que faltaría |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Hay que decir quién cuenta como élite antes de ponerse a contar.
+> - Rotación es que cambien las personas; apertura es que entre gente sin vínculos previos.
+> - No encontrar parientes en las fuentes no prueba que no los hubiera.
+> - Muchos aspirantes para pocos puestos puede terminar en facciones, reformas, emigración o nada.
+> - Si solo miras a los frustrados que se rebelaron, la teoría se confirma sola.
+>
+> **Si te quedas con una sola idea:** caras nuevas no es lo mismo que puertas abiertas.
+>
+> 💡 **Tip:** Haz la prueba del sobrino: ante cualquier dato de renovación, pregúntate si el nuevo era pariente del anterior.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

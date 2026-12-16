@@ -8,6 +8,16 @@
 
 **9 clases** · [Laboratorio](../../labs/B09.md) · [Notebook](../../notebooks/B09.ipynb)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo convertir un relato donde todo afecta a todo en un modelo que se pueda correr en el computador. El bloque te enseña a construirlo, a calcularlo bien y, sobre todo, a no creerle demasiado cuando produce un gráfico bonito.
+>
+> **Piénsalo así.** Seguir una receta leída es fácil: esto, después esto. Cocinar es otra cosa, porque tienes que decidir cuánta sal, cuánto fuego y cuántos minutos. Pasar de un relato histórico a un modelo te obliga igual a decidir todo lo que el relato dejaba en «aumentó» o «disminuyó».
+>
+> **Al terminar vas a poder** construir un modelo pequeño de una dinámica histórica, simularlo y decir qué parte de su resultado merece confianza.
+<!-- /intro -->
+
 ## 🗺️ Mapa del bloque
 
 ![Mapa del bloque B09](../../assets/diagramas/bloques/B09.svg)
@@ -241,6 +251,21 @@ El producto de cierre es un modelo de dos o tres variables documentado, con barr
 - Puedes explicar en cinco minutos, sin notación, por qué tu sistema hace lo que hace.
 
 Si falla el último punto, vuelve al modelo y quítale cosas.
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - C049 y C050 enseñan a escribir el modelo y a calcularlo sin inventar resultados.
+> - C051 y C052 explican equilibrios, umbrales y caos.
+> - C053 trata la incertidumbre corriendo el modelo muchas veces.
+> - C054 pregunta si los datos alcanzaban para conocer los parámetros.
+> - C085 y C086 estudian de dónde pueden salir los ciclos.
+> - C087 pone a prueba la idea de avisos antes de un colapso.
+>
+> **Si te quedas con una sola idea:** un modelo sirve para descubrir qué estabas suponiendo sin darte cuenta.
+>
+> 💡 **Tip:** Es el bloque con más matemática. En una primera pasada quédate con qué pregunta responde cada clase y deja las derivaciones para la segunda.
+<!-- /resumen -->
 
 ## 📗 Fuentes del bloque
 

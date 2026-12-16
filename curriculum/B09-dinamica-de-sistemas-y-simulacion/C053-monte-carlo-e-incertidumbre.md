@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C053](../../assets/diagramas/clases/C053.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De qué hacer cuando no conoces bien los números que le metes a un modelo. En vez de correrlo una vez y mostrar una línea, lo corres miles de veces con valores distintos y miras el abanico de resultados. Eso es Monte Carlo.
+>
+> **Piénsalo así.** Quieres saber cuánto te demoras en llegar a la pega. No es un número: depende de la micro, de los semáforos, de si llueve. Si imaginas mil mañanas combinando esas cosas, puedes decir algo mucho más útil, como «casi siempre entre tanto y tanto».
+>
+> **Al terminar vas a poder** ver si la conclusión de un modelo aguanta la incertidumbre de sus datos y, si no aguanta, decir qué convendría medir mejor.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Un modelo dinámico recibe números y devuelve números. Cuando los números que recibe se conocen mal —una tasa de crecimiento que podría ser la mitad o el doble, una población inicial reconstruida a partir de un padrón incompleto, una elasticidad tomada de otro país— devolver una sola trayectoria es afirmar más de lo que se sabe. La línea única en el gráfico es el modo más común de mentir sin decir nada falso.
@@ -357,6 +367,20 @@ El entregable del taller se evalúa con esta rúbrica:
 | Resumen de resultados | 20 % | Solo promedio | Cuantiles y probabilidad relevante | Trayectorias individuales visibles |
 | Sensibilidad | 20 % | Ausente | Ordenación de parámetros | Interacciones discutidas |
 | Alcance de la conclusión | 15 % | Probabilidades sobre el pasado real | Condicional al modelo | Nombra una estructura rival |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Cada dato dudoso se reemplaza por un rango de valores posibles.
+> - El modelo se corre muchas veces y se describe el conjunto de resultados.
+> - Cosas que van juntas en la realidad no se sortean por separado.
+> - El promedio puede describir una situación que casi nunca ocurre.
+> - Ninguna cantidad de corridas te dice si las ecuaciones eran las correctas.
+>
+> **Si te quedas con una sola idea:** mostrar una sola línea es decir que sabes más de lo que sabes.
+>
+> 💡 **Tip:** Cada vez que veas una banda en un gráfico, pregúntate qué se sorteó y qué se dejó fijo. Lo fijo es lo que nadie puso en duda.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

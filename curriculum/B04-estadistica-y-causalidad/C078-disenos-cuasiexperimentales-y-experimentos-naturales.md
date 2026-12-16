@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C078](../../assets/diagramas/clases/C078.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cuándo se puede hablar de causas mirando el pasado, donde nadie puede hacer experimentos. La respuesta es buscar situaciones en que algo parecido a un sorteo ocurrió solo, como una regla o un accidente que tocó a unos lugares y no a otros parecidos.
+>
+> **Piénsalo así.** Dos cursos iguales de un colegio, y a uno se le echa a perder la calefacción todo julio. Nadie lo eligió por sus notas. Si después ese curso rinde distinto, tienes una pista bastante mejor que comparar a los alumnos friolentos con los que no lo son.
+>
+> **Al terminar vas a poder** reconocer un experimento natural creíble, nombrar el supuesto del que depende y decir qué lo echaría abajo.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Llevamos varias clases repitiendo la misma advertencia. La correlación no identifica dirección, la regresión no elimina confusores omitidos, los efectos fijos no tocan lo que varía por villa y año, la anticipación no es causalidad. Es hora de preguntar qué sí podría sostener una afirmación causal sobre el pasado, donde nadie puede asignar al azar malas cosechas a unas villas y no a otras.
@@ -383,6 +393,20 @@ El dictamen del taller se evalúa con esta rúbrica:
 | Objeciones técnicas | 15 % | Genéricas | Detecta el polinomio de quinto grado | Propone la especificación alternativa |
 | Pruebas solicitadas | 20 % | Sin criterio de decisión | Tres pruebas pertinentes | Cada una con el resultado que cambiaría el dictamen |
 | Tono y claridad | 10 % | Descalifica | Profesional | Útil para que los autores mejoren el trabajo |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - El efecto causal compara lo que pasó con lo que habría pasado sin el cambio, y eso segundo nunca se observa.
+> - Un experimento natural vale si lo que repartió el cambio no tenía que ver con el resultado.
+> - Cada diseño descansa en un supuesto, como que los grupos habrían seguido tendencias parecidas.
+> - Pasar una prueba con pocos datos no certifica el supuesto.
+> - Si el cambio en unos afecta a los otros, la comparación se ensucia.
+>
+> **Si te quedas con una sola idea:** para hablar de causas necesitas explicar por qué les tocó a unos y no a otros.
+>
+> 💡 **Tip:** En cada ejemplo, hazte la misma pregunta: ¿quién decidió a quién le tocaba, y por qué?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

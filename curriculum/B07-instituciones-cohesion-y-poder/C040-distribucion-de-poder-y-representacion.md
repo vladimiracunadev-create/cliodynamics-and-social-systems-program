@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C040](../../assets/diagramas/clases/C040.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo averiguar quién tiene poder. Se puede tener poder ganando una votación, pero también impidiendo que el tema se vote, y eso no queda en ninguna acta. La clase recorre medidas sencillas de elecciones y representación y muestra qué ve cada una y qué se le escapa.
+>
+> **Piénsalo así.** En un curso se vota a dónde ir de paseo y gana la playa. Parece muy democrático, salvo que la profesora eligió las dos opciones de la papeleta. Quien arma la lista puede mandar más que quien gana la votación.
+>
+> **Al terminar vas a poder** elegir cómo medir participación y representación en una época, y decir qué tipo de poder queda fuera de esa medición.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Saber quién tiene poder en una sociedad parece la pregunta más elemental de la historia política. Es también una de las más difíciles de responder con datos, por una razón de fondo: el poder puede ejercerse ganando una votación, impidiendo que la votación ocurra o consiguiendo que a nadie se le ocurra pedirla. Solo la primera forma deja actas.
@@ -329,6 +339,20 @@ La ficha de representación se evalúa con esta rúbrica:
 | Perdibilidad | 20 % | No se examina | Evidencia de competencia | Distingue distritos disputados y no disputados |
 | Poder de agenda | 20 % | Ausente | Asunto excluido documentado | Mecanismo de exclusión con fuente |
 | Alcance de la conclusión | 15 % | Etiqueta global | Frase acotada | Indica qué fuente la cambiaría |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Ganar una votación es solo una forma de poder; decidir qué se vota es otra.
+> - Poder competir y poder votar son dos cosas distintas.
+> - Un porcentaje de participación no dice nada si no sabes sobre qué total se calculó.
+> - Que haya elecciones regulares no convierte a un país en democracia.
+> - La fecha en que se aprueba un derecho puede estar lejos de la fecha en que la gente pudo ejercerlo.
+>
+> **Si te quedas con una sola idea:** para saber quién manda no basta mirar quién ganó: hay que mirar quién decidió qué se podía votar.
+>
+> 💡 **Tip:** Ante cualquier porcentaje electoral, detente y pregunta: ¿porcentaje de quiénes?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

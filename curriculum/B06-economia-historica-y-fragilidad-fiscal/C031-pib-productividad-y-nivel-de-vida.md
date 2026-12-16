@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C031](../../assets/diagramas/clases/C031.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De qué te dice y qué no te dice el PIB por habitante, probablemente la cifra más usada para afirmar que un país era rico o pobre. Vas a ver qué entra en ese número, cómo se le descuentan los precios y por qué una serie larga está hecha de retazos.
+>
+> **Piénsalo así.** Es como juzgar cómo vive una familia sabiendo solo cuánto produce su negocio dividido por el número de personas en la casa. Algo te dice. No te dice quién se lleva la plata, cuántas horas trabajan ni si están sanos.
+>
+> **Al terminar vas a poder** decidir qué afirmaciones sostiene una serie histórica de producto y cuáles necesitan otra medición.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Pocas cifras hacen tanto trabajo argumental en historia como el producto interno bruto por habitante. Se invoca para decir que un país era rico, que una región se rezagó, que una revolución ocurrió en un momento de prosperidad o de miseria, que una política fracasó. Y pocas cifras llegan al lector tan desprovistas de su biografía: una serie que va de 1820 a hoy parece un solo objeto, cuando en realidad es una cadena de reconstrucciones distintas, empalmadas, deflactadas con precios discutibles y divididas por poblaciones estimadas.
@@ -359,6 +369,20 @@ La ficha de procedencia del taller se evalúa con esta rúbrica:
 | Tratamiento de la incertidumbre | 20 % | Reporta un punto | Reporta margen o calidad | Muestra qué conclusión cambia con la serie alternativa |
 | Contraste con otra evidencia | 15 % | Ninguno | Un indicador independiente | Explica la divergencia o convergencia entre ambos |
 | Alcance de la conclusión | 15 % | Infiere bienestar desde el promedio | Delimita lo que la cifra permite | Indica qué dato adicional cambiaría el juicio |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - El PIB mide la producción nueva de bienes y servicios en un territorio.
+> - Para comparar años hay que descontar los cambios de precios.
+> - Las tasas de crecimiento no se restan entre sí como si fueran cantidades.
+> - Una serie anual rellenada entre dos censos no informa de crisis año a año.
+> - Producto por habitante no es lo mismo que nivel de vida.
+>
+> **Si te quedas con una sola idea:** el PIB por habitante mide una cosa útil y bastante acotada: cuánto se produce por persona.
+>
+> 💡 **Tip:** Cuando veas una cifra histórica de PIB, pregunta de qué fuente y de qué versión salió.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

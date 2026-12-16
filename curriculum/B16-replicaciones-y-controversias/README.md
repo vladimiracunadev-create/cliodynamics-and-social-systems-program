@@ -8,6 +8,16 @@
 
 **5 clases** · [Laboratorio](../../labs/B16.md) · [Notebook](../../notebooks/B16.ipynb)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De aprender a ser árbitro. Vas a tomar cinco resultados famosos, firmados por gente competente, y buscar en cada uno la decisión de la que depende la conclusión. Aquí no acompaña un país ni un siglo, sino un procedimiento que vas a repetir cinco veces.
+>
+> **Piénsalo así.** Es como llevar un auto usado al mecánico antes de comprarlo. Se ve impecable y el vendedor es serio. El mecánico no parte sospechando de él: revisa las pocas piezas que, si fallan, cambian todo.
+>
+> **Al terminar vas a poder** leer un artículo convincente, encontrar su punto crítico y escribir un dictamen que diga qué está firme, qué está en disputa y qué te haría cambiar de opinión.
+<!-- /intro -->
+
 ## 🗺️ Mapa del bloque
 
 ![Mapa del bloque B16](../../assets/diagramas/bloques/B16.svg)
@@ -194,6 +204,20 @@ El producto es **un informe de arbitraje de dos páginas sobre un artículo de h
 6. Una recomendación editorial y la frase más fuerte que hoy podría publicarse.
 
 La prueba final es doble. Entrega el informe a alguien que no haya leído el artículo y comprueba que entiende qué está en disputa. Luego reléelo imaginando que eres el primer autor: debe resultarte duro de recibir e imposible de llamar injusto.
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Se audita la afirmación, no a las personas que la hicieron.
+> - Los datos faltantes pueden producir un resultado por sí solos.
+> - Un método elegante descansa en supuestos que hay que defender aparte.
+> - Las frases universales se prueban buscando contraejemplos y tasas base.
+> - Los eventos raros y los resúmenes muy compactos pueden engañar.
+>
+> **Si te quedas con una sola idea:** casi todo resultado fuerte depende de alguna decisión, y tu trabajo es encontrarla.
+>
+> 💡 **Tip:** Aprende bien los pasos del procedimiento antes de la primera clase; los vas a usar en las cinco.
+<!-- /resumen -->
 
 ## 📗 Fuentes del bloque
 

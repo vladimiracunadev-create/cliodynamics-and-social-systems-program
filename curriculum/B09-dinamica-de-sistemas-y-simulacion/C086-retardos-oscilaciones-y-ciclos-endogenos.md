@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C086](../../assets/diagramas/clases/C086.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo la demora puede producir ciclos. Si reaccionas con información vieja, sigues empujando cuando ya habías llegado, te pasas y después corriges de más. La clase también advierte que un ciclo aparente puede ser puro azar o un efecto de cómo se suavizaron los datos.
+>
+> **Piénsalo así.** Te metes a la ducha y sale fría. Giras la llave, el agua tarda en llegar caliente y giras más. De pronto te quemas, giras al otro lado y te congelas. Nadie quería un ciclo: lo hizo la demora de la cañería.
+>
+> **Al terminar vas a poder** mirar una serie histórica que parece cíclica y decidir qué evidencia separaría un ciclo propio del sistema de uno causado por golpes externos, azar o el procesamiento.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 En C085 quedó planteado un problema: el modelo depredador-presa deja de oscilar en cuanto se le añade tierra finita. Sin embargo, muchas series históricas parecen subir y bajar de manera recurrente. Una de las respuestas más generales es el retardo. Cuando la corrección de un desequilibrio se decide con información vieja, o tarda en surtir efecto, el sistema sigue empujando en la misma dirección después de haber llegado a donde debía, se pasa, corrige en exceso hacia el otro lado y vuelve a pasarse.
@@ -367,6 +377,20 @@ El informe de periodicidad se evalúa con esta rúbrica:
 | Hipótesis rivales | 25 % | Solo la endógena | Las cuatro ramas recorridas | Evidencia asignada a cada rama |
 | Retardo candidato | 25 % | Nombrado sin magnitud | Magnitud de fuente independiente | Cálculo de suficiencia |
 | Condición de refutación | 15 % | Ausente | Predicción refutable | Predicción sobre un eslabón intermedio con fuente |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un retardo es el tiempo entre que algo pasa y que su consecuencia actúa.
+> - Con suficiente demora y suficiente reacción, el sistema se pasa y oscila.
+> - Algunas oscilaciones se sostienen solas; otras solo duran mientras llegan golpes.
+> - Suavizar una serie puede fabricar ciclos donde no los había.
+> - Para hablar de periodicidad importa cuántos ciclos completos hay, no cuántos años.
+>
+> **Si te quedas con una sola idea:** cuando la respuesta llega tarde, corregir un problema puede crear el siguiente.
+>
+> 💡 **Tip:** Cada vez que un autor muestre un ciclo, busca la serie sin suavizar. Es la pregunta más barata y más útil de la clase.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

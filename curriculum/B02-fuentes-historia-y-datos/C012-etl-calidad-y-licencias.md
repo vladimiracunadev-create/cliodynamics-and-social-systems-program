@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C012](../../assets/diagramas/clases/C012.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo dejar el trabajo con datos de forma que otra persona pueda rehacerlo, que los errores se detecten a tiempo y que puedas publicar sin apropiarte de lo ajeno. ETL es la sigla para eso de sacar datos de un lado, transformarlos y dejarlos listos en otro.
+>
+> **Piénsalo así.** Es como llevar la contabilidad de la kermés del colegio: guardas las boletas originales sin rayarlas, anotas aparte cada corrección y revisas que sume antes de presentarla. Si alguien pregunta en marzo, puedes mostrar de dónde salió cada peso.
+>
+> **Al terminar vas a poder** organizar un flujo de datos con originales intactos, correcciones documentadas, controles automáticos y licencias revisadas.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 En las cinco clases anteriores del bloque se tomaron decisiones: qué cuenta una fuente, cómo se codifica un rasgo, qué es una fila, qué se hace con un vacío, por dónde pasa un límite. Esta clase se ocupa de que esas decisiones sobrevivan. Sobrevivir significa tres cosas: que otra persona pueda rehacer el camino desde la transcripción hasta la tabla final, que un error introducido el martes se detecte antes de que llegue a una figura el viernes y que el resultado pueda publicarse sin apropiarse de lo que pertenece a otros.
@@ -344,6 +354,20 @@ El paquete y la auditoría del taller se evalúan con esta rúbrica:
 | Documentación | 20 % | Sin diccionario | Diccionario y ficha | La pareja auditora no necesitó preguntar nada |
 | Derechos y ética | 20 % | Licencia única sin análisis | Manifiesto por origen | Identifica tensiones CARE y propone procedimiento |
 | Informe de auditoría | 15 % | Lista de quejas | Errores hallados con evidencia | Distingue error de transcripción, de fuente y de diseño |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - El archivo recibido no se edita nunca.
+> - Cada corrección queda aparte, con su motivo y su responsable.
+> - Borrar los resultados y volver a correr todo debe dar lo mismo.
+> - Los controles de calidad se corren cada vez que entran datos, no solo al final.
+> - Poder descargar algo no significa poder redistribuirlo.
+>
+> **Si te quedas con una sola idea:** si nadie puede rehacer tu tabla paso a paso, nadie tiene por qué creerle.
+>
+> 💡 **Tip:** No necesitas dominar ninguna herramienta para entender la clase. Sigue la idea de las capas: original, correcciones y resultado.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

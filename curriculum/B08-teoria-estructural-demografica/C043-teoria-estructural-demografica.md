@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C043](../../assets/diagramas/clases/C043.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De una pregunta bien simple: ¿por qué un país aguanta décadas de problemas y de repente se viene abajo? Esta clase presenta una respuesta famosa, que dice que hay que mirar tres cosas a la vez: cómo vive la gente común, cuántos poderosos se están peleando pocos cargos y si el Estado tiene plata. Después revisa hasta dónde esa respuesta es convincente.
+>
+> **Piénsalo así.** Imagina un edificio donde suben los gastos comunes, hay cinco vecinos que quieren ser administrador y la caja está vacía. Cualquiera de esas cosas por separado se sobrelleva. Las tres juntas, y basta que se eche a perder el ascensor para que estalle todo.
+>
+> **Al terminar vas a poder** explicar esa teoría con tus palabras, distinguir la presión de fondo del hecho que enciende la mecha y notar cuándo alguien la usa para «explicar» cualquier cosa.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Entre 1640 y 1660 Inglaterra tuvo guerra civil, ejecutó a su rey y ensayó una república. En esas mismas décadas, o muy cerca de ellas, la monarquía francesa atravesó la Fronda, el Imperio otomano encadenó deposiciones y revueltas y la dinastía Ming cayó. Siglo y medio después, Francia inició una revolución que arrastró a buena parte de Europa. Un historiador puede contar cada episodio con sus propios protagonistas y quedar satisfecho. Un científico social se hace otra pregunta: si hay configuraciones de condiciones que vuelven más probable la quiebra de un Estado, y si esas configuraciones pueden describirse antes de saber cómo terminó la historia.
@@ -336,6 +346,22 @@ El taller se evalúa con esta rúbrica:
 | Tabla de medición | 25 % | Indicadores sin fuente | Indicador, fuente y unidad por nodo | Evalúa además sesgo y cobertura fuera de la crisis |
 | Cláusula de derrota | 30 % | Observaciones imposibles | Tres observaciones factibles | Incluye un caso negativo concreto y un plazo |
 | Revisión del trabajo ajeno | 20 % | Comentario genérico | Intenta cumplir la cláusula con literatura | Distingue qué parte del argumento cae y cuál sobrevive |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Que haya más población no produce una crisis por sí solo.
+> - La presión pasa por tres lados: gente común empobrecida, élites compitiendo y un Estado sin recursos.
+> - El riesgo se dispara cuando los tres coinciden.
+> - El detonante (una guerra, una mala cosecha) decide el cuándo; la estructura, qué tan grave.
+> - La teoría vale en la medida en que puede fallar: hay que decir antes qué la desmentiría.
+>
+> **Si te quedas con una sola idea:** las crisis grandes casi nunca tienen una causa, tienen tres presiones que llegan juntas.
+>
+> 💡 **Tip:** Si te pierdes, vuelve a las tres preguntas: ¿cómo está la gente?, ¿cómo están las élites?, ¿cómo está la caja?
+>
+> 💡 **Tip:** Las fórmulas y el código se pueden saltar en la primera lectura. Lee la historia primero y vuelve a ellos después.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

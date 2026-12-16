@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C017](../../assets/diagramas/clases/C017.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo se mide la desigualdad, que no es una sola cosa. Importa distinto si preguntas por lo lejos que está el 1 % de arriba o por cuánta gente está muy abajo. La clase presenta la curva de Lorenz, el Gini y otras medidas, y te ayuda a elegir según la pregunta.
+>
+> **Piénsalo así.** Dos grupos de amigos piden pizzas. En uno, una persona se come la mitad de todo; en el otro, la mitad del grupo come harto y la otra mitad poco. Los dos repartos son desiguales, pero no de la misma manera.
+>
+> **Al terminar vas a poder** leer una curva de Lorenz, calcular e interpretar un Gini y escoger la medida de desigualdad que responde a tu pregunta.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 La desigualdad ocupa un lugar central en la cliodinámica. La teoría estructural-demográfica la conecta con salarios, élites y crisis; la historia económica la usa para discutir colonialismo, industrialización y guerras; el debate público la invoca para explicar casi cualquier estallido. Y sin embargo «la desigualdad» no es una cantidad. Es una propiedad de una distribución entera, y para convertirla en un número hay que decidir qué parte de esa distribución importa más.
@@ -375,6 +385,20 @@ La ficha del taller se evalúa con esta rúbrica:
 | Cobertura | 25 % | No discute ausentes | Identifica base o cima ausente | Calcula ambas cotas con supuestos |
 | Elección de medida | 20 % | Gini por defecto | Justifica según la hipótesis | Reporta una segunda medida y busca cruces |
 | Frase final | 10 % | Sobreinterpreta | Declara alcance | Distingue reparto, nivel de vida y causalidad |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - La desigualdad es una propiedad de todo el reparto, y cada medida mira una parte.
+> - La curva de Lorenz acumula cuánto recibe cada porción de la población.
+> - El Gini resume esa curva: 0 es igualdad perfecta.
+> - Dos sociedades pueden tener el mismo Gini y repartos muy distintos.
+> - No se comparan sin más Ginis de riqueza y de ingreso, ni se promedian.
+>
+> **Si te quedas con una sola idea:** antes de decir cuánta desigualdad hay, decide qué desigualdad te importa.
+>
+> 💡 **Tip:** Inventa diez sueldos, ordénalos de menor a mayor y arma la curva de Lorenz en papel. Después de eso el Gini se entiende solo.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C019](../../assets/diagramas/clases/C019.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De lo primero que se hace con los datos, antes de cualquier modelo: mirarlos y contarlos sin engañar. Vas a ver que hasta una frase inocente como «el precio promedio fue tanto» esconde un montón de decisiones que alguien tomó sin avisarte.
+>
+> **Piénsalo así.** Imagina que te preguntan cuánto te demoras al trabajo. Casi siempre son 30 minutos, pero un día hubo un choque y fueron tres horas. Si das el promedio, describes un viaje que nunca hiciste. Si borras ese día, escondes justo lo que más importaba.
+>
+> **Al terminar vas a poder** describir una serie de datos eligiendo bien cómo resumirla, y detectar qué decisiones quedaron escondidas detrás de una cifra.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Todo el bloque B04 gira alrededor de una pregunta vieja: **¿anticipa el precio del trigo los motines de subsistencia?** La responderemos diez veces, cada vez con una herramienta más exigente, y varias de esas veces descubriremos que la respuesta anterior estaba mal. Esta primera clase hace lo que hay que hacer antes de cualquier modelo: mirar los datos y describirlos sin mentir.
@@ -388,6 +398,22 @@ La página única del taller se evalúa con esta rúbrica:
 | Tasas | 20 % | Conteos brutos | Denominador explícito | Faltantes excluidos de numerador y denominador, con justificación |
 | Desagregación | 15 % | Solo el agregado | Una desagregación pertinente | Explica por qué esa variable y qué cambiaría con otra |
 | Nota de alcance | 20 % | Verbos causales | Separa coincidencia de causa | Nombra una historia rival concreta compatible con la tabla |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Antes de calcular, ten claro qué representa cada fila de la tabla.
+> - El promedio se deja arrastrar por los años extremos; la mediana (el valor del medio) resiste.
+> - Un valor raro puede ser un error o el año más importante: se revisa la fuente antes de tocarlo.
+> - Un dato que falta no es un cero.
+> - Para comparar conteos hay que considerar cuánta gente y cuántos años hay detrás.
+>
+> **Si te quedas con una sola idea:** todo resumen muestra algo y esconde algo, así que mira los datos antes de resumirlos.
+>
+> 💡 **Tip:** Dibuja la serie antes de calcular nada.
+>
+> 💡 **Tip:** Cuando veas una cifra, pregúntate qué habría que haber decidido para poder escribirla.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

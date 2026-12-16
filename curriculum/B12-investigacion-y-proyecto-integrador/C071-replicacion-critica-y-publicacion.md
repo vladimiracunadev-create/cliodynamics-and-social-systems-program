@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C071](../../assets/diagramas/clases/C071.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De la prueba antes de publicar: que otra persona, sin tu ayuda, intente obtener lo que dices haber obtenido. Vas a estar en los dos lados, preparando tu trabajo para que funcione en un computador ajeno y revisando el trabajo de otro con criterio y con respeto.
+>
+> **Piénsalo así.** Es como dejarle instrucciones a quien va a cuidar tu gato mientras viajas. Para ti todo es obvio, hasta que te llaman porque nadie sabía que la comida está en otro mueble. Los pasos que tienes en la cabeza no existen para el resto.
+>
+> **Al terminar vas a poder** armar un paquete que otra persona pueda ejecutar, rehacer un análisis ajeno y escribir un informe que diga con precisión qué falló, si algo falló.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Tienes un protocolo, un dataset, un torneo de modelos y una página para público general. Todo eso ha pasado por una sola cabeza, o por una cabeza y algunos compañeros benévolos. Antes de publicar falta la prueba que más enseña: que otra persona, sin tu ayuda, intente obtener lo que dices haber obtenido.
@@ -370,6 +380,22 @@ El entregable se evalúa con esta rúbrica:
 | Informe | 20 % | Juicio global | Observaciones verificables | Peticiones priorizadas y neutrales |
 | Respuesta de autor | 20 % | Defensiva o ausente | Punto por punto | Concede y argumenta con evidencia |
 | Manuscrito revisado | 10 % | Sin cambios | Incorpora correcciones | Conclusión reformulada según la robustez |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Reproducir es obtener los mismos resultados con los mismos datos y el mismo código.
+> - Que salgan los mismos números no prueba que fueran los números adecuados.
+> - No es lo mismo que el código no corra, que dé otra cosa o que la conclusión dependa de una sola decisión.
+> - Todo paso hecho a mano y no registrado es una discrepancia esperando aparecer.
+> - Al replicar se describen hechos y consecuencias; no se le atribuyen intenciones al autor.
+>
+> **Si te quedas con una sola idea:** tu resultado empieza a valer cuando alguien más puede obtenerlo sin llamarte.
+>
+> 💡 **Tip:** Antes de entregar, copia tu proyecto a una carpeta vacía e intenta correrlo desde cero.
+>
+> 💡 **Tip:** Si te toca replicar, anota qué variaciones vas a probar antes de probar la primera.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

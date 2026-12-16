@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C038](../../assets/diagramas/clases/C038.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De por qué la gente obedece. Alguien puede pagar sus impuestos porque cree que corresponde, porque le conviene o porque tiene miedo, y desde afuera los tres se ven iguales. La clase enseña a distinguir legitimidad, confianza, cohesión y simple obediencia usando evidencia histórica.
+>
+> **Piénsalo así.** Tres personas hacen callada la fila en una oficina. Una cree que es lo justo, otra piensa que así la atienden antes y la tercera le tiene miedo al guardia. Mientras el guardia está, no notas diferencia. El día que se va a almorzar, sabes quién era quién.
+>
+> **Al terminar vas a poder** diferenciar obedecer de estar de acuerdo, y pensar qué habría que observar para saber si una autoridad era legítima y ante quién.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Tres campesinos pagan el mismo tributo. La primera lo paga porque considera que la autoridad tiene derecho a cobrarlo. El segundo, porque calcula que sus vecinos también pagan y que a cambio habrá un camino. El tercero, porque hay un destacamento a media jornada de su casa. En el registro fiscal los tres son idénticos. Si el destacamento se marcha, dejan de serlo. Toda la dificultad de esta clase está en esa diferencia invisible en tiempos normales y decisiva en una crisis.
@@ -311,6 +321,20 @@ El cuadro por grupos se evalúa con esta rúbrica:
 | Crítica de fuentes | 25 % | No la hace | Autoría y contexto por fuente | Distingue discurso público y oculto |
 | Independencia del desenlace | 15 % | Infiere desde el resultado | Usa evidencia anterior | Discute capacidad coercitiva por separado |
 | Prudencia | 15 % | Conclusión cerrada | Límites declarados | Nombra la observación que cambiaría el juicio |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Que la gente cumpla no prueba que apoye.
+> - Se es legítimo ante alguien: siempre hay que decir ante qué grupo.
+> - Apoyar a un gobierno porque le va bien es distinto de apoyar el sistema aunque pierdas.
+> - La calma puede ser miedo, falta de organización o falta de alternativas.
+> - Si mides legitimidad por la estabilidad, no puedes usarla para explicar la estabilidad.
+>
+> **Si te quedas con una sola idea:** obedecer y estar de acuerdo se parecen mucho hasta que desobedecer se vuelve posible.
+>
+> 💡 **Tip:** Ten a mano a los tres campesinos del comienzo: cuando un concepto se te enrede, prueba con cuál de los tres calza.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

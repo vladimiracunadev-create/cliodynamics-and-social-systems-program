@@ -8,6 +8,16 @@
 
 **8 clases** · [Laboratorio](../../labs/B10.md) · [Notebook](../../notebooks/B10.ipynb)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De mirar la historia con el computador de dos maneras: inventando sociedades artificiales para ver qué producen sus reglas, y sacándoles información a las huellas de las sociedades reales, con redes, predicción, textos y modelos de lenguaje. Lo que une todo es aprender a auditar, porque estas herramientas dan resultados convincentes incluso cuando están mal.
+>
+> **Piénsalo así.** Es como aprender a manejar un auto muy rápido. Acelerar se aprende en una tarde. Lo que ocupa el curso es saber frenar, mirar los espejos y darte cuenta a tiempo de que vas por la pista equivocada.
+>
+> **Al terminar vas a poder** usar modelos de agentes, redes y herramientas de inteligencia artificial en una pregunta histórica, y sobre todo revisar si el resultado merece que le creas.
+<!-- /intro -->
+
 ## 🗺️ Mapa del bloque
 
 ![Mapa del bloque B10](../../assets/diagramas/bloques/B10.svg)
@@ -241,6 +251,22 @@ El producto de cierre es un repositorio pequeño que otra persona ejecuta desde 
 - Si usaste un modelo de lenguaje, constan su versión, la instrucción y el error medido por categoría.
 - Otra persona lo ejecutó de verdad, y atendiste por escrito al menos una objeción suya.
 - El documento de límites dice qué afirmaciones sobre sociedades reales no se siguen de nada de lo anterior.
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Los modelos de agentes muestran qué patrones pueden salir de reglas individuales simples.
+> - Las redes ponen el foco en quién está conectado con quién; la teoría de juegos, en qué le conviene a cada uno.
+> - Con datos, textos y predicciones, el peligro es que se cuele la respuesta o que se mida otra cosa.
+> - Todo resultado se compara con la alternativa más tonta posible.
+> - Otra persona tiene que poder repetir tu trabajo sin hablar contigo.
+>
+> **Si te quedas con una sola idea:** en este bloque un resultado malo se ve igual de bien que uno bueno, así que hay que ir a revisarlo.
+>
+> 💡 **Tip:** Lee las clases en el orden del bloque y deja la de reproducibilidad siempre a mano.
+>
+> 💡 **Tip:** No necesitas dominar todas las técnicas. Para cada una, apréndete su manera típica de fallar.
+<!-- /resumen -->
 
 ## 📗 Fuentes del bloque
 

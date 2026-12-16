@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C118](../../assets/diagramas/clases/C118.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De una tesis incómoda: que la desigualdad solo ha bajado mucho, casi siempre, por guerras masivas, revoluciones, colapsos del Estado o pandemias. La clase no te pide que te guste o no; te enseña cómo se pone a prueba una frase del tipo «esto solo pasa si pasa aquello».
+>
+> **Piénsalo así.** Alguien te dice que solo ordena su pieza a fondo cuando se cambia de casa. Para comprobarlo tienes que buscar ordenadas grandes sin mudanza. Y aparte, preguntar cuántas mudanzas terminan con la pieza igual de desordenada. Son dos preguntas distintas.
+>
+> **Al terminar vas a poder** arbitrar una afirmación de «solo ocurre si», buscando contraejemplos, tasas base y casos que quedaron fuera de la tabla.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 En 2017 el historiador de la Antigüedad Walter Scheidel publicó una de las tesis más sombrías y mejor documentadas de la historia económica reciente: a lo largo de milenios, las reducciones grandes de la desigualdad material habrían sido producto, casi siempre, de cuatro «jinetes» —la guerra con movilización masiva, la revolución transformadora, el colapso estatal y la pandemia letal— y los períodos de paz y estabilidad habrían tendido a concentrar ingreso y riqueza (Scheidel, 2017). Si la tesis es correcta en su versión fuerte, las políticas redistributivas en tiempos normales tienen un techo bajo. Pocas proposiciones históricas tienen implicaciones políticas tan directas.
@@ -342,6 +352,22 @@ El dictamen del taller se evalúa así:
 | Medición | 20 % | Un índice sin fuente | Distingue indicadores | Trata composición, cobertura y nivel |
 | Casos negativos | 20 % | Ninguno | Al menos tres con fuente | Explica qué variable institucional los distingue |
 | Calibración del veredicto | 15 % | Acepta o rechaza en bloque | Separa proposiciones | Declara qué dato nuevo lo haría cambiar |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Condición necesaria y condición suficiente son cosas distintas.
+> - Si guerras y epidemias son muy frecuentes, que coincidan con la nivelación dice poco.
+> - Elegir solo casos donde bajó la desigualdad sesga la prueba.
+> - Umbrales y ventanas de tiempo se fijan antes de mirar los casos.
+> - Un índice de desigualdad puede bajar mientras todos están peor.
+>
+> **Si te quedas con una sola idea:** que casi todas las grandes nivelaciones hayan sido catastróficas no significa que las catástrofes suelan nivelar.
+>
+> 💡 **Tip:** Cuando te enredes, escribe la frase al revés y fíjate si sigue siendo cierta.
+>
+> 💡 **Tip:** Ante cada caso de nivelación, pregunta también qué pasó con el nivel de vida.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

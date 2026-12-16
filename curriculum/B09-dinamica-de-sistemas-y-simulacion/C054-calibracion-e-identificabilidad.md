@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C054](../../assets/diagramas/clases/C054.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De ajustar un modelo a los datos, y de la trampa que viene con eso: que la curva calce no significa que los números encontrados sean los verdaderos. La clase enseña a preguntarse si los datos disponibles alcanzaban para conocer cada parámetro.
+>
+> **Piénsalo así.** Te dicen que un rectángulo tiene 24 metros cuadrados y te piden el largo. Puede ser 6 por 4, 8 por 3 o 12 por 2. Todas las respuestas calzan perfecto con el dato, y el dato no te permite elegir entre ellas.
+>
+> **Al terminar vas a poder** ajustar un modelo pequeño, comprobar si sus parámetros se podían conocer con esos datos y decir qué se puede afirmar cuando no se podían.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Llega el momento que todos esperaban: poner el modelo junto a los datos y ajustar sus parámetros hasta que la curva simulada se parezca a la serie observada. A esa operación se la llama calibración. Cuando sale bien produce uno de los gráficos más persuasivos de la ciencia social cuantitativa, y ese es exactamente el problema.
@@ -359,6 +369,20 @@ El entregable del taller se evalúa con esta rúbrica:
 | Perfil | 20 % | Solo un óptimo o un corte | Perfil correcto con umbral declarado | Interpretación de su forma |
 | Valor de nueva evidencia | 15 % | Genérico | Propone una serie concreta | Comprueba la mejora por simulación |
 | Redacción | 15 % | Narra un punto del valle | Informa combinaciones y cotas | Incluye predicción robusta y plan de medición |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Calibrar es buscar los valores con que el modelo se parece más a lo observado.
+> - Identificar es poder distinguir un valor de otro con los datos que hay.
+> - A veces no se puede por cómo están escritas las ecuaciones; otras, porque faltan datos.
+> - Una buena prueba es inventar datos con la respuesta conocida y ver si la recuperas.
+> - Un parámetro no mide la presión fiscal solo porque le pusiste ese nombre.
+>
+> **Si te quedas con una sola idea:** que la curva calce no quiere decir que hayas descubierto algo.
+>
+> 💡 **Tip:** Ten presente el rectángulo cuando llegues a la superficie de error: un valle largo y plano es exactamente ese problema.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

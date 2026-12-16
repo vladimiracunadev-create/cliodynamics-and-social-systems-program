@@ -8,6 +8,16 @@
 
 **11 clases** · [Laboratorio](../../labs/B11.md) · [Notebook](../../notebooks/B11.ipynb)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De comparar sociedades muy distintas, desde los primeros Estados hasta Chile y el Wallmapu, sin hacer trampa. Todo el recorrido repite una sola pregunta: cómo consigue recursos quien gobierna y cómo mantiene el orden. Es un bloque largo, pero esa pregunta te sirve de hilo.
+>
+> **Piénsalo así.** Es como comparar lo que se gasta en comer en distintas casas. Una compra en la feria, otra tiene huerta y en otra cocina la abuela gratis. Si solo sumas boletas, vas a concluir que la de la huerta no come.
+>
+> **Al terminar vas a poder** comparar casos de épocas y regiones distintas diciendo en qué se parecen, con qué unidad los mides, contra qué denominador y con qué fuentes.
+<!-- /intro -->
+
 ## 🗺️ Mapa del bloque
 
 ![Mapa del bloque B11](../../assets/diagramas/bloques/B11.svg)
@@ -274,6 +284,22 @@ El producto de cierre es una comparación de tres casos de regiones distintas so
 - Las categorías en lengua local o de época aparecen junto a la variable armonizada.
 - Si algún caso involucra a un pueblo originario, hay una nota sobre procedencia, permisos y principios CARE.
 - Un lector puede discrepar de una celda concreta y saber a qué fuente ir.
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Antes de comparar dos instituciones hay que decir en qué aspecto son comparables.
+> - Palabras como Estado, impuesto o élite se hicieron mirando pocos lugares, sobre todo europeos.
+> - Tener más documentos o monumentos no es lo mismo que tener más Estado.
+> - Recaudar mucho y mantener el orden son dos cosas distintas.
+> - Quién produjo la fuente y sobre quién se habla cambia lo que se puede concluir.
+>
+> **Si te quedas con una sola idea:** comparar bien es decir de antemano qué estás tratando como equivalente, porque ahí se decide la mitad del resultado.
+>
+> 💡 **Tip:** Ten la pregunta del bloque escrita a la vista y hazla en cada clase.
+>
+> 💡 **Tip:** No intentes retener todas las fechas y nombres. Quédate con una trampa de comparación por clase.
+<!-- /resumen -->
 
 ## 📗 Fuentes del bloque
 

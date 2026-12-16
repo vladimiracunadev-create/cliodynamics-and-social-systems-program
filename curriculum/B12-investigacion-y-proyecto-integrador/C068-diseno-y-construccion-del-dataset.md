@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C068](../../assets/diagramas/clases/C068.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo se arma la base de datos con la que vas a trabajar. Entre lo que dice un libro antiguo y el número que entra a tu planilla hay muchas decisiones: qué sumar, en qué moneda, qué hacer con el año que falta. La clase enseña a tomarlas de modo que queden a la vista y alguien más pueda revisarlas.
+>
+> **Piénsalo así.** Es como pasar en limpio la receta de la abuela. Conviene guardar su papel tal cual, anotar aparte que «un tazón» lo entendiste como 250 gramos y recién después escribir la versión para cocinar. Si mezclas todo, nadie sabrá qué dijo ella y qué pusiste tú.
+>
+> **Al terminar vas a poder** organizar tus datos en capas (lo copiado, lo clasificado, lo calculado), definir cada columna y volver desde cualquier celda hasta su fuente.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 En C067 escribiste qué querías averiguar. Ahora hay que fabricar aquello con lo que se va a averiguar. La palabra es deliberada: un dataset histórico se fabrica. Entre el folio de un libro de hacienda y la celda `ingresos_reales` hay una veintena de decisiones —qué ramos sumar, en qué moneda, con qué deflactor, qué hacer con el año que falta, qué territorio contar— y cada una puede mover el resultado final más que cualquier elección de modelo estadístico.
@@ -380,6 +390,22 @@ El entregable se evalúa con esta rúbrica:
 | Faltantes | 20 % | Vacíos o ceros | Cuatro códigos aplicados | Regla de tratamiento fechada con sensibilidad |
 | Validación y acuerdo | 25 % | Ausentes | Validador y kappa | Desacuerdos analizados y manual revisado |
 | Ficha y licencia | 15 % | Ausentes | Ficha completa | Usos desaconsejados y revisión ética |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un conjunto de datos histórico se fabrica, y cada decisión puede mover el resultado.
+> - Lo que transcribes de la fuente se guarda separado de lo que interpretas y de lo que calculas.
+> - Los errores se corrigen en la capa de origen y la tabla final se vuelve a generar con código.
+> - «No sé» no es lo mismo que cero.
+> - Seguir limpiando datos después de ver el resultado es una forma de inclinarlo.
+>
+> **Si te quedas con una sola idea:** de cualquier número tuyo deberías poder volver caminando hasta la fuente.
+>
+> 💡 **Tip:** Toma una sola celda de tu planilla e intenta explicar de dónde salió. Lo que no puedas explicar es lo que falta documentar.
+>
+> 💡 **Tip:** Ten a mano un color o una marca distinta para «dato faltante»; te va a ahorrar confundirlo con cero.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

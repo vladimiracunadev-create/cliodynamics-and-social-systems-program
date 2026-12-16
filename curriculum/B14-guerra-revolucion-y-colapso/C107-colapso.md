@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C107](../../assets/diagramas/clases/C107.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De qué queremos decir cuando afirmamos que una sociedad «colapsó». Detrás de ciudades abandonadas suele haber gente que siguió cultivando, lenguas que siguieron vivas y descendientes que están hoy. La clase enseña a decir qué fue lo que se derrumbó, qué tan rápido, con qué evidencia y qué persistió.
+>
+> **Piénsalo así.** Si quiebra la única gran empresa de un pueblo, se acaban la gerencia, los sueldos y el periódico interno. Alguien que solo encontrara ese periódico, interrumpido de golpe, podría creer que se acabó el pueblo. Pero la gente sigue ahí.
+>
+> **Al terminar vas a poder** afirmar un colapso precisando qué institución se desintegró, en qué plazo y qué continuó, y evaluar explicaciones como la sequía.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 De todas las formas en que se rompe un orden político, el colapso es la que más fácilmente se cuenta mal. Ciudades abandonadas, palacios quemados y archivos que se interrumpen invitan a un relato total: una civilización llegó a su fin. Después, al mirar de cerca, aparecen personas que siguieron cultivando, aldeas que crecieron, lenguas que se siguieron hablando, ciudades vecinas que prosperaron y descendientes que hoy objetan haber sido declarados extintos. Algo se derrumbó. La tarea es decir qué.
@@ -306,6 +316,22 @@ La ficha del taller se evalúa con esta rúbrica:
 | Persistencias | 15 % | Omitidas | Listadas | Con evidencia por dimensión |
 | Explicaciones rivales | 25 % | Una sola | Dos | Con predicción discriminante |
 | Caso de comparación | 15 % | Ausente | Identificado | Con estrés comparable documentado |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Colapso político es perder rápido un nivel de organización; no equivale a que desaparezca la gente.
+> - Instituciones, población y cultura pueden seguir trayectorias opuestas.
+> - Dos eventos «por la misma fecha» pueden estar separados por generaciones si la datación es gruesa.
+> - Para culpar a una sequía hay que mirar también las sequías que no trajeron crisis.
+> - El fin de las inscripciones de los reyes documenta, ante todo, el fin de quienes las encargaban.
+>
+> **Si te quedas con una sola idea:** nunca digas que algo colapsó sin decir qué colapsó y qué siguió en pie.
+>
+> 💡 **Tip:** Cada vez que leas «la civilización», reemplázalo por un sujeto concreto y mira si la frase aguanta.
+>
+> 💡 **Tip:** La parte de fechas es la más técnica; puedes dejarla para una segunda lectura.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

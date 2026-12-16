@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C084](../../assets/diagramas/clases/C084.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De un caso poco común: un pronóstico histórico escrito antes de que ocurrieran los hechos. En 2010 Peter Turchin advirtió que la década siguiente sería más inestable en Estados Unidos y Europa occidental. La clase enseña a ponerle nota a ese pronóstico sin dejarse impresionar por lo que pasó después.
+>
+> **Piénsalo así.** Si en marzo le dices a alguien «este año vas a tener problemas con la casa» y en octubre se le rompe el calefón, parece que acertaste. Pero no dijiste qué problema, ni con qué probabilidad, ni cuántas casas pasan un año entero sin ninguno.
+>
+> **Al terminar vas a poder** evaluar un pronóstico que ya venció y redactar uno nuevo de manera que después se pueda saber, sin discusión, si se cumplió.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 En febrero de 2010, *Nature* publicó una carta breve de Peter Turchin titulada «Political instability may be a contributor in the coming decade». Advertía que la década siguiente sería probablemente un periodo de inestabilidad creciente en Estados Unidos y Europa occidental, y apoyaba la advertencia en indicadores estructural-demográficos: salarios estancados, brecha creciente de riqueza, sobreproducción de jóvenes con títulos avanzados y deuda pública en aumento (Turchin, 2010). Diez años más tarde, con protestas masivas en 2020 y el asalto al Capitolio el 6 de enero de 2021, la carta se había convertido en la pieza de evidencia más citada a favor de la cliodinámica.
@@ -328,6 +338,20 @@ El pronóstico del taller se evalúa con esta rúbrica:
 | Probabilidad y líneas de base | 25 % | Sin número | Número y una línea de base | Número y tres líneas de base justificadas |
 | Vínculo con la teoría | 25 % | Invoca la TED en general | Componentes medidos con fuente | Predicción divergente de una rival |
 | Reflexividad y contingencias | 20 % | No se mencionan | Cláusula explícita | Indicadores intermedios resolubles |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un pronóstico útil dice de antemano cómo se va a decidir si acertó.
+> - Hay que compararlo con lo que habría dicho una regla simple.
+> - Acertar la dirección no valida todo el modelo.
+> - No se le pueden atribuir hechos concretos que nunca anticipó.
+> - Cada texto se juzga con lo que se sabía cuando fue escrito.
+>
+> **Si te quedas con una sola idea:** un pronóstico que se puede declarar cumplido pase lo que pase no pronostica nada.
+>
+> 💡 **Tip:** Antes de leer la evaluación, anota qué nota le pondrías tú hoy. Compárala al final y fíjate qué te hizo cambiar.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

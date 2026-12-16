@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C117](../../assets/diagramas/clases/C117.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De uno de los artículos más citados de la economía, que usa la mortalidad de los colonos europeos para argumentar que las instituciones explican por qué hay países más ricos que otros. Vas a ver cómo funciona su método y por qué se discutió tanto qué número le corresponde a cada país.
+>
+> **Piénsalo así.** Quieres saber si ir en bici al trabajo mejora la salud, pero la gente sana anda más en bici. Entonces buscas algo externo, como que hayan puesto una ciclovía frente a ciertas casas. El truco funciona solo si esa ciclovía no afecta la salud por ningún otro camino.
+>
+> **Al terminar vas a poder** explicar qué es una variable instrumental, qué supuestos exige y cómo se audita un resultado que depende de ella.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 «The Colonial Origins of Comparative Development», publicado por Daron Acemoglu, Simon Johnson y James Robinson en la *American Economic Review* (Acemoglu et al., 2001), es uno de los artículos más citados de la economía contemporánea y parte del cuerpo de trabajo por el que sus tres autores recibieron en 2024 el Premio de Ciencias Económicas en memoria de Alfred Nobel. Su argumento cabe en una línea: donde los europeos morían mucho no se asentaron, donde no se asentaron construyeron instituciones extractivas, esas instituciones persistieron y por eso esos países son hoy más pobres. Su método también: usar la mortalidad de los colonos como variable instrumental para la calidad institucional.
@@ -347,6 +357,22 @@ Rúbrica para el dictamen escrito (dos páginas, sobre el artículo de 2001 con 
 | Inferencia | 20 % | Cita valores $p$ | Discute debilidad y agrupamiento | Explica qué añade y qué no añade Anderson-Rubin |
 | Trato de ambas partes | 20 % | Caricaturiza a una | Resume ambas con justicia | Formula cada posición de modo que sus autores la suscribirían |
 | Conclusión calibrada | 15 % | Veredicto binario | Gradúa la confianza | Indica qué evidencia nueva cambiaría el dictamen |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un instrumento es algo externo que mueve la causa que te interesa y sirve para medir su efecto.
+> - Debe afectar el resultado solo a través de esa causa: eso es la restricción de exclusión.
+> - Si mueve poco la causa, es débil y la estimación se vuelve poco confiable.
+> - En esta controversia se discute cómo se armaron los datos, con varias codificaciones defendibles.
+> - Encontrar una pieza frágil no desacredita a los autores ni cierra el debate.
+>
+> **Si te quedas con una sola idea:** un instrumento ingenioso no es lo mismo que un instrumento válido.
+>
+> 💡 **Tip:** Dibuja tres cajas (instrumento, instituciones, ingreso) y pregúntate qué otras flechas podrían existir.
+>
+> 💡 **Tip:** Si las fórmulas te frenan, sigue primero la historia de la controversia.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

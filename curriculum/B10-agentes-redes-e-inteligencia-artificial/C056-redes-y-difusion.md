@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C056](../../assets/diagramas/clases/C056.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo viajan las cosas de un lugar a otro: una noticia, una técnica, una huelga, una enfermedad. Te enseña a dibujar quién está conectado con quién y, sobre todo, a no apurarte en decir que algo se contagió cuando puede que todos hayan recibido el mismo golpe al mismo tiempo.
+>
+> **Piénsalo así.** Si en una semana se resfría medio curso, puede que se hayan contagiado unos a otros. O puede que todos hayan ido al mismo paseo bajo la lluvia. La lista de enfermos es idéntica en las dos historias.
+>
+> **Al terminar vas a poder** leer una red básica, explicar por qué un rumor y una protesta no se propagan igual y pedir la evidencia que falta antes de aceptar la palabra «contagio».
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Una noticia de la caída de una junta, una técnica de amalgamación de plata, una consigna de huelga, una cepa de viruela y una manera de redactar constituciones tienen poco en común salvo esto: llegaron a unos lugares antes que a otros, y el orden de llegada dependió en parte de quién estaba conectado con quién. El lenguaje de redes permite convertir esa intuición en objetos que se miden y en predicciones que pueden fallar.
@@ -350,6 +360,22 @@ El entregable del taller se evalúa con esta rúbrica:
 | Sensibilidad a faltantes | 25 % | Ausente | Eliminación aleatoria de documentos | Además, eliminación dirigida según un modelo de pérdida plausible |
 | Explicaciones rivales | 20 % | Solo contagio | Tres rivales nombradas | Cada rival con la observación que la descartaría |
 | Redacción del alcance | 10 % | Lenguaje causal pleno | Lenguaje de asociación | Asociación más programa de evidencia pendiente |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un lazo es una relación entre dos, y hay que decir con qué criterio se anota.
+> - Estar muy al centro de una red no significa tener poder.
+> - Para un rumor basta un contacto; para algo arriesgado puedes necesitar varios conocidos que ya se hayan sumado.
+> - Si juntas décadas en un solo dibujo, puedes inventar recorridos que viajan hacia atrás en el tiempo.
+> - Que los vecinos hagan lo mismo puede deberse a que se parecen o a que les pasó lo mismo.
+>
+> **Si te quedas con una sola idea:** que dos lugares conectados hagan lo mismo no prueba que uno se lo haya pasado al otro.
+>
+> 💡 **Tip:** Frente a cada flecha de la red, pregúntate qué circulaba por ahí y en qué fecha.
+>
+> 💡 **Tip:** Piensa cuánto le costaba a la gente sumarse antes de decidir qué tipo de contagio es.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

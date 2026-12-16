@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C001](../../assets/diagramas/clases/C001.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De qué es eso de la cliodinámica: tratar de explicar procesos largos de la historia, como crisis o guerras internas, diciendo con claridad qué causaría qué y después comparándolo con datos. Esta primera clase te muestra cómo se pasa de un relato interesante a una idea que se puede poner a prueba.
+>
+> **Piénsalo así.** Tu vecina dice que los limones se le secan «por el clima». Suena bien, pero para saber si tiene razón hay que definir qué es secarse, pensar qué otra cosa podría ser (el riego, una plaga) y decir qué esperarías ver en cada caso.
+>
+> **Al terminar vas a poder** tomar una explicación histórica contada en palabras y separar qué quiere explicar, sobre quiénes, con qué causa y contra qué explicación rival.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Esta es la primera clase del programa y tiene que responder una pregunta previa a todas las técnicas: **qué clase de cosa se hace cuando se hace cliodinámica, y cuándo vale la pena hacerla**. La palabra nombra un programa de investigación que intenta explicar procesos históricos de largo plazo —formación y quiebre de Estados, olas de guerra interna, expansiones y contracciones demográficas, crisis fiscales— construyendo modelos explícitos de sus mecanismos y contrastándolos con datos de muchas sociedades. Peter Turchin propuso el término y lo presentó a un público amplio en un ensayo breve en *Nature* (Turchin, 2008); el armazón teórico venía de antes (Turchin, 2003).
@@ -344,6 +354,20 @@ La ficha de hipótesis del taller se evalúa con esta rúbrica:
 | Hipótesis rival | 25 % | Ausente o caricaturizada | Rival seria y diferenciada | Identifica la observación que mejor separa ambas |
 | Alcance | 15 % | Universal por defecto | Alcance declarado | Exclusiones justificadas con independencia del resultado |
 | Prudencia en la conclusión | 15 % | Afirma causalidad | Distingue asociación y causa | Precisa qué dato adicional cambiaría la conclusión |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Poner números en un gráfico describe, todavía no explica.
+> - Hay que definir lo que se estudia de modo que puedas saber cuándo está y cuándo no.
+> - Toda explicación necesita una rival con la cual compararse.
+> - Un modelo debe ganarle al menos a una apuesta simple, como «todo seguirá igual».
+> - Si juntas solo crisis famosas, vas a encontrar causas que te engañan.
+>
+> **Si te quedas con una sola idea:** una explicación vale algo cuando dice qué deberíamos ver si estuviera equivocada.
+>
+> 💡 **Tip:** Mientras lees, hazte siempre la misma pregunta: ¿qué tendría que pasar para que esto fuera falso?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

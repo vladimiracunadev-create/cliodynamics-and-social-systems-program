@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C079](../../assets/diagramas/clases/C079.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De las preguntas sobre cuánto dura algo: un gobierno, una paz, un imperio. Tienen una trampa propia, y es que cuando cierras el estudio algunos casos todavía no terminan. La clase enseña a usar esos casos sin botarlos ni darlos por acabados.
+>
+> **Piénsalo así.** Quieres saber cuánto duran los celulares de tu familia. Si promedias solo los que ya se murieron, dejas fuera el de tu abuela, que lleva once años funcionando. Te va a salir que duran poco, justamente porque sacaste a los que duran mucho.
+>
+> **Al terminar vas a poder** analizar duraciones con casos que siguen abiertos y reconocer los sesgos típicos de las cifras de longevidad.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Hay una familia entera de preguntas históricas cuya variable de interés es un tiempo de espera. ¿Cuánto dura un imperio? ¿Son más frágiles los Estados viejos? ¿Caen antes los gobiernos que enfrentan una carestía? ¿Cuántos años pasan entre una reforma fiscal y la siguiente rebelión? ¿Dura más la paz cuando hubo pacto?
@@ -383,6 +393,20 @@ La ficha de fechado del taller se evalúa con esta rúbrica:
 | Estimación | 20 % | Promedios ingenuos | Kaplan-Meier correcto | Curvas con fecha temprana y tardía |
 | Censura | 15 % | No se discute | Cada censura con su razón | Evalúa cuáles pueden ser informativas |
 | Alcance | 15 % | Conclusiones generales | Limitadas a la muestra | Explica qué cambiaría con otra unidad de análisis |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Primero hay que definir qué cuenta como el final, de modo que dos personas lo fechen igual.
+> - Un caso que no ha terminado igual informa: sabes que duró al menos hasta ahí.
+> - Promediar solo los terminados acorta artificialmente las duraciones.
+> - Clasificar por algo que ocurrió después infla la vida de quienes alcanzaron a vivirlo.
+> - Caer por conquista, por golpe o por fusión pacífica no es lo mismo.
+>
+> **Si te quedas con una sola idea:** los que todavía no terminan también son datos, y botarlos cambia la respuesta.
+>
+> 💡 **Tip:** Ante cualquier cifra de «cuánto dura», pregunta: ¿qué hicieron con los que seguían en pie?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

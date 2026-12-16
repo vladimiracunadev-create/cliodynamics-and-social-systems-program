@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C092](../../assets/diagramas/clases/C092.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De Ibn Jaldún, que en el siglo XIV propuso por qué los grupos unidos conquistan, se acomodan, se debilitan y terminan reemplazados por otros. La clase no lo lee para admirarlo: lo parte en afirmaciones separadas y ve cuáles se pueden poner a prueba y dónde.
+>
+> **Piénsalo así.** Piensa en la empresa familiar. Los fundadores trabajan codo a codo, los hijos se acostumbran a la comodidad, los nietos contratan gerentes y suben los precios para pagarles. Suena convincente. La gracia es revisar cada paso por separado, y contar también las que no siguieron ese camino.
+>
+> **Al terminar vas a poder** convertir una teoría clásica en hipótesis que puedan fallar, decir a qué casos se aplica y distinguir una confirmación de un acomodo después de los hechos.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 A fines del siglo XIV, un jurista y funcionario nacido en Túnez escribió la respuesta premoderna más articulada a la pregunta de este bloque. Ibn Jaldún sostuvo que el poder nace en grupos de fuerte solidaridad situados en márgenes pobres, que conquistan ciudades ricas y poco belicosas; que la vida sedentaria y el lujo disuelven esa solidaridad en unas pocas generaciones; que la dinastía sustituye entonces a sus parientes por mercenarios y clientes, a los que debe pagar; que para pagarles sube los impuestos; que los impuestos altos deprimen la actividad y, con ella, la recaudación; y que un Estado así debilitado cae ante un nuevo grupo cohesionado (Ibn Jaldún, 1958).
@@ -311,6 +321,22 @@ La mesa de falsación se evalúa con esta rúbrica:
 | Tratamiento del desconocido | 15 % | Lo omite | Lo marca | Propone qué dato lo resolvería |
 | Condiciones de alcance | 25 % | Ad hoc | Verificables sin el resultado | Generan una predicción en un tercer caso |
 | Calibración de la conclusión | 15 % | Veredicto global | Veredicto por proposición | Incluye incertidumbre y amenazas |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Asabiya es la solidaridad de grupo que permite pelear juntos y aceptar un mando.
+> - Si dices que tenían mucha asabiya porque ganaron, estás razonando en círculo.
+> - La teoría tiene varias piezas y unas pueden ser ciertas y otras no.
+> - Hay que declarar de antemano a qué sociedades se aplica.
+> - Una crónica escrita por alguien que ya creía en la teoría no sirve para probarla.
+>
+> **Si te quedas con una sola idea:** una teoría vieja y brillante sigue siendo una hipótesis hasta que le das la oportunidad de fallar.
+>
+> 💡 **Tip:** Haz una lista con los pasos del argumento, uno por línea, y ve marcando qué dato pedirías para cada uno.
+>
+> 💡 **Tip:** Los términos en árabe son pocos. Anótate asabiya y vas a poder seguir la clase.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

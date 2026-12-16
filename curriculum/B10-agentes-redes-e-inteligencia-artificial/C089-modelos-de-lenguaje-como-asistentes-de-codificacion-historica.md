@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C089](../../assets/diagramas/clases/C089.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De usar un modelo de lenguaje, como los de los chatbots, para clasificar miles de documentos históricos que a una persona le tomarían años. La clase no dice que sí ni que no: enseña cómo averiguar cuánto se equivoca, en qué se equivoca y qué hacer con eso.
+>
+> **Piénsalo así.** Es como contratar a un ayudante rapidísimo que nunca dice «no sé». Antes de entregarle veinte mil fichas, le pasas unas que ya revisaste tú, sin mostrarle tus respuestas, y miras no solo cuántas falla sino cuáles.
+>
+> **Al terminar vas a poder** decidir si usar un modelo de lenguaje en una tarea concreta de codificación, diseñar la comprobación contra personas y dejar registro de todo.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Codificar fuentes es el cuello de botella de la historia cuantitativa. Decidir, para cada polidad y cada siglo, si existía una burocracia asalariada, o para cada uno de veinte mil expedientes, si el motivo del conflicto fue agua, tierra o tributo, consume años de trabajo calificado. Un modelo de lenguaje puede leer un documento y proponer esas etiquetas en segundos. La pregunta es qué hay que hacer para que esas etiquetas puedan entrar en un argumento.
@@ -362,6 +372,22 @@ La sección de métodos del taller se evalúa con esta rúbrica:
 | Estimación del error | 30 % | Exactitud global | Sensibilidad y especificidad | Por estrato, con corrección e incertidumbre |
 | Registro auditable | 20 % | Nombre comercial del modelo | Versión e instrucción | Versión, instrucción, parámetros, fecha y salidas íntegras |
 | Límites y ética | 10 % | No se mencionan | Límites de la tarea | Incluye autorizaciones y usos descartados con razones |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - El modelo es un instrumento de medición y hay que compararlo con codificación humana independiente.
+> - Confabular es inventar algo con total soltura, como una cita que no está en el documento.
+> - Un acierto promedio alto puede esconder que se equivoca mucho más en un siglo que en otro.
+> - «No se puede determinar» es una respuesta válida y no debe convertirse en cero.
+> - Versión del modelo, fecha e instrucciones forman parte de los datos.
+>
+> **Si te quedas con una sola idea:** no importa solo cuánto se equivoca el modelo, importa si se equivoca más justo donde estás comparando.
+>
+> 💡 **Tip:** Cuando te citen un porcentaje de exactitud, pide ese mismo número por periodo o por grupo.
+>
+> 💡 **Tip:** La comprobación más barata es la mejor: verifica que cada cita textual exista en el documento.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

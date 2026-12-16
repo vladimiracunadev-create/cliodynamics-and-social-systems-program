@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C112](../../assets/diagramas/clases/C112.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De una pregunta muy material: ¿de dónde salía la energía para alimentar una ciudad, fundir metal o pasar el invierno cuando casi todo dependía de plantas, animales y leña? La clase te enseña a hacer cuentas gruesas para ver qué era imposible, qué era caro y qué quedaba abierto.
+>
+> **Piénsalo así.** Es como planear un viaje largo en auto. Antes de discutir qué ruta es más linda, calculas si te alcanza la bencina y dónde puedes cargar. Esa cuenta descarta algunos viajes y encarece otros, pero no decide adónde vas.
+>
+> **Al terminar vas a poder** armar un presupuesto de energía aproximado, con rangos, y usarlo para poner a prueba un relato sobre el tamaño de una sociedad.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Alimentar a una ciudad de cien mil habitantes, fundir el cobre de una mina, llevar trigo a un puerto a ciento cincuenta kilómetros y calentar un invierno son, antes que problemas políticos, problemas de cuánta energía puede reunirse, en qué forma y a qué costo de transporte. Durante casi toda la historia esa energía provino del flujo solar capturado por plantas, convertido por músculos o por fuego. Esa circunstancia impone una aritmética que muchos relatos sobre Estados, imperios y ciudades dan por resuelta sin mirarla.
@@ -354,6 +364,22 @@ El entregable del taller se evalúa con esta rúbrica:
 | Incertidumbre | 20 % | Cálculo puntual | Propagación por Monte Carlo | Identifica el parámetro dominante |
 | Clasificación | 15 % | Determinismo energético | Distingue imposible, caro e indeciso | Señala qué dato cambiaría la clasificación |
 | Hipótesis refutable | 20 % | No hay | Predicción observable | Predicción con rival explícito y caso de comparación |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Energía es cantidad; potencia es cantidad por unidad de tiempo.
+> - Un bosque en pie es un ahorro; lo que sostiene a largo plazo es lo que crece cada año.
+> - Los animales de trabajo también comen y compiten por la tierra.
+> - Los números históricos se dan con rango, porque se conocen mal.
+> - Que la energía ponga un límite no prueba que haya causado una crisis concreta.
+>
+> **Si te quedas con una sola idea:** la energía marca qué tan grande puede ser una sociedad, pero no decide cómo se organiza.
+>
+> 💡 **Tip:** No te asustes con julios y vatios: la distinción que necesitas es total versus ritmo.
+>
+> 💡 **Tip:** En cada cuenta, pregúntate si estás mirando algo acumulado o algo que se renueva cada año.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

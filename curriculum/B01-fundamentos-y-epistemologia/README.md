@@ -8,6 +8,16 @@
 
 **7 clases** · [Laboratorio](../../labs/B01.md) · [Notebook](../../notebooks/B01.ipynb)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De qué hay que tener claro antes de calcular cualquier cosa sobre el pasado. Dos libros pueden explicar la misma revolución de maneras distintas y los dos convencerte. Este bloque te da herramientas para decidir cuándo una explicación es mejor que otra, con la crisis del siglo XVII como caso.
+>
+> **Piénsalo así.** Es como ser jurado en un concurso de cocina. Antes de probar nada tienen que acordar qué se evalúa, con qué criterio y qué haría perder a un plato. Si eso se decide después de comer, gana el favorito de cada uno.
+>
+> **Al terminar vas a poder** convertir una explicación histórica en una afirmación clara, enfrentarla a una rival y decir qué evidencia la haría caer.
+<!-- /intro -->
+
 ## 🗺️ Mapa del bloque
 
 ![Mapa del bloque B01](../../assets/diagramas/bloques/B01.svg)
@@ -217,6 +227,22 @@ El producto es una página, una sola, con una hipótesis histórica tuya, su riv
 Antes de darla por terminada, comprueba lo siguiente. La hipótesis nombra una unidad, un horizonte temporal fijado con una razón independiente del resultado y un mecanismo con al menos dos eslabones. La rival es una que sostendría una persona informada, y puedes exponerla de modo que esa persona la firmase. La observación decisiva es esperable bajo una y sorprendente bajo la otra, y es en principio obtenible: puedes decir en qué clase de fuente buscarías. Hay una línea sobre la línea base, es decir, qué diría alguien sin teoría. Y hay una línea sobre el daño posible: a quién describe tu afirmación y qué uso de ella te parecería inaceptable.
 
 Como prueba final, entrégasela a alguien que no haya cursado el bloque y pídele que te diga qué resultado te daría la razón y cuál te la quitaría. Si contesta correctamente a ambas cosas, puedes pasar a B02. Si no, el problema está en la página.
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Primero se aclara la pregunta; los cálculos vienen después.
+> - Hay que revisar cómo se cortó el tiempo y qué se está llamando causa.
+> - Una buena hipótesis puede fallar y tiene una rival.
+> - Medir conflictos implica responsabilidades con las personas medidas.
+> - Conocer a quienes intentaron esto antes ahorra errores.
+>
+> **Si te quedas con una sola idea:** antes de medir el pasado hay que saber qué le estás preguntando.
+>
+> 💡 **Tip:** Es el bloque con menos fórmulas, pero se lee despacio. Una clase por sentada funciona mejor que todas de corrido.
+>
+> 💡 **Tip:** Elige un hecho histórico que te guste y aplícale cada clase a ese mismo hecho.
+<!-- /resumen -->
 
 ## 📗 Fuentes del bloque
 

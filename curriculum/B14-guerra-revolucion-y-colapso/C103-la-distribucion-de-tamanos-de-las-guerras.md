@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C103](../../assets/diagramas/clases/C103.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De una característica incómoda de las guerras: la mayoría son relativamente pequeñas y unas pocas concentran una parte enorme de las muertes. A eso se le llama cola pesada, y cambia qué se puede decir sobre promedios, sobre riesgo y sobre si el mundo se ha vuelto más pacífico.
+>
+> **Piénsalo así.** Piensa en los reclamos a una aseguradora por daños de agua. Casi todos son filtraciones menores y uno, una inundación, puede costar más que todos los demás juntos. Calcular «el daño típico» con el promedio, o confiarse porque van años sin inundación, sería un error.
+>
+> **Al terminar vas a poder** explicar qué es una cola pesada y qué puede y no puede afirmarse sobre guerras grandes y sobre tendencias en la violencia.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Si ordenas las guerras por número de muertos, la mayoría son pequeñas en relación con unas pocas que concentran una parte enorme del total. Las dos guerras mundiales pesan, por sí solas, más que la gran mayoría de las guerras interestatales de los últimos dos siglos sumadas. Esta propiedad tiene consecuencias que contradicen intuiciones entrenadas con variables como la estatura: el promedio muestral es inestable, el máximo observado es una mala guía del máximo posible y décadas de calma pueden no decir casi nada sobre el riesgo.
@@ -325,6 +335,22 @@ El taller se evalúa con esta rúbrica:
 | Manipulaciones de sensibilidad | 25 % | No se hacen | Dos ejecutadas | Interpreta cuál cambia la conclusión |
 | Reescritura | 20 % | Sigue siendo indefendible | Defendible | Defendible y legible para un público amplio |
 | Tratamiento de la incertidumbre | 10 % | Ausente | Rango | Distingue dato, muestra y modelo |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - En una cola pesada, unos pocos casos enormes dominan los totales.
+> - El promedio es inestable y describe sobre todo al caso mayor.
+> - Que un gráfico se vea recto en escala logarítmica no prueba una ley de potencia.
+> - Décadas sin guerras muy grandes pueden no decir casi nada sobre el riesgo.
+> - Que haya menos guerras y que las guerras sean menos letales son afirmaciones distintas.
+>
+> **Si te quedas con una sola idea:** con las guerras, la calma del pasado reciente no es garantía.
+>
+> 💡 **Tip:** Si los logaritmos te frenan, piensa solo esto: esa escala pone a la misma distancia 10 y 100 que 100 y 1.000.
+>
+> 💡 **Tip:** El laboratorio y el notebook del bloque trabajan esta clase; te van a ayudar a asentarla.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

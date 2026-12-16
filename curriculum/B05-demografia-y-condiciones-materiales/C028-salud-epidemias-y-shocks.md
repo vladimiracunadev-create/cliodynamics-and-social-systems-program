@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C028](../../assets/diagramas/clases/C028.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo se estima cuánta gente murió por una epidemia, una hambruna o un desastre. No basta contar los certificados que nombran la causa: hay que calcular cuántas muertes habría habido sin la crisis, y tener cuidado al comparar poblaciones de edades distintas.
+>
+> **Piénsalo así.** Para saber cuánto te subió la cuenta del agua por una filtración, no sumas las gotas que viste caer. Comparas la cuenta de ese mes con lo que normalmente pagas en ese mismo mes. Y la conclusión depende mucho de qué consideraste normal.
+>
+> **Al terminar vas a poder** estimar la mortalidad en exceso con una línea de base explícita y evitar comparaciones engañosas entre poblaciones de distinta edad.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Cuando una epidemia, una hambruna o un desastre golpea a una sociedad, la primera pregunta es cuánta gente murió, y casi nunca tiene una respuesta directa. Los certificados de defunción atribuyen causas con el conocimiento y los incentivos de su momento; muchos muertos no reciben certificado; otros mueren de algo distinto de la enfermedad nombrada pero a causa de la crisis, porque no hubo cama, comida o quien cuidara; y algunos de los que mueren durante el episodio habrían muerto pocas semanas después. La cifra que entra en los libros de historia es el resultado de decisiones sobre todo eso.
@@ -373,6 +383,20 @@ La nota del taller se evalúa con esta rúbrica:
 | Población y cobertura | 25 % | Ignoradas | Un ajuste razonado | Escenario de cobertura diferencial |
 | Comunicación del rango | 20 % | Una cifra exacta | Rango con supuestos | Rango legible para un público general |
 | Lenguaje y alcance | 10 % | Atribuye causas sin diseño | Conclusión proporcionada | Distingue muertes directas e indirectas |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - La mortalidad en exceso es la diferencia entre las muertes observadas y las esperadas sin la crisis.
+> - Lo esperado se construye, y hay que decir con qué años y con qué método.
+> - Los certificados por causa dejan fuera parte del impacto.
+> - Una población más vieja puede tener más muertes por habitante sin ser menos sana.
+> - Que un lugar no registre muertes puede significar que dejó de registrarlas.
+>
+> **Si te quedas con una sola idea:** para saber cuántas vidas costó una crisis, primero hay que decir qué habría pasado sin ella.
+>
+> 💡 **Tip:** Ante cualquier cifra de muertes por un episodio, pregunta: ¿comparada con qué?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

@@ -8,6 +8,16 @@
 
 **7 clases** · [Laboratorio](../../labs/B02.md) · [Notebook](../../notebooks/B02.ipynb)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De dónde salen los números históricos. Una celda que dice «población: 3.200» parece un dato simple, pero detrás hay alguien que contó, gente que quedó fuera, copias, vacíos y decisiones. El bloque sigue ese recorrido con un caso: la población y el tributo de los Andes coloniales.
+>
+> **Piénsalo así.** Es como hacer el árbol genealógico de tu familia. Tienes actas, fotos sin fecha, lo que cuenta un tío y tres primos con el mismo nombre. Antes de sacar conclusiones tienes que saber de dónde viene cada dato y qué no está.
+>
+> **Al terminar vas a poder** auditar una base de datos histórica: preguntar por sus fuentes, sus vacíos, sus lugares y sus transformaciones antes de calcular nada.
+<!-- /intro -->
+
 ## 🗺️ Mapa del bloque
 
 ![Mapa del bloque B02](../../assets/diagramas/bloques/B02.svg)
@@ -215,6 +225,22 @@ El producto es un minidataset histórico construido por ti, con tres componentes
 Compruébalo con cuatro pruebas. Primera: entrega el libro de códigos y cinco fuentes a otra persona y mira si codifica lo mismo que tú. Segunda: señala una celda al azar y llega en menos de cinco minutos desde ella hasta el texto de origen. Tercera: verifica que puedes distinguir, sin ambigüedad, un cero observado, un valor desconocido y una pregunta que no aplica. Cuarta: borra la tabla final y regenérala desde la capa original ejecutando tus pasos.
 
 La declaración de ausencias cierra el trabajo. Debe nombrar qué personas, lugares o años faltan, por qué crees que faltan y qué conclusión te parecería imprudente extraer con este conjunto.
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Cada cifra tiene autor, propósito y exclusiones.
+> - Comparar sociedades exige reglas de codificación escritas.
+> - Una casilla vacía no es un cero.
+> - Qué se entiende por «un lugar» puede cambiar el resultado.
+> - Sin textos también se puede estimar, con indicadores indirectos y más cautela.
+>
+> **Si te quedas con una sola idea:** ningún modelo es mejor que la manera en que se produjo su dato.
+>
+> 💡 **Tip:** Acompaña la lectura con una pregunta fija: ¿qué tuvo que pasar para que este número exista?
+>
+> 💡 **Tip:** Haz el laboratorio apenas puedas: auditar una tabla enseña más que leer sobre auditarla.
+<!-- /resumen -->
 
 ## 📗 Fuentes del bloque
 

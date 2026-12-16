@@ -8,6 +8,16 @@
 
 **6 clases** · [Laboratorio](../../labs/B15.md) · [Notebook](../../notebooks/B15.ipynb)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo meter el clima, la energía, las epidemias y los terremotos en una explicación histórica sin hacerlos culpables de todo ni tratarlos como decorado. El hilo que acompaña al bloque es la Pequeña Edad de Hielo y las megasequías de Chile central.
+>
+> **Piénsalo así.** Si un año te fue pésimo con la huerta, puedes culpar al calor o decir que igual eras mal hortelano. Lo interesante es averiguar cuánto puso cada cosa: cuánto calor hizo de verdad, cómo estaba la tierra y si regaste.
+>
+> **Al terminar vas a poder** evaluar cuándo un factor ambiental explica algo de una crisis, con qué evidencia y con cuánta incertidumbre.
+<!-- /intro -->
+
 ## 🗺️ Mapa del bloque
 
 ![Mapa del bloque B15](../../assets/diagramas/bloques/B15.svg)
@@ -198,6 +208,20 @@ El producto es **un estudio de un choque ambiental en Chile que incluya un caso 
 5. Un párrafo sobre quién cargó con los costos.
 
 Antes de entregar, haz la prueba de la inversión: supón que te dijeran que en tu episodio de crisis en realidad llovió normal. ¿Qué parte de tu texto sobreviviría? Si sobrevive todo, la sequía no estaba explicando nada. Si no sobrevive nada, probablemente dejaste fuera a la sociedad.
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Primero hay que establecer qué ocurrió físicamente y cómo lo sabemos.
+> - Población, técnica y energía ponen límites y también abren respuestas.
+> - Atribuir un conflicto a una sequía exige mirar sequías sin conflicto.
+> - En pandemias y terremotos, las instituciones cambian mucho el desenlace.
+> - La idea de que el medio explica a los pueblos tiene una historia problemática que conviene conocer.
+>
+> **Si te quedas con una sola idea:** el ambiente pone presiones y límites, pero lo que una sociedad hace con ellos también hay que explicarlo.
+>
+> 💡 **Tip:** Lee primero el caso del bloque: te da un lugar concreto donde colgar todas las clases.
+<!-- /resumen -->
 
 ## 📗 Fuentes del bloque
 

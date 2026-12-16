@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C024](../../assets/diagramas/clases/C024.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De lo que significa de verdad anticipar. Es fácil explicar el pasado cuando ya sabes cómo terminó; lo difícil es decir algo útil parado antes, con lo que se sabía entonces. La clase te enseña a probar un modelo con años que nunca vio.
+>
+> **Piénsalo así.** Cualquiera acierta los resultados de la liga si le pasas el diario del lunes. Para saber si tu amigo entiende de fútbol, tiene que pronosticar el viernes, y además ganarle a alguien que simplemente dice «va a ganar el puntero».
+>
+> **Al terminar vas a poder** evaluar un pronóstico en orden temporal, compararlo con una regla simple y detectar cuándo se coló información del futuro.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Relee la pregunta del bloque: ¿*anticipa* el precio del trigo los motines de subsistencia? El verbo es anticipar. Hasta ahora hemos medido asociaciones dentro de una muestra ya cerrada, con todos los años a la vista. Anticipar es otra cosa: significa que alguien situado en otoño de 1764, con la información disponible en otoño de 1764 y ninguna otra, habría podido decir algo útil sobre la primavera de 1765.
@@ -389,6 +399,20 @@ El protocolo del taller se evalúa con esta rúbrica:
 | Líneas de base y métrica | 20 % | Sin base | Dos bases y regla propia | Añade tabla de calibración |
 | Fragilidad | 15 % | Solo un número agregado | Número de eventos informado | Análisis dejando fuera cada episodio |
 | Amenazas | 10 % | Ausentes | Catálogo recorrido | Fugas abiertas declaradas con su dirección probable |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Se entrena con el pasado y se prueba con lo que vino después, sin barajar los años.
+> - Todo modelo debe ganarle a una regla tonta, como «mañana será igual que hoy».
+> - Con eventos raros, un alto porcentaje de acierto puede lograrse diciendo «nunca pasa nada».
+> - Hasta un promedio calculado con toda la serie puede filtrar información del futuro.
+> - Si el éxito depende de uno o dos episodios, hay que decirlo.
+>
+> **Si te quedas con una sola idea:** un modelo anticipa solo si acierta con años que no vio y le gana a no pensar.
+>
+> 💡 **Tip:** Ante cada variable pregúntate: ¿esto se sabía en la fecha en que se hace el pronóstico?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

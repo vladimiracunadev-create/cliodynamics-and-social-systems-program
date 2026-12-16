@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C016](../../assets/diagramas/clases/C016.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo se juntan varios indicadores distintos en un solo número, por ejemplo para hablar de bienestar o de estrés social. Para eso hay que ponerlos en la misma escala, decidir hacia dónde apunta cada uno y cuánto pesa. La clase muestra que el resultado parece un dato y en realidad es una construcción.
+>
+> **Piénsalo así.** Cuando eliges un celular juntas precio, batería y cámara en una sola impresión de «cuál es mejor». Si tu hermana le da más peso a la cámara, le gana otro modelo, con exactamente los mismos teléfonos.
+>
+> **Al terminar vas a poder** construir un índice sencillo, explicar cada decisión que lleva dentro y comprobar si el ranking cambia al cambiar los pesos.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Casi ningún concepto que interesa a la cliodinámica viene medido en una sola variable. «Estrés social», «capacidad estatal», «complejidad», «bienestar»: para volverlos cantidades hay que juntar indicadores que están en unidades distintas, decidir en qué dirección apunta cada uno, ponerlos en una escala común, asignarles pesos y combinarlos con alguna regla. El resultado es un índice compuesto, y tiene una propiedad peligrosa: **parece un dato cuando es una construcción**.
@@ -405,6 +415,20 @@ La ficha técnica del taller se evalúa con esta rúbrica:
 | Sensibilidad | 30 % | Ausente | Un peso de inversión correcto | Barrido de normalización y de pesos |
 | Validez conceptual | 15 % | Da por buena la etiqueta | Discute qué queda fuera | Propone una prueba de validez independiente |
 | Redacción | 10 % | Lectura cardinal o ranking sin reservas | Frases autorizadas y no autorizadas | Propone cómo informar grupos en vez de posiciones |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un índice combina varios indicadores con reglas que alguien eligió.
+> - Antes de combinar hay que orientarlos: que «más alto» signifique lo mismo en todos.
+> - Normalizar es llevarlos a una escala común.
+> - Dar el mismo peso a todo también es una decisión.
+> - Conviene mostrar qué pasa con el resultado si se usan otros pesos.
+>
+> **Si te quedas con una sola idea:** un índice es una opinión con decimales, así que muestra con qué decisiones lo armaste.
+>
+> 💡 **Tip:** Haz el ejercicio a mano con tres comunas inventadas y dos indicadores. En diez minutos se entiende todo.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

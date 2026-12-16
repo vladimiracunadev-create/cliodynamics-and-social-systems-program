@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C064](../../assets/diagramas/clases/C064.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo los Estados pasaron de manejar una parte pequeña de la economía a manejar, en muchos países ricos, cerca del 40 % o más, y a dar escuelas, pensiones y salud. La clase enseña a repartir ese cambio entre sus partes y a no creer que hacer la cuenta equivale a explicarlo.
+>
+> **Piénsalo así.** Si hoy gastas el doble en el supermercado, puede ser porque hay otra boca en la casa, porque ganas más, porque destinas una parte mayor a comida o porque subieron los precios. Separar esas cuatro cosas es fácil de pedir y cambia toda la historia. Y aun separadas, no te dicen por qué pasaron.
+>
+> **Al terminar vas a poder** descomponer el crecimiento de la recaudación de un país en sus partes y notar cuándo alguien hace pasar esa cuenta por una explicación.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 A comienzos del siglo XIX, la mayoría de los gobiernos en tiempos de paz manejaba del orden de una décima parte del producto de su país o menos, con excepciones como la Gran Bretaña endeudada por las guerras napoleónicas, cuyo gasto superó con claridad esa fracción en la década de 1820 y [todavía rondaba el 11 % en 1841](https://www.nber.org/books-and-chapters/growth-public-expenditure-united-kingdom/growth-government-expenditure-and-national-income). Dos siglos después, en muchos países de ingreso alto el gasto público ronda o supera el 40 % del producto. En el intervalo, la respuesta a la pregunta del bloque —cómo obtiene recursos quien gobierna y cómo sostiene el orden— cambió de naturaleza: apareció una base productiva que crece de manera sostenida, un aparato capaz de gravar ingresos personales en la fuente y una población que recibe del Estado escuelas, pensiones y atención sanitaria, además de órdenes.
@@ -323,6 +333,22 @@ El informe del taller se evalúa con esta rúbrica:
 | Explicaciones rivales | 20 % | Una narrativa | Dos con mecanismo | Dos con observación discriminante |
 | Contrafáctico | 15 % | Implícito | Declarado | Apoyado en un caso de comparación |
 | Lenguaje causal | 15 % | Confunde reparto y causa | Los distingue | Ajusta cada verbo a lo que el diseño permite |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - La recaudación puede crecer por más gente, más producto por persona, más fracción cobrada o más precios.
+> - Presión fiscal es qué parte de lo que produce el país se lleva el Estado.
+> - Es más fácil cobrar impuestos cuando la economía deja registros: sueldos formales, aduanas, contabilidad.
+> - No se comparan cifras de gobierno central con cifras de todo el gobierno.
+> - Que una serie sea más alta después de una guerra no prueba que la guerra la dejara arriba.
+>
+> **Si te quedas con una sola idea:** saber qué parte del cambio corresponde a cada factor no te dice todavía por qué cambió ese factor.
+>
+> 💡 **Tip:** Ante cualquier récord de recaudación, pregunta primero si está descontada la inflación.
+>
+> 💡 **Tip:** Los logaritmos aparecen solo para poder sumar las partes. Si te frenan, sigue con la idea y vuelve después.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

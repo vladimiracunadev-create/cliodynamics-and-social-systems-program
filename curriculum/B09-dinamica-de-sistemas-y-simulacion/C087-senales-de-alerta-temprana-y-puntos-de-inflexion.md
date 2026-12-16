@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C087](../../assets/diagramas/clases/C087.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De una promesa atractiva: que antes de un colapso los datos darían avisos, como recuperarse cada vez más lento de golpes pequeños. La clase explica por qué eso puede pasar, cómo se calcula y por qué muchas veces falla.
+>
+> **Piénsalo así.** Un trompo que está por caerse empieza a tambalear y le cuesta cada vez más enderezarse si lo rozas. Eso avisa. Pero si le pegas una patada, se cae sin haber tambaleado nunca. Hay caídas que dan aviso y caídas que no.
+>
+> **Al terminar vas a poder** evaluar si una supuesta señal de alerta temprana pasó las pruebas que se le deben exigir a una alarma, incluidas sus falsas alarmas.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Pocas promesas de la ciencia de sistemas complejos son tan atractivas como esta: que antes de un colapso, sea de un lago, de un clima o de un régimen, la serie de tiempo contiene señales genéricas de que se acerca, detectables sin conocer los detalles del sistema. La varianza sube, la autocorrelación sube, la recuperación tras golpes pequeños se hace más lenta. Si fuera así de simple, tendríamos un sismógrafo para crisis políticas.
@@ -354,6 +364,20 @@ El dictamen del taller se evalúa con esta rúbrica:
 | Valor predictivo | 20 % | Ausente | Calculado para tres tasas base | Expresado en frecuencias naturales |
 | Análisis de la respuesta | 20 % | No se considera | Costos de cada error | Considera daños inducidos |
 | Comunicación | 15 % | Técnica u ominosa | Clara para un decisor | Clara y con límites de uso explícitos |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Cerca de ciertos puntos de quiebre, un sistema tarda más en recuperarse.
+> - La alarma debe calcularse solo con lo que se sabía en esa fecha.
+> - Mirar únicamente antes de los colapsos conocidos es hacer trampa.
+> - Si las crisis son raras, incluso una alarma buena puede equivocarse la mayoría de las veces que suena.
+> - Algunas crisis llegan por un golpe y no dan ningún aviso.
+>
+> **Si te quedas con una sola idea:** una alarma se juzga también por todas las veces que sonó y no pasó nada.
+>
+> 💡 **Tip:** Si sensibilidad y especificidad se te confunden, imagina mil años concretos y cuenta: cuántos tuvieron crisis, en cuántos sonó, en cuántos ambas cosas.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

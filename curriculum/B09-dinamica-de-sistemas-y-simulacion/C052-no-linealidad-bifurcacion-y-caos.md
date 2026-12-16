@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C052](../../assets/diagramas/clases/C052.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De tres palabras que se usan mucho y casi siempre mal: no lineal, bifurcación y caos. La clase explica qué significa cada una de verdad y qué tendrías que observar para poder usarla al hablar de un cambio histórico brusco.
+>
+> **Piénsalo así.** Le vas cargando libros a una repisa. El primero no hace nada, el décimo la curva un poco y el vigésimo la parte en dos. El último libro no era distinto de los otros: cambió lo que la repisa podía aguantar.
+>
+> **Al terminar vas a poder** evaluar si alguien que explica una crisis con «se cruzó un umbral» o «fue caótico» está diciendo algo comprobable.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Tres palabras de esta clase han tenido un éxito retórico muy superior a su uso riguroso. Se dice que una crisis fue «no lineal» para indicar que sorprendió, que un año fue una «bifurcación» para indicar que fue importante y que la política es «caótica» para indicar que es desordenada. Ninguno de esos usos corresponde a lo que los términos significan, y la diferencia tiene consecuencias: cada concepto técnico hace predicciones distintas sobre qué se debería observar.
@@ -377,6 +387,20 @@ El peritaje se evalúa con esta rúbrica:
 | Predicciones arriesgadas | 20 % | Predicciones compatibles con todo | Dos predicciones refutables | Indica dónde buscar el dato |
 | Uso técnico del vocabulario | 10 % | Sinónimos de sorpresa | Uso correcto | Señala los límites de cada término |
 | Redacción final | 15 % | Sobreafirma | Defendible | Defendible y legible para un público amplio |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - No lineal: el efecto de una causa depende de dónde partes o de qué más está pasando.
+> - Bifurcación: un cambio gradual en una condición cambia los finales posibles.
+> - Caos: diferencias minúsculas al inicio terminan en trayectorias muy distintas.
+> - Que una serie se vea desordenada no prueba que sea caótica.
+> - Si la única prueba del umbral es el estallido, el argumento es circular.
+>
+> **Si te quedas con una sola idea:** importante, sorprendente y desordenado no son sinónimos de bifurcación, no lineal y caótico.
+>
+> 💡 **Tip:** Hazte una tarjeta con las tres palabras y un ejemplo tuyo para cada una. Si puedes inventar el ejemplo, ya entendiste.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

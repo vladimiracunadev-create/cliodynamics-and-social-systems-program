@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C076](../../assets/diagramas/clases/C076.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De preguntas donde hay azar y el tiempo corre: si este año hay calma, ¿qué tan probable es que en cinco años haya problemas? La herramienta más simple para eso es la cadena de Markov, que describe con qué probabilidad se pasa de una situación a otra.
+>
+> **Piénsalo así.** Piensa en el ánimo de tu gato. Si hoy está durmiendo, lo más probable es que en una hora siga durmiendo, algo menos que esté comiendo y poco que esté corriendo por la casa. Con esas probabilidades puedes proyectar su tarde.
+>
+> **Al terminar vas a poder** definir estados, armar una tabla de probabilidades de paso y usarla para calcular qué podría ocurrir varios periodos más adelante.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Los modelos vistos hasta ahora en el bloque producen, dadas sus condiciones iniciales, una sola trayectoria. Pero muchas preguntas históricas tienen otra forma: si una ciudad está en calma este año, ¿qué probabilidad hay de que esté intervenida por el ejército dentro de cinco? Si un régimen es una dictadura, ¿cuánto suele tardar en dejar de serlo? Si un abuelo fue jornalero, ¿qué posiciones ocupan sus nietos? Son preguntas sobre **secuencias de estados con azar**, y la herramienta mínima para pensarlas es la cadena de Markov.
@@ -404,6 +414,20 @@ El trabajo del taller se evalúa con esta rúbrica:
 | Cálculos derivados | 25 % | Errores en $P^2$ o en $\pi$ | Los tres cálculos correctos | Verificados por una segunda vía |
 | Pruebas del supuesto | 20 % | Ninguna | Duración o subperiodos | Ambas, con consecuencias para la conclusión |
 | Acta de defunción | 15 % | Objeciones genéricas | Una falla específica plausible | Falla específica más el dato que la confirmaría |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un proceso estocástico es algo que evoluciona en el tiempo con una parte de azar.
+> - Los estados deben cubrir todos los casos sin superponerse.
+> - Una matriz de transición dice con qué probabilidad se pasa de cada estado a cada otro.
+> - Que un paso nunca se haya observado no lo hace imposible.
+> - Estar en crisis dentro de cinco años no es lo mismo que haber tenido alguna crisis en esos cinco años.
+>
+> **Si te quedas con una sola idea:** con azar no se predice qué va a pasar, se calcula qué tan probable es cada camino.
+>
+> 💡 **Tip:** Trabaja primero con dos estados, como «calma» y «crisis», con lápiz y papel. Cuando eso salga, pasa a tres.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

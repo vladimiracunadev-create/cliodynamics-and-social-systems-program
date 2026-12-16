@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C044](../../assets/diagramas/clases/C044.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo medir la presión que viene desde la gente común. La respuesta fácil es mirar el precio del pan, pero vivir mal, vivir peor de lo que esperabas, quedarte atrás de otros y poder organizarte son cosas distintas. La clase te enseña a separarlas y a armar un indicador honesto.
+>
+> **Piénsalo así.** Te suben el sueldo un poco y estás contento, hasta que sabes que a todos tus compañeros se lo subieron seis veces más. No eres más pobre que ayer y, sin embargo, te quedaste atrás. Según qué midas, la historia es de mejora o de deterioro.
+>
+> **Al terminar vas a poder** construir un indicador de presión popular para un caso, justificar cómo lo calculaste y decir qué permite y qué no permite concluir sobre la protesta.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 De los tres componentes de la teoría estructural-demográfica presentada en C043, el popular es el que parece más fácil de medir y el que más a menudo se mide mal. Parece fácil porque el sentido común ofrece la respuesta antes de abrir una fuente: la gente se rebela cuando tiene hambre, luego basta con encontrar el precio del pan. Se mide mal porque esa respuesta confunde al menos cuatro cosas distintas: el nivel de vida absoluto, el cambio respecto de lo que se esperaba, la distancia respecto de otros grupos y la capacidad de actuar en común.
@@ -344,6 +354,20 @@ La ficha del taller se evalúa con esta rúbrica:
 | Deflactor y unidades | 30 % | Copia el índice sin abrirlo | Reconstruye canasta y ponderaciones | Recalcula con una canasta alternativa |
 | Supuestos sobre trabajo | 20 % | Los omite | Explicita días y pagos en especie | Muestra cómo cambia la tendencia |
 | Alcance de la conclusión | 30 % | Infiere protesta desde salario | Limita a presión material | Separa agravio, capacidad y oportunidad |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - No es lo mismo ganar poco que ganar menos en comparación con el resto.
+> - Un jornal es el pago de un día; no es el ingreso de una familia.
+> - Hay que elegir qué se va a medir antes de mirar qué dato confirma la historia.
+> - Un índice alto antes de una crisis famosa no dice cuántas veces estuvo alto sin que pasara nada.
+> - Que haya muchos jóvenes en un lugar no dice nada sobre la peligrosidad de esos jóvenes.
+>
+> **Si te quedas con una sola idea:** la gente puede estar mejor que antes y, a la vez, mucho peor que el resto.
+>
+> 💡 **Tip:** Fija en la cabeza la diferencia entre salario real (qué puedo comprar) y salario relativo (qué parte me toca). Media clase sale de ahí.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

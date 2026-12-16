@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C037](../../assets/diagramas/clases/C037.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo saber si un Estado es capaz de hacer cosas (cobrar impuestos, poner escuelas, contar a su gente) sin caer en la trampa de decir que era débil porque se cayó. La clase te enseña a medir esa capacidad con señales anteriores al final de la historia, con el Estado chileno del siglo XIX como caso.
+>
+> **Piénsalo así.** Piensa en alguien que dice que un auto era malo porque quedó en pana en la carretera. Quizás sí, pero para afirmarlo tendrías que haber revisado el motor, los frenos y las mantenciones antes del viaje. Si la única prueba es la pana, no explicaste nada.
+>
+> **Al terminar vas a poder** proponer cómo medir la capacidad de un Estado en un lugar y una época, separando lo que dice la ley, lo que podía hacer y lo que logró.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 «El Estado cayó porque era débil». La frase aparece, con variantes, en una parte enorme de la historia política. Su defecto es conocido: si la prueba de la debilidad es la caída, no se ha explicado nada. Y sin embargo la intuición subyacente es correcta. Hay Estados capaces de contar a su población, cobrarle, escolarizarla, vacunarla y movilizarla, y Estados que promulgan leyes que no llegan a diez kilómetros de la capital. Esa diferencia importa para casi todo lo que estudia la cliodinámica.
@@ -312,6 +322,20 @@ La matriz de capacidad se evalúa con esta rúbrica:
 | Ausencia de circularidad | 25 % | Usa el desenlace | Indicadores anteriores | Discute codificación y anticipación |
 | Variación territorial | 15 % | Solo promedio nacional | Señala diferencias regionales | Desagrega al menos una dimensión |
 | Alcance comparativo | 15 % | Excepcionalismo | Frases comparativas acotadas | Registra desacuerdos historiográficos |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Decir que un Estado cayó por débil es circular si la única prueba de debilidad es la caída.
+> - Una cosa son las reglas, otra la capacidad de ejecutarlas y otra los resultados.
+> - Poder mandar sin negociar no es lo mismo que llegar hasta la gente con oficinas, caminos y registros.
+> - Un Estado puede ser fuerte en la capital y casi invisible en otras zonas.
+> - Ser capaz no significa ser bueno: importa qué se hace y sobre quién.
+>
+> **Si te quedas con una sola idea:** la capacidad de un Estado se mide antes del final de la historia, o no explica ese final.
+>
+> 💡 **Tip:** Cada vez que leas «Estado fuerte», pregúntate: ¿fuerte para qué tarea, dónde y en qué año?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

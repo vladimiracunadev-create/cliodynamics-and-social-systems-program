@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C022](../../assets/diagramas/clases/C022.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De la pregunta que venía flotando: ¿esto no habrá salido así de pura casualidad? Vas a ver cómo se le pone un margen de incertidumbre a una estimación, qué promete ese margen y por qué con datos históricos es fácil que parezca más angosto de lo que es.
+>
+> **Piénsalo así.** Imagina que pruebas un restaurante tres veces y las tres comes bien. Algo sabes, pero poco. Y si fueron tres días seguidos con el mismo cocinero de reemplazo, en realidad tienes algo parecido a una sola visita.
+>
+> **Al terminar vas a poder** leer un intervalo de confianza sin atribuirle cosas que no dice, y notar cuándo está demasiado angosto porque los datos se parecen entre sí.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 En las tres clases anteriores describimos, correlacionamos y ajustamos una recta. En todas quedó flotando la misma pregunta: **¿podría este resultado haber salido por casualidad?** Diez años de carestía con seis motines suena a mucho. Pero con diez años, ¿cuánto es mucho?
@@ -392,6 +402,20 @@ El preregistro del taller se evalúa con esta rúbrica:
 | Falsabilidad | 20 % | Ningún resultado contaría en contra | Declara el resultado contrario | Declara además la magnitud mínima relevante |
 | Separación de fases | 15 % | Mezcla exploración y confirmación | Tramos separados | Documenta qué se sabía antes de empezar |
 | Otras incertidumbres | 15 % | No aparecen | Menciona medición | Propone un análisis de sensibilidad al subregistro |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un intervalo es un rango calculado con un método que acierta un porcentaje de las veces que se repite.
+> - No significa que haya esa probabilidad de que el valor verdadero esté ahí adentro.
+> - Años consecutivos se parecen y aportan menos información de la que aparentan.
+> - Si pruebas muchas cosas, alguna va a salir «significativa» por azar.
+> - Ningún intervalo corrige una fuente sesgada.
+>
+> **Si te quedas con una sola idea:** un intervalo mide la incertidumbre que tu método supone, no toda la que existe.
+>
+> 💡 **Tip:** Cada vez que veas un margen de error, pregunta: ¿se supuso que los años eran independientes?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

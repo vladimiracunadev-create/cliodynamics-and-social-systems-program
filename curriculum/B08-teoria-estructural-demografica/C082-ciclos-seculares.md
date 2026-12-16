@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C082](../../assets/diagramas/clases/C082.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De la idea de que muchas sociedades agrarias pasaron por ciclos de dos o tres siglos: crecen, se aprietan, entran en crisis y se deprimen. La clase distingue tres afirmaciones que suelen venir mezcladas: que hubo etapas, que una etapa produce la siguiente y que eso se repite con cierto ritmo.
+>
+> **Piénsalo así.** Un año subiste de peso y al siguiente lo bajaste. Eso es una subida y una bajada. Para decir que tienes un ciclo necesitas que se repita y poder explicar por qué subir te lleva a bajar; si fue una gripe fuerte, no hay ciclo ninguno.
+>
+> **Al terminar vas a poder** evaluar si una serie histórica larga da para hablar de un ciclo secular y hasta dónde llega la evidencia.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Si se dibuja la población de Inglaterra entre el año 1100 y el 1750, aparecen dos grandes jorobas. La primera sube hasta alrededor de 1300, se desploma en el siglo XIV y permanece abajo hasta bien entrado el XV. La segunda sube durante el largo siglo XVI y se aplana desde mediados del XVII. Los precios de los alimentos, los salarios y la conflictividad política dibujan formas relacionadas. Cualquiera que vea ese gráfico siente la tentación de decir: es un ciclo.
@@ -323,6 +333,20 @@ El taller se evalúa con esta rúbrica:
 | Clasificación | 25 % | Intuitiva | Aplica las reglas sin excepción | Reporta sensibilidad a un umbral |
 | Comparación con ruido | 25 % | Ignora la serie aleatoria | Contrasta ambas series | Explica el papel de la persistencia |
 | Conclusión | 20 % | Afirma periodicidad | Separa fases de mecanismo | Separa fases, mecanismo y periodicidad |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un ciclo secular sería una oscilación larga producida desde dentro de la propia sociedad.
+> - Se describe en fases: expansión, estanflación (se frena y se encarece), crisis y depresión.
+> - Una sola joroba en un gráfico no es un ciclo.
+> - Si asignas la fase de crisis mirando las guerras, encontrar guerras en esa fase no prueba nada.
+> - Una conquista o un exterminio no son fases naturales: tienen responsables.
+>
+> **Si te quedas con una sola idea:** ver una subida y una bajada es fácil; demostrar que una causó la otra es el trabajo.
+>
+> 💡 **Tip:** Antes de seguir, separa en tu cuaderno las tres afirmaciones: hubo fases, hay mecanismo, hay ritmo. Cada una pide más pruebas que la anterior.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

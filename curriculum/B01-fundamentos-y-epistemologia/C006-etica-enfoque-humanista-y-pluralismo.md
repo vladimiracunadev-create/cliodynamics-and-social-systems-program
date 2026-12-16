@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C006](../../assets/diagramas/clases/C006.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** Del cuidado que hay que tener al medir conflictos y sufrimiento. Un índice de riesgo de rebelión puede terminar usándose para vigilar a personas, y los archivos dejan fuera a mucha gente. La clase te enseña a ver esos riesgos antes de publicar un número.
+>
+> **Piénsalo así.** Piensa en un profesor que solo pasa lista en la mañana. Si después informa que los alumnos de la tarde nunca faltan, el problema no está en los alumnos: está en lo que su registro no puede ver. Y alguien podría tomar decisiones sobre ellos con ese dato.
+>
+> **Al terminar vas a poder** detectar a quién puede dañar un análisis, qué voces faltan en sus fuentes y qué conclusiones sobre personas no se pueden sacar de datos por territorio.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Un programa que enseña a medir presión social, sobreproducción de élites y riesgo de inestabilidad está enseñando, lo quiera o no, a construir instrumentos que pueden usarse contra personas. Un índice de «propensión a la rebelión» por provincia se parece mucho a una lista de lugares que vigilar. Una variable de «fraccionalización étnica» puede terminar sosteniendo la idea de que ciertos pueblos son un problema de seguridad. Y una serie de muertes por década puede contarse de manera que los muertos desaparezcan dos veces.
@@ -325,6 +335,20 @@ La ficha de uso responsable se evalúa con esta rúbrica:
 | Variable objetivo | 15 % | Se da por neutral | Se justifica | Se compara con una alternativa menos riesgosa |
 | Usos y daños | 25 % | Advertencia retórica | Usuario y daño concretos | Cambia una decisión de diseño a raíz de ello |
 | Gobernanza y corrección | 15 % | Ausente | Procedimiento de objeción | Define quién puede restringir o retirar, y cómo |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Lo que se mide de una provincia no dice cómo se comporta cada persona que vive ahí.
+> - Que no haya registro de un conflicto no significa que no lo hubiera.
+> - Un índice de riesgo puede convertirse en una herramienta contra la gente medida.
+> - Querer «estabilidad» obliga a preguntar de qué orden y para quién.
+> - Detrás de una serie de muertes hay personas, y la forma de contarla importa.
+>
+> **Si te quedas con una sola idea:** ningún número sobre personas es solo un número: pregúntate quién falta y quién podría usarlo.
+>
+> 💡 **Tip:** Frente a cada ejemplo, hazte dos preguntas: ¿quién produjo este registro? y ¿qué le pasa a la gente descrita si esto se publica?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

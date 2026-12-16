@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C015](../../assets/diagramas/clases/C015.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De qué pasa cuando el crecimiento se topa con un techo: parte lento, acelera y después se frena. Esa forma de S se llama curva logística. La clase enseña a reconocerla y, sobre todo, a no creerle demasiado al techo que uno calcula.
+>
+> **Piénsalo así.** Piensa en cómo se corre la voz de una serie nueva en tu curso. Primero la ven tres, después todos se la recomiendan, y al final se frena porque ya casi no queda nadie a quien contarle.
+>
+> **Al terminar vas a poder** explicar la curva en S, distinguirla del crecimiento exponencial y decir cuánta incertidumbre tiene un techo estimado.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 La clase anterior terminó con un problema: la tasa de crecimiento de Puerto Ejemplo subió, alcanzó un máximo y después cayó hasta casi cero. Ninguna exponencial describe eso. La manera más económica de modificarla para que sí pueda hacerlo es suponer que existe un techo y que la tasa proporcional disminuye a medida que la cantidad se acerca a él. El resultado es la función logística, la curva en S, probablemente la segunda forma funcional más usada en las ciencias sociales después de la recta.
@@ -356,6 +366,20 @@ El informe del taller se evalúa con esta rúbrica:
 | Diagnóstico de forma | 20 % | Solo gráfico de niveles | Gráfico de tasa contra nivel | Contrasta simetría u otra implicancia |
 | Mecanismos rivales | 20 % | Uno, inferido de la curva | Tres rivales | Tres rivales con dato discriminante |
 | Redacción del límite | 10 % | Techo presentado como hecho | Techo condicional | Indica para quién, con qué técnica y hasta cuándo |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - La logística agrega un techo al crecimiento exponencial.
+> - El crecimiento se hace más lento, en proporción, a medida que se acerca al techo.
+> - El máximo visto en los datos no es necesariamente el techo.
+> - Mientras la curva no se ha aplanado, el techo se estima muy mal.
+> - Decir que dejó de crecer «porque llegó al techo» puede ser un argumento circular.
+>
+> **Si te quedas con una sola idea:** es fácil dibujar una curva que se frena y muy difícil saber de antemano dónde se va a frenar.
+>
+> 💡 **Tip:** Mira los gráficos antes que las ecuaciones. Cuando tengas la forma en la cabeza, las fórmulas se leen mucho mejor.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

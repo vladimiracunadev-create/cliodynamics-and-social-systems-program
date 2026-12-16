@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C059](../../assets/diagramas/clases/C059.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De qué pasa cuando hay demasiados documentos para leerlos y le pides al computador que cuente: cuántas veces se habla de hambre en la prensa, por ejemplo. Es muy útil y muy engañoso, porque lo que se mide es algo sobre los papeles que quedaron, y lo que quieres saber es algo sobre la gente.
+>
+> **Piénsalo así.** Si cuentas cuántas veces escribiste «cansado» en tus mensajes, quizá veas que se triplicó. ¿Estás más cansado, o simplemente ahora mandas tres veces más mensajes? Sin saber el total, el número no dice nada.
+>
+> **Al terminar vas a poder** juzgar si una serie sacada automáticamente de textos se puede usar en un argumento histórico, ponerle un nombre honesto y comprobarla leyendo.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 La mayor parte de lo que sabemos sobre sociedades del pasado con escritura está en textos, y la mayor parte de esos textos nadie la va a leer entera. Actas de cabildo, causas criminales, prensa provincial, sesiones parlamentarias, correspondencia de intendentes: el volumen digitalizado supera con mucho la vida útil de cualquier investigador. Los métodos computacionales de análisis de texto prometen convertir ese volumen en series, por ejemplo la frecuencia anual de menciones de escasez o la proporción de discursos parlamentarios dedicados al orden público.
@@ -361,6 +371,22 @@ El certificado del taller se evalúa con esta rúbrica:
 | Evaluación del extractor | 25 % | Sobre la muestra de diseño | Sobre muestra nueva | Sobre muestra nueva y por estrato |
 | Trazabilidad | 20 % | Cifras sin origen | Identificadores conservados | Cada error comentado se abre en la fuente |
 | Nombre y alcance | 10 % | Nombra el fenómeno social | Nombra el corpus | Declara además qué inferencias no autoriza |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un corpus es un conjunto de documentos bien delimitado, que otra persona podría volver a reunir.
+> - Todo conteo de menciones necesita su total de documentos al lado.
+> - Hay que leer una muestra de lo que el sistema encontró y también de lo que dejó pasar.
+> - Las herramientas entrenadas con textos actuales fallan con ortografía y vocabulario antiguos.
+> - De cualquier número debes poder volver al documento que lo produjo.
+>
+> **Si te quedas con una sola idea:** lo que cuentas son palabras en papeles que sobrevivieron, y ponerle nombre de fenómeno social es una afirmación aparte.
+>
+> 💡 **Tip:** Cada vez que veas una curva subir, pregunta primero: ¿subió también la cantidad de documentos?
+>
+> 💡 **Tip:** Desconfía del nombre del índice. Reescríbelo diciendo literalmente qué se contó.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

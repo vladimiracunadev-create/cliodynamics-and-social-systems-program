@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C099](../../assets/diagramas/clases/C099.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo se difunden las técnicas militares y qué papel puede tener la competencia armada en la formación de sociedades que cooperan a gran escala. La clase enseña a modelar la adopción de una innovación y a preguntarse cuándo puede decirse que una sociedad realmente la adoptó.
+>
+> **Piénsalo así.** Piensa en un hospital que recibe un sistema de fichas electrónicas. El día que llegan los computadores no cambió nada. Cambió el día en que se capacitó al personal, se rehicieron los turnos y hubo presupuesto para mantenerlo. ¿Qué fecha pondrías como «adopción»?
+>
+> **Al terminar vas a poder** distinguir la adopción empujada desde afuera de la que ocurre por contacto y discutir cuánto de un resultado militar se le puede atribuir a la técnica.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Entre las respuestas a la pregunta por la cooperación a gran escala hay una incómoda: millones de personas cooperan, en parte, porque alguna vez no hacerlo significaba ser conquistado por quienes sí lo hacían. Si la competencia militar es un motor de selección entre sociedades, entonces **la tecnología con que se compite y la velocidad con que se difunde** pasan a ser variables centrales de la evolución cultural. Esta clase las estudia.
@@ -361,6 +371,22 @@ La codificación del taller se evalúa con esta rúbrica:
 | Capacidad medida ex ante | 20 % | Inferida del resultado | Indicadores previos | Indicadores previos con sus límites |
 | Mecanismos rivales | 20 % | Solo contagio | Contagio y exposición común | Con observación discriminante factible |
 | Tratamiento de actores | 10 % | Solo vencedores | Incluye receptores indígenas o rivales | Incluye proveedores y control del suministro |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Difusión es cómo una innovación pasa entre miembros de un sistema a lo largo del tiempo.
+> - Se puede adoptar por una fuente externa o por imitar a quienes ya adoptaron.
+> - Tener un arma y reorganizarse en torno a ella pueden estar separados por mucho tiempo.
+> - Manchas en un mapa no prueban contagio: varios pueden haber recibido el mismo empujón.
+> - Atribuir victorias a la técnica sin contar aliados, terreno o costos distorsiona la historia.
+>
+> **Si te quedas con una sola idea:** tener una técnica no es lo mismo que haberla adoptado.
+>
+> 💡 **Tip:** Al ver cada serie de fechas, pregúntate quiénes podían adoptar y no lo hicieron.
+>
+> 💡 **Tip:** Las ecuaciones de difusión se entienden mejor mirando primero sus gráficos.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

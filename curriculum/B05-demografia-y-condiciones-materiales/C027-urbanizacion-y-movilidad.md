@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C027](../../assets/diagramas/clases/C027.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De qué significa que un país «se urbanice». Parece obvio que la gente se fue del campo a la ciudad, pero el porcentaje urbano puede subir sin que nadie se mueva: porque en la ciudad crecen más, o porque alguien cambió la definición de ciudad.
+>
+> **Piénsalo así.** Es como decir que en tu casa ahora hay más adultos. Puede que haya llegado un tío a vivir, pero también puede ser que tu hijo cumplió dieciocho. Nadie se mudó: cambió de categoría.
+>
+> **Al terminar vas a poder** descomponer un aumento de la población urbana en sus causas posibles y revisar si dos cifras urbanas se pueden comparar.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Pocas series históricas parecen tan fáciles de interpretar como la proporción de habitantes que vive en ciudades. Sube, y el relato se escribe solo: la gente dejó el campo, llegó a la ciudad, se concentró en barrios precarios, se organizó y presionó al sistema político. Cada uno de esos verbos es una afirmación empírica distinta, y la serie de urbanización no demuestra ninguno. La fracción urbana puede aumentar sin que una sola persona se mueva: basta con que los urbanos tengan más hijos supervivientes que los rurales, o con que un decreto o un manual censal declare urbano lo que ayer era rural.
@@ -339,6 +349,20 @@ El informe del taller se evalúa con esta rúbrica:
 | Trazabilidad | 20 % | Cifras sueltas | Fuente por cifra | Rotula observado, supuesto y residual |
 | Sensibilidad | 15 % | Ninguna | Varía un supuesto | Identifica el supuesto que cambia la historia |
 | Redacción | 10 % | Titular causal | Párrafo proporcionado | Resiste el intento de titular falso |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - La fracción urbana sube por crecimiento propio, por migración o por reclasificación.
+> - Cada censo puede definir «urbano» de otra manera.
+> - Urbanización no es sinónimo de éxodo rural.
+> - Subir diez puntos porcentuales no es lo mismo que subir diez por ciento.
+> - Comparar ciudades cuyos límites cambiaron mide en parte esa expansión.
+>
+> **Si te quedas con una sola idea:** que haya más gente contada como urbana no prueba que alguien se haya mudado.
+>
+> 💡 **Tip:** Antes de unir dos puntos de una serie, pregunta cómo definió «urbano» cada censo.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

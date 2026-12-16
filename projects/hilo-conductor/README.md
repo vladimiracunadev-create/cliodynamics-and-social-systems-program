@@ -4,6 +4,16 @@
 
 Puedes hacer este programa como dieciséis bloques sueltos. También puedes hacerlo como una sola investigación, tuya, que crece un poco con cada bloque. Esta página describe la segunda manera. Si la sigues, cuando abras el [proyecto integrador](../CAPSTONE.md) no estarás buscando tema: tendrás pregunta, hipótesis rival, fuentes criticadas, un dataset documentado, una línea base, objeciones serias ya escritas y un historial de lo que cambiaste de opinión. Es decir, la mitad hecha.
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De hacer el programa entero con una sola investigación tuya. Eliges una pregunta sobre un lugar y un período en el primer bloque y la vas trabajando con la herramienta de cada bloque, hasta llegar al proyecto final con buena parte del camino hecho.
+>
+> **Piénsalo así.** Es como aprender carpintería haciendo una misma mesa. Con cada herramienta nueva vuelves a ella: primero la mides, después la cortas, después la lijas. Al final sabes usar las herramientas y además tienes mesa.
+>
+> **Al terminar vas a poder** elegir una pregunta investigable, llevar una bitácora y entregar un hito por bloque que se acumula hasta el proyecto integrador.
+<!-- /intro -->
+
 ## Cómo funciona
 
 El mecanismo tiene cuatro reglas.
@@ -328,3 +338,20 @@ Amanda quiere saber si, en la imaginaria provincia de Río Manso, los años de m
 2. Lee el [bloque B01](../../curriculum/B01-fundamentos-y-epistemologia/README.md) y haz su [laboratorio](../../labs/B01.md).
 3. Dedica una tarde a abrir de verdad las fuentes de dos preguntas candidatas.
 4. Quédate con la que puedas perder, y escribe el hito 01.
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Es una sola pregunta, mirada dieciséis veces.
+> - La pregunta puede estrecharse o corregirse en el camino.
+> - Cada hito dice qué hacer, qué entregar, cuándo está listo y en qué se suele fallar.
+> - Hay tres preguntas modelo por si no quieres partir de cero.
+> - Se trabaja en una carpeta o repositorio tuyo, fuera del repositorio del programa.
+>
+> **Si te quedas con una sola idea:** elige una pregunta chica y con datos al alcance, y deja que crezca contigo.
+>
+> 💡 **Tip:** No leas los dieciséis hitos de una vez: lee cómo elegir la pregunta y después solo el hito que te toca.
+>
+> 💡 **Tip:** Antes de enamorarte de una pregunta, pásala por las seis condiciones.
+<!-- /resumen -->
+

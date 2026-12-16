@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C096](../../assets/diagramas/clases/C096.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De una aparente contradicción: dentro de cada grupo, al que coopera le va peor que al que se aprovecha, pero a los grupos con más cooperadores les va mejor. ¿Sube o baja la cooperación en total? La ecuación de Price es una cuenta que separa esas dos fuerzas, y la clase enseña a hacerla y a no pedirle de más.
+>
+> **Piénsalo así.** En un taller de costura que reparte las ganancias por igual, la que se queda hasta tarde se cansa más y gana lo mismo que las demás. Pero si los talleres con gente así consiguen más pedidos y crecen, al final puede haber más costureras de ese tipo trabajando.
+>
+> **Al terminar vas a poder** calcular a mano qué parte de un cambio viene de la competencia entre grupos y qué parte de lo que pasa dentro de ellos, y decir qué no prueba esa cuenta.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Hay un argumento que reaparece en casi toda discusión sobre cooperación a gran escala y que se puede formular en dos frases. Dentro de un grupo, a quien coopera le va peor que a quien se aprovecha de la cooperación ajena. Entre grupos, a los que tienen más cooperadores les va mejor que a los que tienen menos. Si ambas frases son ciertas, **¿sube o baja la cooperación en la población total?** La respuesta verbal es «depende». La ecuación de Price dice exactamente de qué depende.
@@ -372,6 +382,22 @@ El documento del taller se evalúa así:
 | Nivel interno | 20 % | No se considera | Se declara que falta | Se identifica una fuente que lo mide |
 | Modelo causal | 25 % | Correlación narrada | Diagrama con confusor | Diagrama con rivales por imitación y por coerción |
 | Calibración del lenguaje | 10 % | Afirma selección de grupos | Matiza | Afirma exactamente lo que el diseño permite |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Aptitud es cuántas «copias» deja algo en la ronda siguiente: hijos, aprendices, imitadores.
+> - Entre grupos puede ganar la cooperación mientras dentro de cada uno pierde.
+> - El resultado total depende de cuánto pesa cada fuerza.
+> - La ecuación es una identidad: siempre cuadra, así que no confirma ninguna teoría por sí sola.
+> - Si cuentas solo a las sociedades que sobrevivieron, puedes atribuirles méritos que también tenían las que desaparecieron.
+>
+> **Si te quedas con una sola idea:** la ecuación te dice de qué depende el resultado, no por qué ocurrió.
+>
+> 💡 **Tip:** Haz el ejemplo numérico con lápiz antes de mirar la fórmula general.
+>
+> 💡 **Tip:** Si te pierdes en los símbolos, vuelve a dos preguntas: ¿qué pasa dentro de cada grupo? y ¿qué grupos crecen?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

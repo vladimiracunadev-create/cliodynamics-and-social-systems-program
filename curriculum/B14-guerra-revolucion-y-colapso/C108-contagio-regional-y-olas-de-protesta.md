@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C108](../../assets/diagramas/clases/C108.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De por qué hay años en que la protesta parece saltar de una ciudad a otra y de un país a otro. Se le suele llamar contagio, pero eso es afirmar que lo ocurrido en un lugar influyó en otro. La clase enseña a distinguirlo de dos alternativas: que a todos les pegara lo mismo, o que ya se parecieran.
+>
+> **Piénsalo así.** Si el lunes todas las casas de una cuadra tienen paraguas abiertos, no se los contagiaron: se largó a llover. Si solo abren después de ver salir al vecino con uno, ahí hay otra historia. Desde lejos la foto es la misma.
+>
+> **Al terminar vas a poder** distinguir difusión, golpe común y semejanza previa, y decir qué evidencia haría falta para hablar de contagio.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 1810, 1830, 1848, 1968, 1989, 2011, 2019. Hay años en los que la protesta o la ruptura parecen saltar de ciudad en ciudad y de país en país, y el vocabulario disponible para describirlo viene de la epidemiología: contagio, foco, propagación, ola. La metáfora es poderosa y contiene una afirmación causal fuerte, a saber, que lo que ocurrió en un lugar **cambió la probabilidad** de que ocurriera en otro. Esa afirmación puede ser falsa aunque el mapa sea impecable.
@@ -332,6 +342,22 @@ El protocolo del taller se evalúa con esta rúbrica:
 | Alternativas | 25 % | No se consideran | Shock y semejanza | Con predicciones que divergen |
 | Caso no afectado | 15 % | Ausente | Identificado | Explicado |
 | Regla de abandono | 15 % | Ausente | Enunciada | Observable y fechada antes de buscar |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Contagio significa que un evento en un lugar cambió la probabilidad de otro en otro lugar.
+> - Un shock común, como un alza de precios, puede producir protestas simultáneas sin influencia mutua.
+> - Que algo ocurra después no prueba que supieran de lo anterior.
+> - Importa cuándo llegó la noticia, no solo cuándo pasó el hecho.
+> - La prensa también se contagia, y los gobiernos pueden reprimir o ceder por anticipado.
+>
+> **Si te quedas con una sola idea:** un mapa que parece contagio no demuestra que alguien haya contagiado a alguien.
+>
+> 💡 **Tip:** Ante cada ola, hazte tres preguntas en orden: ¿se enteraron?, ¿les pasó lo mismo?, ¿ya se parecían?
+>
+> 💡 **Tip:** La palabra contagio es una metáfora útil, pero recuerda que aquí las personas deciden.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

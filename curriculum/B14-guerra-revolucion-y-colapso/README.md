@@ -8,6 +8,16 @@
 
 **8 clases** · [Laboratorio](../../labs/B14.md) · [Notebook](../../notebooks/B14.ipynb)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo se rompen los órdenes políticos y cómo se vuelven a armar. El bloque parte por contar muertos, sigue con guerras, revoluciones, golpes, colapsos y olas de protesta, y termina con las salidas de la crisis. Junta dos exigencias: rigor con la evidencia y respeto por quienes lo vivieron.
+>
+> **Piénsalo así.** Se parece al trabajo de una comisión que investiga una tragedia: tiene que establecer qué pasó, a quiénes, por qué y qué permitiría que no se repita. Si es descuidada con los números o con las palabras, falla dos veces.
+>
+> **Al terminar vas a poder** evaluar afirmaciones sobre violencia política y ruptura del orden, cuidando definiciones, selección de casos e incertidumbre.
+<!-- /intro -->
+
 ## 🗺️ Mapa del bloque
 
 ![Mapa del bloque B14](../../assets/diagramas/bloques/B14.svg)
@@ -229,6 +239,22 @@ El producto es la **anatomía de un conflicto**, en unas tres mil palabras, con 
 4. Cómo terminó, qué problema de compromiso hubo que resolver o quedó sin resolver y qué comparación con un caso parecido sostiene tu juicio.
 
 Antes de entregar, haz dos comprobaciones. Sustituye en tu texto la palabra con la que nombras el episodio por otra del bloque, por ejemplo revolución por guerra civil: si ningún párrafo tiene que cambiar, la categoría no está haciendo trabajo. Y pregúntate si una persona que vivió el conflicto en el bando que menos te simpatiza reconocería los hechos tal como los has descrito.
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Contar muertes exige decir primero qué se cuenta.
+> - Unas pocas guerras concentran gran parte de la mortalidad, y eso vuelve engañosos los promedios.
+> - Para explicar guerras civiles o revoluciones hay que mirar también los casos en que no ocurrieron.
+> - Golpe, erosión, colapso y contagio necesitan definiciones explícitas.
+> - Una salida se evalúa por su duración, por su calidad y por quién la pagó.
+>
+> **Si te quedas con una sola idea:** explicar la violencia con rigor no es justificarla, y detrás de cada dato hubo personas.
+>
+> 💡 **Tip:** Es un bloque denso en lo emocional. Está bien avanzarlo más despacio que otros.
+>
+> 💡 **Tip:** No te saltes C102: las definiciones de esa clase se usan en todas las demás.
+<!-- /resumen -->
 
 ## 📗 Fuentes del bloque
 

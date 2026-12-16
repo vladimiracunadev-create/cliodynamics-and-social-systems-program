@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C116](../../assets/diagramas/clases/C116.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De un artículo famoso que dijo que los dioses que castigan la mala conducta aparecieron después de que las sociedades se volvieran complejas, y que terminó retractado. El problema estuvo en gran parte en cómo se trataron los datos que faltaban. La clase te pone a revisarlo como árbitro.
+>
+> **Piénsalo así.** Imagina que revisas el álbum de fotos de tu familia y concluyes que nadie fue a la playa antes de que compraran la primera cámara. Lo que empezó en esa fecha fueron las fotos. Los paseos pueden ser mucho más antiguos.
+>
+> **Al terminar vas a poder** evaluar una afirmación del tipo «esto vino antes que aquello» y detectar cuándo un «no sabemos» se convirtió en un «no existía».
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Este bloque propone un oficio: auditar cinco resultados famosos como si fuésemos árbitros de una revista. El primero es también el más didáctico, porque el proceso entero quedó a la vista. En 2019 un equipo grande, apoyado en la base de datos Seshat, publicó en *Nature* (Whitehouse et al., 2019) que los dioses moralizantes aparecen en el registro histórico *después* de los grandes aumentos de complejidad social, y no antes. Si eso fuese cierto, una de las hipótesis más influyentes de la ciencia cognitiva de la religión —la de los «grandes dioses» que hacen posible la cooperación entre desconocidos— quedaría seriamente dañada en su versión causal fuerte. Dos años después, tras críticas centradas sobre todo en cómo se habían tratado los valores faltantes, el artículo fue retractado.
@@ -368,6 +378,22 @@ El dictamen del taller se evalúa con esta rúbrica:
 | Verificabilidad de las objeciones | 20 % | Objeciones genéricas | Cada objeción tiene un análisis asociado | Cada análisis declara qué resultado cambiaría la recomendación |
 | Separación de afirmaciones | 15 % | Confunde error con tesis contraria | Distingue ambas | Distingue además error, constructo y diseño |
 | Claridad y tono profesional | 15 % | Imputa intenciones | Neutral y ordenado | Útil para los autores aunque rechace |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Que algo no esté registrado no significa que no existiera.
+> - La primera mención solo dice que para entonces ya existía.
+> - Los vacíos pueden no ser azarosos: las sociedades con escritura dejan más rastro.
+> - Aun con muchos vacíos se pueden dar cotas, es decir, un mínimo y un máximo.
+> - Que se retracte un argumento a favor de una idea no demuestra la idea contraria.
+>
+> **Si te quedas con una sola idea:** si conviertes el silencio de las fuentes en un cero, puedes fabricar una historia causal entera.
+>
+> 💡 **Tip:** Lo primero en cualquier base de datos: cuenta cuántas celdas están vacías y en qué casos.
+>
+> 💡 **Tip:** Esta clase es la base del laboratorio y del notebook del bloque; vale la pena leerla con calma.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

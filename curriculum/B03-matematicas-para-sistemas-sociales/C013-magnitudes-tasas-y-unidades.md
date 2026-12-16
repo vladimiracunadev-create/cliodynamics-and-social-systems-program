@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C013](../../assets/diagramas/clases/C013.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De la pregunta más básica con números: ¿puedo comparar esta cifra con esa otra? Muertes en una ciudad grande contra una chica, pesos de una época contra pesos de otra. La clase ordena las diferencias entre lo que hay en un momento, lo que ocurre durante un periodo y lo que se calcula sobre una base.
+>
+> **Piénsalo así.** Piensa en tu cuenta del banco: el saldo de hoy es una cosa, lo que gastaste en el mes es otra y qué parte del sueldo se te va en arriendo es una tercera. Todas están en plata o salen de ella, y no se pueden sumar entre sí.
+>
+> **Al terminar vas a poder** reconocer si tienes delante un stock, un flujo o una tasa, y decidir cuándo dos cifras se pueden comparar.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Esta es la primera clase de matemáticas del programa y trata de una decisión que se toma antes de cualquier modelo: **qué número se puede comparar con qué otro**. Parece una cuestión escolar. No lo es. Una proporción muy grande de los errores cuantitativos en historia y en ciencias sociales ocurre antes de la primera regresión, en el momento en que alguien pone dos cifras una junto a otra: muertes de una ciudad grande contra muertes de una ciudad pequeña, recaudación en pesos de 1850 contra recaudación en pesos de 1920, protestas de un decenio contra protestas de un año, la tasa de un barrio lleno de niños contra la de un barrio lleno de adultos.
@@ -389,6 +399,20 @@ La ficha de auditoría del taller se evalúa con esta rúbrica:
 | Control de magnitud | 15 % | No lo hace | Un control con supuestos explícitos | Control con rangos y discusión de su asimetría |
 | Composición | 25 % | No la considera | Señala la variable relevante | Estandariza o descompone y verifica que cierra |
 | Reproducibilidad | 15 % | No se puede recalcular | Otro grupo reproduce tres cifras | Otro grupo reproduce todas, incluidas las conversiones |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un stock es cuánto hay en una fecha.
+> - Un flujo es cuánto ocurre durante un intervalo.
+> - Una tasa pone un conteo en relación con una base y un periodo.
+> - Para comparar riesgo entre lugares de distinto tamaño no sirve el conteo bruto.
+> - Promediar tasas sin considerar el tamaño de cada lugar da una cifra equivocada.
+>
+> **Si te quedas con una sola idea:** nunca compares dos números sin preguntar antes en qué unidades están y divididos por qué.
+>
+> 💡 **Tip:** Acostúmbrate a escribir la unidad al lado de cada cifra. La mitad de los enredos se arregla ahí.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

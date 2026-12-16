@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C018](../../assets/diagramas/clases/C018.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De lo que ocurre entre las personas o los grupos: quién se casa con quién, quién le debe a quién, qué puerto comercia con cuál. La clase enseña a anotar esos vínculos en una tabla, verlos como red y preguntar quién está bien conectado y en qué sentido.
+>
+> **Piénsalo así.** Piensa en los grupos de WhatsApp de tu vida. Puede haber alguien que no habla mucho, pero que es la única persona que está a la vez en el grupo de la pega y en el del fútbol. Si algo tiene que pasar de un grupo al otro, pasa por ahí.
+>
+> **Al terminar vas a poder** representar relaciones como una red, leer distancias y puentes, y elegir una medida de centralidad según qué circula por ella.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Hasta aquí el bloque ha medido atributos: cuánta gente, a qué ritmo, con qué ingreso. Pero mucho de lo que interesa a la historia social está **entre** las unidades: quién se casa con quién, quién le debe a quién, qué puerto comercia con cuál, qué oficial sirvió bajo qué general. Dos ciudades con la misma población y la misma distribución de la riqueza pueden tener élites radicalmente distintas si en una todas las familias ricas están emparentadas y en la otra forman dos bandos que solo se tocan en un punto.
@@ -402,6 +412,20 @@ El producto del taller se evalúa con esta rúbrica:
 | Cálculo | 20 % | Errores en caminos | Grado e intermediación correctos | Verificados a mano y por programa |
 | Elección de medida | 15 % | Sin justificación | Declara qué circula | Discute por qué otra medida sería inadecuada |
 | Sensibilidad y redacción | 20 % | Conclusión sin prueba | Tres vínculos alternativos | La frase final sobrevive a las tres alternativas |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Una red son nodos (personas, familias, puertos) unidos por vínculos.
+> - La misma red se puede escribir como una tabla cuadrada, llamada matriz de adyacencia.
+> - La distancia es la cantidad de pasos del camino más corto.
+> - Hay varias formas de ser central, y la correcta depende de qué circula.
+> - No se suman vínculos de distinta naturaleza, como un matrimonio y un pleito.
+>
+> **Si te quedas con una sola idea:** a veces lo que explica una historia está en cómo están conectados los actores, más que en cómo es cada uno.
+>
+> 💡 **Tip:** Dibuja a mano una red de seis personas que conozcas y prueba cada concepto ahí antes de mirar la versión con matrices.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

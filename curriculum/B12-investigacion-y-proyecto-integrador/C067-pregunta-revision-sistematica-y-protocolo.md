@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C067](../../assets/diagramas/clases/C067.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo pasar de «me interesa este tema» a una pregunta que se pueda contestar. Aquí parte tu proyecto de investigación, y lo primero es escribir un protocolo: un documento corto, con fecha, que dice qué vas a preguntar, cómo lo vas a mirar y qué resultado te haría reconocer que estabas equivocado, todo antes de ver los resultados.
+>
+> **Piénsalo así.** Es como hacer la lista antes de ir al supermercado con hambre. Si decides qué comprar cuando ya estás frente a las repisas, cualquier cosa te va a parecer necesaria y después vas a encontrar razones para haberla traído.
+>
+> **Al terminar vas a poder** acotar una pregunta, documentar cómo buscaste lo que ya se sabe y escribir un protocolo breve que después se pueda comparar con lo que hiciste.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Aquí empieza el proyecto integrador. Durante seis clases vas a hacer una investigación entera: formularla, construir sus datos, enfrentar modelos, comunicar su incertidumbre, someterla a una réplica ajena y defenderla. Cada clase termina en un entregable y los entregables se acumulan. El de esta es el que condiciona a todos los demás: un protocolo.
@@ -359,6 +369,22 @@ El protocolo se evalúa con esta rúbrica:
 | Rivales | 20 % | Solo la nula | Tres rivales con predicción distintiva | Fuente identificada para discriminar |
 | Plan de análisis | 25 % | Varios análisis posibles | Análisis principal único y sensibilidad listada | Incluye conteo de factibilidad |
 | Criterios y desviaciones | 15 % | Ausentes | Apoyo y abandono con umbrales | Declaración de conocimiento previo y reserva |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Una pregunta sirve si puedes imaginar datos que te digan que sí y otros que te digan que no.
+> - Revisar la literatura en serio es dejar anotado dónde buscaste, qué dejaste entrar y por qué.
+> - El protocolo se escribe antes de mirar resultados; su gracia es protegerte de ti.
+> - Si eliges solo los casos donde pasó lo que estudias, no puedes saber qué lo hace más probable.
+> - Antes de prometer, cuenta si tienes suficientes casos para distinguir tu idea de su contraria.
+>
+> **Si te quedas con una sola idea:** decide qué te haría cambiar de opinión antes de ver los datos.
+>
+> 💡 **Tip:** Haz la prueba con tu pregunta: escribe en una línea qué resultado sería un «no». Si no te sale, todavía es un tema.
+>
+> 💡 **Tip:** Apunta a pocas páginas con decisiones claras; no necesitas un documento enorme.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

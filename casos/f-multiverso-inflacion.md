@@ -4,6 +4,16 @@
 
 [Volver al índice de casos](README.md) · [Volver al programa](../README.md)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De un encargo que parece simple: decir si la inflación se asocia con menos crecimiento en América Latina. En vez de hacer un solo análisis, vas a hacer todas las versiones razonables y ver cuánto cambia la respuesta.
+>
+> **Piénsalo así.** Es como preguntar cuál es el camino más rápido a la pega. Depende de la hora, del día y de si cuentas el tiempo de estacionar. Si reportas solo la combinación que te favorece, ganas la discusión y no informas nada.
+>
+> **Al terminar vas a poder** declarar tus decisiones de análisis, correr todas las combinaciones y redactar una conclusión que muestre el rango completo.
+<!-- /intro -->
+
 ## La pregunta
 
 Te encargan una nota de dos páginas: **«¿Se asocia la inflación con menor crecimiento en América Latina?»**. Tienes ocho países y más de sesenta años de datos. Antes de escribir la primera línea de código vas a tener que decidir qué años usar, qué hacer con las hiperinflaciones, qué correlación calcular y si comparar entre países o dentro de cada uno.
@@ -160,6 +170,20 @@ Informe posible: «El coeficiente reportado depende por completo de siete de ses
 Excluir esos años tampoco es «la especificación correcta». El punto es que el lector necesita ver ambas.
 
 </details>
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Equipos competentes pueden llegar a respuestas opuestas con los mismos datos.
+> - Un multiverso es correr todas las combinaciones de decisiones defendibles.
+> - Resumes con el rango y la mediana, sin elegir la versión más vistosa.
+> - Miras qué decisiones son las que más mueven el resultado.
+> - Ninguna de estas correlaciones permite hablar de causalidad.
+>
+> **Si te quedas con una sola idea:** si tu conclusión cambia con una decisión razonable, esa decisión es parte del resultado.
+>
+> 💡 **Tip:** Antes de correr el código, anota qué decisión crees que va a mandar más.
+<!-- /resumen -->
 
 ## Para seguir
 

@@ -8,6 +8,16 @@
 
 **10 clases** · [Laboratorio](../../labs/B04.md) · [Notebook](../../notebooks/B04.ipynb)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De una pregunta que vas a responder varias veces con herramientas cada vez más exigentes: ¿el precio del trigo anticipa los motines por comida? Se trabaja con datos inventados, y el bloque va desde describir una serie hasta preguntarse por causas, duraciones y contagio.
+>
+> **Piénsalo así.** Es como aprender a sospechar de un remedio casero. Primero notas que te mejoras cuando lo tomas. Después te preguntas si te habrías mejorado igual, si lo tomas solo cuando ya vas de salida, si le funciona a alguien más. Cada pregunta exige un poco más.
+>
+> **Al terminar vas a poder** distinguir entre coincidir, asociarse, anticipar y causar, y elegir qué evidencia hace falta para cada una.
+<!-- /intro -->
+
 ## 🗺️ Mapa del bloque
 
 ![Mapa del bloque B04](../../assets/diagramas/bloques/B04.svg)
@@ -260,6 +270,22 @@ El producto es un análisis preregistrado de la pregunta del trigo. Preregistrad
 El informe debe incluir una línea base trivial y la comparación contra ella, una validación hacia adelante en el tiempo, la estimación principal con un intervalo que tenga en cuenta la dependencia entre observaciones y una sección de amenazas con al menos tres, cada una con la dirección en que sesgaría el resultado.
 
 Está cerrado cuando puedes escribir tres frases separadas, qué está asociado, qué se puede anticipar y qué se puede atribuir causalmente, y defender que ninguna dice más de lo que tu análisis establece. Un resultado nulo bien documentado aprueba sin ninguna penalización.
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Se parte describiendo y mirando los datos.
+> - Correlación y regresión miden relaciones, con trampas cuando hay tendencias.
+> - Los intervalos, los paneles y la validación temporal ponen a prueba esas relaciones.
+> - Para hablar de causas se necesitan diseños especiales.
+> - Pocos datos, casos sin terminar y casos conectados tienen sus propias herramientas.
+>
+> **Si te quedas con una sola idea:** una cosa es que dos hechos vayan juntos y otra muy distinta es que uno cause el otro.
+>
+> 💡 **Tip:** No trates de dominar todas las técnicas de una vez: quédate con qué pregunta contesta cada clase.
+>
+> 💡 **Tip:** Cuando dudes, simula un caso donde tú sabes la respuesta y mira si el método la encuentra.
+<!-- /resumen -->
 
 ## 📗 Fuentes del bloque
 

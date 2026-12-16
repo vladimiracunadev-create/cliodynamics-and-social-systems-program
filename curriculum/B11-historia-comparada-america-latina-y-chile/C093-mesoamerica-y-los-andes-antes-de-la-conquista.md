@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C093](../../assets/diagramas/clases/C093.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo sacaban recursos y mantenían el orden los mexicas y los incas, sin caballos ni bueyes, y qué se suma al mirar el caso maya. Se compara con una unidad bien concreta, la jornada de trabajo, y preguntándose siempre quién produjo cada cifra.
+>
+> **Piénsalo así.** Imagina que tienes que llevar el almuerzo a una cuadrilla que trabaja lejos, a pie. El que lo carga también come por el camino. Llega un punto en que se comió todo lo que llevaba, y ese simple hecho pone un límite a cuán lejos puedes abastecer a alguien.
+>
+> **Al terminar vas a poder** explicar cómo funcionaba la extracción mexica e inca, calcular por qué la distancia limita lo que se puede cobrar en alimentos y leer con cuidado las fuentes coloniales.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Cuando los españoles llegaron a Tenochtitlan y luego a los Andes encontraron dos de los sistemas políticos más extensos que se hayan construido sin caballos, sin bueyes, sin vehículos de rueda para el transporte y, en el caso andino, sin escritura de tipo glotográfico reconocida con seguridad. Esas ausencias no los hacen versiones incompletas de un imperio euroasiático. Los hacen extraordinariamente informativos para la pregunta del bloque, porque obligan a separar lo que un Estado necesita de lo que los Estados más estudiados casualmente tenían.
@@ -294,6 +304,22 @@ El dossier del taller se evalúa con esta rúbrica:
 | Independencia de evidencia | 20 % | No la considera | Cuenta archivos | Distingue fuentes que se copian entre sí |
 | Incertidumbre | 15 % | Valor puntual | Intervalo | Intervalo derivado de supuestos explícitos |
 | Reformulación | 10 % | Repite la afirmación | La acota | La convierte en frase publicable |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un imperio puede mandar dejando a los jefes locales en su puesto o instalando gente e infraestructura propias.
+> - La mit'a era trabajo por turnos debido a una autoridad.
+> - Transportar comida a hombros consume parte de la misma comida.
+> - Una lista de tributos pintada después de la conquista no prueba lo que se recaudó antes.
+> - Los mapas de color parejo exageran el control: se parecía más a una red.
+>
+> **Si te quedas con una sola idea:** pregúntate qué problemas resolvieron estas sociedades y con qué, en vez de hacer la lista de lo que no tenían.
+>
+> 💡 **Tip:** El cálculo del cargador es la llave de la clase. Hazlo una vez con lápiz.
+>
+> 💡 **Tip:** Junto a cada cifra anota quién la produjo, cuándo y para qué.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

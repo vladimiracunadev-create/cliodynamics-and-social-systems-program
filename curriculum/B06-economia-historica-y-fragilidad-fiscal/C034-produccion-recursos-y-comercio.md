@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C034](../../assets/diagramas/clases/C034.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De qué pasa cuando una economía vive en buena parte de exportar un producto. Las bonanzas se cuentan fácil desde el derrumbe; la clase te da herramientas para evaluarlas desde dentro, separando lo que hicieron los precios, las cantidades y las decisiones políticas.
+>
+> **Piénsalo así.** Es como el trabajador independiente al que un solo cliente le da casi toda la pega. Mientras el cliente anda bien, parece un genio de los negocios. La pregunta interesante es qué podía saber y hacer antes de que el cliente dejara de llamar.
+>
+> **Al terminar vas a poder** medir qué tan expuesta está una economía a un producto y distinguir si un cambio vino por precio o por cantidad.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Una bonanza exportadora es uno de los acontecimientos más fáciles de narrar y más difíciles de evaluar. Durante años suben los embarques, los ingresos, los edificios. Luego cae el precio, o aparece un sustituto, o se agota el yacimiento, y todo lo anterior se reinterpreta como espejismo. La tentación es contar la historia desde el final. Esta clase propone herramientas para contarla desde dentro: con lo que podía saberse, con los mecanismos que operaban y con contrafactuales explícitos.
@@ -316,6 +326,20 @@ El memorándum del taller se evalúa con esta rúbrica:
 | Escenarios | 20 % | Un pronóstico único | Tres escenarios | Cada uno con señal temprana observable |
 | Recomendación | 15 % | Genérica | Instrumento concreto | Con costo y condición de abandono |
 | Distribución de costos | 15 % | No la menciona | Nombra perdedores | Analiza su capacidad de bloquear la medida |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - La concentración mide cuánto de lo exportado depende de pocos productos o destinos.
+> - Ser gran parte de las exportaciones no es ser gran parte de toda la economía.
+> - El valor exportado puede cambiar por precios o por cantidades, con causas distintas.
+> - Un índice de concentración puede bajar solo porque se hundió el sector principal.
+> - Juzgar una política exige fijarse en lo que se sabía en ese momento.
+>
+> **Si te quedas con una sola idea:** una bonanza se evalúa con lo que se podía saber entonces, no con lo que sabes del final.
+>
+> 💡 **Tip:** Cada vez que aparezca un porcentaje de dependencia, pregunta: ¿porcentaje de qué?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

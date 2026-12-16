@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C105](../../assets/diagramas/clases/C105.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo se ha explicado por qué ocurren las revoluciones, en cuatro generaciones de teorías donde cada una intenta resolver lo que la anterior dejó pendiente. El problema de fondo es que si estudias solo revoluciones que ocurrieron, no sabes en cuántos lugares se daba lo mismo y no pasó nada.
+>
+> **Piénsalo así.** Si entrevistas solo a parejas que se separaron, vas a encontrar que todas discutían por plata. Para saber si eso separa, tienes que mirar también a las parejas que discuten por plata y siguen juntas.
+>
+> **Al terminar vas a poder** recorrer las grandes teorías de la revolución y diseñar una comparación que incluya los casos en que no la hubo.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Pocas preguntas han producido tanta teoría con tan pocos casos. Inglaterra en la década de 1640, Francia en 1789, Haití en 1791, México en 1910, Rusia en 1917, China hasta 1949, Cuba en 1959, Irán en 1979: la lista canónica cabe en una página, y sobre ella se han levantado cuatro generaciones de explicaciones. Esta clase recorre esas generaciones como una secuencia de problemas. Cada una nació porque la anterior no podía responder algo, y cada una dejó sin resolver lo que motivó a la siguiente.
@@ -298,6 +308,22 @@ El dictamen del taller se evalúa con esta rúbrica:
 | Indicadores y fuentes | 20 % | Genéricos | Identificados | Ejecutables con archivos concretos |
 | Tabla e inferencia | 20 % | Ausente | Seis celdas | Calcula riesgos y discute incertidumbre |
 | Recomendación | 10 % | Opinión | Fundada | Con reformulación contrastable |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Cada generación de teorías nació de una pregunta que la anterior no contestaba.
+> - Que haya dos bandos reclamando gobernar (situación revolucionaria) es distinto de que el desafiante gane (resultado).
+> - Sin casos negativos no se puede estimar el riesgo.
+> - Deducir los agravios a partir del estallido y después explicarlo con ellos es circular.
+> - Parecerse en unos pocos rasgos a una revolución famosa no es un pronóstico.
+>
+> **Si te quedas con una sola idea:** para saber qué produce una revolución, hay que mirar también dónde no la hubo.
+>
+> 💡 **Tip:** Haz una línea de tiempo con las cuatro generaciones y, bajo cada una, la pregunta que dejó abierta.
+>
+> 💡 **Tip:** No intentes memorizar los casos históricos; úsalos para entender el argumento.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

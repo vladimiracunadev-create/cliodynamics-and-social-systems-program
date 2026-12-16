@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C007](../../assets/diagramas/clases/C007.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cuánto le puedes creer a una cifra del pasado. Antes de llegar a tu planilla, ese número pasó por alguien que lo anotó con sus propios intereses, y por copias, ediciones y resúmenes. La clase te enseña a recorrer esa cadena hacia atrás.
+>
+> **Piénsalo así.** Es como una receta de la bisabuela que te llegó por un audio de tu tía, que se la escuchó a tu mamá. Antes de echarle «tres tazas» de algo, quieres saber quién midió, con qué taza y quién pudo haberse equivocado al repetirla.
+>
+> **Al terminar vas a poder** mirar una cifra histórica y decir quién la produjo, qué contaba, a quién dejaba fuera y para qué sirve.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Toda base de datos histórica comienza con alguien que escribió algo por razones propias. Entre ese acto y la celda de una hoja de cálculo median un escribano, un intérprete, un archivo, un incendio que no ocurrió o que sí ocurrió, un editor del siglo XX, un historiador que resumió y un investigador con prisa que copió el resumen. Esta clase enseña a recorrer esa cadena en sentido inverso y a decidir, con criterios explícitos, qué puede sostener un número que viene del pasado.
@@ -350,6 +360,20 @@ La biografía de una cifra, producto del taller, se evalúa así:
 | Tratamiento de conversiones | 20 % | Multiplicadores implícitos | Multiplicadores declarados | Rangos propagados y análisis de sensibilidad |
 | Juicio de uso admisible | 20 % | «Es confiable» o «no sirve» | Distingue nivel, razón y cambio | Indica qué dato ampliaría el uso admisible |
 | Trazabilidad | 10 % | No se puede repetir la búsqueda | Ediciones identificadas | Otra persona llega al mismo pasaje en minutos |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Una fuente es primaria o secundaria según la pregunta que le hagas.
+> - Un padrón hecho para cobrar no es un censo de la población.
+> - Importa la historia del documento: quién lo hizo, para quién y por dónde pasó.
+> - Si usaste una edición moderna, eso es lo que consultaste.
+> - Que un documento sea auténtico no significa que sus cifras sean ciertas.
+>
+> **Si te quedas con una sola idea:** antes de usar un número del pasado, averigua quién lo contó y para qué.
+>
+> 💡 **Tip:** Quédate con cuatro preguntas: ¿qué contaron?, ¿a quién dejaron fuera?, ¿qué interés tenían?, ¿por cuántas manos pasó?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

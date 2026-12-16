@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C026](../../assets/diagramas/clases/C026.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De por qué no basta saber cuántos habitantes tiene un país: importa qué edades tienen. Y también de lo resbalosa que es una frase como «había muchos jóvenes», que puede significar por lo menos cuatro cosas distintas.
+>
+> **Piénsalo así.** Piensa en dos almuerzos familiares de doce personas. En uno hay siete niños chicos; en el otro, siete abuelos. Son el mismo número de puestos en la mesa, pero cambia el menú, quién cocina, quién cuida a quién y de qué se conversa.
+>
+> **Al terminar vas a poder** elegir la medida de edades que corresponde a una pregunta y distinguir entre un grupo de edad y una generación.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Dos sociedades con el mismo número de habitantes pueden ser mundos distintos. En una, cuatro de cada diez personas no han cumplido quince años, las escuelas se desbordan y cada año llega al mercado de trabajo una generación mayor que la anterior. En la otra, menos de dos de cada diez son niños, las pensiones dominan la discusión fiscal y cada generación que se jubila es más grande que la que la reemplaza. La población total no informa de nada de esto. La estructura por edades sí.
@@ -341,6 +351,20 @@ El informe del taller se evalúa con esta rúbrica:
 | Calidad de los datos | 20 % | Cifras sin fuente | Censos identificados | Evalúa declaración de edades u omisión |
 | Comparación | 20 % | Solo el caso positivo | Un caso con resultado distinto | Caso elegido para discriminar entre rivales |
 | Conclusión | 15 % | Sobreafirma | Proporcionada | Indica qué observación la cambiaría |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Dos sociedades del mismo tamaño pueden ser muy distintas por sus edades.
+> - Una cohorte es gente nacida en la misma época; «los de 20 a 24» son personas distintas en cada censo.
+> - Todo porcentaje de jóvenes necesita decir sobre qué total se calcula.
+> - Una muesca en la pirámide de población admite varias explicaciones.
+> - Tener más gente en edad de trabajar no produce prosperidad por sí solo.
+>
+> **Si te quedas con una sola idea:** antes de decir que había muchos jóvenes, di muchos respecto de quiénes.
+>
+> 💡 **Tip:** Cada vez que leas un porcentaje, subraya su denominador (el total por el que se divide).
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

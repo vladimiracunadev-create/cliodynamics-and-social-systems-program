@@ -8,6 +8,16 @@
 
 **6 clases** · [Laboratorio](../../labs/B12.md) · [Notebook](../../notebooks/B12.ipynb)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De hacer una investigación entera. Hasta acá aprendiste piezas sueltas, con la pregunta elegida por otro; en este bloque eliges tú, construyes los datos, comparas explicaciones, comunicas, te dejas revisar y defiendes el resultado. Son seis clases y cada una deja un entregable que alimenta a la siguiente.
+>
+> **Piénsalo así.** Es la diferencia entre haber aprendido a picar, sofreír y hornear en clases separadas y que un día te digan: cocina tú el almuerzo completo para la familia. Lo nuevo es el orden, las decisiones y hacerte cargo de cómo salió.
+>
+> **Al terminar vas a poder** llevar un proyecto desde la pregunta hasta la defensa, dejando registro suficiente para que otra persona lo revise.
+<!-- /intro -->
+
 ## 🗺️ Mapa del bloque
 
 ![Mapa del bloque B12](../../assets/diagramas/bloques/B12.svg)
@@ -229,6 +239,22 @@ El cierre es el capstone: informe, datos, código y defensa oral de veinte minut
 - Puedes decir qué evidencia te haría retirar tu conclusión.
 
 Ninguno de estos puntos exige que tu hipótesis haya resultado cierta.
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Se parte con una pregunta acotada y un protocolo escrito antes de ver resultados.
+> - Los datos se construyen por capas y con sus decisiones a la vista.
+> - Tu explicación se mide contra una regla simple y contra un rival serio.
+> - Lo que se comunica incluye la incertidumbre.
+> - Antes de cerrar, alguien más intenta replicar y tú defiendes el conjunto.
+>
+> **Si te quedas con una sola idea:** investigar bien es organizarte para que sea difícil engañarte a ti mismo.
+>
+> 💡 **Tip:** Elige desde la primera clase un tema pequeño y que te importe: lo vas a cargar seis clases.
+>
+> 💡 **Tip:** Lee primero el caso del bloque; muestra el recorrido completo con un proyecto hipotético.
+<!-- /resumen -->
 
 ## 📗 Fuentes del bloque
 

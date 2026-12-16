@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C005](../../assets/diagramas/clases/C005.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De una trampa muy humana: después de una crisis todos sabemos por qué pasó, pero antes casi nadie la anunció de una forma que pudiera fallar. La clase enseña a convertir una teoría en una apuesta clara y a ponerle nota con honestidad, contando también los errores.
+>
+> **Piénsalo así.** El lunes todos saben por qué perdió la selección el domingo. El que merece crédito es el que dijo el viernes qué iba a pasar, con suficiente detalle como para haber quedado en ridículo.
+>
+> **Al terminar vas a poder** escribir una predicción que pueda salir mal, fijar de antemano cómo se va a juzgar y compararla con una apuesta simple.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Después de una crisis, casi todo el mundo sabe por qué ocurrió. Antes de ella, casi nadie la había anunciado en términos que pudiesen salir mal. Esa asimetría es el problema epistemológico central de cualquier ciencia que trabaje con el pasado: **la capacidad de explicar lo ocurrido es muy barata y, por tanto, informa poco sobre la calidad de la teoría con la que se explica**.
@@ -340,6 +350,20 @@ El preregistro del taller se evalúa con esta rúbrica:
 | Línea base | 15 % | Ninguna | Tasa base | Línea base fuerte, defendida |
 | Control de grados de libertad | 20 % | Análisis abierto | Análisis principal fijado | Cierra las tres vías halladas por el revisor |
 | Ceguera respecto del resultado | 15 % | Fuente ya conocida | Fuente no examinada | Codificación cegada o por terceros |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Explicar lo que ya pasó es fácil y por eso prueba poco.
+> - Una hipótesis es falsable si hay algún resultado que la dejaría mal parada.
+> - La regla para decidir si se acertó se escribe antes de conocer el resultado.
+> - Un porcentaje alto de aciertos no impresiona si el evento casi nunca ocurre.
+> - El historial se evalúa completo, con falsas alarmas incluidas.
+>
+> **Si te quedas con una sola idea:** una teoría se gana la confianza por lo que se atrevió a prohibir antes de saber el final.
+>
+> 💡 **Tip:** Ten presente este ejemplo: decir «hoy no habrá terremoto» acierta casi todos los días y no sirve de nada.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

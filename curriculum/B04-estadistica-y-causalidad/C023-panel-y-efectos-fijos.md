@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C023](../../assets/diagramas/clases/C023.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De qué se puede hacer cuando tienes muchos lugares observados durante muchos años. Esa estructura, llamada panel, permite algo muy útil: comparar cada lugar consigo mismo en años distintos, en vez de comparar lugares que se diferencian en mil cosas.
+>
+> **Piénsalo así.** Si quieres saber si dormir poco te pone de mal genio, compararte con tu vecino sirve de poco: capaz que él es gruñón de nacimiento. Sirve mucho más comparar tus noches malas con tus noches buenas. Eso es, en esencia, un efecto fijo.
+>
+> **Al terminar vas a poder** explicar qué hacen los efectos fijos, qué problemas resuelven y qué problemas dejan exactamente igual.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Hasta ahora hemos tratado la pregunta del trigo con una sola villa o con villas amontonadas. Pero el material típico de la cliodinámica tiene dos dimensiones: **muchas unidades observadas muchas veces**. Treinta villas durante ochenta años. Cuarenta polidades en ventanas de un siglo. Diecinueve repúblicas durante dos siglos. Esa estructura, el panel, permite hacer algo que ninguna de las dos dimensiones permite por separado: comparar cada unidad consigo misma.
@@ -420,6 +430,20 @@ La tabla de cuatro columnas del taller se evalúa con esta rúbrica:
 | Lectura | 20 % | Comenta solo la columna favorable | Explica qué cambia entre columnas | Vincula cada cambio con un confusor concreto |
 | Amenazas | 20 % | Ausentes | Frase «sería engañoso si» pertinente | Anticipa el confusor oculto de la otra pareja |
 | Claridad | 10 % | Jerga sin unidades | Coeficientes con unidades | Legible para un historiador no cuantitativo |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un panel sigue a las mismas unidades a lo largo de varios períodos.
+> - Comparar entre lugares y comparar un lugar consigo mismo responden preguntas distintas.
+> - Los efectos fijos descuentan lo que distingue a cada lugar y no cambia en el tiempo.
+> - No descuentan lo que sí cambia, como una guerra local o una epidemia.
+> - Siempre hay que mirar cuánta variación queda después de aplicarlos.
+>
+> **Si te quedas con una sola idea:** comparar cada lugar consigo mismo elimina mucho ruido, pero no todo.
+>
+> 💡 **Tip:** Antes de leer un coeficiente, pregunta: ¿esto compara lugares distintos o el mismo lugar en años distintos?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

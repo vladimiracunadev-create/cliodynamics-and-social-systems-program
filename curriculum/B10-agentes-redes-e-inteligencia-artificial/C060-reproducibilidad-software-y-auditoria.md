@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C060](../../assets/diagramas/clases/C060.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De una pregunta que todo lector serio te va a hacer: ¿de dónde salió esta cifra y cómo la compruebo? Esta clase te enseña qué entregar junto con un resultado para que otra persona pueda correrlo, entenderlo y llevarte la contraria sin tener que llamarte.
+>
+> **Piénsalo así.** Es como pasarle a alguien la receta de la torta de tu abuela. «Harina al ojo y horno hasta que esté» funciona solo contigo en la cocina. Con cantidades, temperatura y el orden de los pasos, la puede hacer otra persona, y también descubrir que le sobra azúcar.
+>
+> **Al terminar vas a poder** ordenar un proyecto para que otro lo ejecute con un comando, rastrear un dato hasta su fuente y distinguir un resultado repetible de uno firme.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Esta es la clase eje del bloque. Todo lo que se construye en las demás (sociedades artificiales, redes, torneos, clasificadores, extractores de texto, codificación asistida por modelos de lenguaje) termina en una cifra o en una figura, y la pregunta que un lector competente hará es siempre la misma: ¿de dónde salió esto y cómo lo compruebo? Si la respuesta es «confía en mí» o «escríbeme y lo busco», el trabajo está incompleto por buena que sea la idea.
@@ -347,6 +357,22 @@ El cierre del bloque se evalúa con esta rúbrica:
 | Pruebas | 20 % | Ninguna | Invariantes y regresión | Incluye una prueba de recuperación |
 | Registro de decisiones | 20 % | Ausente | Decisiones con razones | Decisiones reversibles por parámetro |
 | Informe de auditoría recibido | 15 % | Sin respuesta | Objeciones contestadas | Objeciones convertidas en pruebas nuevas |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Reproducible: otra persona, con tus datos y tu código, obtiene tus mismas cifras.
+> - Robusto: la conclusión aguanta si cambias decisiones razonables del análisis.
+> - Cada dato necesita procedencia: de qué documento salió y qué se le hizo después.
+> - Los datos originales no se corrigen a mano; los cambios van en código o en un archivo aparte.
+> - Fijar la semilla hace que la corrida se repita, pero no vuelve estable la conclusión.
+>
+> **Si te quedas con una sola idea:** si nadie más puede llegar a tu cifra, por ahora es solo tu palabra.
+>
+> 💡 **Tip:** Esta es la clase eje del bloque: si vas a leer una con calma, que sea esta.
+>
+> 💡 **Tip:** Haz la prueba con un trabajo tuyo: ¿podrías rehacer un gráfico de hace seis meses hoy mismo?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

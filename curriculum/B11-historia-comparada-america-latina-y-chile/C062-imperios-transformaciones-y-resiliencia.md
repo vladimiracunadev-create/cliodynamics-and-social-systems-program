@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C062](../../assets/diagramas/clases/C062.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De por qué algunos imperios se quiebran con un golpe que otros aguantan. La clase desarma la palabra «caída», que suele esconder varios procesos con fechas distintas, y te enseña a hablar de resiliencia sin caer en decir que resistió el que sobrevivió.
+>
+> **Piénsalo así.** Piensa en un club de barrio que pasa por una crisis. Puede perder la cancha y conservar a los socios, o conservar el nombre y que no quede nadie de antes. Si te preguntan si el club sobrevivió, primero tienes que preguntar qué parte del club.
+>
+> **Al terminar vas a poder** descomponer la caída de un imperio en procesos separados, distinguir aguantar, recuperarse y transformarse, y formular una afirmación de resiliencia que pueda fallar.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Un imperio es una respuesta cara a la pregunta del bloque. Obtiene recursos de poblaciones que no se consideran a sí mismas parte del grupo gobernante, a distancias que hacen lenta la información y costoso el castigo, y sostiene el orden combinando fuerza, intermediarios locales y alguna promesa de utilidad. Esta clase trata de lo que ocurre cuando esa combinación se estresa: por qué algunos imperios se rompen ante un golpe que otros absorben, y por qué la palabra «caída» suele esconder varios procesos con fechas distintas.
@@ -299,6 +309,22 @@ La lámina del taller se evalúa con esta rúbrica:
 | Contraste de explicaciones | 25 % | Elige la favorita | Compara dos o más | Identifica la banda que contradice la elegida |
 | Sistema de referencia | 15 % | Implícito | Explícito | Muestra cómo cambia la conclusión con otro |
 | Prudencia inferencial | 15 % | Generaliza a todos los imperios | Limita al caso | Indica qué caso negativo pondría a prueba la lectura |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Si llamas resiliente al que sobrevivió, no explicaste nada.
+> - Resistencia es cuánto cae algo durante el golpe; recuperación es cuánto tarda en volver.
+> - Perder territorio no es lo mismo que debilitarse.
+> - Una institución puede mantener el nombre y haber cambiado por completo.
+> - Lo que el centro llama desorden pudo vivirse muy distinto en una provincia.
+>
+> **Si te quedas con una sola idea:** antes de decir que un imperio cayó, di qué cayó, cuándo y medido con qué.
+>
+> 💡 **Tip:** Cada vez que aparezca «resiliente», complétalo: resiliente de qué, frente a qué y por cuánto tiempo.
+>
+> 💡 **Tip:** Desconfía de las fechas únicas de manual. Prueba a poner tres fechas para tres cosas distintas.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C046](../../assets/diagramas/clases/C046.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cuándo un Estado está en problemas de plata, que es más complicado que mirar cuánto debe. La clase parte de un enigma: Gran Bretaña debía más que Francia y fue la monarquía francesa la que cayó. Te enseña a distinguir entre no poder pagar nunca, no poder pagar hoy y no conseguir permiso para cobrar.
+>
+> **Piénsalo así.** Tres personas no llegan a fin de mes. Una debe más de lo que ganará en su vida. Otra tiene un buen sueldo que le depositan recién en dos semanas. La tercera tiene la plata en una cuenta compartida y su socio se niega a firmar. El síntoma es el mismo y el remedio es totalmente distinto.
+>
+> **Al terminar vas a poder** diagnosticar el estrés fiscal de un Estado histórico y argumentar si su problema es de insolvencia, de liquidez o de bloqueo político.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 En 1788 la deuda pública británica era, en proporción al tamaño de la economía, bastante mayor que la francesa. Un año después, fue la monarquía francesa la que se deshizo. Cualquier indicador de estrés estatal que se limite a la razón entre deuda y producto se equivoca en el caso más famoso de la disciplina, y por eso ese caso es un buen lugar para aprender.
@@ -327,6 +337,20 @@ El memorándum se evalúa con esta rúbrica:
 | Diagnóstico | 30 % | «Crisis fiscal» genérica | Distingue y ordena los tres tipos | Muestra qué dato cambiaría el orden |
 | Economía política | 25 % | Medidas sin actores | Veto identificado por medida | Explica qué pediría el actor a cambio |
 | Disciplina temporal | 20 % | Usa el desenlace | Cuerpo sin información posterior | El apéndice evalúa su propio error |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Deber mucho no es, por sí solo, estar en crisis.
+> - Insolvencia es no poder pagar nunca; iliquidez es no poder pagar ahora.
+> - Un país puede tener con qué pagar y un gobierno sin acuerdo para cobrarlo.
+> - Un Estado puede estar quebrado mientras su economía crece.
+> - Arreglar la caja puede trasladar la presión a la gente o a las élites.
+>
+> **Si te quedas con una sola idea:** antes de decir que un Estado está quebrado, averigua si le falta plata, tiempo o permiso.
+>
+> 💡 **Tip:** Arma una tablita de tres columnas (plata, tiempo, permiso) y ve poniendo cada ejemplo de la clase en la suya.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

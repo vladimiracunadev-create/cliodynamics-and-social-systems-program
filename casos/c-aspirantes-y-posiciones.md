@@ -4,6 +4,16 @@
 
 [Volver al índice de casos](README.md) · [Volver al programa](../README.md)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De poner a prueba con datos reales una idea de la teoría estructural-demográfica: que se forman muchos más aspirantes a la élite que puestos para ellos. Vas a construir un indicador aproximado y, sobre todo, a ver qué parte de la idea no alcanza a medir.
+>
+> **Piénsalo así.** Si en tu ciudad se multiplican las academias de fútbol, sabes que hay más chicos queriendo ser profesionales. Para decir que sobran, todavía te falta saber cuántos cupos hay en los equipos.
+>
+> **Al terminar vas a poder** construir un indicador sustituto, aplicarlo con las mismas reglas a varios países y escribir con honestidad qué no demuestra.
+<!-- /intro -->
+
 ## La pregunta
 
 La teoría estructural-demográfica propone un mecanismo sugerente: cuando el número de personas que se prepara para ocupar posiciones de élite crece mucho más rápido que el número de esas posiciones, se acumulan aspirantes frustrados, la competencia se endurece y aumenta el riesgo de inestabilidad. En Chile es difícil leer esa frase sin pensar en la expansión universitaria de este siglo.
@@ -152,6 +162,20 @@ México pasó de 20,5 % a 43,0 %: **+22,5 puntos**. Uruguay pasó de 33,8 % a 62
 Eslabón: frustración de aspirantes. Variable: proporción de titulados de 25 a 34 años que trabaja en ocupaciones que no requieren título, por cohorte. Fuentes a examinar: la encuesta CASEN o la Encuesta Nacional de Empleo del INE, verificando antes que la codificación de ocupaciones sea comparable en el tiempo. Resultado que debilitaría seriamente la hipótesis: que esa proporción se haya mantenido estable o haya bajado mientras la matrícula se expandía. Tu respuesta puede ser otra; es buena si la tercera parte, la que dice cuándo pierdes, está escrita con la misma precisión que las dos primeras.
 
 </details>
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Cruzas matrícula en educación superior con producto por habitante.
+> - Calculas cuánto creció una cosa en relación con la otra.
+> - Usas las mismas ventanas de años para todos los países.
+> - Miras la trayectoria completa de Chile.
+> - El indicador no mide posiciones de élite, así que no prueba que sobren aspirantes.
+>
+> **Si te quedas con una sola idea:** medir un eslabón de un mecanismo no es haber demostrado el mecanismo entero.
+>
+> 💡 **Tip:** Lee la sección de lo que no se puede concluir antes de redactar tu propia conclusión.
+<!-- /resumen -->
 
 ## Para seguir
 

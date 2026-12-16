@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C106](../../assets/diagramas/clases/C106.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De dos maneras en que se quiebra un orden político: el golpe de Estado, dado desde dentro del propio Estado y normalmente con armas, y la erosión, en que un gobierno elegido va desmontando de a poco los controles que podrían sacarlo. La clase enseña a distinguirlas y a clasificar con una regla pareja.
+>
+> **Piénsalo así.** Una organización puede perder su independencia porque un día alguien cambia las chapas y se queda dentro, o porque durante años se van modificando los estatutos, una cláusula por vez, hasta que ya no hay cómo remover a la directiva. Lo segundo no tiene fecha de portada.
+>
+> **Al terminar vas a poder** codificar un quiebre político con una definición explícita, sin que dependa de tu simpatía por sus protagonistas.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Una revolución intenta cambiar quién gobierna con la multitud en la calle. Una guerra civil, con ejércitos enfrentados. Un golpe de Estado intenta hacerlo con personas que ya están dentro del Estado, normalmente armadas, y aspira a que todo termine antes de que haya que combatir. Y hay, además, democracias que dejan de serlo sin que ningún día concreto merezca la portada: un gobierno elegido desmantela por partes los controles que podrían sacarlo. Esta clase estudia los dos caminos hacia el quiebre y la relación entre ellos.
@@ -301,6 +311,22 @@ El informe del taller se evalúa con esta rúbrica:
 | Tratamiento de la frontera | 20 % | Fuerza todos los casos | Usa «indeterminado» | Indica qué dato lo resolvería |
 | Control de sesgo político | 20 % | No lo considera | Lo discute | Propone y aplica una prueba de inversión de signo |
 | Lenguaje | 10 % | Eufemístico | Preciso | Separa explicación y justificación |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un golpe es un intento ilegal y abierto, desde dentro del Estado, de sacar al gobierno en ejercicio.
+> - Parte del resultado depende de lo que cada unidad militar cree que harán las demás.
+> - Golpes contra democracias y contra dictaduras no conviene promediarlos.
+> - La erosión gradual puede completar un quiebre sin ningún día dramático.
+> - Explicar qué hizo probable un golpe no es justificarlo.
+>
+> **Si te quedas con una sola idea:** la regla para llamar golpe a algo tiene que ser la misma, lo haga quien lo haga.
+>
+> 💡 **Tip:** El tema puede tocar memorias cercanas. Date el tiempo que necesites para leerla.
+>
+> 💡 **Tip:** Prueba cada definición invirtiendo el signo político del caso: si cambias de opinión, revisa la regla.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

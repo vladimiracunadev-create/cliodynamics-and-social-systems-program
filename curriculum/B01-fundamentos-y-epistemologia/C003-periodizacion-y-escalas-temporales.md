@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C003](../../assets/diagramas/clases/C003.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De algo que parece inocente y no lo es: decidir cuándo empieza y termina lo que estudias, y si lo miras año a año o década a década. La clase muestra que esas decisiones pueden fabricar por sí solas cortes, tendencias o ciclos que después parecen descubrimientos.
+>
+> **Piénsalo así.** Si te pesas solo de enero a marzo, después de las fiestas, vas a concluir que adelgazas sin parar. Si te pesas de octubre a diciembre, que engordas. Eres la misma persona; cambió el tramo que elegiste mirar.
+>
+> **Al terminar vas a poder** justificar el periodo y la escala de un estudio, y sospechar cuando un ciclo o un quiebre puede haber sido producido por el método.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Antes de estimar nada, un investigador ya ha tomado dos decisiones que pueden determinar su resultado: **dónde empieza y termina lo que estudia, y en qué unidad de tiempo lo mira**. Llamar «crisis del siglo XVII» a un conjunto de episodios es una periodización. Trabajar con décadas en lugar de años es una elección de escala. Suavizar una serie de precios con una media móvil de once años es otra. Ninguna de esas operaciones es neutral, y varias tienen la desagradable propiedad de producir por sí mismas los patrones que después se presentan como hallazgos: cortes nítidos, ciclos regulares, simultaneidades.
@@ -324,6 +334,20 @@ La nota de periodización del taller se evalúa con esta rúbrica:
 | Sensibilidad a la ventana | 25 % | Una sola ventana | Dos alternativas defendibles | Predice antes de recalcular cómo cambia el resultado |
 | Quiebres de registro | 15 % | Ignorados | Se nombra uno | Propone una fuente de control |
 | Redacción de la conclusión | 15 % | Afirma más que los datos | Ajustada | Distingue resultado estadístico e interpretación histórica |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un siglo del calendario no es por eso un periodo con sentido.
+> - Tener una fila por año no significa tener información de cada año.
+> - Suavizar una serie puede crear ciclos donde no los había.
+> - La fecha de un quiebre estimado tiene incertidumbre, a veces grande.
+> - Conviene probar si el resultado aguanta con otros cortes.
+>
+> **Si te quedas con una sola idea:** dónde cortas el tiempo puede decidir lo que vas a encontrar.
+>
+> 💡 **Tip:** Cada vez que veas un gráfico en la clase, mira primero en qué año empieza y pregúntate qué pasaría si empezara en otro.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

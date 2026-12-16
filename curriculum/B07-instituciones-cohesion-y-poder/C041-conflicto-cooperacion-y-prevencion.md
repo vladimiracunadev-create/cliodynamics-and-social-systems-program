@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C041](../../assets/diagramas/clases/C041.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De por qué algunos conflictos terminan en violencia y muchísimos otros no. La clase enseña a registrar episodios de conflicto sin dejarse llevar por lo que la prensa cubrió o por las palabras de quien escribió, y a no dar por prevenido algo solo porque no ocurrió.
+>
+> **Piénsalo así.** Si quisieras saber cómo se llevan los vecinos de una cuadra leyendo solo los reclamos que llegan a la municipalidad, creerías que viven peleando. Las cien veces que arreglaron algo conversando no dejaron ningún papel.
+>
+> **Al terminar vas a poder** armar un registro histórico de conflictos, comparar explicaciones de por qué escalan o se contienen y evaluar con cuidado una afirmación sobre prevención.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 El conflicto es visible y la cooperación, no. Una huelga general deja prensa, partes policiales y memoria; diez mil disputas por agua resueltas entre vecinos no dejan casi nada. Si se estudia el orden social solo a partir de sus rupturas, se termina con una teoría de por qué hay conflicto que ignora la pregunta simétrica: por qué la mayor parte de los conflictos posibles no llega a ser violenta.
@@ -298,6 +308,20 @@ El registro de episodios se evalúa con esta rúbrica:
 | Contraste de fuentes | 25 % | Una sola fuente | Dos fuentes y solapamiento | Discute dependencia entre ellas |
 | Límites | 15 % | No declarados | Cobertura descrita | Indica dirección probable del sesgo |
 | Cuidado ético | 15 % | Expone personas sin necesidad | Trabajo a nivel de episodio | Trata cifras de víctimas con rango y procedencia |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - El conflicto deja documentos; la cooperación casi nunca.
+> - Diez noticias sobre una misma huelga son un episodio, no diez.
+> - Si aparece más prensa, parecerá que hay más conflicto.
+> - A veces no se negocia porque nadie puede garantizar que la otra parte cumpla después.
+> - Que haya calma tras una medida no prueba que la medida la produjera.
+>
+> **Si te quedas con una sola idea:** contar conflictos es también contar quién los registró, cómo y con qué palabras.
+>
+> 💡 **Tip:** El caso incluye violencia contra personas y comunidades reales. Fíjate en palabras como «pacificación»: muchas veces traen la versión de una de las partes.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

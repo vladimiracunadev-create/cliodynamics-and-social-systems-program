@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C098](../../assets/diagramas/clases/C098.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De la relación entre religión y cooperación. Es tentador decir que la religión existe porque une a la gente, pero en esa frase hay varias afirmaciones distintas. La clase enseña a separarlas y a preguntar qué estudio podría distinguir una explicación de otra.
+>
+> **Piénsalo así.** Alguien nota que los clubes de barrio con cuotas altas duran más. ¿Es porque la cuota compromete a los socios, porque atrae solo a los ya comprometidos o porque los clubes que ya llevaban años se animaron a subirla? El dato es el mismo y las tres historias son distintas.
+>
+> **Al terminar vas a poder** separar los mecanismos que se proponen para vincular religión y cooperación y decir qué predice cada uno que los otros no.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Cuando se pregunta por qué cooperan millones de personas que no se conocen, la religión aparece enseguida como candidata. Congrega, ordena el calendario, define quién es de los nuestros, promete premios y castigos, administra juramentos y sobrevive a quienes la practican. La tentación es saltar de esa lista a una conclusión: la religión existe porque sostiene la cooperación. Ese salto contiene por lo menos cuatro afirmaciones distintas, y esta clase enseña a separarlas.
@@ -318,6 +328,22 @@ El diseño del taller se evalúa con esta rúbrica:
 | Variación externa | 15 % | Ausente | Evento identificado | Evento con amenazas a su validez discutidas |
 | Constructo y fuentes | 20 % | Categorías sin discutir | Definiciones operacionales | Doble codificación y autoría de la fuente |
 | Ética | 10 % | Ausente | Mencionada | Decisiones concretas sobre comunidades vivas |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un ritual es una secuencia de actos prescritos, donde importa hacerlos bien.
+> - Hay quienes distinguen rituales frecuentes y suaves de otros escasos y muy intensos, con efectos distintos.
+> - Que algo cohesione no explica por sí solo por qué existe o por qué se mantuvo.
+> - «Religiosidad» como una sola variable mezcla cosas que predicen resultados diferentes.
+> - Medir a las organizaciones al final de su vida puede confundir la causa con la consecuencia de haber durado.
+>
+> **Si te quedas con una sola idea:** antes de decir que la religión produce cooperación, di por qué camino la produciría.
+>
+> 💡 **Tip:** La clase estudia mecanismos; no necesitas creer ni dejar de creer nada para seguirla.
+>
+> 💡 **Tip:** Anota cada explicación en una línea, con su predicción al lado. Ayuda a no mezclarlas.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

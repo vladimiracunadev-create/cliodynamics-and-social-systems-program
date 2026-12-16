@@ -4,6 +4,16 @@
 
 [Volver al índice de casos](README.md) · [Volver al programa](../README.md)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De dos titulares opuestos sobre la desigualdad en Chile que citan la misma fuente. Vas a trabajar con la serie real, que tiene años sin dato, y a descubrir cuánto depende la historia de qué año eliges para empezar y cuál para terminar.
+>
+> **Piénsalo así.** Es como contar cómo te ha ido corriendo. Si partes de tu peor marca y terminas en la mejor, eres una revelación; si eliges otras dos fechas, llevas años estancado. Los tiempos del cronómetro son los mismos.
+>
+> **Al terminar vas a poder** reportar un cambio en el tiempo sin escoger a dedo los extremos y comprobar cuánto depende de un solo dato.
+<!-- /intro -->
+
 ## La pregunta
 
 Dos columnas de opinión, el mismo día. Una dice: «la desigualdad en Chile se desplomó más de 14 puntos». La otra: «la desigualdad en Chile estuvo estancada más de una década». Ambas citan al Banco Mundial. **¿Puede ser que ninguna esté mintiendo? Y si es así, ¿qué número deberías reportar tú?**
@@ -130,6 +140,20 @@ México tiene 20 observaciones entre 1984 y 2024 y una pendiente de **−2,13 po
 Con `d.pivot(index="anio", columns="pais", values="valor").dropna()` sobreviven **tres años: 2020, 2022 y 2024**. La regla que parecía más justa borra cuatro décadas y deja una ventana que empieza en plena pandemia. Exigir un panel balanceado no es neutral: selecciona años según la capacidad y el calendario estadístico de los países. Alternativas mejores: comparar de a pares, usar ventanas con tolerancia declarada (la encuesta más cercana dentro de dos años) o reportar cada país por separado con su cobertura a la vista.
 
 </details>
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Antes de calcular, cuentas qué años tienen dato en cada país.
+> - Comparas todos los pares de años separados por un buen trecho, no uno elegido.
+> - Resumes con una recta que usa todos los puntos.
+> - Quitas una encuesta por vez para ver si alguna manda sola.
+> - Graficas sin unir con una línea lo que no se observó.
+>
+> **Si te quedas con una sola idea:** dos titulares opuestos pueden ser ciertos a la vez si cada uno eligió sus años.
+>
+> 💡 **Tip:** La primera tabla parece la más aburrida; no te la saltes, es la que evita más errores.
+<!-- /resumen -->
 
 ## Para seguir
 

@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C074](../../assets/diagramas/clases/C074.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo se estima cuánta gente vivía en un lugar cuando nadie escribió nada. Se usan basurales, casas, carbones de fogones o polen, que funcionan como proxies: cosas que sí se pueden medir y que se toman en reemplazo de la que no. La clase enseña qué se puede afirmar con eso y qué no.
+>
+> **Piénsalo así.** Es como calcular cuánta gente hubo en un asado mirando al otro día la bolsa de basura. Da una idea, pero depende de cuánto come cada uno, de si alguien ya sacó parte de la basura y de qué tan bien buscaste.
+>
+> **Al terminar vas a poder** evaluar qué afirmación sobre la población del pasado aguanta un indicador arqueológico y cuáles se pasan de listas.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Todo lo que hemos aprendido en el bloque supone que alguien escribió, o anudó, o declaró ante alguien que escribía. Para la mayor parte de la historia humana, y para muchas regiones hasta fechas recientes, no hay padrón que criticar. Quedan basurales, casas, andenes, entierros, carbones de fogones y granos de polen. Con esos materiales la arqueología y la paleodemografía construyen **proxies**: magnitudes observables que se espera covaríen con la población y que se usan en su lugar.
@@ -340,6 +350,20 @@ El informe de peldaños del taller se evalúa con esta rúbrica:
 | Cuantificación | 20 % | Un número puntual | Rangos con supuestos declarados | Identifica qué supuesto domina el ancho del rango |
 | Disciplina de peldaños | 20 % | Promete cifras absolutas | Se detiene donde la evidencia alcanza | Indica qué dato permitiría subir un peldaño |
 | Cuidado ético y de ubicación | 10 % | No lo considera | Menciona restricciones | Propone una forma de publicación compatible |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un proxy mide otra cosa y supone un vínculo con la población.
+> - Los restos se pierden con el tiempo, y no todos al mismo ritmo.
+> - Dónde y cuánto se ha excavado también moldea los datos.
+> - No todo pico o valle en una curva significa algo.
+> - El eje del gráfico debe decir lo que se midió, que casi nunca es «personas».
+>
+> **Si te quedas con una sola idea:** contar restos no es contar personas: entre una cosa y la otra hay una inferencia que debes mostrar.
+>
+> 💡 **Tip:** Cada vez que aparezca un indicador, pregúntate: ¿qué otra cosa, aparte de más gente, podría hacerlo subir?
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

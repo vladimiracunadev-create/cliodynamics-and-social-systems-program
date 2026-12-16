@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C066](../../assets/diagramas/clases/C066.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De comparar a Chile consigo mismo a lo largo de casi dos siglos. Parece más fácil que comparar países, pero en el camino cambiaron el territorio, la moneda, la constitución y la forma de juntar los datos. La clase enseña a armar una serie larga y a defender que ahí hubo, o no, un quiebre.
+>
+> **Piénsalo así.** Es como mirar tu peso de los últimos veinte años, anotado en tres pesas distintas. Si justo el año que cambiaste de pesa aparece un salto, antes de culpar a la dieta conviene subirse a las dos el mismo día.
+>
+> **Al terminar vas a poder** construir un expediente breve sobre una serie histórica chilena, con sus fuentes documentadas y una periodización decidida antes de mirar el resultado.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Un caso longitudinal hace la pregunta del bloque a la misma unidad muchas veces seguidas. En lugar de comparar Chile con otro país, compara Chile consigo mismo: cómo obtenía recursos y sostenía el orden en 1840, en 1890, en 1925, en 1960, en 1980 y en 2010. La ventaja es que muchas cosas permanecen relativamente constantes. El riesgo es creer que la unidad es la misma cuando han cambiado su territorio, su población, su moneda, su constitución y, sobre todo, la manera en que se producen los datos con que la observamos.
@@ -294,6 +304,22 @@ El expediente del taller se evalúa con esta rúbrica:
 | Tratamiento de rupturas | 25 % | Ignoradas | Marcadas y empalmadas | Análisis de sensibilidad al empalme |
 | Lecturas rivales | 20 % | Una narrativa | Dos lecturas | Dato discriminante identificado |
 | Cuidado ético y de lenguaje | 10 % | Eufemismos o usos de vigilancia | Agregado y preciso | Señala riesgos de reutilización |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Toda serie larga necesita una ficha que diga de dónde sale cada tramo y qué mide.
+> - Empalmar es unir dos series usando años en que ambas existen.
+> - Un quiebre es un cambio que persiste; un año raro que se revierte no lo es.
+> - Si eliges la fecha del corte mirando el gráfico, casi siempre vas a encontrar algo.
+> - En años de censura, que no haya protestas registradas no significa que hubiera paz.
+>
+> **Si te quedas con una sola idea:** antes de interpretar un salto en una serie, averigua si cambió la historia o cambió la manera de medirla.
+>
+> 💡 **Tip:** Escribe tus fechas de corte en un papel antes de mirar ningún gráfico.
+>
+> 💡 **Tip:** Esta clase se entiende mucho mejor haciendo después el laboratorio y el notebook del bloque.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

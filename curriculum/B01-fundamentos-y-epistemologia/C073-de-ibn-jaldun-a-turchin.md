@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C073](../../assets/diagramas/clases/C073.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De la larga lista de personas que creyeron que la historia tiene algún orden descubrible, desde Ibn Jaldún en el siglo XIV hasta Turchin hoy. La clase recorre qué propuso cada línea, qué se le objetó y qué diferencia hay entre una ley de etapas y un ciclo.
+>
+> **Piénsalo así.** Es parecido a la historia de los remedios contra el resfrío: cada generación tuvo el suyo y estuvo convencida. Conocerlos te sirve para reconocer cuándo te están vendiendo de nuevo uno viejo con otro envase.
+>
+> **Al terminar vas a poder** ubicar una idea actual sobre leyes de la historia dentro de su genealogía y reconocer las objeciones que ya arrastra.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 La idea de que la historia obedece a algún orden descubrible ha sido propuesta, ridiculizada y vuelta a proponer durante más de seis siglos. Un magistrado norteafricano del siglo XIV, un profesor de retórica napolitano, un astrónomo belga, un autodidacta inglés, un economista alemán exiliado, un meteorólogo cuáquero y un ecólogo de poblaciones han escrito, cada uno con sus herramientas, que detrás del desorden de los acontecimientos hay regularidades. Conocer esa secuencia tiene un valor práctico: **casi todos los errores de argumento disponibles hoy para un cliodinamista ya fueron cometidos por alguien, y casi todas las objeciones serias ya fueron formuladas**.
@@ -320,6 +330,20 @@ El informe del taller se evalúa con esta rúbrica:
 | Contenido prohibitivo | 25 % | Ninguna observación contraria | Una observación que contaría en contra | Anticipa la maniobra de rescate y la cierra |
 | Aplicación al episodio de 1640 | 15 % | Relato general | Cuatro lecturas diferenciadas | Ordenadas por exposición a refutación |
 | Control del anacronismo | 15 % | Convierte autores en contemporáneos | Distingue vocabularios | Discute la propia construcción genealógica |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - La pregunta por un orden en la historia tiene más de seis siglos.
+> - Decir que hay etapas obliga a poder identificarlas sin mirar cómo terminó todo.
+> - Un ciclo necesita algo que explique por qué vuelve a empezar.
+> - Una duración promedio no prueba que los Estados envejezcan.
+> - Que un clásico lo haya pensado antes no hace verdadera a la hipótesis.
+>
+> **Si te quedas con una sola idea:** los antecedentes ilustres te enseñan a argumentar mejor, pero no prueban nada.
+>
+> 💡 **Tip:** Arma una línea de tiempo simple a medida que lees, con un nombre y una idea por autor. Con eso no te pierdes.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

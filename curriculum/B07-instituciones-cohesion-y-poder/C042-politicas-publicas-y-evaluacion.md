@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C042](../../assets/diagramas/clases/C042.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De una pregunta que escuchas todo el tiempo en las noticias: el gobierno hizo algo y después pasó algo, ¿fue gracias a eso? La clase enseña a evaluar una política pública armando la cadena de pasos y buscando con qué compararla, con la expansión de la educación primaria en Chile como caso.
+>
+> **Piénsalo así.** Empiezas a tomar un jarabe y a la semana se te pasa el resfrío. ¿Fue el jarabe? Los resfríos se pasan solos en una semana. Para saberlo necesitarías a alguien parecido a ti, resfriado igual, que no lo haya tomado.
+>
+> **Al terminar vas a poder** diseñar la evaluación de una política: qué debía producir, con qué se compara y qué cosas tu análisis no puede asegurar.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Las clases anteriores del bloque separaron capacidad, legitimidad, élites, representación y conflicto. Esta los pone a trabajar juntos en la pregunta donde las ideas sobre el Estado se vuelven contrastables: un gobierno hizo algo, después ocurrió algo, ¿lo causó?
@@ -309,6 +319,20 @@ El plan de evaluación se evalúa con esta rúbrica:
 | Medición | 20 % | Usa la fuente del ejecutor | Fuente independiente | Analiza incentivos de quien registra |
 | Heterogeneidad y distribución | 15 % | Solo promedio | Prevé grupos | Incluye costos sobre quienes no eran el objetivo |
 | Criterio de fracaso | 15 % | Ausente | Declarado | Fijado con magnitud y plazo |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Inaugurar escuelas es un producto; que los niños aprendan es un resultado.
+> - Toda evaluación necesita imaginar qué habría pasado sin la política.
+> - Comparar antes y después engaña cuando las cosas ya venían cambiando.
+> - Una ley puede tardar años en aplicarse, y la fecha que importa es la de su aplicación.
+> - Un promedio puede esconder que a unos les fue bien y a otros mal.
+>
+> **Si te quedas con una sola idea:** para decir que una política funcionó tienes que poder decir qué habría pasado sin ella.
+>
+> 💡 **Tip:** Escribe la cadena en una línea (plata, escuela, maestro, asistencia, lectura) y pregúntate en qué eslabón se podría cortar.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

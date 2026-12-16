@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C049](../../assets/diagramas/clases/C049.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo escribir un argumento que da vueltas, de esos donde el efecto termina afectando a su propia causa. La herramienta es muy concreta: decir qué se acumula, qué entra, qué sale y en qué unidades. Es la base de todos los modelos del bloque.
+>
+> **Piénsalo así.** Piensa en una tina. El agua que hay dentro es lo acumulado; la llave es la entrada y el desagüe es la salida. Puedes cerrar la llave a la mitad y la tina seguir llenándose. Mucha discusión sobre deuda y déficit se enreda por no ver esa diferencia.
+>
+> **Al terminar vas a poder** tomar un argumento histórico con retroalimentación y decidir si se puede convertir en un modelo de cantidades acumuladas y flujos.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Buena parte de las explicaciones históricas interesantes tienen forma circular. El Estado recauda para pagar un ejército que le permite recaudar. Una élite que crece presiona por cargos, los cargos cuestan impuestos, los impuestos empobrecen a quienes producen y el empobrecimiento alimenta la clientela de las élites descontentas. Una ciudad atrae migrantes porque ofrece salarios altos y deja de ofrecerlos porque atrajo migrantes. En cada caso el efecto vuelve sobre la causa, y esa vuelta hace que el razonamiento verbal, que es lineal por construcción, se quede corto.
@@ -396,6 +406,20 @@ El entregable del taller se evalúa con esta rúbrica:
 | Implementación y pruebas | 25 % | El código no corre o no tiene pruebas | Corre con conservación y extremos | Las pruebas atraparon un error documentado |
 | Ficha de supuestos | 20 % | Incompleta o sin etiquetas | Toda ecuación etiquetada | Ordena los supuestos por su efecto sobre la conclusión |
 | Lectura histórica | 10 % | Atribuye el modelo al autor | Separa texto y modelo | Identifica qué se perdió en la traducción |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un stock es lo que se acumula: gente, plata en caja, soldados.
+> - Un flujo es la velocidad con que ese stock sube o baja.
+> - Un bucle es un camino por el que el efecto vuelve sobre la causa.
+> - Bajar el déficit no baja la deuda mientras siga habiendo déficit.
+> - Ponerle nombre a una variable en el código no significa que la hayas medido.
+>
+> **Si te quedas con una sola idea:** antes de opinar sobre un sistema, distingue lo que se acumula de lo que fluye.
+>
+> 💡 **Tip:** Ante cada cantidad, hazte la prueba de la foto: si detienes el tiempo, ¿sigue teniendo un valor? Si sí, es stock.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

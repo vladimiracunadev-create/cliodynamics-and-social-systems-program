@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C058](../../assets/diagramas/clases/C058.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo reaccionar cuando alguien te dice que su modelo predice rebeliones con 94 % de acierto. Ese número puede ser cierto y no significar nada. La clase te muestra las trampas más comunes y qué pedir antes de creer una predicción hecha con datos históricos.
+>
+> **Piénsalo así.** Si en tu ciudad casi nunca nieva, puedes anunciar todos los días «mañana no nieva» y acertar casi siempre. Serías un pronosticador con estupendas cifras y completamente inútil el único día que importaba.
+>
+> **Al terminar vas a poder** decidir si aceptas, matizas o rechazas una afirmación predictiva, reconocer cuándo al modelo se le coló la respuesta y distinguir predecir de explicar.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Un equipo entrena un clasificador sobre una base de datos de provincias coloniales y anuncia que predice con un 94 % de acierto dónde hubo rebeliones. La cifra puede ser verdadera y no significar nada. Si solo el 6 % de las provincias-año tuvo una rebelión, un programa que responda siempre «no» acierta el 94 %. Si entre las variables figura el gasto militar registrado ese mismo año, el modelo puede estar leyendo la respuesta. Si las provincias de prueba son vecinas inmediatas de las de entrenamiento, puede estar recordando en vez de generalizar. Ninguno de estos problemas se ve en la cifra.
@@ -360,6 +370,22 @@ El entregable del taller se evalúa con esta rúbrica:
 | Línea base y métricas | 20 % | Solo exactitud | Tasa base, precisión y exhaustividad | Añade Brier y desglose por subgrupo |
 | Ficha de modelo | 15 % | Genérica | Uso previsto y límites | Incluye usos desaconsejados con razones |
 | Reproducibilidad | 10 % | Resultados cambian entre corridas | Semilla fija | Semilla, versiones y un solo comando de ejecución |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Cuando el evento es raro, un porcentaje alto de aciertos puede no valer nada.
+> - Fuga de información es usar datos que no habrías tenido en el momento de predecir.
+> - Todo modelo se compara primero con un rival tonto, como repetir lo de siempre.
+> - Con datos de años, se entrena con el pasado y se prueba con lo que vino después.
+> - Que una variable sirva para predecir no significa que sea la causa.
+>
+> **Si te quedas con una sola idea:** antes de admirar un porcentaje de acierto, pregunta cuánto habría acertado alguien que no sabe nada.
+>
+> 💡 **Tip:** Para cada variable, hazte la pregunta: ¿esto se sabía en la fecha en que se hacía el pronóstico?
+>
+> 💡 **Tip:** No te trabes con los nombres de los algoritmos. Lo central de la clase es cómo se arma la prueba.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

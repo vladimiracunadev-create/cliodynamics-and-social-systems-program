@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C051](../../assets/diagramas/clases/C051.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De qué quiere decir que algo esté en equilibrio cuando dos cosas se influyen mutuamente. La clase hace tres preguntas: dónde se puede quedar quieto el sistema, qué pasa si lo empujas un poco y qué pasa en el camino de vuelta.
+>
+> **Piénsalo así.** Una bolita en el fondo de un plato hondo vuelve a su lugar si la tocas. La misma bolita en la punta de una pelota también puede estar quieta, pero al primer roce se va. Vistas en una foto, las dos están en equilibrio.
+>
+> **Al terminar vas a poder** tomar la frase «ese orden era estable» y convertirla en una afirmación que se pueda comprobar en un modelo y contrastar con la historia.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 «Equilibrio» es una de las palabras más cargadas de las ciencias sociales. Se habla de equilibrio de poder, de equilibrio fiscal, de equilibrio entre élites, de un orden que se mantuvo en equilibrio durante un siglo. En cada uso se sugiere algo distinto: que nada cambiaba, que las fuerzas se compensaban, que el sistema habría vuelto allí tras un golpe, o simplemente que el autor aprueba el estado de cosas. Esta clase separa esas afirmaciones, porque en un modelo son proposiciones diferentes que se demuestran de maneras diferentes.
@@ -399,6 +409,20 @@ El informe del taller se evalúa con esta rúbrica:
 | Clasificación | 25 % | Errónea o sin cálculo | Jacobiano y tipo correctos | Dos regímenes de parámetros comparados |
 | Tiempos | 15 % | No se calculan | Tiempo de retorno en años | Comparado con la frecuencia de perturbaciones |
 | Contraste empírico | 20 % | Se afirma estabilidad por duración | Propone una perturbación observable | Propone varias, en direcciones distintas |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un equilibrio es un punto donde nada cambia, para todas las variables a la vez.
+> - Puede ser estable (vuelve tras un empujón) o inestable (se aleja).
+> - No basta saber si vuelve: importa cuánto tarda.
+> - Un sistema estable puede agrandar un golpe durante un tiempo antes de absorberlo.
+> - Que un orden sea estable no significa que sea bueno.
+>
+> **Si te quedas con una sola idea:** estar quieto y ser estable son dos cosas distintas.
+>
+> 💡 **Tip:** Si las matrices te frenan, quédate primero con los dibujos del plano. Entiende hacia dónde apuntan las flechas y después vuelve a los autovalores.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

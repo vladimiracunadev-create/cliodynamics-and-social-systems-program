@@ -4,6 +4,16 @@
 
 [Volver al índice de casos](README.md) · [Volver al programa](../README.md)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De comparar cómo vivieron ocho países la crisis de los años ochenta. Vas a aplicarles exactamente la misma regla para medir cuánto cayó cada uno, cuándo tocó fondo y cuándo se recuperó, y ver si de verdad fue una misma crisis.
+>
+> **Piénsalo así.** Es como decir que todo el curso «tuvo gripe ese invierno». Cuando revisas, uno faltó unos días, otro estuvo en cama mucho tiempo y otro venía enfermo desde antes. El nombre común tapa historias distintas.
+>
+> **Al terminar vas a poder** definir una regla de comparación, aplicarla sin excepciones y comprobar cuánto cambian los resultados si la modificas.
+<!-- /intro -->
+
 ## La pregunta
 
 «La década perdida» nombra la crisis latinoamericana de los años ochenta como si fuera un solo acontecimiento con una sola duración. **Si mides con exactamente la misma regla a ocho países, ¿cuánto cayó cada uno, cuándo tocó fondo y cuántos años tardó en volver a donde estaba? ¿Fue una década?**
@@ -130,6 +140,20 @@ Chile: $1/(1-0{,}183) - 1 \approx 22{,}4\%$. Perú: $1/(1-0{,}329) - 1 \approx 4
 Valle en 2020 para los ocho. **En 2024 no habían recuperado su máximo Argentina (pico 2011), Bolivia (pico 2019) ni México (pico 2018).** Brasil lo recuperó en 2024 (pico 2013), Chile y Colombia en 2021, Perú y Uruguay en 2022. Pero el pico argentino es de 2011 y el brasileño de 2013: la regla les está atribuyendo a la pandemia estancamientos o recesiones que venían de antes. Es el mismo problema que tenía Perú con la ventana desde 1970, y la solución es la misma: estrechar la ventana del pico y reportar ambas versiones.
 
 </details>
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Escribes la regla de pico, valle y recuperación antes de mirar.
+> - La aplicas igual a los ocho países.
+> - Atacas la regla cambiando la ventana donde se busca el pico.
+> - Profundidad y duración de una caída son cosas distintas.
+> - Con pocos casos no puedes atribuir una recuperación a una política concreta.
+>
+> **Si te quedas con una sola idea:** un mismo nombre para una crisis no garantiza que haya sido la misma crisis.
+>
+> 💡 **Tip:** Mira la figura además de la tabla: la forma de cada caída cuenta cosas que cuatro números borran.
+<!-- /resumen -->
 
 ## Para seguir
 

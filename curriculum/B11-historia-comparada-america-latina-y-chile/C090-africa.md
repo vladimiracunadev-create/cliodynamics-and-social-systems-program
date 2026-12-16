@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C090](../../assets/diagramas/clases/C090.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De África en la larga duración, tratada por lo que sus sociedades hicieron y no por lo que les habría faltado. En muchas regiones lo escaso no era la tierra sino la gente, y eso cambia qué significa gobernar. La clase aborda también la trata de personas esclavizadas y cómo investigarla con rigor y con respeto.
+>
+> **Piénsalo así.** Piensa en reconstruir qué pasó en una familia teniendo solo los papeles que guardó quien le cobraba. Habría fechas y montos valiosos, y faltaría casi todo lo que la familia habría contado. Además, sus palabras para describirla no tendrían por qué ser las tuyas.
+>
+> **Al terminar vas a poder** formular hipótesis sobre formación estatal y efectos de la trata, cuidando de dónde vienen las fuentes, con qué denominador se calcula y con qué palabras se escribe.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Durante mucho tiempo, África entró en la historia comparada del Estado como respuesta a la pregunta «qué faltó». Esta clase la trata como lo que es: un continente con una variedad de soluciones al problema del bloque —imperios sahelianos sostenidos por el control de rutas, reinos de sabana y de bosque, ciudades-Estado costeras, sociedades densas sin gobierno central— y sometido, además, durante siglos a una economía de captura y venta de personas que alteró el valor relativo de cada solución.
@@ -292,6 +302,22 @@ El informe de auditoría se evalúa con esta rúbrica:
 | Identificación | 20 % | No la discute | Evalúa la exclusión | Propone placebo ejecutable |
 | Uso de historiografía africana | 15 % | Ausente | Incorpora Austin u otra | Contrasta corpus de fuentes distintos |
 | Lenguaje y calibración | 15 % | Eufemismos o causalidad fuerte | Preciso | Párrafo final utilizable en docencia |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - África no es un caso: el Sahel, las tierras altas etíopes o la costa suajili plantean problemas distintos.
+> - Donde sobraba tierra y faltaba gente, el poder se medía en buena parte por las personas que dependían de uno.
+> - Gobernar lejos cuesta según caminos, ríos, animales y enfermedades, más que según los kilómetros.
+> - Gran parte de las fuentes sobre la trata la produjeron quienes compraban.
+> - Entre la trata y el presente pasaron siglos de historia que no se pueden saltar.
+>
+> **Si te quedas con una sola idea:** cómo se gobierna depende de qué es lo escaso, y cómo se investiga depende de quién escribió las fuentes.
+>
+> 💡 **Tip:** En cada cifra, pregunta si viene de registros o de una extrapolación: no valen lo mismo.
+>
+> 💡 **Tip:** Cuida el vocabulario al tomar apuntes. Se habla de personas esclavizadas, sin copiar el lenguaje de los libros de carga.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

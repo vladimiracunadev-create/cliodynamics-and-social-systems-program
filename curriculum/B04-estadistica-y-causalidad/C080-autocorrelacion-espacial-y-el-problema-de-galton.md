@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C080](../../assets/diagramas/clases/C080.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De un supuesto que se cuela fácil: tratar cada caso como si fuera independiente. Si doce pueblos vecinos hacen lo mismo en la misma primavera, puede que no tengas doce pruebas sino una sola que se contagió o que tuvo una causa común.
+>
+> **Piénsalo así.** Si diez amigos te recomiendan la misma serie, parece mucha evidencia de que es buena. Pero si los diez la vieron porque uno la puso en el grupo de WhatsApp, en el fondo tienes una recomendación repetida diez veces.
+>
+> **Al terminar vas a poder** reconocer el problema de Galton, preguntar cuántos casos independientes hay de verdad y distinguir contagio de una causa compartida.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Esta es la última clase del bloque, y le toca el supuesto que hemos dejado pasar en todas las anteriores. Cuando contamos treinta villas, hicimos como si fueran treinta testimonios. Pero las villas comparten la misma sequía, compran en el mismo mercado, leen los mismos bandos y se enteran en tres días de que en la villa de al lado la gente asaltó la alhóndiga y el cabildo cedió. Si doce villas vecinas se amotinan la misma primavera, ¿hemos observado doce motines o uno que se contagió?
@@ -352,6 +362,20 @@ El análisis integrador del taller se evalúa con esta rúbrica:
 | Validación temporal | 25 % | Partición aleatoria | Origen móvil con líneas de base | Análisis dejando fuera cada episodio |
 | Dependencia espacial | 20 % | No se examina | I de Moran de residuos | Conclusión bajo dos alcances o dos matrices |
 | Amenazas y lenguaje | 20 % | Verbos causales | Amenazas pertinentes | Propone el diseño que permitiría hablar de causas |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Los casos cercanos o conectados se parecen, y eso reduce la información real.
+> - El número de filas no es el número de veces que la historia hizo la prueba.
+> - Decir quién cuenta como vecino de quién es un supuesto que hay que justificar.
+> - Que los vecinos se parezcan no prueba contagio: puede haber un golpe común a todos.
+> - Corregir los márgenes de error no corrige una causa regional omitida.
+>
+> **Si te quedas con una sola idea:** doce vecinos diciendo lo mismo pueden ser un solo testigo.
+>
+> 💡 **Tip:** Antes de impresionarte con el tamaño de una muestra, pregunta cuántas regiones o episodios distintos hay.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

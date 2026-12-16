@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C095](../../assets/diagramas/clases/C095.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De cómo se pasan las costumbres, normas y técnicas de unas personas a otras. El bloque se pregunta por qué cooperan sociedades de millones de desconocidos, y esta clase pone la primera pieza: mucho de lo que hacemos lo aprendemos de otros, y importa de quién y de qué manera.
+>
+> **Piénsalo así.** Piensa en cómo tomas el té o el mate. Algo lo sacaste de tu casa, algo de una profesora o un jefe y algo de tus amigos. Y quizá haces una cosa solo porque «todos la hacen». Son canales distintos, y cada uno propaga a su ritmo.
+>
+> **Al terminar vas a poder** distinguir por qué vías se transmite una conducta y explicar por qué una curva de adopción que parece contagio puede no serlo.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 El bloque B13 se organiza alrededor de una pregunta que parece ingenua y no lo es: **¿por qué cooperan sociedades de millones de personas?** Un contribuyente en Arica financia un hospital en Punta Arenas que probablemente nunca pisará; un conductor se detiene ante un semáforo a las cuatro de la mañana; decenas de miles de funcionarios aplican reglas escritas por gente que ya murió. Ninguna explicación basada solo en el parentesco o en la reciprocidad cara a cara alcanza para esa escala. La familia de respuestas que estudia este bloque sostiene que una parte del asunto está en que los seres humanos heredan conductas, normas y técnicas por aprendizaje social, y que esa herencia tiene una dinámica propia.
@@ -372,6 +382,22 @@ El producto del taller se evalúa con esta rúbrica:
 | Vínculo con fuentes | 20 % | Fuentes genéricas | Fuente identificable por variable | Discute quién produjo la fuente y qué no pudo registrar |
 | Tablas ficticias | 15 % | Solo casos favorables | Favorables y contrarios | Los contrarios corresponden a un rival concreto |
 | Poder y coerción | 10 % | Ausentes | Mencionados | Incorporados como variable del diseño |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Un rasgo cultural es algo que afecta la conducta y que se aprende de otras personas.
+> - Se puede aprender de los padres, de adultos o maestros, o de los pares.
+> - Conformismo, en sentido técnico, es seguir a la mayoría más de lo que su tamaño explicaría.
+> - Una curva de adopción en forma de S no prueba que la gente se haya copiado.
+> - Que una práctica haya durado mucho no demuestra que sirviera para algo.
+>
+> **Si te quedas con una sola idea:** para explicar por qué una costumbre se extendió hay que mostrar quién la aprendió de quién.
+>
+> 💡 **Tip:** Ten en mente una costumbre tuya y pásala por cada concepto a medida que aparece.
+>
+> 💡 **Tip:** Deja el código para la segunda lectura; la idea se entiende primero con palabras.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 

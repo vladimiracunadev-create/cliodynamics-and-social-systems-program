@@ -13,6 +13,16 @@
 
 ![Mapa de la clase C088](../../assets/diagramas/clases/C088.svg)
 
+<!-- intro -->
+> ### 👋 Antes de empezar
+>
+> **De qué se trata.** De la promesa de anticipar una guerra civil con un par de años de ventaja, y de lo fácil que es engañarse intentándolo. Toma lo que viste sobre predicción y lo aplica a un tema donde los casos son pocos, se arrastran en el tiempo y se registran tarde.
+>
+> **Piénsalo así.** Piensa en un sismógrafo que solo suena cuando el temblor ya lleva un minuto. Acertaría siempre que dice «está temblando» y no serviría de nada como alarma. Avisar antes y constatar después son trabajos distintos.
+>
+> **Al terminar vas a poder** revisar un estudio que promete alerta temprana de conflictos y armar la lista de comprobaciones que dicen cuánto de su resultado te puedes creer.
+<!-- /intro -->
+
 ## 🎯 Propósito
 
 Pocas promesas de la ciencia social computacional son tan atractivas como anticipar una guerra civil. Si se pudiera señalar con dos años de ventaja qué países tienen riesgo alto, cambiarían la diplomacia preventiva, la asignación de ayuda humanitaria y la preparación de sistemas de refugio. Y pocas tareas son tan propicias al autoengaño: el evento es raro, persiste en el tiempo una vez que comienza, se contagia en el espacio, se registra con retraso y se codifica por personas que conocen cómo terminó la historia.
@@ -368,6 +378,22 @@ El informe del taller se evalúa con esta rúbrica:
 | Línea base y resultado | 20 % | Acepta incidencia sin comentario | Exige evaluación sobre inicios | Propone línea base exigente para inicios |
 | Recomendación | 15 % | Rechazo o aceptación sin condiciones | Revisión con solicitudes | Declara qué resultado cambiaría la recomendación |
 | Consideración de usos | 10 % | Ausente | Menciona riesgos | Propone resolución, exclusiones y gobernanza |
+
+<!-- resumen -->
+> ### 🎒 En pocas palabras
+>
+> - Que empiece un conflicto y que haya un conflicto son preguntas distintas.
+> - Decir «el próximo año será como este» es un rival muy difícil de superar.
+> - Barajar los años al azar le permite al modelo entrenar con el futuro.
+> - Variables como refugiados o gasto militar pueden ser consecuencias de la guerra que ya viene.
+> - Con muy pocos casos, una diferencia entre modelos puede ser pura suerte.
+>
+> **Si te quedas con una sola idea:** un modelo que reconoce guerras en curso no ha demostrado que pueda anticipar ninguna.
+>
+> 💡 **Tip:** Cuando leas «alerta temprana», busca si evaluaron inicios o solo presencia de conflicto.
+>
+> 💡 **Tip:** Te conviene tener fresca la clase C058: esta es la misma idea en un terreno más difícil.
+<!-- /resumen -->
 
 ## 📗 Lecturas y fuentes
 
