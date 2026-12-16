@@ -8,9 +8,10 @@ MIN_WORDS = 5000
 def check(c):
     p = ROOT/c["path"]
     if not p.exists(): return 0, ["no existe"]
-    t = p.read_text(encoding="utf-8"); e = []
+    t = re.sub(r"<!-- nav -->.*?<!-- /nav -->\n\n", "", p.read_text(encoding="utf-8"), flags=re.S); e = []
     prose = re.sub(r"```.*?```", "", t, flags=re.S)
-    n = len(re.findall(r"[^\W_]+(?:[-'’.,][^\W_]+)*", prose))
+    body = prose.split("## 🔗 Navegación")[0]
+    n = len(re.findall(r"[^\W_]+(?:[-'’.,][^\W_]+)*", body))
     if n < MIN_WORDS: e.append(f"{n} palabras (< {MIN_WORDS})")
     if re.findall(r"^## (.+)$", prose, re.M) != SECTIONS: e.append("secciones ## distintas del estándar o desordenadas")
     if not t.startswith(f"# {c['id']} · "): e.append("título sin ID")
@@ -32,7 +33,7 @@ def check(c):
             if r.returncode: e.append(f"python #{i} falla: {r.stderr.strip()[-300:]}")
         except subprocess.TimeoutExpired: e.append(f"python #{i} excede 30 s")
     for link in re.findall(r"\]\(([^)\s]+)\)", prose):
-        if link.startswith(("http://","https://","#")) or link.endswith(".svg") or link == "README.md": continue
+        if link.startswith(("http://","https://","#")) or link.endswith((".svg","README.md","INDEX.md")) or re.search(r"/C\d{3}-[^/]+\.md$", link): continue
         if not (p.parent/link.split("#")[0]).exists(): e.append(f"enlace roto: {link}")
     s = ROOT/f"assets/diagramas/specs/{c['id']}.json"
     try:

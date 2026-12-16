@@ -1,32 +1,78 @@
 """Regenera curriculum/INDEX.md, el README de cada bloque y knowledge/corpus.jsonl desde el manifiesto."""
-import json
+import json, re
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 M = json.loads((ROOT/"curriculum/manifest.json").read_text(encoding="utf-8"))
 PUB = json.loads((ROOT/"curriculum/estado.json").read_text(encoding="utf-8"))["publicados"]
 def write(p, t): (ROOT/p).write_text(t, encoding="utf-8")
-idx = [f"# Malla del programa\n\n**{len(M['blocks'])} bloques · {len(M['classes'])} clases.** Cada clase publicada supera las 5.000 palabras e incluye dos diagramas SVG, ejemplo trabajado, práctica en código, ejercicios con solución y fuentes. Ver el [estándar de clase](../docs/ESTANDAR_DE_CLASE.md).\n"]
+idx = [f"# Malla del programa\n\n**{len(M['blocks'])} bloques · {len(M['classes'])} clases.** [← README principal](../README.md) · [Rutas de aprendizaje](../docs/RUTAS_DE_APRENDIZAJE.md) · [Guía del estudiante](../docs/GUIA_DEL_ESTUDIANTE.md)\n"]
 for b in M["blocks"]:
     cs = [c for c in M["classes"] if c["block"] == b["id"]]
-    idx.append(f"\n## [{b['id']} · {b['title']}]({b['dir']}/README.md)\n\n**Caso conductor:** {b['case']}\n\n")
+    idx.append(f"\n## [{b['id']} · {b['title']}]({b['dir']}/README.md)\n\n**Caso del bloque:** {b['case']}\n\n")
     pub = b["id"] in PUB
     idx += [f"- [{c['id']} · {c['title']}]({c['path'].removeprefix('curriculum/')})\n" if pub else f"- {c['id']} · {c['title']} — 🚧 en desarrollo\n" for c in cs]
-    rows = "".join(f"| {c['id']} | " + (f"[{c['title']}]({Path(c['path']).name})" if pub else f"{c['title']} 🚧") + " |\n" for c in cs)
-    write(f"curriculum/{b['dir']}/README.md", f"""# {b['id']} · {b['title']}
+    D = json.loads((ROOT/"curriculum/bloques.json").read_text(encoding="utf-8"))[b["id"]]
+    def row(c):
+        if not pub: return f"| {c['id']} | {c['title']} | 🚧 en desarrollo |\n"
+        ev = re.search(r"Estado de la evidencia:\*\* `(\w+)`", (ROOT/c["path"]).read_text(encoding="utf-8"))
+        return f"| {c['id']} | [{c['title']}]({Path(c['path']).name}) | `{ev.group(1)}` |\n"
+    rows = "".join(row(c) for c in cs)
+    k = M["blocks"].index(b)
+    prv = f"[← {M['blocks'][k-1]['id']} · {M['blocks'][k-1]['title']}](../{M['blocks'][k-1]['dir']}/README.md)" if k else "Inicio"
+    nxt = f"[{M['blocks'][k+1]['id']} · {M['blocks'][k+1]['title']} →](../{M['blocks'][k+1]['dir']}/README.md)" if k+1 < len(M["blocks"]) else "Fin del programa"
+    nav = f"| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |\n|:--|:--:|--:|\n| {prv} | [Malla](../INDEX.md) · [README principal](../../README.md) | {nxt} |"
+    ps = "\n\n".join(D["trata"])
+    res = "\n".join(f"{n}. {x}" for n, x in enumerate(D["resultados"], 1))
+    rie = "\n".join(f"- {x}" for x in D["riesgos"])
+    write(f"curriculum/{b['dir']}/README.md", f"""{nav}
+
+# {b['id']} · {b['title']}
+
+> *{D['lema']}*
+
+**{len(cs)} clases** · {'✅ publicado' if pub else '🚧 en desarrollo'} · [Laboratorio](../../labs/{b['id']}.md) · [Notebook](../../notebooks/{b['id']}.ipynb)
+
+## 🎯 De qué trata este bloque
+
+{ps}
+
+## 🏛️ Caso del bloque
+
+> {b['case']}
+
+## 📚 Al terminar podrás
+
+{res}
+
+## 🗺️ Mapa del bloque
 
 ![Mapa del bloque {b['id']}](../../assets/diagramas/bloques/{b['id']}.svg)
 
-**Caso conductor:** {b['case']}
+## 📋 Las {len(cs)} clases
 
-**{len(cs)} clases** · [Laboratorio {b['id']}](../../labs/{b['id']}.md) · [Notebook](../../notebooks/{b['id']}.ipynb) · [Malla completa](../INDEX.md)
+| ID | Clase | Evidencia |
+|---|---|---|
+{rows}
+Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_DE_EVIDENCIA.md).
 
-| ID | Clase |
-|---|---|
-{rows}""")
+## ⚠️ Riesgos característicos
+
+{rie}
+
+## ✅ Para dar el bloque por cerrado
+
+- [ ] Leíste las clases y resolviste los ejercicios antes de abrir las soluciones
+- [ ] Corriste el [laboratorio {b['id']}](../../labs/{b['id']}.md) y cambiaste al menos un supuesto
+- [ ] **Producto:** {D['cierre']}
+
+---
+
+{nav}
+""")
 write("curriculum/INDEX.md", "".join(idx))
 n = sum(c["block"] in PUB for c in M["classes"])
 table = "".join(f"| {b['id']} | [{b['title']}](curriculum/{b['dir']}/README.md) | {sum(c['block']==b['id'] for c in M['classes'])} | {'✅ publicado' if b['id'] in PUB else '🚧 en desarrollo'} |\n" for b in M["blocks"])
-write("README.md", (ROOT/"docs/README.plantilla.md").read_text(encoding="utf-8").replace("{{N}}", str(n)).replace("{{B}}", str(len(PUB))).replace("{{TABLA}}", table))
+write("README.md", (ROOT/"scripts/README.plantilla.md").read_text(encoding="utf-8").replace("{{N}}", str(n)).replace("{{B}}", str(len(PUB))).replace("{{TABLA}}", table))
 with (ROOT/"knowledge/corpus.jsonl").open("w", encoding="utf-8") as f:
     for c in M["classes"]:
         p = ROOT/c["path"]

@@ -1,3 +1,9 @@
+<!-- nav -->
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C115 · Desastres, terremotos y capacidad estatal en Chile 🚧](../B15-clima-ecologia-y-energia/README.md) | [Bloque B16](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C117 · Orígenes coloniales del desarrollo: Acemoglu, Johnson, Robinson y Albouy →](../B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md) |
+<!-- /nav -->
+
 # C116 · Dioses moralizantes: publicación, retractación y debate
 
 > **Bloque:** [B16 · Replicaciones y controversias](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
@@ -377,5 +383,6 @@ El dictamen del taller se evalúa con esta rúbrica:
 
 ## 🔗 Navegación
 
-- [Volver al bloque B16 · Replicaciones y controversias](README.md)
-- [Índice general del programa](../INDEX.md)
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C115 · Desastres, terremotos y capacidad estatal en Chile 🚧](../B15-clima-ecologia-y-energia/README.md) | [Bloque B16](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C117 · Orígenes coloniales del desarrollo: Acemoglu, Johnson, Robinson y Albouy →](../B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md) |

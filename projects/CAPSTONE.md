@@ -1,5 +1,7 @@
 # Proyecto integrador (30 horas)
 
+[← README principal](../README.md) · [Malla](../curriculum/INDEX.md) · [Bloque B12](../curriculum/B12-investigacion-y-proyecto-integrador/README.md)
+
 ## Opción A: laboratorio reproducible con panel sintético
 Pregunta: ¿los indicadores materiales y fiscales ficticios complementan la persistencia para estimar el siguiente paso de una puntuación artificial? No extrapolar a países reales. Define hipótesis antes de ejecutar; usa entrenamiento pasos 1–40 y prueba 41–59, objetivos hasta paso 60. Compara MAE global y por unidad, revisa sensibilidad a pesos, incertidumbre y posibles mecanismos. Presenta resultados negativos si corresponde.
 
@@ -17,7 +19,7 @@ Elige tres indicadores agregados de fuentes oficiales: desocupación, participac
 | Criterio | Puntos | Evidencia |
 |---|---:|---|
 | Pregunta y marco histórico | 15 | Hipótesis rival y alcance |
-| Fuente, calidad, licencia | 20 | Diccionario, manifest, faltantes |
+| Fuente, calidad, licencia | 20 | Diccionario, inventario, faltantes |
 | Método y supuestos | 20 | Código legible, fórmulas y justificación |
 | Validación y sensibilidad | 20 | Baseline, corte, límites |
 | Reproducibilidad | 15 | Instrucciones, parámetros, pruebas |

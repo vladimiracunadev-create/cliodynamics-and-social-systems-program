@@ -6,7 +6,7 @@ La carpeta está vacía intencionalmente. No todas las fuentes permiten redistri
 
 `uv run python scripts/fetch_world_bank.py --country CHL --indicator SP.POP.TOTL --start 1990 --end 2024`
 
-Prueba también PER y MEX. Indicadores disponibles: población total, PIB per cápita real (NY.GDP.PCAP.KD) y desocupación modelada (SL.UEM.TOTL.ZS, distinta de la medición oficial INE). Los valores ausentes quedan vacíos. El script conserva JSON y metadatos; requiere red y puede fallar si el servicio no responde. Ver documentación S07 en docs/FUENTES.md.
+Prueba también PER y MEX. Indicadores disponibles: población total, PIB per cápita real (NY.GDP.PCAP.KD) y desocupación modelada (SL.UEM.TOTL.ZS, distinta de la medición oficial INE). Los valores ausentes quedan vacíos. El script conserva JSON y metadatos; requiere red y puede fallar si el servicio no responde.
 
 ## Importación manual
 

@@ -1,10 +1,10 @@
 # Malla del programa
 
-**16 bloques · 120 clases.** Cada clase publicada supera las 5.000 palabras e incluye dos diagramas SVG, ejemplo trabajado, práctica en código, ejercicios con solución y fuentes. Ver el [estándar de clase](../docs/ESTANDAR_DE_CLASE.md).
+**16 bloques · 120 clases.** [← README principal](../README.md) · [Rutas de aprendizaje](../docs/RUTAS_DE_APRENDIZAJE.md) · [Guía del estudiante](../docs/GUIA_DEL_ESTUDIANTE.md)
 
 ## [B01 · Fundamentos y epistemología](B01-fundamentos-y-epistemologia/README.md)
 
-**Caso conductor:** ¿Puede explicarse cuantitativamente la crisis general del siglo XVII?
+**Caso del bloque:** ¿Puede explicarse cuantitativamente la crisis general del siglo XVII?
 
 - C001 · Introducción a la cliodinámica — 🚧 en desarrollo
 - C002 · Historia, cliometría y ciencias sociales — 🚧 en desarrollo
@@ -16,7 +16,7 @@
 
 ## [B02 · Fuentes, historia y datos](B02-fuentes-historia-y-datos/README.md)
 
-**Caso conductor:** Reconstruir la población y el tributo de los Andes centrales entre fuentes coloniales
+**Caso del bloque:** Reconstruir la población y el tributo de los Andes centrales entre fuentes coloniales
 
 - C007 · Fuentes primarias y secundarias — 🚧 en desarrollo
 - C008 · Seshat y codificación histórica — 🚧 en desarrollo
@@ -28,7 +28,7 @@
 
 ## [B03 · Matemáticas para sistemas sociales](B03-matematicas-para-sistemas-sociales/README.md)
 
-**Caso conductor:** Una ciudad ficticia, Puerto Ejemplo, medida durante dos siglos
+**Caso del bloque:** Una ciudad ficticia, Puerto Ejemplo, medida durante dos siglos
 
 - C013 · Magnitudes, tasas y unidades — 🚧 en desarrollo
 - C014 · Crecimiento exponencial — 🚧 en desarrollo
@@ -41,7 +41,7 @@
 
 ## [B04 · Estadística y causalidad](B04-estadistica-y-causalidad/README.md)
 
-**Caso conductor:** ¿Predice el precio del trigo los motines de subsistencia? (datos sintéticos)
+**Caso del bloque:** ¿Predice el precio del trigo los motines de subsistencia? (datos sintéticos)
 
 - C019 · Estadística descriptiva — 🚧 en desarrollo
 - C020 · Correlación y covarianza — 🚧 en desarrollo
@@ -56,7 +56,7 @@
 
 ## [B05 · Demografía y condiciones materiales](B05-demografia-y-condiciones-materiales/README.md)
 
-**Caso conductor:** La transición demográfica chilena desde el siglo XIX
+**Caso del bloque:** La transición demográfica chilena desde el siglo XIX
 
 - C025 · Demografía histórica — 🚧 en desarrollo
 - C026 · Estructura por edades — 🚧 en desarrollo
@@ -67,7 +67,7 @@
 
 ## [B06 · Economía histórica y fragilidad fiscal](B06-economia-historica-y-fragilidad-fiscal/README.md)
 
-**Caso conductor:** El ciclo del salitre y la dependencia fiscal chilena
+**Caso del bloque:** El ciclo del salitre y la dependencia fiscal chilena
 
 - C031 · PIB, productividad y nivel de vida — 🚧 en desarrollo
 - C032 · Inflación y salarios reales — 🚧 en desarrollo
@@ -79,7 +79,7 @@
 
 ## [B07 · Instituciones, cohesión y poder](B07-instituciones-cohesion-y-poder/README.md)
 
-**Caso conductor:** La construcción del Estado chileno en el siglo XIX en perspectiva comparada
+**Caso del bloque:** La construcción del Estado chileno en el siglo XIX en perspectiva comparada
 
 - C037 · Estado, instituciones y capacidad — 🚧 en desarrollo
 - C038 · Legitimidad, confianza y cohesión — 🚧 en desarrollo
@@ -90,7 +90,7 @@
 
 ## [B08 · Teoría estructural-demográfica](B08-teoria-estructural-demografica/README.md)
 
-**Caso conductor:** Inglaterra y Francia modernas como prueba de la teoría estructural-demográfica
+**Caso del bloque:** Inglaterra y Francia modernas como prueba de la teoría estructural-demográfica
 
 - C043 · Teoría estructural-demográfica — 🚧 en desarrollo
 - C044 · Potencial de movilización popular — 🚧 en desarrollo
@@ -104,7 +104,7 @@
 
 ## [B09 · Dinámica de sistemas y simulación](B09-dinamica-de-sistemas-y-simulacion/README.md)
 
-**Caso conductor:** Construir, romper y calibrar un modelo de ciclo secular
+**Caso del bloque:** Construir, romper y calibrar un modelo de ciclo secular
 
 - C049 · Dinámica de sistemas — 🚧 en desarrollo
 - C050 · Ecuaciones diferenciales y Euler — 🚧 en desarrollo
@@ -118,7 +118,7 @@
 
 ## [B10 · Agentes, redes e inteligencia artificial](B10-agentes-redes-e-inteligencia-artificial/README.md)
 
-**Caso conductor:** Un laboratorio de sociedad artificial auditable
+**Caso del bloque:** Un laboratorio de sociedad artificial auditable
 
 - C055 · Modelos basados en agentes — 🚧 en desarrollo
 - C056 · Redes y difusión — 🚧 en desarrollo
@@ -131,7 +131,7 @@
 
 ## [B11 · Historia comparada, América Latina y Chile](B11-historia-comparada-america-latina-y-chile/README.md)
 
-**Caso conductor:** La misma pregunta (capacidad fiscal y orden) en regiones distintas
+**Caso del bloque:** La misma pregunta (capacidad fiscal y orden) en regiones distintas
 
 - C061 · Civilizaciones antiguas y surgimiento estatal — 🚧 en desarrollo
 - C062 · Imperios, transformaciones y resiliencia — 🚧 en desarrollo
@@ -147,7 +147,7 @@
 
 ## [B12 · Investigación y proyecto integrador](B12-investigacion-y-proyecto-integrador/README.md)
 
-**Caso conductor:** Una investigación completa, de la pregunta a la defensa
+**Caso del bloque:** Una investigación completa, de la pregunta a la defensa
 
 - C067 · Pregunta, revisión sistemática y protocolo — 🚧 en desarrollo
 - C068 · Diseño y construcción del dataset — 🚧 en desarrollo
@@ -158,7 +158,7 @@
 
 ## [B13 · Evolución cultural y selección multinivel](B13-evolucion-cultural-y-seleccion-multinivel/README.md)
 
-**Caso conductor:** ¿Por qué cooperan sociedades de millones de personas?
+**Caso del bloque:** ¿Por qué cooperan sociedades de millones de personas?
 
 - C095 · Herencia cultural y modelos de transmisión — 🚧 en desarrollo
 - C096 · La ecuación de Price y la selección multinivel — 🚧 en desarrollo
@@ -170,7 +170,7 @@
 
 ## [B14 · Guerra, revolución y colapso](B14-guerra-revolucion-y-colapso/README.md)
 
-**Caso conductor:** Las independencias hispanoamericanas como guerra, revolución y colapso imperial
+**Caso del bloque:** Las independencias hispanoamericanas como guerra, revolución y colapso imperial
 
 - C102 · Medir la guerra: bases de datos y conteo de muertes — 🚧 en desarrollo
 - C103 · La distribución de tamaños de las guerras — 🚧 en desarrollo
@@ -183,7 +183,7 @@
 
 ## [B15 · Clima, ecología y energía](B15-clima-ecologia-y-energia/README.md)
 
-**Caso conductor:** La Pequeña Edad de Hielo y las megasequías de Chile central
+**Caso del bloque:** La Pequeña Edad de Hielo y las megasequías de Chile central
 
 - C110 · Paleoclima y reconstrucción ambiental — 🚧 en desarrollo
 - C111 · Trampas maltusianas y la respuesta de Boserup — 🚧 en desarrollo
@@ -194,7 +194,7 @@
 
 ## [B16 · Replicaciones y controversias](B16-replicaciones-y-controversias/README.md)
 
-**Caso conductor:** Auditar cinco resultados famosos como si fuésemos árbitros
+**Caso del bloque:** Auditar cinco resultados famosos como si fuésemos árbitros
 
 - [C116 · Dioses moralizantes: publicación, retractación y debate](B16-replicaciones-y-controversias/C116-dioses-moralizantes.md)
 - [C117 · Orígenes coloniales del desarrollo: Acemoglu, Johnson, Robinson y Albouy](B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md)

@@ -1,19 +1,25 @@
-# Arquitectura modular
+# Arquitectura
 
-Diseño local-first y reproducible, sin servicios externos obligatorios.
+[← README principal](../README.md)
+
+Repositorio estático, sin servicios ni backend. Todo se lee en GitHub y se ejecuta en local.
 
 ![Diagrama de arquitectura](../diagrams/architecture.svg)
 
-## Capas
-1. **Currículo:** clases, índices de navegación y manifiesto con identificadores estables.
-2. **Evidencia:** datos sintéticos originales separados de fuentes externas; registro de licencias, código de fuente, versión, raw y datos derivados.
-3. **Modelo:** funciones matemáticas puras en src/cliodynamics/models.py. Índices educativos, no ecuaciones oficiales de la teoría estructural-demográfica.
-4. **Experimentos:** un runner Python y 12 guías/notebooks consumen datos y funciones. Script R base cubre prácticas seleccionadas.
-5. **Salidas:** gráficos PNG y métricas, almacenados en outputs/ ignorado por Git; no alertas automáticas ni datos personales.
-6. **Calidad:** unittest, validación del currículo, regeneración determinista, CI, revisión de fuentes y casos límite.
+| Capa | Dónde | Qué contiene |
+|---|---|---|
+| Currículo | `curriculum/` | `manifest.json` (bloques y clases), `bloques.json` (explicación pedagógica), `estado.json` (qué está publicado) y las clases |
+| Diagramas | `assets/diagramas/` | Fichas JSON en `specs/` y los SVG generados desde ellas |
+| Práctica | `labs/`, `notebooks/`, `projects/` | 16 laboratorios, 16 notebooks y el capstone |
+| Modelos | `src/`, `tests/` | Funciones matemáticas y sus pruebas |
+| Datos | `data/` | Panel sintético; los datos externos no se versionan |
+| Procedencia | `sources/` | Resultado del cotejo bibliográfico |
+| Herramientas | `scripts/` | Generadores de diagramas, navegación e índices; validadores |
 
-## Flujo de actualización de evidencias reales
-Adquirir bajo términos aplicables → almacenar raw + hash → validar esquema, unidad, claves y cobertura → transformar a panel derivado versionado → análisis descriptivo → validación temporal → revisión humana → informe. No mezclar con dataset sintético.
+## Qué se genera
+- `scripts/generate_diagrams.py`: SVG de clases, mapas de bloque y portada.
+- `scripts/build_nav.py`: navegación anterior/siguiente en las clases.
+- `scripts/build_indexes.py`: README principal, malla, README de bloques y `knowledge/corpus.jsonl`.
 
-## Compatibilidad y extensiones
-Python 3.11+, uv recomendado, R base opcional, Jupyter/Colab. El módulo matemático central usa biblioteca estándar. Extensiones posibles: conectores oficiales adicionales, parquet/SQLite, simulación ABM avanzada, visualización web y embeddings locales. Añadir sin romper IDs ni archivos existentes; requiere pruebas y nuevas versiones. No se implementa un backend web ni un agente autónomo en 0.1.0.
+## Qué se comprueba en CI
+Pruebas unitarias, estructura del repositorio, cada clase publicada (secciones, extensión, fuentes, diagramas y ejecución de su código) y los 16 laboratorios.

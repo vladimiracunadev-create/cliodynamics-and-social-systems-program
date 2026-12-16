@@ -1,3 +1,9 @@
+<!-- nav -->
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C119 · ¿Ha disminuido la violencia? Pinker, Cirillo y Taleb y sus críticos](../B16-replicaciones-y-controversias/C119-ha-disminuido-la-violencia-pinker-cirillo-y-taleb-y-sus-criticos.md) | [Bloque B16](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | Fin del programa |
+<!-- /nav -->
+
 # C120 · Complejidad social en una dimensión: el componente principal de Seshat
 
 > **Bloque:** [B16 · Replicaciones y controversias](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
@@ -51,7 +57,7 @@ Recibes un manuscrito con la siguiente frase en el resumen: «El primer componen
 
 Ninguno de los tres experimentos demuestra que el resultado de 2018 sea un artefacto. Los autores conocían estos problemas y trataron varios: usaron imputación múltiple, examinaron la capacidad predictiva entre regiones y sostuvieron que la estructura se repite en áreas del mundo con historias ampliamente independientes. Lo que los experimentos muestran es que **la cifra de tres cuartas partes, por sí sola, no discrimina entre la tesis interesante y varias tesis triviales**. El trabajo de arbitraje consiste en identificar qué análisis adicional sí discrimina.
 
-El caso conductor del bloque nos ha pedido auditar cinco resultados famosos como si fuésemos árbitros. Este último tiene una particularidad: es probable que sea en buena medida correcto en su parte descriptiva y discutible en su parte interpretativa. Aprender a escribir ese dictamen, que no es ni aceptación ni demolición, es el objetivo final.
+En este bloque hemos auditado cinco resultados famosos como si fuésemos árbitros. Este último tiene una particularidad: es probable que sea en buena medida correcto en su parte descriptiva y discutible en su parte interpretativa. Aprender a escribir ese dictamen, que no es ni aceptación ni demolición, es el objetivo final.
 
 ## 🧩 Conceptos clave
 
@@ -378,5 +384,6 @@ El dictamen final del taller se evalúa con esta rúbrica:
 
 ## 🔗 Navegación
 
-- [Volver al bloque B16 · Replicaciones y controversias](README.md)
-- [Índice general del programa](../INDEX.md)
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C119 · ¿Ha disminuido la violencia? Pinker, Cirillo y Taleb y sus críticos](../B16-replicaciones-y-controversias/C119-ha-disminuido-la-violencia-pinker-cirillo-y-taleb-y-sus-criticos.md) | [Bloque B16](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | Fin del programa |

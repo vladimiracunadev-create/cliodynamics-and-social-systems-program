@@ -22,4 +22,14 @@ corpus = [json.loads(l)["id"] for l in (ROOT/"knowledge/corpus.jsonl").read_text
 assert corpus == [c["id"] for c in done], "corpus desactualizado: ejecutar scripts/build_indexes.py"
 with (ROOT/"data/synthetic/panel.csv").open(encoding="utf-8") as f: data = list(csv.DictReader(f))
 assert len(data) == 480 and all(r["origin"] == "SYNTHETIC" for r in data)
+import re
+broken = []
+for md in [*ROOT.glob("*.md"), *ROOT.glob("docs/*.md"), *ROOT.glob("curriculum/**/*.md"), *ROOT.glob("labs/*.md"), *ROOT.glob("projects/*.md")]:
+    if md.name in ("PROMPT-MAESTRO.md", "PROGRAMA-ACADEMICO.md", "ESTANDAR_DE_CLASE.md"): continue
+    if md.parent.parent.name == "curriculum" and md.name.startswith("C") and not any(str(md).endswith(c["path"]) for c in done): continue
+    prose = re.sub(r"```.*?```", "", md.read_text(encoding="utf-8"), flags=re.S)
+    for link in re.findall(r"\]\(([^)\s]+)\)", prose):
+        if link.startswith(("http://", "https://", "#", "mailto:")): continue
+        if not (md.parent/link.split("#")[0]).exists(): broken.append(f"{md.relative_to(ROOT)} -> {link}")
+assert not broken, "enlaces rotos:\n" + "\n".join(broken[:40])
 print(f"OK: {len(PUB)}/16 bloques publicados, {len(done)}/120 clases, {2*len(done)} diagramas de clase, 16 laboratorios, 16 notebooks, 480 registros sintéticos.")

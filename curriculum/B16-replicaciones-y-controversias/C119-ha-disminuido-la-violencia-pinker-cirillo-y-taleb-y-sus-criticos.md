@@ -1,3 +1,9 @@
+<!-- nav -->
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C118 · El gran nivelador: ¿solo la catástrofe reduce la desigualdad?](../B16-replicaciones-y-controversias/C118-el-gran-nivelador.md) | [Bloque B16](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C120 · Complejidad social en una dimensión: el componente principal de Seshat →](../B16-replicaciones-y-controversias/C120-complejidad-social-en-una-dimension.md) |
+<!-- /nav -->
+
 # C119 · ¿Ha disminuido la violencia? Pinker, Cirillo y Taleb y sus críticos
 
 > **Bloque:** [B16 · Replicaciones y controversias](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
@@ -349,5 +355,6 @@ Rúbrica del dictamen:
 
 ## 🔗 Navegación
 
-- [Volver al bloque B16 · Replicaciones y controversias](README.md)
-- [Índice general del programa](../INDEX.md)
+| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
+|:--|:--:|--:|
+| [← C118 · El gran nivelador: ¿solo la catástrofe reduce la desigualdad?](../B16-replicaciones-y-controversias/C118-el-gran-nivelador.md) | [Bloque B16](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C120 · Complejidad social en una dimensión: el componente principal de Seshat →](../B16-replicaciones-y-controversias/C120-complejidad-social-en-una-dimension.md) |

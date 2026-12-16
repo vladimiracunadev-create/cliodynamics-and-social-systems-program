@@ -1,20 +1,27 @@
-# Fuentes científicas y repositorios de datos
+# Fuentes
 
-Consultadas en diciembre de 2026 para esta edición. No se incluyen libros ni artículos completos de terceros. Los códigos S01–S12 identifican lecturas en cada clase; verifica la versión, licencias y correcciones antes de cualquier investigación.
+[← README principal](../README.md)
 
-| ID | Referencia y lectura recomendada |
+La bibliografía de cada tema está **dentro de cada clase**, en su sección «📗 Lecturas y fuentes», con qué aporta cada obra y qué leer primero. El resultado del cotejo de esas obras está en [sources/verificacion.json](../sources/verificacion.json).
+
+## Puntos de entrada al campo
+
+| Recurso | Para qué |
 |---|---|
-| S01 | Turchin, P. (2011). *Toward Cliodynamics – an Analytical, Predictive Science of History*. [Artículo](https://escholarship.org/uc/item/82s3p5hj), DOI 10.21237/C7clio21210; [Revista Cliodynamics](https://escholarship.org/uc/cliodynamics); [introducción del autor](https://peterturchin.com/research/cliodynamics). |
-| S02 | [Structural-Demographic Theory](https://peterturchin.com/research/structural-demographic-theory/) (Peter Turchin). Estudiar la genealogía de Goldstone y desarrollos posteriores, distinguir operacionalizaciones de modelos didácticos. Lecturas ampliadas: Goldstone, *Revolution and Rebellion in the Early Modern World* (1991); Turchin, *Historical Dynamics* (2003); Turchin y Nefedov, *Secular Cycles* (2009). |
-| S03 | Seshat: [documentación de recursos](https://seshat-global-history-databank.readthedocs.io/en/latest/resources.html) y [organización GitHub](https://github.com/Seshat-Global-History-Databank/). |
-| S04 | Seshat: [datasets y codebook](https://seshat-global-history-databank.github.io/seshat/); [Equinox Data](https://github.com/seshatdb/Equinox_Data), revisar licencia particular no comercial. |
-| S05 | Beheim et al. (2021). *Treatment of missing data determined conclusions regarding moralizing gods*. [Nature](https://doi.org/10.1038/s41586-021-03655-4). Discusión de faltantes y [registro del artículo retractado](https://hraf.yale.edu/ehc/documents/1225). Contrastar con investigación corregida; no tomar la retractación como refutación de todo el campo. |
-| S06 | Bolt, J. y Van Zanden, J. L. (2024). *Maddison style estimates of the evolution of the world economy: A new 2023 update*. DOI 10.1111/joes.12618. [Maddison Project Database 2023](https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023?lang=en), DOI dataset 10.34894/INZBF2. Revisar atribución de fuentes originales. |
-| S07 | [Banco Mundial, API de indicadores](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api); [Banco Central de Chile, BDE](https://si3.bcentral.cl/siete) y [documentación API](https://si3.bcentral.cl/estadisticas/Principal1/Web_Services/documentacion.html). |
-| S08 | [INE Chile: mercado laboral](https://www.ine.gob.cl/estadisticas-por-tema/mercado-laboral) y [portal INE](https://www.ine.gob.cl/), revisar fichas metodológicas vigentes de población, IPC, empleo, informalidad. |
-| S09 | [CEPALSTAT](https://statistics.cepal.org/portal/cepalstat/), series económicas, sociales, demográficas y ambientales. |
-| S10 | Hernán, M. A. y Robins, J. M. (2020). *Causal Inference: What If*. [Libro y materiales](https://miguelhernan.org/whatifbook). Lectura metodológica complementaria: [NIST Engineering Statistics Handbook](https://www.itl.nist.gov/div898/handbook/). |
-| S11 | [V-Dem Dataset](https://www.v-dem.net/data/the-v-dem-dataset/), documentación y codebooks de cada versión. |
-| S12 | Lecturas de ampliación: [MIT OpenCourseWare](https://ocw.mit.edu/) (ecuaciones diferenciales, probabilidades y dinámica de sistemas); [NetLogo](https://ccl.northwestern.edu/netlogo/) (modelos multiagente); [documentación NumPy](https://numpy.org/doc/), [pandas](https://pandas.pydata.org/docs/) y [R](https://www.r-project.org/). Las fórmulas elementales, ejemplos y simuladores de este programa son material pedagógico original. |
+| [Cliodynamics: The Journal of Quantitative History and Cultural Evolution](https://escholarship.org/uc/cliodynamics) | Revista abierta del campo |
+| [Peter Turchin · investigación](https://peterturchin.com/research/cliodynamics) | Presentación del programa por uno de sus autores |
+| [Seshat: Global History Databank](https://seshat-global-history-databank.github.io/seshat/) | Base de datos histórica comparada |
 
-Fuentes de investigación adicionales por explorar: registros censales y archivos nacionales, Biblioteca Nacional Digital Chile, DIPRES para estadística fiscal, Our World in Data, Human Mortality Database, Clio-Infra, PWT y fuentes arqueológicas regionales. Confirmar enlaces, cobertura, permisos y definiciones antes de incorporar. No se presentan como datasets ya integrados.
+## Datos para ir más lejos
+
+| Fuente | Cobertura |
+|---|---|
+| [Maddison Project](https://www.rug.nl/ggdc/historicaldevelopment/maddison/) | PIB per cápita y población de larga duración |
+| [V-Dem](https://www.v-dem.net/data/) | Indicadores de régimen político |
+| [Banco Mundial](https://data.worldbank.org/) | Indicadores contemporáneos |
+| [CEPALSTAT](https://statistics.cepal.org/portal/cepalstat/) | América Latina y el Caribe |
+| [INE Chile](https://www.ine.gob.cl/) | Población, precios, empleo |
+| [Banco Central de Chile](https://si3.bcentral.cl/siete) | Series macroeconómicas |
+| [Memoria Chilena](https://www.memoriachilena.gob.cl/) | Fuentes y estudios sobre historia de Chile |
+
+Antes de descargar o redistribuir, revisa [DATA_LICENSES.md](../DATA_LICENSES.md).
