@@ -1,0 +1,28 @@
+{
+  "pregunta": "¿Son doce motines vecinos doce observaciones o uno que se contagió?",
+  "conceptos": [
+    "Problema de Galton",
+    "I de Moran",
+    "Contagio",
+    "Choque común"
+  ],
+  "mecanismo": [
+    "Las unidades vecinas comparten choques y noticias",
+    "Sus residuos quedan correlacionados",
+    "Cae el número de observaciones efectivas",
+    "Aparecen correlaciones significativas espurias"
+  ],
+  "evidencia": "Teoría de dependencia espacial, simulación con mapas independientes y crítica de Kelly a la persistencia",
+  "limite": "Corregir los errores estándar no separa contagio de choques comunes",
+  "ejemplo": {
+    "titulo": "Seis villas a lo largo de un valle (datos ficticios)",
+    "pasos": [
+      "Registrar motines río abajo: 6, 5, 4, 2, 1, 0",
+      "Multiplicar desviaciones entre villas contiguas",
+      "Calcular la I de Moran: 0,643",
+      "Enumerar las 720 permutaciones: p exacto de 0,022",
+      "Reordenar los mismos valores en damero: I de -0,943"
+    ],
+    "resultado": "La correlación con el precio es compatible con contagio o con cualquier gradiente a lo largo del valle"
+  }
+}

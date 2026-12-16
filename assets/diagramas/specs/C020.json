@@ -1,0 +1,28 @@
+{
+  "pregunta": "¿Se mueven juntos precio y motines, o solo suben juntos?",
+  "conceptos": [
+    "Covarianza",
+    "Pearson y Spearman",
+    "Correlación espuria",
+    "Causa común"
+  ],
+  "mecanismo": [
+    "Dos series acumulan tendencia",
+    "Ambas quedan del mismo lado de su media",
+    "El coeficiente en niveles se dispara",
+    "Al diferenciar queda solo la covariación de corto plazo"
+  ],
+  "evidencia": "Yule (1926), Granger y Newbold (1974) y simulación con series independientes",
+  "limite": "Ni la correlación ni el rezago identifican dirección causal",
+  "ejemplo": {
+    "titulo": "Seis décadas de trigo y motines (datos ficticios)",
+    "pasos": [
+      "Calcular la covarianza en niveles: 9,6 reales por motín",
+      "Estandarizar: Pearson 0,907 y Spearman 0,899",
+      "Tomar primeras diferencias de ambas series",
+      "Recalcular Pearson sobre los cinco cambios: 0,139",
+      "Redactar sin verbos causales y pedir datos anuales"
+    ],
+    "resultado": "La asociación de 0,91 era evidencia de que ambas series subieron, no de que la protesta respondiera al precio"
+  }
+}

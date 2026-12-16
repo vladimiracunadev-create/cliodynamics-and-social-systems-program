@@ -1,0 +1,28 @@
+{
+  "pregunta": "¿Qué oculta un resumen de doce años de precios del trigo?",
+  "conceptos": [
+    "Unidad de observación",
+    "Estadísticos robustos",
+    "Denominador de exposición",
+    "Sesgo de agregación"
+  ],
+  "mecanismo": [
+    "Definir qué es cada fila",
+    "Graficar y detectar valores aislados",
+    "Resumir con medidas clásicas y robustas",
+    "Desagregar y escribir el alcance"
+  ],
+  "evidencia": "Propiedades demostrables de media, mediana y tasas; historiografía de motines de subsistencia",
+  "limite": "Una descripción correcta no establece que el precio cause los motines",
+  "ejemplo": {
+    "titulo": "Doce años de precios y motines en Trigales (datos ficticios)",
+    "pasos": [
+      "Ordenar los precios: mediana 20 reales, media 22,67",
+      "Comparar dispersión: desviación estándar 10,02 frente a MAD 1,5",
+      "Recalcular sin el año de 54 reales: media 19,82 y desviación 1,83",
+      "Contar motines: 4 en 12 años-villa, 3 de ellos en el año caro",
+      "Redactar la nota de alcance: un solo episodio de carestía"
+    ],
+    "resultado": "El único año de carestía concentró tres de los cuatro motines; la serie no permite estimar una relación"
+  }
+}

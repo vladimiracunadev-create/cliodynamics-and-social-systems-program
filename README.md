@@ -63,11 +63,11 @@ América Latina, y termina auditando resultados famosos del propio campo.
 
 ## ✅ Estado verificable
 
-El programa se está publicando bloque a bloque. **Hoy: 7 de 16 bloques y 49 de 120 clases.**
+El programa se está publicando bloque a bloque. **Hoy: 8 de 16 bloques y 59 de 120 clases.**
 
 | Superficie | Estado |
 |---|---|
-| 📚 Clases | 49 de 120 publicadas; el resto en desarrollo |
+| 📚 Clases | 59 de 120 publicadas; el resto en desarrollo |
 | 🗺️ Diagramas | 2 SVG por clase publicada, 16 mapas de bloque y portada |
 | 🧪 Laboratorios | 16 de 16, deterministas, ejecutados en CI |
 | 📓 Notebooks | 16 de 16 |
@@ -126,7 +126,7 @@ Cada bloque tiene su propio README: de qué trata, caso, resultados, clases, rie
 | B01 | [Fundamentos y epistemología](curriculum/B01-fundamentos-y-epistemologia/README.md) | 7 | ✅ publicado |
 | B02 | [Fuentes, historia y datos](curriculum/B02-fuentes-historia-y-datos/README.md) | 7 | ✅ publicado |
 | B03 | [Matemáticas para sistemas sociales](curriculum/B03-matematicas-para-sistemas-sociales/README.md) | 8 | ✅ publicado |
-| B04 | [Estadística y causalidad](curriculum/B04-estadistica-y-causalidad/README.md) | 10 | 🚧 en desarrollo |
+| B04 | [Estadística y causalidad](curriculum/B04-estadistica-y-causalidad/README.md) | 10 | ✅ publicado |
 | B05 | [Demografía y condiciones materiales](curriculum/B05-demografia-y-condiciones-materiales/README.md) | 6 | ✅ publicado |
 | B06 | [Economía histórica y fragilidad fiscal](curriculum/B06-economia-historica-y-fragilidad-fiscal/README.md) | 7 | 🚧 en desarrollo |
 | B07 | [Instituciones, cohesión y poder](curriculum/B07-instituciones-cohesion-y-poder/README.md) | 6 | 🚧 en desarrollo |

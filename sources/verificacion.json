@@ -139,6 +139,13 @@
   "id": "https://openlibrary.org/works/OL6201370W",
   "titulo": "A new product growth model for consumer durables"
  },
+ "a proportional hazards model for the subdistribution of a competing risk": {
+  "referencia": "A proportional hazards model for the subdistribution of a competing risk",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1080/01621459.1999.10474144",
+  "titulo": "A Proportional Hazards Model for the Subdistribution of a Competing Risk"
+ },
  "a rationale and test for the number of factors in factor analysis": {
   "referencia": "A rationale and test for the number of factors in factor analysis",
   "estado": "encontrada",
@@ -247,6 +254,13 @@
   "id": "https://doi.org/10.1007/978-3-031-94503-8_4",
   "titulo": "An Essay on the Principle of Population, vol. 2 [1826, 6th ed.]"
  },
+ "an essay towards solving a problem in the doctrine of chances": {
+  "referencia": "An essay towards solving a problem in the doctrine of chances",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1093/biomet/45.3-4.296",
+  "titulo": "AN ESSAY TOWARDS SOLVING A PROBLEM IN THE DOCTRINE OF CHANCES"
+ },
  "an introduction to models in the social sciences": {
   "referencia": "An Introduction to Models in the Social Sciences",
   "estado": "encontrada",
@@ -336,12 +350,33 @@
   "id": "https://doi.org/10.1017/cbo9781316227107",
   "titulo": "Autocracy and Redistribution"
  },
+ "autocratic breakdown and regime transitions a new data set": {
+  "referencia": "Autocratic breakdown and regime transitions: A new data set",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1017/s1537592714000851",
+  "titulo": "Autocratic Breakdown and Regime Transitions: A New Data Set"
+ },
  "average remaining lifetimes can increase as human populations age": {
   "referencia": "Average remaining lifetimes can increase as human populations age",
   "estado": "encontrada",
   "via": "crossref",
   "id": "https://doi.org/10.1038/nature03593",
   "titulo": "Average remaining lifetimes can increase as human populations age"
+ },
+ "bayesian analysis of radiocarbon dates": {
+  "referencia": "Bayesian analysis of radiocarbon dates",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1017/s0033822200033865",
+  "titulo": "Bayesian Analysis of Radiocarbon Dates"
+ },
+ "bayesian approach to interpreting archaeological data": {
+  "referencia": "Bayesian Approach to Interpreting Archaeological Data",
+  "estado": "encontrada",
+  "via": "openlibrary",
+  "id": "https://openlibrary.org/works/OL2521322W",
+  "titulo": "Bayesian approach to interpreting archaeological data"
  },
  "bayesian data analysis": {
   "referencia": "Bayesian Data Analysis",
@@ -415,8 +450,10 @@
  },
  "bootstrap based improvements for inference with clustered errors": {
   "referencia": "Bootstrap-based improvements for inference with clustered errors",
-  "estado": "error_de_red",
-  "mejor": ""
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.3386/t0344",
+  "titulo": "Bootstrap-Based Improvements for Inference with Clustered Errors"
  },
  "bootstrap methods another look at the jackknife": {
   "referencia": "Bootstrap methods: Another look at the jackknife",
@@ -984,6 +1021,13 @@
   "id": "https://doi.org/10.2307/2938736",
   "titulo": "Dictatorship, Democracy, and Development"
  },
+ "difference in differences with multiple time periods": {
+  "referencia": "Difference-in-differences with multiple time periods",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.2139/ssrn.3148250",
+  "titulo": "Difference-in-Differences with Multiple Time Periods"
+ },
  "diffusion of innovations": {
   "referencia": "Diffusion of Innovations",
   "estado": "encontrada",
@@ -1130,6 +1174,13 @@
   "via": "crossref",
   "id": "https://doi.org/10.1257/jel.20191449",
   "titulo": "Economic Inequality in Preindustrial Times: Europe and Beyond"
+ },
+ "economic shocks and civil conflict an instrumental variables approach": {
+  "referencia": "Economic shocks and civil conflict: An instrumental variables approach",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1086/421174",
+  "titulo": "Economic Shocks and Civil Conflict: An Instrumental Variables Approach"
  },
  "economics and information theory": {
   "referencia": "Economics and Information Theory",
@@ -1278,6 +1329,13 @@
   "id": "https://doi.org/10.4324/9780203716526",
   "titulo": "European Urbanization, 1500-1800"
  },
+ "event history modeling a guide for social scientists": {
+  "referencia": "Event History Modeling: A Guide for Social Scientists",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1017/cbo9780511790874",
+  "titulo": "Event History Modeling"
+ },
  "evolution and the levels of selection": {
   "referencia": "Evolution and the Levels of Selection",
   "estado": "encontrada",
@@ -1291,6 +1349,13 @@
   "via": "crossref",
   "id": "https://doi.org/10.2307/3005748",
   "titulo": "Exit, Voice, and Loyalty: Responses to Decline in Firms, Organizations, and States"
+ },
+ "expansion and contraction patterns of large polities context for russia": {
+  "referencia": "Expansion and contraction patterns of large polities: Context for Russia",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1111/0020-8833.00053",
+  "titulo": "Expansion and Contraction Patterns of Large Polities: Context for Russia"
  },
  "expert political judgment how good is it how can we know": {
   "referencia": "Expert Political Judgment: How Good Is It? How Can We Know?",
@@ -1766,6 +1831,20 @@
   "id": "https://doi.org/10.2307/1905380",
   "titulo": "Hybrid Corn: An Exploration in the Economics of Technological Change"
  },
+ "identification of causal effects using instrumental variables": {
+  "referencia": "Identification of causal effects using instrumental variables",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.3386/t0136",
+  "titulo": "Identification of Causal Effects Using Instrumental Variables"
+ },
+ "immortal time bias in pharmacoepidemiology": {
+  "referencia": "Immortal time bias in pharmacoepidemiology",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1093/aje/kwm324",
+  "titulo": "Immortal Time Bias in Pharmacoepidemiology"
+ },
  "in search of homo economicus behavioral experiments in 15 small scale societies": {
   "referencia": "In Search of Homo Economicus: Behavioral Experiments in 15 Small-Scale Societies",
   "estado": "encontrada",
@@ -1953,6 +2032,13 @@
   "id": "https://openlibrary.org/works/OL4192052W",
   "titulo": "Labradores, peones y proletarios"
  },
+ "latin american presidencies interrupted": {
+  "referencia": "Latin American presidencies interrupted",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1353/jod.2004.0075",
+  "titulo": "Latin American Presidencies Interrupted"
+ },
  "latinoamerica las ciudades y las ideas": {
   "referencia": "Latinoamérica: las ciudades y las ideas",
   "estado": "encontrada",
@@ -1987,6 +2073,13 @@
   "via": "crossref",
   "id": "https://doi.org/10.1080/07388940500339167",
   "titulo": "Let's Put Garbage-Can Regressions and Garbage-Can Probits Where They Belong"
+ },
+ "linguistic diversity and traffic accidents lessons from statistical studies of cultural traits": {
+  "referencia": "Linguistic diversity and traffic accidents: Lessons from statistical studies of cultural traits",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1371/journal.pone.0070902",
+  "titulo": "Linguistic Diversity and Traffic Accidents: Lessons from Statistical Studies of Cultural Traits"
  },
  "linking micro to macro models of state breakdown to improve methods for political forecasting": {
   "referencia": "Linking \"micro\" to \"macro\" models of state breakdown to improve methods for political forecasting",
@@ -2071,6 +2164,13 @@
   "via": "crossref",
   "id": "https://doi.org/10.1093/0195155270.001.0001",
   "titulo": "Making Things Happen"
+ },
+ "making waves democratic contention in europe and latin america since the revolutions of 1848": {
+  "referencia": "Making Waves: Democratic Contention in Europe and Latin America since the Revolutions of 1848",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1017/cbo9781107045279",
+  "titulo": "Making Waves"
  },
  "markov chains": {
   "referencia": "Markov Chains",
@@ -2219,6 +2319,13 @@
   "id": "https://doi.org/10.2307/2803482",
   "titulo": "Monte Verde: A Late Pleistocene Settlement in Chile."
  },
+ "monte verde seaweed food medicine and the peopling of south america": {
+  "referencia": "Monte Verde: Seaweed, food, medicine, and the peopling of South America",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1126/science.1156533",
+  "titulo": "Monte Verde: Seaweed, Food, Medicine, and the Peopling of South America"
+ },
  "monuments empires and resistance the araucanian polity and ritual narratives": {
   "referencia": "Monuments, Empires, and Resistance: The Araucanian Polity and Ritual Narratives",
   "estado": "encontrada",
@@ -2275,6 +2382,13 @@
   "id": "https://doi.org/10.1017/cbo9781139084444",
   "titulo": "Natural Experiments in the Social Sciences"
  },
+ "natural experiments of history": {
+  "referencia": "Natural Experiments of History",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.2307/j.ctvjghwf6",
+  "titulo": "Natural Experiments of History"
+ },
  "natural resource abundance and economic growth": {
   "referencia": "Natural Resource Abundance and Economic Growth",
   "estado": "encontrada",
@@ -2317,6 +2431,13 @@
   "id": "https://doi.org/10.1201/9780429492563",
   "titulo": "Nonlinear Dynamics and Chaos"
  },
+ "nonparametric estimation from incomplete observations": {
+  "referencia": "Nonparametric estimation from incomplete observations",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1007/978-1-4612-4380-9_25",
+  "titulo": "Nonparametric Estimation from Incomplete Observations"
+ },
  "not by genes alone how culture transformed human evolution": {
   "referencia": "Not by Genes Alone: How Culture Transformed Human Evolution",
   "estado": "encontrada",
@@ -2330,6 +2451,13 @@
   "via": "crossref",
   "id": "https://doi.org/10.2307/481904",
   "titulo": "Notable Family Networks in Latin America"
+ },
+ "notes on continuous stochastic phenomena": {
+  "referencia": "Notes on continuous stochastic phenomena",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.2307/2332142",
+  "titulo": "Notes on Continuous Stochastic Phenomena"
  },
  "notice sur la loi que la population suit dans son accroissement": {
   "referencia": "Notice sur la loi que la population suit dans son accroissement",
@@ -2405,6 +2533,13 @@
   "via": "crossref",
   "id": "https://doi.org/10.1007/s11205-017-1832-9",
   "titulo": "On the Methodological Framework of Composite Indices: A Review of the Issues of Weighting, Aggregation, and Robustness"
+ },
+ "on the mode of communication of cholera": {
+  "referencia": "On the Mode of Communication of Cholera",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.14393/hygeia416901",
+  "titulo": "ON THE MODE OF COMMUNICATION OF CHOLERA (REVISITED CLASSICS)"
  },
  "on the momentum of population growth": {
   "referencia": "On the momentum of population growth",
@@ -2531,6 +2666,13 @@
   "via": "crossref",
   "id": "https://doi.org/10.1126/science.1116681",
   "titulo": "Pattern-Oriented Modeling of Agent-Based Complex Systems: Lessons from Ecology"
+ },
+ "philosophy and the practice of bayesian statistics": {
+  "referencia": "Philosophy and the practice of Bayesian statistics",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1093/oxfordhb/9780195392753.013.0011",
+  "titulo": "Philosophy and the Practice of Bayesian Statistics in the Social Sciences"
  },
  "plague and lethal epidemics in the pre industrial world": {
   "referencia": "Plague and lethal epidemics in the pre-industrial world",
@@ -2681,6 +2823,13 @@
   "via": "crossref",
   "id": "https://doi.org/10.1126/science.aal4483",
   "titulo": "Predicting armed conflict: Time to adjust our expectations?"
+ },
+ "presidential impeachment and the new political instability in latin america": {
+  "referencia": "Presidential Impeachment and the New Political Instability in Latin America",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1017/cbo9780511510335",
+  "titulo": "Presidential Impeachment and the New Political Instability in Latin America"
  },
  "principal component analysis": {
   "referencia": "Principal Component Analysis",
@@ -3058,6 +3207,13 @@
   "id": "https://doi.org/10.2307/j.ctv1j666m1",
   "titulo": "Sovereignty and Revolution in the Iberian Atlantic"
  },
+ "spatial econometric models of cross sectional interdependence in political science panel and time series cross section data": {
+  "referencia": "Spatial econometric models of cross-sectional interdependence in political science panel and time-series-cross-section data",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1093/pan/mpm005",
+  "titulo": "Spatial Econometric Models of Cross-Sectional Interdependence in Political Science Panel and Time-Series-Cross-Section Data"
+ },
  "spatial econometrics methods and models": {
   "referencia": "Spatial Econometrics: Methods and Models",
   "estado": "encontrada",
@@ -3156,6 +3312,13 @@
   "id": "https://doi.org/10.2307/270939",
   "titulo": "Statistical Models and Shoe Leather"
  },
+ "statistical rethinking a bayesian course with examples in r and stan": {
+  "referencia": "Statistical Rethinking: A Bayesian Course with Examples in R and Stan",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1201/9780429029608",
+  "titulo": "Statistical Rethinking"
+ },
  "statistical tests p values confidence intervals and power a guide to misinterpretations": {
   "referencia": "Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations",
   "estado": "encontrada",
@@ -3174,6 +3337,13 @@
   "referencia": "Stature and the standard of living",
   "estado": "no_encontrada",
   "mejor": "New Perspectives on the Standard of Living"
+ },
+ "stein s paradox in statistics": {
+  "referencia": "Stein's paradox in statistics",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1038/scientificamerican0577-119",
+  "titulo": "Stein's Paradox in Statistics"
  },
  "strange parallels southeast asia in global context c 8001830 volume 1 integration on the mainland": {
   "referencia": "Strange Parallels: Southeast Asia in Global Context, c. 800–1830. Volume 1: Integration on the Mainland",
@@ -3214,6 +3384,13 @@
   "referencia": "Sur l'homme et le développement de ses facultés, ou Essai de physique sociale",
   "estado": "verificada_a_mano",
   "mejor": "Adolphe Quételet, Physique sociale ou Essai sur le développement des facultés de l'homme (1861)"
+ },
+ "synthetic control methods for comparative case studies estimating the effect of california s tobacco control program": {
+  "referencia": "Synthetic control methods for comparative case studies: Estimating the effect of California's tobacco control program",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.3386/t0335",
+  "titulo": "Synthetic Control Methods for Comparative Case Studies: Estimating the Effect of California's Tobacco Control Program"
  },
  "tasa de la visita general de francisco de toledo": {
   "referencia": "Tasa de la visita general de Francisco de Toledo",
@@ -3465,6 +3642,13 @@
   "id": "https://doi.org/10.2307/27694782",
   "titulo": "The Comanche Empire"
  },
+ "the comparative method in anthropology": {
+  "referencia": "The comparative method in anthropology",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1086/204317",
+  "titulo": "The Comparative Method in Anthropology [and Comments and Reply]"
+ },
  "the conditions of agricultural growth": {
   "referencia": "The Conditions of Agricultural Growth",
   "estado": "encontrada",
@@ -3707,6 +3891,13 @@
   "id": "https://openlibrary.org/works/OL3242717W",
   "titulo": "The fall of the Roman Empire"
  },
+ "the fallacy of placing confidence in confidence intervals": {
+  "referencia": "The fallacy of placing confidence in confidence intervals",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1037/e528942014-099",
+  "titulo": "The Fallacy of Placing Confidence in Confidence Intervals"
+ },
  "the fate of rome climate disease and the end of an empire": {
   "referencia": "The Fate of Rome: Climate, Disease, and the End of an Empire",
   "estado": "encontrada",
@@ -3911,6 +4102,13 @@
   "via": "crossref",
   "id": "https://doi.org/10.2307/2094059",
   "titulo": "The Logic of Comparative Social Inquiry."
+ },
+ "the logic of political survival": {
+  "referencia": "The Logic of Political Survival",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.7551/mitpress/4292.001.0001",
+  "titulo": "The Logic of Political Survival"
  },
  "the logic of scientific discovery": {
   "referencia": "The Logic of Scientific Discovery",
@@ -4123,12 +4321,26 @@
   "id": "https://doi.org/10.1163/2468-1733_shafr_sim020090003",
   "titulo": "The Sinews of Power: War, Money, and the English State, 1688-1783"
  },
+ "the social dynamics of collective action evidence from the diffusion of the swing riots 18301831": {
+  "referencia": "The social dynamics of collective action: Evidence from the diffusion of the Swing riots, 1830–1831",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1086/714784",
+  "titulo": "The Social Dynamics of Collective Action: Evidence from the Diffusion of the Swing Riots, 1830–1831"
+ },
  "the son also rises surnames and the history of social mobility": {
   "referencia": "The Son Also Rises: Surnames and the History of Social Mobility",
   "estado": "encontrada",
   "via": "crossref",
   "id": "https://doi.org/10.1515/9781400851096",
   "titulo": "The Son Also Rises: Surnames and the History of Social Mobility"
+ },
+ "the standard errors of persistence": {
+  "referencia": "The standard errors of persistence",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.2139/ssrn.3398303",
+  "titulo": "The Standard Errors of Persistence"
  },
  "the statistical crisis in science": {
   "referencia": "The statistical crisis in science",
@@ -4178,6 +4390,13 @@
   "via": "crossref",
   "id": "https://doi.org/10.1016/j.jas.2011.07.014",
   "titulo": "The use of summed radiocarbon probability distributions in archaeology: a review of methods"
+ },
+ "the vulnerability of aging states a survival analysis across premodern societies": {
+  "referencia": "The vulnerability of aging states: A survival analysis across premodern societies",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1073/pnas.2218834120",
+  "titulo": "The vulnerability of aging states: A survival analysis across premodern societies"
  },
  "the who estimates of excess mortality associated with the covid 19 pandemic": {
   "referencia": "The WHO estimates of excess mortality associated with the COVID-19 pandemic",
@@ -4318,6 +4537,13 @@
   "via": "crossref",
   "id": "https://doi.org/10.1007/978-94-010-1863-0_2",
   "titulo": "Two Dogmas of Empiricism"
+ },
+ "two solutions to galton s problem": {
+  "referencia": "Two solutions to Galton's problem",
+  "estado": "encontrada",
+  "via": "crossref",
+  "id": "https://doi.org/10.1086/287778",
+  "titulo": "Two Solutions to Galton's Problem"
  },
  "ultrasociety how 10 000 years of war made humans the greatest cooperators on earth": {
   "referencia": "Ultrasociety: How 10,000 Years of War Made Humans the Greatest Cooperators on Earth",
@@ -4576,6 +4802,11 @@
   "via": "crossref",
   "id": "https://doi.org/10.2307/2341482",
   "titulo": "Why do we Sometimes get Nonsense-Correlations between Time-Series?--A Study in Sampling and the Nature of Time-Series"
+ },
+ "why high order polynomials should not be used in regression discontinuity designs": {
+  "referencia": "Why high-order polynomials should not be used in regression discontinuity designs",
+  "estado": "error_de_red",
+  "mejor": ""
  },
  "why men rebel": {
   "referencia": "Why Men Rebel",

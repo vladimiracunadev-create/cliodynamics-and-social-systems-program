@@ -1,0 +1,28 @@
+{
+  "pregunta": "¿Habría podido alguien anticipar el motín con lo que se sabía entonces?",
+  "conceptos": [
+    "Autocorrelación",
+    "Origen móvil",
+    "Línea de base",
+    "Fuga de información"
+  ],
+  "mecanismo": [
+    "Se corta la información en cada fecha",
+    "Se ajusta solo con el pasado",
+    "Se pronostica el año siguiente",
+    "Se compara con persistencia o climatología"
+  ],
+  "evidencia": "Simulación con caminata aleatoria y literatura sobre evaluación predictiva y fugas",
+  "limite": "Anticipar no es causar, y con pocos episodios un acierto decide el resultado",
+  "ejemplo": {
+    "titulo": "Seis pronósticos de motín (datos ficticios)",
+    "pasos": [
+      "Calcular el Brier del modelo: 0,158",
+      "Calcular el Brier de la frecuencia histórica: 0,223",
+      "Obtener la habilidad: 0,29",
+      "Excluir el único gran acierto, el año 3",
+      "Recalcular la habilidad: -0,01"
+    ],
+    "resultado": "Toda la capacidad predictiva aparente descansaba en un solo episodio"
+  }
+}

@@ -43,16 +43,16 @@
 
 **Caso del bloque:** ¿Predice el precio del trigo los motines de subsistencia? (datos sintéticos)
 
-- C019 · Estadística descriptiva — 🚧 en desarrollo
-- C020 · Correlación y covarianza — 🚧 en desarrollo
-- C021 · Regresión lineal y residuos — 🚧 en desarrollo
-- C022 · Probabilidad, inferencia e intervalos — 🚧 en desarrollo
-- C023 · Panel y efectos fijos — 🚧 en desarrollo
-- C024 · Series temporales y validación — 🚧 en desarrollo
-- C077 · Inferencia bayesiana para datos históricos escasos — 🚧 en desarrollo
-- C078 · Diseños cuasiexperimentales y experimentos naturales — 🚧 en desarrollo
-- C079 · Análisis de supervivencia: cuánto duran Estados y regímenes — 🚧 en desarrollo
-- C080 · Autocorrelación espacial y el problema de Galton — 🚧 en desarrollo
+- [C019 · Estadística descriptiva](B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md)
+- [C020 · Correlación y covarianza](B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md)
+- [C021 · Regresión lineal y residuos](B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md)
+- [C022 · Probabilidad, inferencia e intervalos](B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md)
+- [C023 · Panel y efectos fijos](B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md)
+- [C024 · Series temporales y validación](B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md)
+- [C077 · Inferencia bayesiana para datos históricos escasos](B04-estadistica-y-causalidad/C077-inferencia-bayesiana-para-datos-historicos-escasos.md)
+- [C078 · Diseños cuasiexperimentales y experimentos naturales](B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md)
+- [C079 · Análisis de supervivencia: cuánto duran Estados y regímenes](B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md)
+- [C080 · Autocorrelación espacial y el problema de Galton](B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md)
 
 ## [B05 · Demografía y condiciones materiales](B05-demografia-y-condiciones-materiales/README.md)
 

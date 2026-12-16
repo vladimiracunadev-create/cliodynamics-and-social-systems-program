@@ -1,7 +1,7 @@
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← C080 · Autocorrelación espacial y el problema de Galton 🚧](../B04-estadistica-y-causalidad/README.md) | [Bloque B05](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C026 · Estructura por edades →](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md) |
+| [← C080 · Autocorrelación espacial y el problema de Galton](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md) | [Bloque B05](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C026 · Estructura por edades →](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md) |
 <!-- /nav -->
 
 # C025 · Demografía histórica
@@ -384,4 +384,4 @@ La ficha demográfica del taller se evalúa con esta rúbrica:
 
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← C080 · Autocorrelación espacial y el problema de Galton 🚧](../B04-estadistica-y-causalidad/README.md) | [Bloque B05](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C026 · Estructura por edades →](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md) |
+| [← C080 · Autocorrelación espacial y el problema de Galton](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md) | [Bloque B05](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C026 · Estructura por edades →](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md) |

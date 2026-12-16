@@ -1,0 +1,28 @@
+{
+  "pregunta": "¿Se amotina más la gente cuando su propio pan se encarece?",
+  "conceptos": [
+    "Variación intra-unidad",
+    "Efectos fijos de unidad",
+    "Efectos fijos de tiempo",
+    "Errores agrupados"
+  ],
+  "mecanismo": [
+    "Cada villa tiene rasgos permanentes",
+    "La regresión agrupada los confunde con el precio",
+    "Centrar por villa elimina lo constante",
+    "Lo que varía por villa y año sigue vivo"
+  ],
+  "evidencia": "Álgebra del estimador intra-unidad y placebos de Bertrand, Duflo y Mullainathan (2004)",
+  "limite": "Los efectos fijos no corrigen confusores variables, causalidad inversa ni cambios de registro",
+  "ejemplo": {
+    "titulo": "Un puerto caro y tranquilo, un pueblo barato y levantisco (datos ficticios)",
+    "pasos": [
+      "Estimar la regresión agrupada: pendiente -0,276",
+      "Estimar entre villas: pendiente -0,333",
+      "Centrar precio y motines por villa",
+      "Estimar intra-villa: pendiente +0,50",
+      "Añadir efectos de década: no queda variación que identifique nada"
+    ],
+    "resultado": "El signo se invierte al comparar cada villa consigo misma, y aun así no se separa de tendencias comunes"
+  }
+}

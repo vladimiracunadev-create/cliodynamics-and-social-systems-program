@@ -6,7 +6,7 @@
 
 > *Qué se puede inferir, con cuánta confianza y bajo qué supuestos*
 
-**10 clases** · 🚧 en desarrollo · [Laboratorio](../../labs/B04.md) · [Notebook](../../notebooks/B04.ipynb)
+**10 clases** · ✅ publicado · [Laboratorio](../../labs/B04.md) · [Notebook](../../notebooks/B04.ipynb)
 
 ## 🗺️ Mapa del bloque
 
@@ -16,16 +16,16 @@
 
 | ID | Clase | Evidencia |
 |---|---|---|
-| C019 | Estadística descriptiva | 🚧 en desarrollo |
-| C020 | Correlación y covarianza | 🚧 en desarrollo |
-| C021 | Regresión lineal y residuos | 🚧 en desarrollo |
-| C022 | Probabilidad, inferencia e intervalos | 🚧 en desarrollo |
-| C023 | Panel y efectos fijos | 🚧 en desarrollo |
-| C024 | Series temporales y validación | 🚧 en desarrollo |
-| C077 | Inferencia bayesiana para datos históricos escasos | 🚧 en desarrollo |
-| C078 | Diseños cuasiexperimentales y experimentos naturales | 🚧 en desarrollo |
-| C079 | Análisis de supervivencia: cuánto duran Estados y regímenes | 🚧 en desarrollo |
-| C080 | Autocorrelación espacial y el problema de Galton | 🚧 en desarrollo |
+| C019 | [Estadística descriptiva](C019-estadistica-descriptiva.md) | `METODO` |
+| C020 | [Correlación y covarianza](C020-correlacion-y-covarianza.md) | `METODO` |
+| C021 | [Regresión lineal y residuos](C021-regresion-lineal-y-residuos.md) | `METODO` |
+| C022 | [Probabilidad, inferencia e intervalos](C022-probabilidad-inferencia-e-intervalos.md) | `METODO` |
+| C023 | [Panel y efectos fijos](C023-panel-y-efectos-fijos.md) | `METODO` |
+| C024 | [Series temporales y validación](C024-series-temporales-y-validacion.md) | `METODO` |
+| C077 | [Inferencia bayesiana para datos históricos escasos](C077-inferencia-bayesiana-para-datos-historicos-escasos.md) | `METODO` |
+| C078 | [Diseños cuasiexperimentales y experimentos naturales](C078-disenos-cuasiexperimentales-y-experimentos-naturales.md) | `METODO` |
+| C079 | [Análisis de supervivencia: cuánto duran Estados y regímenes](C079-analisis-de-supervivencia.md) | `METODO` |
+| C080 | [Autocorrelación espacial y el problema de Galton](C080-autocorrelacion-espacial-y-el-problema-de-galton.md) | `METODO` |
 
 Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_DE_EVIDENCIA.md). Práctica del bloque: [laboratorio B04](../../labs/B04.md).
 

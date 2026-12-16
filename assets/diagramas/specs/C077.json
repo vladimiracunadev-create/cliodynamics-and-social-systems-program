@@ -1,0 +1,28 @@
+{
+  "pregunta": "¿Qué se puede creer de una villa con tres carestías y tres motines?",
+  "conceptos": [
+    "Distribución previa",
+    "Distribución posterior",
+    "Agrupamiento parcial",
+    "Sensibilidad a la previa"
+  ],
+  "mecanismo": [
+    "Se elicita lo que se sabía antes",
+    "Se escribe cómo se generan los datos",
+    "La regla de Bayes pondera previa y datos",
+    "Se repite con previas rivales"
+  ],
+  "evidencia": "Reglas de la probabilidad, resultados de contracción tipo Stein y cronologías bayesianas",
+  "limite": "Con pocos datos manda la previa, y el sesgo de conservación no se corrige solo",
+  "ejemplo": {
+    "titulo": "Tres carestías y tres motines en Trigales (datos ficticios)",
+    "pasos": [
+      "Elicitar una previa Beta(2, 6), con media 0,25",
+      "Actualizar con 3 motines en 3 carestías: Beta(5, 6)",
+      "Resumir: media posterior 0,45 y desviación 0,14",
+      "Repetir con previa plana: media 0,80",
+      "Repetir con previa firme Beta(20, 60): media 0,28"
+    ],
+    "resultado": "Los mismos datos llevan de 28 % a 80 %; la clave es cuánto difieren las villas entre sí"
+  }
+}

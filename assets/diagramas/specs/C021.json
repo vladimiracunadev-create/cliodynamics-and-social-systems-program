@@ -1,0 +1,28 @@
+{
+  "pregunta": "¿Cuántos motines más acompañan a un real más en el precio del trigo?",
+  "conceptos": [
+    "Pendiente",
+    "Residuos",
+    "Apalancamiento",
+    "Variable omitida"
+  ],
+  "mecanismo": [
+    "Mínimos cuadrados fija una recta",
+    "Los puntos extremos en x la atraen",
+    "Los residuos revelan lo no modelado",
+    "Omisiones y malos controles mueven la pendiente"
+  ],
+  "evidencia": "Álgebra del estimador, fórmula del sesgo por omisión y simulación con efecto conocido",
+  "limite": "Un coeficiente ajustado por controles no es por sí solo un efecto causal",
+  "ejemplo": {
+    "titulo": "Cinco años de precio y motines (datos ficticios)",
+    "pasos": [
+      "Calcular la recta: pendiente 0,27 motines por real",
+      "Obtener residuos y un R cuadrado de 0,91",
+      "Medir apalancamiento: el año de 34 reales tiene 0,92",
+      "Reajustar sin ese año: la pendiente sube a 0,45",
+      "Declarar la omisión de la respuesta de las autoridades"
+    ],
+    "resultado": "Un solo año domina el ajuste; no se distingue entre relación lineal, saturación y umbral"
+  }
+}

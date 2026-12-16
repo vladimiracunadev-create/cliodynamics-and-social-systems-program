@@ -1,7 +1,7 @@
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← C075 · Leyes de potencia, colas pesadas y escalamiento](../B03-matematicas-para-sistemas-sociales/C075-leyes-de-potencia-colas-pesadas-y-escalamiento.md) | [Bloque B03](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C019 · Estadística descriptiva 🚧 →](../B04-estadistica-y-causalidad/README.md) |
+| [← C075 · Leyes de potencia, colas pesadas y escalamiento](../B03-matematicas-para-sistemas-sociales/C075-leyes-de-potencia-colas-pesadas-y-escalamiento.md) | [Bloque B03](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C019 · Estadística descriptiva →](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md) |
 <!-- /nav -->
 
 # C076 · Procesos estocásticos y cadenas de Markov
@@ -422,4 +422,4 @@ El trabajo del taller se evalúa con esta rúbrica:
 
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← C075 · Leyes de potencia, colas pesadas y escalamiento](../B03-matematicas-para-sistemas-sociales/C075-leyes-de-potencia-colas-pesadas-y-escalamiento.md) | [Bloque B03](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C019 · Estadística descriptiva 🚧 →](../B04-estadistica-y-causalidad/README.md) |
+| [← C075 · Leyes de potencia, colas pesadas y escalamiento](../B03-matematicas-para-sistemas-sociales/C075-leyes-de-potencia-colas-pesadas-y-escalamiento.md) | [Bloque B03](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C019 · Estadística descriptiva →](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md) |
