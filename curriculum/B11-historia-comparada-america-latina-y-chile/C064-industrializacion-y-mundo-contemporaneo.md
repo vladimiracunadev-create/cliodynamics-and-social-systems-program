@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C063 · Sociedades medievales y modernas tempranas](../B11-historia-comparada-america-latina-y-chile/C063-sociedades-medievales-y-modernas-tempranas.md) | [Bloque B11](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C065 · América Latina: desarrollo y fragilidad →](../B11-historia-comparada-america-latina-y-chile/C065-america-latina-desarrollo-y-fragilidad.md) |
+
+🧪 **Práctica del bloque B11:** [Laboratorio](../../labs/B11.md) · [Notebook](../../notebooks/B11.md) · [Evaluación](../../evaluacion/B11.md)
 <!-- /nav -->
 
 # C064 · Industrialización y mundo contemporáneo
@@ -343,3 +345,5 @@ El informe del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C063 · Sociedades medievales y modernas tempranas](../B11-historia-comparada-america-latina-y-chile/C063-sociedades-medievales-y-modernas-tempranas.md) | [Bloque B11](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C065 · América Latina: desarrollo y fragilidad →](../B11-historia-comparada-america-latina-y-chile/C065-america-latina-desarrollo-y-fragilidad.md) |
+
+🧪 **Práctica del bloque B11:** [Laboratorio](../../labs/B11.md) · [Notebook](../../notebooks/B11.md) · [Evaluación](../../evaluacion/B11.md)

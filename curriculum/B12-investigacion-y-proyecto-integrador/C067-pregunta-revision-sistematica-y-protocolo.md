@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C094 · Pueblos originarios, Wallmapu y soberanía sobre los datos](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md) | [Bloque B12](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C068 · Diseño y construcción del dataset →](../B12-investigacion-y-proyecto-integrador/C068-diseno-y-construccion-del-dataset.md) |
+
+🧪 **Práctica del bloque B12:** [Laboratorio](../../labs/B12.md) · [Notebook](../../notebooks/B12.md) · [Evaluación](../../evaluacion/B12.md)
 <!-- /nav -->
 
 # C067 · Pregunta, revisión sistemática y protocolo
@@ -378,3 +380,5 @@ El protocolo se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C094 · Pueblos originarios, Wallmapu y soberanía sobre los datos](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md) | [Bloque B12](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C068 · Diseño y construcción del dataset →](../B12-investigacion-y-proyecto-integrador/C068-diseno-y-construccion-del-dataset.md) |
+
+🧪 **Práctica del bloque B12:** [Laboratorio](../../labs/B12.md) · [Notebook](../../notebooks/B12.md) · [Evaluación](../../evaluacion/B12.md)

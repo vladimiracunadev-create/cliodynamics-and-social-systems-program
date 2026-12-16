@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C051 · Sistemas acoplados y equilibrio](../B09-dinamica-de-sistemas-y-simulacion/C051-sistemas-acoplados-y-equilibrio.md) | [Bloque B09](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C053 · Monte Carlo e incertidumbre →](../B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md) |
+
+🧪 **Práctica del bloque B09:** [Laboratorio](../../labs/B09.md) · [Notebook](../../notebooks/B09.md) · [Evaluación](../../evaluacion/B09.md)
 <!-- /nav -->
 
 # C052 · No linealidad, bifurcación y caos
@@ -396,3 +398,5 @@ El peritaje se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C051 · Sistemas acoplados y equilibrio](../B09-dinamica-de-sistemas-y-simulacion/C051-sistemas-acoplados-y-equilibrio.md) | [Bloque B09](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C053 · Monte Carlo e incertidumbre →](../B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md) |
+
+🧪 **Práctica del bloque B09:** [Laboratorio](../../labs/B09.md) · [Notebook](../../notebooks/B09.md) · [Evaluación](../../evaluacion/B09.md)

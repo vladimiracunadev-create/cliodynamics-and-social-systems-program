@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C099 · Tecnología militar y difusión de innovaciones](../B13-evolucion-cultural-y-seleccion-multinivel/C099-tecnologia-militar-y-difusion-de-innovaciones.md) | [Bloque B13](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C101 · Normas, confianza y colapso de la cooperación →](../B13-evolucion-cultural-y-seleccion-multinivel/C101-normas-confianza-y-colapso-de-la-cooperacion.md) |
+
+🧪 **Práctica del bloque B13:** [Laboratorio](../../labs/B13.md) · [Notebook](../../notebooks/B13.md) · [Evaluación](../../evaluacion/B13.md)
 <!-- /nav -->
 
 # C100 · Escritura, información y complejidad social
@@ -341,3 +343,5 @@ La ficha del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C099 · Tecnología militar y difusión de innovaciones](../B13-evolucion-cultural-y-seleccion-multinivel/C099-tecnologia-militar-y-difusion-de-innovaciones.md) | [Bloque B13](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C101 · Normas, confianza y colapso de la cooperación →](../B13-evolucion-cultural-y-seleccion-multinivel/C101-normas-confianza-y-colapso-de-la-cooperacion.md) |
+
+🧪 **Práctica del bloque B13:** [Laboratorio](../../labs/B13.md) · [Notebook](../../notebooks/B13.md) · [Evaluación](../../evaluacion/B13.md)

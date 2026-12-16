@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C103 · La distribución de tamaños de las guerras](../B14-guerra-revolucion-y-colapso/C103-la-distribucion-de-tamanos-de-las-guerras.md) | [Bloque B14](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C105 · Teorías de la revolución en cuatro generaciones →](../B14-guerra-revolucion-y-colapso/C105-teorias-de-la-revolucion-en-cuatro-generaciones.md) |
+
+🧪 **Práctica del bloque B14:** [Laboratorio](../../labs/B14.md) · [Notebook](../../notebooks/B14.md) · [Evaluación](../../evaluacion/B14.md)
 <!-- /nav -->
 
 # C104 · Guerras civiles: codicia, agravio y oportunidad
@@ -320,3 +322,5 @@ La matriz del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C103 · La distribución de tamaños de las guerras](../B14-guerra-revolucion-y-colapso/C103-la-distribucion-de-tamanos-de-las-guerras.md) | [Bloque B14](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C105 · Teorías de la revolución en cuatro generaciones →](../B14-guerra-revolucion-y-colapso/C105-teorias-de-la-revolucion-en-cuatro-generaciones.md) |
+
+🧪 **Práctica del bloque B14:** [Laboratorio](../../labs/B14.md) · [Notebook](../../notebooks/B14.md) · [Evaluación](../../evaluacion/B14.md)

@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C065 · América Latina: desarrollo y fragilidad](../B11-historia-comparada-america-latina-y-chile/C065-america-latina-desarrollo-y-fragilidad.md) | [Bloque B11](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C090 · África: Estados, comercio y esclavitud en la larga duración →](../B11-historia-comparada-america-latina-y-chile/C090-africa.md) |
+
+🧪 **Práctica del bloque B11:** [Laboratorio](../../labs/B11.md) · [Notebook](../../notebooks/B11.md) · [Evaluación](../../evaluacion/B11.md)
 <!-- /nav -->
 
 # C066 · Chile: caso longitudinal
@@ -313,3 +315,5 @@ El expediente del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C065 · América Latina: desarrollo y fragilidad](../B11-historia-comparada-america-latina-y-chile/C065-america-latina-desarrollo-y-fragilidad.md) | [Bloque B11](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C090 · África: Estados, comercio y esclavitud en la larga duración →](../B11-historia-comparada-america-latina-y-chile/C090-africa.md) |
+
+🧪 **Práctica del bloque B11:** [Laboratorio](../../labs/B11.md) · [Notebook](../../notebooks/B11.md) · [Evaluación](../../evaluacion/B11.md)

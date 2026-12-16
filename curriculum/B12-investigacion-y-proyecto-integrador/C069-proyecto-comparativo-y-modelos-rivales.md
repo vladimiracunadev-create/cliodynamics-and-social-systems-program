@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C068 · Diseño y construcción del dataset](../B12-investigacion-y-proyecto-integrador/C068-diseno-y-construccion-del-dataset.md) | [Bloque B12](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C070 · Escenarios, incertidumbre y comunicación →](../B12-investigacion-y-proyecto-integrador/C070-escenarios-incertidumbre-y-comunicacion.md) |
+
+🧪 **Práctica del bloque B12:** [Laboratorio](../../labs/B12.md) · [Notebook](../../notebooks/B12.md) · [Evaluación](../../evaluacion/B12.md)
 <!-- /nav -->
 
 # C069 · Proyecto comparativo y modelos rivales
@@ -390,3 +392,5 @@ El informe comparativo se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C068 · Diseño y construcción del dataset](../B12-investigacion-y-proyecto-integrador/C068-diseno-y-construccion-del-dataset.md) | [Bloque B12](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C070 · Escenarios, incertidumbre y comunicación →](../B12-investigacion-y-proyecto-integrador/C070-escenarios-incertidumbre-y-comunicacion.md) |
+
+🧪 **Práctica del bloque B12:** [Laboratorio](../../labs/B12.md) · [Notebook](../../notebooks/B12.md) · [Evaluación](../../evaluacion/B12.md)

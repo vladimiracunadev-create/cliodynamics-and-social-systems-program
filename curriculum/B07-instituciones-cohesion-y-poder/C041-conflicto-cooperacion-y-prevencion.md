@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C040 · Distribución de poder y representación](../B07-instituciones-cohesion-y-poder/C040-distribucion-de-poder-y-representacion.md) | [Bloque B07](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C042 · Políticas públicas y evaluación →](../B07-instituciones-cohesion-y-poder/C042-politicas-publicas-y-evaluacion.md) |
+
+🧪 **Práctica del bloque B07:** [Laboratorio](../../labs/B07.md) · [Notebook](../../notebooks/B07.md) · [Evaluación](../../evaluacion/B07.md)
 <!-- /nav -->
 
 # C041 · Conflicto, cooperación y prevención
@@ -316,3 +318,5 @@ El registro de episodios se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C040 · Distribución de poder y representación](../B07-instituciones-cohesion-y-poder/C040-distribucion-de-poder-y-representacion.md) | [Bloque B07](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C042 · Políticas públicas y evaluación →](../B07-instituciones-cohesion-y-poder/C042-politicas-publicas-y-evaluacion.md) |
+
+🧪 **Práctica del bloque B07:** [Laboratorio](../../labs/B07.md) · [Notebook](../../notebooks/B07.md) · [Evaluación](../../evaluacion/B07.md)

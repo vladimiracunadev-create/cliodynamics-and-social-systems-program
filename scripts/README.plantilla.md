@@ -131,8 +131,11 @@ Criterios completos en [Estándares de evidencia](docs/ESTANDARES_DE_EVIDENCIA.m
 | 💻 Práctica de clase | dentro de cada clase | Ejecutas y modificas un programa corto, sin dependencias |
 | 🛠️ Taller y ejercicios | dentro de cada clase | Resuelves antes de abrir la solución |
 | 🧪 Laboratorios | [labs/](labs/) | Un experimento por bloque, con datos sintéticos |
-| 📓 Notebooks | [notebooks/](notebooks/) | Lo mismo, en Jupyter |
+| 📓 Notebooks | [notebooks/](notebooks/) | Paso a paso en Jupyter, cada uno con su guía escrita |
 | 📊 R | [labs/r/](labs/r/laboratorios.R) | Versión en R base de prácticas seleccionadas |
+| 🌎 Casos con datos reales | [casos/](casos/README.md) | Un caso por etapa, con datos abiertos de Chile y América Latina |
+| 📝 Autoevaluación | [evaluacion/](evaluacion/README.md) | Diagnóstico de entrada y banco de preguntas por bloque, con respuestas explicadas |
+| 🧵 Hilo conductor | [Tu proyecto, bloque a bloque](projects/hilo-conductor/README.md) | Un mismo proyecto en 16 hitos, que llega al capstone con la mitad hecha |
 | 🎓 Proyecto final | [Capstone](projects/CAPSTONE.md) | Una investigación completa y su defensa |
 
 ## 🏆 Cómo se evalúa
@@ -218,7 +221,8 @@ Cada clase trae además sus propias lecturas, con qué leer primero. Ver [Fuente
 
 ## ⚖️ Límites honestos
 
-- Los datos de laboratorio son **sintéticos**: ninguna salida dice algo sobre un país real.
+- Los datos de laboratorio son **sintéticos**; los datos reales están solo en [casos/](casos/README.md), con sus límites declarados.
+- Las cifras y atribuciones de mayor riesgo se contrastaron, no cada línea: ver el [registro de cotejo](sources/cotejo/README.md).
 - El cotejo bibliográfico comprueba que **la obra existe**, no que cada interpretación de ella sea la mejor.
 - No hay revisión de historiadores, economistas ni demógrafos externos.
 - El material tiene un punto de vista construido desde Chile y en español, con lo que eso ilumina y deja fuera.

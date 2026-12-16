@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C027 · Urbanización y movilidad](../B05-demografia-y-condiciones-materiales/C027-urbanizacion-y-movilidad.md) | [Bloque B05](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C029 · Trabajo, capital humano y empleo →](../B05-demografia-y-condiciones-materiales/C029-trabajo-capital-humano-y-empleo.md) |
+
+🧪 **Práctica del bloque B05:** [Laboratorio](../../labs/B05.md) · [Notebook](../../notebooks/B05.md) · [Evaluación](../../evaluacion/B05.md)
 <!-- /nav -->
 
 # C028 · Salud, epidemias y shocks
@@ -394,3 +396,5 @@ La nota del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C027 · Urbanización y movilidad](../B05-demografia-y-condiciones-materiales/C027-urbanizacion-y-movilidad.md) | [Bloque B05](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C029 · Trabajo, capital humano y empleo →](../B05-demografia-y-condiciones-materiales/C029-trabajo-capital-humano-y-empleo.md) |
+
+🧪 **Práctica del bloque B05:** [Laboratorio](../../labs/B05.md) · [Notebook](../../notebooks/B05.md) · [Evaluación](../../evaluacion/B05.md)

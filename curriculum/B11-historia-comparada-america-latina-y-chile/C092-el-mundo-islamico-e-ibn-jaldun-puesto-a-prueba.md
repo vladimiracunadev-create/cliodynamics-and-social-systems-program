@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C091 · Asia oriental: ciclos dinásticos y burocracia](../B11-historia-comparada-america-latina-y-chile/C091-asia-oriental.md) | [Bloque B11](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C093 · Mesoamérica y los Andes antes de la conquista →](../B11-historia-comparada-america-latina-y-chile/C093-mesoamerica-y-los-andes-antes-de-la-conquista.md) |
+
+🧪 **Práctica del bloque B11:** [Laboratorio](../../labs/B11.md) · [Notebook](../../notebooks/B11.md) · [Evaluación](../../evaluacion/B11.md)
 <!-- /nav -->
 
 # C092 · El mundo islámico e Ibn Jaldún puesto a prueba
@@ -332,3 +334,5 @@ La mesa de falsación se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C091 · Asia oriental: ciclos dinásticos y burocracia](../B11-historia-comparada-america-latina-y-chile/C091-asia-oriental.md) | [Bloque B11](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C093 · Mesoamérica y los Andes antes de la conquista →](../B11-historia-comparada-america-latina-y-chile/C093-mesoamerica-y-los-andes-antes-de-la-conquista.md) |
+
+🧪 **Práctica del bloque B11:** [Laboratorio](../../labs/B11.md) · [Notebook](../../notebooks/B11.md) · [Evaluación](../../evaluacion/B11.md)

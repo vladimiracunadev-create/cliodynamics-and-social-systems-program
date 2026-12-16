@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C105 · Teorías de la revolución en cuatro generaciones](../B14-guerra-revolucion-y-colapso/C105-teorias-de-la-revolucion-en-cuatro-generaciones.md) | [Bloque B14](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C107 · Colapso: Tainter, el Bronce Final y los mayas →](../B14-guerra-revolucion-y-colapso/C107-colapso.md) |
+
+🧪 **Práctica del bloque B14:** [Laboratorio](../../labs/B14.md) · [Notebook](../../notebooks/B14.md) · [Evaluación](../../evaluacion/B14.md)
 <!-- /nav -->
 
 # C106 · Golpes de Estado y quiebre democrático
@@ -324,3 +326,5 @@ El informe del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C105 · Teorías de la revolución en cuatro generaciones](../B14-guerra-revolucion-y-colapso/C105-teorias-de-la-revolucion-en-cuatro-generaciones.md) | [Bloque B14](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C107 · Colapso: Tainter, el Bronce Final y los mayas →](../B14-guerra-revolucion-y-colapso/C107-colapso.md) |
+
+🧪 **Práctica del bloque B14:** [Laboratorio](../../labs/B14.md) · [Notebook](../../notebooks/B14.md) · [Evaluación](../../evaluacion/B14.md)

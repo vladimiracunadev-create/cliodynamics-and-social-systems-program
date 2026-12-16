@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C096 · La ecuación de Price y la selección multinivel](../B13-evolucion-cultural-y-seleccion-multinivel/C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md) | [Bloque B13](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C098 · Religión, rituales y dioses moralizantes →](../B13-evolucion-cultural-y-seleccion-multinivel/C098-religion-rituales-y-dioses-moralizantes.md) |
+
+🧪 **Práctica del bloque B13:** [Laboratorio](../../labs/B13.md) · [Notebook](../../notebooks/B13.md) · [Evaluación](../../evaluacion/B13.md)
 <!-- /nav -->
 
 # C097 · Asabiya y la teoría de la frontera metaétnica
@@ -353,3 +355,5 @@ El preregistro se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C096 · La ecuación de Price y la selección multinivel](../B13-evolucion-cultural-y-seleccion-multinivel/C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md) | [Bloque B13](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C098 · Religión, rituales y dioses moralizantes →](../B13-evolucion-cultural-y-seleccion-multinivel/C098-religion-rituales-y-dioses-moralizantes.md) |
+
+🧪 **Práctica del bloque B13:** [Laboratorio](../../labs/B13.md) · [Notebook](../../notebooks/B13.md) · [Evaluación](../../evaluacion/B13.md)

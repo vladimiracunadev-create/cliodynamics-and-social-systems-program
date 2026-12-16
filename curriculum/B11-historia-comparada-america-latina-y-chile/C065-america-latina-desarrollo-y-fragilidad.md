@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C064 · Industrialización y mundo contemporáneo](../B11-historia-comparada-america-latina-y-chile/C064-industrializacion-y-mundo-contemporaneo.md) | [Bloque B11](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C066 · Chile: caso longitudinal →](../B11-historia-comparada-america-latina-y-chile/C066-chile-caso-longitudinal.md) |
+
+🧪 **Práctica del bloque B11:** [Laboratorio](../../labs/B11.md) · [Notebook](../../notebooks/B11.md) · [Evaluación](../../evaluacion/B11.md)
 <!-- /nav -->
 
 # C065 · América Latina: desarrollo y fragilidad
@@ -335,3 +337,5 @@ La página del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C064 · Industrialización y mundo contemporáneo](../B11-historia-comparada-america-latina-y-chile/C064-industrializacion-y-mundo-contemporaneo.md) | [Bloque B11](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C066 · Chile: caso longitudinal →](../B11-historia-comparada-america-latina-y-chile/C066-chile-caso-longitudinal.md) |
+
+🧪 **Práctica del bloque B11:** [Laboratorio](../../labs/B11.md) · [Notebook](../../notebooks/B11.md) · [Evaluación](../../evaluacion/B11.md)

@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C020 · Correlación y covarianza](../B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md) | [Bloque B04](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C022 · Probabilidad, inferencia e intervalos →](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md) |
+
+🧪 **Práctica del bloque B04:** [Laboratorio](../../labs/B04.md) · [Notebook](../../notebooks/B04.md) · [Evaluación](../../evaluacion/B04.md)
 <!-- /nav -->
 
 # C021 · Regresión lineal y residuos
@@ -422,3 +424,5 @@ El informe de residuos se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C020 · Correlación y covarianza](../B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md) | [Bloque B04](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C022 · Probabilidad, inferencia e intervalos →](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md) |
+
+🧪 **Práctica del bloque B04:** [Laboratorio](../../labs/B04.md) · [Notebook](../../notebooks/B04.md) · [Evaluación](../../evaluacion/B04.md)

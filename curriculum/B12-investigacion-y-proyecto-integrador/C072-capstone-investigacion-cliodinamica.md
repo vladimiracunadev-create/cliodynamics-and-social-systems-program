@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C071 · Replicación crítica y publicación](../B12-investigacion-y-proyecto-integrador/C071-replicacion-critica-y-publicacion.md) | [Bloque B12](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C095 · Herencia cultural y modelos de transmisión →](../B13-evolucion-cultural-y-seleccion-multinivel/C095-herencia-cultural-y-modelos-de-transmision.md) |
+
+🧪 **Práctica del bloque B12:** [Laboratorio](../../labs/B12.md) · [Notebook](../../notebooks/B12.md) · [Evaluación](../../evaluacion/B12.md)
 <!-- /nav -->
 
 # C072 · Capstone: investigación cliodinámica
@@ -394,3 +396,5 @@ El capstone se evalúa con esta rúbrica. La dirección del resultado, positiva 
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C071 · Replicación crítica y publicación](../B12-investigacion-y-proyecto-integrador/C071-replicacion-critica-y-publicacion.md) | [Bloque B12](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C095 · Herencia cultural y modelos de transmisión →](../B13-evolucion-cultural-y-seleccion-multinivel/C095-herencia-cultural-y-modelos-de-transmision.md) |
+
+🧪 **Práctica del bloque B12:** [Laboratorio](../../labs/B12.md) · [Notebook](../../notebooks/B12.md) · [Evaluación](../../evaluacion/B12.md)

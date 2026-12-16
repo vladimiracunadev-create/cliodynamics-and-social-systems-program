@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C086 · Retardos, oscilaciones y ciclos endógenos](../B09-dinamica-de-sistemas-y-simulacion/C086-retardos-oscilaciones-y-ciclos-endogenos.md) | [Bloque B09](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C055 · Modelos basados en agentes →](../B10-agentes-redes-e-inteligencia-artificial/C055-modelos-basados-en-agentes.md) |
+
+🧪 **Práctica del bloque B09:** [Laboratorio](../../labs/B09.md) · [Notebook](../../notebooks/B09.md) · [Evaluación](../../evaluacion/B09.md)
 <!-- /nav -->
 
 # C087 · Señales de alerta temprana y puntos de inflexión
@@ -374,3 +376,5 @@ El dictamen del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C086 · Retardos, oscilaciones y ciclos endógenos](../B09-dinamica-de-sistemas-y-simulacion/C086-retardos-oscilaciones-y-ciclos-endogenos.md) | [Bloque B09](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C055 · Modelos basados en agentes →](../B10-agentes-redes-e-inteligencia-artificial/C055-modelos-basados-en-agentes.md) |
+
+🧪 **Práctica del bloque B09:** [Laboratorio](../../labs/B09.md) · [Notebook](../../notebooks/B09.md) · [Evaluación](../../evaluacion/B09.md)

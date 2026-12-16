@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C041 · Conflicto, cooperación y prevención](../B07-instituciones-cohesion-y-poder/C041-conflicto-cooperacion-y-prevencion.md) | [Bloque B07](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C043 · Teoría estructural-demográfica →](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md) |
+
+🧪 **Práctica del bloque B07:** [Laboratorio](../../labs/B07.md) · [Notebook](../../notebooks/B07.md) · [Evaluación](../../evaluacion/B07.md)
 <!-- /nav -->
 
 # C042 · Políticas públicas y evaluación
@@ -326,3 +328,5 @@ El plan de evaluación se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C041 · Conflicto, cooperación y prevención](../B07-instituciones-cohesion-y-poder/C041-conflicto-cooperacion-y-prevencion.md) | [Bloque B07](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C043 · Teoría estructural-demográfica →](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md) |
+
+🧪 **Práctica del bloque B07:** [Laboratorio](../../labs/B07.md) · [Notebook](../../notebooks/B07.md) · [Evaluación](../../evaluacion/B07.md)

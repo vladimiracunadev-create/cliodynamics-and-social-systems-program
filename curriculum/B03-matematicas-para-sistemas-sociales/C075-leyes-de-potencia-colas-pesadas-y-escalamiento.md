@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C018 · Matrices y redes sociales](../B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md) | [Bloque B03](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C076 · Procesos estocásticos y cadenas de Markov →](../B03-matematicas-para-sistemas-sociales/C076-procesos-estocasticos-y-cadenas-de-markov.md) |
+
+🧪 **Práctica del bloque B03:** [Laboratorio](../../labs/B03.md) · [Notebook](../../notebooks/B03.md) · [Evaluación](../../evaluacion/B03.md)
 <!-- /nav -->
 
 # C075 · Leyes de potencia, colas pesadas y escalamiento
@@ -386,3 +388,5 @@ El veredicto del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C018 · Matrices y redes sociales](../B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md) | [Bloque B03](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C076 · Procesos estocásticos y cadenas de Markov →](../B03-matematicas-para-sistemas-sociales/C076-procesos-estocasticos-y-cadenas-de-markov.md) |
+
+🧪 **Práctica del bloque B03:** [Laboratorio](../../labs/B03.md) · [Notebook](../../notebooks/B03.md) · [Evaluación](../../evaluacion/B03.md)

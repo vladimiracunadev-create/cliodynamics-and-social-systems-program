@@ -28,4 +28,10 @@ for i in range(1, 17):
     r = subprocess.run([sys.executable, "-c", RUNNER, str(nb)], cwd=ROOT, env={**os.environ, "MPLBACKEND": "Agg"}, capture_output=True, text=True, timeout=180)
     if r.returncode: e.append("el notebook no corre:\n" + r.stderr[-1200:])
     print(b, "OK" if not e else " | ".join(e), flush=True); failed += bool(e)
+# Los casos con datos reales también se ejecutan: leen data/open/, sin red.
+scripts = sorted((ROOT/"casos").glob("*.py"))
+if len(scripts) != 6: print(f"se esperaban 6 casos ejecutables y hay {len(scripts)}"); failed += 1
+for s in scripts:
+    r = subprocess.run([sys.executable, str(s)], cwd=ROOT, env={**os.environ, "MPLBACKEND": "Agg"}, capture_output=True, text=True, timeout=180)
+    print(s.name, "OK" if not r.returncode else "no corre:\n" + r.stderr[-1200:], flush=True); failed += bool(r.returncode)
 sys.exit(bool(failed))

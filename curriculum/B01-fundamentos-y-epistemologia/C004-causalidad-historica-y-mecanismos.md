@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C003 · Periodización y escalas temporales](../B01-fundamentos-y-epistemologia/C003-periodizacion-y-escalas-temporales.md) | [Bloque B01](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C005 · Epistemología, falsación y predicción →](../B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md) |
+
+🧪 **Práctica del bloque B01:** [Laboratorio](../../labs/B01.md) · [Notebook](../../notebooks/B01.md) · [Evaluación](../../evaluacion/B01.md)
 <!-- /nav -->
 
 # C004 · Causalidad histórica y mecanismos
@@ -360,3 +362,5 @@ La sentencia del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C003 · Periodización y escalas temporales](../B01-fundamentos-y-epistemologia/C003-periodizacion-y-escalas-temporales.md) | [Bloque B01](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C005 · Epistemología, falsación y predicción →](../B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md) |
+
+🧪 **Práctica del bloque B01:** [Laboratorio](../../labs/B01.md) · [Notebook](../../notebooks/B01.md) · [Evaluación](../../evaluacion/B01.md)

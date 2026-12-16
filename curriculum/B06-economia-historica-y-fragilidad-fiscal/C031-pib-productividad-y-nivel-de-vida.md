@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C030 · Migración, recursos y adaptación](../B05-demografia-y-condiciones-materiales/C030-migracion-recursos-y-adaptacion.md) | [Bloque B06](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C032 · Inflación y salarios reales →](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md) |
+
+🧪 **Práctica del bloque B06:** [Laboratorio](../../labs/B06.md) · [Notebook](../../notebooks/B06.md) · [Evaluación](../../evaluacion/B06.md)
 <!-- /nav -->
 
 # C031 · PIB, productividad y nivel de vida
@@ -378,3 +380,5 @@ La ficha de procedencia del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C030 · Migración, recursos y adaptación](../B05-demografia-y-condiciones-materiales/C030-migracion-recursos-y-adaptacion.md) | [Bloque B06](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C032 · Inflación y salarios reales →](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md) |
+
+🧪 **Práctica del bloque B06:** [Laboratorio](../../labs/B06.md) · [Notebook](../../notebooks/B06.md) · [Evaluación](../../evaluacion/B06.md)

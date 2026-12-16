@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C024 · Series temporales y validación](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md) | [Bloque B04](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C078 · Diseños cuasiexperimentales y experimentos naturales →](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md) |
+
+🧪 **Práctica del bloque B04:** [Laboratorio](../../labs/B04.md) · [Notebook](../../notebooks/B04.md) · [Evaluación](../../evaluacion/B04.md)
 <!-- /nav -->
 
 # C077 · Inferencia bayesiana para datos históricos escasos
@@ -404,3 +406,5 @@ El párrafo y la tabla del taller se evalúan con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C024 · Series temporales y validación](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md) | [Bloque B04](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C078 · Diseños cuasiexperimentales y experimentos naturales →](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md) |
+
+🧪 **Práctica del bloque B04:** [Laboratorio](../../labs/B04.md) · [Notebook](../../notebooks/B04.md) · [Evaluación](../../evaluacion/B04.md)

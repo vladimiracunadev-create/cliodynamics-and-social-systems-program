@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C039 · Élites, movilidad y competencia](../B07-instituciones-cohesion-y-poder/C039-elites-movilidad-y-competencia.md) | [Bloque B07](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C041 · Conflicto, cooperación y prevención →](../B07-instituciones-cohesion-y-poder/C041-conflicto-cooperacion-y-prevencion.md) |
+
+🧪 **Práctica del bloque B07:** [Laboratorio](../../labs/B07.md) · [Notebook](../../notebooks/B07.md) · [Evaluación](../../evaluacion/B07.md)
 <!-- /nav -->
 
 # C040 · Distribución de poder y representación
@@ -348,3 +350,5 @@ La ficha de representación se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C039 · Élites, movilidad y competencia](../B07-instituciones-cohesion-y-poder/C039-elites-movilidad-y-competencia.md) | [Bloque B07](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C041 · Conflicto, cooperación y prevención →](../B07-instituciones-cohesion-y-poder/C041-conflicto-cooperacion-y-prevencion.md) |
+
+🧪 **Práctica del bloque B07:** [Laboratorio](../../labs/B07.md) · [Notebook](../../notebooks/B07.md) · [Evaluación](../../evaluacion/B07.md)

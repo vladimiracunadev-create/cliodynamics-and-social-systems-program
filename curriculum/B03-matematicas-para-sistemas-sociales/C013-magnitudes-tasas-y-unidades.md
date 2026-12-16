@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C074 · Proxies arqueológicos y paleodemográficos](../B02-fuentes-historia-y-datos/C074-proxies-arqueologicos-y-paleodemograficos.md) | [Bloque B03](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C014 · Crecimiento exponencial →](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md) |
+
+🧪 **Práctica del bloque B03:** [Laboratorio](../../labs/B03.md) · [Notebook](../../notebooks/B03.md) · [Evaluación](../../evaluacion/B03.md)
 <!-- /nav -->
 
 # C013 · Magnitudes, tasas y unidades
@@ -406,3 +408,5 @@ La ficha de auditoría del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C074 · Proxies arqueológicos y paleodemográficos](../B02-fuentes-historia-y-datos/C074-proxies-arqueologicos-y-paleodemograficos.md) | [Bloque B03](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C014 · Crecimiento exponencial →](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md) |
+
+🧪 **Práctica del bloque B03:** [Laboratorio](../../labs/B03.md) · [Notebook](../../notebooks/B03.md) · [Evaluación](../../evaluacion/B03.md)

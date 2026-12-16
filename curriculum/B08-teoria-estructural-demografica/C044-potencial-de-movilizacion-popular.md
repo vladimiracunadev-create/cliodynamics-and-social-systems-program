@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C043 · Teoría estructural-demográfica](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md) | [Bloque B08](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C045 · Sobreproducción de élites →](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md) |
+
+🧪 **Práctica del bloque B08:** [Laboratorio](../../labs/B08.md) · [Notebook](../../notebooks/B08.md) · [Evaluación](../../evaluacion/B08.md)
 <!-- /nav -->
 
 # C044 · Potencial de movilización popular
@@ -363,3 +365,5 @@ La ficha del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C043 · Teoría estructural-demográfica](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md) | [Bloque B08](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C045 · Sobreproducción de élites →](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md) |
+
+🧪 **Práctica del bloque B08:** [Laboratorio](../../labs/B08.md) · [Notebook](../../notebooks/B08.md) · [Evaluación](../../evaluacion/B08.md)

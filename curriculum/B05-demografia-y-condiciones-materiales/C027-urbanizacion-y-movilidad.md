@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C026 · Estructura por edades](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md) | [Bloque B05](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C028 · Salud, epidemias y shocks →](../B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md) |
+
+🧪 **Práctica del bloque B05:** [Laboratorio](../../labs/B05.md) · [Notebook](../../notebooks/B05.md) · [Evaluación](../../evaluacion/B05.md)
 <!-- /nav -->
 
 # C027 · Urbanización y movilidad
@@ -357,3 +359,5 @@ El informe del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C026 · Estructura por edades](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md) | [Bloque B05](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C028 · Salud, epidemias y shocks →](../B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md) |
+
+🧪 **Práctica del bloque B05:** [Laboratorio](../../labs/B05.md) · [Notebook](../../notebooks/B05.md) · [Evaluación](../../evaluacion/B05.md)

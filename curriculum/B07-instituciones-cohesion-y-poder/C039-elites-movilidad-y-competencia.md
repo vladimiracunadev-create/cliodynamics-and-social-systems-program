@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C038 · Legitimidad, confianza y cohesión](../B07-instituciones-cohesion-y-poder/C038-legitimidad-confianza-y-cohesion.md) | [Bloque B07](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C040 · Distribución de poder y representación →](../B07-instituciones-cohesion-y-poder/C040-distribucion-de-poder-y-representacion.md) |
+
+🧪 **Práctica del bloque B07:** [Laboratorio](../../labs/B07.md) · [Notebook](../../notebooks/B07.md) · [Evaluación](../../evaluacion/B07.md)
 <!-- /nav -->
 
 # C039 · Élites, movilidad y competencia
@@ -314,3 +316,5 @@ La prosopografía del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C038 · Legitimidad, confianza y cohesión](../B07-instituciones-cohesion-y-poder/C038-legitimidad-confianza-y-cohesion.md) | [Bloque B07](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C040 · Distribución de poder y representación →](../B07-instituciones-cohesion-y-poder/C040-distribucion-de-poder-y-representacion.md) |
+
+🧪 **Práctica del bloque B07:** [Laboratorio](../../labs/B07.md) · [Notebook](../../notebooks/B07.md) · [Evaluación](../../evaluacion/B07.md)

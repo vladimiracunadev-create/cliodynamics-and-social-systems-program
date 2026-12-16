@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C113 · Sequías, cosechas y conflicto: qué muestra la evidencia](../B15-clima-ecologia-y-energia/C113-sequias-cosechas-y-conflicto.md) | [Bloque B15](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C115 · Desastres, terremotos y capacidad estatal en Chile →](../B15-clima-ecologia-y-energia/C115-desastres-terremotos-y-capacidad-estatal-en-chile.md) |
+
+🧪 **Práctica del bloque B15:** [Laboratorio](../../labs/B15.md) · [Notebook](../../notebooks/B15.md) · [Evaluación](../../evaluacion/B15.md)
 <!-- /nav -->
 
 # C114 · Pandemias en la larga duración
@@ -348,3 +350,5 @@ El entregable del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C113 · Sequías, cosechas y conflicto: qué muestra la evidencia](../B15-clima-ecologia-y-energia/C113-sequias-cosechas-y-conflicto.md) | [Bloque B15](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C115 · Desastres, terremotos y capacidad estatal en Chile →](../B15-clima-ecologia-y-energia/C115-desastres-terremotos-y-capacidad-estatal-en-chile.md) |
+
+🧪 **Práctica del bloque B15:** [Laboratorio](../../labs/B15.md) · [Notebook](../../notebooks/B15.md) · [Evaluación](../../evaluacion/B15.md)

@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C028 · Salud, epidemias y shocks](../B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md) | [Bloque B05](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C030 · Migración, recursos y adaptación →](../B05-demografia-y-condiciones-materiales/C030-migracion-recursos-y-adaptacion.md) |
+
+🧪 **Práctica del bloque B05:** [Laboratorio](../../labs/B05.md) · [Notebook](../../notebooks/B05.md) · [Evaluación](../../evaluacion/B05.md)
 <!-- /nav -->
 
 # C029 · Trabajo, capital humano y empleo
@@ -370,3 +372,5 @@ El informe del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C028 · Salud, epidemias y shocks](../B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md) | [Bloque B05](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C030 · Migración, recursos y adaptación →](../B05-demografia-y-condiciones-materiales/C030-migracion-recursos-y-adaptacion.md) |
+
+🧪 **Práctica del bloque B05:** [Laboratorio](../../labs/B05.md) · [Notebook](../../notebooks/B05.md) · [Evaluación](../../evaluacion/B05.md)

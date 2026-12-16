@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C049 · Dinámica de sistemas](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md) | [Bloque B09](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C051 · Sistemas acoplados y equilibrio →](../B09-dinamica-de-sistemas-y-simulacion/C051-sistemas-acoplados-y-equilibrio.md) |
+
+🧪 **Práctica del bloque B09:** [Laboratorio](../../labs/B09.md) · [Notebook](../../notebooks/B09.md) · [Evaluación](../../evaluacion/B09.md)
 <!-- /nav -->
 
 # C050 · Ecuaciones diferenciales y Euler
@@ -397,3 +399,5 @@ El informe de auditoría del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C049 · Dinámica de sistemas](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md) | [Bloque B09](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C051 · Sistemas acoplados y equilibrio →](../B09-dinamica-de-sistemas-y-simulacion/C051-sistemas-acoplados-y-equilibrio.md) |
+
+🧪 **Práctica del bloque B09:** [Laboratorio](../../labs/B09.md) · [Notebook](../../notebooks/B09.md) · [Evaluación](../../evaluacion/B09.md)

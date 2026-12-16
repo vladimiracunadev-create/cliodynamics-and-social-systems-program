@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C047 · Índices compuestos y sensibilidad](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md) | [Bloque B08](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C082 · Ciclos seculares: fases agrarias de expansión, estanflación y crisis →](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md) |
+
+🧪 **Práctica del bloque B08:** [Laboratorio](../../labs/B08.md) · [Notebook](../../notebooks/B08.md) · [Evaluación](../../evaluacion/B08.md)
 <!-- /nav -->
 
 # C048 · Críticas y alternativas teóricas
@@ -363,3 +365,5 @@ El protocolo adversarial se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C047 · Índices compuestos y sensibilidad](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md) | [Bloque B08](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C082 · Ciclos seculares: fases agrarias de expansión, estanflación y crisis →](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md) |
+
+🧪 **Práctica del bloque B08:** [Laboratorio](../../labs/B08.md) · [Notebook](../../notebooks/B08.md) · [Evaluación](../../evaluacion/B08.md)

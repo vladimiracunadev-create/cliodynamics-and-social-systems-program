@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C021 · Regresión lineal y residuos](../B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md) | [Bloque B04](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C023 · Panel y efectos fijos →](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md) |
+
+🧪 **Práctica del bloque B04:** [Laboratorio](../../labs/B04.md) · [Notebook](../../notebooks/B04.md) · [Evaluación](../../evaluacion/B04.md)
 <!-- /nav -->
 
 # C022 · Probabilidad, inferencia e intervalos
@@ -411,3 +413,5 @@ El preregistro del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C021 · Regresión lineal y residuos](../B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md) | [Bloque B04](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C023 · Panel y efectos fijos →](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md) |
+
+🧪 **Práctica del bloque B04:** [Laboratorio](../../labs/B04.md) · [Notebook](../../notebooks/B04.md) · [Evaluación](../../evaluacion/B04.md)

@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C070 · Escenarios, incertidumbre y comunicación](../B12-investigacion-y-proyecto-integrador/C070-escenarios-incertidumbre-y-comunicacion.md) | [Bloque B12](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C072 · Capstone: investigación cliodinámica →](../B12-investigacion-y-proyecto-integrador/C072-capstone-investigacion-cliodinamica.md) |
+
+🧪 **Práctica del bloque B12:** [Laboratorio](../../labs/B12.md) · [Notebook](../../notebooks/B12.md) · [Evaluación](../../evaluacion/B12.md)
 <!-- /nav -->
 
 # C071 · Replicación crítica y publicación
@@ -386,3 +388,5 @@ El entregable se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C070 · Escenarios, incertidumbre y comunicación](../B12-investigacion-y-proyecto-integrador/C070-escenarios-incertidumbre-y-comunicacion.md) | [Bloque B12](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C072 · Capstone: investigación cliodinámica →](../B12-investigacion-y-proyecto-integrador/C072-capstone-investigacion-cliodinamica.md) |
+
+🧪 **Práctica del bloque B12:** [Laboratorio](../../labs/B12.md) · [Notebook](../../notebooks/B12.md) · [Evaluación](../../evaluacion/B12.md)

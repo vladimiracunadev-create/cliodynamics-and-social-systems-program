@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C037 · Estado, instituciones y capacidad](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md) | [Bloque B07](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C039 · Élites, movilidad y competencia →](../B07-instituciones-cohesion-y-poder/C039-elites-movilidad-y-competencia.md) |
+
+🧪 **Práctica del bloque B07:** [Laboratorio](../../labs/B07.md) · [Notebook](../../notebooks/B07.md) · [Evaluación](../../evaluacion/B07.md)
 <!-- /nav -->
 
 # C038 · Legitimidad, confianza y cohesión
@@ -329,3 +331,5 @@ El cuadro por grupos se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C037 · Estado, instituciones y capacidad](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md) | [Bloque B07](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C039 · Élites, movilidad y competencia →](../B07-instituciones-cohesion-y-poder/C039-elites-movilidad-y-competencia.md) |
+
+🧪 **Práctica del bloque B07:** [Laboratorio](../../labs/B07.md) · [Notebook](../../notebooks/B07.md) · [Evaluación](../../evaluacion/B07.md)

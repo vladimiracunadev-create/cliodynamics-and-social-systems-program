@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C029 · Trabajo, capital humano y empleo](../B05-demografia-y-condiciones-materiales/C029-trabajo-capital-humano-y-empleo.md) | [Bloque B05](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C031 · PIB, productividad y nivel de vida →](../B06-economia-historica-y-fragilidad-fiscal/C031-pib-productividad-y-nivel-de-vida.md) |
+
+🧪 **Práctica del bloque B05:** [Laboratorio](../../labs/B05.md) · [Notebook](../../notebooks/B05.md) · [Evaluación](../../evaluacion/B05.md)
 <!-- /nav -->
 
 # C030 · Migración, recursos y adaptación
@@ -370,3 +372,5 @@ La ficha demográfica final se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C029 · Trabajo, capital humano y empleo](../B05-demografia-y-condiciones-materiales/C029-trabajo-capital-humano-y-empleo.md) | [Bloque B05](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C031 · PIB, productividad y nivel de vida →](../B06-economia-historica-y-fragilidad-fiscal/C031-pib-productividad-y-nivel-de-vida.md) |
+
+🧪 **Práctica del bloque B05:** [Laboratorio](../../labs/B05.md) · [Notebook](../../notebooks/B05.md) · [Evaluación](../../evaluacion/B05.md)

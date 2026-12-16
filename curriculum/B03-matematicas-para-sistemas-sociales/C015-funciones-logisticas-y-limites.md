@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C014 · Crecimiento exponencial](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md) | [Bloque B03](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C016 · Normalización e índices →](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md) |
+
+🧪 **Práctica del bloque B03:** [Laboratorio](../../labs/B03.md) · [Notebook](../../notebooks/B03.md) · [Evaluación](../../evaluacion/B03.md)
 <!-- /nav -->
 
 # C015 · Funciones logísticas y límites
@@ -375,3 +377,5 @@ El informe del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C014 · Crecimiento exponencial](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md) | [Bloque B03](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C016 · Normalización e índices →](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md) |
+
+🧪 **Práctica del bloque B03:** [Laboratorio](../../labs/B03.md) · [Notebook](../../notebooks/B03.md) · [Evaluación](../../evaluacion/B03.md)

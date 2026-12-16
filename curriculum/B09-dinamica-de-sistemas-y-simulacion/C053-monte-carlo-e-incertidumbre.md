@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C052 · No linealidad, bifurcación y caos](../B09-dinamica-de-sistemas-y-simulacion/C052-no-linealidad-bifurcacion-y-caos.md) | [Bloque B09](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C054 · Calibración e identificabilidad →](../B09-dinamica-de-sistemas-y-simulacion/C054-calibracion-e-identificabilidad.md) |
+
+🧪 **Práctica del bloque B09:** [Laboratorio](../../labs/B09.md) · [Notebook](../../notebooks/B09.md) · [Evaluación](../../evaluacion/B09.md)
 <!-- /nav -->
 
 # C053 · Monte Carlo e incertidumbre
@@ -376,3 +378,5 @@ El entregable del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C052 · No linealidad, bifurcación y caos](../B09-dinamica-de-sistemas-y-simulacion/C052-no-linealidad-bifurcacion-y-caos.md) | [Bloque B09](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C054 · Calibración e identificabilidad →](../B09-dinamica-de-sistemas-y-simulacion/C054-calibracion-e-identificabilidad.md) |
+
+🧪 **Práctica del bloque B09:** [Laboratorio](../../labs/B09.md) · [Notebook](../../notebooks/B09.md) · [Evaluación](../../evaluacion/B09.md)

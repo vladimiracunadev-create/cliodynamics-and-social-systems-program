@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C036 · Crisis y ciclos económicos](../B06-economia-historica-y-fragilidad-fiscal/C036-crisis-y-ciclos-economicos.md) | [Bloque B06](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C037 · Estado, instituciones y capacidad →](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md) |
+
+🧪 **Práctica del bloque B06:** [Laboratorio](../../labs/B06.md) · [Notebook](../../notebooks/B06.md) · [Evaluación](../../evaluacion/B06.md)
 <!-- /nav -->
 
 # C081 · Dinero, crédito y defaults soberanos en la larga duración
@@ -337,3 +339,5 @@ El expediente del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C036 · Crisis y ciclos económicos](../B06-economia-historica-y-fragilidad-fiscal/C036-crisis-y-ciclos-economicos.md) | [Bloque B06](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C037 · Estado, instituciones y capacidad →](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md) |
+
+🧪 **Práctica del bloque B06:** [Laboratorio](../../labs/B06.md) · [Notebook](../../notebooks/B06.md) · [Evaluación](../../evaluacion/B06.md)

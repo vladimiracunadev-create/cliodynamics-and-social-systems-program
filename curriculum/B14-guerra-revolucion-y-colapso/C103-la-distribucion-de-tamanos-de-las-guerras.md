@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C102 · Medir la guerra: bases de datos y conteo de muertes](../B14-guerra-revolucion-y-colapso/C102-medir-la-guerra.md) | [Bloque B14](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C104 · Guerras civiles: codicia, agravio y oportunidad →](../B14-guerra-revolucion-y-colapso/C104-guerras-civiles.md) |
+
+🧪 **Práctica del bloque B14:** [Laboratorio](../../labs/B14.md) · [Notebook](../../notebooks/B14.md) · [Evaluación](../../evaluacion/B14.md)
 <!-- /nav -->
 
 # C103 · La distribución de tamaños de las guerras
@@ -346,3 +348,5 @@ El taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C102 · Medir la guerra: bases de datos y conteo de muertes](../B14-guerra-revolucion-y-colapso/C102-medir-la-guerra.md) | [Bloque B14](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C104 · Guerras civiles: codicia, agravio y oportunidad →](../B14-guerra-revolucion-y-colapso/C104-guerras-civiles.md) |
+
+🧪 **Práctica del bloque B14:** [Laboratorio](../../labs/B14.md) · [Notebook](../../notebooks/B14.md) · [Evaluación](../../evaluacion/B14.md)

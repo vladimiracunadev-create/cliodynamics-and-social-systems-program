@@ -8,7 +8,7 @@ Inventario a **15 de diciembre de 2026**.
 |---|---|---|---|
 | `data/synthetic/panel.csv` | Generado por `scripts/generate_data.py` | 480 filas de 8 sociedades ficticias, marcadas `origin=SYNTHETIC` | Material original, ofrecido bajo MIT junto con su generador. No describe ninguna sociedad real |
 
-No se versiona ningún dataset de terceros. `data/external/` está excluido por `.gitignore`,
+Los únicos datos de terceros versionados son los extractos del Banco Mundial en `data/open/` (CC BY 4.0); ningún otro dataset de terceros se versiona. `data/external/` está excluido por `.gitignore`,
 salvo su README.
 
 ## Fuentes externas referidas, no redistribuidas
@@ -42,3 +42,7 @@ cambian entre releases y pueden diferir entre variables.
 
 Una URL pública no equivale a permiso de redistribución. MIT y CC BY-NC-SA 4.0 no alcanzan
 a los datos de terceros.
+
+## Datos abiertos incluidos
+
+`data/open/` contiene extractos de indicadores del Banco Mundial bajo [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Indicadores, URL, fecha de descarga y atribución en `data/open/README.md`. No quedan cubiertos por la licencia MIT ni por la CC BY-NC-SA del programa.

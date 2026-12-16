@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C022 · Probabilidad, inferencia e intervalos](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md) | [Bloque B04](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C024 · Series temporales y validación →](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md) |
+
+🧪 **Práctica del bloque B04:** [Laboratorio](../../labs/B04.md) · [Notebook](../../notebooks/B04.md) · [Evaluación](../../evaluacion/B04.md)
 <!-- /nav -->
 
 # C023 · Panel y efectos fijos
@@ -439,3 +441,5 @@ La tabla de cuatro columnas del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C022 · Probabilidad, inferencia e intervalos](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md) | [Bloque B04](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C024 · Series temporales y validación →](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md) |
+
+🧪 **Práctica del bloque B04:** [Laboratorio](../../labs/B04.md) · [Notebook](../../notebooks/B04.md) · [Evaluación](../../evaluacion/B04.md)

@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C077 · Inferencia bayesiana para datos históricos escasos](../B04-estadistica-y-causalidad/C077-inferencia-bayesiana-para-datos-historicos-escasos.md) | [Bloque B04](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C079 · Análisis de supervivencia: cuánto duran Estados y regímenes →](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md) |
+
+🧪 **Práctica del bloque B04:** [Laboratorio](../../labs/B04.md) · [Notebook](../../notebooks/B04.md) · [Evaluación](../../evaluacion/B04.md)
 <!-- /nav -->
 
 # C078 · Diseños cuasiexperimentales y experimentos naturales
@@ -402,3 +404,5 @@ El dictamen del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C077 · Inferencia bayesiana para datos históricos escasos](../B04-estadistica-y-causalidad/C077-inferencia-bayesiana-para-datos-historicos-escasos.md) | [Bloque B04](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C079 · Análisis de supervivencia: cuánto duran Estados y regímenes →](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md) |
+
+🧪 **Práctica del bloque B04:** [Laboratorio](../../labs/B04.md) · [Notebook](../../notebooks/B04.md) · [Evaluación](../../evaluacion/B04.md)

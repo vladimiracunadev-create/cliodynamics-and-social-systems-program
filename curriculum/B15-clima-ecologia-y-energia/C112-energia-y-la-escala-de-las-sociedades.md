@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C111 · Trampas maltusianas y la respuesta de Boserup](../B15-clima-ecologia-y-energia/C111-trampas-maltusianas-y-la-respuesta-de-boserup.md) | [Bloque B15](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C113 · Sequías, cosechas y conflicto: qué muestra la evidencia →](../B15-clima-ecologia-y-energia/C113-sequias-cosechas-y-conflicto.md) |
+
+🧪 **Práctica del bloque B15:** [Laboratorio](../../labs/B15.md) · [Notebook](../../notebooks/B15.md) · [Evaluación](../../evaluacion/B15.md)
 <!-- /nav -->
 
 # C112 · Energía y la escala de las sociedades
@@ -370,3 +372,5 @@ El entregable del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C111 · Trampas maltusianas y la respuesta de Boserup](../B15-clima-ecologia-y-energia/C111-trampas-maltusianas-y-la-respuesta-de-boserup.md) | [Bloque B15](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C113 · Sequías, cosechas y conflicto: qué muestra la evidencia →](../B15-clima-ecologia-y-energia/C113-sequias-cosechas-y-conflicto.md) |
+
+🧪 **Práctica del bloque B15:** [Laboratorio](../../labs/B15.md) · [Notebook](../../notebooks/B15.md) · [Evaluación](../../evaluacion/B15.md)

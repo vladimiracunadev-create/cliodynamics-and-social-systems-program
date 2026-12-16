@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C112 · Energía y la escala de las sociedades](../B15-clima-ecologia-y-energia/C112-energia-y-la-escala-de-las-sociedades.md) | [Bloque B15](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C114 · Pandemias en la larga duración →](../B15-clima-ecologia-y-energia/C114-pandemias-en-la-larga-duracion.md) |
+
+🧪 **Práctica del bloque B15:** [Laboratorio](../../labs/B15.md) · [Notebook](../../notebooks/B15.md) · [Evaluación](../../evaluacion/B15.md)
 <!-- /nav -->
 
 # C113 · Sequías, cosechas y conflicto: qué muestra la evidencia
@@ -363,3 +365,5 @@ El protocolo del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C112 · Energía y la escala de las sociedades](../B15-clima-ecologia-y-energia/C112-energia-y-la-escala-de-las-sociedades.md) | [Bloque B15](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C114 · Pandemias en la larga duración →](../B15-clima-ecologia-y-energia/C114-pandemias-en-la-larga-duracion.md) |
+
+🧪 **Práctica del bloque B15:** [Laboratorio](../../labs/B15.md) · [Notebook](../../notebooks/B15.md) · [Evaluación](../../evaluacion/B15.md)

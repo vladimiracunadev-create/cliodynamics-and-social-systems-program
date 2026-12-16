@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C010 · Valores faltantes y certeza](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md) | [Bloque B02](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C012 · ETL, calidad y licencias →](../B02-fuentes-historia-y-datos/C012-etl-calidad-y-licencias.md) |
+
+🧪 **Práctica del bloque B02:** [Laboratorio](../../labs/B02.md) · [Notebook](../../notebooks/B02.md) · [Evaluación](../../evaluacion/B02.md)
 <!-- /nav -->
 
 # C011 · Territorios, mapas y fronteras
@@ -349,3 +351,5 @@ La gaceta y los mapas del taller se evalúan con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C010 · Valores faltantes y certeza](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md) | [Bloque B02](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C012 · ETL, calidad y licencias →](../B02-fuentes-historia-y-datos/C012-etl-calidad-y-licencias.md) |
+
+🧪 **Práctica del bloque B02:** [Laboratorio](../../labs/B02.md) · [Notebook](../../notebooks/B02.md) · [Evaluación](../../evaluacion/B02.md)

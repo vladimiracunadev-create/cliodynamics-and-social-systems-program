@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C104 · Guerras civiles: codicia, agravio y oportunidad](../B14-guerra-revolucion-y-colapso/C104-guerras-civiles.md) | [Bloque B14](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C106 · Golpes de Estado y quiebre democrático →](../B14-guerra-revolucion-y-colapso/C106-golpes-de-estado-y-quiebre-democratico.md) |
+
+🧪 **Práctica del bloque B14:** [Laboratorio](../../labs/B14.md) · [Notebook](../../notebooks/B14.md) · [Evaluación](../../evaluacion/B14.md)
 <!-- /nav -->
 
 # C105 · Teorías de la revolución en cuatro generaciones
@@ -321,3 +323,5 @@ El dictamen del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C104 · Guerras civiles: codicia, agravio y oportunidad](../B14-guerra-revolucion-y-colapso/C104-guerras-civiles.md) | [Bloque B14](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C106 · Golpes de Estado y quiebre democrático →](../B14-guerra-revolucion-y-colapso/C106-golpes-de-estado-y-quiebre-democratico.md) |
+
+🧪 **Práctica del bloque B14:** [Laboratorio](../../labs/B14.md) · [Notebook](../../notebooks/B14.md) · [Evaluación](../../evaluacion/B14.md)

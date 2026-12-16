@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C004 · Causalidad histórica y mecanismos](../B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md) | [Bloque B01](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C006 · Ética, enfoque humanista y pluralismo →](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md) |
+
+🧪 **Práctica del bloque B01:** [Laboratorio](../../labs/B01.md) · [Notebook](../../notebooks/B01.md) · [Evaluación](../../evaluacion/B01.md)
 <!-- /nav -->
 
 # C005 · Epistemología, falsación y predicción
@@ -363,3 +365,5 @@ El preregistro del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C004 · Causalidad histórica y mecanismos](../B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md) | [Bloque B01](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C006 · Ética, enfoque humanista y pluralismo →](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md) |
+
+🧪 **Práctica del bloque B01:** [Laboratorio](../../labs/B01.md) · [Notebook](../../notebooks/B01.md) · [Evaluación](../../evaluacion/B01.md)

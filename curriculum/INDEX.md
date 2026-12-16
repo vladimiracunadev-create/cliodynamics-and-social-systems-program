@@ -100,7 +100,7 @@
 - [C048 · Críticas y alternativas teóricas](B08-teoria-estructural-demografica/C048-criticas-y-alternativas-teoricas.md)
 - [C082 · Ciclos seculares: fases agrarias de expansión, estanflación y crisis](B08-teoria-estructural-demografica/C082-ciclos-seculares.md)
 - [C083 · La bomba de riqueza y la redistribución del ingreso](B08-teoria-estructural-demografica/C083-la-bomba-de-riqueza-y-la-redistribucion-del-ingreso.md)
-- [C084 · Estados Unidos y el pronóstico de 2010 para la década de 2020](B08-teoria-estructural-demografica/C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md)
+- [C084 · Estados Unidos y el pronóstico de 2010 para 2010–2020](B08-teoria-estructural-demografica/C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md)
 
 ## [B09 · Dinámica de sistemas y simulación](B09-dinamica-de-sistemas-y-simulacion/README.md)
 

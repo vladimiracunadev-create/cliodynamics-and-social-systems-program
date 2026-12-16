@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C002 · Historia, cliometría y ciencias sociales](../B01-fundamentos-y-epistemologia/C002-historia-cliometria-y-ciencias-sociales.md) | [Bloque B01](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C004 · Causalidad histórica y mecanismos →](../B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md) |
+
+🧪 **Práctica del bloque B01:** [Laboratorio](../../labs/B01.md) · [Notebook](../../notebooks/B01.md) · [Evaluación](../../evaluacion/B01.md)
 <!-- /nav -->
 
 # C003 · Periodización y escalas temporales
@@ -351,3 +353,5 @@ La nota de periodización del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C002 · Historia, cliometría y ciencias sociales](../B01-fundamentos-y-epistemologia/C002-historia-cliometria-y-ciencias-sociales.md) | [Bloque B01](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C004 · Causalidad histórica y mecanismos →](../B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md) |
+
+🧪 **Práctica del bloque B01:** [Laboratorio](../../labs/B01.md) · [Notebook](../../notebooks/B01.md) · [Evaluación](../../evaluacion/B01.md)

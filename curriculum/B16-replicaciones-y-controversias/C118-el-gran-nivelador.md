@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C117 · Orígenes coloniales del desarrollo: Acemoglu, Johnson, Robinson y Albouy](../B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md) | [Bloque B16](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C119 · ¿Ha disminuido la violencia? Pinker, Cirillo y Taleb y sus críticos →](../B16-replicaciones-y-controversias/C119-ha-disminuido-la-violencia-pinker-cirillo-y-taleb-y-sus-criticos.md) |
+
+🧪 **Práctica del bloque B16:** [Laboratorio](../../labs/B16.md) · [Notebook](../../notebooks/B16.md) · [Evaluación](../../evaluacion/B16.md)
 <!-- /nav -->
 
 # C118 · El gran nivelador: ¿solo la catástrofe reduce la desigualdad?
@@ -360,3 +362,5 @@ El dictamen del taller se evalúa así:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C117 · Orígenes coloniales del desarrollo: Acemoglu, Johnson, Robinson y Albouy](../B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md) | [Bloque B16](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C119 · ¿Ha disminuido la violencia? Pinker, Cirillo y Taleb y sus críticos →](../B16-replicaciones-y-controversias/C119-ha-disminuido-la-violencia-pinker-cirillo-y-taleb-y-sus-criticos.md) |
+
+🧪 **Práctica del bloque B16:** [Laboratorio](../../labs/B16.md) · [Notebook](../../notebooks/B16.md) · [Evaluación](../../evaluacion/B16.md)

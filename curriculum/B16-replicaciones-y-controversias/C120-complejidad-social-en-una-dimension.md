@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C119 · ¿Ha disminuido la violencia? Pinker, Cirillo y Taleb y sus críticos](../B16-replicaciones-y-controversias/C119-ha-disminuido-la-violencia-pinker-cirillo-y-taleb-y-sus-criticos.md) | [Bloque B16](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | Fin del programa |
+
+🧪 **Práctica del bloque B16:** [Laboratorio](../../labs/B16.md) · [Notebook](../../notebooks/B16.md) · [Evaluación](../../evaluacion/B16.md)
 <!-- /nav -->
 
 # C120 · Complejidad social en una dimensión: el componente principal de Seshat
@@ -387,3 +389,5 @@ El dictamen final del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C119 · ¿Ha disminuido la violencia? Pinker, Cirillo y Taleb y sus críticos](../B16-replicaciones-y-controversias/C119-ha-disminuido-la-violencia-pinker-cirillo-y-taleb-y-sus-criticos.md) | [Bloque B16](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | Fin del programa |
+
+🧪 **Práctica del bloque B16:** [Laboratorio](../../labs/B16.md) · [Notebook](../../notebooks/B16.md) · [Evaluación](../../evaluacion/B16.md)

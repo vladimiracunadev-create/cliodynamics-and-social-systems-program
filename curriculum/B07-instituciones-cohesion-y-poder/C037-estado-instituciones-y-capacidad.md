@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C081 · Dinero, crédito y defaults soberanos en la larga duración](../B06-economia-historica-y-fragilidad-fiscal/C081-dinero-credito-y-defaults-soberanos-en-la-larga-duracion.md) | [Bloque B07](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C038 · Legitimidad, confianza y cohesión →](../B07-instituciones-cohesion-y-poder/C038-legitimidad-confianza-y-cohesion.md) |
+
+🧪 **Práctica del bloque B07:** [Laboratorio](../../labs/B07.md) · [Notebook](../../notebooks/B07.md) · [Evaluación](../../evaluacion/B07.md)
 <!-- /nav -->
 
 # C037 · Estado, instituciones y capacidad
@@ -329,3 +331,5 @@ La matriz de capacidad se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C081 · Dinero, crédito y defaults soberanos en la larga duración](../B06-economia-historica-y-fragilidad-fiscal/C081-dinero-credito-y-defaults-soberanos-en-la-larga-duracion.md) | [Bloque B07](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C038 · Legitimidad, confianza y cohesión →](../B07-instituciones-cohesion-y-poder/C038-legitimidad-confianza-y-cohesion.md) |
+
+🧪 **Práctica del bloque B07:** [Laboratorio](../../labs/B07.md) · [Notebook](../../notebooks/B07.md) · [Evaluación](../../evaluacion/B07.md)

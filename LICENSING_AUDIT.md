@@ -18,10 +18,10 @@ MIT para el software y CC BY-NC-SA 4.0 para la expresión pedagógica original. 
 | `knowledge/corpus.jsonl` | CC BY-NC-SA 4.0, por derivar del texto de las clases |
 | `data/synthetic/` | Original, MIT junto con su generador |
 | Obras citadas en las clases | Solo citas; no se redistribuyen ni se relicencian |
-| Datos de terceros | No incluidos; ver [DATA_LICENSES.md](DATA_LICENSES.md) |
+| `data/open/` | CC BY 4.0 del Banco Mundial; ver [DATA_LICENSES.md](DATA_LICENSES.md) |
 
 ## Comprobaciones
-- No hay datasets de terceros versionados; `data/external/` está excluido por `.gitignore`.
+- Los únicos datos de terceros versionados son los extractos del Banco Mundial en `data/open/` (CC BY 4.0, con atribución); `data/external/` está excluido por `.gitignore`.
 - No hay fotografías, mapas, tipografías ni figuras de terceros: todas las imágenes son SVG generados en el repositorio.
 - Las dependencias no están vendorizadas.
 - El historial Git público comienza con este esquema de licencias; ver [historial](docs/LICENSING_HISTORY.md).

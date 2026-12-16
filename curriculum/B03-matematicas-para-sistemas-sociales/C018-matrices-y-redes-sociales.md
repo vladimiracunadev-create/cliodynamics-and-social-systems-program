@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C017 · Desigualdad y concentración](../B03-matematicas-para-sistemas-sociales/C017-desigualdad-y-concentracion.md) | [Bloque B03](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C075 · Leyes de potencia, colas pesadas y escalamiento →](../B03-matematicas-para-sistemas-sociales/C075-leyes-de-potencia-colas-pesadas-y-escalamiento.md) |
+
+🧪 **Práctica del bloque B03:** [Laboratorio](../../labs/B03.md) · [Notebook](../../notebooks/B03.md) · [Evaluación](../../evaluacion/B03.md)
 <!-- /nav -->
 
 # C018 · Matrices y redes sociales
@@ -421,3 +423,5 @@ El producto del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C017 · Desigualdad y concentración](../B03-matematicas-para-sistemas-sociales/C017-desigualdad-y-concentracion.md) | [Bloque B03](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C075 · Leyes de potencia, colas pesadas y escalamiento →](../B03-matematicas-para-sistemas-sociales/C075-leyes-de-potencia-colas-pesadas-y-escalamiento.md) |
+
+🧪 **Práctica del bloque B03:** [Laboratorio](../../labs/B03.md) · [Notebook](../../notebooks/B03.md) · [Evaluación](../../evaluacion/B03.md)

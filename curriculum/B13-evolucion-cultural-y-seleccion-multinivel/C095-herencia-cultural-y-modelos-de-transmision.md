@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C072 · Capstone: investigación cliodinámica](../B12-investigacion-y-proyecto-integrador/C072-capstone-investigacion-cliodinamica.md) | [Bloque B13](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C096 · La ecuación de Price y la selección multinivel →](../B13-evolucion-cultural-y-seleccion-multinivel/C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md) |
+
+🧪 **Práctica del bloque B13:** [Laboratorio](../../labs/B13.md) · [Notebook](../../notebooks/B13.md) · [Evaluación](../../evaluacion/B13.md)
 <!-- /nav -->
 
 # C095 · Herencia cultural y modelos de transmisión
@@ -391,3 +393,5 @@ El producto del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C072 · Capstone: investigación cliodinámica](../B12-investigacion-y-proyecto-integrador/C072-capstone-investigacion-cliodinamica.md) | [Bloque B13](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C096 · La ecuación de Price y la selección multinivel →](../B13-evolucion-cultural-y-seleccion-multinivel/C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md) |
+
+🧪 **Práctica del bloque B13:** [Laboratorio](../../labs/B13.md) · [Notebook](../../notebooks/B13.md) · [Evaluación](../../evaluacion/B13.md)

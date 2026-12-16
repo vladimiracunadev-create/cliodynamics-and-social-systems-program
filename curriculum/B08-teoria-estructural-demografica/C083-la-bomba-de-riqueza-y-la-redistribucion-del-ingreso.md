@@ -1,7 +1,9 @@
 <!-- nav -->
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← C082 · Ciclos seculares: fases agrarias de expansión, estanflación y crisis](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md) | [Bloque B08](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C084 · Estados Unidos y el pronóstico de 2010 para la década de 2020 →](../B08-teoria-estructural-demografica/C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md) |
+| [← C082 · Ciclos seculares: fases agrarias de expansión, estanflación y crisis](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md) | [Bloque B08](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C084 · Estados Unidos y el pronóstico de 2010 para 2010–2020 →](../B08-teoria-estructural-demografica/C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md) |
+
+🧪 **Práctica del bloque B08:** [Laboratorio](../../labs/B08.md) · [Notebook](../../notebooks/B08.md) · [Evaluación](../../evaluacion/B08.md)
 <!-- /nav -->
 
 # C083 · La bomba de riqueza y la redistribución del ingreso
@@ -350,4 +352,6 @@ El taller se evalúa con esta rúbrica:
 
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
-| [← C082 · Ciclos seculares: fases agrarias de expansión, estanflación y crisis](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md) | [Bloque B08](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C084 · Estados Unidos y el pronóstico de 2010 para la década de 2020 →](../B08-teoria-estructural-demografica/C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md) |
+| [← C082 · Ciclos seculares: fases agrarias de expansión, estanflación y crisis](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md) | [Bloque B08](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C084 · Estados Unidos y el pronóstico de 2010 para 2010–2020 →](../B08-teoria-estructural-demografica/C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md) |
+
+🧪 **Práctica del bloque B08:** [Laboratorio](../../labs/B08.md) · [Notebook](../../notebooks/B08.md) · [Evaluación](../../evaluacion/B08.md)

@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C032 · Inflación y salarios reales](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md) | [Bloque B06](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C034 · Producción, recursos y comercio →](../B06-economia-historica-y-fragilidad-fiscal/C034-produccion-recursos-y-comercio.md) |
+
+🧪 **Práctica del bloque B06:** [Laboratorio](../../labs/B06.md) · [Notebook](../../notebooks/B06.md) · [Evaluación](../../evaluacion/B06.md)
 <!-- /nav -->
 
 # C033 · Pobreza, desigualdad y movilidad
@@ -352,3 +354,5 @@ La nota de medición se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C032 · Inflación y salarios reales](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md) | [Bloque B06](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C034 · Producción, recursos y comercio →](../B06-economia-historica-y-fragilidad-fiscal/C034-produccion-recursos-y-comercio.md) |
+
+🧪 **Práctica del bloque B06:** [Laboratorio](../../labs/B06.md) · [Notebook](../../notebooks/B06.md) · [Evaluación](../../evaluacion/B06.md)

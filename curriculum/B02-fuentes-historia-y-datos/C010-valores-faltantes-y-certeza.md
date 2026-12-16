@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C009 · Paneles sociedad-tiempo](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md) | [Bloque B02](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C011 · Territorios, mapas y fronteras →](../B02-fuentes-historia-y-datos/C011-territorios-mapas-y-fronteras.md) |
+
+🧪 **Práctica del bloque B02:** [Laboratorio](../../labs/B02.md) · [Notebook](../../notebooks/B02.md) · [Evaluación](../../evaluacion/B02.md)
 <!-- /nav -->
 
 # C010 · Valores faltantes y certeza
@@ -361,3 +363,5 @@ El protocolo de faltantes del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C009 · Paneles sociedad-tiempo](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md) | [Bloque B02](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C011 · Territorios, mapas y fronteras →](../B02-fuentes-historia-y-datos/C011-territorios-mapas-y-fronteras.md) |
+
+🧪 **Práctica del bloque B02:** [Laboratorio](../../labs/B02.md) · [Notebook](../../notebooks/B02.md) · [Evaluación](../../evaluacion/B02.md)

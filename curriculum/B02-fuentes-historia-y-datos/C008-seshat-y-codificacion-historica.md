@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C007 · Fuentes primarias y secundarias](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md) | [Bloque B02](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C009 · Paneles sociedad-tiempo →](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md) |
+
+🧪 **Práctica del bloque B02:** [Laboratorio](../../labs/B02.md) · [Notebook](../../notebooks/B02.md) · [Evaluación](../../evaluacion/B02.md)
 <!-- /nav -->
 
 # C008 · Seshat y codificación histórica
@@ -378,3 +380,5 @@ El producto del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C007 · Fuentes primarias y secundarias](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md) | [Bloque B02](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C009 · Paneles sociedad-tiempo →](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md) |
+
+🧪 **Práctica del bloque B02:** [Laboratorio](../../labs/B02.md) · [Notebook](../../notebooks/B02.md) · [Evaluación](../../evaluacion/B02.md)

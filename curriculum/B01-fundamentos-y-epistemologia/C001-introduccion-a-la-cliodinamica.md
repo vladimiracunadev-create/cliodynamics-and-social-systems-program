@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | Inicio del programa | [Bloque B01](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C002 · Historia, cliometría y ciencias sociales →](../B01-fundamentos-y-epistemologia/C002-historia-cliometria-y-ciencias-sociales.md) |
+
+🧪 **Práctica del bloque B01:** [Laboratorio](../../labs/B01.md) · [Notebook](../../notebooks/B01.md) · [Evaluación](../../evaluacion/B01.md)
 <!-- /nav -->
 
 # C001 · Introducción a la cliodinámica
@@ -370,3 +372,5 @@ La ficha de hipótesis del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | Inicio del programa | [Bloque B01](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C002 · Historia, cliometría y ciencias sociales →](../B01-fundamentos-y-epistemologia/C002-historia-cliometria-y-ciencias-sociales.md) |
+
+🧪 **Práctica del bloque B01:** [Laboratorio](../../labs/B01.md) · [Notebook](../../notebooks/B01.md) · [Evaluación](../../evaluacion/B01.md)

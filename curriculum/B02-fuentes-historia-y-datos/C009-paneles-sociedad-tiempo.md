@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C008 · Seshat y codificación histórica](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md) | [Bloque B02](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C010 · Valores faltantes y certeza →](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md) |
+
+🧪 **Práctica del bloque B02:** [Laboratorio](../../labs/B02.md) · [Notebook](../../notebooks/B02.md) · [Evaluación](../../evaluacion/B02.md)
 <!-- /nav -->
 
 # C009 · Paneles sociedad-tiempo
@@ -367,3 +369,5 @@ La ficha de diseño del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C008 · Seshat y codificación histórica](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md) | [Bloque B02](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C010 · Valores faltantes y certeza →](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md) |
+
+🧪 **Práctica del bloque B02:** [Laboratorio](../../labs/B02.md) · [Notebook](../../notebooks/B02.md) · [Evaluación](../../evaluacion/B02.md)

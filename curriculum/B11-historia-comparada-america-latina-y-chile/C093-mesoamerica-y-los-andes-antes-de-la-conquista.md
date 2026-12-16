@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C092 · El mundo islámico e Ibn Jaldún puesto a prueba](../B11-historia-comparada-america-latina-y-chile/C092-el-mundo-islamico-e-ibn-jaldun-puesto-a-prueba.md) | [Bloque B11](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C094 · Pueblos originarios, Wallmapu y soberanía sobre los datos →](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md) |
+
+🧪 **Práctica del bloque B11:** [Laboratorio](../../labs/B11.md) · [Notebook](../../notebooks/B11.md) · [Evaluación](../../evaluacion/B11.md)
 <!-- /nav -->
 
 # C093 · Mesoamérica y los Andes antes de la conquista
@@ -313,3 +315,5 @@ El dossier del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C092 · El mundo islámico e Ibn Jaldún puesto a prueba](../B11-historia-comparada-america-latina-y-chile/C092-el-mundo-islamico-e-ibn-jaldun-puesto-a-prueba.md) | [Bloque B11](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C094 · Pueblos originarios, Wallmapu y soberanía sobre los datos →](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md) |
+
+🧪 **Práctica del bloque B11:** [Laboratorio](../../labs/B11.md) · [Notebook](../../notebooks/B11.md) · [Evaluación](../../evaluacion/B11.md)

@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C001 · Introducción a la cliodinámica](../B01-fundamentos-y-epistemologia/C001-introduccion-a-la-cliodinamica.md) | [Bloque B01](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C003 · Periodización y escalas temporales →](../B01-fundamentos-y-epistemologia/C003-periodizacion-y-escalas-temporales.md) |
+
+🧪 **Práctica del bloque B01:** [Laboratorio](../../labs/B01.md) · [Notebook](../../notebooks/B01.md) · [Evaluación](../../evaluacion/B01.md)
 <!-- /nav -->
 
 # C002 · Historia, cliometría y ciencias sociales
@@ -350,3 +352,5 @@ El diseño del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C001 · Introducción a la cliodinámica](../B01-fundamentos-y-epistemologia/C001-introduccion-a-la-cliodinamica.md) | [Bloque B01](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C003 · Periodización y escalas temporales →](../B01-fundamentos-y-epistemologia/C003-periodizacion-y-escalas-temporales.md) |
+
+🧪 **Práctica del bloque B01:** [Laboratorio](../../labs/B01.md) · [Notebook](../../notebooks/B01.md) · [Evaluación](../../evaluacion/B01.md)

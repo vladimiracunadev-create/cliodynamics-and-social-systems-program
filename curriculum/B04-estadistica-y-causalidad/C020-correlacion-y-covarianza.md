@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C019 · Estadística descriptiva](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md) | [Bloque B04](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C021 · Regresión lineal y residuos →](../B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md) |
+
+🧪 **Práctica del bloque B04:** [Laboratorio](../../labs/B04.md) · [Notebook](../../notebooks/B04.md) · [Evaluación](../../evaluacion/B04.md)
 <!-- /nav -->
 
 # C020 · Correlación y covarianza
@@ -403,3 +405,5 @@ El informe del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C019 · Estadística descriptiva](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md) | [Bloque B04](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C021 · Regresión lineal y residuos →](../B04-estadistica-y-causalidad/C021-regresion-lineal-y-residuos.md) |
+
+🧪 **Práctica del bloque B04:** [Laboratorio](../../labs/B04.md) · [Notebook](../../notebooks/B04.md) · [Evaluación](../../evaluacion/B04.md)

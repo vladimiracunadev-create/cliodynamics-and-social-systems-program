@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C107 · Colapso: Tainter, el Bronce Final y los mayas](../B14-guerra-revolucion-y-colapso/C107-colapso.md) | [Bloque B14](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C109 · Salidas de la crisis: reforma, pactos y paz duradera →](../B14-guerra-revolucion-y-colapso/C109-salidas-de-la-crisis.md) |
+
+🧪 **Práctica del bloque B14:** [Laboratorio](../../labs/B14.md) · [Notebook](../../notebooks/B14.md) · [Evaluación](../../evaluacion/B14.md)
 <!-- /nav -->
 
 # C108 · Contagio regional y olas de protesta
@@ -351,3 +353,5 @@ El protocolo del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C107 · Colapso: Tainter, el Bronce Final y los mayas](../B14-guerra-revolucion-y-colapso/C107-colapso.md) | [Bloque B14](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C109 · Salidas de la crisis: reforma, pactos y paz duradera →](../B14-guerra-revolucion-y-colapso/C109-salidas-de-la-crisis.md) |
+
+🧪 **Práctica del bloque B14:** [Laboratorio](../../labs/B14.md) · [Notebook](../../notebooks/B14.md) · [Evaluación](../../evaluacion/B14.md)

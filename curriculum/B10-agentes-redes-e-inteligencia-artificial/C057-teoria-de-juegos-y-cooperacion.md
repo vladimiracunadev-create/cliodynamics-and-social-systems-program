@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C056 · Redes y difusión](../B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md) | [Bloque B10](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C058 · Ciencia de datos e IA →](../B10-agentes-redes-e-inteligencia-artificial/C058-ciencia-de-datos-e-ia.md) |
+
+🧪 **Práctica del bloque B10:** [Laboratorio](../../labs/B10.md) · [Notebook](../../notebooks/B10.md) · [Evaluación](../../evaluacion/B10.md)
 <!-- /nav -->
 
 # C057 · Teoría de juegos y cooperación
@@ -391,3 +393,5 @@ El entregable del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C056 · Redes y difusión](../B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md) | [Bloque B10](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C058 · Ciencia de datos e IA →](../B10-agentes-redes-e-inteligencia-artificial/C058-ciencia-de-datos-e-ia.md) |
+
+🧪 **Práctica del bloque B10:** [Laboratorio](../../labs/B10.md) · [Notebook](../../notebooks/B10.md) · [Evaluación](../../evaluacion/B10.md)

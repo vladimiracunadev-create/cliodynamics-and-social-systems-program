@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C110 · Paleoclima y reconstrucción ambiental](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md) | [Bloque B15](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C112 · Energía y la escala de las sociedades →](../B15-clima-ecologia-y-energia/C112-energia-y-la-escala-de-las-sociedades.md) |
+
+🧪 **Práctica del bloque B15:** [Laboratorio](../../labs/B15.md) · [Notebook](../../notebooks/B15.md) · [Evaluación](../../evaluacion/B15.md)
 <!-- /nav -->
 
 # C111 · Trampas maltusianas y la respuesta de Boserup
@@ -370,3 +372,5 @@ La matriz del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C110 · Paleoclima y reconstrucción ambiental](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md) | [Bloque B15](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C112 · Energía y la escala de las sociedades →](../B15-clima-ecologia-y-energia/C112-energia-y-la-escala-de-las-sociedades.md) |
+
+🧪 **Práctica del bloque B15:** [Laboratorio](../../labs/B15.md) · [Notebook](../../notebooks/B15.md) · [Evaluación](../../evaluacion/B15.md)

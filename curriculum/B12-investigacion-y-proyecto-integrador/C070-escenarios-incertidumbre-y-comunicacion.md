@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C069 · Proyecto comparativo y modelos rivales](../B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md) | [Bloque B12](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C071 · Replicación crítica y publicación →](../B12-investigacion-y-proyecto-integrador/C071-replicacion-critica-y-publicacion.md) |
+
+🧪 **Práctica del bloque B12:** [Laboratorio](../../labs/B12.md) · [Notebook](../../notebooks/B12.md) · [Evaluación](../../evaluacion/B12.md)
 <!-- /nav -->
 
 # C070 · Escenarios, incertidumbre y comunicación
@@ -31,7 +33,7 @@ Al finalizar la clase podrás:
 6. **Evaluar** pronósticos propios con una regla de puntuación propia cuando llega el desenlace.
 7. **Probar** una pieza de comunicación con lectores reales y corregirla según lo que entendieron.
 
-**Prerrequisitos:** Monte Carlo e incertidumbre (C053), señales de alerta temprana (C087), comparación de modelos (C069). Es afín la lectura del pronóstico para la década de 2020 (C084).
+**Prerrequisitos:** Monte Carlo e incertidumbre (C053), señales de alerta temprana (C087), comparación de modelos (C069). Es afín la lectura del pronóstico hecho en 2010 (C084).
 
 ## 🧭 Agenda
 
@@ -362,3 +364,5 @@ El entregable se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C069 · Proyecto comparativo y modelos rivales](../B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md) | [Bloque B12](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C071 · Replicación crítica y publicación →](../B12-investigacion-y-proyecto-integrador/C071-replicacion-critica-y-publicacion.md) |
+
+🧪 **Práctica del bloque B12:** [Laboratorio](../../labs/B12.md) · [Notebook](../../notebooks/B12.md) · [Evaluación](../../evaluacion/B12.md)

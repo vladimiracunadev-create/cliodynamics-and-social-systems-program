@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C046 · Estrés estatal](../B08-teoria-estructural-demografica/C046-estres-estatal.md) | [Bloque B08](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C048 · Críticas y alternativas teóricas →](../B08-teoria-estructural-demografica/C048-criticas-y-alternativas-teoricas.md) |
+
+🧪 **Práctica del bloque B08:** [Laboratorio](../../labs/B08.md) · [Notebook](../../notebooks/B08.md) · [Evaluación](../../evaluacion/B08.md)
 <!-- /nav -->
 
 # C047 · Índices compuestos y sensibilidad
@@ -385,3 +387,5 @@ El taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C046 · Estrés estatal](../B08-teoria-estructural-demografica/C046-estres-estatal.md) | [Bloque B08](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C048 · Críticas y alternativas teóricas →](../B08-teoria-estructural-demografica/C048-criticas-y-alternativas-teoricas.md) |
+
+🧪 **Práctica del bloque B08:** [Laboratorio](../../labs/B08.md) · [Notebook](../../notebooks/B08.md) · [Evaluación](../../evaluacion/B08.md)

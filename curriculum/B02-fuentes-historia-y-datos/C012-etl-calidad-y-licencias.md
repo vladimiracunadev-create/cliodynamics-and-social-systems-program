@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C011 · Territorios, mapas y fronteras](../B02-fuentes-historia-y-datos/C011-territorios-mapas-y-fronteras.md) | [Bloque B02](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C074 · Proxies arqueológicos y paleodemográficos →](../B02-fuentes-historia-y-datos/C074-proxies-arqueologicos-y-paleodemograficos.md) |
+
+🧪 **Práctica del bloque B02:** [Laboratorio](../../labs/B02.md) · [Notebook](../../notebooks/B02.md) · [Evaluación](../../evaluacion/B02.md)
 <!-- /nav -->
 
 # C012 · ETL, calidad y licencias
@@ -362,3 +364,5 @@ El paquete y la auditoría del taller se evalúan con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C011 · Territorios, mapas y fronteras](../B02-fuentes-historia-y-datos/C011-territorios-mapas-y-fronteras.md) | [Bloque B02](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C074 · Proxies arqueológicos y paleodemográficos →](../B02-fuentes-historia-y-datos/C074-proxies-arqueologicos-y-paleodemograficos.md) |
+
+🧪 **Práctica del bloque B02:** [Laboratorio](../../labs/B02.md) · [Notebook](../../notebooks/B02.md) · [Evaluación](../../evaluacion/B02.md)

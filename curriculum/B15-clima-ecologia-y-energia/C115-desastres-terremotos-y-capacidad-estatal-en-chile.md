@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C114 · Pandemias en la larga duración](../B15-clima-ecologia-y-energia/C114-pandemias-en-la-larga-duracion.md) | [Bloque B15](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C116 · Dioses moralizantes: publicación, retractación y debate →](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) |
+
+🧪 **Práctica del bloque B15:** [Laboratorio](../../labs/B15.md) · [Notebook](../../notebooks/B15.md) · [Evaluación](../../evaluacion/B15.md)
 <!-- /nav -->
 
 # C115 · Desastres, terremotos y capacidad estatal en Chile
@@ -365,3 +367,5 @@ El estudio de cierre del bloque se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C114 · Pandemias en la larga duración](../B15-clima-ecologia-y-energia/C114-pandemias-en-la-larga-duracion.md) | [Bloque B15](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C116 · Dioses moralizantes: publicación, retractación y debate →](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) |
+
+🧪 **Práctica del bloque B15:** [Laboratorio](../../labs/B15.md) · [Notebook](../../notebooks/B15.md) · [Evaluación](../../evaluacion/B15.md)

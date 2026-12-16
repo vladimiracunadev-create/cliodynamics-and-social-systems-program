@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C045 · Sobreproducción de élites](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md) | [Bloque B08](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C047 · Índices compuestos y sensibilidad →](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md) |
+
+🧪 **Práctica del bloque B08:** [Laboratorio](../../labs/B08.md) · [Notebook](../../notebooks/B08.md) · [Evaluación](../../evaluacion/B08.md)
 <!-- /nav -->
 
 # C046 · Estrés estatal
@@ -346,3 +348,5 @@ El memorándum se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C045 · Sobreproducción de élites](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md) | [Bloque B08](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C047 · Índices compuestos y sensibilidad →](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md) |
+
+🧪 **Práctica del bloque B08:** [Laboratorio](../../labs/B08.md) · [Notebook](../../notebooks/B08.md) · [Evaluación](../../evaluacion/B08.md)

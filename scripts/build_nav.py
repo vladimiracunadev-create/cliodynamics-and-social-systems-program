@@ -18,6 +18,8 @@ for i, c in enumerate(order):
     nxt = link(order[i+1], False) if i+1 < len(order) else "Fin del programa"
     mid = f"[Bloque {b['id']}](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md)"
     table = f"| ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |\n|:--|:--:|--:|\n| {prev} | {mid} | {nxt} |"
+    k = b["id"]
+    table += f"\n\n🧪 **Práctica del bloque {k}:** [Laboratorio](../../labs/{k}.md) · [Notebook](../../notebooks/{k}.md) · [Evaluación](../../evaluacion/{k}.md)"
     t = p.read_text(encoding="utf-8")
     t = re.sub(r"<!-- nav -->.*?<!-- /nav -->\n\n", "", t, flags=re.S)
     head, sep, _ = t.partition("## 🔗 Navegación")

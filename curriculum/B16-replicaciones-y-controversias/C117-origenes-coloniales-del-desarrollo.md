@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C116 · Dioses moralizantes: publicación, retractación y debate](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) | [Bloque B16](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C118 · El gran nivelador: ¿solo la catástrofe reduce la desigualdad? →](../B16-replicaciones-y-controversias/C118-el-gran-nivelador.md) |
+
+🧪 **Práctica del bloque B16:** [Laboratorio](../../labs/B16.md) · [Notebook](../../notebooks/B16.md) · [Evaluación](../../evaluacion/B16.md)
 <!-- /nav -->
 
 # C117 · Orígenes coloniales del desarrollo: Acemoglu, Johnson, Robinson y Albouy
@@ -366,3 +368,5 @@ Rúbrica para el dictamen escrito (dos páginas, sobre el artículo de 2001 con 
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C116 · Dioses moralizantes: publicación, retractación y debate](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) | [Bloque B16](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C118 · El gran nivelador: ¿solo la catástrofe reduce la desigualdad? →](../B16-replicaciones-y-controversias/C118-el-gran-nivelador.md) |
+
+🧪 **Práctica del bloque B16:** [Laboratorio](../../labs/B16.md) · [Notebook](../../notebooks/B16.md) · [Evaluación](../../evaluacion/B16.md)

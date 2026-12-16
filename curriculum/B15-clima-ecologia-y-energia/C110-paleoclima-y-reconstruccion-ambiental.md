@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C109 · Salidas de la crisis: reforma, pactos y paz duradera](../B14-guerra-revolucion-y-colapso/C109-salidas-de-la-crisis.md) | [Bloque B15](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C111 · Trampas maltusianas y la respuesta de Boserup →](../B15-clima-ecologia-y-energia/C111-trampas-maltusianas-y-la-respuesta-de-boserup.md) |
+
+🧪 **Práctica del bloque B15:** [Laboratorio](../../labs/B15.md) · [Notebook](../../notebooks/B15.md) · [Evaluación](../../evaluacion/B15.md)
 <!-- /nav -->
 
 # C110 · Paleoclima y reconstrucción ambiental
@@ -372,3 +374,5 @@ La ficha y el párrafo del taller se evalúan con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C109 · Salidas de la crisis: reforma, pactos y paz duradera](../B14-guerra-revolucion-y-colapso/C109-salidas-de-la-crisis.md) | [Bloque B15](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C111 · Trampas maltusianas y la respuesta de Boserup →](../B15-clima-ecologia-y-energia/C111-trampas-maltusianas-y-la-respuesta-de-boserup.md) |
+
+🧪 **Práctica del bloque B15:** [Laboratorio](../../labs/B15.md) · [Notebook](../../notebooks/B15.md) · [Evaluación](../../evaluacion/B15.md)

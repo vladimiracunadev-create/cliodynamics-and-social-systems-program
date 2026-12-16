@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C016 · Normalización e índices](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md) | [Bloque B03](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C018 · Matrices y redes sociales →](../B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md) |
+
+🧪 **Práctica del bloque B03:** [Laboratorio](../../labs/B03.md) · [Notebook](../../notebooks/B03.md) · [Evaluación](../../evaluacion/B03.md)
 <!-- /nav -->
 
 # C017 · Desigualdad y concentración
@@ -394,3 +396,5 @@ La ficha del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C016 · Normalización e índices](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md) | [Bloque B03](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C018 · Matrices y redes sociales →](../B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md) |
+
+🧪 **Práctica del bloque B03:** [Laboratorio](../../labs/B03.md) · [Notebook](../../notebooks/B03.md) · [Evaluación](../../evaluacion/B03.md)

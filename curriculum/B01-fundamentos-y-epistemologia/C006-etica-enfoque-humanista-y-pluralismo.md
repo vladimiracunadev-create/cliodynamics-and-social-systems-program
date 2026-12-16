@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C005 · Epistemología, falsación y predicción](../B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md) | [Bloque B01](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C073 · De Ibn Jaldún a Turchin: genealogía de las leyes de la historia →](../B01-fundamentos-y-epistemologia/C073-de-ibn-jaldun-a-turchin.md) |
+
+🧪 **Práctica del bloque B01:** [Laboratorio](../../labs/B01.md) · [Notebook](../../notebooks/B01.md) · [Evaluación](../../evaluacion/B01.md)
 <!-- /nav -->
 
 # C006 · Ética, enfoque humanista y pluralismo
@@ -347,3 +349,5 @@ La ficha de uso responsable se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C005 · Epistemología, falsación y predicción](../B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md) | [Bloque B01](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C073 · De Ibn Jaldún a Turchin: genealogía de las leyes de la historia →](../B01-fundamentos-y-epistemologia/C073-de-ibn-jaldun-a-turchin.md) |
+
+🧪 **Práctica del bloque B01:** [Laboratorio](../../labs/B01.md) · [Notebook](../../notebooks/B01.md) · [Evaluación](../../evaluacion/B01.md)

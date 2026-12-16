@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C073 · De Ibn Jaldún a Turchin: genealogía de las leyes de la historia](../B01-fundamentos-y-epistemologia/C073-de-ibn-jaldun-a-turchin.md) | [Bloque B02](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C008 · Seshat y codificación histórica →](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md) |
+
+🧪 **Práctica del bloque B02:** [Laboratorio](../../labs/B02.md) · [Notebook](../../notebooks/B02.md) · [Evaluación](../../evaluacion/B02.md)
 <!-- /nav -->
 
 # C007 · Fuentes primarias y secundarias
@@ -369,3 +371,5 @@ La biografía de una cifra, producto del taller, se evalúa así:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C073 · De Ibn Jaldún a Turchin: genealogía de las leyes de la historia](../B01-fundamentos-y-epistemologia/C073-de-ibn-jaldun-a-turchin.md) | [Bloque B02](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C008 · Seshat y codificación histórica →](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md) |
+
+🧪 **Práctica del bloque B02:** [Laboratorio](../../labs/B02.md) · [Notebook](../../notebooks/B02.md) · [Evaluación](../../evaluacion/B02.md)

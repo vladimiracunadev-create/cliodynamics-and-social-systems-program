@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C015 · Funciones logísticas y límites](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md) | [Bloque B03](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C017 · Desigualdad y concentración →](../B03-matematicas-para-sistemas-sociales/C017-desigualdad-y-concentracion.md) |
+
+🧪 **Práctica del bloque B03:** [Laboratorio](../../labs/B03.md) · [Notebook](../../notebooks/B03.md) · [Evaluación](../../evaluacion/B03.md)
 <!-- /nav -->
 
 # C016 · Normalización e índices
@@ -424,3 +426,5 @@ La ficha técnica del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C015 · Funciones logísticas y límites](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md) | [Bloque B03](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C017 · Desigualdad y concentración →](../B03-matematicas-para-sistemas-sociales/C017-desigualdad-y-concentracion.md) |
+
+🧪 **Práctica del bloque B03:** [Laboratorio](../../labs/B03.md) · [Notebook](../../notebooks/B03.md) · [Evaluación](../../evaluacion/B03.md)

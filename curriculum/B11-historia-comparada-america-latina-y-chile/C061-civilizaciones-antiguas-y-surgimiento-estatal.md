@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C089 · Modelos de lenguaje como asistentes de codificación histórica](../B10-agentes-redes-e-inteligencia-artificial/C089-modelos-de-lenguaje-como-asistentes-de-codificacion-historica.md) | [Bloque B11](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C062 · Imperios, transformaciones y resiliencia →](../B11-historia-comparada-america-latina-y-chile/C062-imperios-transformaciones-y-resiliencia.md) |
+
+🧪 **Práctica del bloque B11:** [Laboratorio](../../labs/B11.md) · [Notebook](../../notebooks/B11.md) · [Evaluación](../../evaluacion/B11.md)
 <!-- /nav -->
 
 # C061 · Civilizaciones antiguas y surgimiento estatal
@@ -337,3 +339,5 @@ La tabla de equivalencias del taller se evalúa así:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C089 · Modelos de lenguaje como asistentes de codificación histórica](../B10-agentes-redes-e-inteligencia-artificial/C089-modelos-de-lenguaje-como-asistentes-de-codificacion-historica.md) | [Bloque B11](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C062 · Imperios, transformaciones y resiliencia →](../B11-historia-comparada-america-latina-y-chile/C062-imperios-transformaciones-y-resiliencia.md) |
+
+🧪 **Práctica del bloque B11:** [Laboratorio](../../labs/B11.md) · [Notebook](../../notebooks/B11.md) · [Evaluación](../../evaluacion/B11.md)

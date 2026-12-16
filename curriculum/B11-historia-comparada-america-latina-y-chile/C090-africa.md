@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C066 · Chile: caso longitudinal](../B11-historia-comparada-america-latina-y-chile/C066-chile-caso-longitudinal.md) | [Bloque B11](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C091 · Asia oriental: ciclos dinásticos y burocracia →](../B11-historia-comparada-america-latina-y-chile/C091-asia-oriental.md) |
+
+🧪 **Práctica del bloque B11:** [Laboratorio](../../labs/B11.md) · [Notebook](../../notebooks/B11.md) · [Evaluación](../../evaluacion/B11.md)
 <!-- /nav -->
 
 # C090 · África: Estados, comercio y esclavitud en la larga duración
@@ -311,3 +313,5 @@ El informe de auditoría se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C066 · Chile: caso longitudinal](../B11-historia-comparada-america-latina-y-chile/C066-chile-caso-longitudinal.md) | [Bloque B11](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C091 · Asia oriental: ciclos dinásticos y burocracia →](../B11-historia-comparada-america-latina-y-chile/C091-asia-oriental.md) |
+
+🧪 **Práctica del bloque B11:** [Laboratorio](../../labs/B11.md) · [Notebook](../../notebooks/B11.md) · [Evaluación](../../evaluacion/B11.md)

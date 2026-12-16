@@ -24,7 +24,7 @@
 | C048 | [Críticas y alternativas teóricas](C048-criticas-y-alternativas-teoricas.md) | `DEBATIDA` |
 | C082 | [Ciclos seculares: fases agrarias de expansión, estanflación y crisis](C082-ciclos-seculares.md) | `DEBATIDA` |
 | C083 | [La bomba de riqueza y la redistribución del ingreso](C083-la-bomba-de-riqueza-y-la-redistribucion-del-ingreso.md) | `DEBATIDA` |
-| C084 | [Estados Unidos y el pronóstico de 2010 para la década de 2020](C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md) | `DEBATIDA` |
+| C084 | [Estados Unidos y el pronóstico de 2010 para 2010–2020](C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md) | `DEBATIDA` |
 
 Qué significa cada etiqueta: [estándares de evidencia](../../docs/ESTANDARES_DE_EVIDENCIA.md). Práctica del bloque: [laboratorio B08](../../labs/B08.md).
 
@@ -180,7 +180,7 @@ Lo que cuesta entender son las identidades. La participación del trabajo puede 
 
 La clase conecta los ciclos agrarios con las economías industriales, donde la tierra deja el lugar central al salario relativo (Turchin, 2016). Ese traslado es exactamente lo que hizo posible intentar un pronóstico.
 
-### C084 · Estados Unidos y el pronóstico de 2010 para la década de 2020
+### C084 · Estados Unidos y el pronóstico de 2010 para 2010–2020
 
 En febrero de 2010, *Nature* publicó un texto breve de Peter Turchin que advertía que la década siguiente sería probablemente un período de inestabilidad creciente en Estados Unidos y Europa occidental, apoyándose en salarios estancados, brecha de riqueza, sobreproducción de titulados y deuda pública (Turchin, 2010). Diez años después, tras las protestas de 2020 y con el asalto al Capitolio en enero de 2021 a la vista, era la pieza más citada a favor de la cliodinámica. ¿Cuánto prueba?
 

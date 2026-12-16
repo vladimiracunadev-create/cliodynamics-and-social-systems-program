@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C013 · Magnitudes, tasas y unidades](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md) | [Bloque B03](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C015 · Funciones logísticas y límites →](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md) |
+
+🧪 **Práctica del bloque B03:** [Laboratorio](../../labs/B03.md) · [Notebook](../../notebooks/B03.md) · [Evaluación](../../evaluacion/B03.md)
 <!-- /nav -->
 
 # C014 · Crecimiento exponencial
@@ -395,3 +397,5 @@ El informe del taller se evalúa así:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C013 · Magnitudes, tasas y unidades](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md) | [Bloque B03](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C015 · Funciones logísticas y límites →](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md) |
+
+🧪 **Práctica del bloque B03:** [Laboratorio](../../labs/B03.md) · [Notebook](../../notebooks/B03.md) · [Evaluación](../../evaluacion/B03.md)

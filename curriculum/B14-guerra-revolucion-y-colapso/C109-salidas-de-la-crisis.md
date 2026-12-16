@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C108 · Contagio regional y olas de protesta](../B14-guerra-revolucion-y-colapso/C108-contagio-regional-y-olas-de-protesta.md) | [Bloque B14](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C110 · Paleoclima y reconstrucción ambiental →](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md) |
+
+🧪 **Práctica del bloque B14:** [Laboratorio](../../labs/B14.md) · [Notebook](../../notebooks/B14.md) · [Evaluación](../../evaluacion/B14.md)
 <!-- /nav -->
 
 # C109 · Salidas de la crisis: reforma, pactos y paz duradera
@@ -343,3 +345,5 @@ La anatomía del conflicto se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C108 · Contagio regional y olas de protesta](../B14-guerra-revolucion-y-colapso/C108-contagio-regional-y-olas-de-protesta.md) | [Bloque B14](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C110 · Paleoclima y reconstrucción ambiental →](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md) |
+
+🧪 **Práctica del bloque B14:** [Laboratorio](../../labs/B14.md) · [Notebook](../../notebooks/B14.md) · [Evaluación](../../evaluacion/B14.md)

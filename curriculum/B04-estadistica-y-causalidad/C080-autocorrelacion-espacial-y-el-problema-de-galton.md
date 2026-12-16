@@ -2,6 +2,8 @@
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C079 · Análisis de supervivencia: cuánto duran Estados y regímenes](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md) | [Bloque B04](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C025 · Demografía histórica →](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) |
+
+🧪 **Práctica del bloque B04:** [Laboratorio](../../labs/B04.md) · [Notebook](../../notebooks/B04.md) · [Evaluación](../../evaluacion/B04.md)
 <!-- /nav -->
 
 # C080 · Autocorrelación espacial y el problema de Galton
@@ -373,3 +375,5 @@ El análisis integrador del taller se evalúa con esta rúbrica:
 | ⬅️ Anterior | 🧭 Índice | Siguiente ➡️ |
 |:--|:--:|--:|
 | [← C079 · Análisis de supervivencia: cuánto duran Estados y regímenes](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md) | [Bloque B04](README.md) · [Malla](../INDEX.md) · [README principal](../../README.md) | [C025 · Demografía histórica →](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) |
+
+🧪 **Práctica del bloque B04:** [Laboratorio](../../labs/B04.md) · [Notebook](../../notebooks/B04.md) · [Evaluación](../../evaluacion/B04.md)
