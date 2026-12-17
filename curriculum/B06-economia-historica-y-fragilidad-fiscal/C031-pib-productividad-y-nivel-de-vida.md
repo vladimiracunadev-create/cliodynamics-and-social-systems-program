@@ -11,7 +11,7 @@
 > **Bloque:** [B06 · Economía histórica y fragilidad fiscal](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — la contabilidad del producto es una técnica establecida y las grandes tendencias desde el siglo XIX son sólidas, pero los niveles históricos, las comparaciones entre países y la traducción de producto a bienestar dependen de reconstrucciones con márgenes amplios.
 
-![Mapa de la clase C031](../../assets/diagramas/clases/C031.svg)
+![Un PIB por habitante alto pasa por cuatro coladores antes de decir algo sobre el nivel de vida: distribución, propiedad, composición y medición.](../../assets/diagramas/clases/C031.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,11 +37,11 @@ Esas cuatro casillas organizan el resto de la clase. Un investigador que salta d
 
 ## 🎯 Propósito
 
-Pocas cifras hacen tanto trabajo argumental en historia como el producto interno bruto por habitante. Se invoca para decir que un país era rico, que una región se rezagó, que una revolución ocurrió en un momento de prosperidad o de miseria, que una política fracasó. Y pocas cifras llegan al lector tan desprovistas de su biografía: una serie que va de 1820 a hoy parece un solo objeto, cuando en realidad es una cadena de reconstrucciones distintas, empalmadas, deflactadas con precios discutibles y divididas por poblaciones estimadas.
+Lo que viste con Chile hacia 1910 le pasa a casi cualquier serie histórica de producto: la cifra es real, pero se lee como si dijera más de lo que dice. Se la cita para afirmar que un país era rico, que una región se rezagó, que una revolución estalló en plena prosperidad o en plena miseria. Y llega al lector sin su biografía. Una serie que va de 1820 a hoy parece un solo objeto, cuando en realidad es una cadena de reconstrucciones distintas, pegadas unas a otras, ajustadas por precios discutibles y divididas por poblaciones que alguien estimó entre dos censos.
 
-La decisión de investigación que esta clase habilita es la siguiente: **determinar qué afirmaciones sobre una sociedad puede sostener una serie histórica de producto y cuáles requieren otra medición**. Esa decisión tiene tres partes. La primera es contable: saber qué entra en el agregado, qué queda fuera y cómo se pasa de valores corrientes a volúmenes. La segunda es de descomposición: separar el crecimiento del producto por habitante en cambios de productividad, de participación laboral y de precios relativos, porque cada uno cuenta una historia diferente. La tercera es de inferencia sobre el bienestar: decidir cuándo un aumento del producto autoriza a decir que la gente vivió mejor.
+Lo que vas a aprender aquí es a hacerle tres preguntas a esa cifra, en este orden. Primero, de dónde sale: qué actividades cuenta, cuáles deja fuera y cómo se pasa de pesos de cada año a una medida de cuánto se produjo. Segundo, de qué está hecha: si el producto por habitante subió porque cada trabajador rindió más, porque más gente trabajó, porque había más adultos o porque el precio del salitre mejoró. Tercero, qué permite concluir sobre la vida de las personas y qué obliga a buscar en otra parte, en salarios, mortalidad o estatura.
 
-El caso conductor del bloque, el ciclo del salitre chileno, es casi un experimento mental sobre esas tres preguntas. Una economía puede exhibir un producto por habitante alto para su región, sostenido por un enclave que ocupa a una fracción pequeña de los trabajadores, cuyas utilidades en buena parte salen del país y cuyo valor depende de un precio internacional. Quien lea solo la serie agregada verá una sociedad próspera. Quien lea salarios, mortalidad o vivienda verá otra cosa. Al terminar la clase deberías poder recibir una frase como «en 1913 Chile era uno de los países más ricos de América Latina» y escribir, en una página, qué significa, con qué margen y qué no autoriza a concluir.
+El salitre chileno sirve de laboratorio porque pone las tres preguntas a prueba a la vez: un enclave que emplea a una fracción pequeña de los trabajadores, con utilidades que en buena parte salen del país y un valor que depende de un precio fijado afuera. Al terminar deberías poder recibir una frase como «en 1913 Chile era uno de los países más ricos de América Latina» y escribir, en una página, qué significa, con qué margen y qué no autoriza a concluir.
 
 ## 📋 Resultados de aprendizaje
 
@@ -59,17 +59,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Producto interno bruto.** Es el valor de los bienes y servicios finales producidos en un territorio durante un periodo, neto de los insumos intermedios. *Definición operacional:* suma de los valores agregados por sector más impuestos netos sobre productos, con una frontera de producción explícita que dice qué actividades cuentan. *Contraejemplo:* la venta de una mina ya existente por 10 millones no aumenta el producto, aunque mueva mucho dinero, porque es la transferencia de un activo y no una producción nueva.
+**Producto interno bruto.** Es el valor de todo lo que se produce dentro de un territorio durante un periodo, contado una sola vez. Para no contar dos veces, de cada sector se toma solo lo que agrega a los insumos que compra: si una panadería compra harina por 60 y vende pan por 100, su aporte al producto son 40, porque la harina ya se contó en el molino. En la práctica se suma el valor agregado de cada sector más los impuestos netos sobre productos, y toda estimación debe decir cuál es su frontera de producción, es decir, qué actividades acepta como producción (el trabajo doméstico, por ejemplo, suele quedar fuera). Se confunde con «cuánto dinero se movió»: la venta de una mina ya existente por 10 millones mueve mucho dinero y no aumenta el producto, porque transfiere un activo y no produce nada nuevo.
 
-**Volumen o producto real.** Es la medición del producto descontando los cambios de precios. *Definición operacional:* cantidades de cada periodo valoradas con precios de un periodo de referencia, o un índice encadenado que actualiza las ponderaciones año a año. *Contraejemplo:* dividir el producto nominal por un índice de precios al consumidor no da el volumen producido cuando la economía exporta casi todo lo que fabrica su sector principal, porque la canasta de consumo no contiene salitre.
+**Volumen o producto real.** Imagina que un año se extraen 100 toneladas de nitrato y al siguiente 110, pero el precio se duplicó. En pesos corrientes la producción casi se duplicó; en volumen creció 10 %. El producto real es esa segunda medida: las cantidades, sin el vaivén de los precios. Se calcula valorando las cantidades de cada periodo con los precios de un año de referencia, o con un índice encadenado que actualiza las ponderaciones año a año. El atajo más común es dividir el producto nominal por un índice de precios al consumidor, y falla cuando la economía exporta casi todo lo que fabrica su sector principal, porque la canasta de consumo no contiene salitre.
 
-**Productividad laboral.** Es el producto por unidad de trabajo. *Definición operacional:* valor agregado en volumen dividido por horas trabajadas o, cuando no hay horas, por personas ocupadas, declarando cuál se usa. *Contraejemplo:* que suba el producto por habitante porque más mujeres pasan a trabajar de forma remunerada y contabilizada no implica que cada hora de trabajo rinda más; cambió la tasa de ocupación medida.
+**Productividad laboral.** Mide cuánto se produce por cada unidad de trabajo. Si la misma cuadrilla saca más nitrato por jornada porque llegó una máquina o se reorganizó la faena, la productividad subió. Se calcula dividiendo el valor agregado en volumen por las horas trabajadas o, cuando no hay horas, por las personas ocupadas, y conviene declarar cuál de las dos se usó. Se confunde con la participación en el empleo: si el producto por habitante sube porque más mujeres pasan a un trabajo remunerado y contabilizado, cada hora no rinde más; lo que cambió fue la tasa de ocupación medida.
 
-**Términos de intercambio.** Es el precio de las exportaciones relativo al de las importaciones. *Definición operacional:* cociente entre un índice de precios de exportación y uno de importación, ambos con la misma base; la ganancia de ingreso asociada se estima valorando las exportaciones por su poder de compra de importaciones. *Contraejemplo:* si el precio del salitre se duplica y también se duplica el de todo lo que Chile importa, los términos de intercambio no han cambiado aunque el valor exportado sea el doble.
+**Términos de intercambio.** Dicen cuántas importaciones compra una unidad exportada. Si el precio del salitre sube 30 % y lo que Chile importa cuesta lo mismo, el país compra bastante más con el mismo esfuerzo productivo, aunque no embarque una tonelada adicional. Se miden como el cociente entre un índice de precios de exportación y uno de importación, ambos con la misma base, y la ganancia de ingreso asociada se estima valorando las exportaciones por su poder de compra de importaciones. Que suba el precio de lo que vendes no basta: si el salitre se duplica y también se duplica todo lo que Chile importa, los términos de intercambio no cambiaron, aunque el valor exportado sea el doble.
 
-**Ingreso nacional.** Es el ingreso que perciben los residentes, con independencia de dónde se genere. *Definición operacional:* producto interno bruto más los ingresos de factores recibidos del exterior menos los pagados al exterior. *Contraejemplo:* las utilidades de una oficina salitrera de propiedad británica remitidas a Londres forman parte del producto interno chileno y no del ingreso nacional chileno.
+**Ingreso nacional.** Es lo que perciben los residentes de un país, con independencia de dónde se genere. El producto interno mira el territorio; el ingreso nacional mira a las personas y empresas del país. La conexión es una resta y una suma: al producto interno se le agregan los ingresos de factores (trabajo y capital) recibidos del exterior y se le restan los pagados al exterior. Las utilidades de una oficina salitrera de propiedad británica remitidas a Londres son un caso típico, porque forman parte del producto interno chileno y no del ingreso nacional chileno.
 
-**Indicador independiente de bienestar.** Es una medida de condiciones de vida cuya construcción no usa la serie de producto. *Definición operacional:* sus datos primarios y sus supuestos de imputación no incluyen el producto por habitante, de modo que puede contradecirlo. *Contraejemplo:* una estimación de pobreza obtenida aplicando una elasticidad supuesta al producto por habitante no es evidencia adicional sobre el bienestar; es el producto con otro nombre.
+**Indicador independiente de bienestar.** Es una medida de condiciones de vida, como los salarios reales, la mortalidad o la estatura, construida sin usar la serie de producto. Esa independencia es lo que le da valor: si se calcula con otros datos y otros supuestos, puede contradecir al producto, y una prueba que puede contradecirte pesa más que una que repite lo que dijiste. Para reconocerla basta mirar cómo se fabricó. Una estimación de pobreza obtenida aplicando una elasticidad supuesta al producto por habitante no es evidencia adicional sobre el bienestar; es el producto con otro nombre.
 
 ## 📖 Desarrollo
 
@@ -79,41 +79,40 @@ La contabilidad del producto nacional moderna se consolidó entre la Gran Depres
 
 La proyección hacia atrás tiene su propia historia. Angus Maddison dedicó décadas a ensamblar estimaciones de población y producto por habitante para prácticamente todo el mundo y para periodos muy largos, en una obra que se volvió infraestructura de la disciplina (Maddison, 2001). Su programa fue continuado por el proyecto que lleva su nombre, que actualiza y revisa las series incorporando reconstrucciones nacionales nuevas (Bolt y van Zanden, 2024). En paralelo, equipos nacionales construyeron cuentas históricas desde abajo. El ejemplo más exigente para una economía preindustrial es la reconstrucción del producto inglés y británico entre 1270 y 1870, hecha por el lado de la oferta a partir de explotaciones agrícolas, producción industrial y servicios (Broadberry et al., 2015).
 
-La versión fuerte del programa puede formularse así. Sin un intento de medir el tamaño de las economías pasadas, las afirmaciones sobre crecimiento, rezago y divergencia quedan entregadas a impresiones que no pueden refutarse. Una estimación con error grande y supuestos explícitos es preferible a un adjetivo, porque otro investigador puede cambiar el supuesto y mostrar qué ocurre.
+Hay un argumento sólido a favor de intentarlo, y es este. Sin un intento de medir el tamaño de las economías pasadas, las afirmaciones sobre crecimiento, rezago y divergencia quedan entregadas a impresiones que no pueden refutarse. Una estimación con error grande y supuestos explícitos es preferible a un adjetivo, porque otro investigador puede cambiar el supuesto y mostrar qué ocurre.
 
-La objeción fuerte también debe oírse entera. Morten Jerven, trabajando sobre África subsahariana, mostró que incluso para décadas recientes las cifras oficiales y las de las grandes bases internacionales pueden discrepar de manera sustancial para el mismo país y año, y que ordenaciones enteras de países dependen de decisiones estadísticas poco visibles (Jerven, 2013). Si eso ocurre con oficinas de estadística en funcionamiento, el crítico pregunta qué significa un decimal para 1840. La respuesta razonable consiste en graduar las afirmaciones: tendencias largas y diferencias de orden de magnitud resisten; niveles precisos, puntos de quiebre anuales y ordenaciones entre países cercanos, mucho menos.
+La objeción más seria también merece oírse entera. Morten Jerven, trabajando sobre África subsahariana, mostró que incluso para décadas recientes las cifras oficiales y las de las grandes bases internacionales pueden discrepar de manera sustancial para el mismo país y año, y que ordenaciones enteras de países dependen de decisiones estadísticas poco visibles (Jerven, 2013). Si eso ocurre con oficinas de estadística en funcionamiento, el crítico pregunta qué significa un decimal para 1840. La respuesta razonable consiste en graduar las afirmaciones: tendencias largas y diferencias de orden de magnitud resisten; niveles precisos, puntos de quiebre anuales y ordenaciones entre países cercanos, mucho menos.
 
 ### Mecanismo contable: de dónde sale la cifra
 
-Hay tres caminos hacia el mismo agregado. Por el **lado de la producción** se suma el valor agregado de cada sector. Por el **lado del ingreso** se suman salarios, excedentes, rentas e impuestos netos. Por el **lado del gasto** se suman consumo, inversión, gasto público en bienes y servicios y exportaciones netas. En teoría coinciden. En la práctica histórica casi nunca se dispone de los tres, y el investigador reconstruye uno con lo que hay.
+Hay tres caminos hacia el mismo agregado. Por el **lado de la producción** se suma el valor agregado de cada sector (lo que cada uno añade al valor de los insumos que compra). Por el **lado del ingreso** se suman salarios, excedentes, rentas e impuestos netos. Por el **lado del gasto** se suman consumo, inversión, gasto público en bienes y servicios y exportaciones netas. En teoría coinciden. En la práctica histórica casi nunca se dispone de los tres, y el investigador reconstruye uno con lo que hay.
 
-Para el periodo salitrero, el lado de la producción exportable está comparativamente bien documentado, porque lo que paga derechos de aduana deja registro. La agricultura de subsistencia, el pequeño comercio urbano, el trabajo doméstico y buena parte de los servicios están mal documentados. Esta asimetría tiene una consecuencia con dirección: **la serie mide mejor lo que el Estado gravaba**. Cuando un sector gravado se expande, se expande a la vez la economía y su visibilidad. Es un primo cercano del problema de detección que se estudia en [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md) y en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md).
+Para el periodo salitrero, el lado de la producción exportable está comparativamente bien documentado, porque lo que paga derechos de aduana deja registro. La agricultura de subsistencia, el pequeño comercio urbano, el trabajo doméstico y buena parte de los servicios están mal documentados. Esta asimetría tiene una consecuencia con dirección: **la serie mide mejor lo que el Estado gravaba**. Cuando un sector gravado se expande, se expande a la vez la economía y su visibilidad. Es el mismo problema de detección que se estudia en [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md) y en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md).
 
 El paso de valores corrientes a volúmenes introduce la segunda capa de decisiones. Supón una economía con dos bienes, nitrato y trigo. Si se valora la producción de todos los años a precios de 1880, cuando el nitrato era relativamente caro, la expansión posterior del nitrato pesará mucho en el crecimiento. Si se valora a precios de 1920, el peso será otro. Este es el clásico problema del número índice, y no tiene una solución única: hay índices con propiedades preferibles, como los encadenados, pero todos responden a la pregunta «cuánto creció la economía *ponderando de esta manera*».
 
-La tercera capa es el denominador. El producto por habitante divide por una población que entre censos está interpolada. Un censo con subenumeración del cinco por ciento infla el producto por habitante en una magnitud similar, y un cambio en la calidad censal entre dos fechas puede fabricar o borrar puntos de crecimiento. Lo aprendido en [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) sobre la ecuación compensadora es aquí parte de la medición económica.
+La tercera capa es el denominador. El producto por habitante divide por una población que entre censos está interpolada. Un censo con subenumeración del cinco por ciento infla el producto por habitante en una magnitud similar, y un cambio en la calidad censal entre dos fechas puede fabricar o borrar puntos de crecimiento. Lo aprendido en [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) sobre la ecuación compensadora, que reconcilia dos censos con los nacimientos, las muertes y las migraciones entre ambos, es aquí parte de la medición económica.
 
 El diagrama ordena la cadena completa y marca dónde una afirmación sobre bienestar necesita información adicional.
 
 ```mermaid
 flowchart TD
-    A[Fuentes sectoriales y aduaneras] --> B[Valor agregado nominal]
-    B --> C[Deflactor y ano base]
-    C --> D[Producto en volumen]
-    E[Censos e interpolacion] --> F[Poblacion]
-    D --> G[Producto por habitante]
+    A["Fuentes sectoriales y aduaneras"] --> B["Valor agregado nominal"]
+    B --> C["Deflactor y año base"]
+    C --> D["Producto en volumen"]
+    E["Censos e interpolación"] --> F["Población"]
+    D --> G["Producto por habitante"]
     F --> G
-    G --> H[Terminos de intercambio]
-    H --> I[Ingreso interno real]
-    I --> J[Remesas de utilidades al exterior]
-    J --> K[Ingreso nacional]
-    K --> L[Distribucion entre hogares]
-    L --> M[Consumo posible del hogar mediano]
-    M --> N{Afirmacion sobre nivel de vida}
-    O[Salarios reales mortalidad estatura] --> N
+    G --> H["Términos de intercambio"]
+    H --> I["Ingreso interno real"]
+    I --> J["Remesas de utilidades al exterior"]
+    J --> K["Ingreso nacional"]
+    K --> L["Distribución entre hogares"]
+    L --> M["Consumo posible del hogar mediano"]
+    M --> N{"Afirmación sobre nivel de vida"}
+    O["Salarios, mortalidad, estatura"] --> N
 ```
-
-Obsérvese cuántas flechas separan el nodo `G`, que es lo que suele citarse, del nodo `N`, que es lo que suele querer decirse.
+Cuenta las flechas que separan el nodo `G`, que es lo que suele citarse, del nodo `N`, que es lo que suele querer decirse. Cada una es un paso en el que la cifra puede dejar de responder la pregunta.
 
 ### Descomposición: de qué está hecho el crecimiento
 
@@ -125,15 +124,15 @@ $$
 
 El producto por habitante es productividad laboral multiplicada por tasa de ocupación multiplicada por la proporción de personas en edad de trabajar. En logaritmos, los crecimientos se suman. La identidad no explica nada por sí misma, pero obliga a preguntar por dónde entró el cambio. Un aumento de $A/P$ por transición demográfica (véase [C026](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md)) es un dividendo que se agota. Un aumento de $L/A$ tiene techo. Solo $Y/L$ puede crecer durante siglos.
 
-La productividad laboral admite a su vez una descomposición. Robert Solow propuso separar la parte atribuible a más capital por trabajador de un residuo que captura todo lo demás: técnica, organización, calidad del trabajo, errores de medición (Solow, 1957). Con una función de producción Cobb-Douglas y participación del capital $\alpha$, el crecimiento de la productividad laboral se escribe
+La productividad laboral admite a su vez una descomposición. Robert Solow propuso separar la parte atribuible a más capital por trabajador de un residuo que captura todo lo demás: técnica, organización, calidad del trabajo, errores de medición (Solow, 1957). Con una función de producción Cobb-Douglas (una fórmula simple que liga el producto con el capital y el trabajo) y una participación del capital $\alpha$ (la fracción del ingreso que se lleva el capital), el crecimiento de la productividad laboral se escribe
 
 $$
 g_{Y/L} = \alpha\, g_{K/L} + g_{TFP},
 $$
 
-donde $g_{TFP}$ se obtiene por diferencia. Para historia, dos advertencias pesan. La primera es que el stock de capital del siglo XIX se reconstruye con supuestos fuertes sobre inversión y depreciación, de modo que el residuo hereda esos supuestos. La segunda es que en una economía minera el «capital» incluye un recurso natural que se agota: parte de lo que aparece como productividad puede ser liquidación de un activo.
+donde $g_{K/L}$ es el crecimiento del capital por trabajador y $g_{TFP}$, la productividad total de los factores (por sus siglas en inglés), se obtiene por diferencia: es lo que el producto por trabajador creció más allá de lo que explica tener más capital. Para historia, dos advertencias pesan. La primera es que el stock de capital del siglo XIX se reconstruye con supuestos fuertes sobre inversión y depreciación, de modo que el residuo hereda esos supuestos. La segunda es que en una economía minera el «capital» incluye un recurso natural que se agota: parte de lo que aparece como productividad puede ser liquidación de un activo.
 
-Hay además un efecto de composición entre sectores. Si trabajadores pasan de una agricultura de productividad baja a una oficina salitrera de productividad medida alta, la productividad promedio sube aunque ninguna de las dos actividades haya mejorado. Ese cambio es real, pero su lectura es distinta: depende de que el sector receptor pueda seguir absorbiendo gente y de que su precio se sostenga. Cuando el salitre se hundió, parte de esa «productividad» se deshizo junto con el traslado.
+Hay además un efecto de composición entre sectores, que se entiende con un ejemplo. Si trabajadores pasan de una agricultura de productividad baja a una oficina salitrera de productividad medida alta, la productividad promedio sube aunque ninguna de las dos actividades haya mejorado. Ese cambio es real, pero su lectura es distinta: depende de que el sector receptor pueda seguir absorbiendo gente y de que su precio se sostenga. Cuando el salitre se hundió, parte de esa «productividad» se deshizo junto con el traslado.
 
 ### Precios externos: crecer sin producir más
 
@@ -151,19 +150,19 @@ El término es grande cuando $X/Y$ es grande. En una economía donde las exporta
 
 La pregunta por el bienestar tiene al menos tres tradiciones de medición que no pasan por el producto. La primera son los **salarios reales**, objeto de [C032](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md): cuánto compra la jornada de un trabajador identificado, con una canasta explícita. La segunda es la **demografía**: esperanza de vida, mortalidad infantil, causas de muerte. La tercera es la **antropometría**: la estatura adulta resume la nutrición neta de la infancia y la adolescencia, descontados enfermedad y esfuerzo físico, y puede reconstruirse a partir de registros militares, carcelarios o esqueléticos. Richard Steckel sistematizó el uso de la estatura como indicador de nivel de vida y discutió sus límites (Steckel, 1995).
 
-Cuando los indicadores divergen, la divergencia es el hallazgo. En varios países que se industrializaron durante el siglo XIX, el producto por habitante subió mientras la estatura se estancó o cayó por periodos, un patrón que ha alimentado discusiones sobre urbanización, enfermedad y precios de los alimentos. Ninguno de los indicadores es el verdadero nivel de vida. Cada uno responde a un proceso de generación distinto y tiene su propia selección: los reclutas no son la población, los obreros con salario registrado no son todos los trabajadores, los muertos inscritos no son todos los muertos.
+Cuando los indicadores divergen, la divergencia es el hallazgo. En varios países que se industrializaron durante el siglo XIX, el producto por habitante subió mientras la estatura se estancó o cayó por periodos, un patrón que ha alimentado discusiones sobre urbanización, enfermedad y precios de los alimentos. Ninguno de los indicadores es el verdadero nivel de vida. Cada uno se genera por un camino distinto y deja fuera a alguien: los reclutas no son la población, los obreros con salario registrado no son todos los trabajadores, los muertos inscritos no son todos los muertos.
 
-La versión normativa del problema la formuló con amplitud la comisión presidida por Joseph Stiglitz, con Amartya Sen y Jean-Paul Fitoussi: ninguna cifra única puede cargar con producción, bienestar presente y sostenibilidad, y conviene un tablero de indicadores que no se colapse en uno (Stiglitz, Sen y Fitoussi, 2010). Para historia, la tercera dimensión es la menos atendida. Una sociedad que eleva su consumo agotando un yacimiento, un bosque o un suelo registra ingreso donde hay desahorro.
+La versión normativa del problema la formuló con amplitud la comisión presidida por Joseph Stiglitz, con Amartya Sen y Jean-Paul Fitoussi: ninguna cifra única puede cargar con producción, bienestar presente y sostenibilidad, y conviene un tablero de indicadores que no se colapse en uno (Stiglitz, Sen y Fitoussi, 2010). Para historia, la tercera dimensión es la menos atendida. Una sociedad que eleva su consumo agotando un yacimiento, un bosque o un suelo registra ingreso donde hay desahorro, esto es, patrimonio que se gasta como si fuera renta.
 
 ### Frontera: series con incertidumbre explícita
 
-El desarrollo metodológico más útil de las últimas décadas es modesto en apariencia: publicar la serie junto con su margen y con las variantes razonables. Tres prácticas lo hacen operativo. La primera es graduar la calidad por periodo y sector, de modo que el lector sepa que 1910 y 1840 no tienen el mismo estatuto. La segunda es entregar versiones alternativas bajo supuestos distintos (deflactor, empalme, población) y mostrar qué conclusiones sobreviven a todas. La tercera es separar el error que se cancela en tasas de crecimiento del que no se cancela: un error constante de nivel del 15 % no altera las tasas, mientras que un error que cambia en el tiempo, como la mejora gradual del registro, se convierte íntegro en crecimiento espurio.
+El desarrollo metodológico más útil de las últimas décadas es modesto en apariencia: publicar la serie junto con su margen y con las variantes razonables. Tres prácticas lo hacen operativo. La primera es graduar la calidad por periodo y sector, de modo que el lector sepa que 1910 y 1840 no tienen el mismo estatuto. La segunda es entregar versiones alternativas bajo supuestos distintos (deflactor, empalme, población) y mostrar qué conclusiones sobreviven a todas. La tercera es separar el error que se cancela en tasas de crecimiento del que no se cancela: un error constante de nivel del 15 % no altera las tasas, mientras que un error que cambia en el tiempo, como la mejora gradual del registro, se convierte íntegro en crecimiento espurio, es decir, en un crecimiento que aparece en la serie y no ocurrió en la economía.
 
-Queda abierta una discusión de fondo. Para economías preindustriales, algunas reconstrucciones infieren el producto agrícola a partir de salarios, precios y urbanización mediante una función de demanda, mientras otras lo estiman por la oferta. Las dos familias pueden dar trayectorias diferentes para el mismo país, y la controversia sobre qué significa un salario diario cuando no sabemos cuántos días se trabajaba se retoma en [C032](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md). Hasta que esa disputa se resuelva caso por caso, usar una serie preindustrial como variable dependiente de un modelo cliodinámico exige correr el modelo con más de una.
+Queda abierta una discusión de fondo. Para economías preindustriales, algunas reconstrucciones deducen el producto agrícola desde la demanda, a partir de salarios, precios y urbanización (cuánto se comía si la gente ganaba tanto y el pan costaba tanto), mientras otras lo estiman por la oferta, contando cosechas y animales. Las dos familias pueden dar trayectorias diferentes para el mismo país, y la controversia sobre qué significa un salario diario cuando no sabemos cuántos días se trabajaba se retoma en [C032](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md). Hasta que esa disputa se resuelva caso por caso, usar una serie preindustrial como variable dependiente de un modelo cliodinámico exige correr el modelo con más de una.
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C031](../../assets/diagramas/clases/C031-ejemplo.svg)
+![Cascada del ingreso por habitante en la República del Nitro: producto 600, ingreso interno 640, ingreso nacional 550 y 470 tras caer los términos de intercambio.](../../assets/diagramas/clases/C031-ejemplo.svg)
 
 Trabajaremos con una economía **ficticia** llamada República del Nitro, inspirada en la estructura de una economía minera pero con cifras inventadas. Queremos saber cuánto mejoró el ingreso de sus residentes entre dos años, A y B, separados por veinte años.
 
@@ -252,17 +251,13 @@ Como extensiones, introduce una correlación entre los errores de los tres punto
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que desde el siglo XIX el producto por habitante de las economías hoy de ingreso medio y alto se multiplicó varias veces, y que ese cambio no tiene precedente en los siglos anteriores. El resultado aparece en reconstrucciones independientes, por la oferta y por el ingreso, y es coherente con indicadores físicos de energía, transporte, alfabetización y mortalidad. Ningún margen razonable de error lo revierte.
+De lo que estamos más seguros es de lo grande. Desde el siglo XIX el producto por habitante de las economías que hoy tienen ingreso medio y alto se multiplicó varias veces, y ese cambio no tiene precedente en los siglos anteriores. Lo confirman reconstrucciones independientes, hechas por la oferta y por el ingreso, y encaja con indicadores físicos de energía, transporte, alfabetización y mortalidad; ningún margen razonable de error lo revierte. Con la misma firmeza se sostiene algo que sale de la propia contabilidad: en economías que viven de exportar pocos productos, el ingreso real puede moverse con fuerza solo por los precios externos, y la historia latinoamericana lo documenta bien (Bértola y Ocampo, 2012).
 
-**Sostiene con firmeza, también,** que en economías exportadoras de pocos productos el ingreso real puede moverse de forma pronunciada por razones de precios externos. Esto se sigue de la contabilidad y está documentado en la historia latinoamericana (Bértola y Ocampo, 2012).
+Cuando bajamos al detalle, la seguridad se reparte de manera desigual. Que Chile estuviera en el grupo de ingreso alto de la región hacia comienzos del siglo XX resiste distintas series y puede afirmarse con confianza moderada. Su distancia exacta respecto de Argentina o Uruguay, o su lugar en un año concreto, ya depende de deflactores, paridades y empalmes, y ahí las series discrepan. Más abajo todavía está la economía preindustrial, incluso la europea mejor estudiada. Allí se discute el nivel y la trayectoria del producto por habitante: los métodos por la oferta y por la demanda pueden dar resultados distintos, y el tratamiento de los días trabajados altera la lectura. También se discute cuánto del crecimiento anterior a las cuentas oficiales, en países con registros débiles, es mejora de cobertura y no crecimiento real, en la línea de la advertencia de Jerven (2013).
 
-**Sostiene moderadamente** la posición relativa de Chile dentro de América Latina hacia comienzos del siglo XX. Que estuviera en el grupo de ingreso alto de la región es una conclusión que resiste distintas series. Su distancia exacta respecto de Argentina o Uruguay, o su lugar en un año concreto, depende de deflactores, paridades y empalmes.
+Hay, en cambio, inferencias que la evidencia no autoriza y que abundan en los ensayos históricos. Un producto por habitante alto no implica un nivel de vida alto para el hogar mediano; un producto en aumento no excluye el empobrecimiento de grupos grandes; la riqueza que viene de un recurso agotable no es ingreso en sentido pleno; y dos países cuyos productos por habitante difieren en 10 o 15 % en una reconstrucción decimonónica no pueden ordenarse con confianza, porque esa diferencia cabe dentro del error.
 
-**Es materia de debate** el nivel y la trayectoria del producto por habitante en economías preindustriales, incluidas las europeas mejor estudiadas. Los métodos por la oferta y por la demanda pueden discrepar, y el tratamiento de los días trabajados altera la lectura. También se discute cuánto crecimiento anterior a las cuentas oficiales en países con registros débiles es mejora de cobertura, en la línea de la advertencia de Jerven (2013).
-
-**No sostiene** ninguna de estas inferencias, frecuentes en ensayos históricos. Que un producto por habitante alto implique un nivel de vida alto para el hogar mediano. Que un producto en aumento excluya el empobrecimiento de grupos grandes. Que la riqueza generada por un recurso agotable sea ingreso en sentido pleno. Ni que la ordenación de dos países con productos por habitante separados por 10 o 15 % en una reconstrucción decimonónica tenga significado sustantivo.
-
-Un árbitro razonable pediría, ante cualquier argumento histórico apoyado en una serie de producto, cuatro cosas: la procedencia de la serie, al menos una serie alternativa, el margen declarado por sus autores y un indicador independiente para la parte del argumento que trate sobre la vida de las personas.
+Por eso, ante cualquier argumento histórico apoyado en una serie de producto, un árbitro razonable pediría cuatro cosas: la procedencia de la serie, al menos una serie alternativa, el margen declarado por sus autores y un indicador independiente para la parte del argumento que trate sobre la vida de las personas.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -276,7 +271,7 @@ Finalmente, buena parte de América Latina carece de cuentas comparables antes d
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la ficha de procedencia.** Elijan una afirmación publicada sobre el producto por habitante de un país latinoamericano en algún año anterior a 1940. Rastreen la cifra hasta la serie de origen y redacten una ficha de una página con: unidad y año base; territorio cubierto; método de estimación; empalmes; fuente de población; margen o calificación de calidad declarada por los autores; y una serie alternativa. Cierren con dos listas, «esta cifra permite decir» y «esta cifra no permite decir», con tres frases cada una. Intercambien la ficha con otra pareja, que intentará llegar a la misma cifra usando solo lo escrito.
+**Taller: la ficha de procedencia.** Elige una afirmación publicada sobre el producto por habitante de un país latinoamericano en algún año anterior a 1940. Rastrea la cifra hasta la serie de origen y redacta una ficha de una página con: unidad y año base; territorio cubierto; método de estimación; empalmes; fuente de población; margen o calificación de calidad declarada por los autores; y una serie alternativa. Cierra con dos listas, «esta cifra permite decir» y «esta cifra no permite decir», con tres frases cada una. Déjala reposar un día y vuelve a leerla como si fuera de otra persona: ¿podrías llegar a la misma cifra usando solo lo escrito? Si lo haces con otras personas, intercambien las fichas y comprueben eso mismo.
 
 **Ejercicio 1 (básico).** Clasifica cada operación según aumente o no el producto interno del año y explica por qué: (a) una oficina salitrera produce nitrato que queda en bodega sin venderse; (b) una compañía compra una oficina construida diez años antes; (c) el Estado paga sueldos a preceptores de escuelas públicas; (d) una familia campesina cultiva sus propias papas y las come.
 
@@ -333,13 +328,13 @@ Primero, comprobar la selección de los reclutas: si cambiaron los criterios de 
 
 **Leer la interpolación como observación.** Una serie anual construida entre dos referencias censales separadas por diez años no contiene información anual sobre crisis. Correlacionarla con motines o elecciones año a año es correlacionar contra un supuesto.
 
-**Usar el producto como variable de control universal.** Incluir el producto por habitante en una regresión sobre conflicto y declarar «controlado el desarrollo» importa al modelo todo su error de medición, que puede estar correlacionado con la capacidad estatal y por tanto con el propio conflicto.
+**Usar el producto como variable de control universal.** Meter el producto por habitante en una regresión sobre conflicto (una variable de control es la que se añade para «limpiar» el efecto de otra) y declarar «controlado el desarrollo» importa al modelo todo su error de medición, que puede estar correlacionado con la capacidad estatal y por tanto con el propio conflicto.
 
 **Saltar del promedio a la persona.** Ninguna cifra por habitante describe a un habitante. La frase «los chilenos eran más ricos» requiere evidencia distributiva, que se trabaja en [C033](../B06-economia-historica-y-fragilidad-fiscal/C033-pobreza-desigualdad-y-movilidad.md).
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Un compañero te muestra la curva del producto por habitante de Chile hacia 1910 y concluye que el país vivía bien. Para contestarle, escribe tus respuestas a estas preguntas y revisa después lo que no te salió:
 
 1. ¿Por qué las utilidades remitidas por una oficina salitrera extranjera forman parte del producto interno chileno y no del ingreso nacional chileno?
 2. ¿Qué tipo de error de medición se cancela al calcular tasas de crecimiento y cuál se convierte en crecimiento espurio?

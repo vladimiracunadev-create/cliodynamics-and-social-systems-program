@@ -62,6 +62,8 @@ Al final deberías poder leer una frase como «la crisis fue consecuencia del ag
 
 ## 🧭 De dónde viene el problema
 
+![Siete hilos del problema económico del bloque ordenados por fecha, de la aritmética política del siglo XVII a Rodríguez Weber en 2017: producto, salarios, distribución, dependencia exportadora, deuda y ciclos.](../../assets/diagramas/bloques/B06-origen.svg)
+
 La idea de sumar lo que produce un país es relativamente reciente. Hubo ejercicios de aritmética política desde el siglo XVII, ligados a la pregunta de cuánto podía tributar un reino, pero las cuentas nacionales en su forma actual se construyeron entre la Gran Depresión y la posguerra, para gobiernos que necesitaban administrar recesiones y guerras. Conviene recordarlo: el PIB es un instrumento diseñado para ciertas preguntas de política del siglo XX. Proyectarlo hacia atrás fue un acto intelectual posterior, cuyo practicante más influyente fue Angus Maddison, con series de producto y población que se extienden por dos milenios y que mezclan, con grados muy distintos de confianza, medición, estimación y conjetura informada (Maddison, 2001).
 
 Mientras tanto, los historiadores de precios seguían otro camino. En vez de reconstruir el producto, recogían lo que efectivamente aparece en los archivos: cuánto se pagó por trigo, velas, tela o un día de albañilería en hospitales, colegios y obras. Con esos materiales se construyen salarios reales de siglos enteros. Robert Allen sistematizó la comparación entre ciudades europeas con canastas de consumo explícitas, y su trabajo se volvió el punto de referencia para discutir la llamada gran divergencia (Allen, 2001). Las objeciones que ha recibido, sobre días trabajados, ingreso familiar y contratos anuales, son parte de la lección.
@@ -75,6 +77,8 @@ El componente fiscal y financiero tiene raíces igualmente antiguas. Que una deu
 Queda el problema de los ciclos. Que la actividad económica fluctúe es evidente; que lo haga con periodicidad es otra cosa. Ya en los años veinte y treinta, Eugen Slutzky mostró que sumar o suavizar perturbaciones aleatorias puede generar ondas de apariencia regular (Slutzky, 1937). Ese resultado es una vacuna que la cliodinámica necesita tanto como la economía.
 
 ## 🏛️ El caso del bloque
+
+![El ciclo del salitre chileno entre la Guerra del Pacífico y 1931, con cuatro miradas que no cuentan la misma historia: el producto de la región, el salario del pampino, el ingreso del inquilino y la posición del fisco.](../../assets/diagramas/bloques/B06-caso.svg)
 
 El caso es el ciclo del salitre y la dependencia fiscal chilena, aproximadamente entre la Guerra del Pacífico y la crisis de comienzos de los años treinta. Condensa en medio siglo casi todos los problemas del bloque.
 
@@ -225,6 +229,8 @@ Lo que cuesta es renunciar a la narración cíclica, que es enormemente satisfac
 La clase reúne producto, precios, distribución, comercio y deuda en un solo episodio. Y prepara B07, porque la pregunta que queda abierta, por qué unos Estados absorben el golpe y otros se quiebran, ya no es solamente económica.
 
 ## ⚖️ Debates abiertos
+
+![Cinco debates abiertos del bloque, con dos posturas cada uno y lo que las separa: si el salitre fue una oportunidad desperdiciada, la maldición de los recursos, la tesis de Prebisch, la sostenibilidad de la deuda y el uso de series reconstruidas.](../../assets/diagramas/bloques/B06-debate.svg)
 
 El debate central del bloque es si el salitre fue una oportunidad desperdiciada. La lectura más extendida durante décadas sostuvo que una renta extraordinaria se consumió sin transformar la estructura productiva y que dejó al país atado a un derrumbe anunciado. Una lectura revisionista observa que esa renta financió Estado, infraestructura y educación, que la economía chilena desarrolló manufactura y servicios durante el período y que el juicio de desperdicio se formula conociendo el final, incluido un cambio tecnológico que los contemporáneos no podían fechar. La manera productiva de entrar en la disputa es comparativa: qué hicieron otros exportadores con rentas semejantes y qué contrafactual fiscal era políticamente posible en 1890.
 

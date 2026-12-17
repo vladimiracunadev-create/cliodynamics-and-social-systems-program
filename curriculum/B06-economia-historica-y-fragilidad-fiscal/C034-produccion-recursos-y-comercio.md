@@ -11,7 +11,7 @@
 > **Bloque:** [B06 · Economía histórica y fragilidad fiscal](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — la vulnerabilidad de economías y fiscos concentrados en pocos productos está bien documentada, pero la existencia y el alcance de una «maldición de los recursos» y de un deterioro secular de los precios primarios siguen en disputa.
 
-![Mapa de la clase C034](../../assets/diagramas/clases/C034.svg)
+![Bucle causal de una bonanza exportadora: sube el precio del salitre, la mina contrata, suben los costos, se achican los otros exportadores y aumenta la dependencia.](../../assets/diagramas/clases/C034.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,9 +35,9 @@ Sitúate en 1912 como asesor del Ministerio de Hacienda. Sabes que el producto e
 
 ## 🎯 Propósito
 
-Una bonanza exportadora es uno de los acontecimientos más fáciles de narrar y más difíciles de evaluar. Durante años suben los embarques, los ingresos, los edificios. Luego cae el precio, o aparece un sustituto, o se agota el yacimiento, y todo lo anterior se reinterpreta como espejismo. La tentación es contar la historia desde el final. Esta clase propone herramientas para contarla desde dentro: con lo que podía saberse, con los mecanismos que operaban y con contrafactuales explícitos.
+Una bonanza exportadora es de lo más fácil de narrar y de lo más difícil de evaluar. Durante años suben los embarques, los ingresos, los edificios. Después cae el precio, o aparece un sustituto, o se agota el yacimiento, y todo lo anterior pasa a leerse como espejismo. Eso es lo que hiciste, o estuviste a punto de hacer, con el memorándum de 1912: la tentación de contar la historia desde el final, cuando ya se sabe cómo termina. Aquí vas a contarla desde dentro, con lo que podía saberse entonces, con los mecanismos que operaban y con contrafactuales explícitos, es decir, con una comparación declarada contra lo que habría pasado en otro caso.
 
-La decisión de investigación que habilita es **evaluar la exposición de una economía a un producto exportable y distinguir qué parte de una trayectoria se explica por cantidades, por precios, por reasignación interna o por decisiones políticas sobre la renta**. Para ello se necesita medir concentración, descomponer cambios del valor exportado, entender el mecanismo por el que un sector en auge encarece a los demás y revisar con ojo crítico dos tesis grandes: la del deterioro de largo plazo de los términos de intercambio primarios y la de la maldición de los recursos.
+Para eso necesitarás tres herramientas. Una es de medición: calcular cuán concentrada está una canasta exportadora y cuánto del ingreso y del fisco depende de un solo producto. Otra es de descomposición: separar cuánto de un cambio en el valor exportado se debe al precio, cuánto a las cantidades y cuánto a ambos a la vez. La tercera es de lectura crítica, para dos tesis grandes que se usan mucho y se examinan poco: que los precios de las materias primas se deterioran con el tiempo frente a los de las manufacturas, y que tener recursos naturales es una maldición para el crecimiento.
 
 El salitre chileno permite trabajar todo esto con un caso de libro y, justamente por eso, con riesgo. Se conoce el desenlace: el nitrato sintético y la Gran Depresión hundieron la industria. Lo interesante es preguntar qué proporción del daño era evitable, qué señales existían antes, qué se hizo con la renta mientras duró y qué habría que observar para decir que la dependencia fue la *causa* de problemas posteriores y no solo su antecedente.
 
@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Concentración exportadora.** Es el grado en que el valor exportado se acumula en pocos productos o destinos. *Definición operacional:* índice de Herfindahl-Hirschman, la suma de los cuadrados de las participaciones, calculado con una clasificación de productos declarada. *Contraejemplo:* un país que exporta veinte minerales distintos, todos comprados por la misma industria siderúrgica extranjera, parece diversificado por productos y está concentrado en un solo riesgo de demanda.
+**Concentración exportadora.** Dice cuánto del valor exportado se acumula en pocos productos o destinos. Se mide con el índice de Herfindahl-Hirschman, que suma los cuadrados de las participaciones de cada producto en el total: con un solo producto vale 1, con muchos parejos se acerca a 0. La clasificación de productos que se use importa, y a veces engaña. Un país que exporta veinte minerales distintos, todos comprados por la misma industria siderúrgica extranjera, parece diversificado por productos y está concentrado en un solo riesgo de demanda.
 
-**Exposición.** Es la sensibilidad de una variable de interés a un shock en el sector exportador. *Definición operacional:* cambio porcentual del ingreso, del empleo o de la recaudación ante un cambio de 10 % en el precio del producto, bajo supuestos explícitos sobre cantidades y reacción de política. *Contraejemplo:* que el producto sea 70 % de las exportaciones no implica que sea 70 % del producto interno ni del empleo; confundir los denominadores exagera o esconde la exposición.
+**Exposición.** Es cuánto se mueve una variable que te importa (el ingreso, el empleo, la recaudación) cuando se sacude el sector exportador. La pregunta práctica es: si el precio del producto cae 10 %, ¿cuánto cae cada una de esas variables? La respuesta exige declarar supuestos sobre las cantidades y sobre cómo reaccionaría la política. El error habitual es cambiar de denominador: que el producto sea 70 % de las exportaciones no significa que sea 70 % del producto interno ni del empleo, y confundir los denominadores exagera o esconde la exposición.
 
-**Sector en auge y enfermedad holandesa.** Es la contracción relativa de otros sectores transables inducida por una bonanza. *Definición operacional:* durante el auge se aprecia el tipo de cambio real o suben los costos internos, y cae la participación en empleo o producción de transables no beneficiados, controlando por tendencias comparables. *Contraejemplo:* una caída de la agricultura causada por una plaga durante los años del auge coincide con él y no es enfermedad holandesa.
+**Sector en auge y enfermedad holandesa.** El nombre viene de los Países Bajos tras descubrir gas natural en el siglo XX, pero la idea sirve para cualquier bonanza: mientras un sector exportador florece, los demás sectores que compiten en el comercio internacional, como cierta agricultura o manufactura, se contraen en términos relativos. Se reconoce porque, durante el auge, se aprecia el tipo de cambio real o suben los costos internos y cae la participación en el empleo o la producción de esos sectores, controlando por tendencias comparables. Conviene no confundirla con coincidencias: una caída de la agricultura causada por una plaga durante los años del auge coincide con él y no es enfermedad holandesa.
 
-**Encadenamientos.** Son los efectos de una actividad sobre otras a través de sus compras, de sus ventas, del consumo de sus ingresos o de la tributación. *Definición operacional:* proporción del valor generado que se gasta en insumos nacionales, se procesa localmente, financia demanda interna o entra al fisco. *Contraejemplo:* una faena que importa maquinaria, alimentos y combustible y remite sus utilidades puede tener un volumen enorme y encadenamientos productivos pequeños.
+**Encadenamientos.** Son los efectos que una actividad tiene sobre otras por cuatro vías: lo que compra, lo que vende, lo que gasta con sus ingresos quien participa en ella y lo que paga en impuestos. Para medirlos se mira qué proporción del valor generado se gasta en insumos nacionales, se procesa localmente, financia demanda interna o entra al fisco. Una faena enorme puede tener encadenamientos pobres si importa maquinaria, alimentos y combustible y remite sus utilidades: mucho volumen, poco contagio al resto de la economía.
 
-**Renta del recurso.** Es el ingreso que excede lo necesario para atraer capital y trabajo a la extracción. *Definición operacional:* valor de venta menos costos de producción, incluido un retorno normal al capital. *Contraejemplo:* el valor bruto exportado no es renta; un yacimiento de ley baja puede exportar mucho y generar poca.
+**Renta del recurso.** Es la ganancia extraordinaria que deja un recurso, lo que sobra después de pagar todo lo necesario para atraer capital y trabajo a extraerlo. Se calcula como valor de venta menos costos de producción, incluido un retorno normal al capital. No es lo mismo que el valor bruto exportado: un yacimiento de ley baja, donde cada tonelada trae poco mineral útil, puede exportar mucho y generar poca renta.
 
-**Contrafactual.** Es la trayectoria que habría seguido la economía bajo una condición alternativa especificada. *Definición operacional:* un escenario o grupo de comparación definido antes de calcular, con los supuestos que lo hacen informativo. *Contraejemplo:* «sin salitre, Chile se habría industrializado como Canadá» es una conjetura sin mecanismo ni regla de comparación, y por tanto no es refutable.
+**Contrafactual.** Es la historia alternativa contra la que se compara lo que ocurrió: qué habría pasado con la economía si una condición hubiese sido distinta. Para que sirva, hay que definirla antes de calcular, con el escenario o grupo de comparación y los supuestos que la hacen informativa. «Sin salitre, Chile se habría industrializado como Canadá» es una conjetura sin mecanismo ni regla de comparación; como nada podría desmentirla, tampoco enseña nada.
 
 ## 📖 Desarrollo
 
@@ -75,7 +75,7 @@ Al finalizar la clase podrás:
 
 La primera tradición es **optimista**. Desde la teoría clásica de la ventaja comparativa hasta las historias del crecimiento jalonado por productos básicos, exportar aquello en que un territorio es relativamente eficiente permite importar lo demás a menor costo, atrae capital, financia infraestructura y puede desencadenar actividades conexas. Australia, Canadá o los países nórdicos suelen invocarse como casos en que los recursos acompañaron el desarrollo.
 
-La segunda es **estructuralista**. En 1950, Raúl Prebisch desde la CEPAL y Hans Singer desde Naciones Unidas argumentaron que los precios de los productos primarios tienden a deteriorarse en el largo plazo frente a los de las manufacturas, y que la inversión extranjera en enclaves traslada buena parte de las ganancias de productividad hacia los países industriales (Prebisch, 1950; Singer, 1950). La versión fuerte de la tesis tiene mecanismo: elasticidades ingreso menores para los bienes primarios, mercados de trabajo con excedente en la periferia y competencia imperfecta en el centro. Fue además un programa de política, que alimentó la industrialización dirigida por el Estado en la región.
+La segunda es **estructuralista**. En 1950, Raúl Prebisch desde la CEPAL y Hans Singer desde Naciones Unidas argumentaron que los precios de los productos primarios tienden a deteriorarse en el largo plazo frente a los de las manufacturas, y que la inversión extranjera en enclaves traslada buena parte de las ganancias de productividad hacia los países industriales (Prebisch, 1950; Singer, 1950). La versión fuerte de la tesis tiene mecanismo: la demanda de bienes primarios crece menos que el ingreso mundial (lo que los economistas llaman una elasticidad ingreso baja), hay trabajadores de sobra en la periferia que mantienen bajos los salarios y los precios, y en el centro industrial las empresas y los sindicatos conservan sus ganancias. Fue además un programa de política, que alimentó la industrialización dirigida por el Estado en la región.
 
 La tercera es la de la **maldición de los recursos**, formulada con datos comparados a partir de los años noventa. Jeffrey Sachs y Andrew Warner documentaron una asociación negativa entre dependencia de exportaciones de recursos naturales y crecimiento posterior, y sostuvieron que no se explicaba fácilmente por variables geográficas o climáticas omitidas (Sachs y Warner, 2001). Los mecanismos propuestos van desde la enfermedad holandesa hasta la captura de rentas, la volatilidad y el debilitamiento institucional.
 
@@ -83,7 +83,7 @@ Cada tradición ve algo que las otras tienden a omitir: la primera, el costo de 
 
 ### Mecanismo: cómo un auge encarece todo lo demás
 
-W. Max Corden y J. Peter Neary dieron la formalización de referencia del sector en auge (Corden y Neary, 1982). Su economía tiene tres sectores: uno transable en auge, otro transable rezagado y uno de bienes no transables. El auge opera por dos canales. El **efecto movimiento de recursos** ocurre cuando el sector en auge puja por trabajo y capital, elevando sus precios y sacándolos de los otros sectores. El **efecto gasto** ocurre cuando el ingreso adicional se gasta, en parte en no transables, cuyo precio sube porque no pueden importarse. El resultado es una apreciación del tipo de cambio real: los costos internos suben frente a los precios internacionales y el sector transable rezagado pierde competitividad.
+W. Max Corden y J. Peter Neary dieron la formalización de referencia del sector en auge (Corden y Neary, 1982). Su economía tiene tres sectores: uno transable en auge, otro transable rezagado y uno de bienes no transables. Un bien transable es el que puede comerciarse con el exterior y cuyo precio fija el mercado mundial; uno no transable, como un corte de pelo o un arriendo, solo se vende donde se produce. El auge opera por dos canales. El **efecto movimiento de recursos** ocurre cuando el sector en auge puja por trabajo y capital, elevando sus precios y sacándolos de los otros sectores. El **efecto gasto** ocurre cuando el ingreso adicional se gasta, en parte en no transables, cuyo precio sube porque no pueden importarse. El resultado es una apreciación del tipo de cambio real, que significa que producir dentro del país se vuelve caro en comparación con los precios internacionales, y por eso el sector transable rezagado pierde competitividad.
 
 El modelo entrega predicciones que un historiador puede buscar. Durante el auge deberían subir los salarios en zonas y oficios que compiten por la misma mano de obra, encarecerse los servicios y la vivienda, y retroceder los transables sin renta, como cierta agricultura o cierta manufactura. Si el sector en auge es un enclave que usa poco trabajo, el primer canal es débil y domina el segundo, sobre todo a través del gasto fiscal. Ese matiz importa en Chile: la industria salitrera empleó en sus mejores años del orden de varias decenas de miles de trabajadores, una fracción pequeña de la fuerza laboral nacional, mientras que su renta gravada atravesaba el presupuesto entero.
 
@@ -91,23 +91,22 @@ Albert Hirschman amplió la idea de encadenamientos para economías de productos
 
 ```mermaid
 flowchart TD
-    A[Precio mundial alto] --> B[Sector exportador en auge]
-    B --> C[Mayor demanda de factores]
-    B --> D[Renta privada y fiscal]
-    C --> E[Suben salarios y costos]
-    D --> F[Gasto interno]
-    F --> G[Suben precios de no transables]
-    E --> H[Apreciacion del tipo de cambio real]
+    A["Precio mundial alto"] --> B["Sector exportador en auge"]
+    B --> C["Mayor demanda de factores"]
+    B --> D["Renta privada y fiscal"]
+    C --> E["Suben salarios y costos"]
+    D --> F["Gasto interno"]
+    F --> G["Suben precios de no transables"]
+    E --> H["Apreciación del tipo de cambio real"]
     G --> H
-    H --> I[Se contraen otros transables]
-    D --> J{Uso del encadenamiento fiscal}
-    J -->|Sustituye otros impuestos| K[Dependencia presupuestaria]
-    J -->|Financia capacidad| L[Activos que sobreviven al recurso]
-    M[Sustituto tecnico o caida de precio] --> N[Derrumbe]
+    H --> I["Se contraen otros transables"]
+    D --> J{"Uso del encadenamiento fiscal"}
+    J -->|"Sustituye otros impuestos"| K["Dependencia presupuestaria"]
+    J -->|"Financia capacidad"| L["Activos que sobreviven al recurso"]
+    M["Sustituto técnico o caída de precio"] --> N["Derrumbe"]
     K --> N
     I --> N
 ```
-
 ### Medición: precio, cantidad, concentración
 
 La primera herramienta es contable. El valor exportado es precio por cantidad, de modo que su variación admite la descomposición
@@ -120,19 +119,19 @@ El término de interacción no es despreciable cuando ambos cambian mucho, que e
 
 La segunda herramienta es el índice de concentración. Con participaciones $s_i$, $HHI=\sum_i s_i^2$. Una economía con un producto que pesa 70 % y seis que pesan 5 % cada uno tiene $HHI=0{,}49+6(0{,}0025)=0{,}505$. Su inverso, cercano a 2, puede leerse como número equivalente de productos.
 
-La tercera es la comparación de fuentes. Las estadísticas de comercio tienen una propiedad valiosa: existen dos veces, en la aduana de salida y en la del país de destino. Las discrepancias pueden deberse a fletes y seguros (valores FOB frente a CIF), a rezagos, a reexportaciones o a subfacturación. Para series del siglo XIX, contrastar registros chilenos con los británicos o alemanes es una prueba de consistencia disponible con frecuencia.
+La tercera es la comparación de fuentes. Las estadísticas de comercio tienen una propiedad valiosa: existen dos veces, en la aduana de salida y en la del país de destino. Las discrepancias pueden deberse a fletes y seguros (valores FOB, puestos a bordo en el puerto de salida, frente a CIF, que incluyen transporte y seguro hasta el destino), a rezagos, a reexportaciones o a subfacturación. Para series del siglo XIX, contrastar registros chilenos con los británicos o alemanes es una prueba de consistencia disponible con frecuencia.
 
 ### Controversia I: ¿se deterioran los precios primarios?
 
 La tesis Prebisch-Singer ha sido contrastada durante décadas y su suerte depende de la serie, del periodo y del tratamiento estadístico. Uno de los trabajos más ambiciosos reunió precios relativos de veinticinco productos, algunos con datos que se remontan a cerca de cuatro siglos, y encontró tendencias negativas significativas para una parte de ellos, sin evidencia de tendencias positivas significativas de largo plazo, con resultados heterogéneos entre productos (Harvey et al., 2010).
 
-Los críticos de la tesis fuerte señalan varias cosas. Los índices de manufacturas incorporan mejoras de calidad que inflan su precio aparente. Los costos de transporte cayeron, de modo que el precio en Londres y el recibido en Valparaíso pueden seguir sendas distintas. Y una serie con raíz unitaria o con quiebres puede exhibir tendencias espurias. Los defensores responden que, incluso sin tendencia, la volatilidad y los ciclos largos bastan para hacer peligrosa la especialización.
+Los críticos de la tesis fuerte señalan varias cosas. Los índices de manufacturas incorporan mejoras de calidad que inflan su precio aparente. Los costos de transporte cayeron, de modo que el precio en Londres y el recibido en Valparaíso pueden seguir sendas distintas. Y una serie que se comporta como un paseo aleatorio, sin volver a un nivel fijo, o que tiene quiebres bruscos, puede mostrar tendencias que son casualidad. Los defensores responden que, incluso sin tendencia, la volatilidad y los ciclos largos bastan para hacer peligrosa la especialización.
 
 Jeffrey Williamson añade una complicación histórica: durante buena parte del siglo XIX los términos de intercambio de muchos países periféricos *mejoraron* considerablemente, y sostiene que fue esa mejora la que contribuyó a desindustrializarlos, al volver muy rentable la especialización primaria, mientras que la volatilidad perjudicó la inversión (Williamson, 2011). Es una inversión instructiva: el daño puede venir por la puerta de la bonanza.
 
 ### Controversia II: ¿hay maldición?
 
-La regresión típica de la maldición relaciona crecimiento posterior con exportaciones de recursos como fracción del producto o de las exportaciones totales. El problema es visible en el denominador. Un país que por cualquier razón desarrolló poco otras actividades tendrá una razón de dependencia alta *porque* es pobre o está mal gobernado. La variable explicativa contiene el resultado. Frederick van der Ploeg revisa esta literatura y muestra que las conclusiones cambian según se use dependencia o abundancia, según la calidad institucional y según el tratamiento de la volatilidad, y que la pregunta productiva es bajo qué condiciones los recursos ayudan o dañan (van der Ploeg, 2011).
+La regresión típica de la maldición relaciona crecimiento posterior con exportaciones de recursos como fracción del producto o de las exportaciones totales. El problema es visible en el denominador. Un país que por cualquier razón desarrolló poco otras actividades tendrá una razón de dependencia alta *porque* es pobre o está mal gobernado. La variable explicativa contiene el resultado, lo que en estadística se llama endogeneidad. Frederick van der Ploeg revisa esta literatura y muestra que las conclusiones cambian según se use dependencia o abundancia, según la calidad institucional y según el tratamiento de la volatilidad, y que la pregunta productiva es bajo qué condiciones los recursos ayudan o dañan (van der Ploeg, 2011).
 
 Para la cliodinámica hay un aprendizaje de diseño. Si la hipótesis es que la renta de recursos debilita la capacidad fiscal ordinaria, conviene usar variación que no dependa de decisiones del propio Estado: descubrimientos, cambios de precios mundiales interactuados con dotaciones previas o conquistas de yacimientos por razones ajenas a ellos. Cada opción tiene su amenaza. En el caso chileno, la incorporación de las provincias salitreras fue resultado de una guerra en la que el propio recurso estuvo entre las causas, lo que arruina cualquier lectura ingenua como experimento natural (véase [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md)).
 
@@ -144,7 +143,7 @@ Esa desagregación convierte la frase «la crisis del salitre desestabilizó a C
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C034](../../assets/diagramas/clases/C034-ejemplo.svg)
+![Dos rectángulos a escala cuya altura es el precio y cuyo ancho son las toneladas: el valor exportado cae de 250 a 70 millones, sobre todo porque se venden menos toneladas.](../../assets/diagramas/clases/C034-ejemplo.svg)
 
 Una república **ficticia** exporta un mineral y un conjunto de otros bienes. Los datos, inventados, corresponden a un año de auge y a otro tres años posterior.
 
@@ -164,7 +163,7 @@ Una república **ficticia** exporta un mineral y un conjunto de otros bienes. Lo
 
 **Paso 4. Concentración.** En el año 0, el mineral pesa $250/310\approx 80{,}6\,\%$. Tratando las otras exportaciones como un solo rubro, $HHI\approx 0{,}806^2+0{,}194^2\approx 0{,}688$. En el año 3, el mineral pesa $70/120\approx 58{,}3\,\%$ y $HHI\approx 0{,}514$. El índice *mejoró*, y lo hizo porque el sector principal se hundió. Una «diversificación» así es una mala noticia.
 
-**Paso 5. Exposición fiscal.** En el año 0, el derecho recauda $28\times 2{,}5=70$ millones, sobre ingresos totales de 130: 53,8 %. En el año 3 recauda 28 millones, sobre un total de 76: 36,8 %. La recaudación total cayó $1-76/130\approx 41{,}5\,\%$. Obsérvese que un derecho específico, fijado por tonelada, hace que el fisco sea insensible al precio *mientras no cambie la cantidad* y plenamente sensible a la cantidad. Con un derecho *ad valorem* de 28 %, la recaudación habría pasado de 70 a 19,6 millones.
+**Paso 5. Exposición fiscal.** En el año 0, el derecho recauda $28\times 2{,}5=70$ millones, sobre ingresos totales de 130: 53,8 %. En el año 3 recauda 28 millones, sobre un total de 76: 36,8 %. La recaudación total cayó $1-76/130\approx 41{,}5\,\%$. Fíjate en que un derecho específico, fijado por tonelada, hace que el fisco sea insensible al precio *mientras no cambie la cantidad* y plenamente sensible a la cantidad. Con un derecho *ad valorem*, es decir, un porcentaje del valor, de 28 %, la recaudación habría pasado de 70 a 19,6 millones.
 
 **Paso 6. Redactar.** «Entre los años 0 y 3, el valor exportado del mineral cayó 72 %; en términos logarítmicos, cerca de tres cuartas partes de la caída correspondieron a menores cantidades. Los ingresos fiscales totales cayeron 41 %, con el diseño específico del derecho atenuando el componente precio. La disminución del índice de concentración no indica diversificación productiva. Queda por establecer si la caída de cantidades refleja demanda, sustitución técnica o restricción deliberada de la oferta por los productores». Esa última frase señala el dato que habría que ir a buscar: la existencia de acuerdos de combinación entre productores, que en la industria salitrera real fueron recurrentes.
 
@@ -207,25 +206,23 @@ for rho in (0.0, 0.3, 0.6, 0.9):
 
 Lee la salida de arriba hacia abajo. La economía monoexportadora tiene la mayor volatilidad y la mayor frecuencia de caídas fuertes. Con cinco productos independientes, ambas cifras se reducen de manera sustancial. A medida que aumenta la correlación entre precios, la protección se evapora, y con correlación de 0,9 la economía «diversificada» se parece mucho a la que depende de un solo producto.
 
-La lección es directa para leer la historia latinoamericana: contar productos no mide diversificación cuando todos responden al mismo ciclo industrial de las economías compradoras, como ocurrió con muchos minerales y materias primas en 1930. Dos extensiones valen la pena. Añade un sustituto técnico, un año aleatorio a partir del cual la demanda de uno de los productos cae de forma permanente, y compara el daño. Después grava las exportaciones con un fondo que ahorra cuando el ingreso supera su media móvil y desahorra cuando queda por debajo, y mide cuánto suaviza el gasto.
+La lección es directa para leer la historia latinoamericana: contar productos no mide diversificación cuando todos responden al mismo ciclo industrial de las economías compradoras, como ocurrió con muchos minerales y materias primas en 1930. Hay dos extensiones que vale la pena probar. Añade un sustituto técnico, un año aleatorio a partir del cual la demanda de uno de los productos cae de forma permanente, y compara el daño. Después grava las exportaciones con un fondo que ahorra cuando el ingreso supera su media móvil y desahorra cuando queda por debajo, y mide cuánto suaviza el gasto.
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que las economías y, sobre todo, los fiscos concentrados en pocos productos exportables experimentan fluctuaciones grandes de ingreso originadas fuera de sus fronteras. La historia latinoamericana de 1914, 1921 o 1929-1932 lo muestra con claridad (Bulmer-Thomas, 2003).
+Lo más firme es también lo más elemental: las economías, y sobre todo los fiscos, concentrados en pocos productos exportables sufren fluctuaciones grandes de ingreso que se originan fuera de sus fronteras. La historia latinoamericana de 1914, 1921 o 1929-1932 lo muestra con claridad (Bulmer-Thomas, 2003). Igual de firme es que un sustituto técnico puede destruir de forma permanente la renta de un recurso: el nitrato natural frente al amoníaco sintético es un caso nítido, con un mecanismo identificable e independiente de la política chilena.
 
-**Sostiene con firmeza** que un sustituto técnico puede destruir de manera permanente la renta de un recurso. El nitrato natural frente al amoníaco sintético es un caso nítido, con un mecanismo identificable e independiente de la política chilena.
+La enfermedad holandesa se sostiene con menos seguridad. Los efectos existen, pero su magnitud depende del peso laboral del sector, del régimen cambiario y del uso de la renta. Para el Chile salitrero, lo que habrían sido la agricultura y la manufactura sin el auge se conoce solo de manera indirecta, y además la manufactura creció en esos años, algo que complica la versión fuerte.
 
-**Sostiene moderadamente** la existencia de efectos de enfermedad holandesa, con magnitudes que dependen del peso laboral del sector, del régimen cambiario y del uso de la renta. Para el Chile salitrero, la evidencia sobre qué habrían sido la agricultura y la manufactura sin el auge es indirecta, y la manufactura también creció en el periodo, algo que complica la versión fuerte.
+Donde sí hay disputa abierta es en las dos grandes tesis. La tendencia secular de los términos de intercambio primarios da resultados heterogéneos por producto y sensibles al método (Harvey et al., 2010), y la maldición de los recursos como regularidad general queda en entredicho por la endogeneidad de las medidas de dependencia (van der Ploeg, 2011).
 
-**Es materia de debate** la tendencia secular de los términos de intercambio primarios, donde los resultados son heterogéneos por producto y sensibles al método (Harvey et al., 2010), y la maldición de los recursos como regularidad general, dada la endogeneidad de las medidas de dependencia (van der Ploeg, 2011).
-
-**No sostiene** que exportar materias primas impida desarrollarse, ni que baste con diversificar para evitar crisis, ni que la caída posterior de un sector demuestre que haberlo explotado fue un error. Tampoco sostiene contrafactuales nacionales grandiosos en ninguna dirección. Un Chile sin salitre habría tenido menos ingreso fiscal, otro territorio, posiblemente otra guerra y otra coalición política; demasiadas cosas cambian a la vez como para asignarle una tasa de crecimiento.
+Hay conclusiones, en cambio, que la evidencia no permite sacar: que exportar materias primas impida desarrollarse, que baste con diversificar para evitar crisis, o que la caída posterior de un sector demuestre que haberlo explotado fue un error. Tampoco hay base para contrafactuales nacionales grandiosos en ninguna dirección. Un Chile sin salitre habría tenido menos ingreso fiscal, otro territorio, posiblemente otra guerra y otra coalición política; cambian demasiadas cosas a la vez como para asignarle una tasa de crecimiento.
 
 El umbral razonable para una afirmación causal sobre bonanzas es: un mecanismo nombrado, una predicción sobre alguna variable intermedia observable y un caso o periodo de comparación que podría haberla desmentido.
 
 ## 🌎 Desde Chile y América Latina
 
-La historiografía chilena sobre el salitre ha oscilado entre lecturas. Una subraya la desnacionalización y la oportunidad perdida: renta extraordinaria en manos extranjeras o consumida por un Estado y una élite que no transformaron la estructura productiva. Otra destaca lo construido con ella, incluida una expansión considerable del aparato educativo y de la infraestructura, y un crecimiento manufacturero nada despreciable. La síntesis de Cariola y Sunkel es útil porque obliga a pensar conjuntamente enclave, fisco, agricultura e industria, en lugar de elegir uno (Cariola y Sunkel, 1982).
+La historiografía chilena sobre el salitre ha oscilado entre lecturas. Una lectura subraya la desnacionalización y la oportunidad perdida: renta extraordinaria en manos extranjeras o consumida por un Estado y una élite que no transformaron la estructura productiva. Otra destaca lo construido con esa renta, incluida una expansión considerable del aparato educativo y de la infraestructura, y un crecimiento manufacturero nada despreciable. La síntesis de Cariola y Sunkel es útil porque obliga a pensar conjuntamente enclave, fisco, agricultura e industria, en lugar de elegir uno (Cariola y Sunkel, 1982).
 
 El patrón regional tiene variantes que sirven de control informal. El guano peruano es el antecedente más directo: una renta enorme, en gran medida pública, que acabó asociada a endeudamiento externo y a una crisis fiscal antes de la Guerra del Pacífico. El estaño boliviano combinó concentración extrema con un Estado débil frente a unos pocos grandes empresarios. El café brasileño involucró una política activa de sostén de precios, posible porque el país pesaba mucho en la oferta mundial. Y el cobre chileno del siglo XX reabrió el problema con otra institucionalidad: nacionalización, participación de empresa estatal y, más tarde, reglas fiscales y fondos de estabilización.
 
@@ -233,7 +230,7 @@ Comparar esos casos exige cuidado con el problema de Galton ([C080](../B04-estad
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): el memorándum de 1912.** Cada grupo redacta un memorándum de tres páginas dirigido al ministro de Hacienda de Chile en 1912, usando solo información que un funcionario informado pudiera tener ese año. Debe contener: un diagnóstico de exposición con al menos dos denominadores distintos; tres escenarios a diez años con la observación temprana que anunciaría cada uno; una recomendación sobre el uso de la renta; y los perdedores de esa recomendación, con nombre de grupo social. En la segunda hora, otro grupo recibe el memorándum y marca cada frase que dependa de conocer el futuro. Se evalúa la disciplina informativa tanto como el contenido.
+**Taller: el memorándum de 1912.** Redacta un memorándum de tres páginas dirigido al ministro de Hacienda de Chile en 1912, usando solo información que un funcionario informado pudiera tener ese año. Debe contener: un diagnóstico de exposición con al menos dos denominadores distintos; tres escenarios a diez años con la observación temprana que anunciaría cada uno; una recomendación sobre el uso de la renta; y los perdedores de esa recomendación, con nombre de grupo social. Cuando termines, haz una segunda pasada como si fueras otra persona y marca cada frase que dependa de conocer el futuro. Si lo haces con otras personas, intercambien los memorandos para esa lectura. Se evalúa la disciplina informativa tanto como el contenido.
 
 **Ejercicio 1 (básico).** Un país ficticio exporta trigo por 30, cobre por 50 y lana por 20. Calcula el índice Herfindahl-Hirschman y el número equivalente de productos.
 
@@ -267,7 +264,7 @@ El valor exportado total cae $0{,}75\times 20=15\,\%$, equivalente a $0{,}15\tim
 <details>
 <summary>Solución</summary>
 
-El denominador en 2000 es el resultado acumulado del crecimiento que se quiere explicar: un país que creció poco tendrá, mecánicamente, una razón más alta. Hay causalidad inversa incorporada en la definición. Un rediseño usaría una medida de dotación anterior al periodo, o reservas por habitante estimadas con información geológica previa, o la interacción entre dotación inicial y precios mundiales en un panel con efectos fijos. Habría que discutir, además, que el propio descubrimiento de reservas depende de la inversión en exploración y por tanto de las instituciones.
+El denominador en 2000 es el resultado acumulado del crecimiento que se quiere explicar: un país que creció poco tendrá, mecánicamente, una razón más alta. Hay causalidad inversa incorporada en la definición. Un rediseño usaría una medida de dotación anterior al periodo, o reservas por habitante estimadas con información geológica previa, o la interacción entre dotación inicial y precios mundiales en un panel con efectos fijos (comparando cada país consigo mismo a lo largo del tiempo). Habría que discutir, además, que el propio descubrimiento de reservas depende de la inversión en exploración y por tanto de las instituciones.
 
 </details>
 
@@ -296,7 +293,7 @@ Puede explotarse variación interanual y regional: si el mecanismo opera por com
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Eres el asesor de 1912 y tu ministro quiere saber, en pocas líneas, qué tan expuesto está el país al salitre y cómo se lo explicarías. Escribe lo que le dirías al responder estas preguntas, y después contrasta con la clase lo que se te quedó corto:
 
 1. ¿Cuáles son los dos canales del modelo del sector en auge y cuál debería dominar en un enclave que emplea poco trabajo?
 2. ¿Por qué la descomposición en logaritmos no tiene término de interacción?

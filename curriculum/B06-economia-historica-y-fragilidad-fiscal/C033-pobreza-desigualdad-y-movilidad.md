@@ -11,7 +11,7 @@
 > **Bloque:** [B06 · Economía histórica y fragilidad fiscal](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — las medidas están bien definidas y la existencia de desigualdades históricas grandes es sólida, pero los niveles anteriores a las encuestas se reconstruyen con supuestos fuertes y la movilidad de largo plazo es objeto de disputa.
 
-![Mapa de la clase C033](../../assets/diagramas/clases/C033.svg)
+![Tres escenas: la pobreza cuenta personas bajo una línea, la desigualdad muestra cómo se reparte una torta y la movilidad sigue a personas que cambian de peldaño (formas esquemáticas).](../../assets/diagramas/clases/C033.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -39,11 +39,11 @@ Antes de seguir, haz el siguiente ejercicio. Para cada informe, escribe el títu
 
 ## 🎯 Propósito
 
-Pobreza, desigualdad y movilidad se usan como si fueran grados de una misma cosa. Son tres preguntas distintas. La pobreza pregunta cuántas personas están por debajo de un umbral y a qué distancia. La desigualdad pregunta cómo se reparte el total. La movilidad pregunta si quienes ocupan una posición en un momento, o sus hijos, ocupan la misma después. Una sociedad puede reducir su pobreza mientras aumenta su desigualdad, mantener constante su desigualdad con mucha rotación interna o exhibir alta movilidad relativa con una distancia enorme entre peldaños.
+Los tres informes del caso muestran algo que se pasa por alto con facilidad: pobreza, desigualdad y movilidad se usan como si fueran grados de una misma cosa, y son tres preguntas distintas. La pobreza pregunta cuántas personas están por debajo de un umbral y a qué distancia. La desigualdad pregunta cómo se reparte el total entre todos. La movilidad pregunta si quienes ocupan una posición en un momento, o sus hijos, ocupan la misma después. Una sociedad puede reducir su pobreza mientras aumenta su desigualdad, mantener constante su desigualdad con mucha rotación interna, o mostrar alta movilidad con una distancia enorme entre peldaños.
 
-La decisión de investigación que esta clase habilita es **elegir la medida que corresponde al mecanismo que se quiere contrastar, y reconocer qué estructura de datos hace falta para poder calcularla**. Importa de manera particular en cliodinámica. Una teoría que explica la inestabilidad por el empobrecimiento popular predice algo sobre la cola inferior. Una teoría sobre captura del Estado predice algo sobre la participación del tramo superior. Una teoría sobre frustración de expectativas predice algo sobre trayectorias. Contrastar las tres con un coeficiente de Gini es no contrastar ninguna.
+Esto importa de manera especial en cliodinámica, porque cada teoría de la inestabilidad predice algo sobre una parte distinta de la sociedad. Si la explicación es el empobrecimiento popular, lo que debería moverse es la cola inferior. Si es la captura del Estado, la participación del tramo superior. Si es la frustración de expectativas, las trayectorias de personas y cohortes. Contrastar las tres con un coeficiente de Gini es no contrastar ninguna. La tarea que te espera es elegir la medida que corresponde al mecanismo que quieres poner a prueba, y reconocer qué estructura de datos hace falta para poder calcularla.
 
-El ciclo del salitre ofrece el material. La bonanza creó fortunas, expandió capas medias de empleados y profesionales ligados al Estado y concentró en el norte a una población trabajadora sometida a un empleo violentamente cíclico. ¿Aumentó la desigualdad? ¿Disminuyó la pobreza? ¿Se abrió la estructura social? Al terminar deberías poder decir qué fuente y qué medida requiere cada una de esas tres preguntas, y por qué la respuesta a una no autoriza la respuesta a las otras.
+El ciclo del salitre ofrece el material. La bonanza creó fortunas, expandió capas medias de empleados y profesionales ligados al Estado y concentró en el norte a una población trabajadora sometida a un empleo violentamente cíclico. ¿Aumentó la desigualdad? ¿Disminuyó la pobreza? ¿Se abrió la estructura social? Al terminar deberías poder decir qué fuente y qué medida requiere cada pregunta, y por qué la respuesta a una no autoriza la respuesta a las otras.
 
 ## 📋 Resultados de aprendizaje
 
@@ -60,17 +60,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Línea de pobreza.** Es el umbral de recursos por debajo del cual una persona u hogar se clasifica como pobre. *Definición operacional:* valor de una canasta declarada (absoluta) o fracción de un estadístico de la distribución, como la mitad de la mediana (relativa), expresado por persona o por adulto equivalente. *Contraejemplo:* llamar pobres al 20 % inferior de la distribución garantiza un 20 % de pobreza en cualquier sociedad y cualquier año; es un quintil y no puede registrar progreso.
+**Línea de pobreza.** Es el umbral de recursos por debajo del cual una persona o un hogar se clasifica como pobre. Hay dos maneras de trazarla. La absoluta es el valor de una canasta declarada, lo que cuesta comer y vivir de forma mínima; la relativa es una fracción de algo que depende de la distribución, como la mitad de la mediana. En ambos casos se expresa por persona o por adulto equivalente, que es un ajuste que cuenta a un niño como menos de un adulto para comparar hogares de distinto tamaño. Cuidado con confundirla con un percentil: llamar pobres al 20 % inferior garantiza un 20 % de pobreza en cualquier sociedad y cualquier año, es un quintil y no puede registrar progreso.
 
-**Brecha de pobreza.** Es la distancia promedio a la línea, expresada como fracción de ella y contando cero para quienes no son pobres. *Definición operacional:* índice Foster-Greer-Thorbecke con parámetro igual a 1. *Contraejemplo:* la incidencia puede bajar porque personas situadas justo bajo la línea cruzan por poco mientras los más pobres pierden la mitad de su ingreso; la brecha detecta lo que el conteo oculta.
+**Brecha de pobreza.** Si la incidencia cuenta cuántos están bajo la línea, la brecha mide además qué tan lejos. Es la distancia promedio a la línea, como fracción de ella, contando cero para quienes no son pobres, y corresponde al índice Foster-Greer-Thorbecke con parámetro 1. Su utilidad se ve en un caso concreto: la incidencia puede bajar porque personas situadas justo bajo la línea la cruzan por poco, mientras los más pobres pierden la mitad de su ingreso; el conteo celebra, la brecha delata. Con parámetro 2 el mismo índice da la severidad, que pesa más a los más alejados de la línea.
 
-**Coeficiente de Gini.** Es una medida de dispersión relativa entre 0 y 1. *Definición operacional:* la mitad de la diferencia absoluta media entre todos los pares de unidades, dividida por el ingreso medio, sobre una unidad y un concepto de ingreso declarados. *Contraejemplo:* dos distribuciones con el mismo Gini pueden tener una el problema concentrado en el 1 % superior y la otra en el 30 % inferior.
+**Coeficiente de Gini.** Es un número entre 0 y 1 que resume cuán desigual es un reparto: 0 si todos tienen lo mismo, cerca de 1 si casi todo lo tiene una persona. Se calcula como la mitad de la diferencia absoluta media entre todos los pares de unidades, dividida por el ingreso medio, y exige declarar la unidad (persona, hogar, perceptor) y el concepto de ingreso. Es cómodo y engaña por lo mismo: dos distribuciones con el mismo Gini pueden tener una el problema concentrado en el 1 % superior y la otra en el 30 % inferior.
 
-**Tabla social.** Es una reconstrucción de la distribución a partir de grupos, con el número de personas y el ingreso medio de cada uno. *Definición operacional:* lista exhaustiva y excluyente de categorías cuya población suma la total y cuyo ingreso suma el agregado, con fuente por celda. *Contraejemplo:* una lista de oficios con salarios conocidos que omite a campesinos sin salario y a rentistas no es una tabla social, y la desigualdad calculada con ella no se refiere a la sociedad.
+**Tabla social.** Es una reconstrucción de la distribución del ingreso a partir de grupos, de los que se conoce cuántas personas hay y cuánto gana en promedio cada uno. Para que lo sea, la lista de categorías debe ser exhaustiva y excluyente (que cada persona caiga en una sola), su población debe sumar la total, su ingreso debe sumar el agregado, y cada celda necesita su fuente. Una lista de oficios con salarios conocidos que omite a campesinos sin salario y a rentistas no es una tabla social, y la desigualdad calculada con ella no habla de la sociedad.
 
-**Movilidad absoluta y relativa.** La absoluta es la proporción de personas cuya posición cambia. La relativa compara las oportunidades de alcanzar un destino entre personas de orígenes distintos, descontando el cambio en la estructura. *Definición operacional:* la primera se lee en la diagonal de una tabla origen-destino; la segunda se resume con razones de momios. *Contraejemplo:* si la agricultura se reduce a la mitad, muchísimos hijos de campesinos dejarán el campo aunque la ventaja de los hijos de profesionales para ser profesionales no haya variado nada.
+**Movilidad absoluta y relativa.** La movilidad absoluta es la proporción de personas cuya posición cambia entre dos momentos: se lee en la diagonal de una tabla origen-destino. La relativa compara las oportunidades de alcanzar un destino entre personas de orígenes distintos, una vez descontado el cambio en la estructura, y se resume con razones de momios (cuántas veces mayor es la probabilidad relativa de llegar para unos que para otros). Se confunden con facilidad: si la agricultura se reduce a la mitad, muchísimos hijos de campesinos dejarán el campo aunque la ventaja de los hijos de profesionales para ser profesionales no haya cambiado nada.
 
-**Elasticidad intergeneracional.** Es la sensibilidad del ingreso o estatus de los hijos al de sus padres. *Definición operacional:* pendiente de la regresión del logaritmo del ingreso filial sobre el del paterno, con edades comparables y ventanas de observación declaradas. *Contraejemplo:* calcularla con un solo año de ingreso paterno en una economía minera volátil la atenúa hacia cero por error de medición y fabrica una sociedad abierta.
+**Elasticidad intergeneracional.** Responde a esta pregunta: si el padre ganaba 10 % más, ¿cuánto más gana en promedio el hijo? Es la pendiente de la regresión del logaritmo del ingreso del hijo sobre el del padre, con edades comparables y ventanas de observación declaradas. Es fácil subestimarla: calcularla con un solo año de ingreso paterno en una economía minera volátil la atenúa hacia cero por error de medición y fabrica una sociedad abierta que no existe.
 
 ## 📖 Desarrollo
 
@@ -80,15 +80,15 @@ Contar pobres es una práctica administrativa antigua, ligada a la caridad, a la
 
 En el frente de la desigualdad, Anthony Atkinson formuló la advertencia central: toda medida sintética incorpora un juicio sobre cuánto importan las diferencias en distintas partes de la distribución, y conviene hacer explícito ese juicio mediante un parámetro de aversión a la desigualdad en lugar de esconderlo en la elección del índice (Atkinson, 1970). La consecuencia para un historiador es directa. Decir que la desigualdad aumentó puede ser verdad con una aversión baja, que mira sobre todo arriba, y falso con una alta, que mira sobre todo abajo.
 
-La idea intuitiva detrás de ambos desarrollos es la misma: un número que resume una distribución es una función de pérdida. Elegirlo es decidir qué errores de la sociedad se quieren ver.
+Lo que une ambos desarrollos es una idea sencilla: todo número que resume una distribución decide de antemano qué mirar y qué dejar en la sombra. Elegir el índice es elegir qué injusticias se quieren ver.
 
 ### Mecanismo: cómo se producen y se deshacen las distancias
 
 Para una economía primario-exportadora en bonanza se pueden enumerar al menos cuatro mecanismos, con huellas diferentes.
 
-El primero es la **renta del recurso**. Si un factor escaso y de propiedad concentrada se revaloriza, sube la participación de sus dueños. La huella está en la cola superior y en la razón entre renta de la propiedad y salarios. El segundo es la **demanda de trabajo por sector**. Si el sector en expansión paga más que la agricultura y absorbe migrantes, algunos ingresos bajos suben, con efecto ambiguo sobre el Gini: depende de cuántos se muevan y de dónde partan. Es el razonamiento asociado a la curva de Kuznets. El tercero es **fiscal**. Un Estado que grava la exportación, reduce impuestos internos y gasta en empleo público, educación urbana y obras redistribuye hacia algunos grupos, a menudo capas medias y propietarios cuyos tributos se alivian. El cuarto es **monetario**, visto en [C032](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md): inflación y depreciación mueven ingresos entre deudores, exportadores y asalariados.
+El primero es la **renta del recurso**. Si un factor escaso y de propiedad concentrada se revaloriza, sube la participación de sus dueños. La huella está en la cola superior y en la razón entre renta de la propiedad y salarios. El segundo es la **demanda de trabajo por sector**. Si el sector en expansión paga más que la agricultura y absorbe migrantes, algunos ingresos bajos suben, con efecto ambiguo sobre el Gini: depende de cuántos se muevan y de dónde partan. Es el razonamiento asociado a la curva de Kuznets, la idea de que la desigualdad primero sube y después baja a medida que una economía se desarrolla. El tercero es **fiscal**. Un Estado que grava la exportación, reduce impuestos internos y gasta en empleo público, educación urbana y obras redistribuye hacia algunos grupos, a menudo capas medias y propietarios cuyos tributos se alivian. El cuarto es **monetario**, visto en [C032](../B06-economia-historica-y-fragilidad-fiscal/C032-inflacion-y-salarios-reales.md): inflación y depreciación mueven ingresos entre deudores, exportadores y asalariados.
 
-La investigación comparada sobre sociedades preindustriales añade una idea útil. Branko Milanovic, Peter Lindert y Jeffrey Williamson observaron que la desigualdad posible depende del excedente por encima de la subsistencia: en una sociedad muy pobre, el Gini no puede ser alto sin que una parte de la población muera de hambre. Propusieron por ello comparar la desigualdad observada con la máxima factible, una razón de extracción, sobre un conjunto de tablas sociales de distintas épocas (Milanovic, Lindert y Williamson, 2011). Un mismo Gini de 0,45 significa cosas muy diferentes en una economía apenas por encima de la subsistencia y en otra cinco veces más rica.
+La investigación comparada sobre sociedades preindustriales añade una idea útil. Branko Milanovic, Peter Lindert y Jeffrey Williamson observaron que la desigualdad posible depende del excedente por encima de la subsistencia: en una sociedad muy pobre, el Gini no puede ser alto sin que una parte de la población muera de hambre. Propusieron por ello comparar la desigualdad observada con la máxima factible, lo que llamaron razón de extracción (qué fracción de lo extraíble por encima de la subsistencia se lo queda la élite), sobre un conjunto de tablas sociales de distintas épocas (Milanovic, Lindert y Williamson, 2011). Un mismo Gini de 0,45 significa cosas muy diferentes en una economía apenas por encima de la subsistencia y en otra cinco veces más rica.
 
 ### Medición I: la desigualdad sin encuestas
 
@@ -102,29 +102,28 @@ Jeffrey Williamson discutió, para América Latina, qué puede inferirse sobre c
 
 Dos censos idénticos, separados treinta años, con la misma proporción de personas en cada estrato, son compatibles con inmovilidad perfecta y con un reordenamiento completo. Este es el punto lógico más importante de la clase: **la movilidad no se deduce de cortes transversales**. Se necesita vincular al mismo individuo en dos momentos, o a padres con hijos.
 
-La historia cuantitativa lo ha conseguido de varias maneras. El enlace nominal de registros censales permite seguir personas entre censos; Jason Long y Joseph Ferrie lo usaron para comparar la movilidad ocupacional intergeneracional en Gran Bretaña y Estados Unidos desde 1850 (Long y Ferrie, 2013). Gregory Clark usó apellidos poco frecuentes asociados a posiciones altas o bajas para seguir estatus a lo largo de muchas generaciones, y sostuvo que la persistencia de largo plazo es mucho mayor de lo que sugieren las correlaciones entre padres e hijos (Clark, 2014). Con registros administrativos contemporáneos, Raj Chetty y colaboradores mostraron que dentro de un mismo país la movilidad varía fuertemente entre territorios (Chetty et al., 2014), un recordatorio de que «la movilidad de un país» ya es un promedio.
+La historia cuantitativa lo ha conseguido de varias maneras. El enlace nominal, que empareja por nombre a la misma persona en registros censales distintos, permite seguir personas entre censos; Jason Long y Joseph Ferrie lo usaron para comparar la movilidad ocupacional intergeneracional en Gran Bretaña y Estados Unidos desde 1850 (Long y Ferrie, 2013). Gregory Clark usó apellidos poco frecuentes asociados a posiciones altas o bajas para seguir estatus a lo largo de muchas generaciones, y sostuvo que la persistencia de largo plazo es mucho mayor de lo que sugieren las correlaciones entre padres e hijos (Clark, 2014). Con registros administrativos contemporáneos, Raj Chetty y colaboradores mostraron que dentro de un mismo país la movilidad varía fuertemente entre territorios (Chetty et al., 2014), un recordatorio de que «la movilidad de un país» ya es un promedio.
 
 Cada método compra algo con un supuesto. El enlace nominal sobrerrepresenta a hombres con nombres distintivos y vidas estables, y pierde a mujeres que cambian de apellido en muchos regímenes. El método de apellidos mide la persistencia de grupos, que puede diferir de la de familias, por ejemplo cuando hay etnicidad o segregación compartidas. Y los datos administrativos modernos no existen para 1890.
 
 ```mermaid
 flowchart TD
-    A[Pregunta historica] --> B{Que se quiere saber}
-    B -->|Cuantos viven bajo un umbral| C[Linea de pobreza y canasta]
-    B -->|Como se reparte el total| D[Distribucion completa]
-    B -->|Quien cambia de posicion| E[Observaciones vinculadas]
-    C --> F[FGT incidencia brecha severidad]
-    D --> G[Tabla social o fuente fiscal]
-    G --> H[Gini Atkinson participaciones]
-    E --> I[Enlace nominal apellidos genealogias]
-    I --> J[Matriz de transicion]
-    J --> K[Movilidad absoluta]
-    J --> L[Movilidad relativa]
-    F --> M[Contraste con mecanismo declarado]
+    A["Pregunta histórica"] --> B{"Qué se quiere saber"}
+    B -->|"Cuántos viven bajo un umbral"| C["Línea de pobreza y canasta"]
+    B -->|"Cómo se reparte el total"| D["Distribución completa"]
+    B -->|"Quién cambia de posición"| E["Observaciones vinculadas"]
+    C --> F["FGT: incidencia, brecha, severidad"]
+    D --> G["Tabla social o fuente fiscal"]
+    G --> H["Gini, Atkinson, participaciones"]
+    E --> I["Enlace nominal, apellidos, genealogías"]
+    I --> J["Matriz de transición"]
+    J --> K["Movilidad absoluta"]
+    J --> L["Movilidad relativa"]
+    F --> M["Contraste con mecanismo declarado"]
     H --> M
     K --> M
     L --> M
 ```
-
 ### Variantes: qué medida para qué teoría
 
 Conviene traducir algunas hipótesis frecuentes en cliodinámica a la medida que les corresponde.
@@ -141,7 +140,7 @@ Queda abierta, además, la pregunta por la agregación temporal. Una tasa de pob
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C033](../../assets/diagramas/clases/C033-ejemplo.svg)
+![Cintas que conectan la proporción de personas de cada grupo de San Caliche con su parte del ingreso: el 60 % recibe 24 % y el 2 % recibe 30 %.](../../assets/diagramas/clases/C033-ejemplo.svg)
 
 Construiremos una tabla social **ficticia** de una provincia minera llamada San Caliche, con 1.000 perceptores de ingreso agrupados en cuatro categorías.
 
@@ -155,7 +154,7 @@ Construiremos una tabla social **ficticia** de una provincia minera llamada San 
 
 **Paso 1. Participaciones.** El 2 % superior recibe $150/500 = 30\,\%$ del ingreso. El 60 % inferior recibe $120/500 = 24\,\%$. Veinte personas obtienen más que seiscientas.
 
-**Paso 2. Gini entre grupos.** Con grupos ordenados de menor a mayor ingreso, la curva de Lorenz pasa por los puntos de población acumulada 0; 0,60; 0,85; 0,98; 1 y de ingreso acumulado 0; 0,24; 0,44; 0,70; 1. El área bajo la curva, por trapecios, es
+**Paso 2. Gini entre grupos.** Con grupos ordenados de menor a mayor ingreso, la curva de Lorenz pasa por los puntos de población acumulada 0; 0,60; 0,85; 0,98; 1 y de ingreso acumulado 0; 0,24; 0,44; 0,70; 1. La curva de Lorenz dibuja qué fracción acumulada del ingreso reciben las fracciones acumuladas de la población, de la más pobre a la más rica; cuanto más se aleja de la diagonal, más desigual el reparto. El área bajo la curva, por trapecios, es
 
 $$
 \tfrac12\left[0{,}60(0{,}24)+0{,}25(0{,}68)+0{,}13(1{,}14)+0{,}02(1{,}70)\right]=\tfrac12(0{,}4962)=0{,}2481,
@@ -229,15 +228,13 @@ El 80 % de la sociedad del sorteo merece atención. No es 100 % porque, con cinc
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que las sociedades estatales preindustriales y primario-exportadoras exhibieron con frecuencia desigualdades muy grandes de ingreso y mayores aún de riqueza, y que la propiedad de la tierra y de otros recursos fue un componente central. Fuentes independientes de tipos distintos coinciden en el orden de magnitud.
+Hay una afirmación que no es empírica sino lógica, y por eso es la más sólida: incidencia de la pobreza, desigualdad y movilidad pueden moverse en direcciones distintas, porque son propiedades diferentes de una distribución. Del lado de los datos, estamos bastante seguros de que las sociedades estatales preindustriales y primario-exportadoras mostraron con frecuencia desigualdades muy grandes de ingreso y mayores aún de riqueza, y de que la propiedad de la tierra y de otros recursos fue un componente central; fuentes independientes de tipos distintos coinciden en el orden de magnitud.
 
-**Sostiene con firmeza, en el plano lógico,** que incidencia de la pobreza, desigualdad y movilidad pueden moverse en direcciones diferentes. No es un hallazgo empírico contingente sino una propiedad de las medidas.
+Con menos firmeza se sostiene que la desigualdad de ingresos en Chile tuvo fases marcadas de aumento y de reducción a lo largo de siglo y medio, ligadas a ciclos exportadores, inflación y configuraciones políticas, según la reconstrucción de Rodríguez Weber (2017). Los niveles en años concretos dependen de tablas sociales con supuestos por celda, así que el decimal importa menos que la forma de la trayectoria.
 
-**Sostiene moderadamente** que la desigualdad de ingresos en Chile tuvo fases marcadas de aumento y de reducción a lo largo de siglo y medio, ligadas a ciclos exportadores, inflación y configuraciones políticas, según la reconstrucción de Rodríguez Weber (2017). Los niveles en años concretos dependen de tablas sociales con supuestos por celda.
+Aquí empieza el terreno discutido. Se debate si América Latina ha sido excepcionalmente desigual desde la época colonial o si su excepcionalidad es más reciente, y la posición de Williamson (2010) es una de las partes. También se disputa la magnitud de la persistencia social de muy largo plazo: los resultados con apellidos de Clark (2014) han recibido la objeción de que mezclan persistencia familiar con persistencia de grupo.
 
-**Es materia de debate** si América Latina ha sido excepcionalmente desigual desde la época colonial o si su excepcionalidad es más reciente, discusión en que la posición de Williamson (2010) es una de las partes. También se disputa la magnitud de la persistencia social de muy largo plazo: los resultados con apellidos de Clark (2014) han recibido la objeción de que mezclan persistencia familiar con persistencia de grupo.
-
-**No sostiene** que un Gini alto produzca por sí mismo inestabilidad política. Hay sociedades muy desiguales con órdenes duraderos y crisis severas en sociedades menos desiguales. Tampoco sostiene inferencias de movilidad a partir de la expansión de una ocupación, ni comparaciones de desigualdad entre épocas que no aclaren unidad (persona, hogar, perceptor) y concepto de ingreso.
+Lo que la evidencia no autoriza es una cadena de inferencias que se ve a menudo. Un Gini alto no produce por sí mismo inestabilidad política: hay sociedades muy desiguales con órdenes duraderos y crisis severas en sociedades menos desiguales. Tampoco puede inferirse movilidad de la expansión de una ocupación, ni compararse desigualdad entre épocas sin aclarar la unidad (persona, hogar, perceptor) y el concepto de ingreso.
 
 Para un trabajo cliodinámico, el estándar razonable es reportar como mínimo una medida de la cola inferior, una de la superior y la estructura de los datos, y no afirmar nada sobre trayectorias sin observaciones vinculadas.
 
@@ -251,7 +248,7 @@ En el resto de la región, tres advertencias pesan especialmente. La primera es 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la nota de medición.** Cada pareja recibe o elige una frase de la forma «en el país X, durante la década Y, la situación social se deterioró». Deben producir una nota de dos páginas con: tres reformulaciones de la frase, una como hipótesis de pobreza, una de desigualdad y una de movilidad; para cada una, la medida, la fuente que haría falta y su sesgo principal; un resultado hipotético que la refutaría; y la identificación de la versión que mejor corresponde a una teoría de inestabilidad nombrada. La pareja siguiente actúa como árbitro y debe encontrar un caso imaginario en que las tres reformulaciones tengan respuestas distintas.
+**Taller: la nota de medición.** Elige una frase de la forma «en el país X, durante la década Y, la situación social se deterioró». Escribe una nota de dos páginas con: tres reformulaciones de la frase, una como hipótesis de pobreza, una de desigualdad y una de movilidad; para cada una, la medida, la fuente que haría falta y su sesgo principal; un resultado hipotético que la refutaría; y la identificación de la versión que mejor corresponde a una teoría de inestabilidad nombrada. Para terminar, ponte en el lugar de un árbitro y busca un caso imaginario en que las tres reformulaciones tengan respuestas distintas. Si lo haces con otras personas, intercambien las notas y que cada una haga de árbitro de la ajena.
 
 **Ejercicio 1 (básico).** En un pueblo ficticio de cinco hogares con ingresos 50, 80, 120, 200 y 550 y línea de pobreza 100, calcula incidencia y brecha.
 
@@ -314,11 +311,11 @@ Una medición razonable construye cohortes de egresados de liceos y de la univer
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que alguien te dice que «la situación social empeoró» en el Chile del centenario y te pide tu opinión. Escribe, sin mirar la clase, cómo lo someterías a prueba con estas preguntas, y luego revisa dónde dudaste:
 
 1. ¿Qué defecto de la incidencia corrige la brecha y qué defecto de la brecha corrige la severidad?
 2. ¿Por qué una tabla social tiende a entregar una cota inferior de la desigualdad?
-3. Construye de memoria dos matrices de transición distintas compatibles con la misma distribución final.
+3. Construye dos matrices de transición distintas compatibles con la misma distribución final.
 4. ¿Qué añade la razón de extracción a la comparación de coeficientes de Gini entre épocas?
 5. ¿Qué medida pedirías para contrastar la bomba de riqueza y cuál para contrastar la sobreproducción de élites?
 6. ¿En qué dirección sesga la elasticidad intergeneracional el uso de un solo año de ingreso paterno en una economía volátil, y por qué?

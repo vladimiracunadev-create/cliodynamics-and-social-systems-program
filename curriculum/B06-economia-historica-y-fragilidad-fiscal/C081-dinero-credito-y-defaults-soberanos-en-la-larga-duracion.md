@@ -11,7 +11,7 @@
 > **Bloque:** [B06 · Economía histórica y fragilidad fiscal](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — la recurrencia de los incumplimientos soberanos está ampliamente documentada, pero se disputa qué sostiene el crédito a un deudor que no puede ser ejecutado y cuál es el costo real de incumplir.
 
-![Mapa de la clase C081](../../assets/diagramas/clases/C081.svg)
+![Línea de tiempo en dos carriles: Chile incumple y luego paga con regularidad su deuda en libras hasta 1931, mientras entre 1878 y 1925 deprecia su moneda de papel.](../../assets/diagramas/clases/C081.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,11 +37,11 @@ Antes de leer el resto, formula tres explicaciones de por qué un mismo Estado p
 
 ## 🎯 Propósito
 
-Un Estado soberano es un deudor extraño. No se le puede embargar el territorio, no hay tribunal que liquide sus activos y puede cambiar por ley la unidad en que debe. Y sin embargo se le presta, a veces durante siglos y después de incumplimientos repetidos. Esta clase se ocupa de esa paradoja y de sus dos instrumentos: el dinero, que el soberano emite, y el crédito, que otros le conceden.
+Un Estado soberano es un deudor extraño. No se le puede embargar el territorio, no hay tribunal que liquide sus activos y puede cambiar por ley la unidad en que debe. Y sin embargo se le presta, a veces durante siglos y después de incumplimientos repetidos. Tus tres explicaciones del caso intentaban resolver esa paradoja, y la clase te la pone en forma ordenada con sus dos instrumentos: el dinero, que el soberano emite, y el crédito, que otros le conceden.
 
-La decisión de investigación que habilita es **reconstruir un episodio de incumplimiento soberano distinguiendo su forma, su costo para cada parte y la explicación de por qué se produjo, y contrastar esa explicación con sus rivales**. Para hacerlo hay que saber que «default» nombra cosas distintas: suspender el pago de un cupón, reestructurar plazos, pagar en una moneda envilecida, licuar la deuda con inflación o repudiar. Hay que saber calcular cuánto perdió un acreedor, que puede ser mucho menos de lo que sugiere la palabra. Y hay que conocer las teorías en competencia sobre reputación, sanciones e información.
+Para reconstruir un episodio de incumplimiento sin quedarte en la palabra «default» necesitas tres cosas. Primero, saber que ese término nombra cosas distintas: suspender el pago de un cupón (el interés periódico de un bono), reestructurar plazos, pagar en una moneda envilecida, licuar la deuda con inflación o repudiarla. Segundo, saber calcular cuánto perdió un acreedor, que puede ser mucho menos, o mucho más, de lo que sugiere el titular, porque una promesa de pagar todo veinte años después no vale lo mismo que pagarlo hoy. Tercero, conocer las teorías que compiten por explicar por qué se paga o no se paga: reputación, sanciones e información.
 
-El caso del bloque aporta un arco completo. Chile contrajo un empréstito en Londres en los primeros años de su vida independiente y dejó de servirlo, reanudó y construyó después una de las mejores reputaciones de pago de la región durante el siglo XIX, convivió a la vez con décadas de papel moneda inconvertible y terminó suspendiendo pagos en 1931, cuando la base salitrera y el crédito mundial se hundieron juntos. Buen pagador externo y emisor de moneda poco confiable: esa combinación obliga a pensar.
+El caso del bloque aporta un arco completo. Chile contrajo un empréstito en Londres en los primeros años de su vida independiente y dejó de servirlo, reanudó y construyó después una de las mejores reputaciones de pago de la región durante el siglo XIX, convivió a la vez con décadas de papel moneda inconvertible y terminó suspendiendo pagos en 1931, cuando la base salitrera y el crédito mundial se hundieron juntos. Buen pagador externo y emisor de moneda poco confiable: esa combinación obliga a pensar, y es la que vas a desarmar.
 
 ## 📋 Resultados de aprendizaje
 
@@ -58,17 +58,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Incumplimiento soberano.** Es la falta de cumplimiento, por un Estado, de los términos originales de una obligación. *Definición operacional:* impago de capital o intereses más allá del periodo de gracia, o canje en condiciones menos favorables que las pactadas bajo amenaza de impago, con fecha de inicio y de resolución. *Contraejemplo:* la conversión voluntaria de un bono al 6 % por otro al 4 %, cuando el Estado puede rescatar a la par y los tenedores que lo deseen cobran en efectivo, es gestión de pasivos.
+**Incumplimiento soberano.** Es que un Estado no cumpla los términos originales de una deuda. Puede tomar muchas formas, de la mora de unos meses al repudio total, y por eso se define con cuidado: impago de capital o intereses más allá del periodo de gracia, o canje en condiciones menos favorables que las pactadas bajo amenaza de impago, con fecha de inicio y de resolución. No toda modificación lo es. La conversión voluntaria de un bono al 6 % por otro al 4 %, cuando el Estado puede rescatar a la par (devolver el valor nominal) y los tenedores que lo deseen cobran en efectivo, es gestión de pasivos, no incumplimiento.
 
-**Recorte.** Es la pérdida del acreedor en una reestructuración. *Definición operacional:* uno menos el cociente entre el valor presente de los flujos recibidos y el de los flujos prometidos, con la misma tasa de descuento, declarada. *Contraejemplo:* decir que el recorte fue nulo porque se reconoció todo el nominal ignora que ese nominal se pagará veinte años más tarde y a menor cupón.
+**Recorte.** Es lo que pierde el acreedor en una reestructuración, medido en valor, no en cifras nominales. Se calcula como uno menos el cociente entre el valor presente de los flujos recibidos y el de los flujos prometidos, descontados ambos con la misma tasa, que debe declararse. El valor presente responde a la pregunta de cuánto vale hoy una plata que se cobrará más adelante. Por eso decir que el recorte fue nulo porque se reconoció todo el nominal es engañoso: ese nominal se pagará veinte años más tarde y a menor cupón.
 
-**Probabilidad implícita.** Es la probabilidad de incumplimiento compatible con un precio de mercado. *Definición operacional:* valor que iguala el precio observado al valor esperado descontado de los pagos, dados una tasa libre de riesgo, una recuperación supuesta y neutralidad ante el riesgo. *Contraejemplo:* leer un diferencial de cinco puntos como «5 % de probabilidad de default» omite la tasa de recuperación y la prima por riesgo.
+**Probabilidad implícita.** Es la probabilidad de incumplimiento que dejaría contento a un inversionista que paga el precio de mercado de un bono. Se obtiene buscando el valor que iguala el precio observado con el valor esperado descontado de los pagos, dados una tasa libre de riesgo, una recuperación supuesta y neutralidad ante el riesgo (que al inversionista le dé igual una apuesta que su valor esperado). Se malinterpreta con facilidad: leer un diferencial de cinco puntos como «5 % de probabilidad de default» omite la tasa de recuperación y la prima por riesgo.
 
-**Reputación.** Es la creencia de los acreedores sobre la disposición futura del deudor a pagar, formada a partir de su conducta. *Definición operacional:* se infiere de cambios en las condiciones de crédito tras conductas informativas, controlando por fundamentos observables. *Contraejemplo:* que un país rico pague menos interés que uno pobre no demuestra reputación; puede reflejar simplemente capacidad.
+**Reputación.** Es lo que los acreedores creen sobre la disposición futura del deudor a pagar, a partir de cómo se ha comportado. No se observa; se infiere de cambios en las condiciones de crédito después de conductas informativas, como pagar en una crisis o incumplir en una bonanza, controlando por los fundamentos que se pueden ver. Por eso no basta con comparar tasas: que un país rico pague menos interés que uno pobre no demuestra reputación; puede reflejar simplemente capacidad.
 
-**Señoreaje e impuesto inflacionario.** El señoreaje es el ingreso que obtiene el emisor al crear dinero; el impuesto inflacionario es la pérdida de poder adquisitivo de quienes lo mantienen. *Definición operacional:* variación de la base monetaria deflactada por precios, para el primero; tasa de inflación por saldos reales, con el ajuste correspondiente, para el segundo. *Contraejemplo:* una emisión que acompaña un aumento de la demanda de dinero en una economía que se monetiza puede rendir señoreaje sin inflación.
+**Señoreaje e impuesto inflacionario.** Son las dos caras de crear dinero. El señoreaje es lo que gana el emisor al crearlo y se mide con la variación de la base monetaria deflactada por precios. El impuesto inflacionario es lo que pierde quien lo guarda, porque cada billete compra menos, y se mide como la tasa de inflación por los saldos reales mantenidos. No siempre van juntas: una emisión que acompaña un aumento de la demanda de dinero, en una economía que se monetiza, puede rendir señoreaje sin inflación.
 
-**Población en riesgo.** Es el conjunto de unidades que podrían haber incumplido en un periodo. *Definición operacional:* Estados con deuda pendiente del tipo considerado en ese año. *Contraejemplo:* calcular la frecuencia de defaults dividiendo por todos los países existentes incluye a quienes no tenían deuda externa y subestima el riesgo de los que sí.
+**Población en riesgo.** Es el conjunto de unidades que podrían haber incumplido en un periodo; en este caso, los Estados con deuda pendiente del tipo considerado en ese año. Parece un detalle y cambia las tasas. Calcular la frecuencia de defaults dividiendo por todos los países existentes incluye a quienes no tenían deuda externa y subestima el riesgo de los que sí.
 
 ## 📖 Desarrollo
 
@@ -78,41 +78,40 @@ La formulación moderna de la paradoja es de Jonathan Eaton y Mark Gersovitz. Si
 
 El argumento es elegante y genera una objeción inmediata. Si después de incumplir el soberano puede usar lo ahorrado para autoasegurarse, o encontrar a otros prestamistas, la amenaza de exclusión se debilita. Por eso la literatura ha desarrollado mecanismos alternativos o complementarios: **sanciones directas** (intervención militar, represalias comerciales, embargo de activos en el extranjero, ocupación de aduanas), **costos internos** (bancos nacionales que poseen la deuda, grupos acreedores con poder político) y **revelación de información** (incumplir dice algo sobre qué clase de gobierno es este).
 
-Cada mecanismo predice cosas distintas, lo que vuelve la historia un campo de prueba excelente. La reputación predice que el trato futuro dependa de la conducta pasada y de las circunstancias en que ocurrió. Las sanciones predicen que presten más quienes pueden castigar y que se pague más a quienes pueden castigar. Los costos internos predicen que la decisión siga a la distribución doméstica de la deuda y del poder.
+Cada mecanismo predice cosas distintas, lo que vuelve la historia un campo de prueba excelente. La reputación predice que el trato futuro dependa de la conducta pasada y de las circunstancias en que ocurrió. Las sanciones predicen que el deudor pague más a quienes pueden castigarlo, y que esos mismos le presten más. Los costos internos predicen que la decisión siga a la distribución doméstica de la deuda y del poder.
 
 ### Mecanismos en contraste: Castilla, Londres y Nueva York
 
-Dos grandes reconstrucciones históricas muestran cómo se contrastan estas ideas. Mauricio Drelichman y Hans-Joachim Voth estudiaron los préstamos a Felipe II, célebre por sus repetidas suspensiones de pagos. Con contratos de archivo, argumentan que la relación entre la Corona y sus banqueros era rentable en conjunto para estos, que las suspensiones eran en parte contingencias anticipadas por ambas partes y que la coalición de banqueros podía sostener el arreglo cortando el crédito durante la suspensión (Drelichman y Voth, 2014). Leída así, la suspensión funciona como una cláusula de seguro, cara pero compatible con un crédito sostenido.
+Dos grandes reconstrucciones históricas muestran cómo se contrastan estas ideas. Mauricio Drelichman y Hans-Joachim Voth estudiaron los préstamos a Felipe II, célebre por sus repetidas suspensiones de pagos. Con contratos de archivo, es decir, con los documentos originales de cada préstamo, argumentan que la relación entre la Corona y sus banqueros era rentable en conjunto para estos, que las suspensiones eran en parte contingencias anticipadas por ambas partes y que la coalición de banqueros podía sostener el arreglo cortando el crédito durante la suspensión (Drelichman y Voth, 2014). Leída así, la suspensión funciona como una cláusula de seguro, cara pero compatible con un crédito sostenido.
 
-Michael Tomz examinó siglos posteriores, con atención al mercado de Londres y a episodios del siglo XX, y defendió una teoría reputacional afinada: los inversionistas distinguen entre deudores que pagan incluso en malos tiempos, deudores que incumplen solo en malos tiempos y deudores que incumplen pudiendo pagar, y ajustan su trato en consecuencia. Sostiene además que la «diplomacia de cañoneras» explica menos de lo que se suele creer (Tomz, 2007). La predicción distintiva es la contingencia: un incumplimiento en una catástrofe compartida debería castigarse menos que uno idéntico en tiempos normales.
+Michael Tomz examinó siglos posteriores, con atención al mercado de Londres y a episodios del siglo XX, y defendió una teoría reputacional afinada: los inversionistas distinguen entre deudores que pagan incluso en malos tiempos (los fiables), deudores que incumplen solo en malos tiempos y deudores que incumplen pudiendo pagar, y ajustan su trato en consecuencia. Sostiene además que la «diplomacia de cañoneras» explica menos de lo que se suele creer (Tomz, 2007). La predicción distintiva es la contingencia: un incumplimiento en una catástrofe compartida debería castigarse menos que uno idéntico en tiempos normales.
 
 Para Chile, esa lente es sugerente. La suspensión de 1931 ocurre en una crisis global que arrastra a muchos deudores; la de los años veinte del siglo XIX, en el colapso de un mercado entero. Ninguna de las dos se parece al repudio oportunista de un deudor próspero.
 
 ### El dinero: la otra deuda
 
-El papel moneda es un pasivo del emisor que no paga interés y cuyo valor real puede reducirse sin declarar nada. Cuando un Estado tiene deuda nominal en su propia moneda, la inflación no anticipada transfiere recursos desde acreedores hacia el fisco con un efecto económico análogo al de un recorte. Carmen Reinhart y Kenneth Rogoff insisten en tratar conjuntamente incumplimiento externo, incumplimiento interno e inflación, y argumentan que la deuda pública interna ha sido un componente muy subestimado de la historia de las crisis soberanas (Reinhart y Rogoff, 2009).
+El papel moneda es un pasivo del emisor que no paga interés y cuyo valor real puede reducirse sin declarar nada. Cuando un Estado tiene deuda nominal en su propia moneda (un compromiso por un número fijo de pesos), la inflación no anticipada transfiere recursos desde acreedores hacia el fisco con un efecto económico análogo al de un recorte. Carmen Reinhart y Kenneth Rogoff insisten en tratar conjuntamente incumplimiento externo, incumplimiento interno e inflación, y argumentan que la deuda pública interna ha sido un componente muy subestimado de la historia de las crisis soberanas (Reinhart y Rogoff, 2009).
 
-Los regímenes monetarios pueden leerse entonces como tecnologías de compromiso. Adherir al patrón oro a una paridad fija ata las manos del emisor y, según la hipótesis de Michael Bordo y Hugh Rockoff, funcionaba como un sello de buena conducta que abarataba el crédito externo de los países periféricos antes de 1914 (Bordo y Rockoff, 1996). El reverso lo documenta Barry Eichengreen para entreguerras: el mismo compromiso transmitía la deflación e impedía respuestas monetarias, y los países que abandonaron antes el oro tendieron a recuperarse antes (Eichengreen, 1992).
+Los regímenes monetarios pueden leerse entonces como maneras de comprometerse: cada uno es un modo de decirle al acreedor «no podré hacerte trampa». Adherir al patrón oro a una paridad fija ata las manos del emisor y, según la hipótesis de Michael Bordo y Hugh Rockoff, funcionaba como un sello de buena conducta que abarataba el crédito externo de los países periféricos antes de 1914 (Bordo y Rockoff, 1996). El reverso lo documenta Barry Eichengreen para entreguerras: el mismo compromiso transmitía la deflación e impedía respuestas monetarias, y los países que abandonaron antes el oro tendieron a recuperarse antes (Eichengreen, 1992).
 
 ```mermaid
 flowchart TD
-    A[Necesidad de gasto o shock de ingresos] --> B{Como financiar}
-    B --> C[Impuestos]
-    B --> D[Deuda externa en moneda ajena]
-    B --> E[Deuda interna nominal]
-    B --> F[Emision de dinero]
-    D --> G{Se puede servir}
-    G -->|No| H[Suspension o reestructuracion]
-    H --> I[Coste reputacional o sanciones]
-    E --> J{Se puede servir}
-    J -->|No| K[Licuacion por inflacion o canje forzoso]
-    F --> L[Inflacion y depreciacion]
+    A["Necesidad de gasto o shock de ingresos"] --> B{"Cómo financiar"}
+    B --> C["Impuestos"]
+    B --> D["Deuda externa en moneda ajena"]
+    B --> E["Deuda interna nominal"]
+    B --> F["Emisión de dinero"]
+    D --> G{"Se puede servir"}
+    G -->|"No"| H["Suspensión o reestructuración"]
+    H --> I["Costo reputacional o sanciones"]
+    E --> J{"Se puede servir"}
+    J -->|"No"| K["Licuación por inflación o canje forzoso"]
+    F --> L["Inflación y depreciación"]
     L --> K
-    L --> M[Sube el coste en moneda local de la deuda externa]
+    L --> M["Sube el costo en moneda local de la deuda externa"]
     M --> G
-    K --> N[Perdida para ahorristas y asalariados residentes]
+    K --> N["Pérdida para ahorristas y asalariados residentes"]
 ```
-
 El diagrama sugiere una pregunta de economía política: cada salida tiene perdedores distintos. La suspensión externa carga sobre bonistas en otro país; la licuación interna, sobre residentes. Qué puerta se elige depende, entre otras cosas, de quién está dentro de la coalición gobernante.
 
 ### Medición: contar defaults y medir pérdidas
@@ -137,7 +136,7 @@ Queda abierta, por último, la pregunta normativa que la historia no resuelve pe
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C081](../../assets/diagramas/clases/C081-ejemplo.svg)
+![Flujos de caja de un bono ficticio antes y después del arreglo: cupones de 6 por cinco años valen 100; dos años sin pago, cupones de 3 y el principal en el año 10 valen 72,42.](../../assets/diagramas/clases/C081-ejemplo.svg)
 
 Una república **ficticia** debe un bono con nominal de 100 libras, cupón anual de 6 libras y cinco años restantes. Suspende pagos y, tras negociar, ofrece: ningún pago en los años 1 y 2, cupón de 3 libras en los años 3 a 10 y devolución del nominal completo en el año 10. Queremos saber cuánto perdió el tenedor.
 
@@ -173,7 +172,7 @@ Si la recuperación esperada fuera 30, la misma cotización implicaría $p=10{,}
 
 ## 💻 Práctica en código
 
-El programa simula una versión didáctica de la teoría reputacional con deudores **sintéticos**. Hay dos tipos de gobierno: uno que solo incumple en años malos y otro que incumple también en años buenos con cierta probabilidad. Los acreedores no observan el tipo, sí observan si el año fue bueno o malo y actualizan sus creencias con la regla de Bayes. El programa muestra cómo cambia la probabilidad de estar ante un gobierno fiable después de distintas historias. No es el modelo de Tomz; es un modelo mínimo para ver su predicción central.
+El programa simula una versión didáctica de la teoría reputacional con deudores **sintéticos**. Hay dos tipos de gobierno: uno que solo incumple en años malos y otro que incumple también en años buenos con cierta probabilidad. Los acreedores no observan el tipo, sí observan si el año fue bueno o malo y actualizan sus creencias con la regla de Bayes, que es la forma matemática de cambiar de opinión según la evidencia nueva. El programa muestra cómo cambia la probabilidad de estar ante un gobierno fiable después de distintas historias. No es el modelo de Tomz; es un modelo mínimo para ver su predicción central.
 
 ```python
 def actualizar(creencia, ano, pago, p):
@@ -218,15 +217,13 @@ La quinta fila y la última línea muestran otra propiedad: en un modelo bayesia
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que el incumplimiento soberano ha sido recurrente durante siglos, que se agrupa en oleadas internacionales y que ha coexistido con la continuidad del crédito a muchos deudores que incumplieron (Marichal, 1989; Reinhart y Rogoff, 2009).
+Hay dos cosas firmes. El incumplimiento soberano ha sido recurrente durante siglos, se agrupa en oleadas internacionales y ha coexistido con la continuidad del crédito a muchos deudores que incumplieron (Marichal, 1989; Reinhart y Rogoff, 2009). Y la inflación no anticipada reduce el valor real de la deuda nominal en moneda propia: que se la llame o no default es una decisión de definición, pero la transferencia existe.
 
-**Sostiene con firmeza** que la inflación no anticipada reduce el valor real de la deuda nominal en moneda propia. Que se la llame o no default es una decisión de definición; la transferencia existe.
+Con menos seguridad se afirma que la reputación importa y que es contingente, es decir, que los acreedores parecen distinguir circunstancias. La evidencia de Tomz (2007) y la interpretación de Drelichman y Voth (2014) apuntan en esa dirección con materiales muy distintos, pero la reputación se infiere y compite con capacidad observable, sanciones e intereses internos.
 
-**Sostiene moderadamente** que la reputación importa y que es contingente: los acreedores parecen distinguir circunstancias. La evidencia de Tomz (2007) y la interpretación de Drelichman y Voth (2014) apuntan en esa dirección con materiales muy distintos, pero la reputación se infiere y compite con capacidad observable, sanciones e intereses internos.
+Siguen en disputa la magnitud del efecto del patrón oro sobre el costo del crédito periférico, sensible a muestras y controles, y la importancia de las sanciones coercitivas. También se discute cuánto de la trayectoria chilena de buen pagador debe atribuirse a instituciones y cuánto a la disponibilidad de una renta aduanera y salitrera que hacía barato pagar.
 
-**Es materia de debate** la magnitud del efecto del patrón oro sobre el costo del crédito periférico, sensible a muestras y controles, y la importancia de las sanciones coercitivas. También se discute cuánto de la trayectoria chilena de buen pagador debe atribuirse a instituciones y cuánto a la disponibilidad de una renta aduanera y salitrera que hacía barato pagar.
-
-**No sostiene** que exista un país «genéticamente» incumplidor, que el número de defaults pasados determine por sí solo el riesgo futuro ni que incumplir sea gratuito. Tampoco sostiene inferencias sobre deudas soberanas actuales o sobre decisiones de inversión: los marcos jurídicos, los acreedores y los instrumentos han cambiado, y esta clase es historia económica.
+Y hay conclusiones que la evidencia no autoriza: que exista un país «genéticamente» incumplidor, que el número de defaults pasados determine por sí solo el riesgo futuro, o que incumplir sea gratuito. Tampoco permite inferencias sobre deudas soberanas actuales ni sobre decisiones de inversión: los marcos jurídicos, los acreedores y los instrumentos han cambiado, y esta clase es historia económica.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -238,7 +235,7 @@ Una advertencia de fuentes. La historia de estos episodios se escribió en gran 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): el expediente.** Elijan un incumplimiento soberano latinoamericano entre 1820 y 1940 y preparen un expediente de tres páginas con: cronología con fechas de inicio y resolución; forma del incumplimiento; términos originales y del arreglo, con cálculo del recorte si las fuentes lo permiten o declaración de qué falta; conducta de al menos dos deudores comparables en el mismo quinquenio; tres explicaciones rivales con una predicción distintiva cada una; y un veredicto sobre cuál queda mejor parada y con qué grado de confianza. La última página debe incluir una fuente producida del lado deudor y otra del lado acreedor.
+**Taller: el expediente.** Elige un incumplimiento soberano latinoamericano entre 1820 y 1940 y prepara un expediente de tres páginas con: cronología con fechas de inicio y resolución; forma del incumplimiento; términos originales y del arreglo, con cálculo del recorte si las fuentes lo permiten o declaración de qué falta; conducta de al menos dos deudores comparables en el mismo quinquenio; tres explicaciones rivales con una predicción distintiva cada una; y un veredicto sobre cuál queda mejor parada y con qué grado de confianza. La última página debe incluir una fuente producida del lado deudor y otra del lado acreedor. Si lo haces con otra persona, que cada una defienda una explicación rival y comparen al final cuál resistió mejor las preguntas de la otra.
 
 **Ejercicio 1 (básico).** Clasifica: (a) un gobierno atrasa dos años los cupones de sus bonos en libras y luego paga todo con intereses moratorios; (b) un gobierno con deuda en pesos a tasa fija tolera cinco años de inflación de 40 % anual; (c) un gobierno rescata anticipadamente a la par un bono cuyo contrato lo permite.
 
@@ -301,7 +298,7 @@ La reputación contingente predice que, a igualdad de severidad del shock, los d
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Recupera la hoja con tus tres explicaciones de la apertura. Antes de revisarla, escribe cómo responderías ahora a estas preguntas, y luego contrasta qué explicación tuya era de reputación, cuál de sanciones y cuál de economía política interna:
 
 1. Formula la paradoja del deudor soberano en tres frases y la respuesta de Eaton y Gersovitz en dos.
 2. ¿Qué predicción distingue a la teoría reputacional contingente de una teoría de exclusión automática?

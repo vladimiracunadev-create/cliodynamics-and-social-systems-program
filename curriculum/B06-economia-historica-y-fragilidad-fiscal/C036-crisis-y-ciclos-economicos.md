@@ -11,7 +11,7 @@
 > **Bloque:** [B06 · Economía histórica y fragilidad fiscal](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — que existen crisis severas y fluctuaciones recurrentes es indiscutible; que obedezcan a ciclos de periodo regular, y cuál es su causa en cada episodio, sigue en disputa.
 
-![Mapa de la clase C036](../../assets/diagramas/clases/C036.svg)
+![Arriba una serie de números al azar; abajo la misma serie tras un promedio móvil, que muestra ondas con aspecto de ciclos económicos.](../../assets/diagramas/clases/C036.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Antes de avanzar, haz dos ejercicios. Primero, escribe qué fecha pondrías como
 
 ## 🎯 Propósito
 
-La cliodinámica convive con una tentación específica: encontrar ciclos. Si una serie de precios, de conflictos o de producto se suaviza lo suficiente y se le resta una tendencia, aparecen ondas, y las ondas invitan a proyectar la siguiente. Al mismo tiempo, el campo tiene razones legítimas para estudiar dinámicas recurrentes, desde los ciclos agrarios hasta los seculares. Hace falta un criterio para distinguir una regularidad que existe de una que fabrica el procedimiento.
+La cliodinámica convive con una tentación particular: encontrar ciclos. Si una serie de precios, de conflictos o de producto se suaviza lo bastante y se le resta una tendencia, aparecen ondas, y las ondas invitan a proyectar la siguiente. Al mismo tiempo, el campo tiene razones legítimas para estudiar dinámicas recurrentes, de los ciclos agrarios a los seculares. Lo que falta es un criterio para distinguir una regularidad que existe de otra que fabrica el procedimiento. Esa es la segunda pregunta que te quedó abierta con la frase «cada ocho o diez años».
 
-La decisión de investigación que esta clase habilita es doble. Primero, **describir una crisis económica histórica con una métrica explícita de profundidad, duración y recuperación**, de modo que dos episodios puedan compararse. Segundo, **decidir si una afirmación de ciclicidad merece crédito**, sometiéndola a un modelo nulo, a una prueba fuera de muestra y a la pregunta por el mecanismo. Ambas operaciones preceden a cualquier argumento sobre las consecuencias políticas de una crisis.
+La clase te da dos herramientas. La primera es describir una crisis con una métrica explícita de profundidad, duración y recuperación, de modo que dos episodios puedan compararse y que la fecha de inicio no dependa de lo que pasó después. La segunda es decidir si una afirmación de ciclicidad merece crédito, y para eso la someterás a tres exámenes: ¿qué se vería por puro azar (un modelo nulo)?, ¿acierta fuera de la muestra con la que se descubrió?, ¿hay un mecanismo detrás? Ambas cosas deben quedar resueltas antes de discutir las consecuencias políticas de una crisis.
 
-El caso del bloque llega aquí a su desenlace. La economía chilena atravesó una secuencia de convulsiones entre 1914 y 1932: paralización salitrera al estallar la guerra, nuevo auge, derrumbe de posguerra, recuperación parcial y, finalmente, una de las caídas más severas registradas en la Gran Depresión. La secuencia parece un ciclo. Veremos que puede leerse como fluctuaciones con causas distintas superpuestas a una tendencia de sustitución técnica, y que la diferencia entre ambas lecturas tiene consecuencias para lo que se puede predecir.
+El caso del bloque llega aquí a su desenlace. La economía chilena atravesó una secuencia de convulsiones entre 1914 y 1932: paralización salitrera al estallar la guerra, nuevo auge, derrumbe de posguerra, recuperación parcial y, finalmente, una de las caídas más severas registradas en la Gran Depresión. La secuencia parece un ciclo. Verás que puede leerse como fluctuaciones con causas distintas superpuestas a una tendencia de sustitución técnica, y que la diferencia entre ambas lecturas cambia lo que se puede predecir.
 
 ## 📋 Resultados de aprendizaje
 
@@ -56,17 +56,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Punto de giro.** Es la fecha en que una serie pasa de expansión a contracción o a la inversa. *Definición operacional:* máximo o mínimo local que cumple reglas declaradas de ventana, amplitud mínima y alternancia de picos y valles. *Contraejemplo:* señalar como pico el año anterior a un golpe de Estado porque es políticamente significativo introduce el desenlace en la datación.
+**Punto de giro.** Es la fecha en que una serie pasa de expansión a contracción o al revés: el pico y el valle. Para que dos personas fechen igual, se define con reglas declaradas: un máximo o mínimo local dentro de una ventana, con una amplitud mínima y con picos y valles que se alternan. La trampa es elegir la fecha por su significado político, por ejemplo señalar como pico el año anterior a un golpe de Estado porque es políticamente significativo; así se introduce el desenlace en la datación.
 
-**Tendencia.** Es el componente de movimiento lento de una serie, definido siempre por un procedimiento. *Definición operacional:* función estimada por un método especificado (recta en logaritmos, filtro, regresión sobre rezagos), junto con su sensibilidad a métodos alternativos. *Contraejemplo:* llamar «desviación respecto de la tendencia» a la brecha contra una recta ajustada incluyendo los años posteriores a la crisis hace que la bonanza previa parezca un exceso por construcción.
+**Tendencia.** Es el componente de movimiento lento de una serie, el rumbo general bajo las subidas y bajadas de cada año. No existe por sí sola: siempre la define un procedimiento, ya sea una recta en logaritmos, un filtro o una regresión sobre rezagos, y conviene mostrar cuánto cambia el resultado con métodos alternativos. Un error clásico es ajustar la recta incluyendo los años posteriores a la crisis y llamar «desviación respecto de la tendencia» a la brecha contra ella: así la bonanza previa parece un exceso por construcción.
 
-**Profundidad.** Es la magnitud de la caída desde el pico. *Definición operacional:* $1 - y_{valle}/y_{pico}$ en la variable y la unidad declaradas. *Contraejemplo:* comparar la profundidad de una crisis medida en exportaciones nominales con la de otra medida en producto real por habitante no compara crisis.
+**Profundidad.** Es cuánto cae la serie desde el pico: $1 - y_{valle}/y_{pico}$, en una variable y una unidad declaradas. Si el índice pasa de 108 a 72, la profundidad es un tercio. Solo vale para comparar si se mide lo mismo: confrontar la profundidad de una crisis en exportaciones nominales con la de otra en producto real por habitante no compara crisis.
 
-**Histéresis.** Es la persistencia de los efectos de un shock después de que el shock desaparece. *Definición operacional:* la serie permanece por debajo de la trayectoria contrafactual previamente especificada durante un horizonte declarado, sin tendencia a cerrar la brecha. *Contraejemplo:* una mala cosecha seguida de una cosecha normal deja una pérdida acumulada, pero no histéresis en el nivel.
+**Histéresis.** Es la persistencia de los efectos de un shock después de que el shock desaparece. La imagen es la de un resorte que, estirado en exceso, no vuelve a su largo original. Se reconoce cuando la serie permanece por debajo de una trayectoria contrafactual fijada de antemano, durante un horizonte declarado y sin tendencia a cerrar la brecha. No debe confundirse con una pérdida acumulada: una mala cosecha seguida de una cosecha normal deja un faltante, pero no histéresis en el nivel.
 
-**Ciclo.** En sentido débil, es la alternancia recurrente de expansiones y contracciones de duración variable; en sentido fuerte, es una oscilación con periodo característico. *Definición operacional:* el sentido fuerte exige que la distribución de duraciones o el espectro se distingan de lo que produce un modelo nulo con la misma persistencia. *Contraejemplo:* una media móvil de ruido blanco exhibe ondas y no tiene ciclo en sentido fuerte en el proceso original.
+**Ciclo.** La palabra tiene dos sentidos que conviene separar. En el sentido débil, es la alternancia recurrente de expansiones y contracciones de duración variable. En el sentido fuerte, es una oscilación con periodo característico, como el vaivén de un péndulo. El sentido fuerte exige que la distribución de duraciones, o el espectro (la descomposición de la serie en ondas de distintos largos), se distinga de lo que produce un modelo nulo con la misma persistencia. Una media móvil de ruido blanco exhibe ondas y no tiene ciclo en sentido fuerte en el proceso original.
 
-**Modelo nulo.** Es un proceso sin la propiedad que se afirma, usado para saber qué se vería por azar. *Definición operacional:* un generador de series con la misma longitud, persistencia y tratamiento que la serie real, sobre el que se corre idéntico procedimiento. *Contraejemplo:* comparar una serie filtrada con ruido blanco sin filtrar favorece siempre a la hipótesis cíclica.
+**Modelo nulo.** Es un generador de series sin la propiedad que se afirma, usado para saber qué se vería solo por azar. Es el grupo de control de quien busca ciclos: se fabrican muchas series con la misma longitud, persistencia y tratamiento que la serie real, se les corre exactamente el mismo procedimiento y se cuenta con qué frecuencia aparece algo tan llamativo como lo observado. Comparar una serie filtrada con ruido blanco sin filtrar favorece siempre a la hipótesis cíclica, porque la comparación no es justa.
 
 ## 📖 Desarrollo
 
@@ -82,27 +82,26 @@ La versión fuerte de la posición cíclica merece respeto. Existen mecanismos c
 
 ### Mecanismo: anatomía de una crisis exportadora
 
-Para una economía como la chilena de 1929 puede escribirse una secuencia con eslabones observables. Primero, **shock externo**: caen la demanda y los precios de los bienes exportados. Segundo, **cierre del financiamiento**: los acreedores dejan de renovar, justo cuando más se los necesita. Tercero, **amplificación monetaria**: bajo patrón oro, la salida de reservas obliga a contraer dinero y crédito, lo que profundiza la recesión interna. Cuarto, **amplificación fiscal**: cae la recaudación ligada al comercio y el gobierno recorta o se endeuda, como se vio en [C035](../B06-economia-historica-y-fragilidad-fiscal/C035-fragilidad-fiscal-y-deuda.md). Quinto, **cambio de régimen**: se abandona la paridad, se suspenden pagos, se imponen controles. Sexto, **recomposición**: con precios relativos nuevos se expanden actividades que sustituyen importaciones.
+Para una economía como la chilena de 1929 puede escribirse una secuencia con eslabones observables. Primero, **shock externo**: caen la demanda y los precios de los bienes exportados. Segundo, **cierre del financiamiento**: los acreedores dejan de renovar, justo cuando más se los necesita. Tercero, **amplificación monetaria**: bajo patrón oro, que obliga a cambiar la moneda por oro a un precio fijo (la paridad), la salida de reservas obliga a contraer dinero y crédito, lo que profundiza la recesión interna. Cuarto, **amplificación fiscal**: cae la recaudación ligada al comercio y el gobierno recorta o se endeuda, como se vio en [C035](../B06-economia-historica-y-fragilidad-fiscal/C035-fragilidad-fiscal-y-deuda.md). Quinto, **cambio de régimen**: se abandona la paridad, se suspenden pagos, se imponen controles. Sexto, **recomposición**: con precios relativos nuevos se expanden actividades que sustituyen importaciones.
 
 ```mermaid
 flowchart TD
-    A[Caida de demanda y precios externos] --> B[Caen exportaciones]
-    A --> C[Se corta el credito externo]
-    B --> D[Caida de recaudacion]
-    B --> E[Salida de reservas]
+    A["Caída de demanda y precios externos"] --> B["Caen exportaciones"]
+    A --> C["Se corta el crédito externo"]
+    B --> D["Caída de recaudación"]
+    B --> E["Salida de reservas"]
     C --> E
-    E --> F[Contraccion monetaria bajo paridad fija]
-    D --> G[Ajuste fiscal o atrasos]
-    F --> H[Caida de actividad y empleo]
+    E --> F["Contracción monetaria bajo paridad fija"]
+    D --> G["Ajuste fiscal o atrasos"]
+    F --> H["Caída de actividad y empleo"]
     G --> H
-    H --> I[Conflicto y crisis de gobierno]
-    E --> J[Abandono de la paridad y controles]
-    J --> K[Nuevos precios relativos]
-    K --> L[Recomposicion hacia mercado interno]
-    M[Sustituto tecnico del nitrato] --> B
+    H --> I["Conflicto y crisis de gobierno"]
+    E --> J["Abandono de la paridad y controles"]
+    J --> K["Nuevos precios relativos"]
+    K --> L["Recomposición hacia mercado interno"]
+    M["Sustituto técnico del nitrato"] --> B
 ```
-
-Nótese el nodo `M`. La sustitución del nitrato natural por nitrógeno sintético es una tendencia estructural que entra en la misma variable que el shock cíclico. Una lectura que llame «ciclo» a la suma de ambas esperará un rebote del salitre que no podía ocurrir en la escala anterior.
+Fíjate en el nodo `M`. La sustitución del nitrato natural por nitrógeno sintético es una tendencia estructural que entra en la misma variable que el shock cíclico. Una lectura que llame «ciclo» a la suma de ambas esperará un rebote del salitre que no podía ocurrir en la escala anterior.
 
 ### Medición: fechar, medir, comparar
 
@@ -114,9 +113,9 @@ La calidad de las series antiguas introduce otra trampa. Christina Romer mostró
 
 ### Variantes: el filtro decide
 
-Entre la serie y el ciclo suele haber un paso de eliminación de tendencia, y ese paso puede determinar el resultado. Charles Nelson y Heejoon Kang mostraron que si una serie es un paseo aleatorio y se le resta una tendencia lineal, los residuos exhiben una periodicidad espuria cuya longitud depende del largo de la muestra (Nelson y Kang, 1981). James Hamilton formuló más tarde una crítica directa al filtro Hodrick-Prescott, de uso muy extendido: introduce dinámicas que no están en los datos, tiene problemas serios en los extremos de la muestra y sus parámetros habituales carecen de buena justificación; propuso como alternativa una regresión sobre valores rezagados (Hamilton, 2018).
+Entre la serie y el ciclo suele haber un paso de eliminación de tendencia, y ese paso puede determinar el resultado. Charles Nelson y Heejoon Kang mostraron que si una serie es un paseo aleatorio (cada valor es el anterior más un empujón al azar, sin volver a un nivel fijo) y se le resta una tendencia lineal, los residuos exhiben una periodicidad espuria cuya longitud depende del largo de la muestra (Nelson y Kang, 1981). James Hamilton formuló más tarde una crítica directa al filtro Hodrick-Prescott, un método de uso muy extendido para separar tendencia y ciclo: introduce dinámicas que no están en los datos, tiene problemas serios en los extremos de la muestra y sus parámetros habituales carecen de buena justificación; propuso como alternativa una regresión sobre valores rezagados (Hamilton, 2018).
 
-Para el trabajo histórico se siguen tres reglas. Reportar la serie sin filtrar junto a la filtrada. Correr el análisis con al menos dos métodos de tendencia. Y no interpretar nunca los últimos años de una serie filtrada con un método bilateral, porque esos valores cambiarán cuando lleguen datos nuevos, lo que es especialmente grave si se pretende emitir una alerta.
+Para el trabajo histórico se siguen tres reglas. Reportar la serie sin filtrar junto a la filtrada. Correr el análisis con al menos dos métodos de tendencia. Y no interpretar nunca los últimos años de una serie filtrada con un método bilateral (que, para cada año, usa datos de antes y de después), porque esos valores cambiarán cuando lleguen datos nuevos, lo que es especialmente grave si se pretende emitir una alerta.
 
 ### Clasificación: no todas las crisis son la misma
 
@@ -132,7 +131,7 @@ Formularla así exige una muestra que incluya los no eventos, una medida de la c
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C036](../../assets/diagramas/clases/C036-ejemplo.svg)
+![Índice ficticio de producto por habitante durante doce años con pico 108 y valle 72; la pérdida acumulada es 1,3 años de producto contra el nivel del pico y 2,9 contra la tendencia previa.](../../assets/diagramas/clases/C036-ejemplo.svg)
 
 Tomemos un índice **ficticio** de producto por habitante de una república exportadora durante doce años. Queremos describir su crisis con cuatro números y luego ver cuánto depende la «pérdida» de la referencia elegida.
 
@@ -200,19 +199,17 @@ for nombre, k, p in (("sin suavizar", 1, 1), ("media movil 5", 5, 1),
 
 La primera fila corresponde al ruido sin tratar: un pico cada tres años aproximadamente, que es lo que ocurre en cualquier secuencia de números independientes. Con una media móvil de cinco años la distancia entre picos aumenta, y con suavizados repetidos y ventanas mayores aparecen ondas bastante más largas. Nada cambió en el proceso generador; cambió lo que hizo el analista.
 
-La última columna es el coeficiente de variación de las distancias. Aunque no llega a cero, una secuencia de ondas suaves de este tipo, vista en un gráfico, se percibe como mucho más ordenada de lo que es. La prueba práctica que se desprende es inmediata: ante una serie real con un ciclo declarado, aplica exactamente el mismo tratamiento a ruido, o a un proceso autorregresivo con la misma persistencia, y compara. Como extensión, sustituye el ruido blanco por un paseo aleatorio, réstale una recta ajustada por mínimos cuadrados y comprueba la advertencia de Nelson y Kang variando la longitud de la serie.
+La última columna es el coeficiente de variación de las distancias, es decir, cuánto varían en relación con su promedio: cuanto más cerca de cero, más regular el supuesto ciclo. Aunque no llega a cero, una secuencia de ondas suaves de este tipo, vista en un gráfico, se percibe como mucho más ordenada de lo que es. La prueba práctica que se desprende es inmediata: ante una serie real con un ciclo declarado, aplica exactamente el mismo tratamiento a ruido, o a un proceso autorregresivo (uno en que cada valor depende en parte del anterior) con la misma persistencia, y compara. Como extensión, sustituye el ruido blanco por un paseo aleatorio, réstale una recta ajustada por mínimos cuadrados y comprueba la advertencia de Nelson y Kang variando la longitud de la serie.
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que las economías de mercado históricas experimentan contracciones recurrentes, algunas muy profundas, y que la Gran Depresión fue excepcionalmente severa en Chile. Fuentes comerciales, fiscales, monetarias y laborales independientes coinciden.
+Hay dos cosas firmes, de naturaleza distinta. Una es empírica: las economías de mercado históricas experimentan contracciones recurrentes, algunas muy profundas, y la Gran Depresión fue excepcionalmente severa en Chile, como lo muestran fuentes comerciales, fiscales, monetarias y laborales independientes entre sí. La otra es matemática: el suavizado y ciertos métodos de eliminación de tendencia pueden generar oscilaciones espurias, un resultado documentado desde Slutzky (1937) y Nelson y Kang (1981).
 
-**Sostiene con firmeza** que el suavizado y ciertos métodos de eliminación de tendencia pueden generar oscilaciones espurias. Es un resultado matemático, documentado desde Slutzky (1937) y Nelson y Kang (1981).
+Con un poco menos de seguridad se afirma que determinadas crisis, en particular las financieras, dejan pérdidas persistentes de producto respecto de la senda anterior (Cerra y Saxena, 2008), y que los distintos tipos de crisis tienden a encadenarse (Reinhart y Rogoff, 2009). La magnitud depende de la referencia contrafactual y de la datación, como viste en el ejemplo, donde la misma crisis costó 1,3 o 2,9 años de producto según la referencia.
 
-**Sostiene moderadamente** que determinadas crisis, en particular las financieras, dejan pérdidas persistentes de producto respecto de la senda anterior (Cerra y Saxena, 2008), y que los distintos tipos de crisis tienden a encadenarse (Reinhart y Rogoff, 2009). La magnitud depende de la referencia contrafactual y de la datación.
+La existencia de ondas largas, de periodo característico, en la actividad económica sigue en discusión. Con datos aceptables solo hay unos pocos ciclos largos observables, demasiado pocos para pruebas potentes, y los resultados son sensibles al filtro. También se debate el peso relativo de los shocks externos, la política monetaria bajo patrón oro y las decisiones domésticas en episodios concretos, incluido el chileno.
 
-**Es materia de debate** la existencia de ondas largas de periodo característico en la actividad económica. El número de ciclos largos observables con datos aceptables es demasiado pequeño para pruebas potentes, y los resultados son sensibles al filtro. También se debate el peso relativo de shocks externos, política monetaria bajo patrón oro y decisiones domésticas en episodios concretos, incluido el chileno.
-
-**No sostiene** que sea posible predecir la fecha de la próxima crisis a partir de la periodicidad pasada, ni que una crisis económica de determinado tamaño produzca por sí sola un quiebre institucional, ni que haber recuperado el nivel previo signifique que no quedaron daños. Tampoco sostiene que la coincidencia entre una serie filtrada y una lista de episodios políticos elegidos por el propio autor sea evidencia de un mecanismo.
+Lo que no puede decirse es que se pueda predecir la fecha de la próxima crisis a partir de la periodicidad pasada, que una crisis económica de determinado tamaño produzca por sí sola un quiebre institucional, ni que haber recuperado el nivel previo signifique que no quedaron daños. Tampoco es evidencia de un mecanismo que una serie filtrada coincida con una lista de episodios políticos elegidos por el propio autor.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -226,7 +223,7 @@ La década de 1980 ofrece un segundo laboratorio regional, con la crisis de la d
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): dictamen sobre un ciclo.** Cada grupo recibe o busca una afirmación publicada de periodicidad económica o sociopolítica. Deben escribir un dictamen de dos páginas que responda: cuál es la serie y de dónde viene; qué transformaciones se le aplicaron; cuántos ciclos completos contiene; qué modelo nulo sería justo; qué predicción fuera de muestra hace y si ha sido comprobada; y qué mecanismo propone, con al menos una implicación observable distinta de la propia onda. Cierran con una de tres calificaciones: regularidad respaldada, patrón sugestivo sin prueba suficiente o artefacto probable.
+**Taller: dictamen sobre un ciclo.** Busca una afirmación publicada de periodicidad económica o sociopolítica. Escribe un dictamen de dos páginas que responda: cuál es la serie y de dónde viene; qué transformaciones se le aplicaron; cuántos ciclos completos contiene; qué modelo nulo sería justo; qué predicción fuera de muestra hace y si ha sido comprobada; y qué mecanismo propone, con al menos una implicación observable distinta de la propia onda. Cierra con una de tres calificaciones: regularidad respaldada, patrón sugestivo sin prueba suficiente o artefacto probable. Si lo haces con otras personas, cada una puede dictaminar por separado y comparar después las calificaciones.
 
 **Ejercicio 1 (básico).** Un índice de exportaciones cae de 250 a 45. Calcula la profundidad y el aumento porcentual necesario para volver al nivel inicial.
 
@@ -289,10 +286,10 @@ Una estrategia combina tiempo y comparación. La sustitución predice una caída
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Alguien te muestra un gráfico lleno de ondas y asegura que anuncia la próxima crisis. Antes de responderle, escribe con tus palabras cómo contestarías estas preguntas, y revisa después qué te costó:
 
 1. ¿Qué diferencia hay entre ciclo en sentido débil y en sentido fuerte?
-2. Explica a alguien sin formación estadística por qué promediar ruido produce ondas.
+2. Explica, como si hablaras con alguien sin formación estadística, por qué promediar ruido produce ondas.
 3. ¿Cuáles son los cuatro números mínimos para describir una crisis y qué añade cada uno?
 4. ¿Por qué no deben interpretarse los últimos años de una serie tratada con un filtro bilateral?
 5. ¿Qué advertencia se desprende del trabajo de Romer para series latinoamericanas construidas desde el comercio exterior?

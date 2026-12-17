@@ -11,7 +11,7 @@
 > **Bloque:** [B06 · Economía histórica y fragilidad fiscal](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — la contabilidad de la dinámica de la deuda es exacta y la asociación entre crisis fiscales e inestabilidad está bien documentada, pero no existe un umbral general de endeudamiento peligroso ni una regla fiable para anticipar la insolvencia.
 
-![Mapa de la clase C035](../../assets/diagramas/clases/C035.svg)
+![La deuda pública dibujada como una tina: entran intereses y déficit primario, sale por el crecimiento del producto, y alrededor las cuatro preguntas de nivel, dinámica, liquidez y base de ingresos.](../../assets/diagramas/clases/C035.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,11 +37,11 @@ Es probable que tu indicador de fragilidad ordene las fechas de manera distinta 
 
 ## 🎯 Propósito
 
-Los Estados mueren pocas veces de pobreza y con cierta frecuencia de falta de caja. Un gobierno puede presidir una economía en crecimiento y ser incapaz de pagar a sus soldados el mes que viene; puede deber poco y depender de acreedores que mañana no renovarán; puede deber mucho durante un siglo sin sobresaltos. Entender esas diferencias es indispensable para cualquier teoría que asigne al estrés fiscal un papel en la inestabilidad política, desde Ibn Jaldún hasta la teoría estructural-demográfica.
+Los Estados mueren pocas veces de pobreza y con cierta frecuencia de falta de caja. Un gobierno puede presidir una economía que crece y no tener con qué pagar a sus soldados el mes que viene; puede deber poco y depender de acreedores que mañana no renovarán; puede deber mucho durante un siglo sin sobresaltos. Los cuatro indicadores de tu ejercicio de fechas se contradecían por una razón: cada uno mira un problema distinto. Separarlos es indispensable para cualquier teoría que le dé al estrés fiscal un papel en la inestabilidad política, desde Ibn Jaldún hasta la teoría estructural-demográfica.
 
-La decisión de investigación que esta clase habilita es **diagnosticar la posición fiscal de un Estado en un periodo histórico separando cuatro problemas: nivel de deuda, dinámica de la deuda, liquidez y base de ingresos**, y hacerlo con indicadores que puedan calcularse con fuentes históricas. El instrumento central es una identidad contable de pocas variables que permite atribuir un cambio en la razón deuda/producto a intereses, crecimiento, resultado primario y todo lo demás. A su alrededor se ordenan las preguntas que la identidad no responde: quién presta, en qué moneda, a qué plazo, con qué ingresos se paga y qué coalición soporta el ajuste.
+En esta clase vas a diagnosticar la posición fiscal de un Estado separando cuatro problemas: cuánto debe (el nivel), cómo evoluciona esa deuda (la dinámica), si tiene caja para los pagos que vencen (la liquidez) y de dónde saca sus ingresos (la base). Y lo harás con indicadores que se pueden calcular con fuentes históricas. El instrumento central es una identidad contable de pocas variables, una especie de balanza con cuatro platillos, que permite repartir un cambio en la deuda como porcentaje del producto entre intereses, crecimiento, resultado primario y todo lo demás. Alrededor de esa identidad se ordenan las preguntas que ella no responde: quién presta, en qué moneda, a qué plazo, con qué ingresos se paga y qué coalición soporta el ajuste.
 
-El caso conductor es casi didáctico. Tras la Guerra del Pacífico, el Estado chileno adquirió una fuente de ingresos extraordinaria, el derecho de exportación sobre salitre y yodo, redujo su dependencia de otros tributos y construyó sobre ella una parte grande de su presupuesto y de su crédito externo. Cuando esa base se hundió, entre los años veinte y comienzos de los treinta, el país llegó a la suspensión de pagos. Al terminar la clase deberías poder decir en qué año, y con qué indicador, habrías llamado frágil a ese fisco.
+El caso conductor es casi didáctico. Tras la Guerra del Pacífico, el Estado chileno adquirió una fuente de ingresos extraordinaria, el derecho de exportación sobre salitre y yodo, redujo su dependencia de otros tributos y construyó sobre ella una parte grande de su presupuesto y de su crédito externo. Cuando esa base se hundió, entre los años veinte y comienzos de los treinta, el país llegó a la suspensión de pagos. Al terminar deberías poder decir en qué año, y con qué indicador, habrías llamado frágil a ese fisco.
 
 ## 📋 Resultados de aprendizaje
 
@@ -59,17 +59,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Resultado primario.** Es la diferencia entre ingresos públicos y gasto público sin intereses de la deuda. *Definición operacional:* ingresos no financieros menos gastos no financieros, excluidos intereses, con perímetro institucional declarado. *Contraejemplo:* vender un ferrocarril fiscal y contabilizar el precio como ingreso ordinario mejora el resultado aparente sin mejorar la capacidad permanente de pago.
+**Resultado primario.** Es lo que le queda al Estado después de pagar sus gastos corrientes y de inversión, sin contar los intereses de la deuda: ingresos públicos menos gasto público sin intereses. Sirve porque separa lo que el gobierno decide hoy de lo que heredó de deudas pasadas. Para calcularlo hay que declarar el perímetro institucional, es decir, qué entidades se cuentan como Estado. Y hay que desconfiar de los ingresos de una sola vez: vender un ferrocarril fiscal y anotar el precio como ingreso ordinario mejora el resultado aparente sin mejorar la capacidad permanente de pago.
 
-**Diferencial interés-crecimiento.** Es la brecha entre la tasa de interés efectiva de la deuda y la tasa de crecimiento del producto, ambas en la misma unidad. *Definición operacional:* con $i$ nominal y $g$ crecimiento nominal, el factor $(i-g)/(1+g)$ multiplica la deuda heredada. *Contraejemplo:* comparar el cupón en libras de un bono con el crecimiento del producto en pesos de papel mezcla monedas; hay que incorporar la variación cambiaria.
+**Diferencial interés-crecimiento.** Es la comparación entre lo que cuesta la deuda y lo que crece la economía que la sostiene. Si la deuda crece a la tasa de interés y el producto a la de crecimiento, la razón deuda/producto sube cuando la primera supera a la segunda. Con $i$ la tasa nominal y $g$ el crecimiento nominal, el factor $(i-g)/(1+g)$ multiplica la deuda heredada. Las dos tasas deben estar en la misma unidad: comparar el cupón en libras de un bono con el crecimiento del producto en pesos de papel mezcla monedas, y hay que incorporar la variación cambiaria.
 
-**Solvencia.** Es la capacidad de servir la deuda con superávits primarios futuros factibles. *Definición operacional:* no es observable directamente; se evalúa preguntando si el resultado primario responde de manera sistemática a aumentos de la deuda y si el superávit requerido es políticamente y administrativamente alcanzable. *Contraejemplo:* una deuda de 100 % del producto no prueba insolvencia, y una de 25 % no prueba solvencia.
+**Solvencia.** Es la capacidad de pagar la deuda con superávits primarios futuros que sean factibles. No se observa directamente: se juzga preguntando si el resultado primario responde de manera sistemática cuando la deuda crece, y si el superávit requerido es alcanzable política y administrativamente. Por eso ningún nivel de deuda la prueba. Una deuda de 100 % del producto no demuestra insolvencia, y una de 25 % no demuestra solvencia.
 
-**Iliquidez.** Es la incapacidad de atender pagos que vencen ahora, aunque el Estado fuera solvente a largo plazo. *Definición operacional:* los vencimientos y gastos ineludibles de los próximos doce meses superan la caja disponible más el financiamiento razonablemente accesible. *Contraejemplo:* un gobierno con activos cuantiosos e ingresos futuros altos puede atrasar sueldos en un pánico bancario.
+**Iliquidez.** Es no poder pagar lo que vence ahora, aunque a largo plazo el Estado sea solvente. Es el problema de quien tiene casa y herencia pero no efectivo para la cuota de este mes. Se reconoce porque los vencimientos y gastos ineludibles de los próximos doce meses superan la caja disponible más el financiamiento al que razonablemente se puede acceder. Un gobierno con activos cuantiosos e ingresos futuros altos puede atrasar sueldos en un pánico bancario, y eso no lo vuelve insolvente.
 
-**Ajuste stock-flujo.** Es la parte del cambio en la deuda que no se explica por el déficit. *Definición operacional:* variación de la deuda menos déficit registrado; incluye revaluación cambiaria, rescates, reconocimiento de obligaciones y compras de activos. *Contraejemplo:* atribuir a «irresponsabilidad presupuestaria» un salto de la deuda causado por la depreciación de la moneda en que se miden los ingresos.
+**Ajuste stock-flujo.** Es la parte del cambio en la deuda que el déficit no explica. Si la deuda subió más (o menos) que lo que el déficit registrado pagó, la diferencia se anota aquí: revaluación por tipo de cambio, rescates a bancos, reconocimiento de obligaciones antes ocultas, compras de activos. Es la partida que desmiente las historias simples. Atribuir a «irresponsabilidad presupuestaria» un salto de la deuda causado por la depreciación de la moneda en que se miden los ingresos es leer mal el cajón.
 
-**Fragilidad de la base.** Es la sensibilidad de la recaudación total a un shock en pocas fuentes. *Definición operacional:* caída porcentual de ingresos totales ante una perturbación estándar en la fuente principal, junto con el tiempo que requeriría sustituirla. *Contraejemplo:* un superávit obtenido gracias a un impuesto extraordinario sobre un producto en máximos de precio es compatible con una fragilidad muy alta.
+**Fragilidad de la base.** Es cuánto cae la recaudación total cuando se sacude la fuente principal. Para medirla se imagina una perturbación estándar en esa fuente y se calcula la caída porcentual de ingresos totales, junto con el tiempo que tomaría sustituirla. Es una propiedad distinta del déficit: un superávit obtenido gracias a un impuesto extraordinario sobre un producto en máximos de precio es compatible con una fragilidad muy alta.
 
 ## 📖 Desarrollo
 
@@ -83,7 +83,7 @@ Desde la macroeconomía llegó la otra mitad. Robert Barro argumentó que un gob
 
 ### Mecanismo: la identidad
 
-Sea $B_t$ la deuda al final del periodo $t$, $PB_t$ el resultado primario y $A_t$ el ajuste stock-flujo. La restricción contable es
+La deuda de este año es la del año pasado más los intereses que devengó, menos lo que el Estado ahorró antes de intereses, más lo que se anota aparte. Con símbolos: sea $B_t$ la deuda al final del periodo $t$, $PB_t$ el resultado primario y $A_t$ el ajuste stock-flujo. La restricción contable es
 
 $$
 B_t = (1+i_t)B_{t-1} - PB_t + A_t.
@@ -101,39 +101,38 @@ $$
 \Delta d_t = \underbrace{\frac{i_t}{1+g_t}d_{t-1}}_{\text{intereses}} \;-\; \underbrace{\frac{g_t}{1+g_t}d_{t-1}}_{\text{crecimiento}} \;-\; \underbrace{pb_t}_{\text{primario}} \;+\; \underbrace{a_t}_{\text{stock-flujo}}.
 $$
 
-No hay teoría en esta ecuación; es aritmética. Su utilidad está en obligar a repartir un cambio entre cuatro cajones. El resultado primario que mantiene constante la razón, con ajuste nulo, es
+Leída en palabras: la deuda sube por los intereses, baja por el crecimiento del producto (porque la misma deuda pesa menos en una economía mayor), baja por el superávit primario y sube por los ajustes. No hay teoría en esta ecuación; es aritmética. Su utilidad está en obligar a repartir un cambio entre cuatro cajones. El resultado primario que mantiene constante la razón, con ajuste nulo, es el que compensa justo el diferencial:
 
 $$
 pb^* = \frac{i-g}{1+g}\,d.
 $$
 
-Si la tasa supera al crecimiento, se requiere superávit, tanto mayor cuanto mayor la deuda. Si el crecimiento supera a la tasa, la razón puede estabilizarse con un déficit primario. Olivier Blanchard recordó que esta segunda situación ha sido históricamente frecuente en Estados Unidos y discutió sus implicaciones para el costo de la deuda, con advertencias sobre riesgos y cambios de régimen (Blanchard, 2019). Para un país periférico que se endeuda en moneda ajena, el diferencial puede saltar de signo en un año.
+Si la tasa supera al crecimiento, se requiere superávit, tanto mayor cuanto mayor la deuda. Si el crecimiento supera a la tasa, la razón puede estabilizarse con un déficit primario. Olivier Blanchard recordó que esta segunda situación ha sido históricamente frecuente en Estados Unidos y discutió sus implicaciones para el costo de la deuda, con advertencias sobre riesgos y cambios de régimen (Blanchard, 2019). Para un país periférico que se endeuda en moneda ajena, el diferencial puede saltar de signo en un año, porque una depreciación encarece de golpe lo que debe.
 
 ```mermaid
 flowchart TD
-    A[Base de ingresos concentrada] --> B[Resultado primario sensible a un precio]
-    B --> C{Cae el precio o la cantidad}
-    C -->|Si| D[Deficit primario]
-    D --> E[Mayor necesidad de financiamiento]
-    E --> F{Acreedores renuevan}
-    F -->|Si, mas caro| G[Sube el diferencial interes crecimiento]
-    G --> H[Crece la razon de deuda]
+    A["Base de ingresos concentrada"] --> B["Resultado primario sensible a un precio"]
+    B --> C{"Cae el precio o la cantidad"}
+    C -->|"Sí"| D["Déficit primario"]
+    D --> E["Mayor necesidad de financiamiento"]
+    E --> F{"Acreedores renuevan"}
+    F -->|"Sí, más caro"| G["Sube el diferencial interés-crecimiento"]
+    G --> H["Crece la razón de deuda"]
     H --> E
-    F -->|No| I[Crisis de liquidez]
-    I --> J[Emision o atrasos]
-    I --> K[Ajuste tributario o de gasto]
-    I --> L[Suspension de pagos]
-    J --> M[Inflacion y conflicto distributivo]
-    K --> N[Coste para una coalicion concreta]
+    F -->|"No"| I["Crisis de liquidez"]
+    I --> J["Emisión o atrasos"]
+    I --> K["Ajuste tributario o de gasto"]
+    I --> L["Suspensión de pagos"]
+    J --> M["Inflación y conflicto distributivo"]
+    K --> N["Costo para una coalición concreta"]
 ```
-
 ### Medición: qué se puede calcular con fuentes históricas
 
 Para el siglo XIX latinoamericano suelen existir memorias de Hacienda, leyes de presupuesto y cuentas de inversión, además de cotizaciones de bonos externos en la prensa financiera europea. Con ellas es posible construir un tablero razonable, con advertencias.
 
 El **perímetro** es la primera decisión. Gobierno central no es lo mismo que sector público: municipalidades, ferrocarriles fiscales, garantías a bancos hipotecarios o a empresas pueden contener obligaciones grandes. La **diferencia entre presupuesto y ejecución** es la segunda: la ley dice lo que se planeó. La **moneda** es la tercera: un fisco que recauda derechos en oro y paga sueldos en papel tiene una posición que cambia con el tipo de cambio de una manera que la suma en una sola unidad esconde. Y el **denominador** es la cuarta: la razón deuda/producto hereda todo el error de la serie de producto discutido en [C031](../B06-economia-historica-y-fragilidad-fiscal/C031-pib-productividad-y-nivel-de-vida.md). Para muchos años conviene usar como denominador alterno los ingresos ordinarios o las exportaciones, que se observan mejor.
 
-Un tablero mínimo para un Estado histórico contiene cinco indicadores: deuda sobre ingresos ordinarios; servicio de la deuda sobre ingresos ordinarios; resultado primario sobre ingresos; participación de la fuente tributaria principal; y diferencial de rendimiento de sus bonos frente a una referencia de bajo riesgo. Los cuatro primeros describen la posición; el quinto registra qué creían los acreedores, que es información distinta y puede estar equivocada.
+Un tablero mínimo para un Estado histórico, es decir, un conjunto de indicadores que se leen juntos, contiene cinco: deuda sobre ingresos ordinarios; servicio de la deuda sobre ingresos ordinarios; resultado primario sobre ingresos; participación de la fuente tributaria principal; y diferencial de rendimiento de sus bonos frente a una referencia de bajo riesgo (cuánto más pagaba por endeudarse que un Estado considerado seguro). Los cuatro primeros describen la posición; el quinto registra qué creían los acreedores, que es información distinta y puede estar equivocada.
 
 ### Variantes: tres maneras de ser frágil
 
@@ -145,11 +144,11 @@ Las tres se combinan. Un fisco con base concentrada que se endeuda en libras dur
 
 ### Controversia: ¿hay un umbral?
 
-En 2010, Carmen Reinhart y Kenneth Rogoff publicaron un análisis según el cual el crecimiento era notablemente menor cuando la deuda pública superaba el 90 % del producto (Reinhart y Rogoff, 2010). La cifra tuvo una vida política intensa en los debates sobre austeridad. Thomas Herndon, Michael Ash y Robert Pollin reexaminaron los datos y encontraron un error de hoja de cálculo, exclusiones de observaciones y una ponderación discutible; con esas cuestiones corregidas, la asociación seguía siendo negativa pero mucho más débil y sin un quiebre marcado en 90 % (Herndon, Ash y Pollin, 2014). Los autores originales reconocieron el error de planilla y defendieron la conclusión cualitativa.
+En 2010, Carmen Reinhart y Kenneth Rogoff publicaron un análisis según el cual el crecimiento era notablemente menor cuando la deuda pública superaba el 90 % del producto (Reinhart y Rogoff, 2010). La cifra tuvo una vida política intensa en los debates sobre austeridad. Thomas Herndon, Michael Ash y Robert Pollin reexaminaron los datos y encontraron un error de hoja de cálculo (una fórmula que dejaba fuera filas), exclusiones de observaciones y una ponderación discutible; con esas cuestiones corregidas, la asociación seguía siendo negativa pero mucho más débil y sin un quiebre marcado en 90 % (Herndon, Ash y Pollin, 2014). Los autores originales reconocieron el error de planilla y defendieron la conclusión cualitativa.
 
 El episodio enseña tres cosas. Que un umbral nítido obtenido con categorías gruesas merece una prueba de sensibilidad antes que un titular. Que la causalidad puede correr del bajo crecimiento a la deuda alta, algo que la propia identidad hace esperable. Y que la capacidad de sostener deuda depende de quién la debe, en qué moneda y con qué historial, de modo que un umbral común para Inglaterra en 1820 y Perú en 1875 carece de base.
 
-Una alternativa más defendible consiste en preguntar por la **reacción**. Henning Bohn propuso examinar si el superávit primario aumenta sistemáticamente cuando sube la razón de deuda, y mostró que así ocurrió en la historia fiscal estadounidense que estudió; esa respuesta es evidencia a favor de la sostenibilidad (Bohn, 1998). Para el historiador, la versión cualitativa es muy fértil: después de que sube la deuda, ¿logra el Estado crear o elevar impuestos? ¿A quién? ¿Cuánto tarda?
+Una alternativa más defendible es preguntar por la **reacción**: no a qué nivel de deuda se rompe todo, sino qué hace el Estado cuando la deuda sube. Henning Bohn propuso examinar, con la llamada función de reacción fiscal, si el superávit primario aumenta sistemáticamente cuando sube la razón de deuda, y mostró que así ocurrió en la historia fiscal estadounidense que estudió; esa respuesta es evidencia a favor de la sostenibilidad (Bohn, 1998). Para el historiador, la versión cualitativa es muy fértil: después de que sube la deuda, ¿logra el Estado crear o elevar impuestos? ¿A quién? ¿Cuánto tarda?
 
 ### Frontera: estrés fiscal como variable cliodinámica
 
@@ -159,7 +158,7 @@ Queda además una pregunta abierta de mecanismo. Los problemas fiscales se vuelv
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C035](../../assets/diagramas/clases/C035-ejemplo.svg)
+![Columnas de la razón deuda/producto: 40 %, 37,9 % en la bonanza y 56,7 % en la crisis, con el salto descompuesto en contracción del producto, depreciación, intereses y déficit primario.](../../assets/diagramas/clases/C035-ejemplo.svg)
 
 Una república **ficticia** llega a una crisis exportadora con deuda de 40 % del producto. Seguimos dos años. Todas las cifras son inventadas.
 
@@ -238,15 +237,13 @@ Para extender el ejercicio, haz que la tasa de interés suba con la razón de de
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** la contabilidad: los cambios en la razón de deuda se descomponen en intereses, crecimiento, resultado primario y ajustes stock-flujo. Y sostiene con firmeza que depreciaciones con deuda en moneda extranjera y contracciones del producto pueden elevar la razón de manera abrupta sin que medie una expansión del gasto.
+Lo más firme es la contabilidad: los cambios en la razón de deuda se descomponen en intereses, crecimiento, resultado primario y ajustes stock-flujo, y de ella se sigue que una depreciación con deuda en moneda extranjera, o una contracción del producto, puede elevar la razón de manera abrupta sin que medie una expansión del gasto.
 
-**Sostiene moderadamente** que la dependencia fiscal chilena del salitre fue una fuente mayor de vulnerabilidad en 1914-1932. La cronología, el peso tributario del nitrato y la magnitud de la caída son coherentes con esa lectura (Mamalakis, 1976; Cariola y Sunkel, 1982). El grado en que otra estructura tributaria habría evitado la suspensión de 1931, en medio de una crisis mundial que arrastró a gran parte de la región, es mucho menos seguro.
+Con menos seguridad se afirma que la dependencia fiscal chilena del salitre fue una fuente mayor de vulnerabilidad en 1914-1932. La cronología, el peso tributario del nitrato y la magnitud de la caída son coherentes con esa lectura (Mamalakis, 1976; Cariola y Sunkel, 1982). Lo que no sabemos es hasta qué punto otra estructura tributaria habría evitado la suspensión de 1931, en medio de una crisis mundial que arrastró a gran parte de la región. Algo parecido ocurre con la idea de que la credibilidad institucional y la capacidad de recaudación afectan el costo de endeudarse: el mecanismo tiene apoyo histórico amplio, aunque episodios concretos invocados a su favor, incluida la cronología inglesa de North y Weingast, se discuten.
 
-**Sostiene moderadamente** que la credibilidad institucional y la capacidad de recaudación afectan el costo de endeudarse. El mecanismo tiene apoyo histórico amplio, aunque episodios concretos invocados a su favor, incluida la cronología inglesa de North y Weingast, se discuten.
+Donde hay disputa abierta es en la relación causal entre deuda alta y crecimiento bajo, y en la existencia de no linealidades importantes, es decir, de puntos donde la relación cambia de golpe. También se discute cuánto del estrés fiscal observado antes de crisis políticas es causa de ellas y cuánto es anticipación de ellas por parte de acreedores y contribuyentes.
 
-**Es materia de debate** la relación causal entre deuda alta y crecimiento bajo, y la existencia de no linealidades importantes. También se discute cuánto del estrés fiscal observado antes de crisis políticas es causa de ellas y cuánto es anticipación de ellas por parte de acreedores y contribuyentes.
-
-**No sostiene** que exista un umbral universal de deuda peligrosa, que un superávit implique solidez ni que una suspensión de pagos demuestre mala fe o incapacidad administrativa. Tampoco sostiene la traslación directa de diagnósticos históricos a recomendaciones de política fiscal o de inversión actuales: esta clase enseña a leer episodios, y las decisiones contemporáneas requieren otra información y otras responsabilidades.
+Lo que la evidencia no permite concluir es que exista un umbral universal de deuda peligrosa, que un superávit implique solidez o que una suspensión de pagos demuestre mala fe o incapacidad administrativa. Tampoco autoriza a trasladar de forma directa diagnósticos históricos a recomendaciones de política fiscal o de inversión actuales: esta clase enseña a leer episodios, y las decisiones contemporáneas requieren otra información y otras responsabilidades.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -260,7 +257,7 @@ Finalmente, Chile ofrece también el reverso institucional posterior. Frente a l
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): diagnóstico fiscal de una década.** Elijan un Estado latinoamericano y una década entre 1850 y 1940. Con fuentes secundarias académicas y, si es posible, una fuente primaria digitalizada, construyan el tablero de cinco indicadores de la clase para al menos dos años. Para cada celda indiquen fuente, unidad y calidad; las celdas imposibles de llenar se declaran como tales. Escriban luego dos páginas con: tipo de fragilidad dominante, episodio de estrés que lo pondría a prueba y una explicación rival no fiscal de la inestabilidad posterior, si la hubo. Este taller es el ensayo del producto de cierre del bloque.
+**Taller: diagnóstico fiscal de una década.** Elige un Estado latinoamericano y una década entre 1850 y 1940. Con fuentes secundarias académicas y, si es posible, una fuente primaria digitalizada, construye el tablero de cinco indicadores de la clase para al menos dos años. Para cada celda indica fuente, unidad y calidad; las celdas imposibles de llenar se declaran como tales. Escribe luego dos páginas con: tipo de fragilidad dominante, episodio de estrés que lo pondría a prueba y una explicación rival no fiscal de la inestabilidad posterior, si la hubo. Este taller es el ensayo del producto de cierre del bloque. Si lo haces con otra persona, repártanse los años y discutan al final si ambos tableros cuentan la misma historia.
 
 **Ejercicio 1 (básico).** Un Estado ficticio tiene deuda de 60 % del producto, paga 6 % de interés nominal y su producto nominal crece 4 %. ¿Qué resultado primario estabiliza la razón?
 
@@ -323,9 +320,9 @@ La variable incorpora el desenlace: los derrocamientos con motivos financieros i
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Tu amiga cree que el fisco chileno de 1913 era sólido porque recaudaba mucho y casi no tenía déficit. Escribe cómo le responderías, usando estas preguntas como guía, y revisa después en la clase lo que no pudiste explicar:
 
-1. Deriva en tres líneas la ecuación de movimiento de la razón deuda/producto.
+1. Deriva, en tres líneas, la ecuación de movimiento de la razón deuda/producto.
 2. ¿Puede caer la razón de deuda con déficit primario? ¿Bajo qué condición?
 3. ¿Por qué el fisco chileno de 1913 podía ser frágil con recaudación alta?
 4. ¿Qué información añade la función de reacción de Bohn respecto de un umbral de deuda?
