@@ -6,8 +6,6 @@ M = json.loads((ROOT/"curriculum/manifest.json").read_text(encoding="utf-8"))
 _E = json.loads((ROOT/"curriculum/estado.json").read_text(encoding="utf-8"))
 PUB = _E["publicados"]; GUIAS = _E.get("guias", [])
 def write(p, t): (ROOT/p).write_text(t, encoding="utf-8")
-# Bloques cuyas clases ya tienen dibujos propios: su gráfico se muestra en el capítulo correspondiente.
-CON_DIBUJOS = {f"B{i:02}" for i in range(1, 9)}
 SECCIONES_ILUSTRADAS = {"caso": "## 🏛️ El caso del bloque", "origen": "## 🧭 De dónde viene el problema", "debate": "## ⚖️ Debates abiertos"}
 def ilustrar(bid, texto, clases):
     """Inserta los SVG propios del bloque bajo su sección y el de cada clase bajo su capítulo."""
@@ -16,8 +14,9 @@ def ilustrar(bid, texto, clases):
         if (ROOT/svg).exists():
             alt = re.search(r"<title>(.*?)</title>", (ROOT/svg).read_text(encoding="utf-8"), re.S)
             texto = texto.replace(titulo + "\n", f"{titulo}\n\n![{alt.group(1) if alt else titulo[3:]}](../../{svg})\n", 1)
-    if bid in CON_DIBUJOS:
-        for c in clases:
+    for c in clases:
+        # Solo se muestra el dibujo de la clase si ya es propio (no el de la antigua plantilla).
+        if "QUÉ LA SOSTIENE" not in (ROOT/f"assets/diagramas/clases/{c['id']}.svg").read_text(encoding="utf-8"):
             img = f"\n\n![{c['title']}, en un dibujo](../../assets/diagramas/clases/{c['id']}.svg)\n\n*[Abrir la clase {c['id']} completa →]({Path(c['path']).name})*"
             texto = re.sub(rf"^(### {c['id']} · .*)$", lambda m: m.group(1) + img, texto, count=1, flags=re.M)
     return texto

@@ -1,1 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 580" width="880" height="580" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Ejemplo trabajado de C086</title><defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs><rect x="0.5" y="0.5" width="879" height="579" rx="14" fill="#ffffff" stroke="#d7e0ea"/><rect x="20" y="18" width="840" height="66" rx="10" fill="#4f7a28" stroke="#4f7a28" stroke-width="1.5"/><text x="40" y="39" text-anchor="start" font-size="12" font-weight="600" fill="#ffffff">C086 · Ejemplo trabajado</text><text x="440" y="65" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Escribanos para una burocracia (datos ficticios)</text><rect x="70" y="108" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="136" r="18" fill="#4f7a28"/><text x="38" y="141" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text><text x="465" y="141" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Una epidemia deja 800 escribanos de los 1.000 necesarios</text><path d="M38 155 L38 181" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="182" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="210" r="18" fill="#4f7a28"/><text x="38" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text><text x="465" y="215" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Se corrige 80 % del déficit mirando información atrasada</text><path d="M38 229 L38 255" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="256" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="284" r="18" fill="#4f7a28"/><text x="38" y="289" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text><text x="465" y="289" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">A los veinte años hay 1.152: plétora de letrados</text><path d="M38 303 L38 329" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="330" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="358" r="18" fill="#4f7a28"/><text x="38" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text><text x="465" y="363" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">A los treinta y cinco años hay 890: nueva escasez</text><path d="M38 377 L38 403" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="404" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="432" r="18" fill="#4f7a28"/><text x="38" y="437" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">5</text><text x="465" y="437" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Descontar a quienes ya estudian elimina la oscilación</text><rect x="20" y="482" width="840" height="78" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="440" y="506" text-anchor="middle" font-size="11" font-weight="700" fill="#2e8b57">RESULTADO</text><text x="440" y="535" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">Un choque único generó un ciclo amortiguado de unos 32 años sin ninguna causa nueva</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 540" width="880" height="540" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Reino ficticio: tras morir 200 escribanos de golpe, la dotación pasa de 800 a 1.152 veinte años después y vuelve a caer a 890</title>
+<rect width="880" height="540" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42" font-size="22" fill="#3b2670" font-weight="700" text-anchor="middle">Murieron 200 escribanos. Veinte años después sobraban 152</text>
+<text x="440" y="67" font-size="12.5" fill="#5b6675" font-weight="400" text-anchor="middle">Reino ficticio que necesita 1.000 escribanos, tarda en formarlos y abre plazas sin contar a quienes ya estudian.</text>
+<path d="M95 270.0 H845" fill="none" stroke="#3b2670" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="6 4"/>
+<text x="95" y="262.0" font-size="12" fill="#3b2670" font-weight="600" text-anchor="start">1.000</text>
+<path d="M130 270.0 V382.0" fill="none" stroke="#c0602b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="130" cy="382.0" r="10" fill="#c0602b" stroke="none" stroke-width="1.5"/>
+<text x="130" y="412.0" font-size="13" fill="#c0602b" font-weight="700" text-anchor="middle">800</text>
+<text x="130" y="460" font-size="12" fill="#5b6675" font-weight="400" text-anchor="middle">0</text>
+<path d="M215 270.0 V382.0" fill="none" stroke="#c0602b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="215" cy="382.0" r="10" fill="#c0602b" stroke="none" stroke-width="1.5"/>
+<text x="215" y="412.0" font-size="13" fill="#c0602b" font-weight="700" text-anchor="middle">800</text>
+<text x="215" y="460" font-size="12" fill="#5b6675" font-weight="400" text-anchor="middle">5</text>
+<path d="M300 270.0 V292.4" fill="none" stroke="#c0602b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="300" cy="292.4" r="10" fill="#c0602b" stroke="none" stroke-width="1.5"/>
+<text x="300" y="322.4" font-size="13" fill="#c0602b" font-weight="700" text-anchor="middle">960</text>
+<text x="300" y="460" font-size="12" fill="#5b6675" font-weight="400" text-anchor="middle">10</text>
+<path d="M385 270.0 V202.8" fill="none" stroke="#1f6f8b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="385" cy="202.8" r="10" fill="#1f6f8b" stroke="none" stroke-width="1.5"/>
+<text x="385" y="182.8" font-size="13" fill="#1f6f8b" font-weight="700" text-anchor="middle">1.120</text>
+<text x="385" y="460" font-size="12" fill="#5b6675" font-weight="400" text-anchor="middle">15</text>
+<path d="M470 270.0 V184.88" fill="none" stroke="#1f6f8b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="470" cy="184.88" r="10" fill="#1f6f8b" stroke="none" stroke-width="1.5"/>
+<text x="470" y="164.88" font-size="13" fill="#1f6f8b" font-weight="700" text-anchor="middle">1.152</text>
+<text x="470" y="460" font-size="12" fill="#5b6675" font-weight="400" text-anchor="middle">20</text>
+<path d="M555 270.0 V238.64" fill="none" stroke="#1f6f8b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="555" cy="238.64" r="10" fill="#1f6f8b" stroke="none" stroke-width="1.5"/>
+<text x="555" y="218.64" font-size="13" fill="#1f6f8b" font-weight="700" text-anchor="middle">1.056</text>
+<text x="555" y="460" font-size="12" fill="#5b6675" font-weight="400" text-anchor="middle">25</text>
+<path d="M640 270.0 V306.96" fill="none" stroke="#c0602b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="640" cy="306.96" r="10" fill="#c0602b" stroke="none" stroke-width="1.5"/>
+<text x="640" y="336.96" font-size="13" fill="#c0602b" font-weight="700" text-anchor="middle">934</text>
+<text x="640" y="460" font-size="12" fill="#5b6675" font-weight="400" text-anchor="middle">30</text>
+<path d="M725 270.0 V331.6" fill="none" stroke="#c0602b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="725" cy="331.6" r="10" fill="#c0602b" stroke="none" stroke-width="1.5"/>
+<text x="725" y="361.6" font-size="13" fill="#c0602b" font-weight="700" text-anchor="middle">890</text>
+<text x="725" y="460" font-size="12" fill="#5b6675" font-weight="400" text-anchor="middle">35</text>
+<path d="M810 270.0 V302.48" fill="none" stroke="#c0602b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" opacity="1"/>
+<circle cx="810" cy="302.48" r="10" fill="#c0602b" stroke="none" stroke-width="1.5"/>
+<text x="810" y="332.48" font-size="13" fill="#c0602b" font-weight="700" text-anchor="middle">942</text>
+<text x="810" y="460" font-size="12" fill="#5b6675" font-weight="400" text-anchor="middle">40</text>
+<text x="470" y="481" font-size="12" fill="#5b6675" font-weight="400" text-anchor="middle">años desde la epidemia</text>
+<text x="172.5" y="230.0" font-size="12" fill="#1f2a37" font-weight="600" text-anchor="middle" font-style="italic">«faltan escribanos»</text>
+<text x="470" y="144.88" font-size="12" fill="#1f2a37" font-weight="600" text-anchor="middle" font-style="italic">«letrados sin oficio»</text>
+<text x="725" y="386.6" font-size="12" fill="#1f2a37" font-weight="600" text-anchor="middle" font-style="italic">«decaen los estudios»</text>
+<text x="716.5" y="120" font-size="13" fill="#c0602b" font-weight="700" text-anchor="middle">faltan</text>
+<circle cx="681.5" cy="115" r="8" fill="#c0602b" stroke="none" stroke-width="1.5"/>
+<text x="716.5" y="145" font-size="13" fill="#1f6f8b" font-weight="700" text-anchor="middle">sobran</text>
+<circle cx="681.5" cy="140" r="8" fill="#1f6f8b" stroke="none" stroke-width="1.5"/>
+<rect x="35" y="492" width="810" height="38" rx="12" fill="#3b2670" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="440" y="516.0" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle">Tres cronistas darían tres causas. Era el eco de una sola epidemia.</text>
+</svg>

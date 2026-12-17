@@ -11,7 +11,7 @@
 > **Bloque:** [B09 · Dinámica de sistemas y simulación](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `EXPLORATORIA` — la matemática de los modelos depredador-presa está establecida; su aplicación a la interacción entre población, Estado e inestabilidad en sociedades históricas es una familia de hipótesis con apoyo parcial y rivales serios.
 
-![Mapa de la clase C085](../../assets/diagramas/clases/C085.svg)
+![Rueda de cuatro fases entre campesinos y recaudadores: muchos campesinos alimentan al aparato fiscal, el aparato los reduce, se achica sin ellos y los campos se repueblan](../../assets/diagramas/clases/C085.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,13 +37,11 @@ Ahora traslada la pregunta. Supón que alguien sostiene que campesinos y Estado 
 
 ## 🎯 Propósito
 
-Dos ecuaciones escritas hace un siglo para explicar fluctuaciones de poblaciones animales se han convertido en la plantilla de una parte considerable de la modelación cliodinámica. La idea es atractiva: una variable crece por sí sola, otra crece a costa de la primera, y de esa dependencia asimétrica salen oscilaciones en las que cada auge prepara la caída siguiente. Cámbiense conejos por campesinos y zorros por recaudadores, o población por inestabilidad, y aparece un candidato a teoría de los ciclos políticos de larga duración.
+Fíjate en lo que hizo Volterra, porque es el estándar con el que vamos a medir todo lo demás: no dijo «mi modelo oscila y los peces también». Dijo qué debía pasar si alguien dejaba de pescar, y la respuesta iba contra el sentido común. Si ya escribiste qué predice la versión campesina para una epidemia, tienes en la mano una apuesta del mismo tipo.
 
-La analogía es fértil y resbaladiza. Es fértil porque genera predicciones precisas, entre ellas un desfase característico entre las dos series. Es resbaladiza porque un Estado no es una especie, porque el modelo clásico tiene propiedades matemáticas muy particulares que desaparecen con cualquier modificación razonable y porque dos series con ciclos desfasados pueden producirse de muchas otras maneras.
+Esas dos ecuaciones llevan un siglo migrando de la biología a la historia. Se cambian conejos por campesinos y zorros por recaudadores, o población por violencia interna, y aparece un candidato a teoría de los ciclos políticos largos, con períodos seculares que salen de tasas anuales modestísimas. Es una analogía fértil y resbalosa. Un Estado también protege a quienes le pagan, el ciclo perpetuo del modelo clásico se deshace con solo admitir que la tierra es finita y dos curvas que suben y bajan desfasadas pueden estar siguiendo a una tercera sin tocarse jamás.
 
-La decisión de investigación que esta clase habilita es: **evaluar si un argumento de interacción cíclica entre población y Estado, o entre población e inestabilidad, está bien especificado como modelo depredador-presa, qué predicciones distintivas hace y qué evidencia lo separaría de sus rivales**. Al terminar deberías poder derivar el equilibrio y el desfase de Lotka-Volterra, mostrar por qué sus órbitas son estructuralmente frágiles, construir una variante población-Estado con supuestos defendibles, simularla y redactar un diseño de contraste que no se conforme con que dos curvas suban y bajen.
-
-Dentro del caso del bloque, esta clase ofrece la segunda familia de modelos de ciclo secular, para que el de [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md) tenga competencia.
+Por eso la clase va en dos direcciones. Primero te deja construir: equilibrio, período, desfase y una variante población-Estado con unidades que puedas defender. Después te hace desconfiar: qué cambia si el Estado protege, qué pasa al añadir tierra finita y qué diseño de contraste podría dejar mal a tu modelo. El ciclo de [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md) va a tener, por fin, un competidor.
 
 ## 📋 Resultados de aprendizaje
 
@@ -115,14 +113,14 @@ El diagrama ordena las tres y sus predicciones distintivas.
 
 ```mermaid
 flowchart TD
-    A[Oscilacion conjunta de poblacion y otra variable] --> B{Cual es la segunda variable}
-    B -->|Aparato fiscal| C{Reduce el aparato alguna perdida de los productores}
+    A[Oscilación conjunta de población y otra variable] --> B{"¿Cuál es la segunda variable?"}
+    B -->|Aparato fiscal| C{"¿Reduce el aparato alguna pérdida de los productores?"}
     C -->|No| D[Estado extractivo]
-    C -->|Si| E[Estado protector]
-    B -->|Violencia interna| F[Poblacion e inestabilidad]
-    D --> G[Prediccion: reducir el aparato eleva la poblacion]
-    E --> H[Prediccion: reducir el aparato la eleva o la hunde segun el nivel]
-    F --> I[Prediccion: la inestabilidad sigue con retraso y precede a la caida]
+    C -->|Sí| E[Estado protector]
+    B -->|Violencia interna| F[Población e inestabilidad]
+    D --> G["Predicción: reducir el aparato eleva la población"]
+    E --> H["Predicción: reducir el aparato la eleva o la hunde según el nivel"]
+    F --> I["Predicción: la inestabilidad sigue con retraso y precede a la caída"]
     G --> J[Contraste con intervenciones externas]
     H --> J
     I --> J
@@ -152,7 +150,7 @@ La teoría estructural-demográfica contemporánea no es un modelo depredador-pr
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C085](../../assets/diagramas/clases/C085-ejemplo.svg)
+![Barras antes y después de una peste sostenida en el modelo ficticio: el promedio de campesinos sube de 500.000 a 600.000 y el de agentes fiscales baja de 2.000 a 1.500](../../assets/diagramas/clases/C085-ejemplo.svg)
 
 Trabajemos la variante extractiva con números **ficticios**. Sea $x$ la población campesina en cientos de miles y $y$ el aparato recaudador en miles de agentes:
 
@@ -270,7 +268,7 @@ Un proyecto viable para este programa sería modesto y verificable: elegir una p
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): el diseño discriminante.** Cada grupo recibe o elige una afirmación historiográfica que vincule de manera cíclica población y capacidad estatal o población y violencia interna en una región. Produce: la clasificación de la afirmación en una de las tres traducciones políticas; las dos ecuaciones correspondientes con unidades; el equilibrio y su tipo para un juego de parámetros declarado; una predicción sobre una intervención externa identificable en la historia de esa región; un modelo rival con causa común; y una tabla de tres columnas —serie requerida, predicción del modelo de interacción, predicción del rival— con al menos cuatro filas. La defensa dura diez minutos y otro grupo debe intentar mostrar que alguna fila no discrimina.
+**Taller: un diseño que pueda perder.** Elige una afirmación de algún historiador que vincule en ciclos la población con la capacidad del Estado, o la población con la violencia interna, en una región que conozcas. Decide a cuál de las tres traducciones políticas corresponde, escribe las dos ecuaciones con unidades y calcula el equilibrio y su tipo para unos parámetros que declares. Busca en la historia de esa región una intervención externa identificable y di qué predice tu modelo para ella. Después construye un rival con causa común y arma una tabla de tres columnas (serie requerida, predicción de la interacción, predicción del rival) con al menos cuatro filas. Revisa fila por fila si de verdad discrimina. Si lo haces con otras personas, pídeles que ataquen esa tabla.
 
 **Ejercicio 1 (básico).** Para $dx/dt=0{,}06x-0{,}03xy$ y $dy/dt=0{,}015xy-0{,}06y$, calcula el equilibrio de coexistencia y el período de las oscilaciones pequeñas.
 
@@ -333,7 +331,7 @@ El extractivo clásico predice que la población crecerá más deprisa (o caerá
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Volterra se jugó su modelo en una predicción sobre la pesca. Comprueba si podrías jugarte el tuyo, respondiendo esto de memoria:
 
 1. ¿Por qué suspender la pesca favoreció a los depredadores en el modelo de Volterra?
 2. ¿Qué le ocurre al centro del modelo clásico cuando se añade un término $-ex^2$, y por qué importa para la historia agraria?

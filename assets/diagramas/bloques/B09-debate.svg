@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 580" width="880" height="580" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Cinco debates abiertos del bloque: si la historia tiene reglas estables, para qué sirve un modelo no validable, cuánta complejidad usar, qué hacer con modelos que ajustan igual y si es legítima la alerta temprana</title>
+<rect width="880" height="580" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42" font-size="22" fill="#3b2670" font-weight="700" text-anchor="middle">Cinco cuerdas tirando desde lados opuestos</text>
+<text x="440" y="67" font-size="12.5" fill="#5b6675" font-weight="400" text-anchor="middle">En cada fila: la pregunta al centro y lo que sostiene cada lado.</text>
+<path d="M295 128 H585" fill="none" stroke="#b7a58a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="10 4"/>
+<polygon points="296.0,128.0 304.1,131.9 304.1,124.1" fill="#1f6f8b"/>
+<polygon points="584.0,128.0 575.9,124.1 575.9,131.9" fill="#c0602b"/>
+<rect x="345" y="107" width="190" height="42" rx="21" fill="#f1ecfb" stroke="#3b2670" stroke-width="1.5" opacity="1"/>
+<text x="440" y="133" font-size="13" fill="#3b2670" font-weight="700" text-anchor="middle">¿hay reglas estables?</text>
+<text x="285" y="125" font-size="13" fill="#1f6f8b" font-weight="600" text-anchor="end">En sociedades agrarias</text>
+<text x="285" y="143" font-size="13" fill="#1f6f8b" font-weight="600" text-anchor="end">hay regularidades que duran</text>
+<text x="595" y="125" font-size="13" fill="#c0602b" font-weight="600" text-anchor="start">La gente aprende</text>
+<text x="595" y="143" font-size="13" fill="#c0602b" font-weight="600" text-anchor="start">y cambia las reglas</text>
+<path d="M295 206 H585" fill="none" stroke="#b7a58a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="10 4"/>
+<polygon points="296.0,206.0 304.1,209.9 304.1,202.1" fill="#1f6f8b"/>
+<polygon points="584.0,206.0 575.9,202.1 575.9,209.9" fill="#c0602b"/>
+<rect x="345" y="185" width="190" height="42" rx="21" fill="#f1ecfb" stroke="#3b2670" stroke-width="1.5" opacity="1"/>
+<text x="440" y="211" font-size="13" fill="#3b2670" font-weight="700" text-anchor="middle">¿sirve sin validar?</text>
+<text x="285" y="203" font-size="13" fill="#1f6f8b" font-weight="600" text-anchor="end">Sí: destapa argumentos</text>
+<text x="285" y="221" font-size="13" fill="#1f6f8b" font-weight="600" text-anchor="end">incoherentes</text>
+<text x="595" y="203" font-size="13" fill="#c0602b" font-weight="600" text-anchor="start">Cómodo: lo blinda</text>
+<text x="595" y="221" font-size="13" fill="#c0602b" font-weight="600" text-anchor="start">contra la refutación</text>
+<path d="M295 284 H585" fill="none" stroke="#b7a58a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="10 4"/>
+<polygon points="296.0,284.0 304.1,287.9 304.1,280.1" fill="#1f6f8b"/>
+<polygon points="584.0,284.0 575.9,280.1 575.9,287.9" fill="#c0602b"/>
+<rect x="345" y="263" width="190" height="42" rx="21" fill="#f1ecfb" stroke="#3b2670" stroke-width="1.5" opacity="1"/>
+<text x="440" y="289" font-size="13" fill="#3b2670" font-weight="700" text-anchor="middle">¿cuán complejo?</text>
+<text x="285" y="281" font-size="13" fill="#1f6f8b" font-weight="600" text-anchor="end">Mínimo: se ve qué</text>
+<text x="285" y="299" font-size="13" fill="#1f6f8b" font-weight="600" text-anchor="end">mecanismo hace qué</text>
+<text x="595" y="281" font-size="13" fill="#c0602b" font-weight="600" text-anchor="start">Grande: incluye lo que</text>
+<text x="595" y="299" font-size="13" fill="#c0602b" font-weight="600" text-anchor="start">el especialista exige</text>
+<path d="M295 362 H585" fill="none" stroke="#b7a58a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="10 4"/>
+<polygon points="296.0,362.0 304.1,365.9 304.1,358.1" fill="#1f6f8b"/>
+<polygon points="584.0,362.0 575.9,358.1 575.9,365.9" fill="#c0602b"/>
+<rect x="345" y="341" width="190" height="42" rx="21" fill="#f1ecfb" stroke="#3b2670" stroke-width="1.5" opacity="1"/>
+<text x="440" y="367" font-size="13" fill="#3b2670" font-weight="700" text-anchor="middle">¿y si muchos ajustan?</text>
+<text x="285" y="359" font-size="13" fill="#1f6f8b" font-weight="600" text-anchor="end">Beven: trabajar con</text>
+<text x="285" y="377" font-size="13" fill="#1f6f8b" font-weight="600" text-anchor="end">todos los aceptables</text>
+<text x="595" y="359" font-size="13" fill="#c0602b" font-weight="600" text-anchor="start">Sus críticos: «aceptable»</text>
+<text x="595" y="377" font-size="13" fill="#c0602b" font-weight="600" text-anchor="start">puede ser subjetivo</text>
+<path d="M295 440 H585" fill="none" stroke="#b7a58a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" opacity="1" stroke-dasharray="10 4"/>
+<polygon points="296.0,440.0 304.1,443.9 304.1,436.1" fill="#1f6f8b"/>
+<polygon points="584.0,440.0 575.9,436.1 575.9,443.9" fill="#c0602b"/>
+<rect x="345" y="419" width="190" height="42" rx="21" fill="#f1ecfb" stroke="#3b2670" stroke-width="1.5" opacity="1"/>
+<text x="440" y="445" font-size="13" fill="#3b2670" font-weight="700" text-anchor="middle">¿alertar de crisis?</text>
+<text x="285" y="437" font-size="13" fill="#1f6f8b" font-weight="600" text-anchor="end">Un aviso imperfecto</text>
+<text x="285" y="455" font-size="13" fill="#1f6f8b" font-weight="600" text-anchor="end">permite prevenir</text>
+<text x="595" y="437" font-size="13" fill="#c0602b" font-weight="600" text-anchor="start">Falsas alarmas y</text>
+<text x="595" y="455" font-size="13" fill="#c0602b" font-weight="600" text-anchor="start">represión preventiva</text>
+<rect x="35" y="515" width="810" height="46" rx="12" fill="#3b2670" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="440" y="543.0" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle">Ninguna cuerda se corta con más cómputo. La última, además, es un desacuerdo ético.</text>
+</svg>

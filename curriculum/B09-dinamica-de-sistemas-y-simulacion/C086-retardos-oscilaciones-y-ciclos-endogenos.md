@@ -11,7 +11,7 @@
 > **Bloque:** [B09 · Dinámica de sistemas y simulación](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — que los retardos en la retroalimentación pueden generar oscilaciones está demostrado; que los ciclos sociales de larga duración observados sean endógenos, o siquiera ciclos, sigue en discusión.
 
-![Mapa de la clase C086](../../assets/diagramas/clases/C086.svg)
+![Escena de una ducha con cañería larga: el agua caliente ya viene en camino mientras la persona, bajo el agua fría, decide abrir más la llave](../../assets/diagramas/clases/C086.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Ese último detalle es el que interesa a un historiador. **Los actores dentro de
 
 ## 🎯 Propósito
 
-En [C085](../B09-dinamica-de-sistemas-y-simulacion/C085-depredador-presa-y-modelos-de-poblacion-y-estado.md) quedó planteado un problema: el modelo depredador-presa deja de oscilar en cuanto se le añade tierra finita. Sin embargo, muchas series históricas parecen subir y bajar de manera recurrente. Una de las respuestas más generales es el retardo. Cuando la corrección de un desequilibrio se decide con información vieja, o tarda en surtir efecto, el sistema sigue empujando en la misma dirección después de haber llegado a donde debía, se pasa, corrige en exceso hacia el otro lado y vuelve a pasarse.
+Con el calefón nadie necesita que le demuestren nada: corregir en la dirección correcta, pero tarde, produce agua hirviendo y agua helada por turnos. Lo que cuesta es reconocer la misma escena cuando la cañería mide veinte años y quien gira la llave es una universidad, una corona o un mercado de granos.
 
-Esta clase estudia ese mecanismo en sus tres escalas. En la más simple, una ecuación con un retardo y un umbral exacto a partir del cual aparecen ciclos sostenidos. En la intermedia, cadenas de demoras como la maduración de una cohorte o la formación de una élite. En la más incómoda, la posibilidad de que los ciclos que creemos ver sean el producto de choques aleatorios pasados por un sistema con memoria, o por nuestras propias técnicas de suavizado.
+Aquí se resuelve algo que quedó pendiente en [C085](../B09-dinamica-de-sistemas-y-simulacion/C085-depredador-presa-y-modelos-de-poblacion-y-estado.md). El modelo depredador-presa dejaba de oscilar apenas le poníamos tierra finita, y sin embargo muchas series históricas parecen subir y bajar una y otra vez. El retardo es una de las respuestas más generales que hay. Vas a verla primero en un reino que pierde doscientos escribanos en una epidemia y que, sin que nada más ocurra, veinte años después está quejándose de que sobran letrados. Luego en una ecuación con un umbral exacto a partir del cual el ciclo se sostiene solo.
 
-La decisión de investigación que esta clase habilita es: **ante una serie histórica que parece cíclica, decidir qué evidencia permitiría atribuir la oscilación a un retardo endógeno, a una oscilación amortiguada excitada por choques, a un forzante externo periódico o a un artefacto del procesamiento**. Al terminar deberías poder calcular cuándo un retardo desestabiliza un equilibrio, simular ecuaciones con retardo, fabricar un ciclo falso con una media móvil y escribir un informe que diga cuántos ciclos independientes contienen realmente los datos.
+Y después viene la parte antipática, que es la que te va a ahorrar más errores. El ojo encuentra ciclos en cualquier serie suavizada, una media móvil puede fabricarlos a partir de ruido puro y seis siglos de datos contienen poquísimos ciclos seculares independientes. Así que la meta es doble: poder calcular si un retardo alcanza para producir la oscilación que se le atribuye, y poder decir de una serie que parece cíclica si apunta a un mecanismo interno, a choques, a un reloj externo o a tu propio filtro.
 
 ## 📋 Resultados de aprendizaje
 
@@ -135,16 +135,16 @@ La consecuencia para la historia es severa. Muchas series de larga duración se 
 
 ```mermaid
 flowchart TD
-    A[Serie de apariencia ciclica] --> B{Aparece en la serie sin suavizar}
+    A[Serie de apariencia cíclica] --> B{"¿Aparece en la serie sin suavizar?"}
     B -->|No| C[Posible artefacto de filtrado]
-    B -->|Si| D{Existe un forzante externo con ese periodo}
-    D -->|Si, y coincide la fase| E[Ciclo forzado]
-    D -->|No| F{La fase se mantiene entre ciclos}
-    F -->|Se desplaza y la amplitud varia mucho| G[Oscilacion excitada por choques]
-    F -->|Amplitud estable y recuperacion tras golpes| H[Candidato a ciclo endogeno]
-    H --> I{Se observa el retardo propuesto por separado}
-    I -->|Si, con magnitud suficiente| J[Hipotesis endogena con apoyo]
-    I -->|No| K[Hipotesis endogena sin mecanismo demostrado]
+    B -->|Sí| D{"¿Existe un forzante externo con ese período?"}
+    D -->|Sí, y coincide la fase| E[Ciclo forzado]
+    D -->|No| F{"¿La fase se mantiene entre ciclos?"}
+    F -->|Se desplaza y la amplitud varía mucho| G[Oscilación excitada por choques]
+    F -->|Amplitud estable y recuperación tras golpes| H[Candidato a ciclo endógeno]
+    H --> I{"¿Se observa el retardo propuesto por separado?"}
+    I -->|Sí, con magnitud suficiente| J[Hipótesis endógena con apoyo]
+    I -->|No| K[Hipótesis endógena sin mecanismo demostrado]
 ```
 
 Cada rama exige evidencia distinta. El **ciclo forzado** se contrasta con la historia independiente del forzante. La **oscilación excitada** se reconoce por la deriva de fase: predecir el próximo máximo se vuelve rápidamente imposible. El **ciclo endógeno** predice recuperación de la amplitud tras perturbaciones. Y en todos los casos la hipótesis de retardo tiene una predicción auxiliar barata: el retardo debe poder medirse aparte, en la edad de acceso a cargos, en la duración de las carreras, en los plazos de la deuda.
@@ -155,7 +155,7 @@ Un último punto de medición. Una serie anual de 800 años tiene 800 filas. Si 
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C086](../../assets/diagramas/clases/C086-ejemplo.svg)
+![Escribanos en servicio cada cinco años en el reino ficticio: tras caer a 800 por una epidemia suben a 1.152 a los veinte años y vuelven a caer a 890](../../assets/diagramas/clases/C086-ejemplo.svg)
 
 Un reino **ficticio** forma escribanos para su administración. Necesita 1.000 en servicio. Formar a uno toma dos quinquenios, y las autoridades deciden cada quinquenio cuántas plazas de estudio abrir mirando el déficit o excedente de escribanos en ese momento, sin descontar a quienes ya están estudiando. Sea $z_t$ la desviación respecto de 1.000 y $k$ la fracción del déficit que se manda a formar. Para mantener la aritmética corta, representamos la demora total con la recurrencia de un período adicional:
 
@@ -284,7 +284,7 @@ La educación superior ofrece un paralelo directo con los escribanos. La expansi
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): informe de periodicidad.** Cada pareja toma una serie larga publicada para una región latinoamericana, o una serie **sintética** entregada en clase, de la que se afirme o pueda afirmarse que es cíclica. Entrega cuatro páginas: la serie sin suavizar y suavizada con dos ventanas; el número de ciclos completos que contiene; el recorrido por el diagrama de cuatro hipótesis; un retardo candidato con su magnitud estimada a partir de evidencia independiente de la serie y el cálculo de servilleta de si alcanza para producir la conducta; y una predicción sobre un eslabón intermedio. La última frase debe empezar con «Cambiaríamos de opinión si».
+**Taller: ¿esto es un ciclo?** Consigue una serie larga publicada de alguna región latinoamericana de la que se diga que es cíclica (o genera una **sintética** con el código de la clase, sin mirar la semilla). Grafícala sin suavizar y luego con dos ventanas distintas, y cuenta cuántos ciclos completos contiene de verdad. Recorre las cuatro hipótesis del diagrama, propón un retardo, estima su magnitud con evidencia que no sea la propia serie y haz la cuenta de servilleta para ver si alcanza. Termina con una predicción sobre un eslabón intermedio y con una última frase que empiece por «Cambiaría de opinión si». Si lo haces con otras personas, pásenles la serie antes de contarles qué creen ver.
 
 **Ejercicio 1 (básico).** Para $z_{t+1}=z_t-kz_{t-1}$, clasifica la conducta con $k=0{,}15$, $k=0{,}5$ y $k=1{,}3$.
 
@@ -347,7 +347,7 @@ En un ciclo endógeno con ruido moderado, la separación entre máximos fluctúa
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+La próxima vez que te duches, repasa mentalmente la clase. Y antes de eso, fíjate si puedes contestar:
 
 1. ¿Por qué un actor que corrige en la dirección correcta puede generar oscilaciones?
 2. ¿Qué distingue un ciclo límite de una oscilación excitada, y qué observarías si cesaran los choques?

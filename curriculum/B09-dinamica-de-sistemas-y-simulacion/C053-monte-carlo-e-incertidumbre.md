@@ -11,7 +11,7 @@
 > **Bloque:** [B09 · Dinámica de sistemas y simulación](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — la propagación de incertidumbre por muestreo y el análisis de sensibilidad global son técnicas consolidadas; la credibilidad de sus resultados está acotada por la de las distribuciones de entrada, que en historia suelen ser juicios.
 
-![Mapa de la clase C053](../../assets/diagramas/clases/C053.svg)
+![Abanico de trayectorias de un tesoro ficticio: la línea central se agota en seis años, pero dentro de los rangos admitidos puede agotarse en 1,9 o durar 22,5](../../assets/diagramas/clases/C053.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,13 +37,11 @@ Fíjate en qué cambia la pregunta útil. Ya no es cuántos años resistía el t
 
 ## 🎯 Propósito
 
-Un modelo dinámico recibe números y devuelve números. Cuando los números que recibe se conocen mal —una tasa de crecimiento que podría ser la mitad o el doble, una población inicial reconstruida a partir de un padrón incompleto, una elasticidad tomada de otro país— devolver una sola trayectoria es afirmar más de lo que se sabe. La línea única en el gráfico es el modo más común de mentir sin decir nada falso.
+«La provincia podía sostenerse seis años» no contiene ningún error de cálculo. Seiscientos dividido por cien es seis. Lo que hace daño es lo que la frase calla: que con los mismos documentos, leídos con la prudencia que los propios autores admiten, el tesoro podía vaciarse en menos de dos años o durar más de veinte.
 
-El método de Monte Carlo ofrece una respuesta directa: describir cada entrada incierta con una distribución, sortear muchas combinaciones, correr el modelo con cada una y describir la colección de resultados. La idea es tan simple que se programa en quince líneas. Lo difícil está alrededor: qué distribuciones usar, qué correlaciones respetar, cuántas corridas bastan, cómo resumir sin borrar lo importante y qué significa —y qué no significa— la banda que aparece en el gráfico.
+El remedio es casi decepcionante de simple. En vez de elegir un valor para cada cosa que conoces mal, escribes el rango, sorteas una combinación, corres el modelo y repites miles de veces. Eso es Monte Carlo, y cabe en quince líneas. Lo interesante está alrededor: de dónde sacas los rangos, qué entradas se mueven juntas, cuántas corridas bastan, por qué el promedio puede no parecerse a ningún mundo posible y qué significa de verdad la banda sombreada que vas a ver en tantos artículos.
 
-La decisión de investigación que esta clase habilita es: **determinar si la conclusión de un modelo sobrevive a la incertidumbre razonable sobre sus entradas y, si no sobrevive, identificar qué entrada convendría medir mejor**. Al terminar deberías poder diseñar un experimento de Monte Carlo para un modelo de pocas variables, informar cuantiles con su error de muestreo, distinguir incertidumbre paramétrica de estructural, ordenar parámetros por su contribución a la varianza del resultado y escribir la leyenda honesta de un gráfico con bandas.
-
-En el caso del bloque, este es el momento de preguntarle al modelo de ciclo secular cuánto de lo que dice depende de números que inventamos en [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md).
+Antes de soltar al computador resolverás una versión con nueve combinaciones que se enumeran en una servilleta, para que sepas qué está haciendo cuando lo haga él. Y terminarás con la pregunta que más le sirve a alguien que trabaja con archivos: si solo pudieras pasar un mes buscando un documento, ¿cuál de tus números inciertos conviene ir a medir? Es también lo que le debemos al modelo de [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md), que hasta ahora ha corrido con cifras que inventamos nosotros.
 
 ## 📋 Resultados de aprendizaje
 
@@ -99,18 +97,18 @@ Un experimento de Monte Carlo defendible resuelve, por escrito y antes de correr
 
 ```mermaid
 flowchart TD
-    A[1. Fijar la pregunta y la salida de interes] --> B[2. Listar entradas inciertas]
+    A[1. Fijar la pregunta y la salida de interés] --> B[2. Listar entradas inciertas]
     B --> C[3. Asignar distribuciones con su procedencia]
     C --> D[4. Declarar correlaciones y restricciones]
-    D --> E[5. Elegir muestreo, semilla y numero de corridas]
+    D --> E["5. Elegir muestreo, semilla y número de corridas"]
     E --> F[Correr el modelo]
-    F --> G[6. Resumir: cuantiles, probabilidades, sensibilidad]
-    G --> H{Cambia la conclusion con otras distribuciones razonables}
-    H -->|Si| I[La conclusion depende del juicio de entrada: decirlo]
-    H -->|No| J[La conclusion es robusta a esa incertidumbre]
-    J --> K{Cambia con otra estructura razonable}
+    F --> G["6. Resumir: cuantiles, probabilidades, sensibilidad"]
+    G --> H{"¿Cambia la conclusión con otras distribuciones razonables?"}
+    H -->|Sí| I["La conclusión depende del juicio de entrada: decirlo"]
+    H -->|No| J[La conclusión es robusta a esa incertidumbre]
+    J --> K{"¿Cambia con otra estructura razonable?"}
     I --> K
-    K -->|Si| L[Informar modelos en paralelo]
+    K -->|Sí| L[Informar modelos en paralelo]
     K -->|No| M[Informar con alcance acotado]
 ```
 
@@ -154,7 +152,7 @@ Hay además una trampa gráfica. Una banda de cuantiles calculados año por año
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C053](../../assets/diagramas/clases/C053-ejemplo.svg)
+![Matriz con las nueve combinaciones de reservas y déficit del ejemplo: duraciones de 2 a 18 años, con dos casillas en las que el tesoro no alcanza a esperar el auxilio](../../assets/diagramas/clases/C053-ejemplo.svg)
 
 Resolvamos a mano una versión discreta del caso de apertura, **ficticia**, lo bastante pequeña como para enumerar todas las combinaciones. Así veremos qué hace Monte Carlo antes de dejarle hacerlo.
 
@@ -274,7 +272,7 @@ Hay también un uso cívico. En Chile, el riesgo sísmico, la sequía prolongada
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de cuatro): elicitación y propagación.** Cada grupo toma el modelo de dos stocks producido en [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md) y sigue tres fases. En la primera, de 35 minutos, cada integrante escribe por separado, sin conversar, su mínimo, su máximo y su valor más plausible para tres parámetros, con una frase de justificación. En la segunda, de 45 minutos, comparan, discuten las discrepancias mayores, acuerdan distribuciones y registran los desacuerdos que persistan. En la tercera, de 40 minutos, propagan con mil corridas, estiman índices de primer orden y repiten el experimento con las distribuciones del integrante más discrepante. El entregable es una página con un gráfico, su leyenda y un párrafo titulado «Qué iríamos a buscar al archivo».
+**Taller: ponle dudas a tu modelo.** Toma el modelo de dos stocks de [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md). Antes de correr nada, escribe para tres parámetros tu mínimo, tu máximo y tu valor más plausible, con una frase que justifique cada rango, y guárdalos con fecha. Después adopta el papel de un colega desconfiado y escribe otros rangos que también podrías defender. Propaga ambos juegos con mil corridas, estima los índices de primer orden y compara qué conclusiones aguantan el cambio. Entrega una página: un gráfico, su leyenda honesta y un párrafo titulado «Qué iría a buscar al archivo». Si lo haces con otras personas, pidan a cada una sus rangos por separado antes de conversar; la discrepancia inicial es un dato.
 
 **Ejercicio 1 (básico).** Se estima por simulación que un tesoro se agota antes de cinco años con probabilidad 0,12, usando 400 corridas. Calcula el error de Monte Carlo y el número de corridas necesario para reducirlo a 0,005.
 
@@ -337,7 +335,7 @@ Si cada corrida oscila con período o fase distintos, la mediana calculada año 
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+El funcionario que leyó «seis años» te llama por teléfono y quiere saber si puede dormir tranquilo. Para contestarle tendrías que tener claro esto:
 
 1. ¿Por qué, con distribuciones simétricas de reservas y déficit, la duración promedio del tesoro supera a la calculada en el centro?
 2. ¿Qué se estrecha y qué no se estrecha al pasar de mil a cien mil corridas?

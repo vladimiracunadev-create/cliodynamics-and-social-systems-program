@@ -64,6 +64,8 @@ Una advertencia sobre el tono con que conviene trabajar. Simular produce una sen
 
 ## 🧭 De dónde viene el problema
 
+![De dónde viene el problema: cuatro tradiciones, la ecología matemática, la ingeniería de control, los sistemas no lineales y la computación científica, confluyen en Historical Dynamics de Turchin en 2003](../../assets/diagramas/bloques/B09-origen.svg)
+
 La idea de que las sociedades atraviesan ciclos producidos desde dentro es muy antigua. Polibio la formuló para las formas de gobierno, Ibn Jaldún para las dinastías del Magreb, y reaparece bajo distintas figuras en la historiografía china. Lo que es reciente es la posibilidad de preguntar, con herramientas formales, si el mecanismo propuesto es capaz de producir el ciclo que se le atribuye. La historia de esas herramientas pasa por lugares que no tenían nada que ver con la historia.
 
 El primero es la ecología matemática. En los años veinte, Alfred Lotka, desde la química física y la biología, y Vito Volterra, desde la matemática y movido en parte por las fluctuaciones de la pesca en el Adriático, llegaron a un mismo par de ecuaciones para dos poblaciones en que una se come a la otra (Lotka, 1925; Volterra, 1926). El resultado era conceptualmente escandaloso: las dos poblaciones oscilan sin que nada externo oscile. No hace falta un ciclo solar, ni sequías periódicas, ni un calendario oculto. Basta con que la abundancia de presas alimente el crecimiento de depredadores y que la abundancia de depredadores frene a las presas, con el desfase natural entre ambos procesos. La noción de ciclo endógeno, que es la columna de la teoría de los ciclos seculares, tiene ahí su modelo matemático fundacional.
@@ -77,6 +79,8 @@ El cuarto lugar es la computación científica, con su propia epistemología. El
 La confluencia de esas cuatro tradiciones con la historia ocurrió de manera explícita en el trabajo de Peter Turchin, que venía precisamente de la dinámica de poblaciones animales. *Historical Dynamics* propuso tratar el ascenso y la caída de Estados con el instrumental que la ecología usaba para explicar por qué oscilan las poblaciones de insectos o de roedores: formular hipótesis rivales como modelos, derivar qué predice cada una y confrontarlas con series (Turchin, 2003). Recibió entusiasmo y resistencia en proporciones comparables. La resistencia tenía una parte razonable: las series históricas son cortas, ruidosas y están construidas con decisiones de codificación, mientras que la ecología puede a veces hacer experimentos. Este bloque vive en esa tensión. Te da las herramientas que hacen posible la propuesta y también las que permiten ver dónde promete más de lo que puede cumplir.
 
 ## 🏛️ El caso del bloque
+
+![El caso del bloque: construir un modelo de ciclo secular, romperlo con un rival que dibuja la misma curva y calibrarlo para saber qué parámetros se pueden conocer](../../assets/diagramas/bloques/B09-caso.svg)
 
 El caso es construir, romper y calibrar un modelo de ciclo secular. Los tres verbos están en ese orden por una razón.
 
@@ -94,6 +98,10 @@ El caso está bien hecho cuando al final puedes entregar dos documentos cortos. 
 
 ### C049 · Dinámica de sistemas
 
+![Dinámica de sistemas, en un dibujo](../../assets/diagramas/clases/C049.svg)
+
+*[Abrir la clase C049 completa →](C049-dinamica-de-sistemas.md)*
+
 La pregunta de esta clase es cómo se pasa de un relato causal a algo que pueda funcionar. La respuesta empieza con una distinción. Un **stock** es algo que se acumula y que podrías medir si detuvieras el tiempo: habitantes, grano en los graneros, deuda, soldados en servicio. Un **flujo** es algo que solo tiene sentido por unidad de tiempo: nacimientos por año, recaudación por año, deserciones por mes. La prueba de la fotografía sirve siempre: si en una foto instantánea la magnitud sigue existiendo, es un stock.
 
 La idea central es que los stocks tienen memoria. Un Estado que recauda bien este año puede seguir siendo pobre, porque arrastra veinte años de déficit; uno que recauda mal puede seguir siendo fuerte, porque vive de lo acumulado. Buena parte de los errores de interpretación histórica vienen de leer un stock como si fuera un flujo o al revés, por ejemplo, tomar un tesoro lleno como prueba de una administración eficaz en ese momento.
@@ -105,6 +113,10 @@ Lo que cuesta entender es que el mismo diagrama no determina el comportamiento. 
 Esta clase abre el bloque y hereda del anterior su materia prima: los mecanismos estructural-demográficos. Deja planteada la tarea de la siguiente. Si quieres saber qué domina, necesitas escribir cuánto cambia cada stock por unidad de tiempo, y eso es una ecuación diferencial.
 
 ### C050 · Ecuaciones diferenciales y Euler
+
+![Ecuaciones diferenciales y Euler, en un dibujo](../../assets/diagramas/clases/C050.svg)
+
+*[Abrir la clase C050 completa →](C050-ecuaciones-diferenciales-y-euler.md)*
 
 Una ecuación diferencial no dice cuánto vale una variable. Dice con qué rapidez cambia, dado dónde está. Escribir dx/dt = f(x, t) es afirmar: si conozco el estado actual, conozco la velocidad. La pregunta de la clase es cómo se obtiene la trayectoria a partir de esa regla y cuánto hay que desconfiar de la trayectoria obtenida.
 
@@ -118,6 +130,10 @@ La clase toma los stocks y flujos de C049 y les da movimiento, con una sola vari
 
 ### C051 · Sistemas acoplados y equilibrio
 
+![Sistemas acoplados y equilibrio, en un dibujo](../../assets/diagramas/clases/C051.svg)
+
+*[Abrir la clase C051 completa →](C051-sistemas-acoplados-y-equilibrio.md)*
+
 ¿Qué ocurre cuando la velocidad de cada variable depende del valor de la otra? La población cambia según los recursos del Estado y los recursos cambian según la población. Ya no puedes resolver una y después la otra; tienes que avanzar ambas a la vez.
 
 La primera herramienta es buscar los **puntos fijos**: los estados en que todas las derivadas son cero a la vez y, por tanto, nada se mueve. Si x′ = 2 − 0,5x e y′ = 1 − y, el punto fijo es x = 4, y = 1. Geométricamente, cada ecuación igualada a cero traza una curva en el plano de estados, llamada nulclina, y los equilibrios están donde las curvas se cruzan. Aprender a dibujar ese plano, con flechas que indican hacia dónde se mueve el sistema en cada región, da más comprensión que decenas de series temporales.
@@ -130,6 +146,10 @@ Lo que cuesta es no ontologizar el equilibrio. Es una propiedad de las ecuacione
 
 ### C052 · No linealidad, bifurcación y caos
 
+![No linealidad, bifurcación y caos, en un dibujo](../../assets/diagramas/clases/C052.svg)
+
+*[Abrir la clase C052 completa →](C052-no-linealidad-bifurcacion-y-caos.md)*
+
 La pregunta es cómo puede una causa pequeña tener un efecto enorme sin que haya error, milagro ni variable oculta. Hay dos respuestas distintas, y confundirlas arruina muchas discusiones.
 
 La primera es la **bifurcación**. Al variar lentamente un parámetro, los equilibrios de un sistema pueden aparecer, desaparecer o cambiar de estabilidad. Mientras el parámetro está lejos del valor crítico, moverlo hace poco. Al cruzarlo, el comportamiento cualitativo cambia: donde había reposo hay oscilación, o donde había dos estados posibles queda uno. La causa del cambio fue gradual y el cambio es brusco. Para la historia esto ofrece una alternativa formal a la búsqueda del gran acontecimiento desencadenante.
@@ -141,6 +161,10 @@ Lo que cuesta entender es el alcance. Que existan sistemas caóticos no prueba q
 Esta clase radicaliza la noción de estabilidad de C051. Y crea la necesidad de la siguiente: si pequeñas diferencias importan, simular una sola vez con un solo juego de valores es indefendible.
 
 ### C053 · Monte Carlo e incertidumbre
+
+![Monte Carlo e incertidumbre, en un dibujo](../../assets/diagramas/clases/C053.svg)
+
+*[Abrir la clase C053 completa →](C053-monte-carlo-e-incertidumbre.md)*
 
 Nunca conoces los parámetros de un modelo histórico. Sabes, con suerte, que la tasa de crecimiento demográfico estaba probablemente dentro de cierto rango. La pregunta de la clase es qué puedes decir sobre el comportamiento del modelo cuando sus entradas son inciertas.
 
@@ -156,6 +180,10 @@ La clase responde al problema abierto por C052. Deja otro: has propagado incerti
 
 ### C054 · Calibración e identificabilidad
 
+![Calibración e identificabilidad, en un dibujo](../../assets/diagramas/clases/C054.svg)
+
+*[Abrir la clase C054 completa →](C054-calibracion-e-identificabilidad.md)*
+
 Tienes un modelo y una serie observada. Buscas los valores de los parámetros que hacen que el modelo se parezca lo más posible a la serie y los encuentras. ¿Qué has averiguado? La pregunta de esta clase es esa, y la respuesta suele ser: menos de lo que parece.
 
 El concepto central es la **identificabilidad**. Un parámetro está identificado si valores distintos del parámetro producen observaciones distintas. El ejemplo mínimo lo dice todo: si el modelo es y = (a + b)·t y observas sin error que y crece dos unidades por año, sabes que a + b = 2. El par (0,5; 1,5) y el par (1; 1) ajustan perfectamente. Ninguna cantidad adicional de datos del mismo tipo los distinguirá. Esa es falta de identificabilidad **estructural**, inscrita en las ecuaciones. Existe además la **práctica**: parámetros que en principio se distinguen, pero cuyos efectos son tan parecidos, dadas la longitud y el ruido de tu serie, que de hecho no puedes separarlos.
@@ -167,6 +195,10 @@ Hay tres salidas razonables. Traer información independiente que fije un parám
 Lo que cuesta es emocional tanto como técnico. Un buen ajuste se siente como una confirmación. Acostúmbrate a dibujar la superficie de error antes de reportar el mínimo, y a hacer la prueba de recuperación con datos sintéticos antes de tocar los históricos. Esta clase invierte la dirección de C053 y abre la secuencia final del bloque, que aplica todo lo anterior a modelos con contenido histórico explícito, empezando por C085.
 
 ### C085 · Depredador-presa y modelos de población y Estado
+
+![Depredador-presa y modelos de población y Estado, en un dibujo](../../assets/diagramas/clases/C085.svg)
+
+*[Abrir la clase C085 completa →](C085-depredador-presa-y-modelos-de-poblacion-y-estado.md)*
 
 La pregunta es si la analogía más influyente de la cliodinámica matemática soporta el peso que se le pone. ¿En qué sentido se parecen un zorro y un recaudador?
 
@@ -182,6 +214,10 @@ La clase pone contenido en el aparato de C049 a C054. Y señala un ingrediente q
 
 ### C086 · Retardos, oscilaciones y ciclos endógenos
 
+![Retardos, oscilaciones y ciclos endógenos, en un dibujo](../../assets/diagramas/clases/C086.svg)
+
+*[Abrir la clase C086 completa →](C086-retardos-oscilaciones-y-ciclos-endogenos.md)*
+
 ¿Por qué un sistema que se corrige a sí mismo puede oscilar? La respuesta intuitiva la conoces de la ducha con caño largo: abres el agua caliente, no pasa nada, abres más, y cuando por fin llega te quemas; cierras, no pasa nada, cierras más, y te congelas. Cada decisión era razonable dada la información disponible. La oscilación la produce el retraso.
 
 Esa es la idea central: un bucle compensador con retardo suficiente sobrepasa su objetivo. G. Evelyn Hutchinson la incorporó temprano a la ecología al hacer que el freno al crecimiento de una población dependiera de su tamaño en un momento anterior (Hutchinson, 1948). En esa ecuación logística con retardo, con tasa de crecimiento r y retardo τ, todo depende del producto rτ: si es pequeño, la población se acerca suavemente a su límite; si es mayor, se acerca con oscilaciones que se apagan; y si supera π/2, aproximadamente 1,57, el equilibrio pierde estabilidad y aparece un ciclo sostenido. Es una bifurcación, de modo que C052 reaparece aquí.
@@ -194,6 +230,10 @@ Lo que cuesta es resistirse a ver ciclos. El ojo humano encuentra periodicidad e
 
 ### C087 · Señales de alerta temprana y puntos de inflexión
 
+![Señales de alerta temprana y puntos de inflexión, en un dibujo](../../assets/diagramas/clases/C087.svg)
+
+*[Abrir la clase C087 completa →](C087-senales-de-alerta-temprana-y-puntos-de-inflexion.md)*
+
 La última clase formula la pregunta más tentadora del bloque: ¿existen síntomas medibles de que un sistema está por cambiar de régimen?
 
 Hay una razón teórica para pensar que a veces sí. Cerca de ciertas bifurcaciones, la fuerza que devuelve el sistema a su equilibrio se debilita, y la recuperación tras perturbaciones pequeñas se vuelve cada vez más lenta. El fenómeno se llama **enlentecimiento crítico** y deja huellas estadísticas: la autocorrelación de la serie aumenta, porque cada valor se parece más al anterior, y la varianza crece, porque las perturbaciones se acumulan antes de disiparse. Scheffer y un amplio grupo de coautores reunieron la teoría y la evidencia en lagos, clima, ecosistemas y otros sistemas (Scheffer et al., 2009). Puedes reproducirlo tú: simula un modelo con bifurcación, acerca lentamente el parámetro al valor crítico, añade ruido pequeño y calcula ambos indicadores en ventanas móviles.
@@ -205,6 +245,8 @@ Lo que cuesta entender es la diferencia entre P(señal | colapso) y P(colapso | 
 Con esta clase se cierra el bloque: usa la bifurcación de C052, el muestreo de C053 y la cautela de C054. Y conecta con B10, donde la evaluación de predicciones de conflicto convierte esa cautela en procedimiento.
 
 ## ⚖️ Debates abiertos
+
+![Cinco debates abiertos del bloque: si la historia tiene reglas estables, para qué sirve un modelo no validable, cuánta complejidad usar, qué hacer con modelos que ajustan igual y si es legítima la alerta temprana](../../assets/diagramas/bloques/B09-debate.svg)
 
 El primer debate es **si la historia tiene la clase de dinámica que estos modelos suponen**. Un sistema de ecuaciones diferenciales presupone que hay un estado, descrito por pocas variables agregadas, y reglas estables que gobiernan su cambio. Muchos historiadores sostienen que las reglas mismas cambian por efecto de lo que ocurre: la gente aprende, inventa instituciones, lee sobre revoluciones anteriores y actúa para evitar la siguiente. La respuesta habitual desde la cliodinámica es que esto limita el dominio de aplicación sin vaciarlo, y que las sociedades agrarias ofrecen regularidades materiales suficientemente persistentes. Es una respuesta razonable que traslada la carga: hay que decir, antes de ver el ajuste, para qué sociedades y qué periodos se afirma que valen las reglas.
 

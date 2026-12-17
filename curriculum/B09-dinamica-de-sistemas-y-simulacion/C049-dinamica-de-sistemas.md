@@ -11,7 +11,7 @@
 > **Bloque:** [B09 · Dinámica de sistemas y simulación](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — el lenguaje de stocks, flujos y bucles es una herramienta de representación bien establecida; que un diagrama concreto describa una sociedad histórica concreta es una hipótesis que la herramienta, por sí sola, no respalda.
 
-![Mapa de la clase C049](../../assets/diagramas/clases/C049.svg)
+![Un tesoro dibujado como una tina: la recaudación entra por la llave, el gasto sale por abajo y el nivel de reservas vuelve sobre la recaudación](../../assets/diagramas/clases/C049.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -39,13 +39,11 @@ Guarda tus cinco respuestas, o tu imposibilidad de darlas. Al final de la clase 
 
 ## 🎯 Propósito
 
-Buena parte de las explicaciones históricas interesantes tienen forma circular. El Estado recauda para pagar un ejército que le permite recaudar. Una élite que crece presiona por cargos, los cargos cuestan impuestos, los impuestos empobrecen a quienes producen y el empobrecimiento alimenta la clientela de las élites descontentas. Una ciudad atrae migrantes porque ofrece salarios altos y deja de ofrecerlos porque atrajo migrantes. En cada caso el efecto vuelve sobre la causa, y esa vuelta hace que el razonamiento verbal, que es lineal por construcción, se quede corto.
+Vuelve a tus cinco preguntas sin respuesta. No fallaste tú: el párrafo estaba escrito de modo que nadie pudiera contestarlas. Y es un párrafo normal. El Estado recauda para pagar un ejército que le permite recaudar; una ciudad atrae migrantes porque paga bien y deja de pagar bien porque los atrajo. Cuando el efecto vuelve sobre la causa, la prosa puede nombrar el círculo, pero no puede decirte hacia dónde va.
 
-La dinámica de sistemas es una manera disciplinada de escribir esos argumentos. Obliga a decir qué se acumula, qué entra y qué sale de cada acumulación, en qué unidades, y por qué camino la cantidad acumulada modifica sus propias entradas y salidas. Nació en la ingeniería de control y en la gestión industrial de mediados del siglo XX, tuvo una etapa de enorme ambición y de críticas merecidas en los años setenta, y sobrevive hoy como gramática básica de casi todo modelo cliodinámico de ciclos largos.
+Aquí vas a aprender a escribir ese círculo de otra manera. La dinámica de sistemas te obliga a decir qué se acumula (un tesoro, una población), qué entra y qué sale de cada acumulación, en qué unidades, y por qué camino lo acumulado termina modificando sus propias entradas. Nació en la ingeniería de control y en la gestión industrial, se hizo célebre y polémica en los años setenta, y sigue siendo la gramática básica de casi todo modelo cliodinámico de ciclos largos.
 
-La decisión de investigación que esta clase habilita es la siguiente: **ante un argumento histórico que invoca retroalimentación, decidir si puede traducirse a un modelo de stocks y flujos, qué habría que añadir para que se pueda simular y qué parte del argumento se perdió en la traducción**. Al terminar deberías poder tomar un párrafo de un libro de historia, extraer de él dos o tres stocks con unidades, dibujar sus flujos y bucles, escribir las ecuaciones en diferencias correspondientes, simularlas en treinta líneas de código y redactar la lista de supuestos que introdujiste tú y que el autor nunca afirmó.
-
-Esta clase abre además el caso que recorre todo el bloque: construir, romper y calibrar un modelo de ciclo secular. Aquí se construye la primera versión, deliberadamente tosca. En las clases siguientes se integrará con cuidado, se buscarán sus equilibrios, se le harán bifurcaciones, se le propagará incertidumbre y se descubrirá cuántos de sus parámetros no pueden conocerse.
+El ejercicio central es humilde: tomar un párrafo de historia, sacarle dos o tres stocks, hacerlos correr década por década con lápiz y después con treinta líneas de código, y anotar cada supuesto que tuviste que inventar para que corriera. Esa lista te va a importar más que el gráfico, porque separa lo que dijo el autor de lo que pusiste tú. Con este primer modelo tosco de ciclo secular trabajarás el resto del bloque.
 
 ## 📋 Resultados de aprendizaje
 
@@ -125,16 +123,16 @@ Volvamos al párrafo ficticio de apertura. Una traducción mínima tiene dos sto
 
 ```mermaid
 flowchart TD
-    N[Stock: poblacion N] -->|mas brazos| P[Auxiliar: produccion total]
-    N -->|tierra fija| E[Auxiliar: excedente por habitante]
-    P --> R[Flujo: recaudacion]
-    R --> S[Stock: reservas S]
-    S -->|financia| O[Auxiliar: orden]
-    N -->|exige vigilancia| G[Flujo: gasto]
+    N["Stock: población N"] -->|más brazos| P["Auxiliar: producción total"]
+    N -->|tierra fija| E["Auxiliar: excedente por habitante"]
+    P --> R["Flujo: recaudación"]
+    R --> S["Stock: reservas S"]
+    S -->|financia| O["Auxiliar: orden"]
+    N -->|exige vigilancia| G["Flujo: gasto"]
     G -->|drena| S
-    E --> C[Flujo: crecimiento demografico]
+    E --> C["Flujo: crecimiento demográfico"]
     C -->|suma| N
-    O -->|reduce| V[Flujo: muertes por conflicto]
+    O -->|reduce| V["Flujo: muertes por conflicto"]
     V -->|resta| N
     V -.->|afecta a| P
 ```
@@ -175,7 +173,7 @@ La tensión no está resuelta. Un modelo pequeño puede omitir justamente el buc
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C049](../../assets/diagramas/clases/C049-ejemplo.svg)
+![Población y reservas de Puerto Ejemplo década por década: la tierra se llena en la 2, las reservas alcanzan su máximo en la 5 y se vacían en la 10](../../assets/diagramas/clases/C049-ejemplo.svg)
 
 Vamos a simular a mano el tesoro de Puerto Ejemplo, la ciudad **ficticia** que ya conoces de [B03](../B03-matematicas-para-sistemas-sociales/README.md). Todos los números de esta sección son inventados para que la aritmética sea transparente.
 
@@ -313,7 +311,7 @@ Hay además una cuestión de vocabulario. En un modelo, la ocupación de la Arau
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): traducir un párrafo.** Elige un párrafo de entre ocho y quince líneas de una obra de historia que afirme un mecanismo circular (fiscal, demográfico, militar o de legitimidad). Produce cuatro entregables: un diagrama con dos o tres stocks, sus flujos y la polaridad de cada bucle; las ecuaciones en diferencias con unidades; un programa de no más de cincuenta líneas que las simule e incluya una prueba de conservación y dos de condiciones extremas; y la ficha de supuestos con sus tres etiquetas. Cierra con media página titulada «Lo que el autor dijo y mi modelo no dice». Intercambia con otra pareja, que debe encontrar al menos un supuesto sin etiquetar.
+**Taller: traduce un párrafo.** Busca en un libro de historia que tengas a mano un pasaje de ocho a quince líneas donde algo se muerda la cola (impuestos, población, ejército o legitimidad). Dibújalo con dos o tres stocks, sus flujos y el signo de cada bucle. Escribe las ecuaciones en diferencias con sus unidades y pásalas a un programa de no más de cincuenta líneas, con una prueba de conservación y dos de condiciones extremas. Arma la ficha de supuestos con sus tres etiquetas y cierra con media página titulada «Lo que el autor dijo y mi modelo no dice». Déjalo reposar un día y reléelo buscando un supuesto que se te haya pasado sin etiquetar. Si lo haces con otras personas, intercambien modelos: el supuesto invisible se ve mucho mejor en trabajo ajeno.
 
 **Ejercicio 1 (básico).** Clasifica como stock, flujo, auxiliar o parámetro: (a) soldados en servicio; (b) deserciones por mes; (c) soldados por cada mil habitantes; (d) toneladas de grano que consume un soldado al año.
 
@@ -376,7 +374,7 @@ Primera observación: la trayectoria de la población; A exige que crezca antes 
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que le explicas Puerto Ejemplo a alguien que solo ha leído las cuentas del tesoro y está convencido de que todo iba bien. Con eso en la cabeza, contesta sin volver atrás:
 
 1. ¿Por qué reducir a la mitad la recaudación no reduce a la mitad las reservas?
 2. En el ejemplo de Puerto Ejemplo, ¿por qué el tesoro sigue creciendo dos décadas después de agotada la tierra, y qué implica eso para quien busca señales de crisis en las cuentas fiscales?

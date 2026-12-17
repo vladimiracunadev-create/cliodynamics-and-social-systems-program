@@ -11,7 +11,7 @@
 > **Bloque:** [B09 · Dinámica de sistemas y simulación](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — la integración numérica de ecuaciones diferenciales es matemática establecida, con cotas de error conocidas; lo que queda abierto en cada aplicación es si la ecuación integrada describe algo del mundo social.
 
-![Mapa de la clase C050](../../assets/diagramas/clases/C050.svg)
+![Una misma curva recorrida con el método de Euler: con dos trancos largos la aproximación se aleja de la curva y con diez cortos casi la pisa](../../assets/diagramas/clases/C050.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -43,13 +43,11 @@ Anota las tres preguntas que salen de aquí, porque organizan la clase: ¿estoy 
 
 ## 🎯 Propósito
 
-En [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md) aprendiste a escribir un argumento histórico como stocks y flujos y a hacerlo avanzar a saltos. Quedó sin resolver una pregunta incómoda: el tamaño del salto. En el ejemplo de Puerto Ejemplo avanzábamos de década en década. ¿Habría sido igual avanzar de año en año? ¿Y de medio siglo en medio siglo? Si la respuesta cambia la historia que cuenta el modelo, parte de esa historia la escribió la aritmética.
+La estudiante del seminario no mintió ni programó mal. Encontró ciclos porque avanzó de década en década, y los ciclos se fueron en cuanto alguien le pidió avanzar de año en año. Lo incómodo es que te puede pasar con el modelo de Puerto Ejemplo que construiste en [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md), donde también elegimos saltar por décadas sin preguntarnos si el salto era inocente.
 
-Esta clase enseña el puente entre la ecuación que dice cómo cambia algo en cada instante y el programa que solo sabe sumar en pasos finitos. El método de Euler es el puente más simple que existe. Se entiende en diez minutos, se programa en cinco líneas y falla de maneras muy instructivas: acumula error, puede producir oscilaciones que no están en la ecuación, puede volver negativa una población y puede explotar cuando la solución verdadera se apaga mansamente.
+De eso trata esta clase: del puente entre una ecuación, que dice cómo cambia algo en cada instante, y un programa, que solo sabe sumar en pasos finitos. El puente más simple se llama método de Euler. Se programa en cinco líneas y falla de maneras muy instructivas: acumula error, inventa oscilaciones que la ecuación no tiene, deja poblaciones en números negativos y puede explotar donde la solución verdadera se apaga mansamente. Verás cada una de esas fallas con una guarnición de mil soldados cuya respuesta exacta conocemos, así que no tendrás que creerle a nadie.
 
-La decisión de investigación que esta clase habilita es concreta: **antes de interpretar cualquier rasgo de una trayectoria simulada, establecer si ese rasgo pertenece a la ecuación o al método con que se la resolvió**. Deberías poder recibir un gráfico de un modelo dinámico con una oscilación, un umbral o un colapso, pedir o ejecutar un estudio de convergencia y escribir una frase defendible sobre la precisión numérica del resultado. También deberías poder decir cuándo el modelo es legítimamente discreto —una cosecha al año, una elección cada cuatro— y la pregunta por el paso no se plantea de la misma manera.
-
-En el caso del bloque, esta es la etapa de asegurar el taller antes de romper nada. No tiene sentido buscar bifurcaciones o calibrar parámetros con un integrador en el que no se puede confiar.
+Lo que te llevas es un reflejo. Antes de interpretar una oscilación, un umbral o un colapso en un gráfico simulado, vas a acortar el paso y mirar si sigue ahí. Y vas a distinguir el caso en que el paso sí significa algo, porque hay una cosecha al año o una elección cada cuatro. Sin esa seguridad no tiene sentido buscar bifurcaciones ni calibrar nada.
 
 ## 📋 Resultados de aprendizaje
 
@@ -131,20 +129,20 @@ El árbol de decisión siguiente resume qué hacer ante un rasgo llamativo en un
 
 ```mermaid
 flowchart TD
-    A[Rasgo llamativo en la trayectoria] --> B{El modelo es continuo}
-    B -->|No, es una recurrencia| C{El paso lo fija el mecanismo}
-    C -->|Si| D[Documentar el mecanismo que fija el paso]
-    C -->|No| E[Reformular como ecuacion diferencial]
-    B -->|Si| F[Reducir el paso a la mitad]
+    A[Rasgo llamativo en la trayectoria] --> B{"¿El modelo es continuo?"}
+    B -->|No, es una recurrencia| C{"¿El paso lo fija el mecanismo?"}
+    C -->|Sí| D[Documentar el mecanismo que fija el paso]
+    C -->|No| E[Reformular como ecuación diferencial]
+    B -->|Sí| F[Reducir el paso a la mitad]
     E --> F
-    F --> G{El rasgo persiste}
-    G -->|Desaparece| H[Artefacto numerico: no interpretar]
-    G -->|Cambia de tamano| I[Seguir reduciendo hasta converger]
+    F --> G{"¿El rasgo persiste?"}
+    G -->|Desaparece| H["Artefacto numérico: no interpretar"]
+    G -->|Cambia de tamaño| I[Seguir reduciendo hasta converger]
     I --> F
-    G -->|Se mantiene| J[Comprobar con un metodo de otro orden]
-    J --> K{Coinciden}
+    G -->|Se mantiene| J[Comprobar con un método de otro orden]
+    J --> K{"¿Coinciden?"}
     K -->|No| H
-    K -->|Si| L[Rasgo de la ecuacion: ahora discutir el modelo]
+    K -->|Sí| L["Rasgo de la ecuación: ahora discutir el modelo"]
 ```
 
 Nótese dónde termina la rama buena: en la posibilidad de *empezar* a discutir el modelo. La verificación numérica no aporta ninguna evidencia sobre el pasado.
@@ -175,7 +173,7 @@ La verificación que no se informa no existe para el lector. Una sección mínim
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C050](../../assets/diagramas/clases/C050-ejemplo.svg)
+![Barras con los soldados que quedan a los cuatro años según el paso de Euler: 0, 62,50, 100,11, 118,07 y 126,79, frente a la respuesta exacta de 135,34](../../assets/diagramas/clases/C050-ejemplo.svg)
 
 Tomemos el caso más simple posible, con datos **ficticios**. Una guarnición fronteriza tiene 1.000 soldados en el año 0 y, sin reclutamiento, pierde efectivos por deserción, enfermedad y retiro a una tasa instantánea $k=0{,}5$ por año:
 
@@ -296,7 +294,7 @@ Hay además un punto de formación. Buena parte de la capacidad de auditar model
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): auditoría numérica.** Recibe de otra pareja el modelo de dos stocks que construyó en el taller de [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md), con su código. Sin modificar las ecuaciones, produce un informe de verificación de una página que contenga: el tiempo característico más corto estimado; una tabla con una magnitud de interés calculada con cuatro pasos sucesivamente divididos por dos; el orden observado; la comparación con Runge-Kutta; la lista de líneas del código que introducen discontinuidades o recortes; y un veredicto sobre cada afirmación cualitativa del informe original con una de tres etiquetas: sobrevive, depende del paso, no se pudo determinar. Devuelve el informe a los autores, que tienen quince minutos para responder.
+**Taller: audita tu propio modelo.** Abre el modelo de dos stocks que hiciste en el taller de [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md) (o usa el código de Puerto Ejemplo) y, sin tocar las ecuaciones, somételo a examen. Estima su tiempo característico más corto, calcula una magnitud que te interese con cuatro pasos cada vez partidos por dos, obtén el orden observado y compara con Runge-Kutta. Marca las líneas del código que recortan valores o meten discontinuidades. Termina con una página donde cada afirmación cualitativa que habías hecho sobre el modelo reciba una etiqueta: sobrevive, depende del paso o no se pudo determinar. Si lo haces con otras personas, audita el modelo de otro y deja que auditen el tuyo.
 
 **Ejercicio 1 (básico).** Para $dx/dt=0{,}1x$ con $x(0)=200$, haz tres pasos de Euler con $h=1$ y compara con la solución exacta en $t=3$.
 
@@ -359,7 +357,7 @@ Primera: con paso de cinco años, el tiempo 37 no está en la malla, así que la
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Haz de esa persona del público que levantó la mano en el seminario. Estas son las preguntas que tendrías que poder hacer, y también contestar:
 
 1. ¿Por qué el error local de Euler es de orden $h^2$ y el global de orden $h$?
 2. ¿Qué verías en la trayectoria de $dx/dt=-kx$ con $hk=1{,}5$, y qué interpretación errónea podría sugerir?

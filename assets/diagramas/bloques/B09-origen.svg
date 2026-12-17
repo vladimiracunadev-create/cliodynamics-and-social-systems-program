@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 545" width="880" height="545" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>De dónde viene el problema: cuatro tradiciones, la ecología matemática, la ingeniería de control, los sistemas no lineales y la computación científica, confluyen en Historical Dynamics de Turchin en 2003</title>
+<rect width="880" height="545" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42" font-size="22" fill="#3b2670" font-weight="700" text-anchor="middle">Cuatro ríos que no nacieron en la historia</text>
+<text x="440" y="67" font-size="12.5" fill="#5b6675" font-weight="400" text-anchor="middle">La idea del ciclo es antigua (Polibio, Ibn Jaldún). Las herramientas para ponerla a prueba vinieron de afuera.</text>
+<path d="M40 140 H385 C510 140 500 268 640 268" fill="none" stroke="#2e7d5b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+<text x="45" y="126" font-size="15" fill="#2e7d5b" font-weight="700" text-anchor="start">Ecología matemática</text>
+<text x="45" y="167" font-size="12.5" fill="#1f2a37" font-weight="600" text-anchor="start">Lotka 1925 · Volterra 1926</text>
+<text x="45" y="185" font-size="12" fill="#5b6675" font-weight="400" text-anchor="start" font-style="italic">¿puede algo oscilar solo?</text>
+<path d="M40 225 H385 C510 225 500 268 640 268" fill="none" stroke="#c0602b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+<text x="45" y="211" font-size="15" fill="#c0602b" font-weight="700" text-anchor="start">Ingeniería de control</text>
+<text x="45" y="252" font-size="12.5" fill="#1f2a37" font-weight="600" text-anchor="start">Forrester · Meadows et al. 1972</text>
+<text x="45" y="270" font-size="12" fill="#5b6675" font-weight="400" text-anchor="start" font-style="italic">¿corregir puede desestabilizar?</text>
+<path d="M40 310 H385 C510 310 500 268 640 268" fill="none" stroke="#1f6f8b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+<text x="45" y="296" font-size="15" fill="#1f6f8b" font-weight="700" text-anchor="start">Sistemas no lineales</text>
+<text x="45" y="337" font-size="12.5" fill="#1f2a37" font-weight="600" text-anchor="start">Lorenz 1963 · May 1976</text>
+<text x="45" y="355" font-size="12" fill="#5b6675" font-weight="400" text-anchor="start" font-style="italic">¿puede lo simple ser impredecible?</text>
+<path d="M40 395 H385 C510 395 500 268 640 268" fill="none" stroke="#b7791f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" opacity="0.75"/>
+<text x="45" y="381" font-size="15" fill="#b7791f" font-weight="700" text-anchor="start">Computación científica</text>
+<text x="45" y="422" font-size="12.5" fill="#1f2a37" font-weight="600" text-anchor="start">Monte Carlo · Oreskes et al. 1994</text>
+<text x="45" y="440" font-size="12" fill="#5b6675" font-weight="400" text-anchor="start" font-style="italic">¿se puede validar un modelo?</text>
+<rect x="630" y="190" width="215" height="156" rx="20" fill="#3b2670" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="737" y="230" font-size="30" fill="#ffffff" font-weight="700" text-anchor="middle">2003</text>
+<text x="737" y="265" font-size="15" fill="#ffffff" font-weight="600" text-anchor="middle">Peter Turchin</text>
+<text x="737" y="292" font-size="14" fill="#d9cdf3" font-weight="400" text-anchor="middle" font-style="italic">Historical Dynamics</text>
+<text x="737" y="318" font-size="12" fill="#d9cdf3" font-weight="400" text-anchor="middle">Estados que suben y caen</text>
+<rect x="35" y="478" width="810" height="46" rx="12" fill="#3b2670" stroke="none" stroke-width="1.5" opacity="1"/>
+<text x="440" y="506.0" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle">La apuesta: tratar a los imperios como la ecología trata a las poblaciones. Con series mucho peores.</text>
+</svg>

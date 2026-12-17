@@ -11,7 +11,7 @@
 > **Bloque:** [B09 · Dinámica de sistemas y simulación](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — la teoría de la identificabilidad y sus diagnósticos están establecidos; la mayoría de los modelos dinámicos de procesos históricos se enfrenta a problemas de identificación que un buen ajuste no resuelve.
 
-![Mapa de la clase C054](../../assets/diagramas/clases/C054.svg)
+![Tres paneles con la misma curva de población sobre los mismos diez censos, atribuida por tres investigadores a la tierra, a los impuestos y a los microbios](../../assets/diagramas/clases/C054.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -39,13 +39,11 @@ Peor aún, el segundo investigador no puede separar $\beta$ de $\tau$: solo su p
 
 ## 🎯 Propósito
 
-Llega el momento que todos esperaban: poner el modelo junto a los datos y ajustar sus parámetros hasta que la curva simulada se parezca a la serie observada. A esa operación se la llama calibración. Cuando sale bien produce uno de los gráficos más persuasivos de la ciencia social cuantitativa, y ese es exactamente el problema.
+Lo perturbador del caso es que ninguno de los tres investigadores hizo trampa. Cada uno tenía una historia razonable, la escribió, la ajustó con cuidado y obtuvo una curva preciosa. Si te hubiera llegado solo uno de los tres correos, probablemente lo habrías creído.
 
-Un buen ajuste puede obtenerse con parámetros muy distintos entre sí, con modelos estructuralmente incompatibles y con mecanismos que nunca existieron. La pregunta que separa un ejercicio de ajuste de una inferencia se llama identificabilidad: ¿podrían los datos disponibles, incluso en el mejor de los casos, distinguir entre los valores del parámetro que me interesa? A veces la respuesta es no por la forma misma de las ecuaciones. A veces es no porque los datos son pocos, ruidosos o cubren la fase equivocada del proceso.
+Ajustar los parámetros de un modelo hasta que su curva se parezca a la serie se llama calibrar, y es el momento más peligroso del bloque porque es el más satisfactorio. La pregunta que conviene hacerse antes tiene un nombre algo largo, **identificabilidad**, y un contenido muy llano: ¿estos datos podrían haberme dicho que estaba equivocado sobre este número? A veces la respuesta es no por la forma de las ecuaciones, y entonces da igual cuántos censos aparezcan. A veces es no porque la serie es corta, ruidosa o cubre justo la fase en que el parámetro no se nota.
 
-La decisión de investigación que esta clase habilita es: **antes de atribuir significado a un parámetro calibrado, establecer si era identificable con esos datos, y decidir qué puede afirmarse cuando no lo era**. Al terminar deberías poder escribir una función de pérdida, ajustar un modelo pequeño, dibujar su superficie de error, calcular un perfil para un parámetro, hacer una prueba de recuperación con datos sintéticos y redactar la sección de un informe que separe lo que los datos fijan de lo que dejan libre.
-
-Con esta clase se cierra el arco central del caso del bloque: el modelo de ciclo secular se construyó, se integró, se rompió y ahora se intenta calibrar. Descubrir cuántos modelos distintos producen la misma curva es la parte instructiva.
+Vas a aprender a descubrirlo a tiempo: dibujando la superficie de error, perfilando un parámetro y escondiéndote a ti mismo los valores verdaderos de una serie sintética para ver si los recuperas. Y vas a ver algo que a un historiador le debería alegrar: con un tesoro ficticio cuya tasa de impuesto podía ser del 5 % o del 40 %, lo que la acota entre márgenes útiles es un libro de gastos y un catastro. Saber qué no está identificado es, muchas veces, saber qué legajo pedir.
 
 ## 📋 Resultados de aprendizaje
 
@@ -123,19 +121,19 @@ La prueba tiene que ver con la suficiencia de los datos y del método, y es cieg
 
 ```mermaid
 flowchart TD
-    A[Modelo y datos] --> B[Reducir a combinaciones minimas de parametros]
-    B --> C{Hay productos o reparametrizaciones}
-    C -->|Si| D[Fijar con evidencia externa o informar la combinacion]
-    C -->|No| E[Prueba de recuperacion con datos sinteticos]
+    A[Modelo y datos] --> B[Reducir a combinaciones mínimas de parámetros]
+    B --> C{"¿Hay productos o reparametrizaciones?"}
+    C -->|Sí| D[Fijar con evidencia externa o informar la combinación]
+    C -->|No| E[Prueba de recuperación con datos sintéticos]
     D --> E
-    E --> F{Se recuperan los parametros}
-    F -->|No| G[No calibrar: cambiar datos, modelo o pregunta]
-    F -->|Si| H[Calibrar y calcular perfiles]
+    E --> F{"¿Se recuperan los parámetros?"}
+    F -->|No| G["No calibrar: cambiar datos, modelo o pregunta"]
+    F -->|Sí| H[Calibrar y calcular perfiles]
     H --> I[Examinar residuos]
-    I --> J{Residuos con estructura}
-    J -->|Si| K[Discrepancia: revisar estructura]
+    I --> J{"¿Residuos con estructura?"}
+    J -->|Sí| K["Discrepancia: revisar estructura"]
     J -->|No| L[Validar fuera de muestra contra un rival simple]
-    L --> M[Informar intervalos, combinaciones y limites]
+    L --> M["Informar intervalos, combinaciones y límites"]
 ```
 
 ### Validar fuera de muestra, y contra quién
@@ -150,7 +148,7 @@ No identificable no significa inútil. Hay cuatro conclusiones legítimas. La pr
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C054](../../assets/diagramas/clases/C054-ejemplo.svg)
+![Intervalos de la tasa impositiva compatible con el tesoro ficticio: cualquiera con la serie sola, 10 a 14 % con gasto y catastro, 9,3 a 15 % si se admite duda en el gasto](../../assets/diagramas/clases/C054-ejemplo.svg)
 
 Tomemos un caso **ficticio** que se resuelve con lápiz. Un historiador tiene la serie de reservas de un tesoro en cinco años consecutivos, en miles de pesos: 1.000, 1.120, 1.240, 1.360, 1.480. Su modelo dice que cada año entra la recaudación, igual a la tasa impositiva $\tau$ por la base imponible $B$, y sale un gasto fijo $G$:
 
@@ -276,7 +274,7 @@ Hay, por último, una cuestión de economía de la investigación. Con presupues
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): recuperar antes de calibrar.** Cada pareja toma el modelo de dos variables trabajado en [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md) o [C051](../B09-dinamica-de-sistemas-y-simulacion/C051-sistemas-acoplados-y-equilibrio.md) y una descripción **ficticia** de la fuente disponible: doce observaciones de una sola variable, una cada diez años, con error del 10 %. Debe entregar: la reducción del modelo a combinaciones mínimas de parámetros; una prueba de recuperación con veinte realizaciones del ruido; el perfil del parámetro que más les interese históricamente; la identificación de la observación adicional que más estrecharía ese perfil, comprobada con una segunda simulación; y un párrafo de conclusiones escrito con las cuatro formas legítimas del desarrollo. Otra pareja actúa como árbitro y debe encontrar una frase que afirme más de lo que el perfil permite.
+**Taller: recupera antes de calibrar.** Toma el modelo de dos variables de [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md) o de [C051](../B09-dinamica-de-sistemas-y-simulacion/C051-sistemas-acoplados-y-equilibrio.md) e imagina una fuente **ficticia** bastante típica: doce observaciones de una sola variable, una cada diez años, con un 10 % de error. Fabrica tú los datos con parámetros conocidos. Reduce el modelo a sus combinaciones mínimas de parámetros, intenta recuperarlos con veinte realizaciones del ruido y dibuja el perfil del que más te interese históricamente. Luego elige una observación adicional y comprueba con otra simulación si de verdad lo estrecha. Escribe el párrafo de conclusiones y reléelo como árbitro hostil, buscando una frase que afirme más de lo que el perfil permite. Si lo haces con otras personas, intercambien series sin revelar los parámetros.
 
 **Ejercicio 1 (básico).** En el modelo $dx/dt=-(a+b)x$ con $x$ observado sin error, ¿qué es identificable? ¿Cambia algo si además se observa, por separado, el flujo de salida $ax$?
 
@@ -339,7 +337,7 @@ Series: superficie cultivada o renta de la tierra, carga tributaria por habitant
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Un amigo te muestra, muy contento, una curva simulada que pasa por encima de todos sus puntos. Antes de felicitarlo, asegúrate de que podrías resolver esto:
 
 1. ¿Por qué los tres modelos del caso de apertura producen exactamente la misma curva?
 2. Distingue no identificabilidad estructural y práctica, con un ejemplo de cada una y el remedio correspondiente.

@@ -11,7 +11,7 @@
 > **Bloque:** [B09 · Dinámica de sistemas y simulación](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — el enlentecimiento crítico antes de ciertas bifurcaciones está demostrado y observado experimentalmente; su utilidad como alarma fiable en series reales es discutida, y su validez para crisis políticas e históricas no está establecida.
 
-![Mapa de la clase C087](../../assets/diagramas/clases/C087.svg)
+![Tres valles cada vez más planos con una pelota dentro: cuanto más cerca está el sistema del umbral, más tarda en volver a su sitio tras el mismo empujón](../../assets/diagramas/clases/C087.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -39,13 +39,11 @@ El caso contiene la clase entera: un mecanismo real, una evidencia seleccionada 
 
 ## 🎯 Propósito
 
-Pocas promesas de la ciencia de sistemas complejos son tan atractivas como esta: que antes de un colapso, sea de un lago, de un clima o de un régimen, la serie de tiempo contiene señales genéricas de que se acerca, detectables sin conocer los detalles del sistema. La varianza sube, la autocorrelación sube, la recuperación tras golpes pequeños se hace más lenta. Si fuera así de simple, tendríamos un sismógrafo para crisis políticas.
+La página que te pide el funcionario es más difícil de escribir de lo que parece, porque la consultora no está vendiendo humo. El enlentecimiento crítico existe: cerca de ciertos umbrales un sistema tarda más en recuperarse de golpes pequeños, y eso hace subir la autocorrelación y la varianza de su serie. Está medido en lagos, en modelos de clima, en experimentos. La tentación de tener un sismógrafo para estallidos sociales es completamente comprensible.
 
-La promesa tiene una base matemática real y un historial empírico mucho más modesto que su fama. Esta clase enseña ambas cosas: por qué deberían aparecer las señales cuando el mecanismo es el adecuado, cómo se calculan, y por qué fallan —por falsas alarmas, por crisis sin aviso, por series cortas, por cambios en la manera de medir y por una trampa estadística que consiste en buscar la señal solo antes de los colapsos que ya sabemos que ocurrieron.
+Esta última clase del bloque te da con qué contestar. Vas a ver por qué la señal debería aparecer cuando el mecanismo es el adecuado, a calcularla en ventanas móviles y después a romperla: crisis que llegan sin aviso, avisos que fabrica un periódico al contratar más corresponsales, indicadores que parecen infalibles porque solo se miraron en vísperas de lo que ya se sabía que ocurrió. Con cuatro números y una tabla de mil ciudades vas a poder explicarle a alguien sin formación estadística por qué acertar el 83 % de las veces es compatible con equivocarse en nueve de cada diez alarmas.
 
-La decisión de investigación que esta clase habilita es: **ante la afirmación de que una crisis pasada fue precedida por señales de alerta temprana, o de que un indicador actual anuncia una crisis futura, evaluar si la afirmación ha pasado las pruebas que exige una alarma**. Al terminar deberías poder calcular indicadores en ventana móvil, contrastarlos contra un modelo nulo, construir una tabla de aciertos y falsas alarmas, computar el valor predictivo de una señal dada la frecuencia de las crisis y redactar un dictamen sobre un sistema de alerta.
-
-Con esta clase se cierra el bloque. El modelo de ciclo secular fue construido, integrado, roto, propagado, calibrado y puesto a competir. Queda la pregunta que todos hacen al final: si sirve para avisar.
+Y queda la pregunta que ningún indicador contesta por ti: qué se hace cuando suena. La misma alarma puede ser útil si abre una mesa de diálogo y dañina si despliega policías. Después de construir, romper y calibrar un modelo de ciclo secular, terminas el bloque decidiendo para qué estarías dispuesto a usarlo.
 
 ## 📋 Resultados de aprendizaje
 
@@ -113,16 +111,16 @@ La transición **por choque** ocurre porque algo grande golpea desde fuera: una 
 
 ```mermaid
 flowchart TD
-    A[Transicion abrupta] --> B{Se movio un parametro lento hacia un umbral}
-    B -->|Si| C{La serie es larga y bien medida respecto del acercamiento}
-    B -->|No| D{Hubo un choque externo grande}
-    D -->|Si| E[Transicion por choque: sin aviso]
-    D -->|No| F[Transicion por ruido: sin aviso sistematico]
-    C -->|No| G[Senal posible en teoria e indetectable en la practica]
-    C -->|Si| H[Senal detectable]
-    H --> I{Cual es la tasa de falsas alarmas y la tasa base}
+    A[Transición abrupta] --> B{"¿Se movió un parámetro lento hacia un umbral?"}
+    B -->|Sí| C{"¿La serie es larga y bien medida respecto del acercamiento?"}
+    B -->|No| D{"¿Hubo un choque externo grande?"}
+    D -->|Sí| E["Transición por choque: sin aviso"]
+    D -->|No| F["Transición por ruido: sin aviso sistemático"]
+    C -->|No| G[Señal posible en teoría e indetectable en la práctica]
+    C -->|Sí| H[Señal detectable]
+    H --> I{"¿Cuál es la tasa de falsas alarmas y la tasa base?"}
     I --> J[Valor predictivo de la alarma]
-    J --> K[Decision segun costos de cada error]
+    J --> K[Decisión según costos de cada error]
 ```
 
 Obsérvese que, incluso al final de la mejor rama, todavía falta un paso entre tener una señal y tener una alarma útil.
@@ -153,7 +151,7 @@ La investigación actual se mueve en tres direcciones: indicadores multivariados
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C087](../../assets/diagramas/clases/C087-ejemplo.svg)
+![Mil cuadritos que representan mil ciudades monitoreadas: la alarma suena en 321 y solo en 33 había un disturbio en camino](../../assets/diagramas/clases/C087-ejemplo.svg)
 
 Calculemos a mano el valor del sistema que ofrecía la consultora, con sus números **ficticios**, y después veamos qué haría falta para que fuera útil.
 
@@ -271,7 +269,7 @@ Hay, por último, una historia que obliga a pensar el uso. En buena parte de Am�
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de cuatro): el dictamen de la alarma.** Cada grupo recibe veinte series **sintéticas** de conflictividad preparadas por otro grupo con el código de la clase: algunas con acercamiento a un umbral, otras con choque súbito, otras sin nada y otras con un cambio de cobertura. Debe: escribir y congelar una regla de alarma antes de ver los desenlaces; aplicarla; recibir los desenlaces; construir la tabla de aciertos y errores; calcular el valor predictivo para tasas base de 2 %, 10 % y 40 %; y redactar un dictamen de una página para un decisor no técnico, con una recomendación sobre qué respuestas puede activar la alarma y cuáles no.
+**Taller: el dictamen de la alarma.** Con el código de la clase genera veinte series **sintéticas** de conflictividad de cuatro tipos (acercamiento a un umbral, choque súbito, nada y cambio de cobertura) y haz que el programa las baraje y guarde los desenlaces en un archivo que no abrirás todavía. Escribe tu regla de alarma y congélala. Aplícala, recién entonces abre los desenlaces y arma la tabla de aciertos y errores. Calcula el valor predictivo para tasas base de 2 %, 10 % y 40 % y redacta una página para alguien que decide y no sabe estadística: qué respuestas puede activar esta alarma y cuáles no. Si lo haces con otras personas, que cada una prepare las series de otra.
 
 **Ejercicio 1 (básico).** Un proceso autorregresivo tiene $\sigma^2=1$. Calcula su varianza estacionaria con $\phi=0{,}3$, $\phi=0{,}8$ y $\phi=0{,}95$, e interpreta.
 
@@ -334,7 +332,7 @@ Se congelan y registran públicamente la definición de crisis, las unidades, la
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Eres tú quien firma la página para el ministerio. Antes de enviarla, comprueba que podrías defenderla frente a estas preguntas:
 
 1. ¿Por qué un autovalor que tiende a cero eleva tanto la autocorrelación como la varianza?
 2. ¿Por qué una transición inducida por ruido no tiene por qué ser precedida de enlentecimiento?

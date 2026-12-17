@@ -11,7 +11,7 @@
 > **Bloque:** [B09 · Dinámica de sistemas y simulación](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — bifurcaciones y caos determinista son resultados matemáticos firmes; la afirmación de que un episodio histórico concreto fue una bifurcación o que la historia es caótica es, en general, una hipótesis mal contrastada.
 
-![Mapa de la clase C052](../../assets/diagramas/clases/C052.svg)
+![Dos plazas con los umbrales de Granovetter: en la primera se suma toda la gente en cadena y en la segunda, por cambiar a una sola persona de umbral 1 a 2, solo sale una](../../assets/diagramas/clases/C052.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,13 +37,11 @@ Antes de seguir, escribe qué dato, obtenido *antes* de 1989 en cualquier país 
 
 ## 🎯 Propósito
 
-Tres palabras de esta clase han tenido un éxito retórico muy superior a su uso riguroso. Se dice que una crisis fue «no lineal» para indicar que sorprendió, que un año fue una «bifurcación» para indicar que fue importante y que la política es «caótica» para indicar que es desordenada. Ninguno de esos usos corresponde a lo que los términos significan, y la diferencia tiene consecuencias: cada concepto técnico hace predicciones distintas sobre qué se debería observar.
+Si no se te ocurrió ningún dato anterior a 1989 que hubiera contado a favor o en contra, estás en buena compañía, y tienes delante el problema de la clase. La idea de umbral explica demasiado bien. Permite que una diferencia minúscula produzca una revolución, y por eso mismo permite explicar cualquier revolución después de verla.
 
-No linealidad significa que la respuesta a dos causas juntas no es la suma de las respuestas a cada una. Bifurcación significa que un cambio pequeño y continuo en un parámetro produce un cambio cualitativo en el conjunto de conductas posibles a largo plazo. Caos significa que un sistema determinista y acotado amplifica exponencialmente diferencias minúsculas en el estado inicial, de modo que la predicción puntual se pierde tras un horizonte finito. Un sistema puede ser no lineal sin bifurcaciones relevantes, tener bifurcaciones sin ser caótico y parecer caótico siendo simplemente ruidoso.
+Para salir de ahí hay que devolverles el significado a tres palabras que se gastan mucho. Un sistema es **no lineal** cuando dos causas juntas no dan la suma de cada una por separado. Hay una **bifurcación** cuando mover un poco un parámetro cambia qué conductas de largo plazo son posibles. Y hay **caos** cuando un sistema determinista y acotado agranda exponencialmente diferencias ínfimas en el punto de partida. «Sorprendió», «fue un año importante» y «estaba todo desordenado» no quieren decir ninguna de las tres cosas.
 
-La decisión de investigación que esta clase habilita es: **cuando un autor explica un cambio histórico brusco apelando a un umbral, una bifurcación o al caos, determinar qué modelo mínimo tendría que ser cierto, qué observaciones lo distinguirían de una causa grande y ordinaria, y con qué rivales hay que compararlo**. Al terminar deberías poder construir un diagrama de bifurcación, demostrar histéresis en un modelo de una variable, medir la divergencia de trayectorias vecinas y escribir un párrafo que use estos conceptos sin prometer más de lo que dan.
-
-En el caso del bloque, esta es la etapa de romper. Tomaremos un modelo que se porta bien y moveremos un parámetro hasta que deje de hacerlo.
+Vas a construir con tus manos una ciudad donde la protesta estalla de golpe cuando el agravio sube apenas, y donde después una concesión veinte veces mayor es lo que hace falta para vaciar la calle. Esa asimetría, la histéresis, es valiosa porque prohíbe cosas: se puede ir a buscar y no encontrarla. Al terminar deberías poder leer «el país cruzó un punto de no retorno» y preguntar qué modelo tendría que ser cierto, qué observación lo desmentiría y contra qué explicación más aburrida hay que compararlo.
 
 ## 📋 Resultados de aprendizaje
 
@@ -149,16 +147,16 @@ Cuando una serie histórica muestra un cambio brusco, la bifurcación es una de 
 
 ```mermaid
 flowchart TD
-    A[Cambio brusco observado] --> B{Cambio la forma de medir}
-    B -->|Si| C[Artefacto de medicion]
-    B -->|No| D{Hubo un choque externo de gran magnitud}
-    D -->|Si| E[Respuesta a choque grande]
-    D -->|No| F{Se movio una causa lenta antes del salto}
+    A[Cambio brusco observado] --> B{"¿Cambió la forma de medir?"}
+    B -->|Sí| C[Artefacto de medición]
+    B -->|No| D{"¿Hubo un choque externo de gran magnitud?"}
+    D -->|Sí| E[Respuesta a choque grande]
+    D -->|No| F{"¿Se movió una causa lenta antes del salto?"}
     F -->|No| G[Mecanismo no identificado]
-    F -->|Si| H{Al revertir la causa vuelve el estado}
+    F -->|Sí| H{"¿Al revertir la causa vuelve el estado?"}
     H -->|Vuelve en el mismo valor| I[Respuesta no lineal reversible]
-    H -->|No vuelve o vuelve mucho despues| J[Candidato a bifurcacion con histeresis]
-    J --> K[Buscar bimodalidad y perdida de resiliencia]
+    H -->|No vuelve o vuelve mucho después| J[Candidato a bifurcación con histéresis]
+    J --> K[Buscar bimodalidad y pérdida de resiliencia]
 ```
 
 El **artefacto de medición** es el más humilde y uno de los más frecuentes: cambió la definición de desempleo, se creó una oficina de estadística, se abrió un archivo. El **choque grande** no necesita no linealidad: una invasión explica un colapso fiscal sin pliegue alguno. La **respuesta no lineal reversible** —una función empinada pero de valor único— produce saltos aparentes sin histéresis. La **bifurcación con histéresis** es la hipótesis más fuerte y hace las predicciones más arriesgadas: estados intermedios raros, dependencia del camino y pérdida de velocidad de recuperación antes del salto.
@@ -169,7 +167,7 @@ La investigación actual sobre protesta, contagio y colapso usa extensamente mod
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C052](../../assets/diagramas/clases/C052-ejemplo.svg)
+![Curva de histéresis de la ciudad ficticia: la protesta salta cuando el agravio sube a 0,013 y solo vuelve a la calma cuando baja hasta menos 0,255](../../assets/diagramas/clases/C052-ejemplo.svg)
 
 Construyamos la versión continua más simple del argumento de umbrales y encontremos su pliegue a mano. Todo es **ficticio**. Sea $x$ la fracción de la población de una ciudad que participa en protestas y $\mu$ el nivel de agravio, un parámetro lento. La participación deseada tiene un componente directo por agravio y uno de imitación que se activa con fuerza cuando ya participa bastante gente. La participación efectiva se ajusta hacia la deseada:
 
@@ -294,7 +292,7 @@ A escala regional, las hiperinflaciones latinoamericanas de los años ochenta pl
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): el peritaje del umbral.** Cada grupo recibe o elige un texto académico o ensayístico que explique un cambio brusco en América Latina con vocabulario de umbrales, puntos de quiebre o caos. Debe entregar un peritaje de tres páginas con: la afirmación reescrita sin metáforas; el modelo mínimo que tendría que ser cierto; el recorrido por el diagrama de cuatro rivales con la evidencia disponible en cada nodo; dos predicciones arriesgadas de la versión con bifurcación; y una redacción alternativa del párrafo original que sea defendible. Cierra con la fuente concreta que iría a buscar primero.
+**Taller: el peritaje de un umbral.** Encuentra un ensayo, un artículo o una columna que explique un cambio brusco en América Latina hablando de umbrales, puntos de quiebre o caos, y hazle un peritaje de unas tres páginas. Reescribe la afirmación sin metáforas. Di qué modelo mínimo tendría que ser cierto. Recorre los cuatro rivales del diagrama con la evidencia que puedas reunir, formula dos predicciones arriesgadas de la versión con bifurcación y propón una redacción del párrafo original que sí defenderías. La última línea es la fuente concreta que irías a buscar primero. Si lo haces con otras personas, peritan el mismo texto por separado y comparan en qué nodo del diagrama se separaron.
 
 **Ejercicio 1 (básico).** Para $dx/dt=\mu-x^2$, calcula los equilibrios y su estabilidad con $\mu=4$, $\mu=0{,}25$ y $\mu=-1$. ¿Cuál es el tiempo característico de retorno en los dos primeros casos?
 
@@ -357,7 +355,7 @@ Se comparan ciudades que alcanzan el mismo nivel de desempleo por dos caminos: s
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Piensa en la última vez que leíste que algo «estalló». Con ese episodio en mente, prueba si puedes resolver lo siguiente:
 
 1. Distingue no linealidad, bifurcación y caos con un ejemplo que tenga la primera propiedad y ninguna de las otras dos.
 2. ¿Por qué en una bifurcación silla-nodo una causa gradual puede producir un efecto súbito?

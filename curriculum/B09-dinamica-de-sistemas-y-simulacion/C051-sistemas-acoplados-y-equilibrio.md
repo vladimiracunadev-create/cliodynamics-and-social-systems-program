@@ -11,7 +11,7 @@
 > **Bloque:** [B09 · Dinámica de sistemas y simulación](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — el análisis de equilibrios y de estabilidad local es teoría matemática establecida; identificar un equilibrio de un modelo con una situación histórica concreta es una afirmación empírica aparte, casi siempre mucho más débil.
 
-![Mapa de la clase C051](../../assets/diagramas/clases/C051.svg)
+![Tres canicas quietas en un cuenco, sobre una loma y en una mesa: al empujarlas, la primera vuelve, la segunda se va y la tercera se queda donde la dejaron](../../assets/diagramas/clases/C051.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -43,13 +43,11 @@ El caso fija el programa de la clase. Quietud, equilibrio y estabilidad son tres
 
 ## 🎯 Propósito
 
-«Equilibrio» es una de las palabras más cargadas de las ciencias sociales. Se habla de equilibrio de poder, de equilibrio fiscal, de equilibrio entre élites, de un orden que se mantuvo en equilibrio durante un siglo. En cada uso se sugiere algo distinto: que nada cambiaba, que las fuerzas se compensaban, que el sistema habría vuelto allí tras un golpe, o simplemente que el autor aprueba el estado de cosas. Esta clase separa esas afirmaciones, porque en un modelo son proposiciones diferentes que se demuestran de maneras diferentes.
+Richardson deja una trampa puesta para cualquiera que lea series históricas. Veinte años de presupuestos militares planos no prueban que dos países estuvieran en paz estable, y ocho años de subida brusca no prueban que estuvieran al borde del abismo. La palabra «equilibrio» está haciendo tres trabajos a la vez, y conviene despedirla de dos.
 
-Cuando dos variables se influyen mutuamente, preguntar dónde puede quedarse quieto el sistema es el primer análisis que vale la pena hacer, y suele ser posible hacerlo con lápiz y papel antes de simular nada. La segunda pregunta es qué ocurre si se lo aparta un poco de allí. La tercera, menos conocida y muy relevante para la historia, es qué ocurre *en el camino de vuelta*: un sistema puede ser estable y amplificar una perturbación durante décadas antes de disolverla.
+Cuando un historiador escribe que un orden se mantuvo en equilibrio puede querer decir que nada cambiaba, que las fuerzas se compensaban o que el sistema habría vuelto a su sitio después de un golpe. En un modelo esas son tres frases distintas, y se comprueban de tres maneras. Aquí vas a aprender a preguntar, en orden: dónde podría quedarse quieto este sistema, qué pasa si lo aparto un poco de ahí y, lo menos conocido, qué le ocurre en el camino de vuelta. Porque un sistema estable puede amplificar un golpe durante años antes de disolverlo, y quien lo vivió no lo llamaría estable.
 
-La decisión de investigación que esta clase habilita es esta: **ante la afirmación de que un orden social era estable o inestable, traducirla a una proposición sobre equilibrios y perturbaciones que pueda comprobarse en un modelo, y decir qué observación histórica distinguiría estabilidad de mera quietud**. Al terminar deberías poder dibujar un plano de fases con sus nulclinas, calcular equilibrios, clasificar su estabilidad local con la traza y el determinante de la matriz jacobiana, y redactar qué autoriza y qué no autoriza ese cálculo.
-
-Dentro del caso del bloque, este es el momento de interrogar el modelo de ciclo secular construido en [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md): antes de admirar sus oscilaciones, hay que saber alrededor de qué oscila y por qué.
+Casi todo se puede hacer con lápiz: nulclinas, un cruce de curvas y dos números de una matriz (la traza y el determinante). Lo practicarás con una provincia inventada que vive de un tributo y de la guarnición que lo cobra, y verás cómo un Estado puede seguir siendo técnicamente estable mientras tarda cada vez más en levantarse. Es la pregunta que le debíamos al ciclo de [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md): antes de admirar que oscile, saber alrededor de qué.
 
 ## 📋 Resultados de aprendizaje
 
@@ -132,16 +130,16 @@ El diagrama siguiente resume el procedimiento.
 ```mermaid
 flowchart TD
     A[Calcular equilibrio] --> B[Evaluar jacobiano J]
-    B --> C{Determinante negativo}
-    C -->|Si| D[Silla: inestable]
-    C -->|No| E{Signo de la traza}
-    E -->|Positiva| F{Traza al cuadrado menor que 4 det}
-    E -->|Negativa| G{Traza al cuadrado menor que 4 det}
-    E -->|Cero| H[Centro lineal: hace falta analisis no lineal]
-    F -->|Si| I[Foco inestable: oscila y crece]
-    F -->|No| J[Nodo inestable: crece sin oscilar]
-    G -->|Si| K[Foco estable: oscila y se apaga]
-    G -->|No| L[Nodo estable: vuelve sin oscilar]
+    B --> C{"¿Determinante negativo?"}
+    C -->|Sí| D["Silla: inestable"]
+    C -->|No| E{"¿Signo de la traza?"}
+    E -->|Positiva| F{"¿Traza al cuadrado menor que 4 det?"}
+    E -->|Negativa| G{"¿Traza al cuadrado menor que 4 det?"}
+    E -->|Cero| H["Centro lineal: hace falta análisis no lineal"]
+    F -->|Sí| I["Foco inestable: oscila y crece"]
+    F -->|No| J["Nodo inestable: crece sin oscilar"]
+    G -->|Sí| K["Foco estable: oscila y se apaga"]
+    G -->|No| L["Nodo estable: vuelve sin oscilar"]
 ```
 
 La justificación de que el microscopio no miente, es decir, de que la conducta lineal coincide cualitativamente con la no lineal cerca del equilibrio, es un teorema que exige que ningún autovalor tenga parte real nula. Morris Hirsch, Stephen Smale y Robert Devaney lo presentan con sus hipótesis (Hirsch et al., 2013).
@@ -186,7 +184,7 @@ La crítica opuesta también debe tomarse en serio. Organizar la historia alrede
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C051](../../assets/diagramas/clases/C051-ejemplo.svg)
+![Plano de fases de la provincia ficticia: al subir la deserción de 0,50 a 0,75 el equilibrio pasa de 400 a 200 soldados y el tiempo de recuperación de 2 a 6,4 años](../../assets/diagramas/clases/C051-ejemplo.svg)
 
 Una provincia **ficticia** tiene dos variables: el tributo anual recaudado $T$, en miles de fanegas, y la guarnición $G$, en cientos de soldados. La guarnición permite recaudar, con rendimientos decrecientes por resistencia local; el tributo se erosiona por evasión en proporción a su nivel. El tributo financia reclutamiento y la guarnición se deshace por deserción. Los parámetros son inventados:
 
@@ -316,7 +314,7 @@ La tradición latinoamericana de economía del desarrollo aporta además una adv
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): el informe de estabilidad.** Cada grupo elige un orden político o fiscal que la historiografía haya descrito como estable o inestable. Produce un informe de tres páginas con: dos variables de estado con unidades; las ecuaciones más simples que expresen el argumento del autor; plano de fases dibujado a mano con nulclinas; equilibrios y su clasificación para dos juegos de parámetros; tiempo característico de retorno en años; y una sección final de media página titulada «Qué observación distinguiría estabilidad de quietud en este caso». Un integrante de otro grupo actúa como historiador escéptico y debe formular una perturbación que el modelo no pueda representar.
+**Taller: ¿estable o solo quieto?** Escoge un orden político o fiscal que algún autor haya llamado estable (o inestable) y ponle a prueba el adjetivo. Define dos variables de estado con unidades, escribe las ecuaciones más simples que respeten el argumento, dibuja a mano el plano de fases con sus nulclinas y clasifica los equilibrios para dos juegos de parámetros. Calcula en años cuánto tarda en volver tras un golpe. Cierra con media página titulada «Qué observación distinguiría estabilidad de quietud en este caso» y, debajo, inventa la perturbación que más daño le haría a tu modelo porque no la puede representar. Si lo haces con otras personas, que otra haga de historiador escéptico y proponga esa perturbación.
 
 **Ejercicio 1 (básico).** En el modelo de Richardson con $a=0{,}2$, $b=0{,}3$, $m=0{,}5$, $n=0{,}4$, $g=1$ y $h=1$, calcula el equilibrio y decide si es estable.
 
@@ -379,7 +377,7 @@ Las ecuaciones en desviaciones son $du/dt=av-mu$ y $dv/dt=au-mv$. Sumándolas, $
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Vuelve a los dos observadores del caso de apertura, el de los presupuestos planos y el de la subida de ocho años. Si respondes bien a esto, ya sabrías qué decirle a cada uno:
 
 1. ¿Qué diferencia hay entre quietud, equilibrio y estabilidad? Da un ejemplo de cada par que no coincida.
 2. ¿Qué dice la condición $mn>ab$ en palabras, sin símbolos?
