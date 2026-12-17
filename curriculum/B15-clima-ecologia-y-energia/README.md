@@ -63,6 +63,8 @@ Una advertencia sobre el presente. Vas a estudiar estas cosas en medio de un cam
 
 ## 🧭 De dónde viene el problema
 
+![Seis hilos intelectuales, del determinismo ambiental a la econometría del clima, desembocan en el problema del bloque](../../assets/diagramas/bloques/B15-origen.svg)
+
 La idea de que el medio explica a los pueblos es muy antigua y tiene un prontuario. De los tratados hipocráticos a Montesquieu, y de ahí a la geografía de comienzos del siglo XX, el clima sirvió para explicar por qué unas naciones serían laboriosas y otras indolentes, unas aptas para la libertad y otras para el despotismo. Ese determinismo ambiental se llevó demasiado bien con el racismo y con la justificación colonial. Cuando fue desacreditado, buena parte de la historia y de las ciencias sociales reaccionó expulsando el ambiente de sus explicaciones. El problema de este bloque nace de tener que traerlo de vuelta sin traer aquello.
 
 Un hilo distinto viene de la economía política. En 1798, Malthus formuló el argumento de que la población tiende a crecer más rápido que la capacidad de producir alimentos, de modo que las mejoras se disipan en más gente viviendo al mismo nivel o terminan corregidas por la mortalidad (Malthus, 1798). Durante un siglo y medio, esa fue la gramática básica para pensar población y recursos. En 1965, Ester Boserup invirtió la dirección de la flecha: el crecimiento demográfico induce la intensificación agrícola, con barbechos más cortos, más trabajo y técnicas nuevas, de manera que la capacidad de carga es en parte una variable dependiente (Boserup, 1965). La discusión posterior puede leerse casi entera como un intento de especificar cuándo vale cada uno.
@@ -76,6 +78,8 @@ El quinto es la historia de la enfermedad. William McNeill propuso leer la histo
 El último hilo es reciente y viene de la econometría. Desde los años 2000, la disponibilidad de datos climáticos en grillas permitió usar variaciones meteorológicas plausiblemente exógenas para estimar efectos sobre ingreso y violencia. El resultado fue una literatura grande, una síntesis que encontraba efectos considerables (Hsiang, Burke y Miguel, 2013) y una controversia dura sobre su robustez y su interpretación (Buhaug, 2010). Esa controversia es el mejor lugar para aprender qué sabe este campo y qué querría saber.
 
 ## 🏛️ El caso del bloque
+
+![El caso del bloque: tres testigos de la lluvia en Chile central y la pregunta por qué una sequía trae crisis y otra no](../../assets/diagramas/bloques/B15-caso.svg)
 
 El caso es **la Pequeña Edad de Hielo y las megasequías de Chile central**. Se eligió porque permite hacer las tres preguntas del bloque sobre un mismo territorio: qué ocurrió físicamente, cómo lo sabemos y qué hizo la sociedad con eso.
 
@@ -93,6 +97,10 @@ El riesgo que el caso está diseñado para enseñarte es el inverso: partir de u
 
 ### C110 · Paleoclima y reconstrucción ambiental
 
+![Paleoclima y reconstrucción ambiental, en un dibujo](../../assets/diagramas/clases/C110.svg)
+
+*[Abrir la clase C110 completa →](C110-paleoclima-y-reconstruccion-ambiental.md)*
+
 La pregunta es cómo se puede afirmar que llovió poco en Santiago en un año en que nadie midió la lluvia. La clase la responde desarmando el proceso de inferencia en piezas que puedas auditar.
 
 La idea central es la de **registro sustituto** o *proxy*: algo que se conservó y que respondía físicamente al clima cuando se formó. Un árbol en un sitio donde el agua limita su crecimiento produce anillos angostos en años secos. Se datan los anillos cruzando patrones entre muchos árboles, se elimina la tendencia propia de la edad, se promedia en una cronología y se estima la relación estadística con la precipitación durante el periodo en que sí hay instrumentos. Después esa relación se aplica hacia atrás. Cada paso introduce un supuesto, y el más fuerte es el último: que el árbol respondía a la lluvia en 1650 del mismo modo en que responde en la ventana de calibración (Bradley, 1999). Así se han construido las series largas de precipitación para Chile central a partir del ciprés de la cordillera (Le Quesne et al., 2006).
@@ -104,6 +112,10 @@ Lo que cuesta entender es que una reconstrucción es una estimación con estruct
 Esta clase abre el bloque porque entrega la variable independiente, y la entrega con barras de error. Continúa la crítica de fuentes de B02. Y deja preparada la pregunta de C111: conocido cuánto varió la oferta que daba la naturaleza, hay que preguntar cuánta gente dependía de ella y qué podía hacer para ampliarla.
 
 ### C111 · Trampas maltusianas y la respuesta de Boserup
+
+![Trampas maltusianas y la respuesta de Boserup, en un dibujo](../../assets/diagramas/clases/C111.svg)
+
+*[Abrir la clase C111 completa →](C111-trampas-maltusianas-y-la-respuesta-de-boserup.md)*
 
 ¿Puede una sociedad agraria mejorar de manera duradera su nivel de vida, o toda mejora termina convertida en más bocas? La clase enfrenta las dos respuestas clásicas y te pide escribirlas como modelos.
 
@@ -117,6 +129,10 @@ Desde C110, esta clase recibe un entorno que fluctúa: cerca del límite maltusi
 
 ### C112 · Energía y la escala de las sociedades
 
+![Energía y la escala de las sociedades, en un dibujo](../../assets/diagramas/clases/C112.svg)
+
+*[Abrir la clase C112 completa →](C112-energia-y-la-escala-de-las-sociedades.md)*
+
 ¿Cuánto bosque tiene que manejar una fundición de cobre del Norte Chico que quema leña? La pregunta parece de ingeniería y conduce a una de las restricciones más productivas de la historia cuantitativa: todo lo que hace una sociedad requiere capturar y convertir energía.
 
 La idea central es el **presupuesto energético**. En una economía orgánica, el alimento de las personas, el forraje de los animales, la leña para cocinar y fundir y buena parte de los materiales compiten por la misma superficie de tierra fotosintetizante. Lo que se destina a bosque no se destina a trigo. Lo que come el caballo del ejército no lo come el campesino. Y como mover combustible y grano por tierra consume energía, el área que puede abastecer a una ciudad está limitada por el transporte. La explotación masiva del carbón relajó a la vez varias de esas restricciones, y por eso Wrigley puede describir la Revolución Industrial como la salida de una economía orgánica (Wrigley, 2010).
@@ -128,6 +144,10 @@ Lo que cuesta entender es la diferencia entre **restricción y causa**. Que una 
 La clase generaliza el factor fijo de C111 y prepara C113. Si una sociedad vive de flujos anuales, una anomalía climática es una reducción súbita de su presupuesto. La pregunta siguiente es si esas reducciones se convierten en violencia.
 
 ### C113 · Sequías, cosechas y conflicto: qué muestra la evidencia
+
+![Sequías, cosechas y conflicto: qué muestra la evidencia, en un dibujo](../../assets/diagramas/clases/C113.svg)
+
+*[Abrir la clase C113 completa →](C113-sequias-cosechas-y-conflicto.md)*
 
 ¿Aumentan las sequías la probabilidad de guerra, rebelión o motín? Pocas preguntas de este programa tienen tantos datos y tanta discrepancia. La clase te enseña a leer la discrepancia.
 
@@ -141,6 +161,10 @@ La clase aplica el instrumental de B04 y retoma la guerra civil de B14. Recibe d
 
 ### C114 · Pandemias en la larga duración
 
+![Pandemias en la larga duración, en un dibujo](../../assets/diagramas/clases/C114.svg)
+
+*[Abrir la clase C114 completa →](C114-pandemias-en-la-larga-duracion.md)*
+
 ¿Qué le hace a una sociedad perder en pocos años una décima parte, un tercio o más de su población? La clase abre con el exceso de mortalidad que dejó la influenza en Chile entre 1918 y 1921, enseña un modelo compartimental simple y compara epidemias separadas por siglos; la respuesta depende de a quién mata, con qué rapidez y en qué condiciones.
 
 La idea central es que la mortalidad epidémica es el producto de un patógeno y una sociedad. El patógeno aporta transmisibilidad, letalidad y vías de contagio. La sociedad aporta densidad, redes de comercio, nutrición, vivienda, agua, capacidad de cuidar a los enfermos y poder para imponer o soportar cuarentenas. McNeill convirtió esa interacción en un hilo de la historia mundial (McNeill, 1976). En América, la catástrofe posterior a 1492 combinó viruela, sarampión y otras infecciones nuevas con guerra, trabajo forzado, desplazamiento y destrucción de los sistemas de abastecimiento, de manera que separar «muertes por enfermedad» de «muertes por conquista» es en muchos casos imposible (Cook, 1998).
@@ -153,6 +177,10 @@ Desde C113, esta clase conserva la pregunta por la mediación social y cambia el
 
 ### C115 · Desastres, terremotos y capacidad estatal en Chile
 
+![Desastres, terremotos y capacidad estatal en Chile, en un dibujo](../../assets/diagramas/clases/C115.svg)
+
+*[Abrir la clase C115 completa →](C115-desastres-terremotos-y-capacidad-estatal-en-chile.md)*
+
 La última pregunta es qué revela un desastre sobre el Estado que lo recibe. Chile es un lugar privilegiado y doloroso para hacerla: tiene grandes terremotos documentados desde el periodo colonial, entre ellos el de Santiago del 13 de mayo de 1647, el de Chillán de 1939, el de Valdivia de 1960, de magnitud 9,5, y el del 27 de febrero de 2010, de magnitud 8,8, además de inundaciones, aluviones, erupciones e incendios (Urrutia de Hazbún y Lanza Lazcano, 1993).
 
 La idea central es descomponer el desastre en **amenaza, exposición, vulnerabilidad y respuesta**. La amenaza es el evento físico. La exposición es cuánta gente y cuántos bienes estaban en su camino. La vulnerabilidad es cuán susceptibles eran, y ahí entran normas de construcción, fiscalización y pobreza. La respuesta es la capacidad de rescatar, abastecer, mantener el orden sin abusar y reconstruir. La capacidad estatal aparece dos veces: antes, en la vulnerabilidad que permitió o evitó, y después, en la respuesta.
@@ -164,6 +192,8 @@ El caso chileno permite además seguir instituciones. El terremoto de 1939 fue l
 La clase cierra el bloque reuniendo sus piezas: medir el choque como en C110, especificar la vulnerabilidad como en C111 y C114 y comparar con casos sin crisis como exige C113. También conecta con la capacidad estatal de B07 y con las salidas de crisis de B14.
 
 ## ⚖️ Debates abiertos
+
+![Cinco debates abiertos del bloque, cada uno con sus dos posiciones y la pregunta que las separa](../../assets/diagramas/bloques/B15-debate.svg)
 
 El primero es **cuánto conflicto atribuir al clima**. Una posición sostiene que la acumulación de estimaciones con variación exógena establece un efecto causal de magnitud relevante (Hsiang, Burke y Miguel, 2013). La otra objeta la agregación de resultados heterogéneos, la sensibilidad a la muestra, a la escala y a la definición de conflicto, y el riesgo de que el foco climático desplace causas políticas con mucho más poder explicativo (Buhaug, 2010). Entre ambas hay un territorio de acuerdo mayor de lo que sugiere la polémica: efectos más creíbles para violencia local y en economías dependientes de la agricultura, mucho menos seguros para el inicio de guerras, y siempre mediados por instituciones. El desacuerdo persistente es sobre qué titular merece ese territorio.
 

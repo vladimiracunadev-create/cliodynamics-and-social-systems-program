@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 580" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>Seis hilos intelectuales, del determinismo ambiental a la econometría del clima, desembocan en el problema del bloque</title>
+<rect x="0.5" y="0.5" width="879" height="579" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42.0" font-size="22" fill="#3b2670" text-anchor="middle" font-weight="700" >Cómo volver a meter el ambiente en la historia sin hacerlo destino</text>
+<text x="440" y="66.0" font-size="12.5" fill="#5b6775" text-anchor="middle" font-weight="400" >De dónde viene el problema: seis hilos, y los nombres que los empujaron.</text>
+<rect x="35" y="98" width="810" height="58" rx="12" fill="#f1f4f8" stroke="none" />
+<rect x="35" y="98" width="7" height="58" rx="3" fill="#5b6775" stroke="none" />
+<text x="56" y="123.0" font-size="13" fill="#5b6775" text-anchor="start" font-weight="700" >El medio explica a los pueblos</text>
+<text x="56" y="141.0" font-size="11" fill="#5b6775" text-anchor="start" font-weight="400" font-style="italic">sirvió al racismo y fue expulsado</text>
+<line x1="290" y1="127" x2="830" y2="127" stroke="#5b6775" stroke-width="1.5" stroke-dasharray="2 4" stroke-linecap="round"/>
+<rect x="299.5833333333333" y="111" width="162.5" height="32" rx="16" fill="#fff" stroke="#5b6775" />
+<text x="380.8333333333333" y="132.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="400" >tratados hipocráticos</text>
+<rect x="513.75" y="111" width="97.5" height="32" rx="16" fill="#fff" stroke="#5b6775" />
+<text x="562.5" y="132.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="400" >Montesquieu</text>
+<rect x="666.1666666666666" y="111" width="156.0" height="32" rx="16" fill="#fff" stroke="#5b6775" />
+<text x="744.1666666666666" y="132.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="400" >geografía de c. 1900</text>
+<rect x="35" y="164" width="810" height="58" rx="12" fill="#f1f4f8" stroke="none" />
+<rect x="35" y="164" width="7" height="58" rx="3" fill="#3b2670" stroke="none" />
+<text x="56" y="189.0" font-size="13" fill="#3b2670" text-anchor="start" font-weight="700" >Población y alimentos</text>
+<text x="56" y="207.0" font-size="11" fill="#5b6775" text-anchor="start" font-weight="400" font-style="italic">¿quién empuja a quién?</text>
+<line x1="290" y1="193" x2="830" y2="193" stroke="#3b2670" stroke-width="1.5" stroke-dasharray="2 4" stroke-linecap="round"/>
+<rect x="371.0" y="177" width="110.5" height="32" rx="16" fill="#fff" stroke="#3b2670" />
+<text x="426.25" y="198.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="400" >Malthus, 1798</text>
+<rect x="643.5" y="177" width="110.5" height="32" rx="16" fill="#fff" stroke="#3b2670" />
+<text x="698.75" y="198.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="400" >Boserup, 1965</text>
+<rect x="35" y="230" width="810" height="58" rx="12" fill="#f1f4f8" stroke="none" />
+<rect x="35" y="230" width="7" height="58" rx="3" fill="#8a6100" stroke="none" />
+<text x="56" y="255.0" font-size="13" fill="#8a6100" text-anchor="start" font-weight="700" >Energía</text>
+<text x="56" y="273.0" font-size="11" fill="#5b6775" text-anchor="start" font-weight="400" font-style="italic">de la leña al carbón</text>
+<line x1="290" y1="259" x2="830" y2="259" stroke="#8a6100" stroke-width="1.5" stroke-dasharray="2 4" stroke-linecap="round"/>
+<rect x="348.25" y="243" width="156.0" height="32" rx="16" fill="#fff" stroke="#8a6100" />
+<text x="426.25" y="264.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="400" >economistas clásicos</text>
+<rect x="643.5" y="243" width="110.5" height="32" rx="16" fill="#fff" stroke="#8a6100" />
+<text x="698.75" y="264.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="400" >Wrigley, 2010</text>
+<rect x="35" y="296" width="810" height="58" rx="12" fill="#f1f4f8" stroke="none" />
+<rect x="35" y="296" width="7" height="58" rx="3" fill="#2e7d5b" stroke="none" />
+<text x="56" y="321.0" font-size="13" fill="#2e7d5b" text-anchor="start" font-weight="700" >Historia del clima</text>
+<text x="56" y="339.0" font-size="11" fill="#5b6775" text-anchor="start" font-weight="400" font-style="italic">archivos físicos y humanos</text>
+<line x1="290" y1="325" x2="830" y2="325" stroke="#2e7d5b" stroke-width="1.5" stroke-dasharray="2 4" stroke-linecap="round"/>
+<rect x="302.8333333333333" y="309" width="156.0" height="32" rx="16" fill="#fff" stroke="#2e7d5b" />
+<text x="380.8333333333333" y="330.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="400" >vendimias y crónicas</text>
+<rect x="507.24999999999994" y="309" width="110.5" height="32" rx="16" fill="#fff" stroke="#2e7d5b" />
+<text x="562.5" y="330.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="400" >Bradley, 1999</text>
+<rect x="692.1666666666666" y="309" width="104.0" height="32" rx="16" fill="#fff" stroke="#2e7d5b" />
+<text x="744.1666666666666" y="330.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="400" >Parker, 2013</text>
+<rect x="35" y="362" width="810" height="58" rx="12" fill="#f1f4f8" stroke="none" />
+<rect x="35" y="362" width="7" height="58" rx="3" fill="#c0612b" stroke="none" />
+<text x="56" y="387.0" font-size="13" fill="#c0612b" text-anchor="start" font-weight="700" >Enfermedad</text>
+<text x="56" y="405.0" font-size="11" fill="#5b6775" text-anchor="start" font-weight="400" font-style="italic">patógenos y conquista</text>
+<line x1="290" y1="391" x2="830" y2="391" stroke="#c0612b" stroke-width="1.5" stroke-dasharray="2 4" stroke-linecap="round"/>
+<rect x="371.0" y="375" width="110.5" height="32" rx="16" fill="#fff" stroke="#c0612b" />
+<text x="426.25" y="396.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="400" >McNeill, 1976</text>
+<rect x="653.25" y="375" width="91.0" height="32" rx="16" fill="#fff" stroke="#c0612b" />
+<text x="698.75" y="396.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="400" >Cook, 1998</text>
+<rect x="35" y="428" width="810" height="58" rx="12" fill="#f1f4f8" stroke="none" />
+<rect x="35" y="428" width="7" height="58" rx="3" fill="#1f6e8c" stroke="none" />
+<text x="56" y="453.0" font-size="13" fill="#1f6e8c" text-anchor="start" font-weight="700" >Econometría</text>
+<text x="56" y="471.0" font-size="11" fill="#5b6775" text-anchor="start" font-weight="400" font-style="italic">¿cuánta violencia, y cuán seguro?</text>
+<line x1="290" y1="457" x2="830" y2="457" stroke="#1f6e8c" stroke-width="1.5" stroke-dasharray="2 4" stroke-linecap="round"/>
+<rect x="374.25" y="441" width="104.0" height="32" rx="16" fill="#fff" stroke="#1f6e8c" />
+<text x="426.25" y="462.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="400" >Buhaug, 2010</text>
+<rect x="594.75" y="441" width="208.0" height="32" rx="16" fill="#fff" stroke="#1f6e8c" />
+<text x="698.75" y="462.0" font-size="11.5" fill="#1f2a37" text-anchor="middle" font-weight="400" >Hsiang, Burke y Miguel, 2013</text>
+<rect x="50" y="508" width="780" height="54" rx="12" fill="#fff3df" stroke="none" />
+<text x="440" y="531.0" font-size="13" fill="#1f2a37" text-anchor="middle" font-weight="600" >El problema que queda: medir el choque ambiental por separado</text>
+<text x="440" y="548.5" font-size="13" fill="#1f2a37" text-anchor="middle" font-weight="600" >y explicar por qué sociedades distintas respondieron distinto.</text>
+</svg>

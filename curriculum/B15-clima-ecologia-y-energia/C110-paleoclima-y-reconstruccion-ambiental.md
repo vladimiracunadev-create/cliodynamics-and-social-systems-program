@@ -11,7 +11,7 @@
 > **Bloque:** [B15 · Clima, ecología y energía](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — la variabilidad hidroclimática de Chile central en los últimos siglos está reconstruida con fundamento, pero con incertidumbre considerable en magnitudes, en la escala multidecadal y a medida que se retrocede en el tiempo.
 
-![Mapa de la clase C110](../../assets/diagramas/clases/C110.svg)
+![Los anillos anchos y angostos de un árbol permiten estimar qué inviernos fueron lluviosos o secos](../../assets/diagramas/clases/C110.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ El caso conductor de todo el bloque queda así planteado: la Pequeña Edad de Hi
 
 ## 🎯 Propósito
 
-Antes de preguntar si una sequía tumbó un gobierno hay que saber si hubo sequía. Parece obvio y se incumple con frecuencia: un historiador encuentra rogativas por lluvia en las actas de un cabildo, un modelador descarga una serie reconstruida con anillos de árboles y ambos dicen «sequía» sobre objetos distintos, medidos en lugares distintos, en estaciones distintas y con errores distintos. Cuando esa variable entra después en un análisis de revueltas, precios o mortalidad, sus supuestos viajan con ella sin que nadie los vuelva a mirar.
+Acabas de ver a un ciprés haciendo de pluviómetro durante ocho siglos. La tentación, desde ahí, es descargar la serie, buscar los anillos más angostos y ponerles al lado una revuelta o una hambruna. Antes de hacer eso hay un problema más modesto y más decisivo: saber si hubo sequía. Un historiador que encuentra rogativas por lluvia en un cabildo y un modelador que baja una reconstrucción dicen los dos «sequía», pero hablan de lugares distintos, de estaciones distintas y con errores distintos. Si no lo miras ahora, esos supuestos viajarán escondidos dentro de cualquier análisis de precios, muertes o motines que hagas después.
 
-La decisión de investigación que esta clase habilita es **usar una reconstrucción paleoclimática como variable en un argumento histórico, o negarse a usarla, con razones**. Para eso hay que aprender a leerla: qué archivo natural o documental la sostiene, qué magnitud física representa, en qué estación y región, contra qué se calibró, cuánta varianza explica, qué le ocurre a la incertidumbre hacia atrás y qué tipos de variación es incapaz de registrar.
+En esta clase vas a aprender a decidir, con razones, si una reconstrucción paleoclimática te sirve para un argumento histórico o si es mejor no usarla. Verás qué archivo la sostiene, contra qué se calibró, cómo se comprueba con años que no se usaron, por qué tiende a suavizar justamente los años terribles y cómo se cruza con los documentos sin contar dos veces la misma evidencia.
 
-No formaremos dendrocronólogos en una tarde. El objetivo es que puedas sentarte frente a un artículo de paleoclima, hacerle ocho preguntas competentes y traducir sus respuestas en una frase honesta del tipo «el invierno de tal año figura entre los más secos de la reconstrucción, con un intervalo que incluye valores moderadamente secos». Esa frase es el cimiento de todo el bloque.
+No saldrás convertido en dendrocronólogo. Sí deberías poder sentarte frente a un artículo de paleoclima y escribir una frase como «ese invierno figura entre los más secos de la reconstrucción, con un intervalo que incluye valores moderadamente secos». Todo el resto del bloque se apoya en que esa frase esté bien hecha.
 
 ## 📋 Resultados de aprendizaje
 
@@ -111,16 +111,16 @@ El diagrama recorre la cadena y marca dónde se acumula incertidumbre.
 
 ```mermaid
 flowchart TD
-    A[Clima del pasado] -->|Fisiologia, sitio, edad| B[Anchos de anillo]
-    B -->|Estandarizacion: puede borrar baja frecuencia| C[Cronologia regional]
-    C -->|Numero de arboles decrece hacia atras| D[Indice anual con error variable]
-    E[Serie instrumental corta] --> F[Calibracion]
+    A[Clima del pasado] -->|Fisiología, sitio, edad| B[Anchos de anillo]
+    B -->|Estandarización: puede borrar baja frecuencia| C[Cronología regional]
+    C -->|Número de árboles decrece hacia atrás| D[Índice anual con error variable]
+    E[Serie instrumental corta] --> F[Calibración]
     D --> F
-    F --> G{Verificacion en anios reservados}
+    F --> G{Verificación en años reservados}
     G -->|RE cercano a cero o negativo| H[No usar como variable anual]
-    G -->|Habilidad razonable| I[Reconstruccion con intervalo de prediccion]
-    I -->|Supuesto: relacion estable en el tiempo| J[Variable para analisis historico]
-    K[Fuentes documentales] -->|Triangulacion| J
+    G -->|Habilidad razonable| I[Reconstrucción con intervalo de predicción]
+    I -->|Supuesto: relación estable en el tiempo| J[Variable para análisis histórico]
+    K[Fuentes documentales] -->|Triangulación| J
     J --> L[Ficha de incertidumbre]
 ```
 
@@ -162,7 +162,7 @@ El tercero es la **atribución**, es decir, la estimación de qué parte de una 
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C110](../../assets/diagramas/clases/C110-ejemplo.svg)
+![Recta de calibración con diez años ficticios: un anillo de 0,50 estima 195 mm, con intervalo de 97 a 293](../../assets/diagramas/clases/C110-ejemplo.svg)
 
 Vamos a reconstruir a mano un invierno. Los datos son **ficticios**: diez años de índice de anillo $A$ y de precipitación invernal $P$ en milímetros, para un valle imaginario.
 
@@ -266,7 +266,7 @@ Finalmente, hay conocimientos locales e indígenas sobre variabilidad ambiental,
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en tríos): la ficha de un año.** Cada trío elige un año anterior a 1900 que la historiografía chilena asocie con sequía. En 35 minutos localiza una reconstrucción publicada que cubra ese año y completa la ficha de incertidumbre: archivo, variable, estación, región, calibración, verificación, tamaño de muestra en ese siglo. En 35 minutos busca dos menciones documentales con fecha y género identificables. En 20 construye la tabla de triangulación de tres columnas. En los 30 finales redacta un párrafo de 150 palabras apto para un artículo y lo intercambia con otro trío, que subraya toda afirmación que exceda la evidencia. La ficha es el primer insumo del producto del bloque: un estudio de un shock ambiental en Chile con un caso comparable sin crisis, de modo que conviene elegir también un año seco sin crisis recordada.
+**Taller: la ficha de un año.** Elige un año anterior a 1900 que la historiografía chilena asocie con sequía. Localiza una reconstrucción publicada que lo cubra y completa su ficha de incertidumbre: archivo, variable, estación, región, calibración, verificación y tamaño de muestra en ese siglo. Después busca dos menciones documentales con fecha y género identificables y arma la tabla de triangulación de tres columnas, sin dejar vacía la de «qué observación me contradiría». Cierra con un párrafo de unas 150 palabras, apto para un artículo, y reléelo al día siguiente subrayando toda afirmación que exceda la evidencia. La ficha es el primer insumo del producto del bloque, un estudio de un shock ambiental en Chile con un caso comparable sin crisis, así que conviene elegir también un año seco del que nadie recuerde una crisis. Si lo haces con otras personas, intercambien los párrafos y subrayen el ajeno.
 
 **Ejercicio 1 (básico).** Indica qué archivo usarías en primer lugar para cada pregunta y por qué: (a) si el invierno de 1771 fue seco en Santiago; (b) si el siglo XV fue más húmedo que el XVIII en el sur de Chile; (c) si hubo restricciones de riego en un canal concreto en 1832.
 
@@ -335,7 +335,7 @@ frente a $\operatorname{Var}(P)(1-R^2)$ sin reescalar. La razón entre ambos es 
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que alguien te muestra una curva de anillos de árboles y te dice «mira, aquí hubo una sequía terrible». Con estas preguntas comprueba si sabrías qué contestarle:
 
 1. ¿Qué dos principios permiten obtener información climática fechada a partir de anillos de árboles?
 2. ¿Qué mide la reducción del error y qué significa un valor negativo?

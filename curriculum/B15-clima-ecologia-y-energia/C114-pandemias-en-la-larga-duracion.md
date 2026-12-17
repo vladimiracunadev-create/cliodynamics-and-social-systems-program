@@ -11,7 +11,7 @@
 > **Bloque:** [B15 · Clima, ecología y energía](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — que algunas pandemias causaron mortalidades enormes está sólidamente establecido; sus magnitudes regionales y sus consecuencias económicas y políticas de largo plazo tienen apoyo muy desigual según el episodio.
 
-![Mapa de la clase C114](../../assets/diagramas/clases/C114.svg)
+![Tras una epidemia faltan trabajadores: si pueden irse suben los salarios y si no pueden se endurece la coacción](../../assets/diagramas/clases/C114.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ El caso entra en el conductor del bloque por dos puertas. La primera es comparat
 
 ## 🎯 Propósito
 
-Una sequía quita la cosecha y deja a la gente. Una pandemia quita a la gente y deja la tierra, las casas, las monedas y las deudas. Esa asimetría convierte a las grandes epidemias en candidatas a puntos de inflexión de la historia: cambian de golpe la razón entre trabajadores y recursos, reconfiguran herencias, vacían ejércitos y fiscos, y someten a las autoridades a una prueba para la que casi nunca están preparadas. Por eso aparecen en explicaciones del fin del mundo antiguo, del alza de salarios tras 1348, de la conquista de América y de la forma de los Estados modernos.
+Para saber cuántos chilenos mató la influenza, Chowell y sus coautores tuvieron que imaginar primero cuántos habrían muerto sin ella. Ese rodeo es la primera lección de la clase: en una epidemia, la cifra que parece un dato es casi siempre una comparación, y quien elige la línea base elige parte del resultado.
 
-La decisión de investigación que esta clase habilita es **evaluar una afirmación que atribuye un cambio social de largo plazo a una pandemia**. Eso exige tres competencias. Estimar la magnitud de la mortalidad con la incertidumbre que corresponde, que suele ser grande. Entender la dinámica del contagio lo suficiente como para saber qué patrones temporales y espaciales son esperables sin ninguna causa adicional. Y separar las consecuencias que se siguen del cambio demográfico de aquellas que dependieron de instituciones, poder y violencia, porque la misma mortalidad produjo resultados opuestos en lugares distintos.
+La segunda lección viene después de contar. Una sequía se lleva la cosecha y deja a la gente; una pandemia se lleva a la gente y deja la tierra, las casas y las deudas. De golpe hay menos brazos para los mismos campos, y es fácil deducir que los sobrevivientes ganarán poder. A veces ocurrió. Otras veces quienes mandaban respondieron reteniéndolos por la fuerza o cobrándoles la parte de los muertos. La misma mortalidad puede terminar en mejores salarios o en más coacción.
 
-Trabajaremos con el modelo compartimental más simple, con la noción de exceso de mortalidad y con tres casos en tensión: la peste de Justiniano, la Peste Negra y las epidemias americanas, además de la influenza de 1918 en Chile.
+Por eso vas a trabajar en tres frentes: estimar un exceso de mortalidad con su rango, correr un modelo de contagio lo bastante simple como para saber qué curvas salen solas sin necesidad de ninguna causa adicional, y separar lo que se sigue de la demografía de lo que decidieron personas con poder. Lo probarás contra la peste de Justiniano, la Peste Negra, las epidemias americanas y la influenza de 1918 en Chile. Es material duro, hecho de muertes reales, y conviene tratarlo con esa conciencia.
 
 ## 📋 Resultados de aprendizaje
 
@@ -111,19 +111,19 @@ El contraste clásico es entre regiones donde la escasez de brazos coincidió co
 
 ```mermaid
 flowchart TD
-    A[Introduccion del patogeno] --> B[Transmision: contactos, rutas, vectores]
+    A[Introducción del patógeno] --> B[Transmisión: contactos, rutas, vectores]
     Q[Hambre, hacinamiento, desplazamiento] --> B
     B --> C[Mortalidad]
     C --> D[Cae la razon trabajadores sobre tierra]
     D --> E[Sube el valor del trabajo]
-    E --> F{Puede el trabajador irse o negociar}
-    F -->|Si| G[Suben salarios, se debilita la coaccion]
+    E --> F{"¿Puede el trabajador irse o negociar?"}
+    F -->|Sí| G[Suben salarios, se debilita la coacción]
     F -->|No| H[Se endurecen obligaciones]
     C --> I[Cae la base fiscal y militar]
     I --> J{Respuesta del gobierno}
     J -->|Negocia o reforma| K[Cambio institucional]
     J -->|Extrae mas de menos personas| L[Sobrecarga y conflicto]
-    G --> M[Recuperacion demografica posterior puede revertir las ganancias]
+    G --> M[Recuperacion demográfica posterior puede revertir las ganancias]
 ```
 
 Walter Scheidel incorporó las pandemias letales a una tesis más general, según la cual las grandes reducciones de desigualdad material en la historia han estado asociadas sobre todo a shocks violentos: guerras de movilización masiva, revoluciones, colapsos estatales y pandemias (Scheidel, 2017). La tesis se audita en [C118](../B16-replicaciones-y-controversias/C118-el-gran-nivelador.md). Y Nico Voigtländer y Hans-Joachim Voth propusieron una versión de crecimiento: en Europa, el alza de ingresos tras la Peste Negra habría sostenido urbanización, y ciudades insalubres, guerra y comercio mantuvieron después una mortalidad alta que ayudó a preservar ingresos elevados, frenando el retorno maltusiano (Voigtländer y Voth, 2013).
@@ -146,7 +146,7 @@ La tercera es el **uso de la analogía**. La pandemia de covid-19 produjo una ol
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C114](../../assets/diagramas/clases/C114-ejemplo.svg)
+![Defunciones ficticias de un puerto entre 1914 y 1920: el exceso va de 720 a 860 muertes según la línea base](../../assets/diagramas/clases/C114-ejemplo.svg)
 
 Estimemos el exceso de mortalidad de una epidemia en una ciudad portuaria **ficticia** de 40.000 habitantes. Todas las cifras son didácticas.
 
@@ -245,7 +245,7 @@ El ejercicio comparativo del bloque se puede hacer aquí con ventaja: dos provin
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la línea base importa.** Cada pareja obtiene una serie anual o mensual de defunciones de una localidad chilena que incluya un episodio epidémico, a partir de anuarios estadísticos o de literatura publicada, o trabaja con una serie sintética generada por otra pareja. En 30 minutos identifica quiebres administrativos posibles. En 40 estima el exceso con tres líneas base: media, tendencia lineal y mediana de años sin crisis. En 25 busca una fuente cualitativa que informe sobre sesgo de reporte durante el episodio. En los 25 finales redacta la estimación con su rango y añade un párrafo sobre qué localidad serviría como comparación de bajo impacto. El script se entrega con pruebas según [C060](../B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md).
+**Taller: la línea base importa.** Consigue una serie anual o mensual de defunciones de una localidad chilena que incluya un episodio epidémico, en anuarios estadísticos o en literatura publicada (si no la encuentras, genera una sintética y dilo). Antes de calcular nada, marca los posibles quiebres administrativos: cambios de registro, de límites, meses sin actas. Estima después el exceso con tres líneas base, que sean la media, una tendencia lineal y la mediana de años sin crisis, y fíjate en cuánto se mueve la cifra. Busca una fuente cualitativa que te diga algo sobre el subregistro durante el episodio. Cierra redactando la estimación con su rango y un párrafo sobre qué localidad poco golpeada serviría de comparación. Acompaña el script con pruebas, según [C060](../B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md). Si lo haces con otras personas, pásense la serie sin decir qué línea base usó cada una.
 
 **Ejercicio 1 (básico).** En una villa de 8.000 habitantes enferma el 45 % de la población y muere el 12 % de los enfermos. Calcula la mortalidad poblacional y el número de muertes.
 
@@ -310,7 +310,7 @@ Para la existencia, sea $g(z)=1-e^{-R_0z}-z$. Se cumple $g(0)=0$, $g(1)=-e^{-R_0
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Tienes entre manos un libro de defunciones con meses en blanco y alguien te pregunta «¿cuántos murieron por la peste?». Prueba a contestar esto antes de darle un número:
 
 1. ¿Qué diferencia hay entre letalidad, tasa de ataque y mortalidad poblacional?
 2. ¿Por qué una epidemia puede declinar sin ninguna intervención y con susceptibles restantes?

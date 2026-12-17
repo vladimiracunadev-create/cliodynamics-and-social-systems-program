@@ -1,1 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 580" width="880" height="580" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Ejemplo trabajado de C110</title><defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs><rect x="0.5" y="0.5" width="879" height="579" rx="14" fill="#ffffff" stroke="#d7e0ea"/><rect x="20" y="18" width="840" height="66" rx="10" fill="#2b7a9b" stroke="#2b7a9b" stroke-width="1.5"/><text x="40" y="39" text-anchor="start" font-size="12" font-weight="600" fill="#ffffff">C110 · Ejemplo trabajado</text><text x="440" y="65" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Reconstruir un invierno con diez años de calibración (datos ficticios)</text><rect x="70" y="108" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="136" r="18" fill="#2b7a9b"/><text x="38" y="141" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text><text x="465" y="141" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Ajustar lluvia sobre índice de anillo: pendiente 310 mm y constante 40 mm</text><path d="M38 155 L38 181" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="182" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="210" r="18" fill="#2b7a9b"/><text x="38" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text><text x="465" y="215" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Varianza explicada 0,80 y error residual cercano a 43 mm</text><path d="M38 229 L38 255" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="256" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="284" r="18" fill="#2b7a9b"/><text x="38" y="289" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text><text x="465" y="289" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Un año antiguo con índice 0,50 da una estimación central de 195 mm</text><path d="M38 303 L38 329" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="330" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="358" r="18" fill="#2b7a9b"/><text x="38" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text><text x="465" y="363" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">El intervalo de predicción de 90 % va de unos 97 a unos 293 mm</text><path d="M38 377 L38 403" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="404" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="432" r="18" fill="#2b7a9b"/><text x="38" y="437" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">5</text><text x="465" y="437" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">El índice está bajo el mínimo calibrado: hay extrapolación</text><rect x="20" y="482" width="840" height="78" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="440" y="506" text-anchor="middle" font-size="11" font-weight="700" fill="#2e8b57">RESULTADO</text><text x="440" y="526" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">Compatible con un invierno seco a extremadamente seco; no permite afirmar que lloviera la mitad de</text><text x="440" y="544" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">lo normal</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 540" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>Recta de calibración con diez años ficticios y el intervalo de predicción para un anillo de 0,50</title>
+<rect x="0.5" y="0.5" width="879" height="539" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42.0" font-size="22" fill="#3b2670" text-anchor="middle" font-weight="700" >Un anillo de 0,50 dice 195 mm… o cualquier cosa entre 97 y 293</text>
+<text x="440" y="66.0" font-size="12.5" fill="#5b6775" text-anchor="middle" font-weight="400" >Diez años ficticios con lluvia medida calibran la recta. Después se le pregunta por un año del siglo XVIII.</text>
+<line x1="130" y1="450" x2="780" y2="450" stroke="#aab4c0" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="130" y1="450" x2="130" y2="100" stroke="#aab4c0" stroke-width="1.5" stroke-linecap="round"/>
+<text x="120" y="454.0" font-size="11" fill="#5b6775" text-anchor="end" font-weight="400" >0</text>
+<line x1="130" y1="450.0" x2="780" y2="450.0" stroke="#eef1f5" stroke-width="1" stroke-linecap="round"/>
+<text x="120" y="388.0" font-size="11" fill="#5b6775" text-anchor="end" font-weight="400" >100</text>
+<line x1="130" y1="384.0" x2="780" y2="384.0" stroke="#eef1f5" stroke-width="1" stroke-linecap="round"/>
+<text x="120" y="322.0" font-size="11" fill="#5b6775" text-anchor="end" font-weight="400" >200</text>
+<line x1="130" y1="318.0" x2="780" y2="318.0" stroke="#eef1f5" stroke-width="1" stroke-linecap="round"/>
+<text x="120" y="256.0" font-size="11" fill="#5b6775" text-anchor="end" font-weight="400" >300</text>
+<line x1="130" y1="252.0" x2="780" y2="252.0" stroke="#eef1f5" stroke-width="1" stroke-linecap="round"/>
+<text x="120" y="190.0" font-size="11" fill="#5b6775" text-anchor="end" font-weight="400" >400</text>
+<line x1="130" y1="186.0" x2="780" y2="186.0" stroke="#eef1f5" stroke-width="1" stroke-linecap="round"/>
+<text x="120" y="124.0" font-size="11" fill="#5b6775" text-anchor="end" font-weight="400" >500</text>
+<line x1="130" y1="120.0" x2="780" y2="120.0" stroke="#eef1f5" stroke-width="1" stroke-linecap="round"/>
+<text x="192.0" y="468.0" font-size="11" fill="#5b6775" text-anchor="middle" font-weight="400" >0,5</text>
+<text x="253.99999999999997" y="468.0" font-size="11" fill="#5b6775" text-anchor="middle" font-weight="400" >0,6</text>
+<text x="378.0" y="468.0" font-size="11" fill="#5b6775" text-anchor="middle" font-weight="400" >0,8</text>
+<text x="502.0" y="468.0" font-size="11" fill="#5b6775" text-anchor="middle" font-weight="400" >1,0</text>
+<text x="626.0" y="468.0" font-size="11" fill="#5b6775" text-anchor="middle" font-weight="400" >1,2</text>
+<text x="749.9999999999999" y="468.0" font-size="11" fill="#5b6775" text-anchor="middle" font-weight="400" >1,4</text>
+<text x="455" y="494.0" font-size="12" fill="#5b6775" text-anchor="middle" font-weight="400" >índice de ancho del anillo</text>
+<text x="130" y="92.0" font-size="12" fill="#5b6775" text-anchor="start" font-weight="400" >lluvia invernal (mm)</text>
+<rect x="253.99999999999997" y="100" width="495.9999999999999" height="350" rx="0" fill="#f5f2fc" stroke="none" />
+<text x="502.0" y="118.0" font-size="11.5" fill="#3b2670" text-anchor="middle" font-weight="400" >años con pluviómetro: aquí se ajustó la recta</text>
+<line x1="253.99999999999997" y1="300.84000000000003" x2="749.9999999999999" y2="137.15999999999997" stroke="#3b2670" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="192.0" y1="321.29999999999995" x2="253.99999999999997" y2="300.84000000000003" stroke="#3b2670" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round"/>
+<circle cx="253.99999999999997" cy="311.4" r="6.5" fill="#1f6e8c" stroke="none" />
+<circle cx="316.0" cy="252.0" r="6.5" fill="#1f6e8c" stroke="none" />
+<circle cx="378.0" cy="285.0" r="6.5" fill="#1f6e8c" stroke="none" />
+<circle cx="440.0" cy="225.6" r="6.5" fill="#1f6e8c" stroke="none" />
+<circle cx="502.0" cy="258.6" r="6.5" fill="#1f6e8c" stroke="none" />
+<circle cx="502.0" cy="179.39999999999998" r="6.5" fill="#1f6e8c" stroke="none" />
+<circle cx="564.0" cy="205.79999999999998" r="6.5" fill="#1f6e8c" stroke="none" />
+<circle cx="626.0" cy="199.2" r="6.5" fill="#1f6e8c" stroke="none" />
+<circle cx="688.0" cy="126.59999999999997" r="6.5" fill="#1f6e8c" stroke="none" />
+<circle cx="749.9999999999999" cy="146.39999999999998" r="6.5" fill="#1f6e8c" stroke="none" />
+<line x1="192.0" y1="385.98" x2="192.0" y2="256.62" stroke="#c0612b" stroke-width="4" stroke-linecap="round"/>
+<line x1="181.0" y1="385.98" x2="203.0" y2="385.98" stroke="#c0612b" stroke-width="3" stroke-linecap="round"/>
+<line x1="181.0" y1="256.62" x2="203.0" y2="256.62" stroke="#c0612b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="192.0" cy="321.29999999999995" r="9" fill="#c0612b" stroke="#fff" stroke-width="2"/>
+<text x="211.0" y="260.6" font-size="13" fill="#c0612b" text-anchor="start" font-weight="700" >293</text>
+<text x="211.0" y="390.0" font-size="13" fill="#c0612b" text-anchor="start" font-weight="700" >97</text>
+<text x="211.0" y="343.3" font-size="13" fill="#c0612b" text-anchor="start" font-weight="700" >195</text>
+<line x1="130" y1="219.0" x2="780" y2="219.0" stroke="#5b6775" stroke-width="1" stroke-dasharray="2 4" stroke-linecap="round"/>
+<text x="786" y="223.0" font-size="11" fill="#5b6775" text-anchor="start" font-weight="400" >media</text>
+<text x="786" y="237.8" font-size="11" fill="#5b6775" text-anchor="start" font-weight="400" >350</text>
+<rect x="470" y="358" width="300" height="76" rx="10" fill="#fff3df" stroke="none" />
+<text x="620" y="384.0" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >Intervalo de 90 %. Y el 0,50 queda</text>
+<text x="620" y="400.2" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >fuera del rango de calibración:</text>
+<text x="620" y="416.4" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >el error real puede ser mayor.</text>
+<text x="440" y="523.0" font-size="13.5" fill="#3b2670" text-anchor="middle" font-weight="600" >Se puede decir «posiblemente muy seco». No se puede decir «llovió la mitad».</text>
+</svg>

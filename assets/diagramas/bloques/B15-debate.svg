@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 580" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>Cinco debates abiertos del bloque, cada uno con sus dos posiciones y la pregunta que las separa</title>
+<rect x="0.5" y="0.5" width="879" height="579" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42.0" font-size="22" fill="#3b2670" text-anchor="middle" font-weight="700" >Cinco discusiones que el bloque no te va a resolver</text>
+<text x="440" y="66.0" font-size="12.5" fill="#5b6775" text-anchor="middle" font-weight="400" >Debates abiertos: qué sostiene cada lado y, en el centro, qué los separa.</text>
+<rect x="30" y="95" width="305" height="82" rx="14" fill="#e6f0f4" stroke="none" />
+<text x="182" y="123.0" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >El clima causa conflicto</text>
+<text x="182" y="139.2" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >en magnitud relevante</text>
+<text x="182" y="155.4" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >(Hsiang, Burke y Miguel)</text>
+<rect x="545" y="95" width="305" height="82" rx="14" fill="#fbeade" stroke="none" />
+<text x="697" y="123.0" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >Es poco robusto y tapa</text>
+<text x="697" y="139.2" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >causas políticas</text>
+<text x="697" y="155.4" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >(Buhaug)</text>
+<line x1="398" y1="136" x2="341" y2="136" stroke="#1f6e8c" stroke-width="2" stroke-linecap="round"/>
+<polygon points="341.0,136.0 349.1,132.1 349.1,139.9" fill="#1f6e8c"/>
+<line x1="482" y1="136" x2="539" y2="136" stroke="#c0612b" stroke-width="2" stroke-linecap="round"/>
+<polygon points="539.0,136.0 530.9,139.9 530.9,132.1" fill="#c0612b"/>
+<rect x="400" y="133" width="80" height="6" rx="3" fill="#3b2670" stroke="none" />
+<text x="440" y="121.0" font-size="11.5" fill="#3b2670" text-anchor="middle" font-weight="700" >¿qué titular</text>
+<text x="440" y="161.0" font-size="11.5" fill="#3b2670" text-anchor="middle" font-weight="700" >merece?</text>
+<rect x="30" y="190" width="305" height="82" rx="14" fill="#e6f0f4" stroke="none" />
+<text x="182" y="218.0" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >Hubo una crisis global</text>
+<text x="182" y="234.2" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >en parte climática en el s. XVII</text>
+<text x="182" y="250.4" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >(Parker)</text>
+<rect x="545" y="190" width="305" height="82" rx="14" fill="#fbeade" stroke="none" />
+<text x="697" y="218.0" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >Coincidencias sin</text>
+<text x="697" y="234.2" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >denominador no bastan</text>
+<text x="697" y="250.4" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >(lectores escépticos)</text>
+<line x1="398" y1="231" x2="341" y2="231" stroke="#1f6e8c" stroke-width="2" stroke-linecap="round"/>
+<polygon points="341.0,231.0 349.1,227.1 349.1,234.9" fill="#1f6e8c"/>
+<line x1="482" y1="231" x2="539" y2="231" stroke="#c0612b" stroke-width="2" stroke-linecap="round"/>
+<polygon points="539.0,231.0 530.9,234.9 530.9,227.1" fill="#c0612b"/>
+<rect x="400" y="228" width="80" height="6" rx="3" fill="#3b2670" stroke="none" />
+<text x="440" y="216.0" font-size="11.5" fill="#3b2670" text-anchor="middle" font-weight="700" >¿y las regiones</text>
+<text x="440" y="256.0" font-size="11.5" fill="#3b2670" text-anchor="middle" font-weight="700" >sin crisis?</text>
+<rect x="30" y="285" width="305" height="82" rx="14" fill="#e6f0f4" stroke="none" />
+<text x="182" y="313.0" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >La trampa describe</text>
+<text x="182" y="329.2" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >casi toda la historia agraria</text>
+<text x="182" y="345.4" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >(marco maltusiano)</text>
+<rect x="545" y="285" width="305" height="82" rx="14" fill="#fbeade" stroke="none" />
+<text x="697" y="313.0" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >La técnica responde</text>
+<text x="697" y="329.2" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >a la densidad</text>
+<text x="697" y="345.4" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >(Boserup)</text>
+<line x1="398" y1="326" x2="341" y2="326" stroke="#1f6e8c" stroke-width="2" stroke-linecap="round"/>
+<polygon points="341.0,326.0 349.1,322.1 349.1,329.9" fill="#1f6e8c"/>
+<line x1="482" y1="326" x2="539" y2="326" stroke="#c0612b" stroke-width="2" stroke-linecap="round"/>
+<polygon points="539.0,326.0 530.9,329.9 530.9,322.1" fill="#c0612b"/>
+<rect x="400" y="323" width="80" height="6" rx="3" fill="#3b2670" stroke="none" />
+<text x="440" y="311.0" font-size="11.5" fill="#3b2670" text-anchor="middle" font-weight="700" >¿falta tierra</text>
+<text x="440" y="351.0" font-size="11.5" fill="#3b2670" text-anchor="middle" font-weight="700" >o tiene dueño?</text>
+<rect x="30" y="380" width="305" height="82" rx="14" fill="#e6f0f4" stroke="none" />
+<text x="182" y="408.0" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >El carbón rompió</text>
+<text x="182" y="424.2" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >una restricción decisiva</text>
+<text x="182" y="440.4" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >(Wrigley)</text>
+<rect x="545" y="380" width="305" height="82" rx="14" fill="#fbeade" stroke="none" />
+<text x="697" y="408.0" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >Hubo carbón en otros lados:</text>
+<text x="697" y="424.2" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >precios, instituciones,</text>
+<text x="697" y="440.4" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >imperio, esclavitud</text>
+<line x1="398" y1="421" x2="341" y2="421" stroke="#1f6e8c" stroke-width="2" stroke-linecap="round"/>
+<polygon points="341.0,421.0 349.1,417.1 349.1,424.9" fill="#1f6e8c"/>
+<line x1="482" y1="421" x2="539" y2="421" stroke="#c0612b" stroke-width="2" stroke-linecap="round"/>
+<polygon points="539.0,421.0 530.9,424.9 530.9,417.1" fill="#c0612b"/>
+<rect x="400" y="418" width="80" height="6" rx="3" fill="#3b2670" stroke="none" />
+<text x="440" y="406.0" font-size="11.5" fill="#3b2670" text-anchor="middle" font-weight="700" >¿por qué allí</text>
+<text x="440" y="446.0" font-size="11.5" fill="#3b2670" text-anchor="middle" font-weight="700" >y entonces?</text>
+<rect x="30" y="475" width="305" height="82" rx="14" fill="#e6f0f4" stroke="none" />
+<text x="182" y="503.0" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >Falta lluvia: hay un déficit</text>
+<text x="182" y="519.2" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >medido, en parte antropogénico</text>
+<text x="182" y="535.4" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >(Garreaud et al.)</text>
+<rect x="545" y="475" width="305" height="82" rx="14" fill="#fbeade" stroke="none" />
+<text x="697" y="503.0" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >Pesa la gestión: derechos</text>
+<text x="697" y="519.2" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >de agua, cultivos,</text>
+<text x="697" y="535.4" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >planificación</text>
+<line x1="398" y1="516" x2="341" y2="516" stroke="#1f6e8c" stroke-width="2" stroke-linecap="round"/>
+<polygon points="341.0,516.0 349.1,512.1 349.1,519.9" fill="#1f6e8c"/>
+<line x1="482" y1="516" x2="539" y2="516" stroke="#c0612b" stroke-width="2" stroke-linecap="round"/>
+<polygon points="539.0,516.0 530.9,519.9 530.9,512.1" fill="#c0612b"/>
+<rect x="400" y="513" width="80" height="6" rx="3" fill="#3b2670" stroke="none" />
+<text x="440" y="501.0" font-size="11.5" fill="#3b2670" text-anchor="middle" font-weight="700" >¿quién</text>
+<text x="440" y="541.0" font-size="11.5" fill="#3b2670" text-anchor="middle" font-weight="700" >responde?</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 520" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>El caso del bloque: tres testigos de la lluvia en Chile central y la pregunta por qué una sequía trae crisis y otra no</title>
+<rect x="0.5" y="0.5" width="879" height="519" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42.0" font-size="22" fill="#3b2670" text-anchor="middle" font-weight="700" >Dos sequías parecidas. ¿Por qué solo una termina en crisis?</text>
+<text x="440" y="66.0" font-size="12.5" fill="#5b6775" text-anchor="middle" font-weight="400" >El caso del bloque: la Pequeña Edad de Hielo y las megasequías de Chile central.</text>
+<line x1="70.0" y1="110" x2="817.0" y2="110" stroke="#5b6775" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="817.0,110.0 808.9,113.9 808.9,106.1" fill="#5b6775"/>
+<line x1="70.0" y1="104" x2="70.0" y2="116" stroke="#5b6775" stroke-width="1.2" stroke-linecap="round"/>
+<text x="70.0" y="97.0" font-size="11" fill="#5b6775" text-anchor="middle" font-weight="400" >1200</text>
+<line x1="250.0" y1="104" x2="250.0" y2="116" stroke="#5b6775" stroke-width="1.2" stroke-linecap="round"/>
+<text x="250.0" y="97.0" font-size="11" fill="#5b6775" text-anchor="middle" font-weight="400" >1400</text>
+<line x1="430.0" y1="104" x2="430.0" y2="116" stroke="#5b6775" stroke-width="1.2" stroke-linecap="round"/>
+<text x="430.0" y="97.0" font-size="11" fill="#5b6775" text-anchor="middle" font-weight="400" >1600</text>
+<line x1="610.0" y1="104" x2="610.0" y2="116" stroke="#5b6775" stroke-width="1.2" stroke-linecap="round"/>
+<text x="610.0" y="97.0" font-size="11" fill="#5b6775" text-anchor="middle" font-weight="400" >1800</text>
+<line x1="790.0" y1="104" x2="790.0" y2="116" stroke="#5b6775" stroke-width="1.2" stroke-linecap="round"/>
+<text x="790.0" y="97.0" font-size="11" fill="#5b6775" text-anchor="middle" font-weight="400" >2000</text>
+<rect x="70.0" y="145" width="720.0" height="26" rx="13" fill="#2e7d5b" stroke="none" />
+<text x="430.0" y="191.0" font-size="13.5" fill="#2e7d5b" text-anchor="middle" font-weight="700" >Anillos del ciprés de la cordillera</text>
+<text x="430.0" y="210.0" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >dicen cuánto llovió, con error</text>
+<rect x="376.0" y="245" width="306.0" height="26" rx="13" fill="#8a6100" stroke="none" />
+<text x="529.0" y="291.0" font-size="13.5" fill="#8a6100" text-anchor="middle" font-weight="700" >Actas, rogativas, cuentas, cartas</text>
+<text x="529.0" y="310.0" font-size="12" fill="#1f2a37" text-anchor="middle" font-weight="400" >dicen a quién le dolió la falta de lluvia</text>
+<rect x="799.0" y="145" width="16" height="226" rx="8" fill="#c0612b" stroke="none" />
+<text x="804.4" y="395.0" font-size="13.5" fill="#c0612b" text-anchor="end" font-weight="700" >Megasequía desde 2010</text>
+<text x="804.4" y="415.0" font-size="12" fill="#1f2a37" text-anchor="end" font-weight="400" >medida con instrumentos, a la vista</text>
+<rect x="160.0" y="354" width="495.0" height="26" rx="13" fill="#dce7f5" stroke="none" />
+<text x="407.5" y="372.0" font-size="12" fill="#1f6e8c" text-anchor="middle" font-weight="400" >Pequeña Edad de Hielo: s. XIV a mediados del XIX</text>
+<text x="407.5" y="402.0" font-size="11.5" fill="#5b6775" text-anchor="middle" font-weight="400" font-style="italic">no fue igual en todas partes</text>
+<rect x="50" y="438" width="780" height="64" rx="12" fill="#fff3df" stroke="none" />
+<text x="440" y="463.0" font-size="13" fill="#1f2a37" text-anchor="middle" font-weight="600" >Elegir los años secos con la reconstrucción, antes de mirar la historia social.</text>
+<text x="440" y="480.6" font-size="13" fill="#1f2a37" text-anchor="middle" font-weight="600" >Después comparar: reservas, precios, agua, deudas, guerras, gobierno.</text>
+</svg>

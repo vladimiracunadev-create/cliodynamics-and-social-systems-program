@@ -1,1 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 580" width="880" height="580" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Ejemplo trabajado de C111</title><defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs><rect x="0.5" y="0.5" width="879" height="579" rx="14" fill="#ffffff" stroke="#d7e0ea"/><rect x="20" y="18" width="840" height="66" rx="10" fill="#2b7a9b" stroke="#2b7a9b" stroke-width="1.5"/><text x="40" y="39" text-anchor="start" font-size="12" font-weight="600" fill="#ffffff">C111 · Ejemplo trabajado</text><text x="440" y="65" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Una mejora de riego en una aldea ficticia, con y sin propietario</text><rect x="70" y="108" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="136" r="18" fill="#2b7a9b"/><text x="38" y="141" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text><text x="465" y="141" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Situación inicial: 400 personas, 400 hectáreas, 10 quintales por persona</text><path d="M38 155 L38 181" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="182" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="210" r="18" fill="#2b7a9b"/><text x="38" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text><text x="465" y="215" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">La acequia eleva la técnica de 10 a 12: el primer año el ingreso sube a 12</text><path d="M38 229 L38 255" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="256" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="284" r="18" fill="#2b7a9b"/><text x="38" y="289" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text><text x="465" y="289" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Sin propietario, la población crece a 576 y el ingreso vuelve a 10</text><path d="M38 303 L38 329" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="330" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="358" r="18" fill="#2b7a9b"/><text x="38" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text><text x="465" y="363" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Si el dueño cobra la mejora como renta, siguen 400 personas y la renta es 800</text><path d="M38 377 L38 403" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="404" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="432" r="18" fill="#2b7a9b"/><text x="38" y="437" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">5</text><text x="465" y="437" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Cuando la sequía seca el canal, la aldea de 576 cae a 8,33 quintales</text><rect x="20" y="482" width="840" height="78" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="440" y="506" text-anchor="middle" font-size="11" font-weight="700" fill="#2e8b57">RESULTADO</text><text x="440" y="526" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">El mismo canal produce población o renta según la propiedad, y deja vulnerabilidades distintas ante</text><text x="440" y="544" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">la sequía</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 530" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>Tres aldeas ficticias: antes del canal, con canal sin patrón y con canal y renta para el hacendado</title>
+<rect x="0.5" y="0.5" width="879" height="529" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42.0" font-size="22" fill="#3b2670" text-anchor="middle" font-weight="700" >El mismo canal: 176 bocas más, o 800 quintales para el patrón</text>
+<text x="440" y="66.0" font-size="12.5" fill="#5b6775" text-anchor="middle" font-weight="400" >Aldea ficticia de 400 hectáreas. Cada punto son 16 personas.</text>
+<text x="160" y="110.0" font-size="15" fill="#3b2670" text-anchor="middle" font-weight="700" >Antes del canal</text>
+<circle cx="112" cy="155" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="136" cy="155" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="160" cy="155" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="184" cy="155" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="208" cy="155" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="112" cy="179" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="136" cy="179" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="160" cy="179" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="184" cy="179" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="208" cy="179" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="112" cy="203" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="136" cy="203" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="160" cy="203" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="184" cy="203" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="208" cy="203" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="112" cy="227" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="136" cy="227" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="160" cy="227" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="184" cy="227" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="208" cy="227" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="112" cy="251" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="136" cy="251" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="160" cy="251" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="184" cy="251" r="8.5" fill="#3b2670" stroke="none" />
+<circle cx="208" cy="251" r="8.5" fill="#3b2670" stroke="none" />
+<text x="160" y="328.0" font-size="19" fill="#3b2670" text-anchor="middle" font-weight="700" >400 personas</text>
+<text x="160" y="354.0" font-size="13" fill="#1f2a37" text-anchor="middle" font-weight="400" >4.000 quintales</text>
+<text x="160" y="374.0" font-size="12" fill="#5b6775" text-anchor="middle" font-weight="400" >cada persona recibe 10</text>
+<text x="440" y="110.0" font-size="15" fill="#1f6e8c" text-anchor="middle" font-weight="700" >Canal, a la larga</text>
+<circle cx="380" cy="155" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="404" cy="155" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="428" cy="155" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="452" cy="155" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="476" cy="155" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="500" cy="155" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="380" cy="179" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="404" cy="179" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="428" cy="179" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="452" cy="179" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="476" cy="179" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="500" cy="179" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="380" cy="203" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="404" cy="203" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="428" cy="203" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="452" cy="203" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="476" cy="203" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="500" cy="203" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="380" cy="227" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="404" cy="227" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="428" cy="227" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="452" cy="227" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="476" cy="227" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="500" cy="227" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="380" cy="251" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="404" cy="251" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="428" cy="251" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="452" cy="251" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="476" cy="251" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="500" cy="251" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="380" cy="275" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="404" cy="275" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="428" cy="275" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="452" cy="275" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="476" cy="275" r="8.5" fill="#1f6e8c" stroke="none" />
+<circle cx="500" cy="275" r="8.5" fill="#1f6e8c" stroke="none" />
+<text x="440" y="328.0" font-size="19" fill="#1f6e8c" text-anchor="middle" font-weight="700" >576 personas</text>
+<text x="440" y="354.0" font-size="13" fill="#1f2a37" text-anchor="middle" font-weight="400" >5.760 quintales</text>
+<text x="440" y="374.0" font-size="12" fill="#5b6775" text-anchor="middle" font-weight="400" >cada persona recibe otra vez 10</text>
+<text x="720" y="110.0" font-size="15" fill="#c0612b" text-anchor="middle" font-weight="700" >Canal con hacendado</text>
+<circle cx="672" cy="155" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="696" cy="155" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="720" cy="155" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="744" cy="155" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="768" cy="155" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="672" cy="179" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="696" cy="179" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="720" cy="179" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="744" cy="179" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="768" cy="179" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="672" cy="203" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="696" cy="203" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="720" cy="203" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="744" cy="203" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="768" cy="203" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="672" cy="227" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="696" cy="227" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="720" cy="227" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="744" cy="227" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="768" cy="227" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="672" cy="251" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="696" cy="251" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="720" cy="251" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="744" cy="251" r="8.5" fill="#c0612b" stroke="none" />
+<circle cx="768" cy="251" r="8.5" fill="#c0612b" stroke="none" />
+<text x="720" y="328.0" font-size="19" fill="#c0612b" text-anchor="middle" font-weight="700" >400 personas</text>
+<text x="720" y="354.0" font-size="13" fill="#1f2a37" text-anchor="middle" font-weight="400" >4.800 quintales</text>
+<text x="720" y="374.0" font-size="12" fill="#5b6775" text-anchor="middle" font-weight="400" >reciben 10 y 800 son renta</text>
+<line x1="300" y1="110" x2="300" y2="385" stroke="#dde3ea" stroke-width="1" stroke-linecap="round"/>
+<line x1="580" y1="110" x2="580" y2="385" stroke="#dde3ea" stroke-width="1" stroke-linecap="round"/>
+<rect x="50" y="402" width="780" height="110" rx="12" fill="#fff3df" stroke="none" />
+<text x="440" y="428.0" font-size="14" fill="#3b2670" text-anchor="middle" font-weight="700" >Y ahora llega una sequía que seca el canal</text>
+<text x="440" y="456.0" font-size="13" fill="#1f2a37" text-anchor="middle" font-weight="400" >Las 576 personas caen a 8,33 quintales: un 17 % bajo lo que necesitan para vivir.</text>
+<text x="440" y="478.0" font-size="13" fill="#1f2a37" text-anchor="middle" font-weight="400" >Los 400 inquilinos, si el hacendado suspende el cobro, siguen en 10.</text>
+<text x="440" y="499.0" font-size="12.5" fill="#5b6775" text-anchor="middle" font-weight="400" >Misma lluvia perdida, distinta vulnerabilidad.</text>
+</svg>

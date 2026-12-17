@@ -11,7 +11,7 @@
 > **Bloque:** [B15 · Clima, ecología y energía](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — hay evidencia de rendimientos decrecientes y de intensificación inducida en sociedades agrarias, pero se discute la fuerza del freno maltusiano, el momento en que dejó de operar y si la presión demográfica causa innovación.
 
-![Mapa de la clase C111](../../assets/diagramas/clases/C111.svg)
+![Dos bucles desde la misma presión sobre la tierra: Malthus resta gente y Boserup levanta el techo](../../assets/diagramas/clases/C111.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,11 +37,11 @@ El caso conductor del bloque plantea la Pequeña Edad de Hielo y las megasequía
 
 ## 🎯 Propósito
 
-Dos frases organizan buena parte de lo que se ha escrito sobre la relación entre población y recursos. La primera dice que cuando la población crece sobre una tierra dada, cada persona termina comiendo menos, hasta que el hambre, la enfermedad o la continencia detienen el crecimiento. La segunda dice que cuando la población crece, la gente cambia la manera de producir y saca más de la misma tierra. Se las suele enseñar como doctrinas rivales, con Thomas Robert Malthus en una esquina y Ester Boserup en la otra, y se suele pedir al estudiante que elija.
+En el valle del caso hay tres personas contando la misma historia. Una ve gente que se multiplica hasta que un quinquenio seco la devuelve a su sitio. Otra ve acequias nuevas, menos barbecho y un techo que se mueve porque la gente lo empuja. La tercera pregunta de quién es la acequia. Las tres suenan razonables, y ese es el problema: mientras sean relatos, cualquier cosa que ocurra en el valle les da la razón.
 
-La decisión de investigación que esta clase habilita es otra: **determinar, para una región y un periodo concretos, qué observaciones permitirían decir que operaba un freno maltusiano, una respuesta boserupiana, ambos o ninguno**. Para eso hay que escribir los dos argumentos como mecanismos con predicciones sobre variables distintas: salario real, rendimiento por hectárea, rendimiento por hora de trabajo, periodo de barbecho, edad al matrimonio, mortalidad. Muchas series históricas que se exhiben como prueba de una tesis son igual de compatibles con la otra.
+Aquí vas a convertirlas en mecanismos que puedan fallar. Vas a escribir a Malthus y a Boserup como modelos pequeños, hacerlos correr y preguntarle a cada uno qué espera ver en el salario real, en el rendimiento por hectárea, en el producto por hora trabajada, en la edad al matrimonio y en la mortalidad. Descubrirás que varias de las series que se suelen exhibir como prueba no sirven para elegir: una población que crece con salario constante no refuta a Malthus, y una cosecha mayor por hectárea no confirma a Boserup.
 
-Al terminar deberías poder simular ambos modelos, explicar por qué una población creciente con salario constante no refuta a Malthus, por qué un aumento del rendimiento por hectárea no confirma a Boserup y qué le hace a todo esto una sequía de varios años, que es el enlace con el caso conductor del bloque.
+Importa porque de esa distinción depende lo que puedas decir sobre una sequía. Cerca del límite, seis años secos matan; lejos de él, encarecen el pan; y qué significa «cerca» lo deciden tanto la tierra disponible como la renta que alguien cobra por ella.
 
 ## 📋 Resultados de aprendizaje
 
@@ -113,16 +113,16 @@ Los dos argumentos se integran sin dificultad como bucles de retroalimentación.
 
 ```mermaid
 flowchart TD
-    N[Poblacion] -->|mas brazos sobre la misma tierra| P[Presion sobre la tierra]
+    N[Población] -->|más brazos sobre la misma tierra| P[Presión sobre la tierra]
     P -->|rendimientos decrecientes| Y[Ingreso por persona]
     Y -->|frenos positivos y preventivos| N
-    P -->|induce, con retardo| I[Intensificacion: riego, menos barbecho]
-    I -->|mas producto por hectarea| Y
-    I -->|mas horas por unidad de producto| H[Carga de trabajo]
-    S[Sequia plurianual] -->|reduce la cosecha| Y
+    P -->|induce, con retardo| I[Intensificación: riego, menos barbecho]
+    I -->|más producto por hectarea| Y
+    I -->|más horas por unidad de producto| H[Carga de trabajo]
+    S[Sequía plurianual] -->|reduce la cosecha| Y
     S -->|puede destruir capital y animales| I
-    Q[Propiedad, tributo y precios externos] -->|deciden quien captura la mejora| Y
-    Q -->|deciden quien puede invertir| I
+    Q[Propiedad, tributo y precios externos] -->|deciden quién captura la mejora| Y
+    Q -->|deciden quién puede invertir| I
 ```
 
 El último nodo no pertenece a ninguno de los dos modelos originales en su forma elemental y es indispensable para la historia. Una mejora de riego financiada por un hacendado y capturada como renta puede elevar el producto por hectárea, aumentar la población de inquilinos y dejar su ingreso igual. Los datos agregados se verán maltusianos por una razón institucional.
@@ -157,7 +157,7 @@ La tercera es la **salida**. Por qué el vínculo maltusiano se rompió, primero
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C111](../../assets/diagramas/clases/C111-ejemplo.svg)
+![Tres aldeas ficticias: 400 personas antes del canal, 576 con canal a la larga y 400 con canal y 800 quintales de renta](../../assets/diagramas/clases/C111-ejemplo.svg)
 
 Calculemos el efecto de una mejora de riego en una aldea **ficticia**, primero con lentes maltusianos y después con la contabilidad de Boserup. Usamos $\alpha=0{,}5$, lo que vuelve la aritmética transparente.
 
@@ -263,7 +263,7 @@ Hacia el norte, los sistemas de terrazas y riego atacameños y aymaras muestran 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de cuatro): predicciones cruzadas.** El grupo elige una región chilena o latinoamericana y un periodo de al menos cincuenta años. En 30 minutos escribe tres explicaciones de su trayectoria agraria: maltusiana, boserupiana e institucional. En 40 llena una matriz con seis observables (población, producto por hectárea, horas por persona, salario o ración, renta o arriendo, respuesta a la peor sequía del periodo) y el signo que cada explicación predice para cada uno. En 30 identifica las dos celdas en que más discrepan y busca qué fuente podría informarlas. En los 20 finales modifica la simulación de la práctica para representar la explicación institucional con una tasa de extracción. El entregable es la matriz con fuentes y el script, insumos para el estudio de shock ambiental del bloque.
+**Taller: predicciones cruzadas.** Elige una región chilena o latinoamericana y un periodo de al menos cincuenta años. Escribe tres explicaciones de su trayectoria agraria, una maltusiana, una boserupiana y una institucional, cada una en un párrafo que su defensor firmaría. Luego llena una matriz con seis observables (población, producto por hectárea, horas por persona, salario o ración, renta o arriendo, respuesta a la peor sequía del periodo) y anota qué signo predice cada explicación en cada celda. Busca las dos celdas donde más discrepan y averigua qué fuente podría informarlas. Termina modificando la simulación de la práctica para representar la explicación institucional con una tasa de extracción. Guarda la matriz con sus fuentes y el script: son insumos para el estudio de shock ambiental del bloque. Si lo haces con otras personas, que cada una defienda una explicación y llene la columna de su rival.
 
 **Ejercicio 1 (básico).** Con $\alpha=0{,}5$, $T=900$, $A=8$ e $\bar y=12$, calcula la población y el producto de estado estacionario.
 
@@ -332,7 +332,7 @@ Sea $x=y-\bar y$, con $E[x]=0$. Escribimos $E[r]=aE[x^+]-bE[x^-]$, donde $x^+=\m
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Vuelve mentalmente al valle con su acequia nueva y sus años secos. Trata de responder estas preguntas como se las explicarías a quien vive ahí:
 
 1. ¿Por qué el nivel técnico no aparece en el ingreso de estado estacionario del modelo maltusiano?
 2. ¿Qué dice Boserup sobre el producto por hora y por qué eso explica que la gente no intensifique antes?

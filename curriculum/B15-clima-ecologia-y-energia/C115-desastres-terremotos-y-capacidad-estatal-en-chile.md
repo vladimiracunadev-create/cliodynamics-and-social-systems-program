@@ -11,7 +11,7 @@
 > **Bloque:** [B15 · Clima, ecología y energía](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — está bien establecido que el daño de un terremoto depende de la vulnerabilidad construida además de la amenaza física; la relación causal entre desastres chilenos y expansión de la capacidad estatal es plausible y está menos identificada.
 
-![Mapa de la clase C115](../../assets/diagramas/clases/C115.svg)
+![Línea de tiempo de un terremoto: exposición y vulnerabilidad se forman décadas antes; respuesta y reformas vienen después](../../assets/diagramas/clases/C115.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ El caso es el cierre natural del bloque. Con la sequía aprendimos que el mismo 
 
 ## 🎯 Propósito
 
-Chile es uno de los países sísmicamente más activos del mundo y tiene casi cinco siglos de registro escrito de sus terremotos. Esa combinación ofrece algo poco común en historia: un shock de origen exógeno, fechable al minuto, que golpea repetidamente a un mismo Estado en momentos muy distintos de su desarrollo. Ningún gobierno decide cuándo se rompe la zona de subducción. Sí decide, a lo largo de décadas, cómo se construye, quién vive dónde, qué se inspecciona y qué se hace a la mañana siguiente.
+Chillán y la CORFO forman una historia tan redonda que da pena desarmarla: se cae una ciudad y de los escombros sale un Estado nuevo. Quizá fue así. Pero «el terremoto fue necesario», «el terremoto apuró algo probable» y «el terremoto sirvió para conseguir votos en el Congreso» son tres tesis distintas, y la misma cronología es compatible con las tres. Aprender a separarlas es el problema de esta última clase del bloque.
 
-La decisión de investigación que esta clase habilita es **usar un desastre como prueba de capacidad estatal sin confundir tres cosas: cuán fuerte fue el evento, cuán vulnerable era lo que encontró y qué hizo el Estado antes y después**. Cuando esas tres cosas se mezclan, se producen inferencias inválidas en ambas direcciones. Pocas muertes pueden reflejar un Estado competente o un epicentro despoblado. Una reforma posterior puede ser consecuencia del desastre o un proyecto que ya estaba sobre la mesa.
+Chile se presta como pocos países para hacerlo, porque tiene casi cinco siglos de registro escrito de sus sismos y porque nadie decide cuándo se rompe la zona de subducción. Lo que sí se decide, a lo largo de décadas, es cómo se construye, quién vive dónde, qué se inspecciona y qué se hace a la mañana siguiente. Por eso contar muertos no alcanza para juzgar a un gobierno: pocas víctimas pueden deberse a un Estado competente o a un epicentro despoblado, y muchas, a una fiscalización que no existió veinte años antes.
 
-Trabajaremos con un marco de amenaza, exposición, vulnerabilidad y respuesta, con comparaciones entre terremotos chilenos normalizadas por sus condiciones físicas y con un diseño de diferencias en diferencias. La clase cierra el bloque: al terminar deberías poder entregar el estudio de un shock ambiental en Chile con un caso comparable sin crisis.
+Vas a descomponer un desastre en amenaza, exposición, vulnerabilidad y respuesta, a comparar terremotos sin mezclar esas cuatro cosas y a usar diferencias en diferencias para preguntar si una reforma posterior habría llegado igual. Al terminar tendrás todas las piezas para el trabajo de cierre: un shock ambiental en Chile junto a un caso comparable sin crisis.
 
 ## 📋 Resultados de aprendizaje
 
@@ -103,21 +103,21 @@ Y hay mecanismos en contra. El desastre destruye base tributaria. Desvía recurs
 
 ```mermaid
 flowchart TD
-    A[Amenaza sismica] --> D[Dano]
-    E[Exposicion] --> D
+    A[Amenaza sísmica] --> D[Daño]
+    E[Exposición] --> D
     V[Vulnerabilidad previa] --> D
-    C0[Capacidad estatal previa] -->|normas e inspeccion| V
-    D --> M1[Demanda de proteccion]
-    D --> M2[Informacion sobre fallas]
-    D --> M3[Ventana politica]
-    D --> N1[Perdida de base tributaria]
-    D --> N2[Perdida de legitimidad]
+    C0[Capacidad estatal previa] -->|normas e inspección| V
+    D --> M1[Demanda de protección]
+    D --> M2[Información sobre fallas]
+    D --> M3[Ventana política]
+    D --> N1[Pérdida de base tributaria]
+    D --> N2[Pérdida de legitimidad]
     M1 --> C1[Capacidad estatal posterior]
     M2 --> C1
     M3 --> C1
     N1 -->|resta| C1
     N2 -->|resta o redirige| C1
-    R[Proyectos ya en curso y coalicion gobernante] -->|rival: habria ocurrido igual| C1
+    R[Proyectos ya en curso y coalicion gobernante] -->|rival: habría ocurrido igual| C1
     C1 -->|siguiente evento| V
 ```
 
@@ -149,7 +149,7 @@ La tercera es la **distribución**. Un promedio nacional de desempeño puede ocu
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C115](../../assets/diagramas/clases/C115-ejemplo.svg)
+![Diferencias en diferencias ficticias: los inspectores municipales aumentan 0,7 por 10.000 habitantes más de lo que habrían subido sin el sismo](../../assets/diagramas/clases/C115-ejemplo.svg)
 
 Construyamos la evaluación con dos provincias **ficticias**, Norte Alto y Valle Bajo, golpeadas por el mismo sismo imaginario. Todas las cifras son didácticas.
 
@@ -264,7 +264,7 @@ Para Chile, una agenda de investigación abordable incluiría series comunales d
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de cuatro): cerrar el bloque.** Cada grupo entrega el esquema completo de un estudio de un shock ambiental en Chile con un caso comparable sin crisis. En 25 minutos elige el par: dos localidades o dos episodios con amenaza similar y desenlace distinto (sismo, sequía o epidemia, usando lo trabajado en [C110](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md) a [C114](../B15-clima-ecologia-y-energia/C114-pandemias-en-la-larga-duracion.md)). En 35 llena la matriz amenaza, exposición, vulnerabilidad, respuesta, con un indicador y una fuente por celda y por caso. En 30 adapta el programa de la práctica o uno anterior para mostrar, con datos sintéticos, que su estimador recupera un efecto plantado y que su placebo funciona. En los 30 finales redacta dos páginas: pregunta, diseño, explicación rival en su versión fuerte, resultado que haría abandonar la hipótesis y lo que el diseño no puede decir. Otro grupo lo arbitra en la sesión siguiente.
+**Taller: cerrar el bloque.** Arma el esquema completo de tu estudio de un shock ambiental en Chile con un caso comparable sin crisis. Empieza por el par: dos localidades o dos episodios con amenaza parecida y desenlace distinto, sea sismo, sequía o epidemia, aprovechando lo que hiciste de [C110](../B15-clima-ecologia-y-energia/C110-paleoclima-y-reconstruccion-ambiental.md) a [C114](../B15-clima-ecologia-y-energia/C114-pandemias-en-la-larga-duracion.md). Llena la matriz de amenaza, exposición, vulnerabilidad y respuesta con un indicador y una fuente por celda y por caso. Adapta el programa de la práctica, o uno anterior, para mostrar con datos sintéticos que tu estimador recupera un efecto plantado y que tu placebo funciona. Termina con dos páginas: pregunta, diseño, la explicación rival en su versión fuerte, el resultado que te haría abandonar la hipótesis y lo que el diseño no puede decir. Si lo haces con otras personas, pídele a una que lo arbitre como si quisiera rechazarlo.
 
 **Ejercicio 1 (básico).** ¿Cuántas veces más energía libera, aproximadamente, un sismo de $M_w$ 9,0 que uno de $M_w$ 7,0?
 
@@ -327,7 +327,7 @@ Sea $g$ el cambio que habría ocurrido sin desastre en ambos grupos. El cambio o
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Ponte en el lugar de quien tiene que informar, un año después de un terremoto, si el Estado lo hizo bien. Estas son las preguntas que ese informe debería resistir:
 
 1. ¿Qué aporta cada uno de los conceptos de amenaza, exposición y vulnerabilidad a la explicación de por qué Chillán 1939 fue más mortífero que Maule 2010?
 2. ¿Qué encontraron Healy y Malhotra y qué implica para los incentivos de invertir en prevención?

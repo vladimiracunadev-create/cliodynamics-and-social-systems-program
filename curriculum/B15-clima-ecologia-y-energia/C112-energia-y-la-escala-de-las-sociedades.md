@@ -11,7 +11,7 @@
 > **Bloque:** [B15 · Clima, ecología y energía](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — que la disponibilidad de energía acota la producción material y que la transición a combustibles fósiles cambió esos límites está bien sostenido; su peso causal frente a instituciones, precios y conocimiento sigue en disputa.
 
-![Mapa de la clase C112](../../assets/diagramas/clases/C112.svg)
+![Tres veredictos de un presupuesto energético según cuánto bosque haría falta: sin decidir, caro o imposible](../../assets/diagramas/clases/C112.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Antes de seguir, haz una predicción por escrito. Una fundición que produce mil
 
 ## 🎯 Propósito
 
-Alimentar a una ciudad de cien mil habitantes, fundir el cobre de una mina, llevar trigo a un puerto a ciento cincuenta kilómetros y calentar un invierno son, antes que problemas políticos, problemas de cuánta energía puede reunirse, en qué forma y a qué costo de transporte. Durante casi toda la historia esa energía provino del flujo solar capturado por plantas, convertido por músculos o por fuego. Esa circunstancia impone una aritmética que muchos relatos sobre Estados, imperios y ciudades dan por resuelta sin mirarla.
+¿Alcanzaste a escribir tu predicción? Cien hectáreas, diez mil o un millón: da igual si le achuntaste. Lo llamativo es que se pueden leer capítulos enteros sobre minas, capitales o ejércitos sin que el autor se haya hecho nunca esa pregunta. Antes de ser problemas políticos, fundir cobre, dar de comer a cien mil personas o llevar trigo a un puerto son problemas de cuánta energía puede reunirse, en qué forma y a qué costo de acarreo.
 
-La decisión de investigación que esta clase habilita es **someter una explicación sobre la escala de una sociedad a un presupuesto energético, y distinguir entre lo que la energía hace imposible, lo que hace caro y lo que deja sin decidir**. Son tres afirmaciones de fuerza muy distinta. La primera puede refutar un relato: una población urbana que habría requerido más leña de la que su entorno podía producir y transportar no existió como se la describe, o se abastecía de otro modo. La segunda orienta hacia precios, rutas y tecnologías. La tercera protege contra el determinismo, porque dos sociedades con presupuestos energéticos parecidos pueden organizarse de maneras muy diferentes.
+Vas a aprender a ponerle un presupuesto a un relato histórico. Con tres o cuatro números, cada uno con su rango, se calcula cuánta superficie exige una demanda de calor, qué radio implica, cuántas mulas, y qué pasa cuando la producción se duplica o cuando cinco años secos frenan al matorral. Con esa aritmética leerás después el paso inglés de una economía orgánica a una de carbón y volverás al Norte Chico y a la zona central de Chile.
 
-Aprenderemos a construir esos presupuestos con órdenes de magnitud y rangos declarados, a calcular la superficie que exige una demanda de calor, a leer el argumento de la transición orgánica a mineral para Inglaterra y a aplicarlo al norte minero y a la zona central de Chile.
+El premio está en distinguir tres frases que suelen confundirse: «esto era imposible», «esto era caro» y «sobre esto la energía no dice nada». La primera puede tumbar una crónica. La segunda te manda a buscar precios y rutas. La tercera te protege del determinismo, porque dos sociedades con la misma leña pueden organizarse de maneras muy distintas.
 
 ## 📋 Resultados de aprendizaje
 
@@ -112,13 +112,13 @@ flowchart TD
     C --> D[Radio de abastecimiento creciente]
     D --> E[Costo de transporte y forraje]
     E --> F[Techo de escala urbana y manufacturera]
-    B -->|Combustible fosil| G[Stock concentrado]
-    G --> H{Precio entregado y tecnica de uso}
+    B -->|Combustible fósil| G[Stock concentrado]
+    G --> H{Precio entregado y técnica de uso}
     H -->|Alto o sin convertidor adecuado| F
-    H -->|Bajo y con maquinas apropiadas| I[Expansion de escala]
-    J[Geografia: yacimientos, rios, costa] --> H
-    K[Salarios, instituciones, conocimiento] --> H
-    L[Sequia] -->|menor crecimiento vegetal, menos forraje y agua| E
+    H -->|Bajo y con máquinas apropiadas| I[Expansion de escala]
+    J[Geografía: yacimientos, ríos, costa] --> H
+    K[Salaríos, instituciones, conocimiento] --> H
+    L[Sequía] -->|menor crecimiento vegetal, menos forraje y agua| E
 ```
 
 El nodo `K` es decisivo. Tener carbón bajo el suelo no produce una revolución industrial. Hace falta querer usarlo a ese precio, saber usarlo y poder apropiarse de los beneficios.
@@ -153,7 +153,7 @@ La tercera es la **transición actual**. Sustituir fósiles por solar y eólica 
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C112](../../assets/diagramas/clases/C112-ejemplo.svg)
+![Mapa esquemático del radio de leña de una fundición ficticia: 16 km en año normal, 20,6 con sequía y 22,6 al duplicar la producción](../../assets/diagramas/clases/C112-ejemplo.svg)
 
 Volvamos a la predicción del caso de apertura con una fundición **ficticia** y coeficientes **didácticos**, elegidos para mostrar el procedimiento. En un estudio real, cada uno debe salir de fuentes.
 
@@ -265,7 +265,7 @@ Hay, por último, una dimensión de justicia que un presupuesto no muestra. La l
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): auditar un relato con un presupuesto.** Cada pareja elige una afirmación histórica sobre la escala de una ciudad, una faena o un ejército en Chile o América Latina, tomada de un texto académico o de divulgación. En 25 minutos identifica qué flujo energético presupone. En 45 construye el presupuesto con tres parámetros, cada uno con rango y con fuente o rótulo de supuesto, adaptando el programa de la práctica. En 25 clasifica el resultado: la afirmación es imposible, cara o queda sin decidir. En los 25 finales escribe la hipótesis refutable al estilo del paso 8 del ejemplo trabajado, incluido qué se vería en un año de sequía. El entregable es una página y un script, que pueden incorporarse al estudio de shock ambiental del bloque.
+**Taller: auditar un relato con un presupuesto.** Toma de un texto académico o de divulgación una afirmación sobre la escala de una ciudad, una faena o un ejército en Chile o América Latina, y cópiala literal. Identifica qué flujo de energía da por supuesto. Construye el presupuesto con tres parámetros, cada uno con su rango y con fuente o con el rótulo de «supuesto», adaptando el programa de la práctica. Decide entonces en qué casillero cae la afirmación: imposible, cara o sin decidir. Cierra escribiendo la hipótesis refutable al estilo del paso 8 del ejemplo trabajado, incluido qué esperarías ver en un año de sequía. Te debe quedar una página y un script, que puedes incorporar al estudio de shock ambiental del bloque. Si lo haces con otras personas, cambien de presupuesto y traten de tumbar el ajeno moviendo un solo parámetro dentro de lo razonable.
 
 **Ejercicio 1 (básico).** Un adulto consume alrededor de 10 megajulios de alimento al día. ¿Cuál es su potencia metabólica media en vatios?
 
@@ -334,7 +334,7 @@ La restricción es $(a+c)N+mM\le T$, de modo que $N_{max}=(T-mM)/(a+c)$. Con $M=
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Piensa que estás junto a la fundición, con un arriero que te pregunta por qué la leña está cada año más lejos. Si puedes contestar lo que sigue, entendiste la clase:
 
 1. ¿Por qué el trabajo de acarreo crece con la demanda elevada a 3/2?
 2. ¿Qué significa hablar de hectáreas fantasma en el argumento sobre el carbón inglés?

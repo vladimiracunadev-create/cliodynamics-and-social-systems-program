@@ -11,7 +11,7 @@
 > **Bloque:** [B15 · Clima, ecología y energía](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — muchos estudios encuentran asociaciones entre anomalías climáticas y violencia, pero su tamaño, su generalidad y sus mecanismos se disputan, y el clima parece ser un factor menor que otros en la mayoría de los conflictos armados.
 
-![Mapa de la clase C113](../../assets/diagramas/clases/C113.svg)
+![Siria y Chile central: dos sequías graves con desenlaces distintos, separados por todo lo que la sequía encuentra](../../assets/diagramas/clases/C113.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ El conductor del bloque nos ofrece el contraste natural. Chile central vive desd
 
 ## 🎯 Propósito
 
-Pocas cadenas causales son tan fáciles de narrar. No llueve, se pierde la cosecha, sube el pan, la gente se amotina, cae el gobierno. Cada eslabón es plausible y la secuencia ha ocurrido. De ahí a decir que la sequía *causó* la rebelión hay varios pasos que casi nunca se dan: contar las sequías que no produjeron rebelión, contar las rebeliones sin sequía, distinguir el efecto del clima del de las instituciones que mediaron y establecer que la fecha de la crisis no fue elegida porque sabíamos que había sido seca.
+Siria y Chile central te ponen en un aprieto útil. Si dices que las sequías provocan guerras, tienes que explicar a Chile. Si dices que no tienen nada que ver, tienes que explicar por qué tanta gente seria encuentra más violencia en los años anómalos. La frase que sirve está en algún punto intermedio, y llegar a ella es un trabajo de diseño mucho antes que de opinión.
 
-La decisión de investigación que esta clase habilita es **diseñar y arbitrar una prueba de la relación entre un shock climático y un desenlace conflictivo en un contexto histórico**. Aprenderemos a construir el panel completo, a usar la variación interanual dentro de un mismo lugar, a hacer pruebas placebo con adelantos, a examinar mecanismos por separado y a leer la controversia contemporánea, donde equipos muy competentes llegan a conclusiones de énfasis muy distinto con datos en parte comunes.
+Lo difícil es que la historia se cuenta sola: no llueve, se pierde la cosecha, sube el pan, la gente se amotina, cae el gobierno. Cada eslabón es plausible. Para saber si la sequía puso algo hay que contar lo que el relato deja fuera, es decir, las sequías sin rebelión y las rebeliones sin sequía, y asegurarse de que no llamaste seco a un año porque ya sabías que había terminado mal.
 
-El riesgo que domina esta literatura tiene nombre en el bloque: alinear a ojo una crisis con una sequía. Al terminar deberías poder transformar esa operación en una tabla de dos por dos, esa tabla en un estimador y ese estimador en una frase que diga cuánto, dónde, con qué incertidumbre y por qué vía.
+Vas a empezar con una tabla de dos por dos, de esas que caben en una servilleta, y vas a ir endureciéndola: un intervalo, un placebo con sequías que todavía no han ocurrido, una comparación dentro de la misma década, los mecanismos por separado. Con eso podrás leer la disputa entre Hsiang, Burke y Miguel y Buhaug sin tener que elegir bando por simpatía, y escribir una conclusión que diga cuánto, dónde, con qué incertidumbre y por qué vía.
 
 ## 📋 Resultados de aprendizaje
 
@@ -99,22 +99,22 @@ El diagrama ordena las vías y añade los moderadores que deciden si se activan.
 
 ```mermaid
 flowchart TD
-    S[Sequia en la estacion relevante] --> C[Caida de la cosecha]
-    R[Riego, existencias, importacion] -->|amortiguan| C
+    S[Sequía en la estación relevante] --> C[Caída de la cosecha]
+    R[Riego, existencias, importación] -->|amortiguan| C
     C --> I[Menor ingreso rural]
     C --> P[Alza de precios urbanos]
     C --> F[Menor base tributaria]
-    I --> M[Desplazamiento de poblacion]
+    I --> M[Desplazamiento de población]
     I --> V1[Costo de oportunidad menor]
-    P --> V2[Motin de subsistencia]
-    F --> V3[Conflicto en torno a la recaudacion]
-    M --> V4[Tension en lugares de destino]
+    P --> V2[Motín de subsistencia]
+    F --> V3[Conflicto en torno a la recaudación]
+    M --> V4[Tensión en lugares de destino]
     V1 --> X{Capacidad estatal, representacion y conflicto previo}
     V2 --> X
     V3 --> X
     V4 --> X
     X -->|Respuesta eficaz| N[Malestar sin violencia organizada]
-    X -->|Represion o ausencia| K[Violencia colectiva]
+    X -->|Represión o ausencia| K[Violencia colectiva]
 ```
 
 El nodo de la última bifurcación es la razón por la que Siria y Chile pueden figurar en la misma teoría. La misma caída de recursos pasa por Estados con capacidades, coaliciones y repertorios de respuesta muy distintos.
@@ -141,7 +141,7 @@ La tercera es el **archivo de los no eventos**. Las sequías sin crisis dejan me
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C113](../../assets/diagramas/clases/C113-ejemplo.svg)
+![Cien años ficticios en cuadros: motines en 8 de 25 años secos y en 12 de 75 años no secos](../../assets/diagramas/clases/C113-ejemplo.svg)
 
 Partamos como suele partir la investigación: con una lista de motines. Los datos son **ficticios** y corresponden a cien años de una provincia imaginaria.
 
@@ -262,7 +262,7 @@ En el resto de América Latina hay casos que presionan la teoría en direcciones
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): diseñar antes de mirar.** Cada grupo recibe o elige una región chilena y un periodo. En 30 minutos redacta un protocolo de una página que fije unidad, variable de sequía, estación, rezago, desenlace, fuente y especificación principal, *antes* de consultar ninguna cronología de conflictos. En 30 escribe el registro de dos alternativas razonables por decisión. En 30 adapta el programa de la práctica para que implemente su especificación sobre datos sintéticos y compruebe que recupera un efecto plantado. En los 30 finales identifica un año o una provincia con sequía comparable y sin crisis, y redacta qué fuente consultaría para documentar cómo se evitó. El protocolo se sella con fecha y constituye el plan del estudio de shock ambiental del bloque.
+**Taller: diseñar antes de mirar.** Elige una región chilena y un periodo y, antes de abrir ninguna cronología de conflictos, escribe un protocolo de una página que fije unidad, variable de sequía, estación, rezago, desenlace, fuente y especificación principal. Para cada decisión anota dos alternativas que también te habrían parecido razonables. Después adapta el programa de la práctica para que corra tu especificación sobre datos sintéticos y comprueba que recupera un efecto plantado por ti. Termina buscando un año o una provincia con sequía comparable y sin crisis, y escribe qué fuente consultarías para documentar cómo se evitó. Pon fecha al protocolo y no lo retoques: es el plan de tu estudio de shock ambiental del bloque. Si lo haces con otras personas, que alguien intente obtener el resultado opuesto usando solo tus alternativas razonables.
 
 **Ejercicio 1 (básico).** En 200 años hay 40 secos. Hubo revuelta en 10 años secos y en 24 no secos. Calcula el riesgo de revuelta en cada grupo, el riesgo relativo y la diferencia de riesgos.
 
@@ -325,7 +325,7 @@ La probabilidad de que ninguna sea significativa es $0{,}95^{20}\approx 0{,}358$
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Mañana lees el titular «La sequía provocó la revuelta». Estas preguntas son lo que deberías poder pensar antes de compartirlo o de indignarte:
 
 1. ¿Qué cuatro celdas necesita, como mínimo, una afirmación de que la sequía aumenta el riesgo de motín?
 2. ¿Qué detecta una prueba placebo con sequías futuras?
