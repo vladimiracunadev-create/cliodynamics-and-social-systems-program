@@ -60,6 +60,8 @@ Viene después de B01 por una razón. Allí aprendiste a formular una pregunta q
 
 ## 🧭 De dónde viene el problema
 
+![Seis corrientes, de Bloch en 1949 a los principios CARE en 2020, que se juntan en el trabajo con datos históricos: sospechar del documento, los Andes como laboratorio, los datos faltantes, el espacio, la codificación a gran escala y la circulación de los datos.](../../assets/diagramas/bloques/B02-origen.svg)
+
 La sospecha hacia los documentos es anterior a cualquier estadística. La erudición moderna se formó en buena medida aprendiendo a detectar falsificaciones: comparar escrituras, fórmulas, anacronismos de lengua, cadenas de copia. Durante mucho tiempo la pregunta central fue la autenticidad, si el documento es lo que dice ser. En el siglo XX la pregunta se desplazó. Marc Bloch, en un libro escrito durante la Segunda Guerra Mundial y publicado póstumamente, insistió en que un documento no dice nada hasta que se lo interroga, y en que los testimonios más valiosos suelen ser los involuntarios, aquello que alguien dejó ver mientras intentaba decir otra cosa (Bloch, 1949). Un padrón fiscal miente sobre la población de maneras muy informativas sobre el fisco.
 
 El segundo desplazamiento fue hacia lo que falta. Michel-Rolph Trouillot mostró, pensando en la revolución haitiana, que los silencios de la historia se producen en momentos distintos: cuando se crean las fuentes, cuando se reúnen en archivos, cuando se extraen para narrar y cuando se decide qué narración importa (Trouillot, 1995). Para un analista de datos, esa secuencia tiene una traducción inmediata. Cada momento es un proceso de selección, y los procesos de selección sesgan.
@@ -73,6 +75,8 @@ La cuarta corriente es la comparación a gran escala con ordenadores. La idea de
 La última capa es infraestructural y política. Conforme los datos se volvieron objetos que circulan, hubo que decidir cómo documentarlos para que otros puedan encontrarlos y reutilizarlos, lo que se formuló en los principios FAIR (Wilkinson et al., 2016), y quién tiene autoridad sobre los que describen a pueblos indígenas, lo que se formuló en los principios CARE (Carroll et al., 2020). El bloque recorre esas cinco herencias como si fueran una sola, porque en un proyecto real llegan juntas, el mismo martes, en la misma hoja de cálculo.
 
 ## 🏛️ El caso del bloque
+
+![Chucuito, 1567: una cifra de unos veinte mil y otra de unos quince mil parecen dar una caída del 25 %, pero la resta supone cinco cosas dudosas, y cada clase del bloque investiga una de las preguntas que esa resta salta.](../../assets/diagramas/bloques/B02-caso.svg)
 
 El caso es la reconstrucción de la población y el tributo de los Andes centrales a partir de fuentes coloniales, en los siglos XVI y XVII. Se eligió porque reúne todos los problemas del bloque en un mismo material.
 
@@ -213,6 +217,8 @@ Lo que cuesta entender es que aumentar el tamaño de la muestra no arregla esto.
 La clase es C010 en versión arqueológica, con un mecanismo de ausencia que puede depender de la variable de interés, y cierra el círculo abierto en C007. Con ella sales hacia B03, donde aprenderás a manejar tasas, crecimientos e índices sobre números de cuya fabricación ya sabes desconfiar.
 
 ## ⚖️ Debates abiertos
+
+![Cinco debates abiertos del bloque, cada uno con dos posiciones enfrentadas y la grieta que las separa: codificar a gran escala, modelar o acotar los datos faltantes, el tamaño del derrumbe demográfico andino, datos abiertos frente a autoridad de las comunidades y la extracción con modelos de lenguaje.](../../assets/diagramas/bloques/B02-debate.svg)
 
 El primer debate es si la codificación a gran escala pierde más de lo que gana. Sus defensores sostienen que la historia comparada ya codifica, solo que de manera implícita, dentro de la cabeza del comparatista, y que hacer explícita la operación la vuelve criticable. Sus críticos, entre ellos muchos historiadores especialistas, responden que la forma de la pregunta impone una ontología, que la celda «presente» aplana disputas enteras y que la cita adjunta da una apariencia de respaldo a lecturas que sus propios autores rechazarían. Ambos tienen parte de razón, y el desacuerdo productivo es más estrecho de lo que parece: para qué variables, con qué regla de evidencia, con qué participación de especialistas en el control y con qué análisis de sensibilidad a las celdas disputadas.
 

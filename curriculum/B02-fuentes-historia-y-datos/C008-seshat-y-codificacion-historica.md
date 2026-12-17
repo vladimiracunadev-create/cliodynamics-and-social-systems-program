@@ -37,11 +37,11 @@ La solución no consiste en decidir cuál estudiante tiene razón. Consiste en r
 
 ## 🎯 Propósito
 
-Para comparar cien sociedades hay que hacerles a todas la misma pregunta. Esa frase parece trivial y contiene casi todos los problemas de esta clase. ¿Tenía el Estado inca funcionarios de tiempo completo? Para responder «presente» o «ausente» hay que haber decidido qué es un funcionario, qué cuenta como tiempo completo en una economía sin salarios, qué territorio y qué décadas abarca «el Estado inca», qué evidencia basta y qué se anota cuando dos especialistas competentes no están de acuerdo. Codificar es tomar esas decisiones de manera explícita, repetible y revisable.
+Fíjate en lo incómodo de la escena anterior: ninguno de los dos estudiantes fue descuidado, y aun así entregaron respuestas opuestas. Si ese desacuerdo se repite en trescientas celdas y nadie lo ve, alguien correrá después un modelo y publicará que los impuestos «llegaron» a los Andes con los españoles. Habrá descubierto la redacción de un cuestionario.
 
-La decisión de investigación que la clase habilita es doble. Por un lado, **diseñar una variable histórica codificable**: escribir su definición, sus valores admisibles, su regla de evidencia y su prueba de acuerdo entre codificadores antes de mirar si confirma la hipótesis. Por otro, **usar con criterio una base codificada por terceros**, en particular Seshat: Global History Databank, que es la infraestructura de referencia en cliodinámica para comparaciones de larga duración. Usarla con criterio significa saber qué es una fila, qué significa cada código, qué versión se descargó y qué parte del resultado final pertenece a la base y qué parte a las decisiones del analista.
+Para comparar cien sociedades hay que hacerles a todas la misma pregunta, y esta clase trata de lo que cuesta que de verdad sea la misma. A ese trabajo se le llama *codificar*: convertir lo que se sabe de una sociedad en un valor anotado en una tabla («presente», «ausente», «no se sabe»), siguiendo una regla escrita que otra persona pueda aplicar.
 
-El hilo conductor sigue siendo el de los Andes centrales. En [C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md) aprendimos a interrogar una visita colonial. Aquí damos el paso siguiente: traducir lo que visitas, arqueología e historiografía permiten decir sobre población y tributo a variables comparables con las de otras sociedades. Al terminar deberías poder escribir la ficha de codificación de «sistema de tributación en trabajo» para tres ventanas temporales andinas, incluida la celda en la que la respuesta honesta es que no se sabe.
+Vas a practicarlo desde los dos lados. Desde el lado de quien construye, escribirás una variable con su definición, sus valores posibles y su prueba: darle la regla a alguien más y medir si llega a lo mismo que tú. Desde el lado de quien usa lo que otros construyeron, aprenderás a leer Seshat: Global History Databank, la gran base de historia comparada de la cliodinámica, y a preguntarle qué es una fila, qué significa cada código y qué parte de un resultado pertenece a la base y qué parte a las decisiones del analista. Seguimos en los Andes: la visita que en [C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md) aprendiste a interrogar tiene que convertirse ahora en algo comparable con China o con Roma, incluida la celda donde la respuesta honesta es que no se sabe.
 
 ## 📋 Resultados de aprendizaje
 
@@ -59,17 +59,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Polidad.** Unidad política independiente, delimitada en el espacio y en el tiempo, que funciona como sujeto de la codificación. *Definición operacional:* se declaran nombre, fecha inicial, fecha final, área de referencia y el criterio por el que se considera continua a lo largo de ese intervalo. *Contraejemplo:* «los Andes» no es una polidad, porque en la mayor parte de su historia contuvo simultáneamente muchas; y el virreinato del Perú tampoco es una polidad independiente en sentido estricto, porque dependía de la monarquía hispánica.
+**Polidad.** Es una unidad política que se gobierna a sí misma, con un territorio y unas fechas: el «quién» de cada fila de la tabla. Para nombrar una hay que poder decir cuándo empieza, cuándo termina, qué área abarca y por qué la consideras la misma entidad de principio a fin. Se confunde a menudo con una región o con una administración. «Los Andes» no es una polidad, porque casi siempre hubo muchas a la vez; y el virreinato del Perú tampoco lo es en sentido estricto, porque dependía de la monarquía hispánica.
 
-**Libro de códigos.** Documento que fija, para cada variable, definición, valores admisibles, reglas de evidencia y tratamiento de casos límite. *Definición operacional:* dos personas que no se conocen, con el libro y la misma bibliografía, deberían producir el mismo valor en la gran mayoría de las celdas. *Contraejemplo:* una lista de nombres de columnas con ejemplos es un diccionario de datos; no dice qué hacer cuando el caso no se parece al ejemplo.
+**Libro de códigos.** Es el documento de instrucciones para llenar la tabla: para cada variable dice qué significa, qué valores se pueden poner, qué evidencia basta y qué hacer con los casos raros. Hay una prueba sencilla de si está bien escrito. Dáselo, junto con la misma bibliografía, a alguien que no conoces: ¿llenaría casi todas las celdas igual que tú sin llamarte por teléfono? Una lista de columnas con ejemplos no pasa esa prueba, porque calla justo cuando el caso no se parece al ejemplo.
 
-**Presencia y ausencia inferidas.** Valores que registran que un especialista o codificador concluye la presencia o la ausencia a partir de evidencia indirecta. *Definición operacional:* la celda tiene una justificación escrita que nombra la evidencia indirecta y el paso inferencial. *Contraejemplo:* poner «ausente» porque ninguna obra consultada menciona el rasgo no es ausencia inferida; es desconocido, salvo que se argumente que la mención debería existir si el rasgo hubiese existido.
+**Presencia y ausencia inferidas.** A veces nadie vio la cosa, pero hay buenas razones para concluir que estaba, o que no estaba. Si en un valle aparecen cien depósitos de grano alineados junto a un edificio administrativo, puedes inferir almacenamiento estatal aunque ningún texto lo diga, y lo anotas como *presencia inferida*, escribiendo de qué lo dedujiste. La trampa está en la versión perezosa de la ausencia: «ninguno de los libros que leí lo menciona, así que no existía». Eso es *desconocido*. Solo sería ausencia inferida si puedes argumentar que, de haber existido, se habría notado.
 
-**Desacuerdo.** Valor que conserva la existencia de posiciones especializadas incompatibles sobre la misma celda. *Definición operacional:* se registran al menos dos valores, cada uno con su fuente, sin adjudicación silenciosa. *Contraejemplo:* promediar un 0 y un 1 para obtener 0,5 produce un número que ningún especialista sostiene y que un modelo leerá como «presencia a medias».
+**Desacuerdo.** Algunas preguntas tienen dos respuestas defendidas por especialistas serios: donde una arqueóloga ve depósitos, su colega ve viviendas. Ese estado merece su propio valor en la tabla, con ambas lecturas y la fuente de cada una. La salida que parece salomónica, poner 0,5 entre el 0 de uno y el 1 de la otra, es la peor: fabrica una «presencia a medias» en la que no cree ninguno de los dos, y el modelo se la tragará como un dato.
 
-**Fiabilidad.** Grado en que el procedimiento produce el mismo resultado al repetirse con otros codificadores. *Definición operacional:* se mide con doble codificación independiente sobre una muestra de celdas y un coeficiente de acuerdo corregido por azar. *Contraejemplo:* que la misma persona codifique dos veces igual puede reflejar que recuerda lo que puso.
+**Fiabilidad.** Es la pregunta por la repetición: si otra persona hiciera esta codificación, ¿obtendría lo mismo? Se mide haciéndolo, con dos codificadores que trabajan por separado sobre las mismas celdas y un coeficiente que descuenta las coincidencias debidas al azar (lo construiremos más abajo). Que lo repitas tú mismo un mes después sirve de poco, porque puedes acordarte de lo que pusiste.
 
-**Validez.** Grado en que el valor codificado representa el concepto que la teoría requiere. *Definición operacional:* se argumenta la correspondencia entre concepto, indicador y puntuación, y se contrasta con casos donde la respuesta se conoce por otra vía (Adcock y Collier, 2001). *Contraejemplo:* codificar «escritura presente» como indicador de capacidad administrativa da una variable muy fiable y deja al Estado inca, que administraba con quipus, mal medido.
+**Validez.** Es la otra pregunta, independiente de la anterior: ¿estamos midiendo lo que decimos medir? Supón que quieres saber si un Estado era capaz de llevar registros y codificas «¿tenía escritura?». Todos contestarán lo mismo, así que la fiabilidad será altísima, y el Estado inca, que administraba con quipus, quedará anotado como incapaz. Para defender la validez hay que argumentar el camino del concepto al indicador y probarlo en casos cuya respuesta se conoce por otra vía (Adcock y Collier, 2001).
 
 ## 📖 Desarrollo
 
@@ -83,27 +83,27 @@ Su limitación principal para la cliodinámica es que esas muestras son, en lo e
 
 La unidad lógica de Seshat puede describirse con seis elementos: una **polidad**, una **fecha o intervalo**, una **variable**, un **valor**, una **justificación narrativa** y unas **referencias**. La muestra inicial se organizó en torno a treinta áreas geográficas naturales distribuidas en diez regiones del mundo, escogidas para incluir en cada región áreas de complejidad temprana, intermedia y tardía, y dentro de cada área se reconstruye la secuencia de polidades. Muchos análisis publicados convierten luego esa información en un panel con cortes a intervalos regulares, por ejemplo cada cien años.
 
-Es indispensable ver que ese panel es un producto derivado. Entre la observación original («tal polidad, entre tales fechas, tenía tal rasgo según tal especialista») y la fila que entra a una regresión hay decisiones: qué polidad se asigna a un año en que hubo dos, cómo se trata un rasgo que apareció a mitad de la ventana, qué número representa un intervalo de población, qué se hace con los desconocidos.
+Un *panel* es simplemente una tabla donde cada fila es una sociedad en una fecha (Cuzco en 1400, Cuzco en 1500); la clase siguiente le está dedicada. Es indispensable ver que ese panel es un producto derivado. Entre la observación original («tal polidad, entre tales fechas, tenía tal rasgo según tal especialista») y la fila que entra a una regresión hay decisiones: qué polidad se asigna a un año en que hubo dos, cómo se trata un rasgo que apareció a mitad de la ventana, qué número representa un intervalo de población, qué se hace con los desconocidos.
 
 ```mermaid
 flowchart TD
-    A[Literatura especializada y consulta a expertos] --> B[Libro de codigos]
-    B --> C[Codificacion por asistentes e investigadores]
-    C --> D{Revision experta}
-    D -->|Acuerdo| E[Valor con justificacion y referencia]
+    A["Literatura especializada y consulta a expertos"] --> B["Libro de códigos"]
+    B --> C["Codificación por asistentes e investigadores"]
+    C --> D{"Revisión experta"}
+    D -->|Acuerdo| E["Valor con justificación y referencia"]
     D -->|Posiciones incompatibles| F[Valor en desacuerdo]
     D -->|Sin evidencia suficiente| G[Valor desconocido]
-    E --> H[Version publicada de la base]
+    E --> H["Versión publicada de la base"]
     F --> H
     G --> H
     H --> I[Decisiones del analista]
     I --> J[Panel con cortes temporales]
-    J --> K[Modelo estadistico]
-    I --> L[Analisis de sensibilidad]
+    J --> K["Modelo estadístico"]
+    I --> L["Análisis de sensibilidad"]
     L --> K
 ```
 
-El diagrama separa dos responsabilidades. Hasta `H` responde el equipo de la base. Desde `I` responde quien publica el análisis. Muchas controversias se vuelven manejables cuando se pregunta en cuál de los dos tramos vive la objeción.
+El diagrama separa dos responsabilidades. Hasta «Versión publicada de la base» responde el equipo que construyó la base. Desde «Decisiones del analista» responde quien publica el análisis (lo de *sensibilidad* significa repetir el cálculo cambiando esas decisiones, para ver si el resultado aguanta). Muchas controversias se vuelven manejables cuando se pregunta en cuál de los dos tramos vive la objeción.
 
 ### Mecanismo: cómo se construye una variable andina
 
@@ -117,7 +117,7 @@ Aplicada a tres ventanas, la variable se comporta de manera informativa. Hacia 1
 
 Una vez escrito el libro, hay que probarlo. El procedimiento básico es la doble codificación ciega: dos personas codifican de modo independiente la misma muestra de celdas y se compara. La medida intuitiva es el porcentaje de acuerdo, $p_o$. Su defecto es que ignora el acuerdo que se obtendría por azar. Si el 90 % de las celdas es «presente», dos codificadores que escriban «presente» sin leer nada coincidirán casi siempre.
 
-Jacob Cohen propuso corregir por esa coincidencia esperada (Cohen, 1960). Sea $p_e$ la probabilidad de acuerdo si cada codificador asignara categorías al azar respetando sus propias frecuencias marginales:
+Jacob Cohen propuso corregir por esa coincidencia esperada (Cohen, 1960). La idea se entiende antes que la fórmula. Si por puro azar ya habrían coincidido en 60 de cada 100 celdas, lo único que podían demostrar leyendo bien eran las 40 restantes. La pregunta es qué parte de esas 40 ganaron. Para calcularla hace falta primero el acuerdo por azar: dos personas coinciden en «presente» por casualidad con una probabilidad igual a la frecuencia con que lo dice una por la frecuencia con que lo dice la otra, y lo mismo para «ausente»; se suman ambos productos. Con símbolos, sea $p_e$ la probabilidad de acuerdo si cada codificador asignara categorías al azar respetando sus propias frecuencias marginales:
 
 $$
 p_e=\sum_{k} p_{1k}\,p_{2k},
@@ -143,7 +143,7 @@ Tres críticas merecen conocerse en su mejor versión. La primera es **historiog
 
 La segunda es sobre **faltantes**. La crítica de Beheim y coautores mostró que convertir en ausencias una masa de valores desconocidos podía determinar la conclusión sustantiva de aquel artículo (Beheim et al., 2021). El caso completo se estudia en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) y la técnica en [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md). Para esta clase basta la moraleja arquitectónica: los códigos de incertidumbre de una base no protegen de nada si el primer paso del análisis los colapsa.
 
-La tercera es sobre **agregación**. Uno de los resultados más citados del programa es que un conjunto amplio de medidas de organización social se resume en gran parte por un solo componente principal (Turchin et al., 2018). Se discute cuánto de esa unidimensionalidad refleja la historia y cuánto la selección de variables, la imputación y la correlación que introduce la propia disponibilidad de evidencia. [C120](../B16-replicaciones-y-controversias/C120-complejidad-social-en-una-dimension.md) está dedicada a esa controversia.
+La tercera es sobre **agregación**, es decir, sobre qué pasa al resumir muchas columnas en una. Uno de los resultados más citados del programa es que un conjunto amplio de medidas de organización social (población, niveles de gobierno, escritura, moneda y otras) se resume en gran parte por un solo *componente principal*: un índice calculado combinando todas, que sube cuando casi todas suben juntas (Turchin et al., 2018). Se discute cuánto de esa unidimensionalidad refleja la historia y cuánto la selección de variables, la imputación y la correlación que introduce la propia disponibilidad de evidencia. [C120](../B16-replicaciones-y-controversias/C120-complejidad-social-en-una-dimension.md) está dedicada a esa controversia.
 
 Ninguna de las tres implica abandonar la codificación. La alternativa a codificar explícitamente suele ser comparar con categorías implícitas, que tienen los mismos problemas y ningún registro de ellos.
 
@@ -256,15 +256,15 @@ Las tres últimas líneas muestran algo que el ejemplo trabajado dejó implícit
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que la codificación con libro de códigos explícito y doble codificación mejora la comparabilidad y hace auditables decisiones que de otro modo quedarían ocultas. Es un resultado acumulado del análisis de contenido y de la antropología comparada, no una promesa de Seshat en particular.
+Que escribir un libro de códigos y codificar por duplicado mejora las comparaciones es de lo más establecido aquí. No es una promesa de Seshat: es experiencia acumulada durante décadas en el análisis de contenido y en la antropología comparada, y la razón es intuitiva, porque una decisión escrita se puede revisar y una tomada de memoria no.
 
-**Sostiene con firmeza** también que Seshat hizo posible una clase de contrastes longitudinales que antes apenas podía intentarse, y que la disponibilidad pública de datos y código permitió que terceros encontraran errores importantes. La existencia de la crítica de 2021 es, en parte, evidencia a favor de la infraestructura.
+También hay buenos motivos para decir que Seshat abrió una puerta. Permitió intentar comparaciones a lo largo del tiempo que antes eran casi imposibles y, como publicó datos y código, permitió que otras personas le encontraran errores importantes. Puede sonar paradójico, pero la crítica de 2021 es en parte un argumento a favor de la infraestructura: con una base cerrada, nadie habría podido hacerla.
 
-**Sostiene moderadamente** la fiabilidad de las variables sobre rasgos materialmente visibles y relativamente bien definidos, como la presencia de fortificaciones, de moneda acuñada o de ciertos tipos de infraestructura. La confianza disminuye conforme la variable requiere atribuir funciones (¿era este personaje un funcionario profesional?), normas o creencias.
+Cuánto fiarse de una variable concreta depende de qué pide. Si la pregunta es por algo que deja huella material y se define bien (una muralla, monedas acuñadas, ciertos caminos), la confianza puede ser razonable. A medida que exige atribuir funciones («¿era este personaje un funcionario profesional?»), normas o creencias, el codificador tiene que interpretar más, y la confianza debe bajar con él.
 
-**Es materia de debate** si el grado de revisión experta y la documentación de cada celda bastan para sostener inferencias causales finas, en particular sobre precedencia temporal. Los defensores argumentan que los errores de codificación, si no están correlacionados con la hipótesis, tienden a atenuar efectos más que a crearlos, y que el programa corrige y versiona sus datos. Los críticos responden que la premisa es justamente lo dudoso: la disponibilidad de evidencia está correlacionada con escritura, con Estado y con intensidad de investigación, que son a su vez predictores de interés. Ambas posiciones tienen fuerza, y la disputa se decide variable por variable.
+El punto en disputa es si la revisión experta y la documentación de cada celda alcanzan para sostener afirmaciones causales finas, del tipo «esto ocurrió antes y por eso provocó aquello». Los defensores razonan que los errores de codificación, si no tienen relación con la hipótesis, tienden más a borrar efectos que a inventarlos, y recuerdan que el programa corrige y versiona sus datos. Los críticos contestan que ese «si» es lo dudoso: sabemos más de las sociedades con escritura, con Estado y con muchos arqueólogos trabajándolas, que son justamente los rasgos que se quieren explicar. Ninguno de los dos argumentos se despacha en bloque; hay que mirar variable por variable.
 
-**No sostiene** que un valor de la base sea un hecho histórico independiente de su definición, como muestra la «aparición» de impuestos en los Andes del caso de apertura. No sostiene que una kappa alta implique validez: dos codificadores pueden aplicar con perfecta consistencia una mala definición. Y no sostiene que el tamaño de la base compense errores sistemáticos. Si una regla trata mal a todas las sociedades sin escritura, añadir más sociedades sin escritura estrecha el intervalo de confianza alrededor de una respuesta equivocada.
+Por último, tres conclusiones que la base no autoriza. Un valor codificado no es un hecho suelto de su definición: la «aparición» de impuestos en los Andes del caso de apertura salió de una frase del cuestionario. Una kappa alta no prueba que se mida lo correcto, porque dos personas pueden aplicar con perfecta disciplina una definición mala. Y agrandar la base no cura un error sistemático. Si tu regla trata mal a las sociedades sin escritura, sumar cien sociedades sin escritura solo te dará mucha seguridad sobre una respuesta equivocada.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -276,7 +276,7 @@ Para un equipo latinoamericano que quiera contribuir a bases globales hay una op
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): doble codificación ciega.** La pareja recibe o construye la definición de una variable: «existencia de almacenamiento de alimentos administrado por una autoridad supralocal». Fase 1, 25 minutos: escribir juntos una entrada de libro de códigos de no más de una página, con condición positiva, dos exclusiones y regla de evidencia. Fase 2, 50 minutos: cada persona codifica por separado las mismas doce combinaciones región-periodo, escogidas por el docente, usando solo la bibliografía asignada y anotando la página que sostiene cada valor. Fase 3, 30 minutos: construir la tabla cruzada, calcular $p_o$ y $\kappa$ y clasificar cada desacuerdo como error de lectura, ambigüedad del libro o conflicto real en la bibliografía. Fase 4, 15 minutos: redactar la versión 2 de la regla y un registro de cambios que diga qué celdas se verían afectadas. El entregable son los cuatro productos, con la versión 1 conservada.
+**Taller: codificar dos veces a ciegas.** Trabajarás con esta variable: «existencia de almacenamiento de alimentos administrado por una autoridad supralocal». Primero, escribe una entrada de libro de códigos de no más de una página, con condición positiva, dos exclusiones y regla de evidencia. Después elige doce combinaciones de región y periodo y codifícalas anotando la página que sostiene cada valor. Guarda esas respuestas sin mirarlas, deja pasar unos días y vuelve a codificar las mismas doce, en otro orden, usando solo tu regla y tus fuentes: serás tu propio segundo codificador (con la salvedad de la memoria, que debes declarar). En tercer lugar, construye la tabla cruzada, calcula $p_o$ y $\kappa$ y clasifica cada desacuerdo como error de lectura, ambigüedad del libro o conflicto real en la bibliografía. Por último, redacta la versión 2 de la regla y un registro de cambios que diga qué celdas se verían afectadas. El entregable son los cuatro productos, con la versión 1 conservada. Si lo haces con otra persona, que sea ella la segunda codificadora, sin ver tus respuestas.
 
 **Ejercicio 1 (básico).** Asigna el código adecuado a cada situación: (a) tres cronistas y una excavación documentan depósitos estatales; (b) no se ha excavado ningún sitio del periodo en la región; (c) la región está intensamente prospectada, se conocen cientos de sitios y ninguno tiene estructuras compatibles con almacenamiento supralocal; (d) dos arqueólogos interpretan el mismo conjunto de recintos, uno como depósitos y otro como viviendas.
 
@@ -325,21 +325,21 @@ Una respuesta adecuada incluye: nombre de la base, versión o fecha de descarga 
 
 ## ⚠️ Errores frecuentes
 
-**Escribir la definición después de codificar.** Cuando la regla se redacta mirando los valores ya asignados, tiende a racionalizar lo hecho, y en el peor caso a favorecer la hipótesis. La versión fechada del libro debe preceder a la codificación principal.
+**Escribir la definición después de codificar.** Ya llenaste la columna, te sientas a redactar la regla y, sin mala intención, escribes la que justifica lo que pusiste. O peor, la que favorece a tu hipótesis. El libro de códigos lleva fecha, y esa fecha tiene que ser anterior a la codificación principal.
 
-**Colapsar seis estados en dos.** Convertir inferidos en observados y desconocidos en ausentes produce una tabla limpia y destruye la información por la que se pagó. Si el modelo exige binarios, la conversión se hace en el análisis, se documenta y se varía.
+**Colapsar seis estados en dos.** Es tentador pasar todo a unos y ceros: los inferidos a observados, los desconocidos a ausentes. La tabla queda preciosa y acabas de tirar la información que más trabajo costó conseguir. Si un modelo te exige binarios, haz la conversión en el análisis, escríbela y repite el cálculo convirtiendo de otra manera.
 
-**Reportar solo el porcentaje de acuerdo.** Con categorías desbalanceadas, $p_o$ puede ser alto por aritmética. Acompáñalo siempre de la tabla cruzada y de un coeficiente corregido por azar.
+**Reportar solo el porcentaje de acuerdo.** «Coincidimos en el 90 %» impresiona hasta que se sabe que el 90 % de las celdas decía «presente»: eso lo logran dos personas que no leyeron nada. Muestra siempre la tabla cruzada y un coeficiente que descuente el azar.
 
-**Confundir la fecha de la evidencia con la fecha del rasgo.** Un documento de 1571 que describe cómo se tributaba «en tiempo del Inga» no autoriza a codificar 1571 ni, sin más, 1450. La ventana de la celda es la del rasgo, y la justificación debe defenderla.
+**Confundir la fecha de la evidencia con la fecha del rasgo.** Un documento de 1571 que cuenta cómo se tributaba «en tiempo del Inga» está hablando de antes. No te autoriza a codificar 1571 ni, sin más argumentos, 1450. La fecha de la celda es la de la práctica descrita, y hay que defenderla.
 
-**Citar «Seshat» sin versión.** Una base viva cambia. Dos análisis que dicen usar Seshat pueden estar usando archivos distintos, y sin versión la discrepancia entre ellos es imposible de diagnosticar.
+**Citar «Seshat» sin versión.** La base cambia con los años. Si dos personas obtienen resultados distintos «con Seshat» y ninguna anotó qué archivo bajó ni cuándo, no hay manera de saber si discrepan por el método o porque tenían tablas diferentes.
 
-**Tratar polidades sucesivas como réplicas independientes.** Cinco ventanas de un mismo Estado comparten instituciones, fuentes y a menudo codificador. El número de filas sobrestima la información; [C009](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md) y [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md) desarrollan por qué.
+**Tratar polidades sucesivas como réplicas independientes.** El Estado X en 1300, en 1400 y en 1500 no son tres experimentos: comparte instituciones, fuentes y probablemente codificador. Es parecido a entrevistar tres veces a la misma persona y anotar tres encuestados. [C009](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md) y [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md) desarrollan por qué.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Haz de cuenta que te toca entrenar mañana a una persona nueva que va a codificar contigo. Si puedes contestarle estas preguntas con tus palabras, estás listo para hacerlo:
 
 1. ¿Por qué los dos estudiantes del caso de apertura pueden discrepar compartiendo los hechos?
 2. ¿Qué seis elementos componen una observación en una base de historia comparada?

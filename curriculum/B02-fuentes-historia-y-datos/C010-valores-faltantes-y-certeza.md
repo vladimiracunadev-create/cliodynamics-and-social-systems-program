@@ -37,11 +37,11 @@ Ese es el problema central de la clase. No se disuelve con un algoritmo mejor. S
 
 ## 🎯 Propósito
 
-En historia cuantitativa la celda vacía es la norma. La pregunta productiva es qué hacer con ella sin inventar y sin paralizarse, y esta clase ofrece un procedimiento: describir el patrón de ausencias, formular por escrito cómo pudieron generarse, calcular qué se puede concluir sin supuestos, añadir supuestos uno a uno y reportar cuánto aporta cada uno a la conclusión.
+Quédate un momento con lo desconcertante del caso: la historiadora hizo bien su cuenta, los ocho documentos son buenos y, sin embargo, el 20 % puede ser correcto, quedarse muy corto o pasarse de largo. Todo depende de por qué faltan los otros cuatro papeles. En historia esto no es un accidente ocasional. La celda vacía es lo normal, así que o aprendes a trabajar con ella o no trabajas.
 
-La decisión de investigación que habilita es **escoger y defender un tratamiento de los valores faltantes**. Esa decisión nunca es neutral. Eliminar las filas incompletas es suponer algo. Rellenar con la media es suponer algo. Imputar con un modelo sofisticado es suponer algo, con más líneas de código alrededor. Incluso dejar que el programa haga lo que hace por defecto es suponer algo, con la desventaja adicional de no saber qué. El analista competente puede decir en una frase qué está suponiendo sobre los datos que no vio.
+Hay dos malas salidas. Una es rellenar para que el programa corra, con ceros, con promedios o con lo que haga la función por defecto, y entonces has inventado datos, a veces sin enterarte. La otra es paralizarte y declarar que nada puede saberse. Esta clase te enseña una tercera. Primero miras qué falta y escribes por qué podría faltar. Después calculas qué puedes afirmar sin suponer nada sobre los ausentes. Luego agregas supuestos de a uno, con su argumento, y miras cuánto se estrecha la respuesta con cada uno. Verás que un supuesto modesto, como «ninguno de esos pueblos creció», puede bastar para decir algo firme.
 
-Hay además una segunda dimensión, que da la otra mitad del título. Entre la celda vacía y la celda exacta existe un continuo: valores observados con error, intervalos, fechas aproximadas, cifras que un escribano redondeó, estimaciones de un especialista con distinta confianza. Llamaremos gestión de la certeza a la práctica de conservar ese grado como dato. Para el caso conductor, la diferencia es enorme: un panel andino en el que «1.200 tributarios contados casa por casa», «unos mil indios según el cura» y «sin noticia» ocupen la misma columna con el mismo tipo de dato ha perdido su información más valiosa antes de comenzar.
+La segunda mitad del título, *certeza*, trata de lo que hay entre la celda vacía y la celda exacta. «1.200 tributarios contados casa por casa» y «unos mil indios, según el cura» son dos datos, pero no se saben igual de bien. Vas a aprender a guardar esa diferencia en la tabla, para que nadie promedie después un conteo con un rumor.
 
 ## 📋 Resultados de aprendizaje
 
@@ -59,17 +59,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**MCAR, faltante completamente al azar.** La probabilidad de que un valor falte no depende de ninguna variable, observada o no. *Definición operacional:* los casos con dato son una submuestra aleatoria simple de todos los casos. *Contraejemplo:* si faltan sobre todo revisitas de pueblos lejanos, el mecanismo no es MCAR, por fortuito que parezca cada viaje cancelado.
+**MCAR, faltante completamente al azar.** Las siglas vienen del inglés *missing completely at random*, y es el caso bondadoso: que falte un dato no tiene relación con nada. Imagina que se te cae café sobre tres páginas cualesquiera de un libro de cuentas. Lo que te queda es una muestra al azar de lo que había, así que pierdes precisión pero no te engañas. En cuanto lo que falta son sobre todo los pueblos lejanos, ya no estás aquí, por muy fortuito que haya parecido cada viaje cancelado.
 
-**MAR, faltante al azar.** La probabilidad de que falte puede depender de variables observadas, pero, fijadas estas, no depende del valor que falta. *Definición operacional:* dentro de cada estrato definido por las covariables observadas, los casos con y sin dato tienen la misma distribución de la variable. *Contraejemplo:* si entre pueblos de igual altitud se revisitaban menos los que se habían vaciado, condicionar en altitud no basta.
+**MAR, faltante al azar.** El nombre confunde, porque aquí la ausencia sí tiene un patrón. Lo que ocurre es que el patrón se explica por algo que tú ves. Supón que los visitadores subían menos a la puna porque era caro, sin importar cómo le fuera a la gente. Faltan más pueblos altos, pero entre dos pueblos a la misma altura, que uno tenga revisita y el otro no es cuestión de suerte, y eso permite corregir comparando por altura. Si, a igual altura, se visitaban menos los que se habían vaciado, la corrección ya no alcanza.
 
-**MNAR, faltante no al azar.** La probabilidad de que falte depende del valor no observado, incluso después de condicionar en lo observado. *Definición operacional:* se puede describir un proceso plausible por el cual el propio valor produce su ausencia. *Contraejemplo:* que la variable sea políticamente sensible no la vuelve automáticamente MNAR; hay que argumentar que el registro dependió de su valor.
+**MNAR, faltante no al azar.** Es el caso difícil: el dato falta por culpa de su propio valor. «No hicieron revisita porque ya no quedaba a quién cobrar.» Los pueblos que más cayeron son justo los que no tienen cifra de caída. Para sostener que estás en esta situación tienes que poder contar el proceso, el camino por el que un valor alto o bajo produjo su ausencia. Que un tema sea delicado no basta por sí solo.
 
-**Identificación parcial.** Estrategia que reporta el conjunto de valores del parámetro compatibles con los datos y con supuestos explícitos, en lugar de un punto. *Definición operacional:* se sustituyen los faltantes por todos los valores admisibles y se registra el mínimo y el máximo del estadístico. *Contraejemplo:* un intervalo de confianza calculado sobre los casos completos no es una cota de identificación, porque refleja error muestral bajo MCAR y nada sobre el mecanismo.
+**Identificación parcial.** Es responder con un rango en lugar de con un número. Si de diez amigos ocho te dijeron que van a tu cumpleaños y dos no contestaron, no sabes cuántos irán, pero sabes que entre 8 y 10. Con datos históricos se hace igual: rellenas los huecos con lo peor y con lo mejor que podría haber sido y reportas ambos extremos. No hay que confundir ese rango con un intervalo de confianza, que mide cuánto podría variar el resultado por azar de muestreo y no dice nada sobre por qué faltan los que faltan.
 
-**Imputación múltiple.** Procedimiento que genera varios conjuntos completos rellenando los faltantes con extracciones de un modelo predictivo, analiza cada uno y combina los resultados incorporando la variación entre ellos. *Definición operacional:* existen $m>1$ conjuntos imputados y el error reportado incluye la varianza entre imputaciones. *Contraejemplo:* rellenar una vez con la predicción de una regresión y analizar como si todo fuese observado es imputación simple, y subestima la incertidumbre.
+**Imputación múltiple.** *Imputar* es rellenar una celda vacía con un valor estimado. Si la rellenas una vez y sigues adelante, el programa tratará tu invento como si lo hubieras leído en el archivo. La versión múltiple rellena muchas veces, con valores plausibles distintos, hace el análisis con cada tabla y junta los resultados. Lo que cambia de una tabla a otra es información: es la parte de la respuesta que depende de lo que no viste, y entra en el error que se reporta.
 
-**Código de certeza.** Variable que acompaña a un valor e indica cómo se sabe. *Definición operacional:* vocabulario cerrado que distingue al menos observación directa, estimación con intervalo, inferencia indirecta, desconocido y no aplicable. *Contraejemplo:* una columna «calidad» con valores de 1 a 5 asignados por impresión general, sin regla escrita, no permite a otra persona reproducir ni discutir la asignación.
+**Código de certeza.** Es una columna que viaja al lado del dato y dice cómo se sabe. Sus valores salen de una lista cerrada: observado directamente, estimado con intervalo, inferido de otra cosa, desconocido, no aplicable. Así, el 1.213 de una visita casa por casa y el «más de mil» de un cura dejan de parecer lo mismo. Una columna «calidad» del 1 al 5 puesta a ojo parece hacer ese trabajo y no lo hace, porque otra persona no puede saber por qué pusiste un 3.
 
 ## 📖 Desarrollo
 
@@ -77,13 +77,13 @@ Al finalizar la clase podrás:
 
 Durante buena parte del siglo XX los datos faltantes se trataron como una molestia administrativa. El cambio conceptual decisivo fue formular la ausencia misma como una variable aleatoria, con su propia distribución. Donald Rubin lo hizo en un artículo de 1976, donde estableció bajo qué condiciones es legítimo ignorar el proceso que produce los faltantes al hacer inferencia (Rubin, 1976). La tipología MCAR, MAR y MNAR se consolidó en esa tradición y se expone de manera sistemática en el tratado de Roderick Little y el propio Rubin (Little y Rubin, 2019).
 
-La idea se puede escribir con una línea. Sea $Y$ la variable de interés, $X$ lo que se observa siempre y $R$ un indicador que vale 1 si $Y$ está observada. Entonces:
+Esa idea se puede escribir en una línea, y antes de verla conviene saber leer un símbolo: $P(A\mid B)$ significa «la probabilidad de $A$ sabiendo $B$», por ejemplo, la probabilidad de que un pueblo tenga revisita sabiendo que está en la puna. Ahora sí. Sea $Y$ la variable de interés, $X$ lo que se observa siempre y $R$ un indicador que vale 1 si $Y$ está observada. Entonces:
 
 $$
 \text{MCAR: } P(R=1\mid X,Y)=P(R=1),\qquad \text{MAR: } P(R=1\mid X,Y)=P(R=1\mid X).
 $$
 
-MNAR es el caso en que ninguna de las dos igualdades se cumple. La notación deja ver por qué el problema es duro: la condición MAR habla de la dependencia entre $R$ e $Y$, y los valores de $Y$ con $R=0$ son justamente los que no tenemos. Con los datos observados se puede refutar MCAR, mostrando que $R$ se asocia con $X$. No se puede confirmar MAR.
+Traducidas: MCAR dice que saber la altura del pueblo ($X$) y cuánto cayó ($Y$) no te ayuda en nada a adivinar si tiene revisita; MAR dice que, una vez que sabes la altura, enterarte además de cuánto cayó no te ayudaría. MNAR es el caso en que ninguna de las dos igualdades se cumple. La notación deja ver por qué el problema es duro: la condición MAR habla de la dependencia entre $R$ e $Y$, y los valores de $Y$ con $R=0$ son justamente los que no tenemos. Con los datos observados se puede refutar MCAR, mostrando que $R$ se asocia con $X$. No se puede confirmar MAR.
 
 Casi en paralelo se desarrolló otra tradición, asociada en economía a Charles Manski, que invierte el orden habitual: primero preguntar qué se sabe sin supuestos sobre los faltantes, y después qué añade cada supuesto (Manski, 2003). Esta clase usa ambas. La primera aporta el vocabulario del mecanismo; la segunda, la disciplina de las cotas.
 
@@ -95,18 +95,18 @@ Que **no se haya producido** el documento, porque nadie ordenó una revisita: de
 
 ```mermaid
 flowchart TD
-    A[Celda sin valor] --> B{La categoria aplica}
+    A[Celda sin valor] --> B{"¿La categoría aplica?"}
     B -->|No| C[No aplicable, no imputar]
-    B -->|Si| D{Se produjo un registro}
-    D -->|No| E{La decision dependio del valor}
-    E -->|Plausiblemente si| F[Tratar como MNAR]
+    B -->|Sí| D{"¿Se produjo un registro?"}
+    D -->|No| E{"¿La decisión dependió del valor?"}
+    E -->|Plausiblemente sí| F[Tratar como MNAR]
     E -->|Plausiblemente no| G[MAR condicional a covariables]
-    D -->|Si| H{Se conserva y es legible}
-    H -->|No, por causa ajena al contenido| I[Aproximadamente MCAR]
+    D -->|Sí| H{"¿Se conserva y es legible?"}
+    H -->|No, por causa ajena al contenido| I["Aproximadamente MCAR"]
     H -->|No, por causa ligada al contenido| F
-    F --> J[Cotas y analisis de punto de quiebre]
-    G --> K[Ponderacion o imputacion multiple mas sensibilidad]
-    I --> L[Casos completos con perdida de precision]
+    F --> J["Cotas y análisis de punto de quiebre"]
+    G --> K["Ponderación o imputación múltiple, más sensibilidad"]
+    I --> L["Casos completos, con pérdida de precisión"]
 ```
 
 El árbol no decide por nadie: cada rombo se responde con conocimiento histórico. Su utilidad es obligar a escribir esas respuestas.
@@ -119,9 +119,9 @@ A esas tres conviene añadir un recuento que rara vez se hace: **cuántas filas 
 
 ### Variantes: cuatro familias de tratamiento
 
-El **análisis de casos completos** descarta toda fila con algún vacío. Para estimar una media es insesgado bajo MCAR y en general sesgado bajo MAR o MNAR. Su virtud es la transparencia, siempre que se reporte quiénes quedaron fuera.
+El **análisis de casos completos** descarta toda fila con algún vacío. Para estimar una media es insesgado (es decir, no se equivoca sistemáticamente hacia un lado) bajo MCAR, y en general sesgado bajo MAR o MNAR. Su virtud es la transparencia, siempre que se reporte quiénes quedaron fuera.
 
-La **imputación simple** rellena cada vacío con un valor: la media, el valor anterior, la predicción de un modelo. Es la familia más peligrosa por lo natural que parece. Rellenar con la media comprime la varianza. Arrastrar el último valor inventa estabilidad. Rellenar con cero afirma ausencia del fenómeno, operación cuyas consecuencias en datos de Seshat documentaron Beheim y coautores (Beheim et al., 2021) y que se estudia en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md). En todos los casos, los intervalos calculados después fingen una certeza que no existe.
+La **imputación simple** rellena cada vacío con un valor: la media, el valor anterior, la predicción de un modelo. Es la familia más peligrosa por lo natural que parece. Rellenar con la media comprime la varianza: si a cuatro pueblos les pones a todos 20 %, la región parecerá mucho más homogénea de lo que era. Arrastrar el último valor inventa estabilidad. Rellenar con cero afirma ausencia del fenómeno, operación cuyas consecuencias en datos de Seshat documentaron Beheim y coautores (Beheim et al., 2021) y que se estudia en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md). En todos los casos, los intervalos calculados después fingen una certeza que no existe.
 
 La **imputación múltiple** corrige ese último defecto al generar varios rellenos plausibles y propagar su dispersión; el procedimiento y sus reglas de combinación se deben a Rubin (Rubin, 1987), y Stef van Buuren ofrece una exposición aplicada (van Buuren, 2018). Para paneles hay desarrollos que aprovechan la estructura temporal y permiten incorporar información previa de especialistas sobre celdas concretas (Honaker y King, 2010). Su supuesto de trabajo habitual es MAR. Bajo MNAR produce respuestas sesgadas con intervalos de aspecto respetable. Cercana a ella está la **ponderación por probabilidad inversa**, que no rellena: da más peso a los casos observados que se parecen a los ausentes, bajo el mismo supuesto.
 
@@ -137,7 +137,7 @@ La ventaja es que el faltante deja de ser una categoría aparte: es el caso lím
 
 Hay situaciones en las que ni siquiera se conoce la lista de unidades que debería tener fila. Un panel construido a partir de repartimientos registrados no contiene celdas vacías para las comunidades que nunca fueron repartidas. Esas poblaciones faltan sin dejar un `NA`. Michel-Rolph Trouillot llamó la atención sobre cómo el silencio puede introducirse ya en el momento de producir las fuentes, antes de que exista archivo alguno (Trouillot, 1995), y ese es el caso que la teoría estándar de datos faltantes cubre peor, porque presupone una matriz con filas conocidas.
 
-Dos herramientas ayudan parcialmente. La primera es la captura y recaptura: si dos registros independientes enumeran pueblos de una región, el solapamiento entre ambos permite estimar cuántos no aparecen en ninguno, bajo supuestos de independencia y de igual probabilidad de registro que en archivos coloniales son frágiles. La segunda es traer evidencia de otra naturaleza, como la arqueológica, cuyos faltantes obedecen a procesos distintos; [C074](../B02-fuentes-historia-y-datos/C074-proxies-arqueologicos-y-paleodemograficos.md) se dedica a ella. Cuando ninguna es aplicable, lo correcto es redefinir la población objetivo: las conclusiones se predican de la población registrada, y se dice así en el resumen.
+Dos herramientas ayudan parcialmente. La primera es la captura y recaptura: si dos registros independientes enumeran pueblos de una región, el solapamiento entre ambos permite estimar cuántos no aparecen en ninguno, bajo supuestos de independencia y de igual probabilidad de registro que en archivos coloniales son frágiles. Es el truco con que se cuentan peces en una laguna: marcas algunos, los sueltas, vuelves a pescar y miras qué fracción viene marcada; si es poca, es que hay muchos peces que no has visto. La segunda es traer evidencia de otra naturaleza, como la arqueológica, cuyos faltantes obedecen a procesos distintos; [C074](../B02-fuentes-historia-y-datos/C074-proxies-arqueologicos-y-paleodemograficos.md) se dedica a ella. Cuando ninguna es aplicable, lo correcto es redefinir la población objetivo: las conclusiones se predican de la población registrada, y se dice así en el resumen.
 
 ## 🧮 Ejemplo trabajado
 
@@ -240,15 +240,15 @@ La última columna es la contrapartida. Las cotas contienen la caída verdadera 
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza**, como resultado matemático, que la validez de los procedimientos habituales depende del mecanismo de ausencia y que la hipótesis MAR no puede verificarse solo con los datos observados. Esto está establecido desde el trabajo de Rubin y no es materia de opinión.
+Hay una parte que es teorema. Que un método para datos faltantes funcione o falle depende de por qué faltan, y con los datos que tienes no puedes comprobar que estés en el caso MAR, porque para comprobarlo necesitarías ver justamente los valores ausentes. Esto está establecido desde el trabajo de Rubin y no depende de gustos metodológicos.
 
-**Sostiene con firmeza** también que la imputación simple seguida de análisis convencional subestima la incertidumbre. Las revisiones metodológicas en psicología y ciencias sociales llevan décadas desaconsejándola como procedimiento principal y recomendando métodos que propagan la incertidumbre (Schafer y Graham, 2002).
+También hay consenso amplio sobre rellenar una vez y seguir como si nada: hace que los resultados parezcan más precisos de lo que son. Las revisiones metodológicas en psicología y ciencias sociales llevan décadas desaconsejándolo como procedimiento principal y recomendando métodos que arrastran la incertidumbre hasta el final (Schafer y Graham, 2002).
 
-**Sostiene moderadamente** que la imputación múltiple mejora sobre la eliminación de casos en muchos paneles de ciencias sociales. La mejora depende de disponer de covariables que predigan tanto la ausencia como la variable faltante. En series coloniales con pocas unidades y covariables pobres, el modelo de imputación puede estar haciendo casi todo el trabajo, y el resultado es entonces una elaboración de sus supuestos.
+De ahí no se sigue que la imputación múltiple resuelva cualquier caso. Suele mejorar respecto de borrar filas cuando tienes otras variables que predicen bien tanto quién falta como cuánto valdría lo que falta. Piensa ahora en doce repartimientos y dos columnas pobres: el modelo tendría tan poco de dónde agarrarse que la mayor parte de lo que «encontraría» serían sus propios supuestos.
 
-**Es materia de debate** cuánto conocimiento de especialistas puede incorporarse legítimamente al relleno. Una posición sostiene que ignorar lo que un historiador sabe sobre una región es desperdiciar la mejor información disponible, y que la ausencia argumentada o el intervalo razonado son datos. La posición contraria advierte que el juicio experto puede estar formado por la misma hipótesis que se quiere contrastar, y que incorporarlo introduce circularidad con apariencia de rigor. Una solución parcial es exigir que esos juicios se registren antes del análisis, con autor y justificación, y reportar resultados con y sin ellos.
+Lo que se discute de verdad es cuánto puede rellenar un especialista con su conocimiento. A favor: una historiadora que lleva veinte años en esa región sabe cosas, y tirar esa información sería absurdo. En contra: lo que ella sabe pudo formarse con la misma hipótesis que se quiere poner a prueba, y entonces los datos terminan confirmando lo que ya se creía. Hay un arreglo parcial, que es registrar esos juicios antes del análisis, con autor y razones, y mostrar los resultados con ellos y sin ellos.
 
-**No sostiene** que un porcentaje de faltantes, por sí solo, diga si un análisis es aceptable. No hay un umbral por debajo del cual el problema desaparezca: un 5 % de ausencias concentradas en los casos decisivos puede invertir una conclusión, y un 40 % MCAR puede ser inocuo para una media. Tampoco sostiene el nihilismo. El ejemplo trabajado llegó a una conclusión útil con un tercio de los datos ausentes. Y no sostiene que las cotas eliminen la responsabilidad: un intervalo identificado es tan creíble como el rango admisible y los supuestos con que se construyó.
+Y conviene cuidarse de tres atajos. No existe un porcentaje de faltantes que por sí solo vuelva aceptable o inaceptable un análisis: un 5 % concentrado en los casos decisivos puede dar vuelta una conclusión, y un 40 % perdido completamente al azar puede no mover un promedio. Tampoco es cierto que con muchos huecos no se pueda decir nada, porque en el ejemplo trabajado faltaba un tercio y aun así se llegó a algo útil. Y entregar cotas no te libra de defender tus supuestos: un intervalo vale lo que valgan el rango admisible y los argumentos con que lo cerraste.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -260,7 +260,7 @@ De estos casos sale una regla de redacción para cualquier trabajo sobre la regi
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): el protocolo de faltantes.** La pareja recibe una tabla ficticia de veinte pueblos con cuatro columnas (tributarios en 1575, tributarios en 1610, altitud, presencia de mita) preparada por el docente con ausencias. Debe entregar: (1) las tres tablas de diagnóstico de la clase; (2) una lista de al menos tres historias sobre el mecanismo, cada una con la dirección de sesgo que implica; (3) la caída media bajo casos completos, bajo cotas sin supuestos y bajo dos supuestos históricos elegidos y justificados por la pareja; (4) un punto de quiebre para la afirmación «la mita duplicó la caída»; (5) un párrafo de resultados de no más de 120 palabras que un historiador sin formación estadística pueda leer. Después, el docente revela el mecanismo con que borró los datos, y la discusión final se dedica a qué parte del protocolo habría resistido y qué parte no.
+**Taller: el protocolo de faltantes.** Arma una tabla ficticia de veinte pueblos con cuatro columnas (tributarios en 1575, tributarios en 1610, altitud, presencia de mita), completa. Guarda una copia y, en la otra, borra un tercio de los valores de 1610 con un mecanismo que tú elijas y dejes anotado. Trabaja sobre la tabla con huecos, como si no conocieras la otra, y produce: (1) las tres tablas de diagnóstico de la clase; (2) una lista de al menos tres historias sobre el mecanismo, cada una con la dirección de sesgo que implica; (3) la caída media bajo casos completos, bajo cotas sin supuestos y bajo dos supuestos históricos elegidos y justificados por ti; (4) un punto de quiebre para la afirmación «la mita duplicó la caída»; (5) un párrafo de resultados de no más de 120 palabras que un historiador sin formación estadística pueda leer. Al final abre la tabla completa y escribe qué parte de tus conclusiones resistió y qué parte no. Si lo haces con otras personas, intercambien tablas con huecos sin decirse el mecanismo: es bastante más difícil, y más parecido a la realidad.
 
 **Ejercicio 1 (básico).** Clasifica: (a) se borró por error una fila de cada diez al digitalizar, escogidas por su posición en la hoja, que era alfabética por nombre de escribano; (b) faltan precios del maíz para pueblos sin mercado, y la presencia de mercado está registrada; (c) no hay conteo de cosecha en los años en que la cosecha fue tan mala que se suspendió el diezmo.
 
@@ -309,21 +309,21 @@ $\hat{N}=60\cdot 50/40=75$. Las listas contienen $60+50-40=70$ pueblos distintos
 
 ## ⚠️ Errores frecuentes
 
-**Codificar el vacío como cero.** Sigue siendo el error más destructivo, porque cambia «no sé» por «no había». Conviene que la suite de validación de cualquier proyecto compare el número de ceros antes y después de cada transformación.
+**Codificar el vacío como cero.** Es probablemente el error más destructivo, porque convierte «no sé cuántos tributarios había» en «no había tributarios». Ese pueblo entrará en tu promedio como un colapso total. Un control barato es contar cuántos ceros hay antes y después de cada paso de limpieza y preguntar si aparecieron nuevos.
 
-**Usar centinelas numéricos.** Valores como `-99` o `9999` para marcar ausencia acaban promediados. La ausencia se representa con un nulo y su razón, con una columna de estado.
+**Usar centinelas numéricos.** Un *centinela* es un número raro que se escribe para marcar «falta», como `-99` o `9999`. Funciona hasta que alguien calcula una media y obtiene pueblos con tributarios negativos, o peor, una media que parece plausible. La ausencia se guarda como nulo, y la razón de la ausencia en su propia columna.
 
-**Imputar lo no aplicable.** Un repartimiento exento de mita no tiene un número desconocido de mitayos. Imputarle uno fabrica una institución.
+**Imputar lo no aplicable.** Si un repartimiento estaba exento de mita, la pregunta «¿cuántos mitayos enviaba?» no tiene una respuesta desconocida: no tiene respuesta. Si el programa le rellena 140, le acabas de inventar una institución a ese pueblo.
 
-**Creer que un test valida MAR.** Se puede mostrar que la ausencia se asocia con covariables observadas. De no encontrar asociación no se sigue que la ausencia sea independiente del valor que falta.
+**Creer que un test valida MAR.** Puedes probar que la ausencia se asocia con la altitud. Pero que no encuentres asociación con lo que mediste no dice que no dependa de lo que no mediste, que es precisamente el valor que falta.
 
-**Elegir el tratamiento después de ver los resultados.** Probar cinco procedimientos y reportar el que da significación es seleccionar resultados. El tratamiento principal se fija en el protocolo y los demás se muestran todos.
+**Elegir el tratamiento después de ver los resultados.** Pruebas cinco maneras de rellenar, cuatro no dan nada y una confirma tu hipótesis. Si publicas esa sola, lo que encontraste es la manera de rellenar. Decide el tratamiento principal antes y muestra todos los demás.
 
-**Reportar cotas sin interpretarlas.** Entregar $[-3\,\%;\ 47\,\%]$ y detenerse es abandonar el trabajo a la mitad. Lo siguiente es preguntar qué supuesto o qué documento estrecharía más el intervalo.
+**Reportar cotas sin interpretarlas.** Entregar $[-3\,\%;\ 47\,\%]$ y detenerse es dejar al lector solo. La frase que falta es la útil: qué supuesto, o qué legajo concreto que se pueda ir a buscar, estrecharía más ese intervalo.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Ponte en el lugar de la historiadora del corregimiento, el día en que alguien le pregunta en un congreso «¿y los cuatro que faltan?». Ensaya por escrito cómo saldrías de estas preguntas:
 
 1. Escribe las condiciones MCAR y MAR en notación de probabilidad y tradúcelas a una frase sobre revisitas.
 2. ¿Por qué no es posible confirmar MAR con los datos observados?

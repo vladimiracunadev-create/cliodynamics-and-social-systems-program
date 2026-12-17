@@ -35,11 +35,11 @@ Nada de esto vuelve inútil el documento. Lo vuelve interesante. La visita es ev
 
 ## 🎯 Propósito
 
-Toda base de datos histórica comienza con alguien que escribió algo por razones propias. Entre ese acto y la celda de una hoja de cálculo median un escribano, un intérprete, un archivo, un incendio que no ocurrió o que sí ocurrió, un editor del siglo XX, un historiador que resumió y un investigador con prisa que copió el resumen. Esta clase enseña a recorrer esa cadena en sentido inverso y a decidir, con criterios explícitos, qué puede sostener un número que viene del pasado.
+Acabas de ver cómo una resta de primaria, veinte mil menos quince mil, podía producir una frase sobre la muerte de miles de personas sin que nadie hubiera comprobado que las dos cifras hablaran de lo mismo. Ese es el problema de esta clase. Entre alguien que contó en el siglo XVI y la celda de tu hoja de cálculo hubo un intérprete, un escribano, un archivo, un editor moderno y quizá un historiador que resumió. Cualquiera de ellos pudo cambiar el número, o el significado del número.
 
-La decisión de investigación que habilita es la siguiente: **dada una cifra histórica que quieres incorporar a un análisis cuantitativo, establecer qué contó quien la produjo, a quién dejó fuera, con qué interés lo hizo y por cuántas manos pasó antes de llegar a ti, y convertir esas cuatro respuestas en campos de tu base de datos**. La última parte es la que distingue a un curso de cliodinámica de un curso general de método histórico. Un historiador puede llevar la crítica de fuentes en la prosa, con matices y notas al pie. Un analista que alimenta un modelo pierde toda la prosa en el momento de ejecutar el código. Si la advertencia no viaja como variable, no viaja.
+Aquí vas a aprender a recorrer esa cadena hacia atrás haciéndole a la cifra cuatro preguntas: qué contó quien la produjo, a quién dejó fuera, qué le convenía decir y por cuántas manos pasó antes de llegarte. Y vas a aprender algo más, que es propio de trabajar con código: guardar esas respuestas como columnas de tu tabla. Un historiador puede escribir sus dudas en una nota al pie. Un programa que calcula un promedio no lee notas al pie, así que la duda que no sea una variable desaparece en cuanto aprietas «ejecutar».
 
-El material de trabajo será el caso conductor del bloque: la población y el tributo de los Andes centrales en los siglos XVI y XVII. Es un caso privilegiado para aprender porque reúne fuentes administrativas ricas, productores con intereses opuestos, registros indígenas en cuerdas anudadas, ediciones modernas de calidad desigual y una literatura secundaria que ha producido estimaciones de población separadas por un orden de magnitud. Al final de la clase deberías poder mirar la frase «la población andina cayó un tanto por ciento» y preguntar, antes de discutirla, de qué dos documentos salen el numerador y el denominador.
+Practicaremos con la población y el tributo de los Andes en los siglos XVI y XVII, el caso que acompaña todo el bloque. Cuando termines, frente a una frase como «la población andina cayó tanto por ciento», tu primer reflejo debería ser preguntar de qué dos documentos salió esa división.
 
 ## 📋 Resultados de aprendizaje
 
@@ -57,23 +57,23 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Fuente primaria relativa a una pregunta.** Un testimonio es primario cuando fue producido por quien tuvo acceso directo a aquello sobre lo que se pregunta, o dentro del proceso que se estudia. *Definición operacional:* se puede nombrar el acto de observación o de registro que conecta al productor con el hecho. *Contraejemplo:* la crónica de un autor que escribe en 1613 sobre la demografía de 1520 es fuente primaria para estudiar qué se pensaba en 1613 y fuente secundaria para la población de 1520.
+**Fuente primaria relativa a una pregunta.** Es un testimonio hecho por alguien que tuvo acceso directo a aquello que quieres saber, o dentro del proceso que estudias. Lo de «relativa a una pregunta» es la parte importante. Piensa en una crónica escrita en 1613 que afirma cuánta gente había en 1520: si preguntas qué se pensaba en 1613, la tienes de primera mano; si preguntas cuánta gente había en 1520, el autor no estaba allí y te habla de oídas. Para saber en cuál de los dos casos estás, intenta nombrar el acto concreto por el que el autor se enteró. Si no puedes, probablemente es secundaria para tu pregunta.
 
-**Procedencia.** Es la historia del documento como objeto: quién lo produjo, para quién, dónde se conservó, por qué manos pasó y en qué forma lo consultas. *Definición operacional:* se pueden llenar los campos productor, fecha de producción, institución destinataria, repositorio y versión consultada. *Contraejemplo:* «según los censos coloniales» no es una procedencia, porque no permite a otra persona llegar al mismo papel.
+**Procedencia.** Imagina que le pasas tu cifra a una compañera y ella quiere ver el mismo papel que viste tú. Todo lo que necesitaría para llegar hasta él es la procedencia: quién produjo el documento, cuándo, para qué institución, en qué archivo se conserva y qué versión consultaste tú (el original, una fotografía, una edición de 1964). «Según los censos coloniales» suena a referencia y no lo es, porque con esa frase tu compañera no puede abrir nada.
 
-**Crítica externa.** Evalúa la autenticidad y la integridad del testimonio antes de interpretar lo que dice: si es original, copia o resumen, si está completo, si la fecha es la que declara. *Definición operacional:* se comparan soporte, firmas, referencias cruzadas y, cuando existen, otras copias. *Contraejemplo:* que un documento sea auténtico no dice nada sobre si sus cifras son correctas; un original impecable puede contener un fraude fiscal impecable.
+**Crítica externa.** Antes de discutir lo que un documento dice, hay que preguntar qué es. ¿Es el original, una copia o un resumen? ¿Está completo? ¿La fecha que declara es la verdadera? Eso se averigua mirando el papel, la letra, las firmas y, cuando hay otras copias, comparándolas. El malentendido habitual es creer que aprobar este examen vuelve ciertas las cifras. Un documento puede ser perfectamente auténtico y contener un fraude fiscal hecho por sus autores el mismo día en que lo firmaron.
 
-**Crítica interna.** Evalúa la credibilidad del contenido: qué podía saber el productor, qué le convenía decir y si el texto es coherente consigo mismo. *Definición operacional:* para cada afirmación cuantitativa se identifican capacidad de observación, interés y controles aritméticos disponibles. *Contraejemplo:* descartar todas las cifras de un funcionario porque tenía intereses no es crítica interna; la crítica estima la dirección probable del sesgo y busca un testigo con el interés opuesto.
+**Crítica interna.** Es el segundo examen, ahora sobre el contenido. Tomas una cifra concreta y preguntas tres cosas: ¿podía saberla quien la escribió?, ¿le convenía que fuera alta o baja?, ¿las sumas del propio texto cierran? Un cacique que declara pocos tributarios mientras negocia cuánto va a pagar su gente te da un buen ejemplo: sabe mucho y tiene razones para decir menos. La conclusión sensata no es tirar su cifra a la basura. Es anotar hacia qué lado probablemente se equivoca y salir a buscar un testigo que ganara equivocándose hacia el otro.
 
-**Dependencia entre testimonios.** Dos fuentes son dependientes cuando una toma la información de la otra o ambas la toman de una tercera. *Definición operacional:* se dibuja el grafo de derivación y se cuentan las raíces; el número de raíces distintas acota el número de testimonios independientes. *Contraejemplo:* cinco manuales que dan la misma cifra para la población del Tawantinsuyu pueden remitir todos a una sola estimación, de modo que su coincidencia no la confirma.
+**Dependencia entre testimonios.** Si tres amigos te cuentan que se suspendió la clase y los tres lo leyeron en el mismo mensaje, tienes una noticia, no tres. Con las fuentes ocurre igual: dos testimonios son dependientes cuando uno copió al otro o ambos copiaron a un tercero. Se detecta dibujando flechas de quién tomó qué de quién y contando de cuántos puntos de partida, o *raíces*, sale todo. Por eso cinco manuales que coinciden en la población del Tawantinsuyu pueden no confirmar nada: quizá los cinco repiten la misma estimación.
 
-**Universo de registro.** Es el conjunto de personas, bienes o eventos que el procedimiento estaba diseñado para captar. *Definición operacional:* se escribe la regla de inclusión en una frase que permita decidir, para una persona hipotética, si aparecería en el documento. *Contraejemplo:* un padrón de tributarios no es un censo de población: una mujer viuda de sesenta años existía, podía trabajar y podía no figurar en la columna que se suma.
+**Universo de registro.** Es el conjunto de personas o cosas que el documento intentaba contar, que casi nunca es «todos». Una buena manera de descubrirlo es inventar a alguien y preguntar si saldría en la lista. Una viuda de sesenta años en un pueblo andino de 1575: existía, comía, podía trabajar la tierra. ¿Aparece en un padrón de varones que deben tributo? No en la columna que se suma. Cuando puedes contestar esa pregunta para cualquier persona imaginaria, ya sabes escribir la regla de inclusión, y ya sabes por qué un padrón de tributarios no es un censo.
 
 ## 📖 Desarrollo
 
 ### Origen intelectual: del documento auténtico al documento interrogado
 
-La crítica de fuentes moderna desciende de dos tradiciones. La primera es filológica y jurídica: desde el humanismo del siglo XV y la diplomática del XVII se desarrollaron técnicas para establecer si un texto era lo que decía ser. La segunda es la historiografía profesional del siglo XIX, que convirtió esas técnicas en la base de una disciplina y confió, a veces en exceso, en que el archivo estatal depurado entregaría los hechos.
+La crítica de fuentes moderna desciende de dos tradiciones. La primera es filológica y jurídica: desde el humanismo del siglo XV y la diplomática del XVII (la disciplina que estudia cómo se redactaban, firmaban y sellaban los documentos oficiales) se desarrollaron técnicas para establecer si un texto era lo que decía ser. La segunda es la historiografía profesional del siglo XIX, que convirtió esas técnicas en la base de una disciplina y confió, a veces en exceso, en que el archivo estatal depurado entregaría los hechos.
 
 El giro que más importa para un analista de datos lo formuló con claridad Marc Bloch en su libro póstumo sobre el oficio del historiador (Bloch, 1949). Bloch distingue entre los testimonios voluntarios, escritos para informar o convencer, y los testigos a pesar suyo, producidos para otro fin y que revelan cosas que su autor no pretendía contar. Un registro de tributos fue escrito para cobrar; nosotros lo leemos para saber cuántos hermanos solían convivir en un hogar, qué edades se redondeaban o qué pueblos cambiaron de lugar. Esta lectura a contrapelo es la que hace posible la historia cuantitativa. Y trae su propia regla: cuanto más se aleja nuestra pregunta del propósito original del documento, más supuestos hay que declarar.
 
@@ -81,28 +81,28 @@ La fuente, además, no precede a la pregunta: un mismo objeto se vuelve fuente d
 
 ### Mecanismo: cómo se produce un número
 
-Conviene pensar la cifra histórica como la salida de un proceso generador con cinco etapas. En la primera, una institución define una categoría: tributario, indio originario, forastero, reservado. En la segunda, unos agentes aplican la categoría sobre el terreno, con información parcial y frente a personas que reaccionan a ser contadas. En la tercera, un escribano fija el resultado por escrito, suma, resume y copia. En la cuarta, el papel sobrevive o no, y si sobrevive queda en un archivo cuya lógica de ordenación hace más fácil encontrar unas cosas que otras. En la quinta, un investigador moderno transcribe, edita, agrega y publica.
+Ayuda pensar la cifra histórica como el producto final de una pequeña fábrica con cinco estaciones (los estadísticos la llamarían un *proceso generador de datos*: la secuencia de pasos que hizo que ese número, y no otro, llegara a existir). Síguela con un caso: un hombre de un pueblo cercano a Chucuito que podría terminar, o no, sumado en tu planilla. En la primera, una institución define una categoría: tributario, indio originario, forastero, reservado. En la segunda, unos agentes aplican la categoría sobre el terreno, con información parcial y frente a personas que reaccionan a ser contadas. En la tercera, un escribano fija el resultado por escrito, suma, resume y copia. En la cuarta, el papel sobrevive o no, y si sobrevive queda en un archivo cuya lógica de ordenación hace más fácil encontrar unas cosas que otras. En la quinta, un investigador moderno transcribe, edita, agrega y publica.
 
-Cada etapa tiene su patología característica. La primera produce discontinuidades falsas cuando la categoría cambia. La segunda produce subregistro diferencial, mayor donde esconderse es más fácil o más rentable. La tercera produce errores de copia y de suma, con una firma reconocible: dígitos trocados, totales que no cierran, renglones repetidos. La cuarta produce sesgo de supervivencia. La quinta produce errores de edición y, sobre todo, pérdida de las advertencias.
+Cada estación se equivoca a su manera. En la primera, basta con que un año se decida que los forasteros ya no cuentan como tributarios para que la serie «caiga» sin que haya muerto nadie. En la segunda aparece el *subregistro diferencial*: falta gente, pero no la misma proporción en todos lados, porque esconderse es más fácil en la puna que junto a la casa del corregidor. En la tercera se cuelan errores de copia y de suma, que dejan huellas reconocibles: dígitos trocados, totales que no cierran, renglones repetidos. En la cuarta actúa el *sesgo de supervivencia*: solo estudias los papeles que no se quemaron ni se perdieron, y esos pueden ser de los lugares más ricos o más vigilados. En la quinta se añaden erratas de edición y, sobre todo, se caen por el camino las advertencias: el «unos ochocientos, según dijeron» llega a tu tabla como `800`.
 
 ```mermaid
 flowchart TD
-    A[Poblacion residente] --> B[Categoria fiscal aplicada]
+    A["Población residente"] --> B[Categoria fiscal aplicada]
     B --> C[Conteo sobre el terreno]
     K[Intereses de caciques, encomenderos y funcionarios] --> C
     C --> D[Padron original]
     D --> E[Copias y resumenes]
     E --> F{Sobrevive}
     F -->|No| G[Laguna documental]
-    F -->|Si| H[Archivo]
-    H --> I[Edicion moderna]
-    I --> J[Sintesis historiografica]
+    F -->|Sí| H[Archivo]
+    H --> I["Edición moderna"]
+    I --> J["Síntesis historiográfica"]
     J --> L[Cifra en tu base de datos]
     I -->|Cita directa| L
     L --> M[Modelo]
 ```
 
-El diagrama enseña algo que la prosa suele diluir: hay dos caminos hasta la celda `L`, uno por la edición y otro por la síntesis, y el segundo hereda todos los errores del primero y añade los propios. Cuando puedas elegir, acorta el camino. Cuando no puedas, registra cuál tomaste.
+Lee el diagrama de arriba abajo y fíjate en algo que la prosa suele diluir: hay dos caminos hasta «Cifra en tu base de datos», uno por la edición y otro por la síntesis, y el segundo hereda todos los errores del primero y añade los propios. Cuando puedas elegir, acorta el camino. Cuando no puedas, registra cuál tomaste.
 
 ### Los registros andinos y sus productores
 
@@ -132,7 +132,7 @@ La crítica se vuelve operativa cuando produce columnas. Proponemos un esquema m
 8. `deriva_de`, el identificador de la afirmación de la que depende, o vacío si es raíz.
 9. `version_consultada`, con la edición o la signatura.
 
-Dos campos hacen la mayor parte del trabajo estadístico. El campo `deriva_de` permite contar testimonios independientes, y por tanto evitar que la redundancia bibliográfica se confunda con precisión. Si promedias cinco cifras que descienden de una misma raíz, el error estándar de tu promedio será ficticio: tienes una observación repetida cinco veces. El campo `interes` permite formar cotas. Cuando dispones de una cifra producida por alguien que ganaba inflando y otra por alguien que ganaba reduciendo, la verdad relativa a ese universo tiene razones para estar entre ambas. No es un teorema, porque los dos pueden errar en la misma dirección por otras causas, pero es un supuesto declarable y falsable.
+Dos campos hacen la mayor parte del trabajo estadístico. El campo `deriva_de` permite contar testimonios independientes. Esto importa por lo siguiente: cuando promedias mediciones, los programas calculan un *error estándar*, un número que dice cuánto podría moverse ese promedio por azar y que se achica a medida que sumas observaciones. Si le das cinco cifras que son copias de una sola, creerá que sabe mucho más de lo que sabe y te entregará un error diminuto y ficticio: tienes una observación repetida cinco veces. El campo `interes` permite formar cotas. Cuando dispones de una cifra producida por alguien que ganaba inflando y otra por alguien que ganaba reduciendo, la verdad relativa a ese universo tiene razones para estar entre ambas. No es un teorema, porque los dos pueden errar en la misma dirección por otras causas, pero es un supuesto declarable y falsable.
 
 ### Variantes: qué cambia con el tipo de pregunta
 
@@ -171,6 +171,8 @@ $$
 H_A=\frac{T}{c}\cdot m.
 $$
 
+La fórmula se lee en dos movimientos. Primero divides por $c$ para recuperar a los tributarios que se escaparon del padrón (si se captó al 80 %, los 800 anotados eran en realidad 1.000). Después multiplicas por $m$ para pasar de cada tributario a las personas que vivían con él.
+
 Tomemos $c$ entre 0,80 y 0,95 y $m$ entre 4,0 y 5,5, ambos rangos ficticios. Con $T=800$, la cota inferior es
 
 $$
@@ -185,7 +187,7 @@ $$
 
 Para C, sea $s$ la fracción de la población en edad de confesión, ficticiamente entre 0,70 y 0,82, y supongamos cobertura parroquial entre 0,90 y 1. Entonces $H_C = 3.900/(s\cdot k)$, con $k$ la cobertura. El mínimo se alcanza con $s=0{,}82$ y $k=1$, unos 4.756 habitantes; el máximo, con $s=0{,}70$ y $k=0{,}90$, unos 6.190.
 
-**Paso 4. Intersecar.** Si ambos modelos de conversión son correctos, la población debe pertenecer a los dos intervalos:
+**Paso 4. Intersecar.** La retasa dice «la respuesta está entre aquí y aquí»; el padrón parroquial dice «está entre acá y acá». Si ambos modelos de conversión son correctos, la población tiene que estar donde los dos tramos se superponen, que es lo que significa intersecar (el símbolo $\cap$):
 
 $$
 [3.368;\ 5.500]\cap[4.756;\ 6.190]=[4.756;\ 5.500].
@@ -247,15 +249,15 @@ La segunda parte hace un análisis de sensibilidad sobre la cobertura máxima de
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que la población indígena de los Andes centrales sufrió una caída muy grande durante el primer siglo posterior a la invasión española. La conclusión no depende de una fuente ni de una familia de fuentes: aparece en la comparación de tasas y revisitas, en series regionales construidas con documentos distintos y en el testimonio coincidente de productores con intereses diversos, y fue sistematizada para el Perú por Cook (1981).
+De lo más grueso estamos muy seguros: la población indígena de los Andes centrales cayó de manera enorme durante el primer siglo posterior a la invasión española. La razón para creerlo es precisamente la que enseña esta clase. No depende de un documento ni de una sola familia de documentos: aparece al comparar tasas y revisitas, en series regionales armadas con papeles distintos y en testimonios de productores con intereses diferentes. Cook (1981) sistematizó esa evidencia para el Perú.
 
-**Sostiene moderadamente** la forma regional de esa caída, con un colapso más severo en buena parte de la costa que en la sierra alta. El patrón es consistente con lo que se sabe de ecología de enfermedades y de presión colonial, pero la cobertura documental difiere entre regiones, de modo que parte del contraste puede reflejar diferencias en la calidad del registro.
+Un paso más abajo está la forma regional de la caída, que parece haber sido más severa en buena parte de la costa que en la sierra alta. Encaja con lo que se sabe de enfermedades y de presión colonial, pero aquí hay que ir con más cuidado, porque la documentación tampoco es igual de buena en todas partes. Si en una región se registraba peor al final del periodo, esa región parecerá haber caído más aunque no lo hiciera.
 
-**Es materia de debate** la magnitud total. Las estimaciones de población en vísperas de la invasión han variado enormemente: Rowe propuso una cifra del orden de seis millones para el conjunto del dominio inca (Rowe, 1946), Cook trabajó con alrededor de nueve millones para el territorio del Perú y Dobyns defendió para el área andina valores superiores a los treinta millones (Dobyns, 1966). Buena parte de la divergencia procede de supuestos sobre tasas de despoblación aplicados hacia atrás desde conteos coloniales, es decir, de factores de conversión. Cuando alguien te ofrezca un porcentaje de caída con dos cifras significativas, pregunta cuál de estos denominadores usó.
+Donde los especialistas discuten de verdad es en el tamaño. Para la víspera de la invasión, Rowe propuso algo del orden de seis millones de personas en el conjunto del dominio inca (Rowe, 1946), Cook trabajó con unos nueve millones para el territorio del Perú y Dobyns defendió para el área andina más de treinta millones (Dobyns, 1966). ¿Cómo pueden estar tan lejos? En buena medida porque parten de conteos coloniales y calculan hacia atrás suponiendo una tasa de despoblación. El número final hereda el supuesto. Por eso, cuando alguien te ofrezca un porcentaje de caída con decimales, pregúntale qué población inicial puso en el denominador.
 
-**También se debate** qué parte de la disminución registrada corresponde a mortalidad, qué parte a migración y cambio de categoría y qué parte a ocultamiento. Los trabajos sobre forasteros muestran que la salida de la condición de originario fue un fenómeno masivo en algunas regiones y periodos (Wightman, 1990). Esto no convierte la catástrofe en un artefacto. Cambia la descomposición del cambio observado, que es justamente lo que un modelo estructural-demográfico querría usar.
+También está abierto qué hay dentro de la caída. Que un hombre deje de figurar en un padrón puede querer decir que murió, que se fue, que pasó a otra categoría o que lo escondieron. Los trabajos sobre forasteros muestran que salir de la condición de originario fue masivo en algunas regiones y periodos (Wightman, 1990). Esto no convierte la catástrofe en un espejismo contable. Cambia cuánto de ella se atribuye a cada causa, que es justo lo que necesitaría saber un modelo que relacione población y crisis política.
 
-**No sostiene** que un padrón tributario pueda leerse como censo aplicando un multiplicador único para todo el virreinato; que la coincidencia de cifras en la literatura secundaria constituya confirmación; ni que las cifras atribuidas a quipus sean registros incaicos directos. Tampoco sostiene la posición escéptica extrema, según la cual de fuentes interesadas no puede extraerse ninguna magnitud. El ejemplo trabajado muestra lo contrario: con universos explícitos y rangos declarados se obtienen intervalos informativos, y se sabe qué los haría cambiar.
+Y hay cosas que esta evidencia no permite decir, por tentadoras que sean. No permite leer un padrón tributario como censo multiplicándolo por un mismo número en todo el virreinato, porque la relación entre tributarios y habitantes cambiaba de un lugar a otro. No permite tomar como confirmación que muchos libros repitan una cifra. No permite tratar una cifra «de quipu» como un registro inca directo, cuando nos llega a través de una declaración colonial. Tampoco da la razón al escéptico total, el que dice que de fuentes interesadas no sale ninguna magnitud: en el ejemplo trabajado, dos fuentes interesadas, con sus universos explícitos y rangos declarados, produjeron un intervalo útil y nos dijeron qué dato lo haría cambiar.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -267,7 +269,7 @@ En el resto de América Latina la lección se repite con variantes: matrículas 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de tres): la biografía de una cifra.** Cada grupo elige una cifra de población, tributo, precios o bajas militares anterior a 1850 que aparezca en un manual universitario o en una enciclopedia. La tarea es reconstruir su biografía hacia atrás: seguir las notas al pie hasta donde sea posible, dibujar el grafo de derivación y llenar los nueve campos del esquema para cada nodo. El entregable tiene tres partes: el grafo; una tabla con los campos; y un párrafo de no más de 150 palabras que diga qué uso cuantitativo admite la cifra (nivel, razón interna, cambio o ninguno). Si la cadena se corta porque una obra no cita su fuente, ese corte es un resultado y se reporta. Al final, cada grupo presenta en cinco minutos el eslabón que más alteró la cifra o sus advertencias.
+**Taller: la biografía de una cifra.** Elige una cifra de población, tributo, precios o bajas militares anterior a 1850 que aparezca en un manual universitario o en una enciclopedia. Tu tarea es reconstruir su biografía hacia atrás: seguir las notas al pie hasta donde sea posible, dibujar el grafo de derivación y llenar los nueve campos del esquema para cada nodo. El entregable tiene tres partes: el grafo; una tabla con los campos; y un párrafo de no más de 150 palabras que diga qué uso cuantitativo admite la cifra (nivel, razón interna, cambio o ninguno). Si la cadena se corta porque una obra no cita su fuente, ese corte es un resultado y se reporta. Termina escribiendo cuál fue el eslabón que más alteró la cifra o sus advertencias. Si lo haces con otras personas, intercambien los grafos y traten de llegar al mismo pasaje siguiendo solo lo que anotó la otra.
 
 **Ejercicio 1 (básico).** Indica para qué pregunta es primaria y para qué pregunta es secundaria cada obra: (a) la visita de Chucuito de 1567; (b) el libro de Cook de 1981; (c) un manual escolar peruano de 1950.
 
@@ -316,21 +318,21 @@ Primer error: la media simple pondera cada raíz por su número de copias, es de
 
 ## ⚠️ Errores frecuentes
 
-**Llamar censo a un padrón.** Es el error fundacional. Un registro diseñado para cobrar a una categoría de personas no cuenta a las personas. La corrección es escribir la unidad original en la columna y hacer explícito todo multiplicador.
+**Llamar censo a un padrón.** Encuentras «800» en una retasa, escribes `poblacion = 800` y acabas de borrar a las mujeres, los niños y los ancianos del lugar. Un registro hecho para cobrarle a una categoría de personas cuenta esa categoría. Deja en la columna la palabra de la fuente, `tributarios`, y si multiplicas para llegar a habitantes, que el multiplicador se vea.
 
-**Citar la edición como si fuera el documento.** Una edición moderna incorpora decisiones de transcripción, selección y suma. Si usaste la edición, la versión consultada es la edición.
+**Citar la edición como si fuera el documento.** Si leíste la visita de Chucuito en el libro de 1964, lo que consultaste es ese libro, con las decisiones de lectura y las posibles erratas de quien lo preparó. Cítalo así, para que quien encuentre una diferencia con el manuscrito sepa en qué eslabón buscar.
 
-**Confundir autenticidad con veracidad.** Superar la crítica externa solo establece que el papel es lo que dice ser. Las cifras de un original auténtico pueden ser falsas desde el primer día.
+**Confundir autenticidad con veracidad.** «El documento es original, así que la cifra es buena» salta de una pregunta a otra. Una declaración de impuestos de hoy puede llevar tu firma verdadera y un ingreso falso. Con un padrón colonial pasa lo mismo.
 
-**Contar copias como confirmaciones.** La acumulación de citas produce una sensación de solidez proporcional a la popularidad de la cifra. Dibuja el grafo antes de promediar.
+**Contar copias como confirmaciones.** Cuanto más famosa es una cifra, más libros la repiten y más sólida parece, aunque ninguno haya vuelto a mirar nada. Antes de promediar cinco números, dibuja quién copió a quién.
 
-**Descartar por sesgo en lugar de modelar el sesgo.** Si exigimos productores desinteresados no queda historia posible. Lo que se pide es estimar la dirección del interés y buscar el testigo opuesto.
+**Descartar por sesgo en lugar de modelar el sesgo.** Si solo aceptas testigos sin ningún interés, te quedas sin historia, porque no existen. Es mucho más productivo anotar «a este le convenía decir menos» y buscar a alguien a quien le conviniera decir más.
 
-**Perder la advertencia al pasar a código.** Una nota en un documento de trabajo no condiciona ninguna regresión. Si el universo o la dependencia importan, tienen que ser columnas, y el código tiene que leerlas.
+**Perder la advertencia al pasar a código.** Escribes en tus apuntes «ojo, esta cifra copia a la anterior» y dos semanas después corres una regresión que las cuenta como dos observaciones. El programa nunca vio tus apuntes. Si la dependencia o el universo importan, tienen que ser columnas, y el código tiene que usarlas.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Piensa en la última cifra del pasado que repetiste sin dudar: los muertos de una batalla, los habitantes de una ciudad antigua. Tenla presente y prueba a contestar esto con la clase cerrada:
 
 1. ¿Por qué la distinción entre primario y secundario es relativa a la pregunta? Da un ejemplo que no aparezca en la clase.
 2. ¿Qué cinco etapas median entre una población y una cifra en tu base, y qué patología introduce cada una?

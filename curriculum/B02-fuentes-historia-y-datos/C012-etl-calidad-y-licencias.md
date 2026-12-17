@@ -35,11 +35,11 @@ La moraleja de ambos casos es la misma. Personas competentes cometen errores tri
 
 ## 🎯 Propósito
 
-En las cinco clases anteriores del bloque se tomaron decisiones: qué cuenta una fuente, cómo se codifica un rasgo, qué es una fila, qué se hace con un vacío, por dónde pasa un límite. Esta clase se ocupa de que esas decisiones sobrevivan. Sobrevivir significa tres cosas: que otra persona pueda rehacer el camino desde la transcripción hasta la tabla final, que un error introducido el martes se detecte antes de que llegue a una figura el viernes y que el resultado pueda publicarse sin apropiarse de lo que pertenece a otros.
+Lo que le pasó al equipo del caso no fue falta de talento. Fue que nadie, en ninguna etapa, tenía el trabajo de mirar ese número. Y eso se arregla con diseño, no con buena voluntad: pedirle a la gente «que se fije más» no es un procedimiento.
 
-La decisión de investigación que habilita es **diseñar el flujo de datos de un proyecto de manera que cada número del informe tenga una historia recuperable y un permiso conocido**. ETL es la sigla inglesa de extraer, transformar y cargar. En un proyecto de historia cuantitativa la extracción es sacar valores de ediciones, archivos o bases ajenas; la transformación es todo lo que se les hace después; la carga es la producción de la tabla que consumen los modelos. Alrededor de esas tres operaciones hay dos preguntas transversales: cómo sabemos que no rompimos nada, que es la pregunta por la calidad, y qué podemos hacer con el resultado, que es la pregunta por las licencias y por la ética.
+En las cinco clases anteriores tomaste decisiones: qué cuenta una fuente, cómo se codifica un rasgo, qué es una fila, qué hacer con un vacío, por dónde pasa un límite. Ahora se trata de que esas decisiones sobrevivan. Eso quiere decir tres cosas concretas. Que otra persona pueda rehacer el camino desde la transcripción hasta la tabla final. Que un error cometido el martes salte a la vista antes de que llegue a un gráfico el viernes. Y que lo que publiques no se apropie de lo que pertenece a otros.
 
-El caso conductor seguirá siendo el panel andino de población y tributo. Al final de la clase deberías poder tomar tres transcripciones heterogéneas, una en tributarios, otra en «indios de tasa» y otra con la columna de pesos escrita con separador de miles, y producir un conjunto publicable: capa original intacta, script de transformación, informe de validación, diccionario de variables y declaración de derechos.
+Para eso aprenderás a organizar un proyecto como una tubería de datos, lo que en el oficio se llama ETL, sigla inglesa de *extract, transform, load*: extraer valores de ediciones o archivos, transformarlos y cargarlos en la tabla final que consumen los modelos. A lo largo de esa tubería pondrás controles automáticos y te harás dos preguntas transversales: cómo sé que no rompí nada (calidad) y qué puedo hacer con el resultado (licencias y ética). El caso sigue siendo el panel andino de población y tributo. Al terminar deberías poder tomar tres transcripciones desiguales, una en tributarios, otra en «indios de tasa» y otra con los pesos escritos con punto de miles, y entregar un conjunto publicable: original intacto, script de transformación, informe de validación, diccionario de variables y declaración de derechos.
 
 ## 📋 Resultados de aprendizaje
 
@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Capa original.** Conjunto de archivos tal como entraron al proyecto, que nunca se modifica. *Definición operacional:* cada archivo tiene registrada una suma de verificación y esa suma es la misma al final del proyecto. *Contraejemplo:* corregir una errata evidente directamente en la transcripción recibida destruye la posibilidad de saber que hubo una corrección, quién la hizo y con qué criterio.
+**Capa original.** Es la carpeta de lo que llegó, tal como llegó, y que nadie vuelve a tocar: las transcripciones recibidas, las descargas, las fotos de los folios. Para saber que sigue intacta se le saca a cada archivo una huella digital (una *suma de verificación*, un código corto que cambia por completo si se altera una sola coma) y al final del proyecto se comprueba que sea la misma. Corregir «una errata evidente» directamente en el archivo recibido parece inofensivo y borra tres cosas: que hubo una corrección, quién la hizo y con qué criterio.
 
-**Transformación idempotente y determinista.** Operación que produce siempre la misma salida a partir de la misma entrada, y que puede ejecutarse de nuevo sin acumular efectos. *Definición operacional:* borrar la carpeta de salidas, correr el script dos veces y obtener archivos idénticos byte a byte. *Contraejemplo:* un script que añade filas al final de un archivo existente duplica el panel en la segunda ejecución.
+**Transformación idempotente y determinista.** Son dos palabras para una propiedad que entiendes con una receta bien escrita: mismos ingredientes, mismo plato, y si la preparas dos veces seguidas no te salen dos platos pegados. El test práctico es borrar la carpeta de salidas, correr el script dos veces y comparar los archivos: tienen que ser idénticos. Un script que agrega filas al final de un archivo existente falla la prueba, porque la segunda ejecución duplica el panel.
 
-**Validación.** Comprobación automática de que los datos cumplen reglas declaradas. *Definición operacional:* un conjunto de predicados que se evalúa en cada ejecución y que detiene el proceso o envía filas a cuarentena cuando falla. *Contraejemplo:* revisar la tabla a ojo y que «se vea bien» no es validación, porque no se repite igual ni deja registro.
+**Validación.** Es un conjunto de reglas escritas en código que se evalúan cada vez que entran datos y que, si algo no cumple, detienen el proceso o apartan las filas problemáticas. Mirar la tabla y concluir que «se ve bien» no es validación: no se repite igual mañana y no deja constancia de qué se miró.
 
-**Linaje.** Información que permite ir desde un valor final hasta su origen. *Definición operacional:* cada fila de salida conserva identificador de archivo fuente, localización (folio o página) y valor crudo, y cada transformación aplicada tiene nombre. *Contraejemplo:* una nota que dice «datos tomados de Cook y otros» no permite auditar ninguna celda.
+**Linaje.** Es la capacidad de ir desde un número de la tabla final hasta el papel de donde salió. Para eso, cada fila conserva a qué archivo corresponde, en qué página o folio estaba y qué decía exactamente antes de que lo convirtieras a número, y cada transformación aplicada tiene nombre. Una nota general como «datos tomados de Cook y otros» no sirve para auditar ninguna celda concreta.
 
-**Diccionario de variables.** Documento que define cada columna: nombre, significado, unidad, tipo, valores admisibles y codificación de ausencias. *Definición operacional:* una persona ajena puede calcular correctamente una tasa a partir de la tabla leyendo solo el diccionario. *Contraejemplo:* una columna llamada `pob` sin unidad puede contener habitantes, tributarios o ánimas, con factores de diferencia de cinco.
+**Diccionario de variables.** Es el documento que explica cada columna: cómo se llama, qué significa, en qué unidad está, qué valores admite y cómo se marca la ausencia. Prueba de que está bien: alguien que no te conoce calcula correctamente una tasa leyendo solo el diccionario. Una columna llamada `pob` sin más aclaración puede contener habitantes, tributarios o ánimas, que difieren por factores de cinco.
 
-**Licencia.** Declaración de quien tiene derechos sobre un material acerca de qué pueden hacer otros con él y en qué condiciones. *Definición operacional:* se identifica el titular, el objeto cubierto y el texto aplicable. *Contraejemplo:* que un archivo se pueda descargar sin contraseña no es una licencia, y que el repositorio de código tenga una licencia permisiva no concede nada sobre los datos de terceros que contenga.
+**Licencia.** Es la declaración de quien tiene derechos sobre algo acerca de qué pueden hacer otros con eso y bajo qué condiciones. Para entender una necesitas tres datos: quién es el titular, qué objeto cubre y qué texto exacto se aplica. Dos confusiones comunes: creer que, porque un archivo se descarga sin contraseña, se puede redistribuir, y creer que la licencia permisiva de tu código se extiende a los datos de terceros que guardaste dentro del repositorio.
 
 ## 📖 Desarrollo
 
@@ -79,7 +79,7 @@ Para la tabla misma hay dos referencias que ahorran discusiones. Hadley Wickham 
 
 ### Arquitectura: cuatro capas
 
-Una tubería mínima para un proyecto histórico tiene cuatro capas.
+Ya sabes que ETL es extraer, transformar y cargar. Para que esas tres operaciones no se mezclen en un solo paso opaco, conviene ordenarlas en capas, como los pisos de un edificio donde cada uno se apoya en el de abajo y nunca se vuelve a remodelar uno que ya se cerró. Una tubería mínima para un proyecto histórico tiene cuatro capas.
 
 La **capa 0** contiene lo recibido: transcripciones, descargas, fotografías de folios. Es de solo lectura y tiene un manifiesto con nombre, fecha de ingreso, origen, derechos y suma de verificación de cada archivo.
 
@@ -91,25 +91,25 @@ La **capa 3** contiene los productos de análisis: el panel en la forma que cons
 
 ```mermaid
 flowchart TD
-    A[Capa 0: recibido, solo lectura, con sumas] --> B[Extraccion]
-    B --> C[Capa 1: tablas en texto, vocabulario de la fuente]
-    C --> D{Validacion de esquema}
-    D -->|Falla| Q[Cuarentena con motivo]
-    D -->|Pasa| E[Armonizacion con tablas de correspondencia]
-    E --> F[Capa 2: tipos, unidades, identificadores, certeza]
-    F --> G{Validacion de rango y cuadre}
+    A["Capa 0: recibido, solo lectura, con sumas"] --> B["Extracción"]
+    B --> C["Capa 1: tablas en texto, vocabulario de la fuente"]
+    C --> D{"Validación de esquema"}
+    D -->|Falla| Q["Cuarentena con motivo"]
+    D -->|Pasa| E["Armonización con tablas de correspondencia"]
+    E --> F["Capa 2: tipos, unidades, identificadores, certeza"]
+    F --> G{"Validación de rango y cuadre"}
     G -->|Falla| Q
-    G -->|Pasa| H[Capa 3: panel de analisis]
+    G -->|Pasa| H["Capa 3: panel de análisis"]
     H --> I[Modelos y figuras]
-    J[Manifiesto de derechos] --> K{Puede publicarse}
+    J["Manifiesto de derechos"] --> K{"¿Puede publicarse?"}
     H --> K
-    K -->|Si| L[Paquete publico]
-    K -->|No| M[Metadatos publicos, datos restringidos]
-    Q --> N[Revision humana y registro de decision]
+    K -->|Sí| L["Paquete público"]
+    K -->|No| M["Metadatos públicos, datos restringidos"]
+    Q --> N["Revisión humana y registro de decisión"]
     N --> C
 ```
 
-Dos rasgos del diagrama merecen atención. La cuarentena tiene salida: una fila que falla no se borra, vuelve a la capa 1 después de que una persona decida y lo registre. Y la pregunta por la publicación se hace sobre el manifiesto de derechos, que se llenó al ingresar los archivos. Averiguar los permisos la semana antes de enviar el artículo es averiguarlos tarde.
+Dos rasgos del diagrama merecen atención. La *cuarentena* es una carpeta aparte donde esperan las filas que no pasaron una regla, y tiene salida: una fila que falla no se borra, vuelve a la capa 1 después de que una persona decida y lo registre. Y la pregunta por la publicación se hace sobre el manifiesto de derechos, que se llenó al ingresar los archivos. Averiguar los permisos la semana antes de enviar el artículo es averiguarlos tarde.
 
 ### Medición: qué significa calidad
 
@@ -241,15 +241,13 @@ Después se aplica la corrección, que vive en una estructura separada con su mo
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que los errores de procesamiento de datos ocurren en investigación publicada, incluida la de alto impacto, y que algunos alteran conclusiones. Los reanálisis y revisiones citados en el caso de apertura son ejemplos documentados, y la posibilidad de detectarlos dependió de acceder a los archivos de trabajo.
+Que los errores de procesamiento ocurren en la investigación publicada, incluida la de alto impacto, y que algunos cambian conclusiones, está documentado: los reanálisis del caso de apertura son ejemplos, y se pudieron hacer porque alguien tuvo acceso a los archivos de trabajo. También es difícil dudar de que separar los datos originales de las transformaciones y automatizar las comprobaciones evita familias enteras de error. No hace falta un experimento para saber que una regla de suma detecta un total que no suma.
 
-**Sostiene con firmeza** que separar datos originales de transformaciones y automatizar validaciones reduce clases enteras de error. No hace falta un ensayo controlado para saber que una comprobación de suma detecta un total que no suma.
+Algo más matizado es la idea de que publicar datos y código mejora la reproducibilidad. Ayuda, pero la disponibilidad es necesaria y a menudo insuficiente: hay materiales publicados que no se ejecutan, que no traen diccionario o que dependen de decisiones que nadie anotó. El beneficio viene del paquete completo y de que alguien lo pruebe en un computador que no es el tuyo.
 
-**Sostiene moderadamente** que publicar datos y código mejora la reproducibilidad efectiva. La disponibilidad es necesaria y con frecuencia insuficiente: materiales publicados pueden no ejecutarse, carecer de diccionario o depender de decisiones no documentadas. El beneficio proviene del paquete completo y de que alguien lo pruebe en una máquina ajena.
+Donde hay una discusión real es en dónde poner la línea entre apertura y control cuando los datos se refieren a pueblos indígenas, a personas identificables o a sitios vulnerables. Una posición sostiene que abrir todo por defecto es la mejor garantía contra el error y contra el monopolio de quien llegó primero al archivo. La otra, la de CARE, responde que esa apertura ha funcionado muchas veces como una segunda extracción: la información de las comunidades beneficia a terceros y las expone a ellas, y la autoridad de decidir no puede quedar en manos de quien digitalizó (Kukutai y Taylor, 2016). Entre ambas hay arreglos intermedios, como acceso graduado, gobernanza compartida o metadatos públicos con datos restringidos, cuya conveniencia depende del caso.
 
-**Es materia de debate** dónde trazar la línea entre apertura y control cuando los datos se refieren a pueblos indígenas, a personas identificables o a sitios vulnerables. Una posición sostiene que la apertura por defecto es la mejor garantía contra el error y contra el monopolio de quienes llegaron primero al archivo. La posición CARE replica que la apertura por defecto ha funcionado históricamente como una segunda extracción, en la que la información de comunidades beneficia a terceros y las expone a ellas, y que la autoridad para decidir no puede quedar en quien digitalizó (Kukutai y Taylor, 2016). Entre ambas hay arreglos intermedios, como acceso graduado, gobernanza compartida y metadatos públicos con datos restringidos, cuya conveniencia depende del caso.
-
-**No sostiene** que una tubería impecable produzca datos verdaderos. Se puede procesar de forma perfectamente reproducible un padrón fraudulento, y las validaciones de esta clase lo aprobarán si el fraude cuadra. Tampoco sostiene que una licencia abierta resuelva cuestiones éticas, ni que el formato elegido garantice conservación a largo plazo sin un repositorio que se haga cargo. Christine Borgman ha insistido en que qué cuenta como dato depende de la comunidad y del uso, y que compartir requiere un trabajo de contexto que los mandatos suelen subestimar (Borgman, 2015).
+Y hay promesas que esta evidencia no puede cumplir. Una tubería impecable no produce datos verdaderos: puedes procesar con total reproducibilidad un padrón fraudulento, y las validaciones de la clase lo aprobarán si el fraude cuadra. Una licencia abierta no resuelve cuestiones éticas, ni un formato de archivo garantiza conservación a largo plazo si ningún repositorio se hace cargo. Christine Borgman ha insistido en que qué cuenta como dato depende de la comunidad y del uso, y que compartir exige un trabajo de contexto que los mandatos suelen subestimar (Borgman, 2015).
 
 ## 🌎 Desde Chile y América Latina
 
@@ -261,7 +259,7 @@ Hay por último una cuestión de dirección del flujo. Es frecuente que fuentes 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la auditoría cruzada.** Cada pareja prepara en la primera hora un paquete mínimo con una tabla ficticia de quince filas de tributo o de precios, un script de validación con al menos una regla de cada una de las cinco clases, un diccionario de variables y una ficha de conjunto de una página. En la tabla debe esconder tres errores de naturaleza distinta. En la segunda hora intercambia paquetes con otra pareja, que tiene tres tareas sin poder hacer preguntas orales: ejecutar el script, encontrar los errores y decidir por escrito si el conjunto podría republicarse bajo CC BY, justificándolo con el manifiesto de derechos. El entregable es el paquete más el informe de auditoría recibido. Toda pregunta que la pareja auditora habría querido hacer de viva voz se anota como defecto de documentación.
+**Taller: el paquete que otro pueda auditar.** Prepara un paquete mínimo con una tabla ficticia de quince filas de tributo o de precios, un script de validación con al menos una regla de cada una de las cinco clases, un diccionario de variables y una ficha de conjunto de una página. Esconde en la tabla tres errores de naturaleza distinta. Después déjalo una semana y audítalo como si fuera de otra persona, sin permitirte recordar dónde pusiste los errores: ejecuta el script, encuéntralos y decide por escrito si el conjunto podría republicarse bajo CC BY, justificándolo con el manifiesto de derechos. Cada vez que sientas la necesidad de preguntarte «¿qué quise decir aquí?», anótalo como defecto de documentación. Si lo haces con otras personas, intercambien paquetes y que quien audita no pueda hacer preguntas. El entregable es el paquete más el informe de auditoría.
 
 **Ejercicio 1 (básico).** Asigna cada operación a su capa (0, 1, 2 o 3): (a) convertir «pesos ensayados» a gramos de plata con un factor documentado; (b) guardar la fotografía de un folio; (c) calcular la caída porcentual de tributarios por corregimiento; (d) digitar un renglón respetando la grafía «Chucuyto».
 
@@ -310,21 +308,21 @@ Una respuesta adecuada: detener la publicación de coordenadas y linderos hasta 
 
 ## ⚠️ Errores frecuentes
 
-**Editar el archivo recibido.** La corrección «rápida» sobre la capa 0 es irreversible en la práctica. Toda corrección vive en un archivo aparte con motivo y responsable.
+**Editar el archivo recibido.** La corrección rápida sobre lo que te llegó es irreversible en la práctica: ya no sabrás qué decía antes ni quién lo cambió. Toda corrección va a un archivo aparte, con motivo y responsable, y se aplica por código.
 
-**Confiar en la inferencia automática de tipos.** Separadores de miles, ceros a la izquierda en signaturas, fechas ambiguas y topónimos que parecen números son víctimas habituales. Se lee como texto y se convierte con reglas declaradas.
+**Confiar en la inferencia automática de tipos.** Es lo que le pasó al equipo del caso de apertura. Los programas «adivinan» que `1.250` es un decimal, que `0042` es el número 42 (y le quitan los ceros a una signatura de archivo) o que un topónimo es una fecha. Lee todo como texto y convierte con reglas que declares.
 
-**Validar solo al final.** Un control que corre antes de enviar el artículo encuentra cientos de problemas mezclados. Las reglas se ejecutan en cada ingreso de datos, cuando la causa de una falla todavía es evidente.
+**Validar solo al final.** Si los controles corren la semana antes de enviar el artículo, encuentran cientos de problemas mezclados y ya nadie recuerda de dónde viene cada uno. Las reglas se ejecutan cada vez que entran datos, cuando la causa todavía es evidente.
 
-**Corregir al escribano.** Si el documento suma mal, el dato es que suma mal. Reemplazar su total por el nuestro sin bandera destruye una pista sobre cómo se produjo la fuente.
+**Corregir al escribano.** Si el documento suma mal, que suma mal es un dato sobre cómo se produjo la fuente. Reemplazar su total por el tuyo sin dejar bandera borra esa pista.
 
-**Poner una licencia al repositorio y darlo por resuelto.** El archivo `LICENSE` de la raíz no alcanza a materiales de terceros. Se necesita un manifiesto por origen.
+**Poner una licencia al repositorio y darlo por resuelto.** El archivo `LICENSE` de la raíz cubre lo que es tuyo. Los materiales de terceros que contenga tienen sus propias condiciones, y por eso necesitas un manifiesto que diga, origen por origen, qué permiso hay.
 
-**Publicar sin probar en una máquina limpia.** El paquete que corre en el computador del autor puede depender de una ruta, una configuración regional o un archivo que nunca se subió. La prueba final consiste en que otra persona lo ejecute desde cero.
+**Publicar sin probar en una máquina limpia.** Tu paquete corre en tu computador porque tiene tu ruta de carpetas, tu configuración regional y un archivo que olvidaste subir. La prueba final es que otra persona lo ejecute desde cero.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que dentro de un año alguien te escribe: «Tu cifra de 1.250 pesos para R03 me parece rara, ¿de dónde salió?». Si tu proyecto está bien armado, puedes contestar con la clase cerrada estas preguntas:
 
 1. ¿Qué contiene cada una de las cuatro capas y cuál de ellas puede borrarse sin pérdida?
 2. ¿Por qué las reglas de cuadre son especialmente valiosas en documentos fiscales?

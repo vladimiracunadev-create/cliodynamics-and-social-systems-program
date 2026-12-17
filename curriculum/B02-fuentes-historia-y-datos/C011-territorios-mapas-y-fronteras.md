@@ -37,11 +37,11 @@ La pregunta «¿cuán densa era la provincia?» no tiene, por tanto, una respues
 
 ## 🎯 Propósito
 
-Toda cifra histórica de población o de tributo es una cifra *de algún lugar*, y el lugar suele entrar en la base de datos como si fuera obvio. Se escribe «Chucuito», se busca Chucuito en un mapa actual, se toma un polígono distrital o provincial y se divide gente por kilómetros cuadrados. En esa secuencia de tres gestos se han tomado al menos tres decisiones historiográficas fuertes, ninguna de ellas registrada.
+Mira cuántas decisiones caben en un gesto que parece inocente: escribes «Chucuito», lo buscas en un mapa actual, tomas el polígono del distrito y divides la gente por los kilómetros cuadrados. En esos tres pasos decidiste qué era Chucuito, dónde terminaba y quién contaba como su gente, y no quedó anotado nada de eso.
 
-La decisión de investigación que esta clase habilita es **definir la unidad espacial de un análisis histórico y medir cuánto depende el resultado de esa definición**. Eso incluye distinguir entre territorios que se delimitan por un perímetro y territorios que se definen por una lista de gente o de lugares; construir correspondencias entre zonificaciones de fechas distintas; estimar qué ocurre con una densidad, una tasa o una correlación cuando se cambian los límites; y escribir en los metadatos qué clase de geometría se está usando y con qué grado de confianza.
+Toda cifra de población o de tributo es una cifra *de algún lugar*, y este bloque ya te ha mostrado que las cifras vienen con historia. Esta clase le agrega a esa historia un mapa. Aprenderás a distinguir tres maneras de ser «un territorio»: algo con borde, como una comuna; algo que se define por a quién se le manda o se le cobra, viva donde viva; y algo que es una red de lugares conectados, como un camino con sus tambos. También aprenderás a pasar datos de una zonificación a otra cuando las líneas cambiaron, y a medir cuánto del resultado depende de por dónde pasó la línea.
 
-Los Andes centrales son un lugar extraordinario para aprenderlo, porque la organización prehispánica de muchos grupos no encajaba en la idea de un territorio continuo, el Estado colonial intentó reordenar físicamente a la población en pueblos nuevos, y las repúblicas posteriores trazaron fronteras nacionales por encima de todo ello. Quien quiera reconstruir la población y el tributo de la región, caso conductor del bloque, tendrá que decidir qué hacer con un pastor lupaqa que tributa en el altiplano y cultiva maíz a varios días de camino, en la vertiente del Pacífico. Al terminar la clase deberías poder decir en qué fila va, por qué, y qué conclusiones cambiarían si fuese en otra.
+Los Andes son un buen lugar para entrenarse. Los grupos prehispánicos no siempre ocupaban un territorio continuo, el Estado colonial reordenó físicamente a la población en pueblos nuevos, y después las repúblicas trazaron sus fronteras por encima de todo eso. Quien quiera reconstruir población y tributo tendrá que resolver, por ejemplo, dónde anotar a un pastor lupaqa que tributa en el altiplano y cultiva maíz a varios días de camino. Al terminar sabrás en qué fila va, por qué, y qué conclusiones cambiarían si la pusieras en otra.
 
 ## 📋 Resultados de aprendizaje
 
@@ -59,17 +59,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Territorio por perímetro.** Unidad definida por un límite cerrado, dentro del cual todo punto pertenece a ella. *Definición operacional:* existe un polígono con fecha de vigencia tal que la pregunta «¿pertenece este lugar?» se responde con una prueba de inclusión. *Contraejemplo:* un señorío con colonias en pisos ecológicos alejados no queda descrito por ningún polígono simple sin incluir tierras ajenas o excluir tierras propias.
+**Territorio por perímetro.** Es la idea de territorio que traemos del colegio: un contorno cerrado y, adentro, todo lo que pertenece. La prueba es una pregunta con respuesta sí o no: «¿este punto está dentro?». Funciona para una comuna chilena de hoy, con su límite legal y sus fechas de vigencia. Falla con un señorío con colonias en valles lejanos: cualquier polígono que dibujes o deja afuera tierras propias o encierra tierras ajenas.
 
-**Jurisdicción sobre personas.** Unidad definida por a quién se manda o a quién se cobra, con independencia de dónde resida. *Definición operacional:* la pertenencia se decide con una regla de adscripción personal, como origen, linaje o matrícula. *Contraejemplo:* un distrito censal moderno basado en residencia de hecho; un tributario adscrito a un ayllu altiplánico y residente en la costa queda en unidades distintas según la regla.
+**Jurisdicción sobre personas.** Aquí la pertenencia no la decide dónde vives sino a quién obedeces o a quién le pagas. Un tributario matriculado como miembro de un ayllu del altiplano sigue siéndolo si trabaja en la costa. La regla de decisión es una adscripción personal, por origen, linaje o matrícula. Es muy distinta de un distrito censal moderno, que cuenta a la gente donde de hecho duerme: el mismo hombre queda en unidades diferentes según cuál de las dos reglas uses.
 
-**Territorio por red.** Unidad definida por un conjunto de lugares y los vínculos entre ellos. *Definición operacional:* se representa como nodos con coordenadas y aristas con tipo y vigencia, y sus propiedades espaciales se calculan sobre distancias de recorrido. *Contraejemplo:* calcular el «tamaño» del dominio inca solo como superficie encerrada ignora que el control se ejercía de manera muy desigual a lo largo de caminos, centros y corredores (Hyslop, 1984).
+**Territorio por red.** A veces lo que define a una unidad no es una superficie sino un conjunto de lugares unidos entre sí: el camino inca con sus tambos, depósitos y centros administrativos. Se representa con puntos y líneas, y las distancias se miden recorriendo el camino, no en línea recta. Calcular el «tamaño» de ese dominio como el área que encierran sus puntos más lejanos ignora que el control era intenso a lo largo de los corredores y casi nulo entre ellos (Hyslop, 1984).
 
-**Problema de la unidad espacial modificable (MAUP).** Dependencia de los resultados estadísticos respecto de la escala y de la forma de las unidades en que se agregan los datos. *Definición operacional:* recalcular el mismo estadístico con otra partición del mismo espacio produce un valor materialmente distinto. *Contraejemplo:* la suma total de tributarios de toda la región es invariante a la partición; el MAUP afecta a densidades por unidad, varianzas, correlaciones y coeficientes.
+**Problema de la unidad espacial modificable (MAUP).** Es el nombre, en inglés *modifiable areal unit problem*, de un hecho incómodo: los resultados de una estadística cambian según cómo agrupes el espacio. Puedes repartir las mismas personas en cinco provincias de mil maneras, y cada reparto da densidades y correlaciones algo distintas. Ojo con lo que no cambia: el total de toda la región es el mismo con cualquier partición. El problema afecta a lo que calculas por unidad, como densidades, varianzas y coeficientes.
 
-**Interpolación areal.** Estimación de una variable para unas unidades de destino a partir de sus valores en unidades de origen con límites distintos. *Definición operacional:* se construye una matriz de pesos que dice qué fracción de cada unidad de origen corresponde a cada unidad de destino, y cada fila suma uno. *Contraejemplo:* asignar la población de una provincia antigua entera a la provincia moderna que contiene su capital no es interpolar, es elegir una esquina.
+**Interpolación areal.** Es el procedimiento para traducir datos de un mapa viejo a un mapa nuevo cuando las líneas no coinciden. Si en 1575 había dos repartimientos y en 1690 hay dos corregimientos con otro límite, ¿cuánta de la gente de cada repartimiento antiguo cae en cada corregimiento nuevo? Respondes con una tabla de fracciones, y las fracciones de cada unidad antigua suman uno. Un truco de supervivencia: antes de creer el resultado, comprueba que el total de llegada es igual al de salida.
 
-**Geometría con vigencia.** Registro espacial que incluye el intervalo temporal en que es válido, su fuente y su confianza. *Definición operacional:* toda geometría tiene campos `desde`, `hasta`, `fuente` y `certeza`. *Contraejemplo:* un archivo de límites departamentales actuales aplicado a datos de 1600 es una geometría sin vigencia disfrazada de dato.
+**Geometría con vigencia.** Es un dibujo (un punto, una línea, un polígono) que viene acompañado de cuatro datos: desde cuándo vale, hasta cuándo, de dónde lo sacaste y con cuánta seguridad. Sin esos campos, un archivo con los límites departamentales de hoy, aplicado a datos de 1600, es un anacronismo con aspecto de dato.
 
 ## 📖 Desarrollo
 
@@ -85,27 +85,27 @@ A esta línea crítica se sumó otra constructiva, la de los sistemas de informa
 
 El mecanismo estadístico central lo sistematizó Stan Openshaw con el nombre de problema de la unidad espacial modificable (Openshaw, 1984). Tiene dos componentes. El **efecto de escala** aparece al agregar unidades pequeñas en otras mayores: la variación interna se promedia y desaparece, las varianzas entre unidades suelen reducirse y las correlaciones entre variables agregadas suelen crecer en valor absoluto, aunque no está garantizado. El **efecto de zonificación** aparece al cambiar la forma de las unidades manteniendo su número: distintas maneras de partir el mismo espacio en cinco provincias dan resultados distintos.
 
-Piensa en la pregunta «¿cayó más la población donde había más presión de mita?». Si se trabaja con repartimientos, algunos con mucha mita y caída fuerte contrastan con otros. Si se trabaja con cuatro grandes corregimientos, cada uno mezcla repartimientos obligados y exentos, y la asociación puede atenuarse. Si los límites de los corregimientos coinciden, por razones históricas, con la frontera entre puna y valle, la asociación puede amplificarse por una tercera variable. Los datos de base son los mismos en los tres análisis.
+Un ejemplo con pueblos ayuda a ver qué significa eso. Piensa en la pregunta «¿cayó más la población donde había más presión de mita?». Si se trabaja con repartimientos, algunos con mucha mita y caída fuerte contrastan con otros. Si se trabaja con cuatro grandes corregimientos, cada uno mezcla repartimientos obligados y exentos, y la asociación puede atenuarse. Si los límites de los corregimientos coinciden, por razones históricas, con la frontera entre puna y valle, la asociación puede amplificarse por una tercera variable. Los datos de base son los mismos en los tres análisis.
 
 ```mermaid
 flowchart TD
-    A[Personas y lugares en el pasado] --> B{Regla de pertenencia}
-    B -->|Residencia| C[Territorio por perimetro]
-    B -->|Adscripcion| D[Jurisdiccion sobre personas]
-    B -->|Vinculos| E[Territorio por red]
-    C --> F[Agregacion en unidades]
+    A["Personas y lugares en el pasado"] --> B{"Regla de pertenencia"}
+    B -->|Residencia| C["Territorio por perímetro"]
+    B -->|Adscripción| D["Jurisdicción sobre personas"]
+    B -->|Vínculos| E["Territorio por red"]
+    C --> F["Agregación en unidades"]
     D --> F
     E --> F
-    F --> G{Escala y zonificacion}
-    G --> H[Densidades y tasas]
-    G --> I[Correlaciones y coeficientes]
-    H --> J[Conclusion regional]
+    F --> G{"Escala y zonificación"}
+    G --> H["Densidades y tasas"]
+    G --> I["Correlaciones y coeficientes"]
+    H --> J["Conclusión regional"]
     I --> J
-    J --> K[Sensibilidad: repetir con otras reglas y otros limites]
+    J --> K["Sensibilidad: repetir con otras reglas y otros límites"]
     K --> B
 ```
 
-La flecha que regresa de `K` a `B` es la parte metodológica del diagrama. Una conclusión regional se considera establecida cuando sobrevive a las reglas de pertenencia y a las particiones que un crítico razonable propondría.
+La flecha que vuelve desde «Sensibilidad» hasta «Regla de pertenencia» es la parte metodológica del diagrama (*sensibilidad* quiere decir repetir el cálculo cambiando las decisiones para ver si el resultado resiste). Una conclusión regional se considera establecida cuando sobrevive a las reglas de pertenencia y a las particiones que un crítico razonable propondría.
 
 ### Los Andes: tres capas que no coinciden
 
@@ -123,7 +123,7 @@ $$
 \hat{y}_j=\sum_i w_{ij}\,y_i .
 $$
 
-Todo el contenido está en los pesos. Con ponderación por superficie, $w_{ij}$ es la fracción del área de $i$ que cae en $j$, lo que supone densidad uniforme dentro de $i$: un supuesto casi siempre falso en los Andes, donde la gente se concentra en valles y orillas. La alternativa es la ponderación dasimétrica, que usa información auxiliar, como suelo cultivable, altitud o ubicación de sitios, para repartir donde pudo haber gente. La fórmula conserva totales en ambos casos, y esa es su principal comprobación: si la suma de destino no iguala a la de origen, hay un error.
+Todo el contenido está en los pesos. Con ponderación por superficie, $w_{ij}$ es la fracción del área de $i$ que cae en $j$, lo que supone *densidad uniforme* dentro de $i$ (que la gente está repartida pareja sobre la superficie, como la mantequilla en el pan): un supuesto casi siempre falso en los Andes, donde la gente se concentra en valles y orillas. La alternativa es la ponderación dasimétrica (del griego «medir la densidad»), que usa información auxiliar, como suelo cultivable, altitud o ubicación de sitios, para repartir donde pudo haber gente. La fórmula conserva totales en ambos casos, y esa es su principal comprobación: si la suma de destino no iguala a la de origen, hay un error.
 
 Para variables intensivas, como la proporción de forasteros, se interpolan por separado numerador y denominador y se divide al final. Interpolar la tasa directamente es incorrecto por la misma razón que lo era promediar tasas en [C009](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md).
 
@@ -227,15 +227,15 @@ Las filas de franjas ilustran el efecto de zonificación. Ambas particiones tien
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que los resultados estadísticos calculados sobre unidades agregadas dependen de la escala y de la zonificación. Es una propiedad demostrable y ampliamente documentada. También sostiene con firmeza que la interpolación por superficie puede producir errores grandes donde la población está muy concentrada, como ocurre en geografías de montaña.
+Que los resultados por unidad dependan de la escala y de la zonificación es una propiedad demostrable, no una opinión: la práctica de esta clase lo muestra con un mundo inventado. De la misma manera, está bien documentado que repartir población en proporción a la superficie produce errores grandes donde la gente vive apiñada, como en valles de montaña, oasis o costas de desierto.
 
-**Sostiene con firmeza** que el reasentamiento toledano alteró profundamente el patrón de asentamiento indígena y que, por tanto, comparaciones ingenuas de mapas de sitios anteriores y posteriores confunden política y demografía. Qué proporción de las reducciones perduró, y cuánta gente volvió a dispersarse, varió por región.
+Tampoco hay dudas de que el reasentamiento ordenado por Toledo transformó profundamente el patrón de asentamiento indígena. Por eso comparar un mapa de sitios de 1550 con otro de 1590 confunde una política con un fenómeno demográfico. Cuánto de lo reasentado perduró, y cuánta gente volvió a dispersarse, es algo que varió según la región.
 
-**Sostiene moderadamente** el modelo del archipiélago vertical como descripción de la organización de varios grupos andinos, con los lupaqa como caso mejor conocido. Su generalización a toda la región, su antigüedad en cada lugar y el grado en que algunas islas fueron creadas o reorganizadas bajo dominio inca han sido objeto de revisión. Usarlo como hipótesis de trabajo es razonable; usarlo como supuesto universal para interpolar no lo es.
+Con más reservas se acepta el modelo del archipiélago vertical como descripción de varios grupos andinos, siendo los lupaqa el caso mejor conocido. Se ha revisado qué tan general es, desde cuándo existía en cada lugar y cuánto de esa organización fue creada o reorganizada bajo dominio inca. Es una buena hipótesis de trabajo; convertirla en supuesto universal para repartir población entre pisos ecológicos ya sería pasarse.
 
-**Es materia de debate** cuánto puede inferirse de discontinuidades espaciales históricas sobre efectos de instituciones. Quienes defienden esos diseños señalan que aprovechan variación difícil de obtener de otro modo y que sus supuestos pueden contrastarse parcialmente con covariables previas. Los críticos observan que las fronteras históricas rara vez se trazaron sin relación con la geografía o con diferencias anteriores, que los resultados pueden ser sensibles a la especificación del polinomio espacial y al ancho de banda, y que la autocorrelación espacial puede inflar la significación. La discusión no se resuelve en general; se resuelve, cuando se resuelve, frontera por frontera.
+El gran debate actual es cuánto se puede concluir de las líneas históricas sobre los efectos de las instituciones. Quienes usan esos diseños argumentan que aprovechan una variación imposible de conseguir de otro modo y que parte de sus supuestos se puede poner a prueba con características previas. Quienes los critican responden que las fronteras casi nunca se trazaron al azar (siguieron ríos, alturas, diferencias anteriores), que los resultados pueden ser sensibles a detalles técnicos de la estimación y que la parecida suerte de lugares vecinos puede inflar la significación. No hay veredicto general: se resuelve, cuando se resuelve, frontera por frontera.
 
-**No sostiene** que exista una delimitación «verdadera» que elimine el problema, ni que todos los mapas históricos sean igualmente arbitrarios. Algunas líneas están bien documentadas por amojonamientos, pleitos y descripciones coincidentes; otras son reconstrucciones modernas dibujadas con confianza tipográfica. El campo `certeza` existe para no tratarlas igual. Tampoco sostiene que un sistema de información geográfica aporte precisión por sí mismo: un polígono con coordenadas de seis decimales puede tener un error de cincuenta kilómetros.
+Por último, lo que esta evidencia no autoriza. No existe una delimitación «verdadera» que cierre el problema, pero no por eso todos los mapas son igual de arbitrarios: algunas líneas están respaldadas por amojonamientos, pleitos y descripciones que coinciden, y otras son reconstrucciones modernas dibujadas con aplomo. Para no tratarlas igual existe el campo `certeza`. Y un sistema de información geográfica no aporta precisión por sí mismo: unas coordenadas con seis decimales pueden estar a cincuenta kilómetros del lugar real.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -247,7 +247,7 @@ A escala continental, el principio de *uti possidetis* convirtió con frecuencia
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de tres): una gaceta mínima.** El grupo escoge un valle, una comuna o una provincia que conozca y construye una gaceta histórica de diez lugares con dos fechas separadas por al menos cien años. Para cada lugar registra: identificador propio, variantes del nombre, coordenadas con radio de incertidumbre, tipo, unidad administrativa en cada fecha, fuente y certeza. Luego produce dos mapas esquemáticos a mano, uno por fecha, y un tercero «engañoso»: un mapa en el que todos los datos son correctos y la elección de límites o de unidades sugiere una conclusión falsa. Los grupos intercambian los terceros mapas y cada uno debe diagnosticar el truco por escrito e indicar qué campo de la gaceta habría permitido detectarlo. El entregable son la gaceta, los tres mapas y el diagnóstico recibido.
+**Taller: una gaceta mínima.** Escoge un valle, una comuna o una provincia que conozcas y construye una gaceta histórica de diez lugares con dos fechas separadas por al menos cien años. Para cada lugar registra: identificador propio, variantes del nombre, coordenadas con radio de incertidumbre, tipo, unidad administrativa en cada fecha, fuente y certeza. Luego dibuja a mano dos mapas esquemáticos, uno por fecha, y un tercero «engañoso»: un mapa en el que todos los datos son correctos y la elección de límites o de unidades sugiere una conclusión falsa. Déjalo reposar un día y míralo como si lo hubiera hecho otra persona: escribe el truco que ves e indica qué campo de la gaceta habría permitido detectarlo. Si lo haces con otras personas, intercambien los terceros mapas y diagnostíquense. El entregable son la gaceta, los tres mapas y el diagnóstico.
 
 **Ejercicio 1 (básico).** Clasifica cada unidad como territorio por perímetro, jurisdicción sobre personas o territorio por red: (a) el conjunto de tributarios matriculados como originarios de un ayllu, vivan donde vivan; (b) una comuna chilena actual; (c) la serie de tambos a lo largo de un tramo del camino inca y los pueblos obligados a abastecerlos.
 
@@ -296,21 +296,21 @@ Indicadores posibles: superficie máxima reclamada (tratados, inscripciones, cr�
 
 ## ⚠️ Errores frecuentes
 
-**Usar polígonos actuales para datos antiguos.** Es cómodo porque los archivos están disponibles. Introduce superficies, densidades y vecindades que pueden no haber existido. Toda geometría necesita fecha de vigencia.
+**Usar polígonos actuales para datos antiguos.** Es cómodo, porque esos archivos están a un clic. Pero cada vez que superpones el distrito de hoy a una cifra de 1600 le estás atribuyendo superficies, vecinos y densidades que quizá nunca existieron. Toda geometría necesita fecha de vigencia.
 
-**Geocodificar por nombre sin revisar.** Un buscador devolverá el San Pedro más popular. Los pueblos reducidos, trasladados o abandonados se asignarán a homónimos actuales, a veces a cientos de kilómetros. La coordenada lleva radio de incertidumbre y fuente.
+**Geocodificar por nombre sin revisar.** Un buscador te devolverá el San Pedro más famoso. Un pueblo reducido, trasladado o abandonado quedará clavado en un homónimo actual, a veces a cientos de kilómetros. La coordenada se anota con un radio de incertidumbre y una fuente.
 
-**Interpolar por superficie en geografías concentradas.** En montaña, desierto u oasis, repartir gente en proporción a la tierra la envía a donde nadie vive. Si no hay información auxiliar, se reportan cotas.
+**Interpolar por superficie en geografías concentradas.** En una montaña, un desierto o un oasis, repartir gente en proporción a la tierra manda a la mitad de los habitantes a lugares donde no vive nadie. Si no tienes información auxiliar, reporta cotas.
 
-**Buscar la partición que da significación.** Probar escalas y zonificaciones hasta que aparece la correlación deseada es selección de resultados con un grado de libertad especialmente generoso. La partición principal se fija antes y las alternativas se muestran.
+**Buscar la partición que da significación.** Pruebas con cuadros de 2×2, de 5×5, con franjas, y te quedas con el agrupamiento donde la correlación sale linda. Esa partición no descubrió nada: la elegiste porque confirmaba. Define la principal antes y muestra todas las demás.
 
-**Leer el blanco del mapa como vacío.** La falta de polígonos, puntos o nombres en una región puede indicar falta de control, de interés o de investigación. Es un valor desconocido, con todo lo aprendido en [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md).
+**Leer el blanco del mapa como vacío.** Que en una región no haya puntos ni nombres puede significar que nadie vivía, que nadie la controlaba, que a nadie le interesó o que nadie la investigó. Es un valor desconocido, con todo lo aprendido en [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md).
 
-**Olvidar que las unidades vecinas no son independientes.** Cien distritos contiguos no aportan cien experimentos. Si el análisis usará errores estándar, la dependencia espacial debe considerarse desde el diseño.
+**Olvidar que las unidades vecinas no son independientes.** Cien distritos pegados unos a otros no hacen cien experimentos: se parecen porque están cerca. Si tu análisis va a calcular errores estándar, tienes que tener en cuenta esa dependencia desde el diseño.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Cuando veas la próxima vez un mapa de calor con una cifra por región, ¿qué le preguntarías? Prueba si, con la clase cerrada, puedes responder esto:
 
 1. ¿Por qué ningún polígono continuo representa bien a los lupaqa si se acepta el modelo de Murra?
 2. Distingue el efecto de escala del efecto de zonificación con un ejemplo de cada uno.

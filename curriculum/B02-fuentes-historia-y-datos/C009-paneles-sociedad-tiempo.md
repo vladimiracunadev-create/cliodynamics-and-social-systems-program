@@ -35,11 +35,11 @@ Lo instructivo es que ninguna celda del informe original era falsa. Cada conteo 
 
 ## 🎯 Propósito
 
-Una pregunta cliodinámica casi siempre tiene dos ejes. Queremos saber si las provincias que soportaban más presión tributaria perdieron más gente, si la población cayó antes en la costa que en la sierra, si la recuperación fue más lenta donde había mita. Cada una de esas frases compara unidades entre sí y compara cada unidad consigo misma en otro momento. La estructura de datos que permite hacer ambas cosas es el panel: una tabla en la que cada fila corresponde a una unidad en un momento.
+Piensa en un curso de treinta alumnos en el que se retiran los cinco con peores notas. Al día siguiente el promedio del curso sube, y nadie ha aprendido nada. Lo que le pasó al equipo del informe es exactamente eso, con pueblos en lugar de alumnos, y es un error que puede cometer gente cuidadosa porque ninguna cuenta está mal hecha y ningún programa protesta.
 
-La decisión de investigación que esta clase habilita es **diseñar la tabla antes de llenarla**: elegir la unidad, la resolución temporal y la clave que identifica cada fila, y prever qué se hará cuando las unidades nazcan, mueran, se fusionen, se dividan o simplemente no hayan sido observadas. Es un trabajo poco vistoso y sus errores se cuentan entre los más caros de la investigación cuantitativa, porque no producen mensajes de error. Un panel mal construido corre perfectamente y devuelve coeficientes con tres decimales.
+Muchas de las preguntas interesantes en historia cuantitativa tienen dos direcciones a la vez. ¿Los lugares con más tributo perdieron más gente? Ahí comparas unos lugares con otros. ¿La recuperación llegó antes en la costa? Ahí comparas cada lugar consigo mismo años después. La tabla que permite hacer ambas cosas se llama **panel**, y su idea es simple: cada fila es un lugar en una fecha. «R01 en 1600: 1.320 tributarios» es una fila; «R01 en 1625: 1.150» es otra.
 
-En el caso conductor del bloque, el problema es inmediato. Disponemos de conteos de tributarios para repartimientos andinos en fechas irregulares: una visita en 1562, otra en 1567, la tasa de la década de 1570, revisitas dispersas después, numeraciones más tarde. Con eso se quiere dibujar una curva. Esta clase muestra que la curva obtenida puede depender menos de lo que les ocurrió a los pueblos que de cuáles pueblos tienen dato en cada fecha, y enseña a detectar la diferencia. La estimación econométrica con efectos fijos viene después, en [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md); aquí el objeto es la construcción y la auditoría de la tabla.
+En esta clase vas a diseñar esa tabla antes de llenarla. Eso significa decidir qué cuenta como «el mismo lugar» con cincuenta años de diferencia, cómo se identifica cada fila y qué harás cuando un pueblo se fusione con otro o deje de ser contado, que en los Andes coloniales ocurre todo el tiempo. Y vas a aprender a partir un promedio en dos pedazos: cuánto cambió la gente y cuánto cambió la lista. La regresión con datos de panel vendrá después, en [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md); primero hay que poder confiar en la tabla.
 
 ## 📋 Resultados de aprendizaje
 
@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Unidad de análisis.** Es la entidad de la que se predica cada fila. *Definición operacional:* se puede escribir el criterio que permite decir que la unidad observada en $t$ y la observada en $t+1$ son la misma. *Contraejemplo:* «la población de Huamanga» no identifica una unidad hasta que se dice si es la ciudad, el corregimiento o el obispado, cuyas trayectorias pueden diferir en signo.
+**Unidad de análisis.** Es aquello de lo que habla cada fila: una persona, un pueblo, un corregimiento. Parece obvio hasta que escribes «la población de Huamanga» y te das cuenta de que Huamanga era una ciudad, un corregimiento y un obispado, y que uno pudo crecer mientras otro caía. Sabes que tienes bien definida la unidad cuando puedes completar esta frase: «considero que la de 1575 y la de 1600 son la misma porque...».
 
-**Clave primaria.** Es el conjunto mínimo de columnas que identifica de manera única cada fila, en el caso típico unidad y fecha. *Definición operacional:* el número de combinaciones distintas de esas columnas es igual al número de filas. *Contraejemplo:* usar el nombre del pueblo como identificador falla en cuanto hay dos San Pedro, o un pueblo cuyo nombre se escribe de tres maneras.
+**Clave primaria.** Es lo que te permite señalar una fila sin ambigüedad, como el RUT o el número de carnet hace con una persona. En un panel suele ser la pareja unidad y fecha: (R03, 1600). La comprobación es mecánica: cuenta cuántas parejas distintas hay y cuántas filas hay; si los dos números no coinciden, algo está repetido. Por eso el nombre del pueblo es mala clave: hay muchos San Pedro, y un mismo pueblo puede aparecer escrito de tres maneras.
 
-**Panel balanceado.** Un panel está balanceado cuando todas las unidades se observan en todos los cortes. *Definición operacional:* el número de filas es igual al producto del número de unidades por el número de periodos, sin celdas implícitamente ausentes. *Contraejemplo:* un panel con todas sus filas presentes pero con la variable principal vacía en la mitad de ellas está balanceado en apariencia y desbalanceado para todo efecto analítico.
+**Panel balanceado.** Es un panel sin huecos: todas las unidades aparecen en todas las fechas. Con 5 repartimientos y 3 cortes debería haber 15 observaciones; si hay 13, está desbalanceado. Ojo con la versión engañosa, que es tener las 15 filas pero con la columna de tributarios vacía en la mitad. Contar filas dirá que todo está bien, y para calcular cualquier cosa estará tan incompleto como el otro.
 
-**Efecto de composición.** Es la parte del cambio de un agregado que se debe a que cambió el conjunto de unidades agregadas. *Definición operacional:* la diferencia entre la variación calculada con todas las unidades disponibles en cada corte y la calculada con un conjunto fijo de unidades. *Contraejemplo:* si salen del panel unidades cuya media es idéntica a la de las que quedan, hay pérdida de cobertura sin efecto de composición sobre la media.
+**Efecto de composición.** Es la parte del cambio de un promedio que se debe a que cambió *quiénes* entran en él. El ejemplo del curso que sube su promedio al irse los de peores notas es esto en estado puro. Se mide calculando dos veces: una con todos los que hay en cada fecha y otra solo con los que están en ambas; la diferencia es la composición. No toda salida lo produce: si se van unidades cuyo promedio es igual al de las que se quedan, pierdes datos pero la media no se mueve por eso.
 
-**Tabla de correspondencias.** Es la tabla que relaciona identificadores de unidades en un momento con identificadores en otro, incluidas fusiones y divisiones. *Definición operacional:* para cada evento de cambio registra unidades de origen, unidades de destino, fecha, fuente y regla de reparto. *Contraejemplo:* renombrar en la propia tabla de datos la unidad absorbida con el nombre de la absorbente borra el evento y hace irreversible la decisión.
+**Tabla de correspondencias.** Es la memoria de las mudanzas. Si en cierto año R04 pasó a formar parte de R02, en una tabla aparte anotas quién desapareció, dentro de quién quedó, cuándo, según qué fuente y, si hubo que repartir cifras, con qué regla. La tentación es más simple, ir a los datos y cambiar «R04» por «R02» a mano. Funciona hasta que descubres que la fusión fue con otro vecino y ya no hay manera de deshacerla.
 
-**Selección por supervivencia.** Es el sesgo que aparece cuando la probabilidad de permanecer en el panel depende del resultado que se estudia. *Definición operacional:* la salida de una unidad puede predecirse con valores previos o contemporáneos de la variable de resultado. *Contraejemplo:* perder las unidades cuyos legajos estaban al final de una estantería que se inundó no es, por sí mismo, selección por supervivencia demográfica, aunque sea pérdida de datos.
+**Selección por supervivencia.** Ocurre cuando quedarse en la tabla depende de aquello mismo que estás estudiando. Si quieres saber cuánto cayeron los pueblos y los que más cayeron dejaron de ser contados *porque* cayeron, los que te quedan son los que aguantaron. La pregunta para reconocerla es: ¿podría haber adivinado quién iba a salir mirando cómo le estaba yendo? Si los papeles de un pueblo se perdieron porque se inundó una estantería, te faltan datos, pero la causa no tiene que ver con su demografía.
 
 ## 📖 Desarrollo
 
@@ -91,7 +91,7 @@ La cuarta es la **forma**. En formato ancho hay una fila por unidad y una column
 
 ### Mecanismo: cómo un agregado cambia sin que cambie nadie
 
-El núcleo conceptual de la clase cabe en una identidad. Sea $S_t$ el conjunto de unidades observadas en el corte $t$ e $\bar{y}_t(S)$ la media de la variable en ese corte calculada sobre el conjunto $S$. El cambio ingenuo entre 0 y 1 puede escribirse sumando y restando la media inicial de las unidades que permanecen:
+El núcleo de la clase es una cuenta que puedes hacer con los dedos antes de verla en símbolos. La media subió de 820 a 910. Pregunta primero: ¿cuánto promediaban en 1600 *solo los tres que seguirán en la lista*? Unos 1.083. De 820 a 1.083 se sube sin que pase nada en ningún pueblo, solo por tachar a dos: eso es composición. Y de 1.083 a 910 se baja, con los mismos tres pueblos: eso es el cambio real. La fórmula dice esto mismo para cualquier caso. Sea $S_t$ el conjunto de unidades observadas en el corte $t$ e $\bar{y}_t(S)$ la media de la variable en ese corte calculada sobre el conjunto $S$. El cambio ingenuo entre 0 y 1 puede escribirse si se suma y se resta la media inicial de las unidades que permanecen:
 
 $$
 \bar{y}_1(S_1)-\bar{y}_0(S_0)=\underbrace{\bar{y}_1(S_1)-\bar{y}_0(S_1)}_{\text{cambio en unidades fijas}}+\underbrace{\bar{y}_0(S_1)-\bar{y}_0(S_0)}_{\text{composición}},
@@ -99,26 +99,26 @@ $$
 
 válida cuando $S_1$ es un subconjunto de $S_0$, es decir, cuando hay salidas y no entradas. El primer término compara a los supervivientes consigo mismos. El segundo mide cuánto habría cambiado la media solo por retirar a los que salieron, evaluando todo en la fecha inicial. Si las unidades que salen eran pequeñas, el segundo término es positivo y puede tapar o invertir un primer término negativo.
 
-Este fenómeno es pariente de la paradoja discutida por E. H. Simpson, en la que una asociación presente en cada subgrupo se atenúa o cambia de signo al agregar (Simpson, 1951). Y es un caso de lo que la literatura causal llama sesgo de selección endógena: condicionar en una variable, aquí «seguir siendo observado», que es consecuencia del resultado o comparte causas con él (Elwert y Winship, 2014).
+Este fenómeno es pariente de la paradoja discutida por E. H. Simpson, en la que algo que ocurre en cada subgrupo se atenúa o se da vuelta al juntar los subgrupos (Simpson, 1951): aquí, cada repartimiento baja y el promedio sube. Y es un caso de lo que la literatura causal llama *sesgo de selección endógena*: quedarse solo con los casos que cumplen una condición, aquí «seguir siendo contado», cuando esa condición es consecuencia de lo que estudias o tiene las mismas causas (Elwert y Winship, 2014).
 
 ```mermaid
 flowchart TD
-    A[Choque sobre un repartimiento] --> B[Caida de tributarios]
+    A["Choque sobre un repartimiento"] --> B["Caída de tributarios"]
     B --> C{Sigue justificando revisita propia}
-    C -->|Si| D[Aparece en el corte siguiente]
+    C -->|Sí| D[Aparece en el corte siguiente]
     C -->|No| E[Se agrega a un vecino o desaparece del registro]
     D --> F[Media ingenua calculada sobre supervivientes]
     E --> G[Sale del denominador]
     G --> F
-    F --> H[Recuperacion aparente]
+    F --> H["Recuperación aparente"]
     D --> I[Serie de unidades fijas]
     E --> J[Tabla de correspondencias]
-    J --> K[Serie sobre perimetro constante]
-    I --> L[Comparacion y reporte de ambas]
+    J --> K["Serie sobre perímetro constante"]
+    I --> L["Comparación y reporte de ambas"]
     K --> L
 ```
 
-El diagrama muestra además que hay dos reparaciones distintas. La rama `I` restringe el análisis a unidades presentes en todos los cortes y responde qué les pasó a los supervivientes. La rama `K` usa la tabla de correspondencias para reconstruir un perímetro constante y responde qué le pasó a la región. No son intercambiables, y cuando divergen la divergencia es informativa.
+El diagrama muestra además que hay dos reparaciones distintas. La rama «Serie de unidades fijas» restringe el análisis a unidades presentes en todos los cortes y responde qué les pasó a los supervivientes. La rama «Serie sobre perímetro constante» usa la tabla de correspondencias para reconstruir un perímetro constante y responde qué le pasó a la región. No son intercambiables, y cuando divergen la divergencia es informativa.
 
 ### Medición: fusiones, divisiones y niveles
 
@@ -130,7 +130,7 @@ El nivel de agregación condiciona, además, qué se puede inferir. William Robi
 
 ### Variantes: paneles densos, ralos y de eventos
 
-Los paneles históricos se presentan en tres tipos con problemas diferentes. Los **densos** tienen muchas fechas por unidad: series de diezmos, de producción minera o de recaudación en cajas reales. En ellos dominan la autocorrelación y los cambios de definición a mitad de serie. Los **ralos** tienen pocas fechas por unidad, como los conteos de tributarios. En ellos dominan la composición y la tentación de interpolar. Los **de eventos** registran cuándo ocurre algo, como el abandono de un pueblo o una rebelión, y su forma natural es la de duración hasta el evento, con censura, que se trata en [C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md).
+Los paneles históricos se presentan en tres tipos con problemas diferentes. Los **densos** tienen muchas fechas por unidad: series de diezmos, de producción minera o de recaudación en cajas reales. En ellos dominan la autocorrelación (cada año se parece al anterior, así que cien años no son cien datos independientes) y los cambios de definición a mitad de serie. Los **ralos** tienen pocas fechas por unidad, como los conteos de tributarios. En ellos dominan la composición y la tentación de interpolar. Los **de eventos** registran cuándo ocurre algo, como el abandono de un pueblo o una rebelión, y su forma natural es la de duración hasta el evento, con *censura* (pueblos que seguían en pie cuando se acabó la documentación, de los que solo se sabe que duraron al menos hasta ahí), que se trata en [C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md).
 
 Hay también paneles cuyo eje transversal no es territorial sino de polidades, como los que se derivan de Seshat. Ahí las unidades se suceden unas a otras sobre el mismo suelo, y la pregunta de si la unidad de 1400 y la de 1500 en la región del Cuzco son «la misma» se vuelve sustantiva: la respuesta decide si una expansión imperial aparece como crecimiento de una unidad o como reemplazo de muchas.
 
@@ -138,7 +138,7 @@ Hay también paneles cuyo eje transversal no es territorial sino de polidades, c
 
 Una de las aplicaciones más influyentes de datos andinos a la economía histórica es el estudio de Melissa Dell sobre la mita minera, que compara localidades a ambos lados del límite de la región sujeta al reclutamiento para Potosí y Huancavelica y encuentra peores resultados contemporáneos de consumo y de salud infantil dentro de ella (Dell, 2010). El diseño es una discontinuidad geográfica, con datos históricos para parte de los mecanismos y resultados medidos siglos después.
 
-Desde el punto de vista de esta clase, ese tipo de trabajo plantea la pregunta de qué ocurre en el enorme intervalo entre causa propuesta y resultado. Entre la mita y una encuesta de hogares moderna, la gente se movió, los distritos cambiaron de perímetro y hubo reformas agrarias, guerras y migraciones masivas. Si la probabilidad de que una familia siga en el lugar depende del trato recibido, comparar lugares hoy incorpora selección acumulada. El estudio discute la migración y ofrece análisis al respecto; la lección general es que un panel de dos momentos separados por dos siglos o más necesita argumentar la continuidad de sus unidades con el mismo cuidado con que argumenta su identificación causal.
+Una *discontinuidad geográfica* funciona así: si la línea que separaba a los pueblos obligados de los no obligados se trazó de manera bastante arbitraria, dos pueblos a pocos kilómetros, uno a cada lado, deberían parecerse en todo menos en la mita, y lo que hoy los distinga puede atribuirse con menos riesgo a ella. Desde el punto de vista de esta clase, ese tipo de trabajo plantea la pregunta de qué ocurre en el enorme intervalo entre causa propuesta y resultado. Entre la mita y una encuesta de hogares moderna, la gente se movió, los distritos cambiaron de perímetro y hubo reformas agrarias, guerras y migraciones masivas. Si la probabilidad de que una familia siga en el lugar depende del trato recibido, comparar lugares hoy incorpora selección acumulada. El estudio discute la migración y ofrece análisis al respecto; la lección general es que un panel de dos momentos separados por dos siglos o más necesita argumentar la continuidad de sus unidades con el mismo cuidado con que argumenta su identificación causal.
 
 ## 🧮 Ejemplo trabajado
 
@@ -242,15 +242,15 @@ La tabla central pone una junto a otra las dos series. En la columna ingenua se 
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza**, porque es aritmética, que la variación de una media calculada sobre conjuntos distintos de unidades no identifica el cambio experimentado por ninguna de ellas. No hay discusión posible sobre la identidad de descomposición. Lo que puede discutirse en un caso dado es qué término responde a la pregunta.
+Hay una parte de esta clase sobre la que no cabe opinar, porque es aritmética: si promedias unidades distintas en cada fecha, el cambio del promedio no te dice cuánto cambió ninguna de ellas. La descomposición del ejemplo se cumple siempre. Lo que sí se puede discutir, caso por caso, es cuál de los dos pedazos contesta tu pregunta.
 
-**Sostiene con firmeza** también que en series coloniales andinas la cobertura varió entre cortes y regiones, y que por tanto cualquier serie agregada necesita documentar qué unidades incluye. Las ediciones de fuentes y la historia demográfica de la región lo muestran en cada capítulo.
+También estamos muy seguros de que el problema no es hipotético en los Andes. La cobertura de conteos y ediciones cambia entre fechas y entre regiones, de modo que una curva regional que no diga qué lugares incluye en cada punto no se puede evaluar.
 
-**Sostiene moderadamente** que la restricción a unidades observadas en todos los cortes es una buena primera aproximación. Elimina el efecto mecánico de composición, pero selecciona a los supervivientes, que pueden ser sistemáticamente los lugares más grandes, mejor situados o más valiosos para el fisco. Su trayectoria puede ser mejor o peor que la regional, y el signo del sesgo no puede fijarse sin información sobre por qué salieron los demás.
+Con más matices puede decirse que quedarse solo con las unidades presentes en todas las fechas es un buen primer paso. Quita el efecto mecánico de composición, a cambio de estudiar a los supervivientes, que pueden ser los pueblos más grandes, los mejor ubicados o los que más le interesaba cobrar al fisco. ¿Les fue mejor o peor que al resto? Sin saber por qué salieron los otros, no se puede decir.
 
-**Es materia de debate** cuánto puede concluirse de diseños que enlazan instituciones coloniales con resultados contemporáneos. La posición a favor sostiene que una discontinuidad bien argumentada, con controles geográficos y evidencia de mecanismos, identifica efectos persistentes que ninguna otra estrategia alcanza. La posición escéptica subraya la continuidad incierta de las unidades, la migración selectiva, la elección del límite y la dependencia espacial de los errores, que [C011](../B02-fuentes-historia-y-datos/C011-territorios-mapas-y-fronteras.md) y [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md) retoman. Un lector puede considerar convincente el resultado central de un estudio y dudosa la lista de mecanismos, o al revés.
+El debate abierto aparece cuando se enlazan puntos muy lejanos: una institución colonial y la pobreza de hoy. Quienes defienden esos diseños sostienen que, con un límite bien elegido, controles geográficos y evidencia de los mecanismos, se identifican efectos que ningún otro método alcanza. Quienes dudan preguntan si las unidades siguen siendo las mismas, quién emigró en los siglos intermedios, cómo se escogió el límite y cuánto se parecen entre sí los errores de lugares vecinos (de eso se ocupan [C011](../B02-fuentes-historia-y-datos/C011-territorios-mapas-y-fronteras.md) y [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md)). Es perfectamente posible que te convenza el resultado central de un estudio y no su lista de mecanismos, o al revés.
 
-**No sostiene** que un panel, por el hecho de serlo, entregue inferencia causal. La estructura longitudinal elimina la confusión por características constantes de las unidades y deja intactos los confusores que cambian en el tiempo: una epidemia que golpea más a los pueblos con mita es indistinguible, sin más información, de un efecto de la mita. Tampoco sostiene que interpolar entre visitas aporte observaciones. Y no sostiene conclusiones sobre hogares o personas cuando las unidades son repartimientos.
+Finalmente, tener un panel no es tener una prueba causal. Comparar un pueblo consigo mismo elimina lo que en él no cambia, como la altitud, y deja entero lo que sí cambia: si una epidemia golpeó más a los pueblos con mita, verás caer a esos pueblos y no sabrás, solo con eso, si fue la mita o la epidemia. Interpolar entre dos visitas tampoco agrega observaciones. Y si tus filas son repartimientos, lo que aprendas es sobre repartimientos: para hablar de familias necesitas datos de familias.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -262,7 +262,7 @@ En el resto del continente, las series largas más usadas en historia económica
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de tres): la ficha de diseño.** El grupo recibe o escoge una pregunta con dos ejes, por ejemplo: «¿se recuperaron antes los corregimientos sin obligación de mita?». Debe producir, sin estimar nada, una ficha de diseño de dos páginas con: (1) definición de la unidad y criterio de identidad en el tiempo; (2) cortes temporales y tolerancia de asignación; (3) esquema de la clave; (4) borrador de tabla de correspondencias con al menos una fusión y una división hipotéticas; (5) tres mecanismos por los que una unidad podría salir del panel, indicando para cada uno la dirección esperada del sesgo; (6) la frase de alcance: a qué población se extenderán las conclusiones. Después los grupos intercambian fichas y actúan como adversarios: cada uno debe construir un conjunto de cinco unidades ficticias en el que el diseño del otro grupo produzca la conclusión equivocada.
+**Taller: la ficha de diseño.** Escoge una pregunta con dos ejes, por ejemplo: «¿se recuperaron antes los corregimientos sin obligación de mita?». Tu tarea es producir, sin estimar nada, una ficha de diseño de dos páginas con: (1) definición de la unidad y criterio de identidad en el tiempo; (2) cortes temporales y tolerancia de asignación; (3) esquema de la clave; (4) borrador de tabla de correspondencias con al menos una fusión y una división hipotéticas; (5) tres mecanismos por los que una unidad podría salir del panel, indicando para cada uno la dirección esperada del sesgo; (6) la frase de alcance: a qué población se extenderán las conclusiones. Cuando la tengas, conviértete en tu adversario: inventa cinco unidades ficticias con las que tu propio diseño llegaría a la conclusión equivocada, y anota qué le cambiarías. Si lo haces con otras personas, intercambien fichas y que cada una intente romper la ajena.
 
 **Ejercicio 1 (básico).** Una tabla tiene columnas `pueblo`, `año`, `fuente`, `tributarios` y contiene dos filas para San Juan en 1602, una de una revisita con 410 y otra de una relación con 455. ¿Cuál debe ser la clave? ¿Qué harías con las dos filas?
 
@@ -317,21 +317,21 @@ El primer corchete es el cambio en unidades comunes, el segundo el efecto de las
 
 ## ⚠️ Errores frecuentes
 
-**Reportar medias sin reportar $n$.** Cada punto de una serie de panel debe venir acompañado del número de unidades que lo componen. Es la defensa más barata contra la composición.
+**Reportar medias sin reportar $n$.** «910 tributarios en promedio en 1625» y «910 tributarios en promedio en 1625, sobre 3 de los 5 repartimientos» son frases muy distintas. Pon siempre el número de unidades ($n$) junto a cada punto de la serie. Cuesta una columna.
 
-**Identificar unidades por su nombre.** Los topónimos coloniales varían en grafía, se repiten y se trasladan con los pueblos reducidos. El cruce por nombre funde lugares distintos y parte lugares iguales, y ambos errores son silenciosos.
+**Identificar unidades por su nombre.** Cruzas dos tablas por `San Juan` y el programa une dos pueblos que están a cien leguas, mientras deja separados `San Juan` y `S. Joan`, que eran el mismo. Ninguno de los dos errores avisa. Usa identificadores propios y guarda los nombres en una tabla de variantes.
 
-**Resolver duplicados con la primera fila.** Cuando dos fuentes dan valores distintos para la misma unidad y fecha, quedarse con la que el archivo trae primero convierte el orden de carga en un supuesto historiográfico.
+**Resolver duplicados con la primera fila.** Una revisita dice 410, una relación dice 455 y tu programa se queda con la que venía arriba en el archivo. Acabas de decidir una cuestión historiográfica según el orden de carga. Conserva las dos, con su fuente, y escribe la regla con la que eliges.
 
-**Interpolar y contar lo interpolado.** Rellenar años puede ser útil para dibujar. Usar esos años como observaciones infla el tamaño muestral y suprime la variación que interesaba.
+**Interpolar y contar lo interpolado.** Tienes 1575 y 1625, trazas una recta y generas 49 años intermedios. Para dibujar, bien. Pero esos 49 puntos los inventó la recta: si los usas como datos, el programa creerá que sabe mucho y no encontrará ninguna crisis de tres años, porque las borraste.
 
-**Promediar tasas entre unidades de tamaños distintos.** La tasa regional se calcula sumando numeradores y denominadores. El promedio simple de tasas responde otra pregunta, la del repartimiento típico, que rara vez es la que se quería.
+**Promediar tasas entre unidades de tamaños distintos.** Un pueblo de 900 con 10 % de reservados y otro de 100 con 40 % no suman una región con 25 %, sino con 13 %. Para la tasa del conjunto se suman los numeradores por un lado y los denominadores por otro.
 
-**Leer resultados de unidades como resultados de personas.** «Los pueblos con más mita perdieron más tributarios» no implica «los mitayos murieron más». Entre ambas frases están la migración, el cambio de categoría y la falacia ecológica.
+**Leer resultados de unidades como resultados de personas.** «Los pueblos con más mita perdieron más tributarios» no quiere decir «los mitayos murieron más». Puede que se fueran, o que cambiaran de categoría. Saltar de la primera frase a la segunda se llama *falacia ecológica*: atribuir a los individuos lo que solo se observó en el grupo.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Vuelve mentalmente al titular del 11 % de recuperación. Ahora eres la persona del equipo que levanta la mano antes de que se publique; fíjate si tienes los argumentos para estas seis preguntas:
 
 1. ¿Por qué en un panel histórico la identidad de la unidad es una hipótesis? Da un ejemplo andino.
 2. Escribe la descomposición del cambio de una media cuando hay salidas y explica cada término en una frase.

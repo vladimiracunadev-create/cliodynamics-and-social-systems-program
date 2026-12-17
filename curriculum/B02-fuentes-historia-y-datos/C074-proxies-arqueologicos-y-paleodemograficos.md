@@ -35,11 +35,11 @@ Las cuatro predicen menos puntos en el gráfico. Solo la primera es una caída r
 
 ## 🎯 Propósito
 
-Todo lo que hemos aprendido en el bloque supone que alguien escribió, o anudó, o declaró ante alguien que escribía. Para la mayor parte de la historia humana, y para muchas regiones hasta fechas recientes, no hay padrón que criticar. Quedan basurales, casas, andenes, entierros, carbones de fogones y granos de polen. Con esos materiales la arqueología y la paleodemografía construyen **proxies**: magnitudes observables que se espera covaríen con la población y que se usan en su lugar.
+Mira cuánto trabajo hizo en el caso de apertura una sola columna de números: un gráfico con un tramo bajo, y cuatro historias distintas capaces de dibujarlo. Todo lo que has aprendido en este bloque suponía que alguien escribió, o anudó, o declaró ante un escribano. Para la mayor parte de la historia humana, y para muchas regiones hasta tiempos recientes, no hay padrón que criticar. Quedan basurales, casas, andenes, entierros, carbones de fogones y granos de polen. La pregunta de la clase es qué se puede decir de la población con esos restos.
 
-La decisión de investigación que esta clase habilita es **juzgar qué afirmación demográfica soporta un proxy determinado**. Entre «hubo gente aquí», «hubo más actividad registrable aquí en este siglo que en el anterior», «la población creció» y «la población pasó de 40.000 a 90.000 personas» hay una escalera de compromisos inferenciales. Cada peldaño exige supuestos adicionales sobre producción de restos, conservación, muestreo y datación. Un cliodinamista suele recibir el resultado ya subido al último peldaño, en forma de una columna llamada `población`, y necesita saber bajarlo.
+Con ellos se construyen **proxies**: cosas que sí podemos medir y que se espera que suban y bajen junto con la población, así que se usan en su lugar. Un proxy no es malo por ser indirecto. Lo que importa es cuánto se le puede pedir, y la clase te da un modo de decidirlo.
 
-El caso conductor del bloque da la motivación. Todas las estimaciones de la caída demográfica andina tienen un problema de denominador: cuánta gente había *antes* del primer conteo colonial. Las fuentes escritas trabajan hacia atrás con factores supuestos ([C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md)). La arqueología ofrece, en principio, un camino independiente que trabaja hacia adelante, con asentamientos, superficies ocupadas y fechas. Esta clase examina cuánto puede cumplir esa promesa, con especial atención al proxy que más se ha extendido en los últimos años, la distribución sumada de probabilidades de fechas de radiocarbono, y a la región andina, incluida su parte chilena, que ha sido protagonista de ese debate desde sus comienzos.
+Hay otra razón para estudiarlo ahora. Cualquier estimación de la caída demográfica andina necesita un denominador, cuánta gente había antes del primer conteo colonial, y las fuentes escritas lo calculan hacia atrás con factores supuestos, como viste en [C007](../B02-fuentes-historia-y-datos/C007-fuentes-primarias-y-secundarias.md). La arqueología ofrece, en principio, un camino independiente que va hacia adelante, con asentamientos, superficies ocupadas y fechas. Veremos cuánto cumple esa promesa, con atención especial al proxy que más se ha extendido en los últimos años, la suma de fechas de radiocarbono, y a la región andina, que incluye la parte chilena y ha sido protagonista de este debate desde sus comienzos. Antes necesitas un instrumento: la escalera de compromisos que se describe en el Desarrollo, que te permitirá escribir cada frase de resultados en el peldaño que la evidencia aguanta y no en el siguiente.
 
 ## 📋 Resultados de aprendizaje
 
@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Proxy.** Variable observable usada en lugar de otra que no puede observarse. *Definición operacional:* se escribe la función de enlace supuesta entre ambas y los factores que deben permanecer constantes para que el enlace se mantenga. *Contraejemplo:* el número de publicaciones arqueológicas sobre una región no es un proxy de su población pasada, aunque pueda correlacionarse con el recuento de fechas, porque su relación causal es con la investigación presente.
+**Proxy.** Es algo que puedes observar y que usas en lugar de lo que no puedes observar. Nadie vio a la gente de un valle hace tres mil años, pero sí podemos contar los carbones de fogón que dejó. Para que sirva, hay que escribir qué función los une (más gente, más fogones) y cuáles condiciones tendrían que mantenerse constantes para que esa función valga. No cualquier cosa que se correlacione sirve: el número de artículos publicados sobre una región puede seguir de cerca al número de fechas disponibles y no tiene nada que ver con cuánta gente vivió allí, porque su causa está en la investigación de hoy.
 
-**Tafonomía.** Conjunto de procesos que transforman, conservan o destruyen los restos entre su producción y su hallazgo. *Definición operacional:* probabilidad de que un resto producido en el tiempo $t$ siga disponible para ser hallado hoy, como función de $t$, del material y del ambiente. *Contraejemplo:* que un equipo decida no datar contextos históricos es sesgo de investigación; no es tafonomía, porque el resto sigue ahí.
+**Tafonomía.** Es el estudio de lo que les pasa a los restos entre el momento en que se producen y el momento en que alguien los encuentra: se pudren, se entierran, los arrastra un aluvión, los destruye una carretera. Una manera práctica de pensarla es una probabilidad: de cada cien carbones dejados hace tres mil años, ¿cuántos siguen disponibles hoy? Depende de la antigüedad, del material y del lugar. Ojo con no confundirla con la elección de los arqueólogos: si un equipo decide no datar contextos históricos, eso es sesgo de investigación, porque los restos siguen ahí.
 
-**Distribución sumada de probabilidades (SPD).** Curva que se obtiene calibrando cada fecha radiocarbónica, lo que produce una distribución de probabilidad en años calendario, y sumando las distribuciones de todas las fechas. *Definición operacional:* se especifican curva de calibración, regla de agrupación de fechas por sitio y fase, y tratamiento de la normalización. *Contraejemplo:* un histograma de los puntos medios de fechas sin calibrar no es una SPD y hereda distorsiones distintas.
+**Distribución sumada de probabilidades (SPD).** Es una curva que se arma así. A cada fecha de radiocarbono, que es una edad con su margen de error, se la convierte en años calendario mediante una *calibración*, y esa conversión no entrega un año sino una distribución de probabilidad: «lo más probable es entre tal y tal siglo». Luego se suman todas esas distribuciones. Al leer una SPD pregunta siempre qué curva de calibración se usó, cómo se agruparon las fechas del mismo sitio y cómo se normalizó. Un simple histograma de fechas sin calibrar no es una SPD y tiene otros defectos.
 
-**Intensidad de muestreo.** Cantidad de esfuerzo de búsqueda y datación dedicada a una región, periodo o tipo de sitio. *Definición operacional:* se aproxima con número de proyectos, superficie prospectada o fechas por sitio, desagregados por periodo. *Contraejemplo:* un aumento de fechas debido a que un solo alero rocoso recibió sesenta dataciones es un cambio de intensidad en un sitio, no un aumento de ocupación regional.
+**Intensidad de muestreo.** Es cuánto esfuerzo de búsqueda y de datación se ha puesto en una región, un periodo o un tipo de sitio. Se aproxima contando proyectos, superficie prospectada o fechas por sitio, separados por periodo. Es el gran confusor de las curvas de fechas: si un solo alero rocoso recibió sesenta dataciones, eso no es un aumento de la ocupación regional, sino un cambio de interés en un sitio.
 
-**Paradoja osteológica.** Conjunto de razones por las que la salud y la mortalidad de una población viva no pueden leerse directamente de los esqueletos de sus muertos. *Definición operacional:* se consideran explícitamente la no estacionariedad demográfica, la mortalidad selectiva y la heterogeneidad en el riesgo de morir (Wood et al., 1992). *Contraejemplo:* concluir que un grupo era más sano porque sus esqueletos muestran menos lesiones ignora que los más frágiles pueden haber muerto antes de desarrollar lesión alguna.
+**Paradoja osteológica.** Parece natural que un cementerio con pocos esqueletos enfermos signifique una población sana. Pero los esqueletos son los muertos, no los vivos, y los más frágiles pueden haber muerto antes de que la enfermedad dejara huella en el hueso. Es la *paradoja osteológica*: la salud y la mortalidad de los vivos no pueden leerse directamente de los huesos de los muertos. Para razonar bien hay que tener presentes tres cosas: la población no está en equilibrio, los muertos fueron seleccionados por algo, y el riesgo de morir no era igual para todos (Wood et al., 1992).
 
-**Equifinalidad.** Situación en la que procesos distintos producen el mismo patrón observable. *Definición operacional:* se pueden construir al menos dos modelos generativos con conclusiones sustantivas diferentes que reproducen el dato dentro de su incertidumbre. *Contraejemplo:* dos explicaciones que predicen distinto para un segundo proxy disponible no son equifinales respecto del conjunto de la evidencia.
+**Equifinalidad.** Del latín: distintas causas, un mismo final. Es el nombre de lo que viste en el caso de apertura: cuatro historias muy diferentes entre sí que producen el mismo tramo bajo en la curva. Dos explicaciones son equifinales cuando cada una, con sus supuestos, reproduce el dato. Si una de ellas predice además algo distinto en un segundo proxy, y puedes mirarlo, ya no son equifinales respecto de toda la evidencia.
 
 ## 📖 Desarrollo
 
@@ -81,7 +81,7 @@ El radiocarbono aportó la tercera vía, la de «fechas como datos». Su atracti
 
 ### Mecanismo: la cadena entre una persona y un punto en la curva
 
-Escribamos la cadena como un modelo didáctico. Sea $P(t)$ la población de una región en el año $t$. El número esperado de fechas disponibles hoy para ese momento, $F(t)$, puede representarse como
+Antes de la escalera, la cadena. Piensa en lo que tiene que pasar para que una persona de hace tres mil años aparezca como un punto en tu gráfico: tiene que hacer fuego y dejar carbón, ese carbón tiene que sobrevivir, alguien tiene que excavar el lugar y alguien tiene que mandar la muestra al laboratorio. Cada eslabón puede variar con el tiempo. Escribámoslo como un modelo didáctico (una simplificación para pensar, no una descripción exacta). Sea $P(t)$ la población de una región en el año $t$. El número esperado de fechas disponibles hoy para ese momento, $F(t)$, puede representarse como
 
 $$
 F(t)=P(t)\cdot g(t)\cdot s(t)\cdot m(t),
@@ -91,33 +91,42 @@ donde $g(t)$ es la tasa de producción de material datable por persona, $s(t)$ l
 
 Ninguno de los tres factores tiene por qué serlo. La producción $g$ cambia con la sedentarización, la cerámica, la metalurgia o la sustitución de leña por otro combustible. La supervivencia $s$ tiende a disminuir con la antigüedad, de modo que incluso una población constante produciría una curva creciente hacia el presente; Todd Surovell y coautores propusieron un procedimiento para corregir esa pérdida usando un registro de depósitos geológicos datados (Surovell et al., 2009). El muestreo $m$ responde a preguntas de investigación, a obras de infraestructura que activan arqueología de rescate y a la fama de ciertos periodos.
 
+Para decidir qué decir con una curva así sirve una escalera de cuatro peldaños, cada uno más ambicioso que el anterior y por eso más caro en supuestos:
+
+1. «Hubo gente aquí»: hubo actividad humana que dejó restos datables.
+2. «Hubo más (o menos) actividad registrable en este siglo que en el anterior»: un cambio relativo de actividad, que exige controlar muestreo y conservación.
+3. «La población creció (o cayó)»: un cambio de población, que exige además separar lo que cada persona producía y apoyarse en otros proxies con sesgos distintos.
+4. «La población pasó de 40.000 a 90.000 personas»: un número de personas, que exige una escala externa, algún momento en que se conozca la población por otra vía.
+
+La destreza que se busca es bajar de peldaño. Quien consume series ya hechas suele recibir el resultado subido al último, en una columna llamada `población`, y le toca preguntarse en cuál de los cuatro lo dejó realmente la evidencia. La cadena de supuestos anterior es el mapa de qué se va sumando al subir, y el diagrama siguiente la dibuja con la escalera al final.
+
 ```mermaid
 flowchart TD
-    A[Poblacion en el ano t] --> B[Actividad que produce material datable]
-    T[Tecnologia y modo de vida] --> B
-    B --> C[Restos depositados]
-    C --> D[Restos que sobreviven]
-    G[Clima, geomorfologia, antiguedad] --> D
-    D --> E[Restos hallados y datados]
-    I[Intereses, presupuesto, rescate] --> E
-    E --> F[Edades radiocarbonicas]
-    F --> H[Calibracion]
-    K[Forma de la curva de calibracion] --> H
-    H --> J[Curva sumada]
-    J --> L{Lectura}
-    L -->|Peldano 1| M[Hubo actividad datable]
-    L -->|Peldano 2, con controles| N[Cambio relativo de actividad]
-    L -->|Peldano 3, con otros proxies| O[Cambio de poblacion]
-    L -->|Peldano 4, con escala externa| P[Numero de personas]
+    A["Población en el año t"] --> B["Actividad que produce material datable"]
+    T["Tecnología y modo de vida"] --> B
+    B --> C["Restos depositados"]
+    C --> D["Restos que sobreviven"]
+    G["Clima, geomorfología, antigüedad"] --> D
+    D --> E["Restos hallados y datados"]
+    I["Intereses, presupuesto, rescate"] --> E
+    E --> F["Edades radiocarbónicas"]
+    F --> H["Calibración"]
+    K["Forma de la curva de calibración"] --> H
+    H --> J["Curva sumada"]
+    J --> L{"Lectura"}
+    L -->|Peldaño 1| M["Hubo actividad datable"]
+    L -->|Peldaño 2, con controles| N["Cambio relativo de actividad"]
+    L -->|Peldaño 3, con otros proxies| O["Cambio de población"]
+    L -->|Peldaño 4, con escala externa| P["Número de personas"]
 ```
 
-Los cuatro nodos finales son la escalera del propósito de la clase. Los tres primeros peldaños son alcanzables con esfuerzo creciente. El cuarto requiere una escala externa, algún momento en que se conozca la población por otra vía, y hereda la incertidumbre de ese anclaje.
+Los cuatro nodos finales son la escalera. Los tres primeros peldaños son alcanzables con esfuerzo creciente. El cuarto requiere una escala externa, algún momento en que se conozca la población por otra vía, y hereda la incertidumbre de ese anclaje.
 
 ### Medición: cómo se construye y cómo engaña una curva sumada
 
-Una medición de radiocarbono no entrega una fecha calendario. Entrega una edad radiocarbónica con su error, que se convierte en años calendario mediante una curva de calibración construida con materiales de edad conocida. Para el hemisferio sur, que es el pertinente para la mayor parte de los Andes, la referencia vigente en buena parte de la literatura reciente es SHCal20 (Hogg et al., 2020), con la complicación de que en zonas tropicales y andinas septentrionales puede ser necesario considerar mezcla con la curva del hemisferio norte, y de que los materiales marinos, abundantes en la costa del Pacífico, requieren correcciones por efecto reservorio.
+Una medición de radiocarbono no entrega una fecha calendario. Mide cuánto carbono-14 queda en una muestra orgánica, lo que da una edad radiocarbónica con su error, y esa edad se convierte en años calendario mediante una curva de calibración construida con materiales de edad conocida. Para el hemisferio sur, que es el pertinente para la mayor parte de los Andes, la referencia vigente en buena parte de la literatura reciente es SHCal20 (Hogg et al., 2020), con la complicación de que en zonas tropicales y andinas septentrionales puede ser necesario considerar mezcla con la curva del hemisferio norte, y de que los materiales marinos, abundantes en la costa del Pacífico, requieren correcciones por efecto reservorio.
 
-La curva de calibración no es una recta. Tiene mesetas, tramos en que edades radiocarbónicas muy parecidas corresponden a un intervalo calendario amplio, y pendientes abruptas. Al sumar fechas calibradas, esa forma se imprime en el resultado: aparecen picos y valles que proceden del método. Alan Williams revisó sistemáticamente los problemas de construcción de estas curvas, incluidos tamaño muestral, agrupación y efectos de calibración, y propuso estándares mínimos (Williams, 2012).
+La curva de calibración no es una recta, porque la cantidad de carbono-14 en la atmósfera ha variado. Tiene mesetas, tramos en que edades radiocarbónicas muy parecidas corresponden a un intervalo calendario amplio, y pendientes abruptas. Al sumar fechas calibradas, esa forma se imprime en el resultado: aparecen picos y valles que proceden del método. Alan Williams revisó sistemáticamente los problemas de construcción de estas curvas, incluidos tamaño muestral, agrupación y efectos de calibración, y propuso estándares mínimos (Williams, 2012).
 
 La crítica se puede llevar más lejos con simulación. Daniel Contreras y John Meadows generaron poblaciones con trayectorias conocidas, simularon a partir de ellas conjuntos realistas de fechas y compararon las curvas sumadas resultantes con la verdad: fluctuaciones demográficas reales podían pasar inadvertidas y fluctuaciones aparentes podían surgir sin contrapartida (Contreras y Meadows, 2014). Ese diseño, simular con verdad conocida y ver qué recupera el método, es el que replicaremos en miniatura en la práctica.
 
@@ -237,15 +246,15 @@ Con ambas correcciones, el índice oscila alrededor de 1, con la variación que 
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que el registro arqueológico contiene información sobre cambios grandes en la presencia y la intensidad de la actividad humana. La diferencia entre una región sin ocupación conocida tras prospección intensiva y la misma región con cientos de aldeas no es un artefacto tafonómico. También está establecido que el recuento de fechas, sin controles, confunde población con conservación, muestreo y calibración; esto lo señalaron sus propios promotores desde el comienzo.
+Lo más sólido es lo más grueso. El registro arqueológico contiene información real sobre cambios grandes en la presencia y la intensidad de la actividad humana: una región sin ocupación conocida después de una prospección intensiva no es lo mismo que la misma región con cientos de aldeas, y esa diferencia no es un artefacto de conservación. También está establecido que contar fechas sin controles mezcla población con conservación, muestreo y calibración. Lo advirtieron los propios impulsores del método desde el comienzo.
 
-**Sostiene moderadamente** que curvas construidas con muestras grandes, agrupación adecuada, pruebas contra modelos nulos y corroboración por otros proxies pueden identificar auges y caídas regionales de varios siglos. La confianza aumenta cuando el mismo patrón aparece en superficie ocupada o en registros paleoambientales, cuyos sesgos son distintos.
+Un escalón más abajo hay resultados que dependen de cómo se haga. Las curvas armadas con muestras grandes, fechas bien agrupadas, pruebas contra modelos nulos y confirmación por otros proxies pueden identificar auges y caídas regionales de varios siglos. La confianza sube cuando el mismo patrón aparece en superficie ocupada o en registros paleoambientales, que fallan por razones distintas.
 
-**Es materia de debate** el uso de curvas sumadas como serie de población para alimentar modelos dinámicos. Los defensores argumentan que es la única fuente comparable a escala de milenios y continentes, que los métodos de prueba han mejorado sustancialmente y que errores locales tienden a compensarse en compilaciones grandes. Los críticos responden que varios sesgos no se compensan porque están correlacionados entre regiones, como la pérdida con la antigüedad o la preferencia por ciertos periodos; que la función que une actividad datable y personas cambia precisamente con las transiciones que se quieren explicar; y que la capacidad de ajustar modelos sofisticados a estas series puede exceder lo que las series saben. Ambas posiciones están representadas en la literatura citada en esta clase, y un estudiante debería poder defender cualquiera de las dos durante diez minutos.
+Lo que está de verdad disputado es usar la curva sumada como si fuera una serie de población para alimentar modelos dinámicos. Los defensores dicen que es la única fuente comparable a escala de milenios y continentes, que las pruebas estadísticas han mejorado mucho y que los errores locales tienden a compensarse en compilaciones grandes. Los críticos responden que varios sesgos no se compensan porque se repiten en todas partes (los restos viejos se pierden en todas las regiones, y ciertos periodos son populares en todas las universidades), que la relación entre actividad datable y personas cambia justo con las transiciones que se quieren explicar, y que con series así se pueden ajustar modelos más sofisticados de lo que las series saben. Ambas posiciones están representadas en la literatura de esta clase; deberías poder defender cualquiera de las dos por diez minutos.
 
-**También se debate** la lectura de la paleodemografía esquelética en términos de fecundidad y salud. Los patrones de composición por edades son reales en las muestras; su interpretación está expuesta a sesgos de enterramiento, de conservación de huesos infantiles y a los problemas formulados como paradoja osteológica.
+También se discute cómo leer la composición por edades de los cementerios en términos de fecundidad y salud. Los patrones son reales en las muestras. Su interpretación choca con sesgos de enterramiento, con que los huesos infantiles se conservan peor y con los problemas de la paradoja osteológica.
 
-**No sostiene** cifras absolutas de población derivadas solo de fechas. No sostiene que un valle en la curva sea un colapso, ni que su coincidencia con un evento climático establezca causalidad, sobre todo cuando el clima afecta también a la conservación de los sitios. Y no sostiene, para el caso conductor, que la arqueología pueda hoy dirimir por sí sola entre las estimaciones altas y bajas de la población andina de comienzos del siglo XVI. Lo que puede hacer es acotar, valle por valle, qué estimaciones son difíciles de conciliar con lo que se ve en el terreno.
+Queda lo que no se puede decir. No hay cifras absolutas de población que salgan solo de fechas. Un valle en la curva no es un colapso, y que coincida con un evento climático no prueba que el clima lo causó, sobre todo porque el clima también cambia la conservación de los sitios. Y, para el caso conductor, la arqueología hoy no puede por sí sola decidir entre las estimaciones altas y bajas de la población andina de comienzos del siglo XVI. Lo que sí puede hacer es acotar, valle por valle, qué estimaciones son difíciles de conciliar con lo que se ve en el terreno.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -257,7 +266,7 @@ Hay por último una dimensión ética que forma parte del método. Los cementeri
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de cuatro): triangular un valle.** Cada grupo recibe del docente un expediente ficticio sobre un valle en tres periodos, con cuatro hojas: recuento de fechas por periodo con inventario de proyectos; superficie ocupada según prospección, con una nota sobre resolución cerámica; composición por edades de tres cementerios; y un resumen de un testigo de sedimento con carbón y polen. Cada integrante adopta un proxy y prepara en 30 minutos la versión más fuerte de la historia demográfica que ese proxy sugiere por sí solo. En los siguientes 45 minutos el grupo confronta las cuatro historias, identifica para cada discrepancia qué factor de la cadena podría producirla y construye una tabla de compatibilidad. Los últimos 45 minutos se dedican a redactar un informe de una página con cuatro apartados, uno por peldaño, donde se diga qué se afirma en cada uno, con qué evidencia, y en qué peldaño se detiene el grupo y por qué.
+**Taller: triangular un valle.** Inventa un expediente ficticio sobre un valle en tres periodos, con cuatro hojas: el recuento de fechas por periodo con un inventario de proyectos; la superficie ocupada según prospección, con una nota sobre la resolución de la cerámica; la composición por edades de tres cementerios; y el resumen de un testigo de sedimento con carbón y polen. Haz los números de modo que no todos cuenten la misma historia. Luego ponte, uno por uno, en el lugar de cada proxy y escribe la versión más fuerte de la historia demográfica que ese proxy sugiere por sí solo. Confronta después tus cuatro historias: para cada discrepancia identifica qué factor de la cadena podría producirla y arma una tabla de compatibilidad. Cierra con un informe de una página con cuatro apartados, uno por peldaño, que diga qué se afirma en cada uno, con qué evidencia, y en qué peldaño te detienes y por qué. Si lo haces con otras personas, repártanse los proxies y que cada una defienda el suyo ante las demás.
 
 **Ejercicio 1 (básico).** Indica qué factor de $F=P\cdot g\cdot s\cdot m$ altera principalmente cada situación: (a) una autopista nueva motiva cuarenta excavaciones de rescate; (b) la adopción de la metalurgia aumenta el uso de carbón; (c) un río erosiona las terrazas bajas; (d) un proyecto internacional se concentra en el periodo formativo.
 
@@ -306,21 +315,21 @@ Primer mecanismo: la aridez, o las transiciones hidrológicas asociadas, altera 
 
 ## ⚠️ Errores frecuentes
 
-**Rotular el eje vertical «población».** Lo que se graficó es probabilidad sumada, número de fechas o hectáreas. El rótulo debe decir lo que se midió, y el paso a personas debe aparecer como inferencia en el texto.
+**Rotular el eje vertical «población».** Lo que graficaste es probabilidad sumada, número de fechas o hectáreas. Escríbelo así en el eje. El paso a personas es una inferencia y va en el texto, con sus supuestos.
 
-**Interpretar cada pico y cada valle.** Con muestras finitas y una curva de calibración irregular, parte del relieve es ruido o artefacto. Solo se interpretan rasgos que superan una prueba contra simulaciones con el mismo tamaño muestral.
+**Interpretar cada pico y cada valle.** La curva de calibración tiene mesetas y tramos abruptos, y con pocas fechas el azar dibuja relieve. Si interpretas todo, interpretarás ruido. Se explican solo los rasgos que superan una prueba contra curvas simuladas con el mismo número de fechas.
 
-**Corregir por tafonomía y declararse satisfecho.** La corrección atiende a $s$ y deja intactos $g$ y $m$. Además depende de una tasa que puede estar mal, y la práctica mostró cuánto cambia la historia con una tasa equivocada.
+**Corregir por tafonomía y declararse satisfecho.** La práctica mostró que, si corriges la pérdida y dejas sin corregir el muestreo, aparece una «revolución demográfica» justo donde cambió el interés de los arqueólogos. Y la corrección misma depende de una tasa que puede estar mal, con consecuencias que viste en la última columna de la tabla.
 
-**Sumar regiones con regímenes de conservación distintos.** El agregado mezcla desierto, ciudad y bosque húmedo en proporciones que dependen de la compilación. Se estratifica primero.
+**Sumar regiones con regímenes de conservación distintos.** Un desierto, una ciudad y un bosque húmedo no pierden sus restos al mismo ritmo, y el agregado mezcla esos mundos en las proporciones que dejó la compilación. Primero se separa por zona, luego se compara.
 
-**Leer esqueletos como muestras aleatorias de los vivos.** Quién murió, quién fue enterrado allí, qué huesos sobrevivieron y qué parte se excavó son cuatro filtros sucesivos.
+**Leer esqueletos como muestras aleatorias de los vivos.** Hasta que llegó un esqueleto al laboratorio hubo cuatro filtros: quién murió, quién fue enterrado en ese lugar, qué huesos sobrevivieron y qué parte del cementerio se excavó.
 
-**Usar un proxy para validar una variable construida con ese proxy.** Si una estimación histórica de población se basó en superficie de asentamientos, su correlación con la superficie de asentamientos no confirma nada. Se traza la procedencia de ambas columnas antes de correlacionar.
+**Usar un proxy para validar una variable construida con ese proxy.** Si alguien estimó la población de una época a partir de la superficie de los asentamientos, la correlación entre esa población y la superficie de los asentamientos es automática. Antes de correlacionar dos columnas, averigua de qué restos salió cada una.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Alguien te muestra una curva con un gran pico y una leyenda que dice «explosión demográfica». Antes de contestarle, comprueba si puedes responder con la clase cerrada:
 
 1. ¿Qué debe suponerse constante para leer un recuento de fechas como un índice de población?
 2. ¿Por qué una población constante puede producir una curva sumada creciente hacia el presente?
