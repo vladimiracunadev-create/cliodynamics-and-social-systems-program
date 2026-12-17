@@ -19,6 +19,7 @@ def check(c):
     if not re.search(r"Estado de la evidencia:\*\* `(ROBUSTA|MODERADA|DEBATIDA|EXPLORATORIA|METODO)`", t): e.append("sin etiqueta de evidencia")
     if "```mermaid" not in t: e.append("sin diagrama mermaid")
     if t.count("<details>") < 3 or t.count("<details>") != t.count("</details>"): e.append("soluciones <details> insuficientes o mal cerradas")
+    if re.search(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", t): e.append("carácter de control invisible (una barra invertida mal escapada rompe fórmulas como \\beta)")
     paras = [x.strip() for x in prose.split("\n\n") if len(x.split()) > 25]
     if len(paras) != len(set(paras)): e.append("párrafos duplicados")
     refs = re.findall(r"^- .+\(\d{3,4}[a-z]?\)\. \*[^*]+\*", prose.split("## 📗 Lecturas y fuentes")[-1], re.M)
