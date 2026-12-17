@@ -57,15 +57,15 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Norma social.** En la definición de Cristina Bicchieri, una regla de conducta que una persona prefiere seguir a condición de creer que suficientes otros la siguen y de creer que suficientes otros esperan que ella la siga, pudiendo sancionar su incumplimiento (Bicchieri, 2006). *Definición operacional:* se miden por separado expectativas empíricas y normativas, y la conducta responde a manipularlas. *Contraejemplo:* que todos usen paraguas cuando llueve es una regularidad; nadie condiciona su paraguas a lo que hagan los demás.
+**Norma social.** Es una regla de conducta que una persona sigue con una condición: que crea que suficientes otros también la siguen y que crea que esperan que ella la siga, con posibilidad de sanción si no lo hace. Así la define Cristina Bicchieri (2006). Para saber si algo es una norma y no solo una costumbre, se miden por separado qué cree la persona que hace la gente (expectativas empíricas) y qué cree que la gente espera de ella (expectativas normativas), y se comprueba que su conducta cambia cuando se manipulan esas creencias. Que todos usen paraguas cuando llueve es una regularidad, no una norma: nadie condiciona su paraguas a lo que hagan los demás.
 
-**Cooperación condicional.** Disposición a contribuir más a un bien común cuanto más contribuyen los otros. *Definición operacional:* en un diseño que pide la contribución propia para cada posible contribución media ajena, la función es creciente. *Contraejemplo:* quien dona lo mismo hagan lo que hagan los demás es cooperador incondicional, y su conducta no transmite el deterioro.
+**Cooperación condicional.** Es la disposición a contribuir más a un bien común cuanto más contribuyen los otros: «si tú pones, yo pongo». En un experimento se detecta pidiendo a cada persona cuánto pondría para cada posible contribución media del resto; si la respuesta crece al subir la media, es condicional. Quien dona lo mismo hagan lo que hagan los demás es un cooperador incondicional, y justamente por eso no transmite el deterioro: no se contagia de los otros.
 
-**Castigo altruista y castigo antisocial.** El primero es sancionar, con costo propio y sin ganancia material, a quien contribuye poco; el segundo, sancionar a quien contribuye igual o más que uno. *Definición operacional:* se clasifica cada acto de castigo según la contribución relativa del castigado. *Contraejemplo:* una multa impuesta por un funcionario pagado para ello no es castigo altruista.
+**Castigo altruista y castigo antisocial.** Son dos caras de sancionar a otros a costa propia. El castigo altruista castiga, pagando un costo y sin ganar nada material, a quien contribuye poco al bien común. El antisocial castiga a quien contribuye igual o más que uno, como un vecino que hostiga a quien organiza la limpieza del canal. Para clasificar cada acto se compara la contribución del castigador con la del castigado. Una multa impuesta por un funcionario pagado para eso no es castigo altruista, porque nadie paga un costo personal por ponerla.
 
-**Umbral de participación.** Número o proporción de otros que deben adoptar una conducta para que una persona dada la adopte. *Definición operacional:* se caracteriza a la población por la distribución de esos umbrales, en la línea de Granovetter (1978). *Contraejemplo:* si cada persona decide solo según el precio, sin mirar a los demás, no hay umbrales sociales y el agregado responde de forma continua.
+**Umbral de participación.** Es cuántos otros (en número o en proporción) tienen que haber adoptado una conducta para que una persona determinada la adopte. Cada quien tiene el suyo: algunos se sumarían a un disturbio al ver a tres personas, otros solo si ya hay mil. Se describe a toda la población por la distribución de sus umbrales, siguiendo a Granovetter (1978). Si cada persona decidiera solo según el precio, sin mirar a nadie, no habría umbrales sociales y el agregado respondería gradualmente en vez de saltar.
 
-**Confianza generalizada.** Expectativa de que personas desconocidas no se aprovecharán de uno cuando tengan la oportunidad. *Definición operacional:* conducta en situaciones donde depositar algo de valor en un desconocido es costoso si falla; las preguntas de encuesta son un indicador, con problemas conocidos. *Contraejemplo:* cumplir un contrato porque existe un juez eficaz y barato es compatible con muy poca confianza en la contraparte.
+**Confianza generalizada.** Es la expectativa de que personas desconocidas no se aprovecharán de uno cuando tengan la ocasión. Se observa en conductas como entregar algo valioso a un desconocido cuando perderlo sería costoso, y también con preguntas de encuesta, que tienen problemas conocidos. No hay que confundirla con cumplir un contrato porque existe un juez eficaz y barato: eso es compatible con muy poca confianza en la contraparte.
 
 ## 📖 Desarrollo
 
@@ -95,9 +95,9 @@ $$
 r_{t+1}=F(r_t),
 $$
 
-y los equilibrios son los puntos fijos $r=F(r)$. Un equilibrio es estable si $F$ cruza la diagonal con pendiente menor que uno e inestable si la cruza con pendiente mayor que uno. Con una $F$ en forma de S puede haber tres: uno bajo estable, uno intermedio inestable y uno alto estable.
+y los equilibrios son los puntos fijos $r=F(r)$, esto es, los niveles de participación que, una vez alcanzados, ya no cambian. Un equilibrio es estable (el sistema vuelve a él si se lo perturba un poco) si $F$ cruza la diagonal con pendiente menor que uno, e inestable (cualquier empujón lo aleja) si la cruza con pendiente mayor que uno. Con una $F$ en forma de S puede haber tres: uno bajo estable, uno intermedio inestable y uno alto estable.
 
-De ahí salen tres consecuencias que la historia social conoce bien. La primera: **el agregado no revela las preferencias**; dos poblaciones con distribuciones de umbrales casi idénticas pueden terminar una en calma y otra en rebelión. La segunda: cambios pequeños y graduales pueden eliminar el equilibrio bajo y producir un salto, que es la bifurcación de pliegue estudiada en [C052](../B09-dinamica-de-sistemas-y-simulacion/C052-no-linealidad-bifurcacion-y-caos.md). La tercera: **histéresis**, porque revertir la causa que provocó el salto no devuelve al sistema a su estado anterior.
+De ahí salen tres consecuencias que la historia social conoce bien. La primera: **el agregado no revela las preferencias**; dos poblaciones con distribuciones de umbrales casi idénticas pueden terminar una en calma y otra en rebelión. La segunda: cambios pequeños y graduales pueden eliminar el equilibrio bajo y producir un salto, que es la bifurcación de pliegue, el punto en que un equilibrio estable desaparece de golpe, estudiada en [C052](../B09-dinamica-de-sistemas-y-simulacion/C052-no-linealidad-bifurcacion-y-caos.md). La tercera: **histéresis**, que significa que el sistema «recuerda» el camino recorrido: revertir la causa que provocó el salto no devuelve al sistema a su estado anterior.
 
 ```mermaid
 flowchart TD
@@ -236,15 +236,15 @@ Lee la salida en orden. Alrededor de un tercio de las ciudades se estabiliza cer
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Tiene apoyo sólido** que, en juegos de bienes públicos, muchas personas cooperan de manera condicional, que la cooperación tiende a decaer con la repetición en ausencia de instituciones y que la posibilidad de sancionar puede sostenerla. Está igualmente bien documentado que el efecto de la sanción depende del contexto, incluido el castigo antisocial.
+Lo más sólido viene de los juegos de bienes públicos, repetidos en muchos laboratorios: muchas personas cooperan de manera condicional, la cooperación tiende a decaer con la repetición cuando no hay instituciones, y la posibilidad de sancionar puede sostenerla. Está igual de bien documentado que el efecto de la sanción depende del contexto, hasta el punto de producir castigo antisocial donde las normas cívicas son débiles.
 
-**Tiene apoyo moderado** que los rasgos institucionales identificados por Ostrom se asocian con la persistencia de sistemas de uso común. La evidencia proviene en gran parte de estudios de caso comparados, con riesgos de selección y de codificación a la luz del resultado.
+Con menos firmeza podemos decir que los rasgos institucionales identificados por Ostrom se asocian con la persistencia de sistemas de uso común. La evidencia sale en gran parte de estudios de caso comparados, con riesgos de selección y de codificación a la luz del resultado.
 
-**Es sólida como lógica y débil como estimación** la teoría de umbrales. Sabemos qué se sigue de una distribución de umbrales. Casi nunca conocemos la distribución antes de un episodio real, de modo que el modelo explica bien después y predice mal antes.
+La teoría de umbrales tiene un estatus curioso: es sólida como lógica y débil como estimación. Sabemos qué se sigue de cualquier distribución de umbrales, pero casi nunca conocemos esa distribución antes de un episodio real, de modo que el modelo explica bien después y predice mal antes.
 
-**Está en disputa** la relevancia externa del castigo altruista de laboratorio y el poder explicativo del capital social como tradición de larga duración. También se disputa cuánto de la covariación entre confianza y buen gobierno va en cada dirección.
+Se disputan varias cosas. Una es la relevancia fuera del laboratorio del castigo altruista. Otra es el poder explicativo del capital social como tradición de larga duración. Y otra es cuánto de la covariación entre confianza y buen gobierno va en cada dirección: ¿la confianza produce buen gobierno, o el buen gobierno produce confianza?
 
-**No sostiene** que todo incumplimiento masivo sea un fallo de cooperación que deba corregirse. La desobediencia civil, la huelga o el boicot a una institución injusta son también cooperación, entre quienes desobedecen. Un modelo que codifica obediencia como «cooperar» ha introducido un juicio político en el nombre de la variable. **Tampoco sostiene** que la solución general sea más castigo, ni que las sociedades con baja confianza medida tengan un defecto cultural: la desconfianza puede ser una inferencia correcta acerca de instituciones que han fallado o abusado.
+Hay un límite al que conviene prestar atención. No todo incumplimiento masivo es un fallo de cooperación que deba corregirse: la desobediencia civil, la huelga o el boicot a una institución injusta son también cooperación, entre quienes desobedecen. Un modelo que codifica obediencia como «cooperar» ha metido un juicio político en el nombre de la variable. Tampoco se sigue que la solución general sea más castigo, ni que las sociedades con baja confianza medida tengan un defecto cultural: la desconfianza puede ser una inferencia correcta acerca de instituciones que han fallado o abusado.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -305,9 +305,9 @@ La ecuación es $r=3r^2-2r^3$, es decir $2r^3-3r^2+r=0$, que factoriza como $r(2
 
 ## ⚠️ Errores frecuentes
 
-**Explicar el colapso con su propio nombre.** «Dejaron de cooperar porque se perdió la confianza», sin medición independiente de la confianza, es una tautología.
+**Explicar el colapso con su propio nombre.** «Dejaron de cooperar porque se perdió la confianza» es una tautología si la única señal de que se perdió la confianza es que dejaron de cooperar. Hace falta una medición de la confianza que sea independiente del desenlace.
 
-**Inferir valores desde equilibrios.** Una tasa alta de incumplimiento no prueba que la población valore poco cumplir. El ejemplo trabajado muestra a las mismas personas en 10 %, 25 % y 75 %.
+**Inferir valores desde equilibrios.** Una tasa alta de incumplimiento no prueba que la población valore poco cumplir: puede ser que el sistema haya caído al otro equilibrio. El ejemplo trabajado muestra a las mismas personas, con las mismas preferencias, en 10 %, 25 % y 75 %.
 
 **Suponer que revertir la causa revierte el efecto.** Con histéresis, deshacer el choque inicial puede no hacer nada, y una política evaluada solo por esa reversión parecerá inútil.
 

@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Difusión.** Proceso por el cual una innovación se comunica a través de ciertos canales, a lo largo del tiempo, entre los miembros de un sistema social, en la formulación clásica de Rogers (2003). *Definición operacional:* serie de unidades adoptantes fechadas, con un conjunto conocido de unidades que podían adoptar y alguna información sobre el contacto entre ellas. *Contraejemplo:* dos sociedades sin contacto que desarrollan independientemente fortificaciones en colina muestran convergencia, no difusión.
+**Difusión.** Es el proceso por el cual una novedad (un arma, una semilla, una costumbre) se comunica por ciertos canales, a lo largo del tiempo, entre los miembros de un sistema social; es la formulación clásica de Rogers (2003). Para poder hablar de difusión necesitas una serie de adoptantes con fechas, saber quiénes podían adoptar y tener alguna información sobre el contacto entre ellos. Se confunde con la convergencia: dos sociedades sin ningún contacto que levantan por separado fortificaciones en colinas muestran que el problema tiene la misma solución, no que una la copió de la otra.
 
-**Influencia externa e imitación.** Dos fuentes de adopción: la que no depende de cuántos han adoptado ya (un proveedor, un decreto, información general) y la que crece con la proporción de adoptantes (contacto, emulación, presión competitiva). Corresponden a los parámetros $p$ y $q$ del modelo de Bass (1969). *Definición operacional:* la tasa de adopción entre no adoptantes se descompone en un término constante y otro proporcional a la fracción adoptante. *Contraejemplo:* una adopción simultánea por orden de un emperador en todas sus provincias no estima un $q$ alto aunque la curva sea empinada.
+**Influencia externa e imitación.** Son las dos fuentes de adopción que separa el modelo de Bass (1969). La primera no depende de cuántos hayan adoptado ya: un proveedor que ofrece el producto, un decreto, una noticia general. La segunda crece con la proporción de adoptantes: contacto, emulación, la presión de no quedarse atrás. En el modelo se llaman $p$ y $q$, y para cada una se pregunta qué parte de la adopción de quienes aún no han adoptado es constante y qué parte aumenta con la fracción que ya adoptó. Cuidado con las curvas empinadas: si un emperador ordena la misma reforma en todas sus provincias a la vez, la adopción es simultánea, pero eso no revela una imitación fuerte.
 
-**Complejo militar-organizativo.** Conjunto de artefactos, habilidades, doctrina, logística y financiamiento que debe estar presente para que una técnica produzca su efecto. *Definición operacional:* lista de componentes cuya ausencia individual reduce sustancialmente la eficacia. *Contraejemplo:* poseer cañones tomados al enemigo, sin pólvora ni artilleros, es tener el artefacto sin el complejo.
+**Complejo militar-organizativo.** Es el paquete completo que hace falta para que una técnica rinda: el artefacto, pero también las habilidades, la doctrina, la logística y el dinero que lo sostienen. Piensa en el fusil sin pólvora, sin armeros y sin oficiales que sepan usarlo. Se identifica haciendo una lista de componentes y preguntando cuál, al faltar, reduce mucho la eficacia. Tomar cañones al enemigo sin pólvora ni artilleros es tener el artefacto sin el complejo.
 
-**Capacidad de adopción.** Facilidad con que un actor puede incorporar una innovación dados sus recursos financieros y sus rigideces organizativas. Horowitz distingue la intensidad financiera requerida y el capital organizativo necesario para cambiar (Horowitz, 2010). *Definición operacional:* se miden por separado el costo relativo al presupuesto del actor y el grado de reestructuración interna exigido. *Contraejemplo:* decir a posteriori que quien adoptó tenía capacidad y quien no, carecía de ella, sin medición previa.
+**Capacidad de adopción.** Es lo fácil o difícil que le resulta a un actor incorporar una novedad dados su dinero y sus rigideces internas. Horowitz distingue dos cosas: cuánto cuesta en relación con el presupuesto (intensidad financiera) y cuánto obliga a reorganizar la institución (capital organizativo) (Horowitz, 2010). Conviene medirlas por separado y antes del resultado, porque el error típico es decir después que quien adoptó «tenía capacidad» y quien no, «carecía de ella», lo que no explica nada.
 
-**Revolución militar.** Tesis según la cual cambios en armas de fuego, fortificación, táctica y tamaño de los ejércitos en la Europa moderna temprana transformaron los Estados y habilitaron la expansión occidental; la versión de referencia es la de Parker (1988). *Definición operacional:* se predicen cambios medibles en tamaño de ejércitos, gasto, fortificación y resultados frente a adversarios no europeos, en ventanas fechadas. *Contraejemplo:* una mejora táctica sin consecuencias fiscales ni organizativas no constituye una revolución en este sentido.
+**Revolución militar.** Es la tesis de que, en la Europa moderna temprana, los cambios en armas de fuego, fortificación, táctica y tamaño de los ejércitos transformaron a los Estados y habilitaron la expansión occidental; la versión de referencia es la de Parker (1988). Para ponerla a prueba hay que predecir cambios medibles en el tamaño de los ejércitos, el gasto, las fortificaciones y los resultados frente a adversarios no europeos, en ventanas con fechas. Una mejora táctica sin consecuencias fiscales ni organizativas no es una revolución en este sentido, aunque haya sido ingeniosa.
 
-**Ventaja erosionable.** Ventaja militar que disminuye a medida que los rivales adoptan la innovación o desarrollan contramedidas. *Definición operacional:* el efecto de poseer la técnica sobre el resultado de los enfrentamientos decae con la proporción de adversarios que la posee. *Contraejemplo:* una ventaja derivada de la posición geográfica de una isla no se erosiona porque otros aprendan.
+**Ventaja erosionable.** Es una ventaja militar que se va gastando a medida que los rivales adoptan la misma técnica o aprenden a contrarrestarla. Si tener la técnica ayuda cada vez menos a ganar a medida que más adversarios la tienen, la ventaja es erosionable. Una ventaja que viene de la posición geográfica, como la de una isla, no se erosiona porque otros aprendan.
 
 ## 📖 Desarrollo
 
@@ -81,7 +81,7 @@ La historia militar tenía, por su parte, su propia gran narrativa de cambio té
 
 ### Mecanismo: el modelo de Bass
 
-Sea $F(t)$ la fracción de unidades potencialmente adoptantes que ya adoptó. El modelo de Bass postula que la tasa de adopción entre quienes aún no lo hicieron es $p+qF(t)$, de modo que
+Sea $F(t)$ la fracción de unidades que podrían adoptar y que ya adoptaron en el tiempo $t$. La idea de Bass es simple: de quienes aún no han adoptado, en cada instante adopta una fracción $p+qF(t)$, que tiene una parte fija ($p$, lo que llega de afuera) y otra que crece con la proporción de adoptantes ($qF$, lo que llega por contacto). Eso se escribe así:
 
 $$
 \frac{dF}{dt}=\left(p+qF\right)\left(1-F\right),
@@ -93,13 +93,13 @@ $$
 F(t)=\frac{1-e^{-(p+q)t}}{1+\frac{q}{p}e^{-(p+q)t}} .
 $$
 
-Dos casos límite ordenan la intuición. Con $q=0$, la curva es cóncava desde el comienzo: la mayor cantidad de adopciones ocurre al principio y luego se agotan los no adoptantes. Con $p$ muy pequeño y $q$ grande, la curva es casi logística, con un arranque largo y una aceleración brusca. Cuando $q>p$, el máximo de adopciones por unidad de tiempo ocurre en
+Antes de usarla, miremos dos casos límite que ordenan la intuición. Con $q=0$, la curva es cóncava desde el comienzo: la mayor cantidad de adopciones ocurre al principio y luego se agotan los no adoptantes. Con $p$ muy pequeño y $q$ grande, la curva es casi logística, con un arranque largo y una aceleración brusca. Cuando $q>p$, el máximo de adopciones por unidad de tiempo ocurre en
 
 $$
 t^*=\frac{\ln(q/p)}{p+q}.
 $$
 
-Para la guerra, el término $qF$ tiene una interpretación adicional a la imitación: **presión competitiva**. Si mis vecinos adoptan, no hacerlo me expone. Esa doble lectura es un problema de identificación, porque aprender de otros y verse forzado por otros producen el mismo término. Separarlas exige variación en una cosa sin la otra: contacto sin amenaza o amenaza sin contacto informativo.
+Para la guerra, el término $qF$ tiene una interpretación adicional a la imitación: **presión competitiva**. Si mis vecinos adoptan, no hacerlo me expone. Esa doble lectura es un problema de identificación (no se puede saber qué parte del efecto viene de cada causa), porque aprender de otros y verse forzado por otros producen el mismo término. Separarlas exige variación en una cosa sin la otra: contacto sin amenaza o amenaza sin contacto informativo.
 
 El diagrama ordena la cadena completa, desde la aparición de una técnica hasta su posible efecto político.
 
@@ -258,21 +258,21 @@ Compara la columna de vecinos iguales con lo que se esperaría si los adoptantes
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Tiene apoyo sólido** que las técnicas militares se difunden a través de redes de contacto, incluido el contacto hostil, y que su adopción profunda requiere componentes organizativos, logísticos y fiscales además del artefacto. Los casos documentados abarcan regiones y épocas muy distintas.
+Sobre lo más sólido hay poca duda: las técnicas militares se difunden por redes de contacto, incluido el contacto hostil, y adoptarlas a fondo exige componentes organizativos, logísticos y fiscales además del artefacto. Los casos documentados abarcan regiones y épocas muy distintas.
 
-**Tiene apoyo moderado** que la conectividad interregional y ciertos avances habilitantes predicen el ritmo de cambio tecnológico militar en el registro preindustrial codificado. La evidencia depende de una base de datos con decisiones de codificación, faltantes y sesgos de conservación discutibles, y sus resultados deben leerse junto con análisis de sensibilidad.
+Con apoyo moderado puede afirmarse que la conectividad entre regiones y ciertos avances habilitantes, como la metalurgia del hierro y la equitación, predicen el ritmo del cambio tecnológico militar en el registro preindustrial codificado. Aquí la evidencia depende de una base de datos con decisiones de codificación, datos faltantes y sesgos de conservación discutibles, y sus resultados deben leerse junto con análisis de sensibilidad.
 
-**Está en disputa** el peso de la tecnología militar en la formación de Estados grandes frente a causas fiscales, demográficas y coalicionales, y la dirección causal entre capacidad estatal y adopción. También está en disputa la cronología y aun la utilidad del concepto de revolución militar.
+Donde hay disputa de verdad es en cuánto pesó la tecnología militar en la formación de Estados grandes frente a causas fiscales, demográficas y coalicionales, y en qué dirección va la causalidad entre capacidad estatal y adopción. Se discute incluso la cronología y la utilidad del concepto de revolución militar.
 
-**Es exploratoria** la estimación de parámetros $p$ y $q$ con fechas históricas de adopción. Con decenas de unidades, fechas inciertas en décadas y un conjunto de potenciales adoptantes definido a posteriori, los parámetros estimados son frágiles y el par está mal identificado cuando solo se observa la parte inicial de la curva.
+Lo que aún no sabemos hacer bien es estimar los parámetros $p$ y $q$ con fechas históricas de adopción. Con decenas de unidades, fechas inciertas en décadas y un conjunto de potenciales adoptantes definido a posteriori, los parámetros estimados son frágiles, y el par está mal identificado cuando solo se observa la parte inicial de la curva.
 
-**No sostiene** que la sociedad con mejores armas venza, ni que la derrota de un pueblo mida su capacidad de innovar. Las sociedades americanas que perdieron soberanía innovaron y adaptaron con intensidad, y los desenlaces dependieron de demografía, epidemias, alianzas y, en el siglo XIX, de una diferencia de escala industrial y estatal acumulada. **Tampoco sostiene** que la guerra haya sido necesaria para la cooperación a gran escala ni que sus efectos netos sobre el bienestar fueran positivos. Que la competencia militar haya podido seleccionar Estados mayores es compatible con que sus costos humanos fueran inmensos y recayeran sobre quienes menos decidían.
+Quedan por fuera de lo que la evidencia permite decir dos ideas muy repetidas. La primera es que la sociedad con mejores armas vence, o que la derrota de un pueblo mide su capacidad de innovar: las sociedades americanas que perdieron soberanía innovaron y adaptaron con intensidad, y los desenlaces dependieron de demografía, epidemias, alianzas y, en el siglo XIX, de una diferencia de escala industrial y estatal acumulada. La segunda es que la guerra haya sido necesaria para la cooperación a gran escala o que sus efectos netos sobre el bienestar fueran positivos. Que la competencia militar haya podido seleccionar Estados mayores es compatible con que sus costos humanos fueran inmensos y recayeran sobre quienes menos decidían.
 
 ## 🌎 Desde Chile y América Latina
 
 La trayectoria del Biobío admite una lectura precisa con las herramientas de la clase. El **caballo** tenía alta ventaja relativa, era reproducible localmente y compatible con una sociedad móvil y sin administración central: difusión rápida y profunda. El **hierro** para puntas y filos era obtenible por comercio y captura y trabajable en parte: adopción intermedia. Las **armas de fuego** dependían de pólvora, munición y reparación controladas por el adversario: posesión sin adopción profunda durante gran parte del periodo. Tres innovaciones, el mismo receptor y tres curvas distintas. Esa variación dentro de un caso es más informativa que la comparación entre continentes.
 
-Hacia el final del proceso cambia la naturaleza de la brecha. En la segunda mitad del siglo XIX, el Estado chileno dispuso de fusiles de retrocarga, telégrafo, barcos a vapor, ferrocarril en avance y un ejército que volvía o se articulaba con la Guerra del Pacífico. Lo que se volvió decisivo fue un **complejo entero**, de financiamiento, comunicaciones y abastecimiento, que no podía adoptarse por captura. El paralelo con la campaña argentina al otro lado de la cordillera es evidente y permite comparación.
+Hacia el final del proceso cambia la naturaleza de la brecha. En la segunda mitad del siglo XIX, el Estado chileno dispuso de fusiles de retrocarga, telégrafo, barcos a vapor, ferrocarril en avance y un ejército que en esos mismos años libró también la Guerra del Pacífico. Lo que se volvió decisivo fue un **complejo entero**, de financiamiento, comunicaciones y abastecimiento, que no podía adoptarse por captura. El paralelo con la campaña argentina al otro lado de la cordillera es evidente y permite comparación.
 
 Hay otros materiales regionales con gran potencial. Las guerras de independencia difundieron doctrina y personal a través de veteranos europeos y de ejércitos que cruzaban fronteras, tema que conecta con [B14](../B14-guerra-revolucion-y-colapso/README.md). La Guerra del Pacífico y la del Paraguay permiten estudiar compras de armamento en el mercado internacional, con contratos, precios y plazos. Y la literatura sobre guerra y fiscalidad discutida en [C097](../B13-evolucion-cultural-y-seleccion-multinivel/C097-asabiya-y-la-teoria-de-la-frontera-metaetnica.md) ofrece la advertencia general para la región: adquirir medios militares con deuda o con rentas de exportación puede desacoplar la modernización militar de la construcción de capacidad fiscal interna, de modo que la flecha «adopción, luego escalamiento estatal» se corta.
 
@@ -329,13 +329,13 @@ El ritmo de adopción como función de $F$ es $g(F)=(p+qF)(1-F)=p+(q-p)F-qF^2$. 
 
 **Fechar la adopción por la primera mención del artefacto.** Entre posesión y reorganización puede mediar más de un siglo. Una correlación entre «adopción» y tamaño estatal cambia por completo según el umbral elegido.
 
-**Leer manchas en un mapa como contagio.** La exposición externa correlacionada en el espacio produce agrupamiento sin aprendizaje alguno, como muestra la simulación.
+**Leer manchas en un mapa como contagio.** Si una causa externa llega a todo un sector del mapa (un proveedor que abastece una costa, un decreto que rige una región), las unidades cercanas adoptan juntas y forman un racimo sin que nadie haya aprendido de nadie, como muestra la simulación.
 
 **Atribuir victorias a la técnica sin contar a los aliados.** En numerosas campañas coloniales, la mayor parte de los combatientes del bando «europeo» era indígena. Omitirlos asigna a la tecnología lo que corresponde a la coalición.
 
 **Tratar la no adopción como atraso.** Puede ser respuesta racional al terreno, al adversario, al costo o a un suministro controlado por otros. La inferencia de incapacidad requiere descartar esas opciones.
 
-**Estimar Bass con la mitad inicial de la curva.** Antes del punto de inflexión, pares muy distintos de $p$ y $q$ ajustan de manera parecida. Las extrapolaciones del techo y del ritmo final carecen de valor.
+**Estimar Bass con la mitad inicial de la curva.** Antes del punto de inflexión (donde la curva deja de acelerar), combinaciones muy distintas de $p$ y $q$ ajustan casi igual de bien los datos disponibles. Si después se extrapola hacia el techo o el ritmo final, el resultado depende de cuál combinación se eligió, y no vale nada.
 
 **Olvidar la fecha de definición del universo.** Si el conjunto de «potenciales adoptantes» se arma con quienes terminaron adoptando, la fracción final es 1 por construcción y los parámetros quedan sesgados.
 

@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Aptitud.** Número de copias o descendientes de sí misma que una unidad aporta a la población siguiente, en la moneda pertinente. *Definición operacional:* se especifica qué cuenta como descendiente (hijos, aprendices, ramales, provincias que adoptan el código) antes de calcular. *Contraejemplo:* medir la aptitud cultural de un Estado por su PIB es un error de categoría si la pregunta es cuántas sociedades posteriores heredan sus instituciones; un Estado rico puede no dejar ninguna.
+**Aptitud.** Es la cuenta de cuántas copias de sí misma deja una unidad en la población siguiente. Lo importante es elegir bien qué se cuenta: en una familia son los hijos, en un canal de riego los ramales nuevos, en una constitución las provincias o países que adoptan su código. Se reconoce porque, antes de calcular, uno debe poder decir qué es un «descendiente» en el caso concreto. Se confunde con éxito a secas: medir la aptitud de un Estado por su PIB es un error de categoría si la pregunta es cuántas sociedades posteriores heredan sus instituciones, porque un Estado rico puede no dejar ninguna.
 
-**Covarianza entre rasgo y aptitud.** Medida de cuánto tienden a dejar más descendientes las unidades con valores altos del rasgo. *Definición operacional:* promedio ponderado del producto de las desviaciones del rasgo y de la aptitud respecto de sus medias. *Contraejemplo:* que el Estado más grande del panel tuviera burocracia no establece covarianza positiva entre burocracia y aptitud; hay que mirar también a los burocratizados que desaparecieron.
+**Covarianza entre rasgo y aptitud.** Mide si las unidades que tienen más de un rasgo tienden también a dejar más descendientes. Si cada vez que miras un canal los que más limpian son los que más crecen, la covarianza es positiva; si es al revés, negativa; si no hay relación, cercana a cero. Se calcula multiplicando, para cada unidad, cuánto se aleja del promedio en el rasgo por cuánto se aleja en la aptitud, y promediando esos productos con el peso de cada unidad. La trampa clásica es mirar solo a los exitosos: que el Estado más grande del panel tuviera burocracia no establece una covarianza positiva, porque también hay que contar a los burocratizados que desaparecieron.
 
-**Término de transmisión.** Parte del cambio de la media debida a que los descendientes no se parecen a sus progenitores en el rasgo. *Definición operacional:* promedio, ponderado por aptitud, de la diferencia entre el valor del rasgo en los descendientes y en el progenitor. *Contraejemplo:* si todos los ramales reproducen exactamente la tasa de cumplimiento de su canal de origen, este término es cero por mucho que haya cambiado la media poblacional.
+**Término de transmisión.** Es la parte del cambio que no viene de quién se reproduce más, sino de que los descendientes no salen idénticos a quienes los originaron. Un ramal nuevo de la acequia puede heredar la costumbre de limpiar, o perderla en el camino. Se mide comparando, con el peso de cada progenitor, el valor del rasgo en sus descendientes con el que tenía él. Si todos los ramales reproducen exactamente la tasa de cumplimiento de su canal de origen, este término vale cero aunque la media de la población haya cambiado; ese cambio vino entonces de otra parte.
 
-**Componente entre grupos.** Parte de la covarianza atribuible a diferencias entre las medias de los grupos. *Definición operacional:* covarianza entre rasgo medio grupal y aptitud media grupal, ponderada por el tamaño de cada grupo. *Contraejemplo:* si todos los grupos tienen la misma proporción de cooperadores, este componente es cero aunque unos grupos crezcan mucho más que otros por tener mejor suelo.
+**Componente entre grupos.** Es la porción del efecto de selección que se debe a que los grupos difieren entre sí: los grupos con más cooperadores dejan más descendientes que los que tienen menos. Para obtenerlo se resume cada grupo en un solo punto (su rasgo medio y su aptitud media) y se calcula la covarianza entre esos puntos, ponderando por tamaño. Si todos los grupos tienen la misma proporción de cooperadores, este componente es cero aunque unos grupos crezcan más que otros por tener mejor suelo: la diferencia de crecimiento existe, pero no está ligada al rasgo.
 
-**Componente dentro de grupos.** Parte debida a diferencias de aptitud entre miembros de un mismo grupo. *Definición operacional:* promedio ponderado de las covarianzas rasgo-aptitud calculadas en el interior de cada grupo. *Contraejemplo:* una multa efectiva a quien no limpia la acequia puede volver positivo este término; el signo negativo para la cooperación es un supuesto sobre los pagos, no una ley.
+**Componente dentro de grupos.** Es la porción del efecto de selección que ocurre entre vecinos del mismo grupo: quién de nuestro canal sale mejor parado, el que limpia o el que no. Se obtiene calculando la covarianza rasgo-aptitud dentro de cada grupo por separado y promediando con el peso de cada uno. Para la cooperación suele ser negativo, porque cooperar cuesta, pero eso es un supuesto sobre los pagos y no una ley: una multa efectiva a quien no limpia puede volverlo positivo.
 
-**Equivalencia contable.** Propiedad por la cual un mismo proceso puede describirse correctamente con distintas particiones, por ejemplo en lenguaje de aptitud inclusiva o en lenguaje multinivel. *Definición operacional:* ambas descripciones predicen el mismo cambio en la media. *Contraejemplo:* dos modelos que predicen cambios distintos ante la misma intervención no son equivalentes contables; son teorías rivales.
+**Equivalencia contable.** Es la situación en que dos maneras de describir el mismo proceso, con vocabularios distintos, dan siempre el mismo resultado numérico. Por ejemplo, el lenguaje de la aptitud inclusiva (que cuenta el beneficio a parientes) y el lenguaje multinivel (que cuenta grupos) pueden predecir exactamente el mismo cambio de la media. Si ambos coinciden, se está ante una elección de conveniencia. Si ante una misma intervención predicen cambios distintos, ya no son equivalentes: son teorías rivales y hay algo que averiguar.
 
 ## 📖 Desarrollo
 
@@ -81,7 +81,7 @@ Para quien viene de la historia, lo relevante es que la ecuación **no contiene 
 
 ### Mecanismo: la derivación en seis líneas
 
-Sea una población de unidades $i=1,\dots,n$, con frecuencias iniciales $q_i$, valor del rasgo $z_i$ y aptitud $w_i$. La media inicial es $\bar z=\sum_i q_i z_i$ y la aptitud media es $\bar w=\sum_i q_i w_i$. En la población siguiente, los descendientes de $i$ tienen frecuencia $q_i w_i/\bar w$ y valor medio $z_i' = z_i+\Delta z_i$. La nueva media es
+Pensemos en una población de $n$ unidades (personas, canales, Estados), numeradas $i=1,\dots,n$. De cada una conocemos tres cosas: qué fracción de la población inicial representa, $q_i$; cuánto vale su rasgo, $z_i$ (por ejemplo 1 si coopera y 0 si no); y su aptitud, $w_i$, el número de descendientes que deja. La media inicial es $\bar z=\sum_i q_i z_i$ y la aptitud media es $\bar w=\sum_i q_i w_i$. En la población siguiente, los descendientes de $i$ tienen frecuencia $q_i w_i/\bar w$ y valor medio $z_i' = z_i+\Delta z_i$. La nueva media es
 
 $$
 \bar z' = \sum_i \frac{q_i w_i}{\bar w}\,(z_i+\Delta z_i).
@@ -93,7 +93,7 @@ $$
 \bar w\,\Delta\bar z = \sum_i q_i w_i z_i - \bar w\bar z + \sum_i q_i w_i \Delta z_i .
 $$
 
-Los dos primeros sumandos son la definición de covarianza y el tercero es una esperanza. Por tanto,
+Los dos primeros sumandos son, juntos, la definición de covarianza entre aptitud y rasgo, y el tercero es un promedio ponderado (lo que en estadística se llama esperanza). Por tanto,
 
 $$
 \bar w\,\Delta\bar z = \operatorname{Cov}(w,z) + \operatorname{E}(w\,\Delta z).
@@ -103,7 +103,7 @@ Eso es todo. El primer término suele llamarse **selección** y el segundo **tra
 
 ### La partición en niveles
 
-Ahora agrupemos a los individuos en grupos $g$, con peso $q_g$ proporcional a su tamaño, rasgo medio $Z_g$ y aptitud media $W_g$. La covarianza total se descompone, por la ley de la covarianza total, en dos piezas:
+Ahora agrupemos a los individuos en grupos $g$, con peso $q_g$ proporcional a su tamaño, rasgo medio $Z_g$ y aptitud media $W_g$. La covarianza total se puede partir en dos piezas, una que mira las diferencias entre los promedios de los grupos y otra que mira las diferencias dentro de cada grupo (es la llamada ley de la covarianza total):
 
 $$
 \operatorname{Cov}(w,z) = \underbrace{\operatorname{Cov}_g(W_g,Z_g)}_{\text{entre grupos}} + \underbrace{\operatorname{E}_g\!\left[\operatorname{Cov}_{i\in g}(w,z)\right]}_{\text{dentro de grupos}} .
@@ -111,7 +111,7 @@ $$
 
 Si $z$ vale 1 para cooperadores y 0 para aprovechados, y cooperar es individualmente costoso, el segundo término es negativo. Si los grupos con más cooperadores producen más, el primero es positivo. La cooperación se expande cuando el primero supera en valor absoluto al segundo.
 
-Escribiendo cada covarianza como el producto de una pendiente de regresión por una varianza se obtiene la forma más útil para pensar históricamente:
+Cada covarianza se puede escribir como una pendiente de regresión (cuánto sube la aptitud por cada punto del rasgo) multiplicada por una varianza (cuán dispares son las unidades en ese rasgo). Así se obtiene la forma más útil para pensar históricamente:
 
 $$
 \beta_{\text{entre}}\operatorname{Var}_{\text{entre}}(z) + \beta_{\text{dentro}}\operatorname{Var}_{\text{dentro}}(z) > 0 .
@@ -163,9 +163,9 @@ Para el cliodinamista, la disputa se puede pasar por un tamiz sencillo. Si dos d
 
 La ecuación de Price es verdadera para cualquier conjunto de números que cumpla sus definiciones. De ahí se sigue que **no puede ser confirmada ni refutada por datos históricos**. Encontrar que el término entre grupos es positivo y grande no muestra que la pertenencia al grupo haya causado nada.
 
-El contraejemplo canónico, discutido por Okasha (2006), es el de la selección blanda o el del efecto espurio de agrupación: supón que la aptitud de cada individuo depende únicamente de su propio rasgo y que no hay ningún efecto de sus compañeros. Si los individuos con rasgo alto resultan estar concentrados en ciertos grupos, esos grupos tendrán mayor aptitud media y el término entre grupos será positivo. La contabilidad registra selección entre grupos donde causalmente solo hubo selección individual. El caso inverso también existe: un efecto puramente grupal puede aparecer repartido entre términos según cómo se definan las unidades.
+El contraejemplo canónico, discutido por Okasha (2006), es el de un efecto espurio de agrupación, una asociación que parece causada por el grupo y no lo es. Supón que la aptitud de cada individuo depende únicamente de su propio rasgo y que no hay ningún efecto de sus compañeros. Si los individuos con rasgo alto resultan estar concentrados en ciertos grupos, esos grupos tendrán mayor aptitud media y el término entre grupos será positivo. La contabilidad registra selección entre grupos donde causalmente solo hubo selección individual. El caso inverso también existe: un efecto puramente grupal puede aparecer repartido entre términos según cómo se definan las unidades.
 
-La salida consiste en tratar la partición como el comienzo de un problema causal. Eso significa escribir un diagrama causal, preguntar si el rasgo medio del grupo afecta la aptitud individual **manteniendo fijo** el rasgo del individuo (análisis contextual) y buscar variación que no haya sido producida por el propio resultado, con las herramientas de [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md). En historia, donde los grupos se forman por conquista, migración selectiva y secesión, la composición casi nunca es exógena. Esa es la razón principal por la que la selección cultural de grupos sigue siendo, como explicación de episodios concretos, una hipótesis difícil de establecer.
+La salida consiste en tratar la partición como el comienzo de un problema causal. Eso significa escribir un diagrama causal, preguntar si el rasgo medio del grupo afecta la aptitud individual **manteniendo fijo** el rasgo del individuo (lo que se llama análisis contextual) y buscar variación que no haya sido producida por el propio resultado, con las herramientas de [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md). En historia, donde los grupos se forman por conquista, migración selectiva y secesión, la composición casi nunca es exógena. Esa es la razón principal por la que la selección cultural de grupos sigue siendo, como explicación de episodios concretos, una hipótesis difícil de establecer.
 
 ## 🧮 Ejemplo trabajado
 
@@ -202,7 +202,7 @@ $$
 \bar z' = \frac{196}{360}\approx 0{,}544,
 $$
 
-frente a $\bar z=0{,}50$ al inicio. **La cooperación subió 4,4 puntos en el valle habiendo bajado en los dos canales.** Es una instancia de la paradoja de Simpson.
+frente a $\bar z=0{,}50$ al inicio. **La cooperación subió 4,4 puntos en el valle habiendo bajado en los dos canales.** Es una instancia de la paradoja de Simpson: un patrón que se cumple en cada subgrupo puede invertirse al juntarlos, porque los subgrupos pesan distinto.
 
 **Paso 4. La descomposición.** La aptitud media es $\bar w=1{,}80$. El componente entre grupos es
 
@@ -263,15 +263,15 @@ Lee primero la última columna: el error de cierre es del orden de la precisión
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Está establecido** como matemática que el cambio en la media de un rasgo se descompone en selección y transmisión, y que la selección se parte en un componente entre grupos y otro dentro de grupos. Está establecido también que existen parametrizaciones en las que un rasgo individualmente costoso se expande por el primer componente.
+Lo más firme es matemática y no necesita archivo: el cambio en la media de un rasgo se parte en selección y transmisión, y la selección se parte a su vez en un componente entre grupos y otro dentro de ellos. También está demostrado que hay parametrizaciones en las que un rasgo individualmente costoso se expande gracias al primer componente, como en nuestro ejemplo de los canales.
 
-**Tiene apoyo moderado** la premisa de que la diferenciación cultural entre poblaciones humanas es considerablemente mayor que la genética entre poblaciones comparables. Las medidas dependen de qué ítems se usen para representar la cultura y de cómo se corrija el error de medición, de modo que la magnitud exacta no debe citarse como una constante.
+Un escalón más abajo está la premisa cultural: la diferenciación entre poblaciones humanas vecinas parece considerablemente mayor en lo cultural que en lo genético. Es una conclusión razonable, pero las medidas dependen de qué ítems de encuesta se usen para representar la cultura y de cómo se corrija el error de medición, así que la magnitud exacta no debe citarse como una constante.
 
-**Está en disputa** que la selección cultural de grupos haya sido una causa principal de la cooperación a gran escala. Las alternativas en su versión fuerte incluyen la construcción coercitiva del orden por Estados extractivos, la cooperación sostenida por interés propio bajo instituciones de reciprocidad y reputación, y la difusión de instituciones por imitación deliberada de élites, que puede producir el mismo patrón agregado sin ninguna reproducción diferencial de grupos. Está en disputa también si el marco multinivel aporta predicciones propias frente a la aptitud inclusiva.
+Donde el desacuerdo es genuino es en si la selección cultural de grupos fue una causa principal de la cooperación a gran escala. Hay explicaciones rivales serias. Una es que los Estados extractivos construyeron el orden por coerción. Otra, que la cooperación se sostuvo por interés propio bajo instituciones de reciprocidad y reputación. Una tercera, que las élites imitaron deliberadamente instituciones ajenas, lo que produce el mismo patrón agregado sin que ningún grupo se reproduzca más que otro. Se discute además si el marco multinivel aporta predicciones propias frente a la aptitud inclusiva.
 
-**Es exploratoria** casi toda estimación de términos de Price con datos históricos, por la falta de genealogías de polidades, de censos de unidades desaparecidas y de mediciones dentro de grupos.
+Y en lo que respecta a la historia, casi todo está por hacer. Casi ninguna estimación de términos de Price con datos históricos pasa de ejercicio exploratorio, porque faltan genealogías de polidades, censos de unidades desaparecidas y mediciones dentro de los grupos.
 
-**No se sigue** de nada de lo anterior que los grupos que se expandieron fueran moralmente mejores. «Cooperación» en estos modelos designa una conducta que beneficia a los miembros del propio grupo, y es perfectamente compatible con la conquista, la esclavización o el exterminio de otros. Tampoco se sigue que las políticas de homogeneización interna o de cierre de fronteras sean recomendables porque en un modelo aumenten un término. Deducir prescripciones de una identidad contable es un error lógico antes que ético.
+Queda un límite que conviene dejar claro. De nada de esto se sigue que los grupos que se expandieron fueran moralmente mejores. «Cooperación» en estos modelos designa una conducta que beneficia a los miembros del propio grupo, y es perfectamente compatible con la conquista, la esclavización o el exterminio de otros. Tampoco se sigue que las políticas de homogeneización interna o de cierre de fronteras sean recomendables porque en un modelo aumenten un término. Deducir prescripciones de una identidad contable es un error lógico antes que ético.
 
 ## 🌎 Desde Chile y América Latina
 

@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Escritura.** En sentido estricto, sistema de signos gráficos que representa enunciados de una lengua; en sentido amplio, cualquier sistema convencional de registro visible o táctil. *Definición operacional:* se declara cuál de los dos sentidos se usa y se codifican por separado. *Contraejemplo:* una marca de alfarero que identifica al fabricante es notación, pero no permite registrar un enunciado nuevo; contarla como escritura en sentido estricto infla la variable.
+**Escritura.** Hay dos sentidos y conviene decir siempre en cuál se habla. En sentido estricto, es un sistema de signos gráficos que representa enunciados de una lengua, de modo que se puede registrar cualquier frase. En sentido amplio, es cualquier sistema convencional de registro visible o táctil, como las cuerdas anudadas andinas. Al codificar una sociedad, los dos sentidos se anotan por separado. Una marca de alfarero que identifica quién hizo una vasija es notación, pero no permite registrar un enunciado nuevo, y contarla como escritura en sentido estricto infla la variable.
 
-**Registro.** Función de conservar información fuera de la memoria de una persona, de modo recuperable más tarde. *Definición operacional:* existe un soporte que permite reconstruir un dato tras un lapso mayor que la permanencia en el cargo de quien lo produjo. *Contraejemplo:* un heraldo que repite de memoria un mensaje al día siguiente transmite, pero no constituye registro duradero por sí solo; un colegio de recitadores con verificación cruzada podría hacerlo.
+**Registro.** Es la función de guardar información fuera de la memoria de una persona, de modo que pueda recuperarse más tarde. La prueba práctica es preguntarse si existe un soporte (tablilla, papel, cuerda anudada) que permita reconstruir un dato mucho después de que se fue la persona que lo produjo. Un heraldo que repite de memoria un mensaje al día siguiente transmite, pero no constituye un registro duradero por sí solo; un colegio de recitadores con verificación cruzada entre ellos podría hacerlo.
 
-**Transmisión.** Función de mover información en el espacio con fidelidad suficiente. *Definición operacional:* tiempo típico entre centro y periferia y tasa de error o alteración. *Contraejemplo:* un archivo magnífico en la capital sin correos ni caminos tiene alto registro y baja transmisión.
+**Transmisión.** Es la función de mover información de un lugar a otro sin que se pierda lo esencial. Se mide con dos números: cuánto tarda en ir del centro a la periferia y cuántos errores o alteraciones sufre en el camino. No va unida al registro: un archivo magnífico en la capital, sin correos ni caminos para que sus órdenes lleguen, tiene alto registro y baja transmisión.
 
-**Procesamiento.** Función de agregar, comparar y calcular con la información reunida. *Definición operacional:* existen productos derivados, como totales provinciales, balances o proyecciones, que no estaban en ningún registro primario. *Contraejemplo:* miles de contratos privados conservados no implican capacidad estatal de saber cuánto se comercia.
+**Procesamiento.** Es la función de juntar, comparar y calcular con la información reunida, y obtener algo que ningún papel contenía por separado. La señal de que existe son los productos derivados: totales por provincia, balances, proyecciones. Que se conserven miles de contratos privados no implica que el Estado supiera cuánto se comerciaba; para eso alguien tuvo que sumarlos.
 
-**Autenticación.** Función de establecer que un registro proviene de quien dice provenir y no fue alterado. *Definición operacional:* hay sellos, firmas, duplicados, testigos o procedimientos de cotejo, y un foro donde impugnar. *Contraejemplo:* una lista tributaria que cualquier funcionario puede reescribir sin dejar huella informa, pero no sostiene compromisos.
+**Autenticación.** Es la función de establecer que un registro viene de quien dice haberlo producido y que nadie lo alteró después. Se manifiesta en sellos, firmas, duplicados, testigos o procedimientos de cotejo, y en un foro donde poder impugnarlos. Una lista tributaria que cualquier funcionario puede reescribir sin dejar huella sirve para informar, pero no para sostener compromisos, porque nadie puede probar que dice lo que decía.
 
-**Legibilidad.** Grado en que una autoridad puede ver a su población y su territorio en categorías manejables desde el centro, en el sentido de Scott (1998). *Definición operacional:* proporción de personas, parcelas o flujos identificables en registros centrales con categorías estandarizadas. *Contraejemplo:* una comunidad que conoce perfectamente sus derechos de agua por memoria y uso es informacionalmente rica e ilegible para el Estado.
+**Legibilidad.** Es qué tanto una autoridad puede ver a su población y su territorio, desde el centro, en categorías manejables: este apellido, esta parcela, este tributo. Es una idea de Scott (1998). Se mide viendo qué proporción de las personas, parcelas o flujos aparece identificada en registros centrales con categorías estandarizadas. Lo ilegible para el Estado no es lo ignorante: una comunidad que conoce perfectamente sus derechos de agua por memoria y uso es informacionalmente rica, aunque el Estado no pueda leer nada de ella.
 
 ## 📖 Desarrollo
 
@@ -81,7 +81,7 @@ En paralelo, la arqueología reconstruyó orígenes. En Mesopotamia, la escritur
 
 ### Mecanismo: por qué la información limitaría la escala
 
-El argumento puede formularse en tres pasos. Primero, los intercambios de información necesarios para coordinar crecen con el tamaño. En un grupo de $n$ personas donde todos deben saber algo de todos, el número de relaciones es $n(n-1)/2$, que crece con el cuadrado. Segundo, la jerarquía reduce ese número: si cada persona informa a un superior con un tramo de control acotado, los canales crecen aproximadamente de forma lineal, a cambio de añadir niveles. Tercero, cada nivel añade retraso, pérdida y oportunidades de manipulación, y el registro duradero con autenticación reduce esos tres costos.
+El argumento puede formularse en tres pasos. Primero, los intercambios de información necesarios para coordinar crecen con el tamaño. En un grupo de $n$ personas donde todos deben saber algo de todos, el número de relaciones es $n(n-1)/2$: con 10 personas son 45, con 100 son 4.950, es decir, crece con el cuadrado. Segundo, la jerarquía reduce ese número: si cada persona informa a un superior, y cada superior atiende solo a un número limitado de subordinados (su tramo de control), los canales crecen aproximadamente de forma lineal, a cambio de añadir niveles. Tercero, cada nivel añade retraso, pérdida y oportunidades de manipulación, y el registro duradero con autenticación reduce esos tres costos.
 
 De ahí se siguen predicciones. Las técnicas de registro deberían volverse más valiosas cuando aumenta el número de niveles. Los Estados deberían invertir primero en registrar aquello cuya pérdida es más cara, típicamente obligaciones tributarias y laborales. Y debería existir sustitución parcial: donde falta un soporte, se gasta más en personas especializadas, en redundancia o en tramos de control más cortos.
 
@@ -127,13 +127,13 @@ La tesis **habilitadora** dice que ciertas técnicas de registro son condición 
 
 La tesis de la **consecuencia** invierte la flecha. Las sociedades que ya son grandes generan la demanda, el excedente para mantener especialistas y los conflictos que hacen valioso escribir. Predice que la escritura aparece tras el crecimiento y que sus usos siguen a los problemas administrativos previos.
 
-La tesis de la **sustituibilidad** dice que lo que importa es la función y que existen varias tecnologías capaces de cumplirla. Predice heterogeneidad en los soportes entre Estados de tamaño parecido y regularidad en la presencia de *alguna* solución de registro. El caso andino es su mejor argumento. Su debilidad es el riesgo de infalsabilidad: si después de ver un Estado grande siempre se puede encontrar algún «sustituto», la tesis no prohíbe nada. Para darle contenido hay que fijar de antemano qué cuenta como solución.
+La tesis de la **sustituibilidad** dice que lo que importa es la función y que existen varias tecnologías capaces de cumplirla. Predice heterogeneidad en los soportes entre Estados de tamaño parecido y regularidad en la presencia de *alguna* solución de registro. El caso andino es su mejor argumento. Su debilidad es el riesgo de infalsabilidad, esto es, de que ningún dato pueda contradecirla: si después de ver un Estado grande siempre se puede encontrar algún «sustituto», la tesis no prohíbe nada. Para darle contenido hay que fijar de antemano qué cuenta como solución.
 
 Las tres pueden ser ciertas en tramos distintos de una misma trayectoria. Por eso el diseño informativo compara **el orden temporal dentro de casos** y la respuesta a choques: qué ocurre con el tamaño administrable cuando se pierde una capacidad informacional, o cuando se adquiere una desde fuera por razones ajenas al crecimiento local.
 
 ### Frontera: umbrales informacionales en la larga duración
 
-La versión cuantitativa más ambiciosa del argumento usa bases de datos globales. Turchin y colaboradores mostraron que un conjunto amplio de variables de organización social, que incluye sistemas de información, textos y dinero junto con población, territorio y jerarquías, se deja resumir en buena parte por un solo componente principal (Turchin et al., 2018). La interpretación y la construcción de esa medida son objeto de [C120](../B16-replicaciones-y-controversias/C120-complejidad-social-en-una-dimension.md).
+La versión cuantitativa más ambiciosa del argumento usa bases de datos globales. Turchin y colaboradores mostraron que un conjunto amplio de variables de organización social, que incluye sistemas de información, textos y dinero junto con población, territorio y jerarquías, se deja resumir en buena parte por un solo componente principal (Turchin et al., 2018), una técnica estadística que busca el eje único que mejor resume muchas variables a la vez. La interpretación y la construcción de esa medida son objeto de [C120](../B16-replicaciones-y-controversias/C120-complejidad-social-en-una-dimension.md).
 
 Sobre esa línea, Shin y colaboradores propusieron que la evolución social del Holoceno muestra umbrales de escala y de procesamiento de información: en su lectura, hay tramos en que las sociedades crecen principalmente en tamaño hasta alcanzar un punto donde seguir requiere desarrollar capacidades informacionales, y otros en que predominan estas últimas (Shin et al., 2020). Es una hipótesis fértil porque predice una **secuencia alternante**, más precisa que una correlación.
 
@@ -211,15 +211,15 @@ La columna de brecha verdadera se mantiene pegada a cero en todas las filas, por
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Tiene apoyo sólido** que los Estados grandes y duraderos han contado con alguna tecnología organizada de registro de obligaciones y recursos, mantenida por especialistas. Es sólido también que la escritura en sentido estricto se inventó de manera independiente en más de una región, con usos iniciales distintos.
+Lo más firme es algo bastante general: los Estados grandes y duraderos han contado con alguna tecnología organizada para registrar obligaciones y recursos, mantenida por especialistas, y la escritura en sentido estricto se inventó de manera independiente en más de una región, con usos iniciales distintos (contables, adivinatorios, monumentales).
 
-**Tiene apoyo moderado** que la capacidad informacional covaría con otras dimensiones de la organización social en bases comparadas. La magnitud de esa covariación está expuesta al sesgo de observabilidad que la práctica en código hace visible, de modo que no debe leerse como tamaño de efecto.
+Menos firme es la idea de que la capacidad informacional va junto con otras dimensiones de la organización social en las bases comparadas. Esa covariación existe en los datos, pero está expuesta al sesgo de observabilidad que la simulación de esta clase pone a la vista (vemos más de lo que dejó textos), así que su magnitud no debe leerse como tamaño de efecto.
 
-**Está en disputa** la dirección causal entre registro y escala, el grado de sustituibilidad entre soportes y la existencia de umbrales informacionales bien definidos. Está en disputa también qué codificaban los *khipus* más allá de cantidades; cualquier afirmación categórica en uno u otro sentido excede la evidencia disponible.
+Se discute con razón la dirección causal entre registro y escala (¿permitió crecer o es consecuencia de haber crecido?), cuánto pueden sustituirse unos soportes por otros, y si existen umbrales informacionales bien definidos. También es materia de debate qué codificaban los *khipus* más allá de cantidades; cualquier afirmación categórica en uno u otro sentido excede la evidencia disponible.
 
-**Es exploratorio** aplicar medidas cuantitativas de capacidad de procesamiento de información a sociedades antiguas mediante índices compuestos. Los índices pueden orientar preguntas; todavía no miden bits.
+Y hay algo que todavía es terreno de exploración: aplicar medidas cuantitativas de capacidad de procesar información a sociedades antiguas mediante índices compuestos. Los índices pueden orientar preguntas, pero todavía no miden bits.
 
-**No sostiene** que las sociedades sin escritura alfabética fueran menos inteligentes, menos históricas o incapaces de abstracción. La versión fuerte de la gran división fue criticada con razón. **No sostiene** que más información en manos del Estado equivalga a más cooperación: puede equivaler a más extracción, más conscripción y persecución más eficaz. Y **no sostiene** que la ausencia de documentos pruebe ausencia de administración.
+De todo esto no se sigue que las sociedades sin escritura alfabética fueran menos inteligentes, menos históricas o incapaces de abstracción: la versión fuerte de la gran división fue criticada con razón. Tampoco que más información en manos del Estado equivalga a más cooperación, porque puede equivaler a más extracción, más conscripción y una persecución más eficaz. Ni que la ausencia de documentos pruebe ausencia de administración.
 
 La mejor posición rival merece una formulación limpia. Un historiador de orientación política puede decir que el factor limitante nunca fue poder registrar, sino poder obligar: listas perfectas sin coerción ni legitimidad no recaudan nada, y ejércitos fuertes con registros mediocres recaudan mucho. La objeción es poderosa. Predice que mejoras exógenas de la tecnología de registro tendrán efectos pequeños donde la autoridad es débil, y esa es una predicción contrastable.
 
@@ -290,9 +290,9 @@ Como $\ln f<0$, el exponente es negativo y la fidelidad decae como potencia del 
 
 **Codificar «escritura: sí o no».** La casilla mezcla notación contable, escritura monumental, administración cotidiana y alfabetización extendida. Casi ninguna hipótesis interesante se refiere a esa mezcla.
 
-**Usar el índice que contiene la variable explicativa.** Regresar un índice de complejidad que incluye sistemas de información sobre la presencia de escritura produce una asociación parcialmente por construcción. Hay que excluir los componentes compartidos.
+**Usar el índice que contiene la variable explicativa.** Si el índice de complejidad ya incluye sistemas de información y lo comparas con la presencia de escritura, parte de la asociación aparece por construcción: estás midiendo lo mismo dos veces. Hay que excluir los componentes compartidos.
 
-**Tratar lo no atestiguado como ausente.** Es el mecanismo de la simulación. Lo correcto es mantener el valor desconocido, modelar la detección o restringir el análisis a rasgos con huella independiente de los textos.
+**Tratar lo no atestiguado como ausente.** Es el mecanismo que reproduce la simulación: si no quedó un texto que lo mencione, parece que la cosa no existía. Lo correcto es mantener el valor desconocido, modelar la detección o restringir el análisis a rasgos con huella independiente de los textos.
 
 **Leer normas como prácticas.** Una ordenanza que manda llevar libros prueba que alguien quiso que se llevaran. La capacidad se mide con libros llevados, cuentas cerradas y discrepancias resueltas.
 

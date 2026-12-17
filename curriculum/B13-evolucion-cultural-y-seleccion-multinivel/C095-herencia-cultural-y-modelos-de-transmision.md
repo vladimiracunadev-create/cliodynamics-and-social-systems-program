@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Rasgo cultural.** Información capaz de afectar la conducta que un individuo adquiere de otros por enseñanza, imitación u otra forma de aprendizaje social, en la línea de la definición de Richerson y Boyd (2005). *Definición operacional:* se puede especificar qué contaría como portarlo y qué contaría como no portarlo, y hay un canal plausible por el cual pasó de una persona a otra. *Contraejemplo:* que los habitantes de un valle de altura tengan mayor concentración de hemoglobina es una regularidad de la población, pero no es un rasgo cultural: no se aprende de nadie.
+**Rasgo cultural.** Es una idea, destreza o costumbre que una persona adquiere de otras aprendiendo, y que después influye en lo que hace; es la definición de Richerson y Boyd (2005). Tomar mate con bombilla o saber leer un plano son rasgos culturales. Para decidir si algo lo es, hay que poder decir con claridad qué cuenta como tenerlo y por qué vía plausible pasó de una persona a otra. Se confunde con las regularidades biológicas de una población: que los habitantes de un valle de altura tengan más hemoglobina es un patrón compartido, pero no es cultural, porque nadie se lo enseña a nadie.
 
-**Canal de transmisión.** La relación entre quien transmite y quien adquiere. Cavalli-Sforza y Feldman (1981) distinguen la transmisión vertical (de padres a hijos), la oblicua (de miembros no parientes de la generación mayor) y la horizontal (entre pares de la misma generación). *Definición operacional:* la fuente permite asignar la mayor parte de las adquisiciones a una relación concreta. *Contraejemplo:* saber que padres e hijos hablan la misma lengua no prueba transmisión vertical si ambos la adquieren del mismo entorno.
+**Canal de transmisión.** Es el camino por el que algo pasa de quien lo sabe a quien lo aprende, según quién enseña y quién aprende. Cavalli-Sforza y Feldman (1981) distinguen tres: el vertical, de padres a hijos; el oblicuo, de adultos sin parentesco a jóvenes, como una maestra o un maestro de oficio; y el horizontal, entre pares de la misma generación, como dos conscriptos que se enseñan canciones. Se reconoce un canal cuando la fuente permite decir de quién aprendió cada persona. El error habitual es deducirlo del parecido: que padres e hijos hablen la misma lengua no prueba transmisión vertical, porque ambos pueden haberla tomado del mismo entorno.
 
-**Sesgo de contenido.** Mayor probabilidad de adoptar o retener una variante por alguna propiedad de la variante misma: eficacia, memorabilidad, carga emocional. *Definición operacional:* la ventaja se mantiene cuando se cambia experimentalmente quién la porta y cuántos la portan. *Contraejemplo:* que un peinado se imite porque lo usa un cantante célebre no es sesgo de contenido; con otro portador, el mismo peinado no se habría copiado.
+**Sesgo de contenido.** Se llama así cuando una variante se adopta más por lo que ella misma es que por quién la usa o cuánta gente la usa: porque funciona mejor, se recuerda fácil o emociona. Piensa en dos maneras de cobrar una deuda, una que evita disputas y otra que las provoca; la primera tiene ventaja sin importar quién la propone. Para reconocerlo se hace una prueba mental o experimental: si cambias al portador o el número de portadores y la ventaja se mantiene, es de contenido. Si un peinado se copia porque lo lleva un cantante célebre y con otra persona nadie lo habría imitado, el motivo es el portador, no el peinado.
 
-**Sesgo dependiente de la frecuencia.** Probabilidad de adopción que depende de cuán común es la variante. El caso conformista consiste en adoptar la variante mayoritaria con probabilidad *superior* a su frecuencia (Boyd y Richerson, 1985). *Definición operacional:* la función que relaciona frecuencia observada y probabilidad de adopción tiene forma sigmoide alrededor de la mitad. *Contraejemplo:* copiar a una persona elegida al azar hace que la probabilidad de adoptar sea igual a la frecuencia; eso es imitación, pero no es conformismo.
+**Sesgo dependiente de la frecuencia.** Es la tendencia a adoptar algo según cuán común sea. Su caso más conocido es el conformismo, que consiste en adoptar la variante mayoritaria con una probabilidad mayor que su proporción en la población (Boyd y Richerson, 1985): si el 60 % usa una medida, más del 60 % de los nuevos la elegirá. Se detecta dibujando cuántos adoptan frente a cuántos hay; si la curva tiene forma de S alrededor de la mitad, hay conformismo. No hay que confundirlo con copiar a una persona elegida al azar: ahí la probabilidad de adoptar es igual a la frecuencia, y eso es imitación, pero no conformismo.
 
-**Sesgo de prestigio.** Preferencia por copiar a individuos a quienes otros conceden deferencia, incluso en dominios distintos de aquel en que destacaron. Henrich y Gil-White (2001) lo distinguen de la sumisión ante quien domina por la fuerza. *Definición operacional:* la probabilidad de copia depende de indicadores de deferencia libremente otorgada, controlando por capacidad de sancionar. *Contraejemplo:* adoptar la religión del conquistador bajo amenaza de castigo es coerción o dominación.
+**Sesgo de prestigio.** Es la inclinación a copiar a quienes los demás admiran y escuchan por voluntad propia, incluso en asuntos distintos de aquel en que destacaron, como cuando alguien imita el modo de vestir de una científica famosa. Henrich y Gil-White (2001) lo separan con cuidado de la dominación, que es obedecer a quien puede castigarte. Para distinguirlos hay que mirar si la deferencia se da libremente o si hay una sanción detrás. Adoptar la religión del conquistador bajo amenaza no es prestigio, es coerción.
 
-**Deriva cultural.** Cambio en las frecuencias producido por el muestreo aleatorio en poblaciones finitas, sin que ninguna variante sea preferida. *Definición operacional:* la distribución de frecuencias y su recambio son compatibles con un modelo de copia aleatoria con innovación. *Contraejemplo:* si al introducir una ventaja técnica verificable una variante sube en todas las comunidades a la vez, atribuir el cambio a deriva es insostenible, porque la deriva no coordina direcciones entre poblaciones independientes.
+**Deriva cultural.** Es el cambio de frecuencias por pura suerte del muestreo, sin que ninguna variante sea preferida. En un grupo pequeño unas personas dejan más imitadores que otras por azar, y con las generaciones una variante puede subir o desaparecer sin que nadie la prefiera, como pasa con una moneda que sale cara varias veces seguidas. Se sospecha cuando la distribución de popularidades coincide con la de un modelo de copia aleatoria. Se descarta cuando la misma variante sube a la vez en comunidades independientes tras una ventaja verificable, porque la deriva no coordina direcciones entre poblaciones que no se hablan.
 
 ## 📖 Desarrollo
 
@@ -81,7 +81,7 @@ El movimiento conceptual central es el **pensamiento poblacional**. No se pregun
 
 ### Mecanismo: cuatro reglas y cuatro dinámicas
 
-Sea $p$ la frecuencia de la variante A en una población grande, con una única alternativa B. Las cuatro reglas que siguen son modelos didácticos, simplificaciones de familias de modelos de la literatura citada.
+Para ver qué hace cada regla, usaremos una población grande con solo dos variantes de una práctica, A y B, y llamaremos $p$ a la fracción de personas que usa A. Cada periodo, los aprendices eligen según una regla, y las ecuaciones solo dicen cuánto vale $p$ en el periodo siguiente. Las cuatro reglas que siguen son modelos didácticos, simplificaciones de familias de modelos de la literatura citada.
 
 La primera es la **copia insesgada**: cada aprendiz elige un modelo al azar y lo copia. La frecuencia esperada no cambia,
 
@@ -89,7 +89,7 @@ $$
 p_{t+1}=p_t .
 $$
 
-Este resultado, aparentemente trivial, es la línea de base de todo lo demás. La transmisión por sí sola no produce difusión. Cuando alguien explica que algo se expandió «porque la gente se imita», debe añadir qué rompe la simetría.
+Si cada aprendiz copia a alguien al azar, en promedio nada se mueve. Este resultado, aparentemente trivial, es la línea de base de todo lo demás. La transmisión por sí sola no produce difusión. Cuando alguien explica que algo se expandió «porque la gente se imita», debe añadir qué rompe la simetría.
 
 La segunda es el **sesgo de contenido** o sesgo directo. Si al encontrar ambas variantes el aprendiz se inclina hacia A con fuerza $b$, una forma estándar es
 
@@ -97,9 +97,9 @@ $$
 p_{t+1}=p_t + b\,p_t(1-p_t).
 $$
 
-El término $p_t(1-p_t)$ mide las oportunidades de comparación: es pequeño cuando A es rara y cuando A es casi universal, y máximo en la mitad. De ahí la forma en S.
+El término $p_t(1-p_t)$ cuenta, en esencia, cuántos aprendices se topan con las dos variantes a la vez y pueden compararlas, es decir, mide las oportunidades de comparación: es pequeño cuando A es rara y cuando A es casi universal, y máximo en la mitad. De ahí la forma en S.
 
-La tercera es el **sesgo conformista**. Si cada aprendiz observa tres modelos y adopta la variante mayoritaria con un peso $D$ entre 0 y 1, la recursión es
+La tercera es el **sesgo conformista**. Si cada aprendiz mira a tres personas y se inclina por la variante que usa la mayoría de ellas, con una fuerza $D$ entre 0 y 1 (cero es no hacerles caso, uno es seguirlas siempre), la recursión es
 
 $$
 p_{t+1}=p_t + D\,p_t(1-p_t)(2p_t-1).
@@ -128,7 +128,7 @@ flowchart TD
 
 ### Medición: del laboratorio al archivo
 
-La evidencia sobre reglas de aprendizaje social proviene de tres fuentes con fortalezas complementarias. Los **experimentos** permiten manipular por separado contenido, frecuencia e identidad del modelo, y muestran de manera repetida que las personas usan información social de forma selectiva; su debilidad es la validez externa y la heterogeneidad individual, que suele ser grande. Los **estudios de campo** con redes de aprendizaje identifican canales reales, a costa de confundir con facilidad influencia y homofilia: dos amigos se parecen porque uno convenció al otro o porque se hicieron amigos por parecerse. Las **series históricas y arqueológicas** ofrecen profundidad temporal y casi ninguna información directa sobre el acto de aprender.
+La evidencia sobre reglas de aprendizaje social proviene de tres fuentes con fortalezas complementarias. Los **experimentos** permiten manipular por separado contenido, frecuencia e identidad del modelo, y muestran de manera repetida que las personas usan información social de forma selectiva; su debilidad es la validez externa, es decir, que lo que pasa en una sala con estudiantes no tiene por qué pasar en una aldea, y la heterogeneidad individual, que suele ser grande. Los **estudios de campo** con redes de aprendizaje identifican canales reales, a costa de confundir con facilidad influencia y **homofilia** (la tendencia a juntarse con quien ya se parece a uno): dos amigos se parecen porque uno convenció al otro o porque se hicieron amigos por parecerse. Las **series históricas y arqueológicas** ofrecen profundidad temporal y casi ninguna información directa sobre el acto de aprender.
 
 Para esta última familia existe una tradición de pruebas contra el modelo neutral. Neiman (1995) usó la lógica de deriva e innovación para interpretar la variación estilística en cerámica de Illinois, y Bentley, Hahn y Shennan (2004) mostraron que distribuciones de popularidad tan distintas como nombres de pila, motivos decorativos y otros repertorios pueden parecerse mucho a lo que produce la copia aleatoria. La enseñanza metodológica es doble. Primero, un patrón llamativo, con pocas variantes muy populares y una cola larga de variantes raras, **no requiere** que las populares sean mejores. Segundo, la compatibilidad con el modelo neutral no demuestra neutralidad: distintos sesgos pueden compensarse y el promediado temporal de los conjuntos arqueológicos altera los estadísticos.
 
@@ -158,7 +158,7 @@ La discusión sobre Tasmania condensa la frontera del campo. El argumento de Hen
 
 Vaesen, Collard, Cosgrove y Roebroeks cuestionaron que el tamaño poblacional explique los cambios pasados de complejidad cultural, revisando tanto los supuestos de los modelos como la evidencia etnográfica y arqueológica invocada (Vaesen et al., 2016). Entre los problemas señalados están la dificultad de medir la población efectiva en el pasado, la posibilidad de que los cambios tasmanos respondan a decisiones de subsistencia o a condiciones ambientales, y la dependencia de los resultados respecto de supuestos sobre cómo se elige al modelo. El debate continúa. Su lección para esta clase es que **un modelo matemáticamente correcto puede ser históricamente inaplicable** si sus variables no se miden o sus condiciones de frontera no se cumplen.
 
-La otra frontera es la identificación. Con la proliferación de corpus digitalizados es posible medir frecuencias de palabras, patentes o citas a escala enorme. Más observaciones de frecuencias no resuelven por sí mismas qué regla de aprendizaje operó, porque el problema no es de ruido sino de equivalencia observacional. Lo que resuelve es información de otro tipo: redes de contacto, cambios exógenos en la visibilidad de una variante, fronteras administrativas que cortan vecindades similares. Ahí la evolución cultural necesita las herramientas cuasiexperimentales de [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md) y la cautela espacial de [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md).
+La otra frontera es la identificación. Con la proliferación de corpus digitalizados es posible medir frecuencias de palabras, patentes o citas a escala enorme. Más observaciones de frecuencias no resuelven por sí mismas qué regla de aprendizaje operó, porque el problema no es de ruido sino de **equivalencia observacional**: reglas distintas pueden dibujar exactamente la misma curva, y entonces ningún dato adicional de la misma clase las separa. Lo que resuelve es información de otro tipo: redes de contacto, cambios exógenos en la visibilidad de una variante, fronteras administrativas que cortan vecindades similares. Ahí la evolución cultural necesita las herramientas cuasiexperimentales de [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md) y la cautela espacial de [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md).
 
 ## 🧮 Ejemplo trabajado
 
@@ -267,15 +267,15 @@ La primera parte de la salida entrega los parámetros de la campana que mejor im
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con bastante firmeza** que los seres humanos aprenden de otros de manera selectiva, que la identidad del modelo, la frecuencia de la conducta y su contenido influyen en la adopción, y que distintas reglas de aprendizaje producen dinámicas agregadas cualitativamente diferentes. La parte matemática, es decir, qué se sigue de cada conjunto de supuestos, no está en disputa.
+Hay tres cosas de las que podemos estar bastante seguros, y la razón es que han sido puestas a prueba muchas veces en laboratorio. La primera es que las personas no copian a ciegas: la identidad del modelo, cuánta gente hace lo mismo y lo que la conducta misma ofrece influyen en lo que se adopta. La segunda es que reglas de aprendizaje distintas producen dinámicas distintas en el conjunto, como acabamos de ver al calcular. La tercera, la más sólida, es la parte matemática: lo que se sigue de cada conjunto de supuestos es cuestión de cálculo y no se discute.
 
-**Sostiene moderadamente** que el pensamiento poblacional aporta explicaciones útiles de patrones históricos y arqueológicos, como la persistencia de diferencias entre comunidades o la forma de ciertas distribuciones de popularidad. Aquí la evidencia es compatible con los modelos con mayor frecuencia de lo que los discrimina, y conviene no presentar compatibilidad como confirmación.
+Donde la seguridad baja es en el paso a la historia. Que el pensamiento poblacional ayude a explicar la persistencia de diferencias entre comunidades o la forma de ciertas distribuciones de popularidad es una apuesta razonable, pero los datos suelen ser compatibles con los modelos más a menudo de lo que los distinguen entre sí, y conviene no vender la compatibilidad como confirmación.
 
-**Es materia de debate** el peso relativo de la selección entre variantes y de la transformación por reconstrucción, así como la generalidad del conformismo en sentido estricto. En experimentos, la proporción de personas que muestra una respuesta claramente sigmoide a la frecuencia varía según la tarea, el pago y la población estudiada. También se disputa el vínculo entre tamaño poblacional y complejidad tecnológica.
+Hay desacuerdos reales. Los especialistas no se ponen de acuerdo en cuánto pesa la selección entre variantes frente a la transformación por reconstrucción, ni en cuán general es el conformismo en sentido estricto: en experimentos, la proporción de personas con una respuesta claramente sigmoide a la frecuencia varía con la tarea, el pago y la población estudiada. Tampoco se ha cerrado el vínculo entre tamaño poblacional y complejidad tecnológica.
 
-**Es exploratorio** trasladar parámetros estimados en laboratorio a procesos históricos de siglos. Un valor de $D$ medido con estudiantes resolviendo una tarea en pantalla no es una estimación de la fuerza conformista entre campesinos frente a un cambio de cultivo.
+Lo que todavía no sabemos hacer es trasladar parámetros de laboratorio a procesos de siglos. Un valor de $D$ medido con estudiantes frente a una pantalla no estima la fuerza conformista de campesinos ante un cambio de cultivo.
 
-**No sostiene** varias proposiciones que a veces se cuelgan del programa. No sostiene que lo que se difundió fuera mejor: la deriva, el prestigio y la coerción difunden variantes mediocres. No sostiene que lo que persiste sea funcional. No sostiene jerarquías entre sociedades según su «nivel» cultural: la maquinaria no contiene ningún eje de progreso. Y no sostiene que se pueda inferir el mecanismo de transmisión desde una sola serie de frecuencias.
+Y hay cosas que el programa no dice, aunque a veces se le cuelguen. Que algo se difundiera no prueba que fuera mejor, porque la deriva, el prestigio y la coerción también difunden variantes mediocres. Que algo persista no prueba que sea funcional. Tampoco hay jerarquías entre sociedades según su «nivel» cultural: la maquinaria no contiene ningún eje de progreso. Y una sola serie de frecuencias no permite inferir el mecanismo de transmisión.
 
 La posición rival más fuerte merece quedar escrita. Un crítico puede argumentar que todo el aparato es redundante para la historia: allí donde hay fuentes suficientes para identificar el canal, el historiador ya puede narrar la adopción sin ecuaciones, y allí donde no las hay, las ecuaciones no la identifican. La respuesta razonable es parcial. Los modelos agregan valor cuando obligan a hacer explícita una predicción contraintuitiva (un umbral, una no difusión) que orienta la búsqueda documental; agregan poco cuando se usan para poner notación a un relato ya cerrado.
 
@@ -338,9 +338,9 @@ El equilibrio iguala pagos: $1-x=1-c$, de donde $x=c=0{,}4$. En ese punto ambos 
 
 ## ⚠️ Errores frecuentes
 
-**Leer una S como firma de contagio.** Es el error más caro. Una distribución unimodal de fechas de adopción produce una curva acumulada en S cualquiera que sea la razón por la que cada unidad adoptó cuando lo hizo.
+**Leer una S como firma de contagio.** Es el error más caro. Si la mayoría adopta en fechas cercanas a un momento central y pocos muy temprano o muy tarde (lo que los estadísticos llaman distribución unimodal), la curva acumulada dibuja una S sea cual sea la razón por la que cada unidad adoptó cuando lo hizo.
 
-**Llamar conformismo a toda influencia de la mayoría.** Si la probabilidad de adoptar es proporcional a la frecuencia, se trata de copia insesgada. El conformismo en sentido técnico exige sobrerrepresentar a la mayoría, y esa diferencia decide si hay umbral.
+**Llamar conformismo a toda influencia de la mayoría.** Si la probabilidad de adoptar es proporcional a la frecuencia (con el 30 % usándola, el 30 % de los nuevos la elige), se trata de copia insesgada. El conformismo en sentido técnico exige sobrerrepresentar a la mayoría, y esa diferencia decide si hay umbral.
 
 **Inferir utilidad desde la persistencia.** El razonamiento «si duró cuatro siglos, algo resolvía» ignora la dependencia de la frecuencia, la deriva y la imposición. La función de una práctica debe mostrarse con evidencia independiente de su supervivencia.
 
