@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 590" width="880" height="590" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Cinco debates abiertos del bloque, cada uno con las dos posiciones que tiran en sentidos opuestos</title>
+<rect width="880" height="590" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42" font-size="22" fill="#3b2670" font-weight="700" text-anchor="middle" >Cinco cuerdas que todavía están tirando</text>
+<text x="440" y="67" font-size="12.5" fill="#5b6675" font-weight="400" text-anchor="middle" >Ninguno de estos debates se cierra con más capacidad de cómputo.</text>
+<rect x="35" y="528" width="810" height="44" rx="12" fill="#3b2670" stroke="none" stroke-width="1.3" />
+<text x="440" y="555" font-size="13.5" fill="#ffffff" font-weight="600" text-anchor="middle" >Lo que los separa casi siempre es qué le quieres pedir a la herramienta, y para qué uso.</text>
+<text x="440" y="116" font-size="13.5" fill="#1f2a37" font-weight="700" text-anchor="middle" >¿Explica algo una simulación?</text>
+<path d="M410 138 L318 138" fill="none" stroke="#1f6f8b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<polygon points="318,138 327.0,133.7 327.0,142.3" fill="#1f6f8b"/>
+<path d="M470 138 L562 138" fill="none" stroke="#c0602b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<polygon points="562,138 553.0,142.3 553.0,133.7" fill="#c0602b"/>
+<circle cx="440" cy="138" r="10" fill="#ffffff" stroke="#3b2670" stroke-width="3" />
+<rect x="30" y="102" width="272" height="64" rx="10" fill="#eef6f9" stroke="none" stroke-width="1.3" />
+<text x="166" y="129.0" font-size="12" fill="#1f6f8b" font-weight="600" text-anchor="middle" >Sí: mostrar cómo crece</text>
+<text x="166" y="145.2" font-size="12" fill="#1f6f8b" font-weight="600" text-anchor="middle" >es explicar</text>
+<rect x="578" y="102" width="272" height="64" rx="10" fill="#fff3e0" stroke="none" stroke-width="1.3" />
+<text x="714" y="129.0" font-size="12" fill="#8a4a1a" font-weight="600" text-anchor="middle" >No: muchas reglas dan</text>
+<text x="714" y="145.2" font-size="12" fill="#8a4a1a" font-weight="600" text-anchor="middle" >el mismo patrón</text>
+<text x="440" y="198" font-size="13.5" fill="#1f2a37" font-weight="700" text-anchor="middle" >¿Cabe la historia en un juego?</text>
+<path d="M410 220 L318 220" fill="none" stroke="#1f6f8b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<polygon points="318,220 327.0,215.7 327.0,224.3" fill="#1f6f8b"/>
+<path d="M470 220 L562 220" fill="none" stroke="#c0602b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<polygon points="562,220 553.0,224.3 553.0,215.7" fill="#c0602b"/>
+<circle cx="440" cy="220" r="10" fill="#ffffff" stroke="#3b2670" stroke-width="3" />
+<rect x="30" y="184" width="272" height="64" rx="10" fill="#eef6f9" stroke="none" stroke-width="1.3" />
+<text x="166" y="211.0" font-size="12" fill="#1f6f8b" font-weight="600" text-anchor="middle" >Ilumina alianzas</text>
+<text x="166" y="227.2" font-size="12" fill="#1f6f8b" font-weight="600" text-anchor="middle" >y negociaciones</text>
+<rect x="578" y="184" width="272" height="64" rx="10" fill="#fff3e0" stroke="none" stroke-width="1.3" />
+<text x="714" y="211.0" font-size="12" fill="#8a4a1a" font-weight="600" text-anchor="middle" >Los actores y lo que quieren</text>
+<text x="714" y="227.2" font-size="12" fill="#8a4a1a" font-weight="600" text-anchor="middle" >también están en disputa</text>
+<text x="440" y="280" font-size="13.5" fill="#1f2a37" font-weight="700" text-anchor="middle" >¿Predecir es comprender?</text>
+<path d="M410 302 L318 302" fill="none" stroke="#1f6f8b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<polygon points="318,302 327.0,297.7 327.0,306.3" fill="#1f6f8b"/>
+<path d="M470 302 L562 302" fill="none" stroke="#c0602b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<polygon points="562,302 553.0,306.3 553.0,297.7" fill="#c0602b"/>
+<circle cx="440" cy="302" r="10" fill="#ffffff" stroke="#3b2670" stroke-width="3" />
+<rect x="30" y="266" width="272" height="64" rx="10" fill="#eef6f9" stroke="none" stroke-width="1.3" />
+<text x="166" y="293.0" font-size="12" fill="#1f6f8b" font-weight="600" text-anchor="middle" >Es el control más severo</text>
+<text x="166" y="309.2" font-size="12" fill="#1f6f8b" font-weight="600" text-anchor="middle" >contra teorías cómodas</text>
+<rect x="578" y="266" width="272" height="64" rx="10" fill="#fff3e0" stroke="none" stroke-width="1.3" />
+<text x="714" y="293.0" font-size="12" fill="#8a4a1a" font-weight="600" text-anchor="middle" >Se acaba midiendo inercia</text>
+<text x="714" y="309.2" font-size="12" fill="#8a4a1a" font-weight="600" text-anchor="middle" >y olvidando mecanismos</text>
+<text x="440" y="362" font-size="13.5" fill="#1f2a37" font-weight="700" text-anchor="middle" >¿Se puede delegar la lectura?</text>
+<path d="M410 384 L318 384" fill="none" stroke="#1f6f8b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<polygon points="318,384 327.0,379.7 327.0,388.3" fill="#1f6f8b"/>
+<path d="M470 384 L562 384" fill="none" stroke="#c0602b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<polygon points="562,384 553.0,388.3 553.0,379.7" fill="#c0602b"/>
+<circle cx="440" cy="384" r="10" fill="#ffffff" stroke="#3b2670" stroke-width="3" />
+<rect x="30" y="348" width="272" height="64" rx="10" fill="#eef6f9" stroke="none" stroke-width="1.3" />
+<text x="166" y="375.0" font-size="12" fill="#1f6f8b" font-weight="600" text-anchor="middle" >Da escala y hace</text>
+<text x="166" y="391.2" font-size="12" fill="#1f6f8b" font-weight="600" text-anchor="middle" >explícitas las reglas</text>
+<rect x="578" y="348" width="272" height="64" rx="10" fill="#fff3e0" stroke="none" stroke-width="1.3" />
+<text x="714" y="375.0" font-size="12" fill="#8a4a1a" font-weight="600" text-anchor="middle" >Leyendo se descubre que</text>
+<text x="714" y="391.2" font-size="12" fill="#8a4a1a" font-weight="600" text-anchor="middle" >la pregunta estaba mal</text>
+<text x="440" y="444" font-size="13.5" fill="#1f2a37" font-weight="700" text-anchor="middle" >¿Publicar pronósticos de conflicto?</text>
+<path d="M410 466 L318 466" fill="none" stroke="#1f6f8b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<polygon points="318,466 327.0,461.7 327.0,470.3" fill="#1f6f8b"/>
+<path d="M470 466 L562 466" fill="none" stroke="#c0602b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<polygon points="562,466 553.0,470.3 553.0,461.7" fill="#c0602b"/>
+<circle cx="440" cy="466" r="10" fill="#ffffff" stroke="#3b2670" stroke-width="3" />
+<rect x="30" y="430" width="272" height="64" rx="10" fill="#eef6f9" stroke="none" stroke-width="1.3" />
+<text x="166" y="457.0" font-size="12" fill="#1f6f8b" font-weight="600" text-anchor="middle" >Abiertos sirven a</text>
+<text x="166" y="473.2" font-size="12" fill="#1f6f8b" font-weight="600" text-anchor="middle" >la ayuda humanitaria</text>
+<rect x="578" y="430" width="272" height="64" rx="10" fill="#fff3e0" stroke="none" stroke-width="1.3" />
+<text x="714" y="457.0" font-size="12" fill="#8a4a1a" font-weight="600" text-anchor="middle" >Sirven igual a</text>
+<text x="714" y="473.2" font-size="12" fill="#8a4a1a" font-weight="600" text-anchor="middle" >una policía política</text>
+</svg>

@@ -11,7 +11,7 @@
 > **Bloque:** [B10 · Agentes, redes e inteligencia artificial](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — el efecto de la topología sobre la difusión está bien establecido en modelos, pero atribuir a contagio por la red una difusión histórica observada exige descartar homofilia y exposición común, lo que rara vez se logra del todo.
 
-![Mapa de la clase C056](../../assets/diagramas/clases/C056.svg)
+![Red esquemática en que una familia une tres grupos que no se tratan entre sí: aunque tenga pocos lazos, casi todo lo que va de un grupo a otro pasa por ella](../../assets/diagramas/clases/C056.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,11 +37,11 @@ Para el laboratorio de sociedad artificial que construimos en este bloque, el ca
 
 ## 🎯 Propósito
 
-Una noticia de la caída de una junta, una técnica de amalgamación de plata, una consigna de huelga, una cepa de viruela y una manera de redactar constituciones tienen poco en común salvo esto: llegaron a unos lugares antes que a otros, y el orden de llegada dependió en parte de quién estaba conectado con quién. El lenguaje de redes permite convertir esa intuición en objetos que se miden y en predicciones que pueden fallar.
+Fíjate en lo que te acaba de pasar leyendo el caso de los Médici: el grafo convence antes que el argumento. Ves a una familia en el cruce de todos los caminos y ya crees saber por qué ganó. Pero esa misma imagen podría salir de un archivo que se conservó mejor, de haber elegido la capa de lazos que favorece la historia o de que las familias conectadas se parecieran de antemano.
 
-La decisión de investigación que esta clase habilita es **determinar cuándo un patrón de difusión histórica puede atribuirse a la estructura de relaciones y cuándo es igual de compatible con que los lugares conectados se parecieran o recibieran el mismo golpe**. Es una decisión con consecuencias prácticas. Si la ola de motines de un año se propagó por los caminos, la explicación está en la comunicación entre localidades; si todas sufrieron la misma mala cosecha, la explicación está en el clima y el mapa de caminos es decorado; si las localidades unidas por caminos son precisamente las que producen lo mismo, ambas historias predicen el mismo mapa.
+La pregunta que vas a aprender a responder es entonces bien concreta: **cuándo puedes atribuir a la red la manera en que algo se difundió**. Piensa en una ola de motines. Si pasó de pueblo en pueblo por los caminos, la explicación está en la comunicación. Si todos sufrieron la misma mala cosecha, está en el clima y el mapa de caminos es decorado. Y si los pueblos unidos por caminos son justamente los que cultivan lo mismo, las dos historias dibujan el mismo mapa.
 
-Para tomar esa decisión hacen falta tres cosas. Un vocabulario mínimo de medidas, con conciencia de qué supone cada una. Un repertorio de mecanismos de difusión, porque contagiarse de un rumor y sumarse a una revuelta no obedecen la misma regla. Y un protocolo de sospecha, que incluya redes placebo, permutaciones y atención a los lazos que las fuentes no registraron. Al terminar deberías poder leer un grafo bonito en un artículo de historia digital y saber qué preguntarle.
+Para separarlas necesitas tres cosas, y la clase las construye en ese orden. Unas pocas medidas (grado, intermediación, distancia) sabiendo qué supone cada una. Dos reglas de contagio, porque enterarse de un rumor pide una sola persona y sumarse a una revuelta puede pedir varias (Centola y Macy, 2007). Y un protocolo de sospecha, con redes permutadas, borrado de lazos y atención a lo que las fuentes callan. De paso, los agentes de [C055](../B10-agentes-redes-e-inteligencia-artificial/C055-modelos-basados-en-agentes.md) dejan la cuadrícula y empiezan a tener conocidos.
 
 ## 📋 Resultados de aprendizaje
 
@@ -101,18 +101,18 @@ El esquema siguiente ordena el recorrido desde la fuente hasta una afirmación d
 
 ```mermaid
 flowchart TD
-    A[Fuentes: cartas, contratos, registros] --> B[Regla de lazo, tipo, direccion y fecha]
+    A[Fuentes: cartas, contratos, registros] --> B[Regla de lazo, tipo, dirección y fecha]
     B --> C[Red observada]
     S[Supervivencia desigual de archivos] --> C
-    C --> D[Orden de adopcion observado]
-    D --> E{Esta el orden alineado con la red}
-    E -->|No mas que en redes permutadas| F[Sin evidencia de difusion por esta red]
-    E -->|Si| G{Se descartan homofilia y shock comun}
-    G -->|No| H[Asociacion compatible con varias historias]
-    G -->|Si, con diseno adicional| I[Difusion por la red como explicacion preferida]
+    C --> D[Orden de adopción observado]
+    D --> E{Está el orden alineado con la red}
+    E -->|No más que en redes permutadas| F[Sin evidencia de difusión por esta red]
+    E -->|Sí| G{Se descartan homofilia y choque común}
+    G -->|No| H[Asociación compatible con varias historias]
+    G -->|Sí, con diseño adicional| I[Difusión por la red como explicación preferida]
     X[Atributos previos compartidos] --> D
     X --> C
-    Z[Shock geografico o climatico comun] --> D
+    Z[Choque geográfico o climático común] --> D
 ```
 
 ### Medir: qué dice y qué calla cada número
@@ -149,7 +149,7 @@ La tercera son las estructuras de orden superior. Una asamblea de veinte persona
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C056](../../assets/diagramas/clases/C056-ejemplo.svg)
+![En un anillo de pueblos ficticios la misma noticia llega a todos o se queda quieta según si basta un vecino para sumarse o hacen falta dos](../../assets/diagramas/clases/C056-ejemplo.svg)
 
 Tomemos ocho pueblos **ficticios**, numerados del 1 al 8, dispuestos en anillo a lo largo de un circuito de caminos. Cada pueblo está conectado con sus dos vecinos más próximos a cada lado: el 1 con 7, 8, 2 y 3; el 2 con 8, 1, 3 y 4; y así sucesivamente. Todos tienen grado 4.
 
@@ -267,7 +267,7 @@ A escala continental, la circulación de noticias durante la crisis de 1808 a 18
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): reconstruir y atacar una red.** Partan de un epistolario, un conjunto de actas o un listado de socios que puedan consultar, o de un mini corpus ficticio de quince cartas inventadas por la otra pareja. En los primeros 40 minutos escriban la regla de lazo y construyan la lista de aristas con fecha y tipo. En los 40 siguientes calculen grado e intermediación y formulen una afirmación sobre quién era central. En los 40 finales ataquen su propia afirmación: eliminen al azar el 20 % de los documentos diez veces y registren en cuántas réplicas se mantiene el nodo más central; luego redacten las tres explicaciones rivales de esa centralidad. El entregable es un repositorio pequeño con datos, regla y script, que se añade al laboratorio del bloque.
+**Taller: reconstruir y atacar una red.** Parte de un epistolario, un conjunto de actas o un listado de socios que puedas consultar; si no tienes ninguno a mano, inventa quince cartas breves entre ocho personajes. Primero escribe la regla de lazo y construye la lista de aristas con fecha y tipo. Después calcula grado e intermediación y formula por escrito una afirmación sobre quién era central. Por último, atácala: elimina al azar el 20 % de los documentos diez veces, registra en cuántas réplicas se mantiene el nodo más central y redacta tres explicaciones rivales de esa centralidad. El entregable es un repositorio pequeño con datos, regla y script, que se añade al laboratorio del bloque. Si lo haces con otras personas, intercambien los corpus antes de la última parte: es más fácil atacar una red ajena.
 
 **Ejercicio 1 (básico).** En una estrella con un centro y cinco hojas, calcula el grado, la distancia media entre pares de nodos y la intermediación (número de pares de otros nodos cuyo camino más corto pasa por él) del centro.
 
@@ -330,7 +330,7 @@ Sean adoptantes los nodos $1,\dots,m$. El nodo $m+1$ tiene como vecinos a la izq
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Piensa en la última cosa que supiste por un conocido lejano y en la última que te animaste a hacer porque la hacían tus amigos. Con esas dos escenas en la cabeza y la clase cerrada, contesta:
 
 1. ¿Por qué un atajo de larga distancia puede acelerar un rumor y no ayudar a una rebelión?
 2. Enumera las cinco decisiones de construcción de una red e indica cuál cambiaría más el resultado en una red de padrinazgos parroquiales.

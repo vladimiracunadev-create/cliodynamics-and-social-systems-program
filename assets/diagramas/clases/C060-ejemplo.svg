@@ -1,1 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 580" width="880" height="580" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Ejemplo trabajado de C060</title><defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs><rect x="0.5" y="0.5" width="879" height="579" rx="14" fill="#ffffff" stroke="#d7e0ea"/><rect x="20" y="18" width="840" height="66" rx="10" fill="#00796b" stroke="#00796b" stroke-width="1.5"/><text x="40" y="39" text-anchor="start" font-size="12" font-weight="600" fill="#ffffff">C060 · Ejemplo trabajado</text><text x="440" y="65" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Rastrear la tasa de ocupación de una cárcel provincial (datos ficticios)</text><rect x="70" y="108" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="136" r="18" fill="#00796b"/><text x="38" y="141" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text><text x="465" y="141" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">La suma SHA-256 coincide: la discrepancia no está en el archivo de entrada</text><path d="M38 155 L38 181" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="182" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="210" r="18" fill="#00796b"/><text x="38" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text><text x="465" y="215" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Un filtro no documentado elimina 1874 y un cambio posterior sustituye el denominador: sale 115 %</text><path d="M38 229 L38 255" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="256" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="284" r="18" fill="#00796b"/><text x="38" y="289" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text><text x="465" y="289" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">La versión publicada mezclaba plazas y capacidad de emergencia: 117,4 %, redondeado a 118 %</text><path d="M38 303 L38 329" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="330" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="358" r="18" fill="#00796b"/><text x="38" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text><text x="465" y="363" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Con una sola definición y los cinco años: 124,2 % como media de tasas</text><path d="M38 377 L38 403" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="404" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="432" r="18" fill="#00796b"/><text x="38" y="437" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">5</text><text x="465" y="437" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Como cociente agregado, con los mismos datos: 125,0 %</text><rect x="20" y="482" width="840" height="78" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="440" y="506" text-anchor="middle" font-size="11" font-weight="700" fill="#2e8b57">RESULTADO</text><text x="440" y="535" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">Se sostiene la sobreocupación persistente y debe corregirse su magnitud</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 530" width="880" height="530" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Seis tasas de ocupación de una misma cárcel según filas, denominador y fórmula</title>
+<rect width="880" height="530" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42" font-size="22" fill="#3b2670" font-weight="700" text-anchor="middle" >Una cárcel, los mismos cinco años, seis tasas distintas</text>
+<text x="440" y="67" font-size="12.5" fill="#5b6675" font-weight="400" text-anchor="middle" >Auditoría de un «118 %» publicado. Cárcel y cifras ficticias.</text>
+<rect x="35" y="468" width="810" height="44" rx="12" fill="#3b2670" stroke="none" stroke-width="1.3" />
+<text x="440" y="495" font-size="13.5" fill="#ffffff" font-weight="600" text-anchor="middle" >La sobreocupación sobrevive a todas las versiones. Su tamaño, no.</text>
+<path d="M90 390 H790" fill="none" stroke="#aab4c0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M90 390 V397" fill="none" stroke="#aab4c0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="90.0" y="416" font-size="11.5" fill="#8a94a3" font-weight="400" text-anchor="middle" >112 %</text>
+<path d="M190 390 V397" fill="none" stroke="#aab4c0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="190.0" y="416" font-size="11.5" fill="#8a94a3" font-weight="400" text-anchor="middle" >114 %</text>
+<path d="M290 390 V397" fill="none" stroke="#aab4c0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="290.0" y="416" font-size="11.5" fill="#8a94a3" font-weight="400" text-anchor="middle" >116 %</text>
+<path d="M390 390 V397" fill="none" stroke="#aab4c0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="390.0" y="416" font-size="11.5" fill="#8a94a3" font-weight="400" text-anchor="middle" >118 %</text>
+<path d="M490 390 V397" fill="none" stroke="#aab4c0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="490.0" y="416" font-size="11.5" fill="#8a94a3" font-weight="400" text-anchor="middle" >120 %</text>
+<path d="M590 390 V397" fill="none" stroke="#aab4c0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="590.0" y="416" font-size="11.5" fill="#8a94a3" font-weight="400" text-anchor="middle" >122 %</text>
+<path d="M690 390 V397" fill="none" stroke="#aab4c0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="690.0" y="416" font-size="11.5" fill="#8a94a3" font-weight="400" text-anchor="middle" >124 %</text>
+<path d="M790 390 V397" fill="none" stroke="#aab4c0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="790.0" y="416" font-size="11.5" fill="#8a94a3" font-weight="400" text-anchor="middle" >126 %</text>
+<text x="440" y="444" font-size="12" fill="#8a94a3" font-weight="400" text-anchor="middle" >tasa media de ocupación, 1871-1875</text>
+<path d="M210 112 V390" fill="none" stroke="#e4e9ef" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="210" cy="112" r="8" fill="#c0602b" stroke="none" stroke-width="1.5" />
+<text x="225.00000000000028" y="111" font-size="14" fill="#c0602b" font-weight="700" text-anchor="start" >114,4 %</text>
+<text x="225.00000000000028" y="128" font-size="11.5" fill="#5b6675" font-weight="400" text-anchor="start" >capacidad de emergencia, sin 1874 (se imprimió 115)</text>
+<path d="M360 159 V390" fill="none" stroke="#e4e9ef" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="360" cy="159" r="8" fill="#c0602b" stroke="none" stroke-width="1.5" />
+<text x="375.0000000000003" y="158" font-size="14" fill="#c0602b" font-weight="700" text-anchor="start" >117,4 %</text>
+<text x="375.0000000000003" y="175" font-size="11.5" fill="#5b6675" font-weight="400" text-anchor="start" >dos capacidades mezcladas: la cifra publicada, «118»</text>
+<path d="M450 206 V390" fill="none" stroke="#e4e9ef" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="450" cy="206" r="8" fill="#8a94a3" stroke="none" stroke-width="1.5" />
+<text x="465.0000000000001" y="205" font-size="14" fill="#5b6675" font-weight="700" text-anchor="start" >119,2 %</text>
+<text x="465.0000000000001" y="222" font-size="11.5" fill="#5b6675" font-weight="400" text-anchor="start" >capacidad de emergencia, todos los años</text>
+<path d="M620 253 V390" fill="none" stroke="#e4e9ef" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="620" cy="253" r="8" fill="#8a94a3" stroke="none" stroke-width="1.5" />
+<text x="604.9999999999998" y="252" font-size="14" fill="#5b6675" font-weight="700" text-anchor="end" >122,6 %</text>
+<text x="604.9999999999998" y="269" font-size="11.5" fill="#5b6675" font-weight="400" text-anchor="end" >plazas ordinarias, sin 1874</text>
+<path d="M700 300 V390" fill="none" stroke="#e4e9ef" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="700" cy="300" r="8" fill="#3b2670" stroke="none" stroke-width="1.5" />
+<text x="685.0000000000001" y="299" font-size="14" fill="#3b2670" font-weight="700" text-anchor="end" >124,2 %</text>
+<text x="685.0000000000001" y="316" font-size="11.5" fill="#5b6675" font-weight="400" text-anchor="end" >plazas ordinarias, media de las cinco tasas</text>
+<path d="M740 347 V390" fill="none" stroke="#e4e9ef" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="740" cy="347" r="8" fill="#3b2670" stroke="none" stroke-width="1.5" />
+<text x="725.0" y="346" font-size="14" fill="#3b2670" font-weight="700" text-anchor="end" >125,0 %</text>
+<text x="725.0" y="363" font-size="11.5" fill="#5b6675" font-weight="400" text-anchor="end" >plazas ordinarias, suma de internos / suma de plazas</text>
+</svg>

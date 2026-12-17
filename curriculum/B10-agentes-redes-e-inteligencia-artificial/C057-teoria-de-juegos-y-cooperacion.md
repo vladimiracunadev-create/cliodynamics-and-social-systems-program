@@ -11,7 +11,7 @@
 > **Bloque:** [B10 · Agentes, redes e inteligencia artificial](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — los resultados formales sobre juegos repetidos son sólidos, mientras que su uso para explicar instituciones históricas concretas está apoyado de manera desigual y en algunos casos emblemáticos se discute con fuerza.
 
-![Mapa de la clase C057](../../assets/diagramas/clases/C057.svg)
+![Árbol de decisión de un agente lejano que puede robar o ser honesto, con la coalición y el juez como dos maneras distintas de hacer que robar deje de convenirle](../../assets/diagramas/clases/C057.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,11 +37,11 @@ Obsérvese qué está en disputa. Nadie discute la matemática: si existiera una
 
 ## 🎯 Propósito
 
-Un mercader entrega mercancía a un agente que vive a dos meses de navegación. Veinte regantes comparten un canal que hay que limpiar cada primavera. Dos caudillos podrían repartirse una provincia sin guerra y van a la guerra. Un cabildo necesita que los vecinos paguen para reparar un puente que usarán también los que no paguen. Estas situaciones tienen en común que el resultado para cada uno depende de lo que hagan los demás, y que todos lo saben. La teoría de juegos es el lenguaje para razonar sobre ellas con supuestos a la vista.
+Lo notable de la disputa por los magrebíes es que nadie se equivoca en las cuentas. Greif tiene razón en que una coalición así podría mantener honesto a un agente, y Edwards y Ogilvie tienen razón en preguntar dónde están las cartas que muestren el castigo. Ese es el lugar exacto en que la teoría de juegos le sirve a un historiador: te dice qué tendría que haber sido cierto para que una explicación funcione, y por lo tanto qué debes ir a buscar.
 
-La decisión de investigación que esta clase habilita es **usar un juego para convertir una explicación institucional en una predicción contrastable, sin confundir la coherencia del modelo con evidencia de que así ocurrió**. El historiador que dice «la reputación sostenía el comercio a distancia» ha hecho, lo sepa o no, una afirmación de teoría de juegos, con condiciones precisas: que la relación continúe, que las trampas se descubran, que quien descubre pueda avisar y que los avisados tengan razones para castigar. Cada condición es observable en mayor o menor grado. Escribir el juego sirve para saber cuáles hay que ir a buscar.
+Toma la frase «la reputación sostenía el comercio a distancia». Parece una descripción y es una cadena de condiciones: que la relación fuera a continuar, que las trampas se descubrieran, que quien descubría pudiera avisar y que a los avisados les conviniera castigar. Si falla un eslabón, la explicación cae aunque suene impecable. Lo mismo vale para veinte regantes que deben limpiar un canal o para un cabildo que quiere reparar un puente que usarán también los que no paguen.
 
-Al terminar deberías poder tomar un párrafo de historia institucional, identificar el dilema que presupone, calcular bajo qué parámetros la solución propuesta se sostiene, simularla con errores y redactar la lista de evidencia que distinguiría esa solución de sus rivales, incluida la rival más aburrida: que hubiera un juez.
+En las páginas que siguen vas a **convertir un párrafo de historia institucional en un juego**: reconocer qué dilema presupone, calcular con qué parámetros se sostiene la solución propuesta, simularla cuando la gente se equivoca y escribir qué evidencia la separaría de sus rivales. Entre esas rivales está siempre la menos elegante y a menudo la verdadera: que hubiera un juez. Para el laboratorio, es el momento en que tus agentes, que ya se mueven y ya tienen conocidos, empiezan a anticipar lo que harán los otros.
 
 ## 📋 Resultados de aprendizaje
 
@@ -95,16 +95,16 @@ Con los mismos hechos narrados («no cooperaron»), los tres juegos recomiendan 
 
 ```mermaid
 flowchart TD
-    A[Episodio de cooperacion o de su fracaso] --> B{Si el otro coopera, me conviene traicionar}
+    A[Episodio de cooperación o de su fracaso] --> B{Si el otro coopera, me conviene traicionar}
     B -->|No| C{Si el otro no coopera, cooperar es muy costoso}
-    C -->|Si| D[Caza del ciervo: buscar evidencia de comunicacion y garantias]
-    C -->|No| E[Sin dilema relevante: buscar otra explicacion]
-    B -->|Si| F{Si el otro traiciona, prefiero ceder}
-    F -->|Si| G[Gallina: buscar compromisos y senales de firmeza]
+    C -->|Sí| D[Caza del ciervo: buscar evidencia de comunicación y garantías]
+    C -->|No| E[Sin dilema relevante: buscar otra explicación]
+    B -->|Sí| F{Si el otro traiciona, prefiero ceder}
+    F -->|Sí| G[Gallina: buscar compromisos y señales de firmeza]
     F -->|No| H[Dilema del prisionero]
-    H --> I{Hay repeticion y deteccion}
-    I -->|Si| J[Reputacion o reciprocidad: buscar canal de informacion y castigos]
-    I -->|No| K[Cambio de pagos: buscar juez, coercion o garantias]
+    H --> I{Hay repetición y detección}
+    I -->|Sí| J[Reputación o reciprocidad: buscar canal de información y castigos]
+    I -->|No| K[Cambio de pagos: buscar juez, coerción o garantías]
 ```
 
 ### La repetición y su aritmética
@@ -157,7 +157,7 @@ El riesgo es obvio: cada capa añade parámetros que nadie observa. La disciplin
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C057](../../assets/diagramas/clases/C057-ejemplo.svg)
+![Cuanto más difícil es descubrir un robo, más futuro necesita ver el agente para seguir honesto: el umbral sube de 0,71 a 0,92, y una coalición o un juez lo bajan](../../assets/diagramas/clases/C057-ejemplo.svg)
 
 Consideremos a un comerciante **ficticio** de Valparaíso en la década de 1830 que consigna mercadería a un agente en un puerto del norte. Queremos saber bajo qué condiciones la sola amenaza de no volver a contratar mantiene honesto al agente. Todas las cifras son didácticas.
 
@@ -284,7 +284,7 @@ Una advertencia final. Describir conflictos entre comunidades indígenas y el Es
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de cuatro): diseccionar una institución.** Cada grupo elige una institución de cooperación documentada (una cofradía de socorros mutuos, una asociación de canalistas, una sociedad de resistencia obrera). En 30 minutos redacta la explicación verbal corriente de por qué funcionaba. En 40 la convierte en juego: jugadores, acciones, información, secuencia y pagos ordinales, y deriva una condición de sostenibilidad. En 30 escribe dos instituciones rivales que producirían la misma cooperación. En los últimos 20 llena una tabla de tres columnas: predicción, fuente donde se buscaría y resultado que haría abandonar la explicación inicial. El grupo entrega la tabla junto con un script de menos de cien líneas que simule la versión mínima, para el laboratorio del bloque.
+**Taller: diseccionar una institución.** Elige una institución de cooperación documentada: una cofradía de socorros mutuos, una asociación de canalistas, una sociedad de resistencia obrera. Escribe primero, en un párrafo y sin tecnicismos, la explicación corriente de por qué funcionaba. Luego conviértela en un juego (jugadores, acciones, información, secuencia y pagos ordinales) y deriva una condición de sostenibilidad. Después inventa dos instituciones rivales que habrían producido la misma cooperación. Cierra con una tabla de tres columnas: predicción, fuente donde la buscarías y resultado que te haría abandonar la explicación inicial. Entrega la tabla junto con un script de menos de cien líneas que simule la versión mínima, para el laboratorio del bloque. Si lo haces con otras personas, que alguien defienda a propósito la institución rival.
 
 **Ejercicio 1 (básico).** Dos villas deciden si cierran sus mercados a una tropa. Si ambas cierran, cada una obtiene 4; si ninguna, 2; si cierra solo una, la que cierra obtiene 0 y la otra 3. ¿Qué juego es y cuáles son sus equilibrios en estrategias puras?
 
@@ -353,7 +353,7 @@ Mientras ambos pretenden cooperar, en cada ronda no ocurre ningún error con pro
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Haz la prueba de explicarle esta clase a alguien que arrienda una pieza sin contrato escrito y quiere saber por qué no lo estafan. Si puedes contestar esto por escrito y con la clase cerrada, se la puedes explicar.
 
 1. ¿Qué se discute entre Greif y Edwards y Ogilvie, y qué no se discute?
 2. Da un ejemplo chileno o latinoamericano de caza del ciervo y explica qué solución institucional predices.

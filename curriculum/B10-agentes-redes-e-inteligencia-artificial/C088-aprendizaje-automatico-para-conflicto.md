@@ -11,7 +11,7 @@
 > **Bloque:** [B10 · Agentes, redes e inteligencia artificial](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — existe capacidad de ordenar países por riesgo de conflicto, pero la predicción de inicios nuevos es débil y la superioridad de los algoritmos complejos sobre modelos simples se ha cuestionado tras corregir errores de validación.
 
-![Mapa de la clase C088](../../assets/diagramas/clases/C088.svg)
+![Diez años de un país dibujados como casillas de paz y de guerra: acertar que la guerra continúa es fácil y acertar el año en que empieza es el problema](../../assets/diagramas/clases/C088.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Para el laboratorio de sociedad artificial del bloque, el caso sugiere el experi
 
 ## 🎯 Propósito
 
-Pocas promesas de la ciencia social computacional son tan atractivas como anticipar una guerra civil. Si se pudiera señalar con dos años de ventaja qué países tienen riesgo alto, cambiarían la diplomacia preventiva, la asignación de ayuda humanitaria y la preparación de sistemas de refugio. Y pocas tareas son tan propicias al autoengaño: el evento es raro, persiste en el tiempo una vez que comienza, se contagia en el espacio, se registra con retraso y se codifica por personas que conocen cómo terminó la historia.
+La historia del bosque aleatorio deja una pregunta que es peor que «¿había un error?»: ¿lo habrías visto tú? El artículo estaba publicado en una buena revista, la cifra era espléndida y la técnica, razonable. Lo que fallaba estaba en el orden de unas operaciones y en qué se le permitió saber al modelo antes de examinarlo.
 
-La decisión de investigación que esta clase habilita es **diseñar la validación de un modelo predictivo de conflicto de manera que su desempeño reportado sea el que habría tenido en uso real, y arbitrar estudios ajenos con ese estándar**. La clase [C058](../B10-agentes-redes-e-inteligencia-artificial/C058-ciencia-de-datos-e-ia.md) entregó los principios generales. Aquí se aplican a un dominio donde cada uno de ellos tiene una forma específica de fallar: la línea base trivial es extraordinariamente fuerte, la partición aleatoria es casi siempre inválida, la imputación puede transportar el futuro y la definición misma de la variable de resultado puede contener la respuesta.
+La guerra civil es casi el peor lugar para descuidarse con eso. Es un evento raro, de modo que no hacer nada acierta mucho. Cuando empieza suele durar, de modo que repetir el año anterior acierta todavía más. Se contagia a los vecinos, se registra con retraso y la codifican personas que ya saben cómo terminó la historia. Y la promesa al otro lado es enorme: avisar con dos años de anticipación cambiaría dónde se pone la ayuda humanitaria o la mediación.
 
-Al terminar deberías poder tomar un artículo que anuncia un área bajo la curva de 0,95 y producir en una hora la lista de comprobaciones que decidirían cuánto de esa cifra es real. También deberías poder decir, sin cinismo y sin entusiasmo, qué se puede pronosticar hoy sobre violencia política y qué no.
+En esta clase vas a tomar los principios de [C058](../B10-agentes-redes-e-inteligencia-artificial/C058-ciencia-de-datos-e-ia.md) y llevarlos a ese terreno, para **diseñar una evaluación cuyo resultado se parezca al que el modelo habría tenido en uso real**. Aprenderás a separar inicios de continuaciones, a poner la persistencia como rival obligatorio, a pronosticar origen por origen con los datos congelados en cada fecha y a buscar el futuro escondido en una imputación. Con eso podrás leer un artículo que anuncia un área bajo la curva de 0,95 y saber qué preguntarle antes de creerle, y también decir, sin cinismo, qué sí logran sistemas como ViEWS (Hegre et al., 2019).
 
 ## 📋 Resultados de aprendizaje
 
@@ -99,19 +99,19 @@ El diagrama resume el procedimiento para un origen móvil y marca dónde se cuel
 
 ```mermaid
 flowchart TD
-    A[Fijar definicion de inicio y conjunto en riesgo] --> B[Elegir origen t]
+    A[Fijar definición de inicio y conjunto en riesgo] --> B[Elegir origen t]
     B --> C[Congelar datos conocidos hasta t]
     C --> D[Imputar, escalar y seleccionar solo con esos datos]
-    D --> E[Entrenar modelo y linea base de persistencia]
-    E --> F[Emitir probabilidades para t mas h]
+    D --> E[Entrenar modelo y línea base de persistencia]
+    E --> F[Emitir probabilidades para t más h]
     F --> G[Guardar predicciones antes de abrir el resultado]
-    G --> H{Quedan origenes}
-    H -->|Si| B
-    H -->|No| I[Evaluar: discriminacion, calibracion, utilidad]
-    I --> J[Desagregar: inicios frente a continuaciones, por region]
-    X[Fuga: etiqueta revisada despues] -.-> C
-    Y[Fuga: imputacion conjunta] -.-> D
-    Z[Fuga: elegir modelo mirando todos los origenes] -.-> I
+    G --> H{Quedan orígenes}
+    H -->|Sí| B
+    H -->|No| I[Evaluar: discriminación, calibración, utilidad]
+    I --> J[Desagregar: inicios frente a continuaciones, por región]
+    X[Fuga: etiqueta revisada después] -.-> C
+    Y[Fuga: imputación conjunta] -.-> D
+    Z[Fuga: elegir modelo mirando todos los orígenes] -.-> I
 ```
 
 La última flecha punteada merece comentario. Si se prueban cuarenta configuraciones, se evalúan todas sobre los mismos orígenes y se publica la mejor, el conjunto de evaluación se ha usado para seleccionar. Se necesita un tramo final de años que no haya intervenido en ninguna elección.
@@ -142,7 +142,7 @@ El tercero es el **pasado profundo**, que es el terreno de la cliodinámica. Apl
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C088](../../assets/diagramas/clases/C088-ejemplo.svg)
+![En diez países ficticios, la regla de repetir el año pasado y un modelo sofisticado obtienen el mismo AUC de 0,875, y sobre inicios el modelo cae a 0,50 salvo que se le cuele el futuro](../../assets/diagramas/clases/C088-ejemplo.svg)
 
 Vamos a calcular a mano cómo un AUC alto puede convivir con capacidad nula de anticipación. El panel es **ficticio**: diez países evaluados en un año $t+1$.
 
@@ -285,7 +285,7 @@ Hay, por último, una memoria institucional que debe pesar en el diseño. Las do
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): arbitrar un 0,97.** Recibirás el resumen de un manuscrito ficticio: «Con un modelo de potenciación de gradiente sobre 180 países entre 1960 y 2015 predecimos guerra civil con AUC de 0,97 en validación cruzada de diez pliegues; faltantes imputados con un bosque aleatorio antes de la partición; la variable más importante es el número de refugiados originados en el país». En 40 minutos escribe la lista de problemas potenciales, ordenada por el tamaño esperado del sesgo. En 50 minutos reproduce los dos más importantes modificando el programa de la práctica. En los 30 finales redacta un informe de dos páginas con recomendación, incluyendo qué resultado te haría aceptar el artículo. El guion modificado se archiva en el laboratorio del bloque con sus pruebas, según [C060](../B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md).
+**Taller: arbitrar un 0,97.** Te llega a revisión el resumen de este manuscrito ficticio: «Con un modelo de potenciación de gradiente sobre 180 países entre 1960 y 2015 predecimos guerra civil con AUC de 0,97 en validación cruzada de diez pliegues; faltantes imputados con un bosque aleatorio antes de la partición; la variable más importante es el número de refugiados originados en el país». Antes de tocar código, escribe la lista de problemas potenciales ordenada por el tamaño que esperas que tenga cada sesgo. Después reproduce los dos más importantes modificando el programa de la práctica, y comprueba si tu orden era el correcto. Termina con un informe de dos páginas con tu recomendación, incluido qué resultado te haría aceptar el artículo. El guion modificado se archiva en el laboratorio del bloque con sus pruebas, según [C060](../B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md). Si lo haces con otras personas, comparen las listas antes de programar.
 
 **Ejercicio 1 (básico).** Un país está en paz de 1960 a 1974, en guerra de 1975 a 1979, en paz de 1980 a 1989 y en guerra de 1990 a 1991. Con una regla que exige dos años de paz para considerar nuevo un episodio, ¿cuántos unos tiene la variable de incidencia y cuántos la de inicio entre 1960 y 1991?
 
@@ -348,7 +348,7 @@ Por definición, todas las unidades en riesgo tienen el mismo estado en $t$, a s
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Supón que un ministerio te llama porque va a comprar un sistema de alerta de conflictos y quiere tu opinión esta semana. Cierra la clase y escribe lo que necesitarías tener claro para esa reunión.
 
 1. ¿Por qué la persistencia logra un AUC alto en incidencia y exactamente 0,5 en inicios?
 2. Describe tres formas de fuga que no se corrigen con una partición temporal simple.

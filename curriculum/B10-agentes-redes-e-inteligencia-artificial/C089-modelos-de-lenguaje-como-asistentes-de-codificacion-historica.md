@@ -11,7 +11,7 @@
 > **Bloque:** [B10 · Agentes, redes e inteligencia artificial](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `EXPLORATORIA` — los modelos de lenguaje logran buen desempeño en varias tareas de anotación, pero su fiabilidad sobre fuentes históricas en castellano y sobre categorías cliodinámicas está poco evaluada y cambia con cada versión.
 
-![Mapa de la clase C089](../../assets/diagramas/clases/C089.svg)
+![Protocolo de codificación asistida dibujado como dos lecturas del mismo legajo: el modelo etiqueta todo, personas codifican a ciegas una muestra y la comparación mide el error](../../assets/diagramas/clases/C089.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ El laboratorio de sociedad artificial de este bloque termina de armarse con esta
 
 ## 🎯 Propósito
 
-Codificar fuentes es el cuello de botella de la historia cuantitativa. Decidir, para cada polidad y cada siglo, si existía una burocracia asalariada, o para cada uno de veinte mil expedientes, si el motivo del conflicto fue agua, tierra o tributo, consume años de trabajo calificado. Un modelo de lenguaje puede leer un documento y proponer esas etiquetas en segundos. La pregunta es qué hay que hacer para que esas etiquetas puedan entrar en un argumento.
+El resultado de Gilardi y sus coautores es real y es fácil de sobreinterpretar, porque fue obtenido con tuits y noticias contemporáneas, y tú probablemente quieres codificar otra cosa: si una polidad tenía burócratas asalariados en el siglo XIV o si veinte mil pleitos en castellano colonial eran por agua, por tierra o por tributo. Ahí «mercedes» y «remanentes» pueden querer decir agua, y «agua» puede aparecer en un pleito por la venta de una chacra.
 
-La decisión de investigación que esta clase habilita es **usar o no usar un modelo de lenguaje en una tarea concreta de codificación histórica, con un protocolo que permita conocer su error, propagarlo a las conclusiones y dejar registro**. La respuesta casi nunca es un sí o un no generales. Depende de la tarea, del tipo documental, del periodo, de la versión del modelo y de cuánto cuesta equivocarse.
+Lo tentador es preguntar si el modelo es bueno. La pregunta útil es más modesta: **cuánto se equivoca en esta tarea, con estos documentos, y hacia qué lado**. Porque un instrumento que acierta nueve de cada diez veces puede invertir tu conclusión si falla más en un siglo que en otro, y puede hacerlo con respuestas perfectamente redactadas.
 
-Trabajaremos con tres ideas. La primera es que el modelo es un instrumento de medición con sesgo desconocido, y que la manera de conocerlo es compararlo con codificación humana sobre una muestra probabilística. La segunda es que incluso un instrumento con 90 % de acierto puede invertir una conclusión si sus errores se correlacionan con la variable de interés. La tercera es que existen procedimientos estadísticos para combinar muchas etiquetas baratas con pocas etiquetas caras y obtener estimaciones válidas. Al terminar deberías poder escribir la sección de métodos de un artículo que use esta herramienta y sobrevivir a un árbitro exigente.
+Por eso la última clase del bloque te enseña a tratarlo como tratarías a un ayudante muy rápido al que todavía no conoces. Le darás un manual, le exigirás el fragmento que sostiene cada etiqueta y el derecho a contestar «no se puede decidir», codificarás tú a ciegas una muestra aleatoria y usarás la diferencia entre ambas lecturas para corregir la estimación completa, con su intervalo. Aquí se juntan la trazabilidad de [C059](../B10-agentes-redes-e-inteligencia-artificial/C059-procesamiento-de-textos-y-evidencia.md), la desconfianza de [C088](../B10-agentes-redes-e-inteligencia-artificial/C088-aprendizaje-automatico-para-conflicto.md) y el registro de [C060](../B10-agentes-redes-e-inteligencia-artificial/C060-reproducibilidad-software-y-auditoria.md), que es lo que te permitirá defender el trabajo cuando ese modelo ya no exista.
 
 ## 📋 Resultados de aprendizaje
 
@@ -99,16 +99,16 @@ Uno: escribir el manual de codificación y probarlo con dos personas antes de to
 
 ```mermaid
 flowchart TD
-    A[Manual probado con dos codificadores] --> B[Separar desarrollo y evaluacion sellada]
-    B --> C[Ajustar instruccion solo en desarrollo]
-    C --> D[Congelar modelo, version e instruccion]
-    D --> E[Codificar: etiqueta, fragmento o abstencion]
+    A[Manual probado con dos codificadores] --> B[Separar desarrollo y evaluación sellada]
+    B --> C[Ajustar instrucción solo en desarrollo]
+    C --> D[Congelar modelo, versión e instrucción]
+    D --> E[Codificar: etiqueta, fragmento o abstención]
     E --> F{El fragmento existe en el documento}
-    F -->|No| G[Rechazar salida y enviar a revision]
-    F -->|Si| H{Abstencion}
-    H -->|Si| G
+    F -->|No| G[Rechazar salida y enviar a revisión]
+    F -->|Sí| H{Abstención}
+    H -->|Sí| G
     H -->|No| I[Etiqueta provisional]
-    I --> J[Muestra aleatoria de auditoria humana]
+    I --> J[Muestra aleatoria de auditoría humana]
     G --> J
     J --> K[Error por estrato]
     K --> L[Estimador corregido con intervalo]
@@ -159,7 +159,7 @@ Los límites éticos no son un apéndice. Enviar a un servicio externo transcrip
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C089](../../assets/diagramas/clases/C089-ejemplo.svg)
+![Pleitos por agua en un corregimiento ficticio: el modelo dice 20 % en los dos siglos y, corregido su error en cada uno, la serie cae de 30 % a 12 %](../../assets/diagramas/clases/C089-ejemplo.svg)
 
 Un equipo **ficticio** quiere saber si la proporción de pleitos rurales motivados por agua cambió entre el siglo XVIII y el XIX en un corregimiento imaginario. Tiene 4.000 expedientes transcritos de cada siglo y los codifica con un modelo de lenguaje. Todas las cifras son didácticas.
 
@@ -273,7 +273,7 @@ La tercera es jurídica y de gobernanza. Chile ha regulado el tratamiento de dat
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en tríos): escribir el protocolo y romperlo.** Con veinte documentos históricos breves de dominio público elegidos por el docente o por el trío, se define una tarea de clasificación en tres categorías más abstención. En 30 minutos se redacta el manual y dos personas codifican por separado. En 30 se obtienen etiquetas de un modelo de lenguaje disponible, con fragmento de apoyo, registrando versión e instrucción exacta. En 30 se verifican todos los fragmentos con la función de la práctica y se calcula la matriz de confusión contra la codificación humana adjudicada. En los 30 finales el trío construye dos documentos adversariales que hagan fallar al modelo por razones históricamente interesantes y los comenta. El entregable es la sección de métodos, de dos páginas, con todos los campos del paso siete del protocolo. Si no se cuenta con acceso a un modelo, una persona del trío lo simula con un diccionario y el resto del taller no cambia.
+**Taller: escribe el protocolo y después rómpelo.** Reúne veinte documentos históricos breves de dominio público y define una tarea de clasificación en tres categorías más abstención. Redacta el manual y codifica los veinte antes de ver ninguna respuesta del modelo, porque si la ves primero tu lectura quedará anclada. Luego pide las etiquetas a un modelo de lenguaje disponible, con fragmento de apoyo, registrando versión e instrucción exacta; verifica todos los fragmentos con la función de la práctica y calcula la matriz de confusión contra tu codificación. Para cerrar, fabrica dos documentos adversariales que lo hagan fallar por razones históricamente interesantes y coméntalos. El entregable es la sección de métodos, de dos páginas, con todos los campos del paso siete del protocolo. Si no tienes acceso a un modelo, haz su papel con un diccionario de términos y el resto no cambia. Si lo haces con otras personas, agrega una segunda codificación humana independiente y adjudiquen los desacuerdos.
 
 **Ejercicio 1 (básico).** Un modelo tiene sensibilidad 0,80 y especificidad 0,95. Etiqueta como positivos el 23 % de 10.000 expedientes. Estima la prevalencia verdadera.
 
@@ -342,7 +342,7 @@ Como $\bar f$ es constante respecto del muestreo, $E[\hat\pi_{corr}]=\bar f+\bar
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que dentro de cinco años alguien te escribe: «no me creo tu serie de pleitos por agua, la hizo una máquina». Deberías poder contestarle. Comprueba con la clase cerrada y por escrito que tienes con qué.
 
 1. ¿Por qué un modelo con 90 % de exactitud puede invertir la comparación entre dos siglos?
 2. ¿Qué diferencia hay entre una confabulación y un error de clasificación, y qué control atiende a cada uno?

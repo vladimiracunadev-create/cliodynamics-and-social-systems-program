@@ -11,7 +11,7 @@
 > **Bloque:** [B10 · Agentes, redes e inteligencia artificial](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — la simulación basada en agentes es una técnica formal establecida para derivar consecuencias de reglas; lo que un modelo concreto diga sobre una sociedad del pasado depende de una validación aparte.
 
-![Mapa de la clase C055](../../assets/diagramas/clases/C055.svg)
+![Dos curvas de población casi iguales, una simulada con hogares que deciden y otra de un modelo sin hogares que solo sigue al clima: el parecido por sí solo no dice cuál fue el mecanismo](../../assets/diagramas/clases/C055.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,11 +37,11 @@ Esa última observación es la parte más valiosa del ejercicio. El modelo fue �
 
 ## 🎯 Propósito
 
-Muchas explicaciones históricas tienen la misma forma verbal: miles de personas, cada una decidiendo con información local, produjeron entre todas un resultado que ninguna se propuso. Una ciudad se segrega, una frontera agraria se vacía, una moneda deja de aceptarse, un valle se despuebla. La frase suena razonable y ese es justamente su peligro, porque el paso desde las reglas individuales hasta el patrón colectivo casi nunca se puede hacer de cabeza. Un modelo basado en agentes (en adelante, ABM, por su sigla en inglés) es una manera de hacer ese paso a la vista: se escriben los individuos, lo que saben, lo que hacen y el lugar en que lo hacen, se deja correr el sistema y se observa qué sale.
+El problema que deja abierto Long House Valley es incómodo porque no se resuelve mirando mejor la figura. Dos curvas pueden superponerse durante quinientos años y, aun así, no decirte si fueron los hogares, el clima o la mano que movió los parámetros. Sin embargo, renunciar a simular tampoco sirve. Cuando escribes que miles de familias, cada una decidiendo con lo que sabía, acabaron vaciando un valle, estás afirmando que ciertas reglas individuales llevan a cierto resultado colectivo, y ese paso casi nunca se puede hacer de cabeza.
 
-La decisión de investigación que esta clase habilita es la siguiente: **juzgar si un patrón producido por una sociedad artificial cuenta como evidencia a favor de una explicación histórica, y cuánto cuenta**. Para eso hay que dominar tres oficios distintos. El primero es especificar, es decir, describir el modelo de modo que otra persona pueda reimplementarlo sin llamarte por teléfono. El segundo es verificar, que significa comprobar que el programa hace lo que la especificación dice. El tercero es validar, que significa preguntar si lo que el programa hace se parece a lo que hizo el mundo, en aspectos elegidos antes de mirar.
+Un modelo basado en agentes (ABM, por su sigla en inglés) te obliga a hacerlo a la vista: escribes quiénes son, qué perciben, qué hacen y en qué orden, lo dejas correr y miras qué sale. Aquí vas a aprender los tres oficios que separan ese ejercicio de un videojuego. Especificar, de modo que otra persona lo reimplemente sin llamarte por teléfono. Verificar, es decir, comprobar que el programa hace lo que escribiste. Y validar, que es preguntar si eso se parece al mundo en aspectos que elegiste antes de mirar.
 
-Al terminar deberías poder leer un artículo que anuncia que «reproduce» la caída de una sociedad y contestar cuatro preguntas: cuántos parámetros se ajustaron, contra qué serie, qué otros modelos la reproducen igual de bien y qué predice el modelo que pudiera salir mal.
+Importa porque de ahí depende la frase que vas a poder firmar. «Estas reglas bastan para vaciar un valle» y «estas reglas vaciaron el valle» se parecen mucho en el papel, y entre una y otra hay años de evidencia. Al final deberías leer un artículo que dice «reproducimos el colapso» y saber qué preguntarle: qué se ajustó, qué modelo sin agentes lo haría igual de bien y qué predicción podría haberle salido mal.
 
 ## 📋 Resultados de aprendizaje
 
@@ -101,17 +101,17 @@ El diagrama resume la anatomía y el ciclo de trabajo completo.
 
 ```mermaid
 flowchart TD
-    A[Pregunta historica y patrones a explicar] --> B[Especificacion: agentes, estado, reglas, entorno, calendario]
-    B --> C[Implementacion con semilla explicita]
-    C --> D{Verificacion: invariantes y casos limite}
+    A[Pregunta histórica y patrones a explicar] --> B[Especificación: agentes, estado, reglas, entorno, calendario]
+    B --> C[Implementación con semilla explícita]
+    C --> D{Verificación: invariantes y casos límite}
     D -->|Falla| C
-    D -->|Pasa| E[Calibracion contra patrones declarados]
-    E --> F[Replicas y modelos nulos]
+    D -->|Pasa| E[Calibración contra patrones declarados]
+    E --> F[Réplicas y modelos nulos]
     F --> G{Reproduce patrones no usados para calibrar}
     G -->|No| H[Informar el fracaso y revisar el mecanismo]
     H --> B
-    G -->|Si| I[Comparar con mecanismos rivales]
-    I --> J[Frase de alcance: suficiencia, sensibilidad, que no se afirma]
+    G -->|Sí| I[Comparar con mecanismos rivales]
+    I --> J[Frase de alcance: suficiencia, sensibilidad, qué no se afirma]
 ```
 
 Nótese que la flecha de fracaso vuelve a la especificación y pasa antes por un informe. Si se revisa el mecanismo después de ver que falló, el patrón que lo hizo fallar ya no sirve como prueba del modelo revisado, y hace falta otro.
@@ -154,7 +154,7 @@ La novedad reciente es poblar simulaciones con agentes cuyas decisiones genera u
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C055](../../assets/diagramas/clases/C055-ejemplo.svg)
+![Cuatro aldeas ficticias con las mismas 44 fanegas de grano terminan con 2, 4, 3 o 4 hogares vivos según quién puede pedirle ayuda a quién](../../assets/diagramas/clases/C055-ejemplo.svg)
 
 Antes de programar, conviene ejecutar un modelo a mano. Tomaremos una aldea **ficticia** de cuatro hogares, A, B, C y D, con reservas de grano medidas en fanegas. La pregunta es qué hace una regla de ayuda entre vecinos con la supervivencia de los hogares en un año malo, y el objetivo es ver cómo una decisión de calendario cambia la respuesta.
 
@@ -269,7 +269,7 @@ Hay una segunda advertencia para modelos sobre poblaciones indígenas. Represent
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en tríos): la especificación ciega.** Cada trío elige un proceso histórico chileno o latinoamericano que pueda contarse en un párrafo, por ejemplo el despoblamiento de una oficina salitrera. Persona 1 escribe en 40 minutos una especificación de una página siguiendo las siete preguntas de la versión breve de ODD. Persona 2, sin conversar con la primera, la implementa en Python estándar en 50 minutos, anotando cada punto en que tuvo que inventar una decisión. Persona 3 recibe ambas cosas y en 30 minutos redacta un informe con tres apartados: decisiones no especificadas, invariantes que faltan y un modelo nulo propuesto. El entregable es la especificación revisada. Es la primera carpeta del laboratorio auditable del bloque.
+**Taller: la especificación ciega.** Elige un proceso histórico chileno o latinoamericano que puedas contar en un párrafo, por ejemplo el despoblamiento de una oficina salitrera. Escribe una especificación de una página con las siete preguntas de la versión breve de ODD. Déjala reposar un día y vuelve a ella en el papel de otra persona: impleméntala en Python estándar obedeciendo solo lo que está escrito, y anota cada punto en que tengas que inventar una decisión. Termina con un informe breve en tres apartados: decisiones no especificadas, invariantes que faltan y un modelo nulo propuesto. El entregable es la especificación revisada, la primera carpeta del laboratorio auditable del bloque. Si lo haces con otras personas, que quien implemente no sea quien escribió.
 
 **Ejercicio 1 (básico).** Clasifica cada prueba como verificación, calibración o validación: (a) comprobar que la población total no cambia cuando natalidad y mortalidad son cero; (b) elegir la tasa de emigración que minimiza el error contra un padrón de 1813; (c) comprobar, con parámetros ya fijados, si el modelo reproduce la distribución de tamaños de pueblos observada en 1854.
 
@@ -338,7 +338,7 @@ En una ciudad con esa composición, un índice de 0,68 es compatible con ausenci
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que un amigo te muestra entusiasmado una simulación que «explica» la caída de un imperio. Estas preguntas son lo que deberías poder conversarle, por escrito y con la clase cerrada.
 
 1. ¿Qué distingue un patrón emergente de uno programado? Da un ejemplo de cada uno en un modelo de revuelta urbana.
 2. ¿Por qué la reimplementación de Janssen debilita la lectura fuerte del modelo de Long House Valley sin volver inútil el modelo original?

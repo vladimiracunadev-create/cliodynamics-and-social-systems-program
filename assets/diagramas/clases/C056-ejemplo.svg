@@ -1,1 +1,122 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 580" width="880" height="580" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Ejemplo trabajado de C056</title><defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs><rect x="0.5" y="0.5" width="879" height="579" rx="14" fill="#ffffff" stroke="#d7e0ea"/><rect x="20" y="18" width="840" height="66" rx="10" fill="#00796b" stroke="#00796b" stroke-width="1.5"/><text x="40" y="39" text-anchor="start" font-size="12" font-weight="600" fill="#ffffff">C056 · Ejemplo trabajado</text><text x="440" y="65" text-anchor="middle" font-size="15" font-weight="600" fill="#ffffff">Contagio simple y complejo en anillos de pueblos ficticios</text><rect x="70" y="108" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="136" r="18" fill="#00796b"/><text x="38" y="141" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text><text x="465" y="141" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Ocho pueblos, un foco, basta un vecino adoptante: llega a todos en 2 semanas</text><path d="M38 155 L38 181" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="182" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="210" r="18" fill="#00796b"/><text x="38" y="215" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text><text x="465" y="215" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Misma red y foco, se exigen dos vecinos: se detiene en 1 de 8</text><path d="M38 229 L38 255" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="256" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="284" r="18" fill="#00796b"/><text x="38" y="289" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text><text x="465" y="289" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Dos focos contiguos, umbral dos: llega a los 8 en 3 semanas</text><path d="M38 303 L38 329" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="330" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="358" r="18" fill="#00796b"/><text x="38" y="363" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">4</text><text x="465" y="363" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Dieciséis pueblos, focos opuestos 1 y 9: se detiene en 2 de 16</text><path d="M38 377 L38 403" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="70" y="404" width="790" height="56" rx="10" fill="#f7f8fb" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="38" cy="432" r="18" fill="#00796b"/><text x="38" y="437" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">5</text><text x="465" y="437" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Dieciséis pueblos, focos contiguos 1 y 2: llega a los 16 en 7 semanas</text><rect x="20" y="482" width="840" height="78" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="440" y="506" text-anchor="middle" font-size="11" font-weight="700" fill="#2e8b57">RESULTADO</text><text x="440" y="526" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">La misma red acelera o bloquea según la regla; el ritmo observado no identifica por sí solo el</text><text x="440" y="544" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">mecanismo</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 566" width="880" height="566" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>La misma red con contagio simple, complejo desde un foco y complejo desde dos focos</title>
+<rect width="880" height="566" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42" font-size="22" fill="#3b2670" font-weight="700" text-anchor="middle" >La misma noticia prende o se apaga según la regla</text>
+<text x="440" y="67" font-size="12.5" fill="#5b6675" font-weight="400" text-anchor="middle" >Los caminos son idénticos en los tres casos.</text>
+<rect x="35" y="504" width="810" height="44" rx="12" fill="#3b2670" stroke="none" stroke-width="1.3" />
+<text x="440" y="531" font-size="13.5" fill="#ffffff" font-weight="600" text-anchor="middle" >Un rumor viaja con una persona. Una rebelión puede necesitar dos que te lo confirmen.</text>
+<path d="M160 184 L229 213" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M160 184 L258 282" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M229 213 L258 282" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M229 213 L229 351" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M258 282 L229 351" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M258 282 L160 380" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M229 351 L160 380" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M229 351 L91 351" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M160 380 L91 351" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M160 380 L62 282" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M91 351 L62 282" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M91 351 L91 213" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M62 282 L91 213" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M62 282 L160 184" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M91 213 L160 184" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M91 213 L229 213" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="160" cy="184" r="22" fill="#3b2670" stroke="#3b2670" stroke-width="1.5" />
+<text x="160" y="189" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle" >1</text>
+<circle cx="229" cy="213" r="22" fill="#6c55a8" stroke="#6c55a8" stroke-width="1.5" />
+<text x="229" y="218" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle" >2</text>
+<circle cx="258" cy="282" r="22" fill="#6c55a8" stroke="#6c55a8" stroke-width="1.5" />
+<text x="258" y="287" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle" >3</text>
+<circle cx="229" cy="351" r="22" fill="#a18fd4" stroke="#a18fd4" stroke-width="1.5" />
+<text x="229" y="356" font-size="14" fill="#1f2a37" font-weight="600" text-anchor="middle" >4</text>
+<circle cx="160" cy="380" r="22" fill="#a18fd4" stroke="#a18fd4" stroke-width="1.5" />
+<text x="160" y="385" font-size="14" fill="#1f2a37" font-weight="600" text-anchor="middle" >5</text>
+<circle cx="91" cy="351" r="22" fill="#a18fd4" stroke="#a18fd4" stroke-width="1.5" />
+<text x="91" y="356" font-size="14" fill="#1f2a37" font-weight="600" text-anchor="middle" >6</text>
+<circle cx="62" cy="282" r="22" fill="#6c55a8" stroke="#6c55a8" stroke-width="1.5" />
+<text x="62" y="287" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle" >7</text>
+<circle cx="91" cy="213" r="22" fill="#6c55a8" stroke="#6c55a8" stroke-width="1.5" />
+<text x="91" y="218" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle" >8</text>
+<text x="160" y="288" font-size="19" fill="#3b2670" font-weight="700" text-anchor="middle" >8 de 8</text>
+<text x="160" y="118" font-size="14" fill="#1f2a37" font-weight="700" text-anchor="middle" >Basta un vecino</text>
+<text x="160" y="138" font-size="12" fill="#5b6675" font-weight="400" text-anchor="middle" >empieza el pueblo 1</text>
+<path d="M440 184 L509 213" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M440 184 L538 282" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M509 213 L538 282" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M509 213 L509 351" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M538 282 L509 351" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M538 282 L440 380" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M509 351 L440 380" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M509 351 L371 351" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M440 380 L371 351" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M440 380 L342 282" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M371 351 L342 282" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M371 351 L371 213" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M342 282 L371 213" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M342 282 L440 184" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M371 213 L440 184" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M371 213 L509 213" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="440" cy="184" r="22" fill="#3b2670" stroke="#3b2670" stroke-width="1.5" />
+<text x="440" y="189" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle" >1</text>
+<circle cx="509" cy="213" r="22" fill="#ffffff" stroke="#8a94a3" stroke-width="1.5" />
+<text x="509" y="218" font-size="14" fill="#8a94a3" font-weight="600" text-anchor="middle" >2</text>
+<circle cx="538" cy="282" r="22" fill="#ffffff" stroke="#8a94a3" stroke-width="1.5" />
+<text x="538" y="287" font-size="14" fill="#8a94a3" font-weight="600" text-anchor="middle" >3</text>
+<circle cx="509" cy="351" r="22" fill="#ffffff" stroke="#8a94a3" stroke-width="1.5" />
+<text x="509" y="356" font-size="14" fill="#8a94a3" font-weight="600" text-anchor="middle" >4</text>
+<circle cx="440" cy="380" r="22" fill="#ffffff" stroke="#8a94a3" stroke-width="1.5" />
+<text x="440" y="385" font-size="14" fill="#8a94a3" font-weight="600" text-anchor="middle" >5</text>
+<circle cx="371" cy="351" r="22" fill="#ffffff" stroke="#8a94a3" stroke-width="1.5" />
+<text x="371" y="356" font-size="14" fill="#8a94a3" font-weight="600" text-anchor="middle" >6</text>
+<circle cx="342" cy="282" r="22" fill="#ffffff" stroke="#8a94a3" stroke-width="1.5" />
+<text x="342" y="287" font-size="14" fill="#8a94a3" font-weight="600" text-anchor="middle" >7</text>
+<circle cx="371" cy="213" r="22" fill="#ffffff" stroke="#8a94a3" stroke-width="1.5" />
+<text x="371" y="218" font-size="14" fill="#8a94a3" font-weight="600" text-anchor="middle" >8</text>
+<text x="440" y="288" font-size="19" fill="#c0602b" font-weight="700" text-anchor="middle" >1 de 8</text>
+<text x="440" y="118" font-size="14" fill="#1f2a37" font-weight="700" text-anchor="middle" >Hacen falta dos vecinos</text>
+<text x="440" y="138" font-size="12" fill="#5b6675" font-weight="400" text-anchor="middle" >empieza el pueblo 1</text>
+<path d="M720 184 L789 213" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M720 184 L818 282" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M789 213 L818 282" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M789 213 L789 351" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M818 282 L789 351" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M818 282 L720 380" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M789 351 L720 380" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M789 351 L651 351" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M720 380 L651 351" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M720 380 L622 282" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M651 351 L622 282" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M651 351 L651 213" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M622 282 L651 213" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M622 282 L720 184" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M651 213 L720 184" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M651 213 L789 213" fill="none" stroke="#dde3ea" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="720" cy="184" r="22" fill="#3b2670" stroke="#3b2670" stroke-width="1.5" />
+<text x="720" y="189" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle" >1</text>
+<circle cx="789" cy="213" r="22" fill="#3b2670" stroke="#3b2670" stroke-width="1.5" />
+<text x="789" y="218" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle" >2</text>
+<circle cx="818" cy="282" r="22" fill="#6c55a8" stroke="#6c55a8" stroke-width="1.5" />
+<text x="818" y="287" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle" >3</text>
+<circle cx="789" cy="351" r="22" fill="#a18fd4" stroke="#a18fd4" stroke-width="1.5" />
+<text x="789" y="356" font-size="14" fill="#1f2a37" font-weight="600" text-anchor="middle" >4</text>
+<circle cx="720" cy="380" r="22" fill="#d7ccf0" stroke="#d7ccf0" stroke-width="1.5" />
+<text x="720" y="385" font-size="14" fill="#1f2a37" font-weight="600" text-anchor="middle" >5</text>
+<circle cx="651" cy="351" r="22" fill="#d7ccf0" stroke="#d7ccf0" stroke-width="1.5" />
+<text x="651" y="356" font-size="14" fill="#1f2a37" font-weight="600" text-anchor="middle" >6</text>
+<circle cx="622" cy="282" r="22" fill="#a18fd4" stroke="#a18fd4" stroke-width="1.5" />
+<text x="622" y="287" font-size="14" fill="#1f2a37" font-weight="600" text-anchor="middle" >7</text>
+<circle cx="651" cy="213" r="22" fill="#6c55a8" stroke="#6c55a8" stroke-width="1.5" />
+<text x="651" y="218" font-size="14" fill="#ffffff" font-weight="600" text-anchor="middle" >8</text>
+<text x="720" y="288" font-size="19" fill="#3b2670" font-weight="700" text-anchor="middle" >8 de 8</text>
+<text x="720" y="118" font-size="14" fill="#1f2a37" font-weight="700" text-anchor="middle" >Hacen falta dos vecinos</text>
+<text x="720" y="138" font-size="12" fill="#5b6675" font-weight="400" text-anchor="middle" >empiezan 1 y 2, contiguos</text>
+<circle cx="160" cy="438" r="10" fill="#3b2670" stroke="none" stroke-width="1.5" />
+<text x="177" y="442" font-size="12" fill="#5b6675" font-weight="400" text-anchor="start" >desde el comienzo</text>
+<circle cx="330" cy="438" r="10" fill="#6c55a8" stroke="none" stroke-width="1.5" />
+<text x="347" y="442" font-size="12" fill="#5b6675" font-weight="400" text-anchor="start" >semana 1</text>
+<circle cx="500" cy="438" r="10" fill="#a18fd4" stroke="none" stroke-width="1.5" />
+<text x="517" y="442" font-size="12" fill="#5b6675" font-weight="400" text-anchor="start" >semana 2</text>
+<circle cx="670" cy="438" r="10" fill="#d7ccf0" stroke="none" stroke-width="1.5" />
+<text x="687" y="442" font-size="12" fill="#5b6675" font-weight="400" text-anchor="start" >semana 3</text>
+<text x="440" y="478" font-size="11.5" fill="#8a94a3" font-weight="400" text-anchor="middle" >Ocho pueblos ficticios en anillo; cada uno conoce a dos vecinos por lado. Blanco: nunca se sumó.</text>
+</svg>

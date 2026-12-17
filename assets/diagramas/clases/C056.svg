@@ -1,1 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 498" width="880" height="498" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>C056 · Redes y difusión</title><defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs><rect x="0.5" y="0.5" width="879" height="497" rx="14" fill="#ffffff" stroke="#d7e0ea"/><rect x="20" y="18" width="840" height="78" rx="10" fill="#00796b" stroke="#00796b" stroke-width="1.5"/><text x="40" y="42" text-anchor="start" font-size="12" font-weight="600" fill="#ffffff">C056 · Redes y difusión</text><text x="440" y="72" text-anchor="middle" font-size="16" font-weight="600" fill="#ffffff">¿Se difundió por la red o solo ocurrió en lugares que estaban conectados?</text><text x="40" y="128" text-anchor="start" font-size="11" font-weight="700" fill="#00796b">CONCEPTOS</text><rect x="20" y="140" width="201" height="58" rx="10" fill="#f7f8fb" stroke="#00796b" stroke-width="1.5"/><text x="120" y="173" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">Intermediación</text><rect x="233" y="140" width="201" height="58" rx="10" fill="#f7f8fb" stroke="#00796b" stroke-width="1.5"/><text x="333" y="173" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">Mundo pequeño</text><rect x="446" y="140" width="201" height="58" rx="10" fill="#f7f8fb" stroke="#00796b" stroke-width="1.5"/><text x="546" y="173" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">Contagio complejo</text><rect x="659" y="140" width="201" height="58" rx="10" fill="#f7f8fb" stroke="#00796b" stroke-width="1.5"/><text x="759" y="173" text-anchor="middle" font-size="13" font-weight="600" fill="#12233a">Homofilia</text><text x="40" y="234" text-anchor="start" font-size="11" font-weight="700" fill="#00796b">MECANISMO</text><rect x="20" y="246" width="189" height="106" rx="10" fill="#ffffff" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="42" cy="268" r="12" fill="#00796b"/><text x="42" y="272" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">1</text><text x="114" y="307" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">Definir lazo, dirección</text><text x="114" y="323" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">y fecha</text><path d="M210 299 L236 299" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="237" y="246" width="189" height="106" rx="10" fill="#ffffff" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="259" cy="268" r="12" fill="#00796b"/><text x="259" y="272" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">2</text><text x="331" y="307" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">Elegir la regla de</text><text x="331" y="323" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">adopción</text><path d="M427 299 L453 299" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="454" y="246" width="189" height="106" rx="10" fill="#ffffff" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="476" cy="268" r="12" fill="#00796b"/><text x="476" y="272" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">3</text><text x="548" y="307" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">Comparar el orden con</text><text x="548" y="323" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">redes permutadas</text><path d="M644 299 L670 299" fill="none" stroke="#8a9bb0" stroke-width="1.6" marker-end="url(#p)"/><rect x="671" y="246" width="189" height="106" rx="10" fill="#ffffff" stroke="#8a9bb0" stroke-width="1.5"/><circle cx="693" cy="268" r="12" fill="#00796b"/><text x="693" y="272" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">4</text><text x="765" y="307" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">Descartar parecido</text><text x="765" y="323" text-anchor="middle" font-size="12" font-weight="400" fill="#12233a">previo y golpe común</text><rect x="20" y="378" width="414" height="100" rx="10" fill="#e7f6ec" stroke="#2e8b57" stroke-width="1.5"/><text x="227" y="404" text-anchor="middle" font-size="11" font-weight="700" fill="#2e8b57">QUÉ LA SOSTIENE</text><text x="227" y="432" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Modelos de umbrales y mundos pequeños; Florencia</text><text x="227" y="450" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">de los Médici</text><rect x="446" y="378" width="414" height="100" rx="10" fill="#fff3df" stroke="#c8811a" stroke-width="1.5"/><text x="653" y="404" text-anchor="middle" font-size="11" font-weight="700" fill="#9a6212">QUÉ NO PERMITE CONCLUIR</text><text x="653" y="432" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">Homofilia e influencia están confundidas en datos</text><text x="653" y="450" text-anchor="middle" font-size="13" font-weight="400" fill="#12233a">observacionales</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 626" width="880" height="626" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Una familia es el único puente entre tres grupos densos</title>
+<rect width="880" height="626" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42" font-size="22" fill="#3b2670" font-weight="700" text-anchor="middle" >Hay poder que consiste en ser el único puente</text>
+<text x="440" y="67" font-size="12.5" fill="#5b6675" font-weight="400" text-anchor="middle" >Tres grupos muy unidos por dentro y separados entre sí.</text>
+<rect x="35" y="564" width="810" height="44" rx="12" fill="#3b2670" stroke="none" stroke-width="1.3" />
+<text x="440" y="591" font-size="13.5" fill="#ffffff" font-weight="600" text-anchor="middle" >Antes de creerle al dibujo, pregunta qué lazos faltan porque su archivo no sobrevivió.</text>
+<path d="M230 220 L176 257" fill="none" stroke="#c0602b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M230 220 L120 222" fill="none" stroke="#c0602b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M230 220 L140 163" fill="none" stroke="#c0602b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M230 220 L208 162" fill="none" stroke="#c0602b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M176 257 L120 222" fill="none" stroke="#c0602b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M176 257 L140 163" fill="none" stroke="#c0602b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M176 257 L208 162" fill="none" stroke="#c0602b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M120 222 L140 163" fill="none" stroke="#c0602b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M120 222 L208 162" fill="none" stroke="#c0602b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M140 163 L208 162" fill="none" stroke="#c0602b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<circle cx="230" cy="220" r="13" fill="#ffffff" stroke="#c0602b" stroke-width="2.5" />
+<circle cx="176" cy="257" r="13" fill="#ffffff" stroke="#c0602b" stroke-width="2.5" />
+<circle cx="120" cy="222" r="13" fill="#ffffff" stroke="#c0602b" stroke-width="2.5" />
+<circle cx="140" cy="163" r="13" fill="#ffffff" stroke="#c0602b" stroke-width="2.5" />
+<circle cx="208" cy="162" r="13" fill="#ffffff" stroke="#c0602b" stroke-width="2.5" />
+<text x="175" y="122" font-size="13" fill="#c0602b" font-weight="700" text-anchor="middle" >comerciantes</text>
+<path d="M760 220 L706 257" fill="none" stroke="#1f6f8b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M760 220 L650 222" fill="none" stroke="#1f6f8b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M760 220 L670 163" fill="none" stroke="#1f6f8b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M760 220 L738 162" fill="none" stroke="#1f6f8b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M706 257 L650 222" fill="none" stroke="#1f6f8b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M706 257 L670 163" fill="none" stroke="#1f6f8b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M706 257 L738 162" fill="none" stroke="#1f6f8b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M650 222 L670 163" fill="none" stroke="#1f6f8b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M650 222 L738 162" fill="none" stroke="#1f6f8b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M670 163 L738 162" fill="none" stroke="#1f6f8b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<circle cx="760" cy="220" r="13" fill="#ffffff" stroke="#1f6f8b" stroke-width="2.5" />
+<circle cx="706" cy="257" r="13" fill="#ffffff" stroke="#1f6f8b" stroke-width="2.5" />
+<circle cx="650" cy="222" r="13" fill="#ffffff" stroke="#1f6f8b" stroke-width="2.5" />
+<circle cx="670" cy="163" r="13" fill="#ffffff" stroke="#1f6f8b" stroke-width="2.5" />
+<circle cx="738" cy="162" r="13" fill="#ffffff" stroke="#1f6f8b" stroke-width="2.5" />
+<text x="705" y="122" font-size="13" fill="#1f6f8b" font-weight="700" text-anchor="middle" >familias antiguas</text>
+<path d="M495 440 L441 477" fill="none" stroke="#4c8c4a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M495 440 L385 442" fill="none" stroke="#4c8c4a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M495 440 L405 383" fill="none" stroke="#4c8c4a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M495 440 L473 382" fill="none" stroke="#4c8c4a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M441 477 L385 442" fill="none" stroke="#4c8c4a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M441 477 L405 383" fill="none" stroke="#4c8c4a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M441 477 L473 382" fill="none" stroke="#4c8c4a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M385 442 L405 383" fill="none" stroke="#4c8c4a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M385 442 L473 382" fill="none" stroke="#4c8c4a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<path d="M405 383 L473 382" fill="none" stroke="#4c8c4a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+<circle cx="495" cy="440" r="13" fill="#ffffff" stroke="#4c8c4a" stroke-width="2.5" />
+<circle cx="441" cy="477" r="13" fill="#ffffff" stroke="#4c8c4a" stroke-width="2.5" />
+<circle cx="385" cy="442" r="13" fill="#ffffff" stroke="#4c8c4a" stroke-width="2.5" />
+<circle cx="405" cy="383" r="13" fill="#ffffff" stroke="#4c8c4a" stroke-width="2.5" />
+<circle cx="473" cy="382" r="13" fill="#ffffff" stroke="#4c8c4a" stroke-width="2.5" />
+<text x="440" y="512" font-size="13" fill="#4c8c4a" font-weight="700" text-anchor="middle" >gente nueva</text>
+<path d="M440 245 L230 220" fill="none" stroke="#3b2670" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M440 245 L650 222" fill="none" stroke="#3b2670" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M440 245 L473 382" fill="none" stroke="#3b2670" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M440 245 L405 383" fill="none" stroke="#3b2670" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="440" cy="245" r="46" fill="#3b2670" stroke="none" stroke-width="1.5" />
+<text x="440" y="243" font-size="12" fill="#ffffff" font-weight="400" text-anchor="middle" >los</text>
+<text x="440" y="262" font-size="17" fill="#ffffff" font-weight="700" text-anchor="middle" >Médici</text>
+<text x="440" y="130.0" font-size="13.5" fill="#1f2a37" font-weight="600" text-anchor="middle" >Para llegar de un grupo a otro</text>
+<text x="440" y="148.225" font-size="13.5" fill="#1f2a37" font-weight="600" text-anchor="middle" >hay que pasar por aquí.</text>
+<text x="130" y="390.0" font-size="12.5" fill="#5b6675" font-weight="400" text-anchor="middle" >Dentro de cada grupo</text>
+<text x="130" y="406.875" font-size="12.5" fill="#5b6675" font-weight="400" text-anchor="middle" >todos se conocen:</text>
+<text x="130" y="423.75" font-size="12.5" fill="#5b6675" font-weight="400" text-anchor="middle" >si sacas a uno,</text>
+<text x="130" y="440.625" font-size="12.5" fill="#5b6675" font-weight="400" text-anchor="middle" >no pasa nada.</text>
+<text x="750" y="390.0" font-size="12.5" fill="#5b6675" font-weight="400" text-anchor="middle" >Si sacas al del medio,</text>
+<text x="750" y="406.875" font-size="12.5" fill="#5b6675" font-weight="400" text-anchor="middle" >quedan tres mundos</text>
+<text x="750" y="423.75" font-size="12.5" fill="#5b6675" font-weight="400" text-anchor="middle" >que no se hablan.</text>
+<text x="750" y="440.625" font-size="12.5" fill="#5b6675" font-weight="400" text-anchor="middle" >Eso es intermediación.</text>
+<text x="440" y="540" font-size="11" fill="#8a94a3" font-weight="400" text-anchor="middle" >Red esquemática, inspirada en Padgett y Ansell (1993). No reproduce su grafo.</text>
+</svg>

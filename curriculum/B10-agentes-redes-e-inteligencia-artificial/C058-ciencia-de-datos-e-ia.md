@@ -11,7 +11,7 @@
 > **Bloque:** [B10 · Agentes, redes e inteligencia artificial](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — los principios de evaluación predictiva (separación de muestras, líneas base, control de fuga) están establecidos; que un modelo predictivo aporte conocimiento histórico es una cuestión distinta y caso por caso.
 
-![Mapa de la clase C058](../../assets/diagramas/clases/C058.svg)
+![Una línea de tiempo con la fecha de la predicción marcada: lo que se sabía antes puede entrar al modelo y lo que se supo después es fuga, aunque figure en la misma tabla](../../assets/diagramas/clases/C058.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Estas tres preguntas (qué es la etiqueta, qué se filtró y para quién funcion
 
 ## 🎯 Propósito
 
-Un equipo entrena un clasificador sobre una base de datos de provincias coloniales y anuncia que predice con un 94 % de acierto dónde hubo rebeliones. La cifra puede ser verdadera y no significar nada. Si solo el 6 % de las provincias-año tuvo una rebelión, un programa que responda siempre «no» acierta el 94 %. Si entre las variables figura el gasto militar registrado ese mismo año, el modelo puede estar leyendo la respuesta. Si las provincias de prueba son vecinas inmediatas de las de entrenamiento, puede estar recordando en vez de generalizar. Ninguno de estos problemas se ve en la cifra.
+Ithaca es un caso amable: el equipo ocultó texto que conocía, comparó contra especialistas y contó qué hizo. La mayoría de las cifras de acierto que vas a encontrar llegan sin esa cortesía. Alguien te dirá que su modelo predice con 94 % de exactitud dónde hubo rebeliones coloniales, y ese número puede ser verdadero y no valer nada. Si solo hubo rebelión en el 6 % de las provincias-año, responder siempre «no» acierta lo mismo. Si entre las variables está el gasto militar de ese año, el modelo pudo leer la respuesta. Ninguna de las dos cosas se nota en la cifra.
 
-La decisión de investigación que esta clase habilita es **aceptar, matizar o rechazar una afirmación predictiva hecha con datos históricos, sabiendo qué pedir para ello**. El instrumental es sobrio: definir la tarea como la habría enfrentado alguien situado en el tiempo, separar los datos de manera que la prueba sea honesta, comparar contra una línea base humilde, elegir métricas que no premien el desbalance y documentar el conjunto de datos y el modelo.
+Por eso aquí vas a aprender a **recibir una afirmación predictiva y decidir si la aceptas, la matizas o la rechazas**. El instrumental es corto y bastante artesanal: ponerte en los zapatos de quien habría tenido que predecir en esa fecha, partir los datos de modo que la prueba sea honesta, comparar contra una regla tonta, elegir métricas que no premien la rareza del evento y mirar para quién funciona el modelo y para quién no.
 
-Junto a eso hay una cuestión conceptual. Predecir y explicar son actividades distintas, con criterios de éxito distintos, y la cliodinámica necesita ambas sin confundirlas. Al terminar deberías poder decir qué ha aprendido sobre el pasado quien posee un modelo que predice bien, qué no ha aprendido y qué experimento de ablación o de transferencia reduciría la distancia entre las dos cosas.
+Detrás hay una distinción que te va a acompañar el resto del programa: predecir y explicar son cosas distintas (Shmueli, 2010). Un modelo puede anticipar bien y no decirte nada sobre por qué la gente se rebeló, y una buena explicación puede predecir mal. La cliodinámica necesita las dos, a condición de no cobrar una con el recibo de la otra.
 
 ## 📋 Resultados de aprendizaje
 
@@ -103,18 +103,18 @@ El diagrama muestra el flujo con los puntos habituales de fuga.
 
 ```mermaid
 flowchart TD
-    A[Tarea: unidad, resultado, corte, horizonte] --> B[Separar por tiempo o por region]
+    A[Tarea: unidad, resultado, corte, horizonte] --> B[Separar por tiempo o por región]
     B --> C[Entrenamiento]
-    B --> D[Validacion]
+    B --> D[Validación]
     B --> E[Prueba sellada]
-    C --> F[Imputar, escalar y seleccionar variables solo aqui]
-    F --> G[Ajustar modelos y linea base]
+    C --> F[Imputar, escalar y seleccionar variables solo aquí]
+    F --> G[Ajustar modelos y línea base]
     G --> D
     D --> H[Elegir modelo y umbral]
     H --> E
-    E --> I[Informe unico: metricas, subgrupos, calibracion]
+    E --> I[Informe único: métricas, subgrupos, calibración]
     X1[Fuga: variable posterior al corte] -.-> C
-    X2[Fuga: imputacion con todos los datos] -.-> F
+    X2[Fuga: imputación con todos los datos] -.-> F
     X3[Fuga: umbral elegido mirando la prueba] -.-> H
     X4[Fuga: casi duplicados a ambos lados] -.-> B
 ```
@@ -159,7 +159,7 @@ La frontera actual está en los modelos preentrenados de gran tamaño. Complican
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C058](../../assets/diagramas/clases/C058-ejemplo.svg)
+![Matriz de mil departamentos ficticios: el clasificador de motines acierta menos que no hacer nada (91 % contra 95 %) y aun así es útil, porque sus alarmas tienen seis veces el riesgo medio](../../assets/diagramas/clases/C058-ejemplo.svg)
 
 Un equipo quiere evaluar un clasificador que señala departamentos-año con riesgo de motín de subsistencia en una república **ficticia**. El conjunto de prueba tiene 1.000 departamentos-año, de los cuales 50 tuvieron motín. Todas las cifras son sintéticas.
 
@@ -271,7 +271,7 @@ Hay además una cuestión de uso. En una región donde los registros policiales 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la auditoría cruzada.** Cada pareja modifica el programa de la práctica durante 45 minutos para introducir *una* fuga de información distinta de la que ya contiene y difícil de ver: imputación con la media de todo el periodo, selección de variables con los datos de prueba, umbral elegido mirando la prueba o duplicación de regiones a ambos lados. Entrega el script sin comentarios a otra pareja, que dispone de 45 minutos para encontrarla, explicar el mecanismo y corregirla. Los 30 minutos finales se dedican a escribir, entre ambas parejas, una ficha de modelo de una página para la versión corregida. El par de scripts (con fuga y corregido) se guarda en el laboratorio del bloque como prueba de regresión.
+**Taller: la trampa para tu yo futuro.** Toma el programa de la práctica e introduce *una* fuga de información distinta de la que ya contiene y difícil de ver: imputación con la media de todo el periodo, selección de variables con los datos de prueba, umbral elegido mirando la prueba o duplicación de regiones a ambos lados. Guarda el script sin comentarios que la delaten, déjalo descansar unos días y audítalo como si fuera ajeno: encuéntrala, explica el mecanismo por escrito, corrígela y mide cuánto desempeño se va con ella. Termina con una ficha de modelo de una página para la versión corregida. El par de scripts (con fuga y corregido) se guarda en el laboratorio del bloque como prueba de regresión. Si lo haces con otras personas, intercambien los scripts y busquen la fuga ajena.
 
 **Ejercicio 1 (básico).** En 500 casos hay 25 eventos. Un modelo emite 40 alarmas, de las cuales 15 son correctas. Calcula exactitud, precisión y exhaustividad, y la exactitud del clasificador constante.
 
@@ -340,7 +340,7 @@ Por eso la tasa base es la referencia natural. Nótese que usar la tasa *del con
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Mañana aparece en el diario que una inteligencia artificial «predice revoluciones con 95 % de acierto» y te piden un comentario. Prepáralo contestando por escrito, con la clase cerrada:
 
 1. ¿Qué cinco elementos definen una tarea predictiva histórica?
 2. ¿Por qué un clasificador con 91 % de exactitud puede ser mejor que otro con 95 %?

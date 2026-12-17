@@ -63,6 +63,8 @@ El bloque supone que programas con soltura básica, que conoces las ideas de ent
 
 ## 🧭 De dónde viene el problema
 
+![Cuatro tradiciones, de Schelling en 1971 a Kapoor y Narayanan en 2023, confluyen en el problema del bloque](../../assets/diagramas/bloques/B10-origen.svg)
+
 La pregunta de fondo es antigua en la teoría social: cómo pueden las acciones de muchas personas producir resultados que ninguna buscó. Está en la mano invisible de los escoceses, en las consecuencias no intencionadas de la sociología clásica y en el problema de la acción colectiva. Lo que cambió en la segunda mitad del siglo XX fue la posibilidad de tratarla construyendo.
 
 Thomas Schelling dio el ejemplo que todavía organiza el campo, y lo hizo en buena medida con fichas sobre un tablero. Supuso personas de dos tipos que se mudan si la proporción de vecinos semejantes cae por debajo de un umbral, y mostró que preferencias individuales bastante moderadas pueden generar una segregación agregada muy marcada (Schelling, 1971). El modelo enseña dos cosas opuestas. Una, que inferir motivos individuales a partir de patrones colectivos es peligroso. Otra, menos citada, que la existencia de un mecanismo suficiente no dice nada sobre si fue el que operó: en muchas ciudades la segregación fue impuesta por leyes, créditos y violencia.
@@ -78,6 +80,8 @@ La cuarta es la más reciente: la del dato a escala. La ciencia política cuanti
 Ese es el estado en que recibes el problema. Cada una de las cuatro tradiciones produjo un instrumento poderoso y, con cierto retraso, la literatura que explica cómo ese instrumento engaña. El bloque te da ambas cosas a la vez.
 
 ## 🏛️ El caso del bloque
+
+![La misma aldea artificial y el mismo impuesto pueden dar una protesta local o una movilización general según cómo estén conectados los hogares](../../assets/diagramas/bloques/B10-caso.svg)
 
 El caso es un laboratorio de sociedad artificial auditable. El adjetivo es la parte exigente. Construir una sociedad artificial toma una tarde; construir una que otra persona pueda ejecutar, entender y contradecir toma el bloque entero.
 
@@ -99,6 +103,10 @@ El antecedente real de todo esto es el trabajo sobre Long House Valley (Axtell e
 
 ### C055 · Modelos basados en agentes
 
+![Modelos basados en agentes, en un dibujo](../../assets/diagramas/clases/C055.svg)
+
+*[Abrir la clase C055 completa →](C055-modelos-basados-en-agentes.md)*
+
 La pregunta es qué se gana representando individuos en lugar de promedios. La respuesta corta: se gana heterogeneidad, localidad e historia. Los agentes pueden diferir entre sí, pueden reaccionar solo a lo que tienen cerca y pueden quedar marcados por lo que les ocurrió antes.
 
 La idea central es la de **emergencia** en un sentido sobrio: un patrón agregado que resulta de las reglas de interacción y que no estaba escrito en ninguna de ellas. La clase lo trabaja con Schelling; un ejemplo adicional, muy limpio, es casi desconcertante. Da a mil agentes cien monedas a cada uno. En cada paso, elige uno que tenga alguna moneda y haz que se la entregue a otro elegido al azar. No hay talento, ni codicia, ni explotación. Déjalo correr mucho tiempo y la distribución de la riqueza se vuelve fuertemente desigual. El total no ha cambiado. Ese es, además, tu primer invariante: si la suma deja de ser cien mil o alguien tiene una cantidad negativa, hay un error en el código.
@@ -110,6 +118,10 @@ Hay además un oficio. Verificar es comprobar que el programa hace lo que dice l
 La clase recoge de B09 la disciplina de barrer parámetros y propagar incertidumbre, que aquí se aplica sobre semillas además de sobre valores. En esta primera versión los agentes interactúan con cualquiera. La clase siguiente elimina ese supuesto.
 
 ### C056 · Redes y difusión
+
+![Redes y difusión, en un dibujo](../../assets/diagramas/clases/C056.svg)
+
+*[Abrir la clase C056 completa →](C056-redes-y-difusion.md)*
 
 ¿Cambia el destino de una idea, un rumor o una rebelión según la forma de la red por la que circula, con independencia de lo atractiva que sea? Esa es la pregunta.
 
@@ -125,6 +137,10 @@ La clase añade estructura a los agentes de C055. Todavía trata a esos agentes 
 
 ### C057 · Teoría de juegos y cooperación
 
+![Teoría de juegos y cooperación, en un dibujo](../../assets/diagramas/clases/C057.svg)
+
+*[Abrir la clase C057 completa →](C057-teoria-de-juegos-y-cooperacion.md)*
+
 La pregunta es por qué personas que ganarían actuando juntas tan a menudo no lo hacen y, lo que resulta más interesante, por qué tan a menudo sí.
 
 Un juego especifica jugadores, estrategias disponibles y pagos para cada combinación. Toma el dilema del prisionero en una versión agraria: dos aldeas comparten un canal y cada una decide si aporta trabajo a limpiarlo. Si ambas aportan, cada una obtiene 3. Si ninguna, 1. Si una aporta y la otra no, la que se abstiene obtiene 4 y la que trabaja, 0. Recorre las posibilidades: haga lo que haga la otra, te conviene abstenerte. La combinación en que ninguna aporta es un **equilibrio de Nash**, porque nadie mejora cambiando por su cuenta, y es peor para ambas que la cooperación mutua.
@@ -136,6 +152,10 @@ Lo que cuesta entender son los pagos. En el ejemplo los puse yo. En un caso real
 La clase puede leerse como una pregunta sobre qué reglas poner dentro de los agentes de C055 y sobre las redes de C056. Con ella termina la parte generativa del bloque. Desde C058 el problema se invierte: ya no se trata de producir datos desde reglas, sino de aprender algo desde datos.
 
 ### C058 · Ciencia de datos e IA
+
+![Ciencia de datos e IA, en un dibujo](../../assets/diagramas/clases/C058.svg)
+
+*[Abrir la clase C058 completa →](C058-ciencia-de-datos-e-ia.md)*
 
 La pregunta es qué puede aportar el aprendizaje automático a la investigación histórica y qué hay que exigirle antes de creerle.
 
@@ -151,6 +171,10 @@ La clase da el marco que C088 aplicará a conflictos. Antes, sin embargo, hay qu
 
 ### C059 · Procesamiento de textos y evidencia
 
+![Procesamiento de textos y evidencia, en un dibujo](../../assets/diagramas/clases/C059.svg)
+
+*[Abrir la clase C059 completa →](C059-procesamiento-de-textos-y-evidencia.md)*
+
 La mayor parte de lo que se sabe del pasado está escrito en lenguaje natural. La pregunta de esta clase es cómo usar métodos computacionales para leer mucho sin perder el vínculo con lo que cada documento dice.
 
 Antes de entrar en la clase, que se concentra en diccionarios, negación y validación, sirve ordenar las tareas en una escalera, de menor a mayor riesgo. Buscar pasajes pertinentes en un corpus. Reconocer entidades, como personas, lugares y fechas. Clasificar fragmentos según un esquema. Extraer proposiciones, del tipo «en tal provincia aumentó la recaudación». En el primer peldaño un error significa que dejaste de leer algo; en el último, que introdujiste en tu base de datos un hecho falso con apariencia de hecho documentado.
@@ -164,6 +188,10 @@ Lo que cuesta entender es que hay un error anterior a la extracción. Un corpus 
 Hay también una obligación práctica, que se desarrolla en C089: no subir a servicios externos material sujeto a restricciones de archivo, derechos o privacidad. La clase conecta la evaluación de C058 con las fuentes de B02, prepara el uso de modelos de lenguaje en C089 y hace evidente la necesidad de C060: con tantas etapas, sin registro nadie sabrá de dónde salió un número.
 
 ### C060 · Reproducibilidad, software y auditoría
+
+![Reproducibilidad, software y auditoría, en un dibujo](../../assets/diagramas/clases/C060.svg)
+
+*[Abrir la clase C060 completa →](C060-reproducibilidad-software-y-auditoria.md)*
 
 La pregunta es simple de formular e incómoda de contestar: si te pidieran hoy la cifra principal de un trabajo que hiciste hace seis meses, ¿podrías volver a producirla?
 
@@ -179,6 +207,10 @@ Esta clase es el eje del bloque. Las cinco anteriores generan motivos para ella 
 
 ### C088 · Aprendizaje automático para conflicto: validación y fuga de información
 
+![Aprendizaje automático para conflicto: validación y fuga de información, en un dibujo](../../assets/diagramas/clases/C088.svg)
+
+*[Abrir la clase C088 completa →](C088-aprendizaje-automatico-para-conflicto.md)*
+
 ¿Se pueden anticipar guerras civiles, golpes o estallidos de violencia política? Esta clase toma la aplicación más visible del aprendizaje automático en el campo y la usa para aprender a evaluar.
 
 Empieza por la aritmética. Supón un panel de países y años en que el inicio de una guerra civil ocurre en el 2% de las observaciones. Un modelo que responde siempre «no habrá guerra» acierta el 98% de las veces y no sirve absolutamente para nada. Con clases desbalanceadas, la **exactitud** es una métrica vacía. Hay que mirar la sensibilidad (qué fracción de los inicios detecta), la precisión (qué fracción de sus alarmas era cierta), la curva que relaciona ambas y la calibración de las probabilidades. Si tu modelo detecta el 80% de los inicios y da falsa alarma en el 10% de los años de paz, de cada mil observaciones levantará 16 alarmas correctas y 98 falsas: aproximadamente una de cada siete alarmas será verdadera.
@@ -193,6 +225,10 @@ La clase aplica C058 y C060 y recoge la advertencia sobre alarmas de C087. La si
 
 ### C089 · Modelos de lenguaje como asistentes de codificación histórica
 
+![Modelos de lenguaje como asistentes de codificación histórica, en un dibujo](../../assets/diagramas/clases/C089.svg)
+
+*[Abrir la clase C089 completa →](C089-modelos-de-lenguaje-como-asistentes-de-codificacion-historica.md)*
+
 La última pregunta es práctica y urgente: ¿se puede encargar a un modelo de lenguaje la codificación de fuentes históricas, esa tarea que ha consumido años de trabajo humano en proyectos comparativos?
 
 Hay evidencia de que, en ciertas tareas de anotación de textos contemporáneos, estos modelos pueden igualar o superar a anotadores reclutados en plataformas de trabajo en línea, a una fracción del costo (Gilardi, Alizadeh y Kubli, 2023). Eso justifica probarlos. No justifica trasladar el resultado a una crónica medieval, a otro idioma o a variables que requieren juicio de especialista.
@@ -206,6 +242,8 @@ Lo que cuesta entender es que los errores no son aleatorios. Un error que se rep
 La clase cierra el bloque reuniendo la trazabilidad de C059, la evaluación de C088 y la auditoría de C060. Y entrega a B11 la pregunta correcta para una base comparativa: quién codificó esto, con qué reglas y con qué error en cada región.
 
 ## ⚖️ Debates abiertos
+
+![Cinco debates abiertos del bloque, cada uno con las dos posiciones que tiran en sentidos opuestos](../../assets/diagramas/bloques/B10-debate.svg)
 
 **¿Explica algo una simulación generativa?** La posición fuerte sostiene que mostrar cómo reglas locales producen un patrón es la forma característica de la explicación en ciencias de sistemas sociales (Epstein y Axtell, 1996). La objeción es la multiplicidad: casi siempre hay muchos conjuntos de reglas que producen el mismo patrón, y el modelador eligió uno y ajustó hasta que funcionó. Una posición intermedia concede a estos modelos la capacidad de refutar afirmaciones de imposibilidad y de necesidad, del tipo «esta segregación solo puede deberse a preferencias extremas», y les niega la de establecer qué ocurrió. El caso de Long House Valley es un buen lugar para decidir qué piensas, porque allí hay datos contra los que comparar y también muchos grados de libertad (Axtell et al., 2002).
 

@@ -11,7 +11,7 @@
 > **Bloque:** [B10 · Agentes, redes e inteligencia artificial](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — el control de versiones, las pruebas, la verificación de integridad y la documentación del entorno son prácticas técnicas establecidas; garantizan que un resultado se pueda rehacer y examinar, no que sea verdadero.
 
-![Mapa de la clase C060](../../assets/diagramas/clases/C060.svg)
+![Tres cerrojos distintos sobre una misma cifra publicada: ejecutar, entender y contradecir, cada uno con lo que hay que entregar para abrirlo](../../assets/diagramas/clases/C060.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ El laboratorio de sociedad artificial que hemos ido armando en este bloque se ci
 
 ## 🎯 Propósito
 
-Esta es la clase eje del bloque. Todo lo que se construye en las demás (sociedades artificiales, redes, torneos, clasificadores, extractores de texto, codificación asistida por modelos de lenguaje) termina en una cifra o en una figura, y la pregunta que un lector competente hará es siempre la misma: ¿de dónde salió esto y cómo lo compruebo? Si la respuesta es «confía en mí» o «escríbeme y lo busco», el trabajo está incompleto por buena que sea la idea.
+En el caso de Reinhart y Rogoff se mezclaron una planilla con un rango mal seleccionado, datos que quedaron fuera y una manera discutible de promediar. Lo más instructivo es cómo se supo: alguien de fuera tuvo en sus manos el archivo de trabajo y pudo mirar. Sin ese archivo, la cifra habría seguido circulando con la misma autoridad.
 
-La decisión de investigación que la clase habilita es **qué entregar, junto con un resultado computacional sobre el pasado, para que otra persona pueda ejecutarlo, entenderlo y contradecirlo**. Los tres verbos son distintos. Ejecutar exige código, datos o un sustituto de los datos, entorno y un comando. Entender exige que la estructura del proyecto muestre qué hace cada paso y que las decisiones discrecionales estén escritas. Contradecir exige que se pueda cambiar una decisión y ver qué le pasa a la conclusión sin reescribir el proyecto.
+A ti te va a pasar en pequeño y bastante antes. Dentro de seis meses un evaluador, una colega o tú mismo preguntará de dónde salió el 118 % de la tabla tres, y habrá dos futuros posibles: ejecutar un comando y mostrarlo, o pasar una semana investigándote. Esta clase es el eje del bloque porque todo lo anterior (agentes, redes, juegos, clasificadores, textos) termina en una cifra o en una figura, y todo lo que viene después la va a necesitar auditable.
 
-En historia cuantitativa esta exigencia tiene una capa adicional, porque entre la fuente y el archivo de datos hay personas que codificaron, interpretaron y descartaron. Un repositorio impecable que comienza en una tabla de origen misterioso reproduce la parte fácil. Aprenderemos a extender la cadena de auditoría hasta la fuente y a construir el paquete mínimo con herramientas de la biblioteca estándar de Python.
+Vas a aprender **qué entregar junto con un resultado para que otra persona pueda ejecutarlo, entenderlo y contradecirlo**, que son tres exigencias distintas. Ejecutar pide código, datos, entorno y un comando. Entender pide que las decisiones discrecionales estén escritas. Contradecir pide poder cambiar una de esas decisiones y ver qué le pasa a la conclusión sin reescribir el proyecto. En historia hay una vuelta más, porque entre la fuente y la tabla alguien leyó, interpretó y descartó, y la cadena tiene que llegar hasta ahí. Lo harás con la biblioteca estándar de Python y hábitos modestos, del tipo que recomiendan Sandve et al. (2013).
 
 ## 📋 Resultados de aprendizaje
 
@@ -89,15 +89,15 @@ La regla estructural más valiosa es la dirección única: los datos crudos alim
 
 ```mermaid
 flowchart LR
-    A[Fuentes historicas] -->|Manual de codificacion| B[Datos crudos con manifiesto]
+    A[Fuentes históricas] -->|Manual de codificación| B[Datos crudos con manifiesto]
     B --> C{Verificar sumas}
     C -->|No coinciden| X[Detener y explicar]
-    C -->|Coinciden| D[Limpieza por codigo y parches documentados]
+    C -->|Coinciden| D[Limpieza por código y parches documentados]
     D --> E{Pruebas de invariantes}
     E -->|Fallan| X
-    E -->|Pasan| F[Analisis con semilla explicita]
+    E -->|Pasan| F[Análisis con semilla explícita]
     F --> G[Resultados regenerables]
-    G --> H{Prueba de regresion contra cifras publicadas}
+    G --> H{Prueba de regresión contra cifras publicadas}
     H -->|Difieren| X
     H -->|Coinciden| I[Informe, figuras y registro de la corrida]
     J[Registro de decisiones] --> D
@@ -144,7 +144,7 @@ Cada vez más código de investigación se escribe con asistencia de modelos de 
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C060](../../assets/diagramas/clases/C060-ejemplo.svg)
+![Auditoría de una tasa de ocupación carcelaria ficticia: la misma cárcel da 118 %, 115 %, 124,2 % o 125 % según filas, denominador y fórmula](../../assets/diagramas/clases/C060-ejemplo.svg)
 
 Una investigadora **ficticia** publicó que la tasa media de ocupación de una cárcel provincial entre 1871 y 1875 fue de 118 %. Un estudiante ejecuta su repositorio y obtiene 115 %. Sigamos la auditoría de esos tres puntos. Todos los datos son didácticos.
 
@@ -264,7 +264,7 @@ A escala regional hay un problema de continuidad. Muchas bases históricas latin
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas cruzadas): contradecir en dos horas.** Cada estudiante llega con la carpeta acumulada del laboratorio del bloque y la prepara durante 30 minutos según la anatomía de seis piezas. La entrega a otra persona, que dispone de 60 minutos y ninguna ayuda oral para: (a) ejecutarla desde cero en su máquina, (b) explicar en cinco frases qué hace y (c) cambiar una decisión del registro y reportar qué le ocurre a la conclusión principal. Los 30 minutos finales se dedican a un informe de auditoría de una página con tres secciones: qué se pudo reproducir, qué no y por qué, y de qué decisión depende más el resultado. Este es el cierre del bloque: un repositorio pequeño que otra persona ejecuta desde cero y con el que obtiene las mismas cifras.
+**Taller: contradícete desde cero.** Toma la carpeta que has acumulado en el laboratorio del bloque y ordénala según la anatomía de seis piezas. Después cópiala a un directorio limpio (mejor aún, a otro computador) y compórtate como alguien que no te conoce, sin usar nada que solo esté en tu memoria: (a) ejecútala desde cero, (b) explica en cinco frases qué hace apoyándote solo en lo escrito y (c) cambia una decisión del registro y reporta qué le ocurre a la conclusión principal. Cierra con un informe de auditoría de una página en tres secciones: qué se pudo reproducir, qué no y por qué, y de qué decisión depende más el resultado. Este es el cierre del bloque: un repositorio pequeño que se ejecuta desde cero y devuelve las mismas cifras. Si lo haces con otras personas, entrégales la carpeta y no les contestes ninguna pregunta de viva voz.
 
 **Ejercicio 1 (básico).** Clasifica cada caso como reproducción, análisis de robustez o replicación: (a) ejecutar el código de un artículo sobre salarios coloniales con sus mismos datos; (b) repetir el análisis excluyendo los años de guerra; (c) reunir salarios de otro obispado y estimar el mismo modelo.
 
@@ -327,7 +327,7 @@ El multiverso tiene $2^6=64$ especificaciones. Fijar D3 = 1 y D5 = 1 deja libres
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Piensa en un trabajo tuyo de hace un año, con su carpeta llena de archivos llamados «final». Con la clase cerrada, contesta por escrito pensando en qué le habría faltado a esa carpeta.
 
 1. ¿Qué tres clases de problema conviven en el caso de Reinhart y Rogoff y qué práctica atiende a cada una?
 2. ¿Por qué un resultado puede ser reproducible y no robusto?

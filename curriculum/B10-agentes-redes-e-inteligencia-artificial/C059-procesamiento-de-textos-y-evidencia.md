@@ -11,7 +11,7 @@
 > **Bloque:** [B10 · Agentes, redes e inteligencia artificial](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — los métodos de texto como dato miden de manera fiable algunas propiedades de grandes corpus cuando se validan contra lectura humana; la inferencia desde el corpus hacia la sociedad que lo produjo es bastante más frágil.
 
-![Mapa de la clase C059](../../assets/diagramas/clases/C059.svg)
+![La cadena que va de lo que ocurrió en una provincia a una curva en una pantalla: en cada paso se pierde o se deforma algo, y cada paso tiene su propio control](../../assets/diagramas/clases/C059.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Nada de eso invalida el estudio. Lo que muestra es el estándar al que hay que a
 
 ## 🎯 Propósito
 
-La mayor parte de lo que sabemos sobre sociedades del pasado con escritura está en textos, y la mayor parte de esos textos nadie la va a leer entera. Actas de cabildo, causas criminales, prensa provincial, sesiones parlamentarias, correspondencia de intendentes: el volumen digitalizado supera con mucho la vida útil de cualquier investigador. Los métodos computacionales de análisis de texto prometen convertir ese volumen en series, por ejemplo la frecuencia anual de menciones de escasez o la proporción de discursos parlamentarios dedicados al orden público.
+Lo que hace admirable el estudio sobre la Revolución francesa es un gesto que se repite en él: cada vez que un número parece decir algo, alguien vuelve a leer los discursos. Ese viaje de ida y vuelta es el tema de la clase. Tarde o temprano vas a tener delante diez mil actas, causas criminales o páginas de prensa provincial que no podrás leer enteras, y un programa dispuesto a devolverte en segundos una curva de «menciones de escasez por año». La curva va a salir siempre. La duda es de qué es curva.
 
-La decisión de investigación que esta clase habilita es **determinar si una serie extraída automáticamente de un corpus puede usarse como variable en un argumento histórico, y con qué nombre**. El problema del nombre es central. Lo que se mide es siempre algo sobre documentos: cuántas veces aparece una expresión en lo que se conservó, se digitalizó y el sistema logró leer. Lo que se quiere es, por lo general, algo sobre personas o instituciones. Entre ambas cosas hay una cadena de cinco o seis transformaciones, y cada una puede producir una tendencia histórica que no ocurrió.
+Entre lo que ocurrió en una provincia y ese gráfico hay varias manos: alguien decidió escribir, alguien conservó, alguien eligió qué digitalizar, un OCR leyó mal, un diccionario confundió «no se experimenta falta alguna» con una hambruna. Cualquiera de esos pasos puede fabricar una tendencia histórica que nunca existió.
 
-Aprenderemos a recorrer esa cadena, a validar cada eslabón con lectura humana y con medidas de acuerdo, y a conservar la trazabilidad desde cualquier punto de una gráfica hasta la página de la que salió. Al terminar deberías poder entregar una variable textual acompañada de su tasa de error, su modelo de corpus y diez fragmentos que cualquier lector pueda comprobar.
+Vas a aprender a **decidir si una serie sacada de textos puede entrar en tu argumento, y con qué nombre**. Lo del nombre parece menor y es casi todo: «escasez en la provincia» y «proporción de cartas conservadas de gobernadores que informan de escasez» son dos variables distintas, y solo la segunda es la que mediste. Para llegar ahí recorrerás la cadena eslabón por eslabón, medirás cuánto coinciden dos personas leyendo lo mismo, evaluarás un extractor contra esa lectura y dejarás un camino de regreso desde cada punto del gráfico hasta la página de la que salió (Grimmer y Stewart, 2013).
 
 ## 📋 Resultados de aprendizaje
 
@@ -89,18 +89,18 @@ El diagrama muestra la cadena con el control correspondiente a cada eslabón.
 
 ```mermaid
 flowchart TD
-    A[Situacion historica] -->|Produccion: quien escribe y para que| B[Documentos emitidos]
-    B -->|Conservacion desigual| C[Documentos conservados]
-    C -->|Seleccion para digitalizar| D[Imagenes disponibles]
-    D -->|OCR o transcripcion| E[Texto procesable]
+    A[Situación histórica] -->|Producción: quién escribe y para qué| B[Documentos emitidos]
+    B -->|Conservación desigual| C[Documentos conservados]
+    C -->|Selección para digitalizar| D[Imágenes disponibles]
+    D -->|OCR o transcripción| E[Texto procesable]
     E -->|Diccionario o clasificador| F[Etiqueta por documento]
-    F -->|Agregacion y denominador| G[Serie anual]
-    V1[Control: critica de fuentes] -.-> B
-    V2[Control: inventario de perdidas] -.-> C
+    F -->|Agregación y denominador| G[Serie anual]
+    V1[Control: crítica de fuentes] -.-> B
+    V2[Control: inventario de pérdidas] -.-> C
     V3[Control: modelo del corpus] -.-> D
     V4[Control: tasa de error por estrato] -.-> E
-    V5[Control: precision y exhaustividad] -.-> F
-    V6[Control: composicion fija] -.-> G
+    V5[Control: precisión y exhaustividad] -.-> F
+    V6[Control: composición fija] -.-> G
 ```
 
 Cada flecha puede generar una tendencia. Si la calidad del reconocimiento óptico mejora con impresos más tardíos, cualquier palabra «aumenta» con el tiempo. Si en 1820 se crea una oficina que informa mensualmente sobre abastecimiento, la escasez «estalla» en 1820. Ningún refinamiento del clasificador corrige un problema de la segunda flecha.
@@ -149,7 +149,7 @@ La frontera técnica, mientras tanto, se ha movido hacia la recuperación semán
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C059](../../assets/diagramas/clases/C059-ejemplo.svg)
+![De 80 cartas que un diccionario marcó como escasez, solo 45 lo eran: 19 decían que no faltaba nada y 9 usaban la palabra falta en otro sentido](../../assets/diagramas/clases/C059-ejemplo.svg)
 
 Dos asistentes de investigación leen de manera independiente 200 cartas **ficticias** de gobernadores provinciales y marcan cada una según informe o no de escasez de alimentos en la provincia del remitente. Después evaluaremos un diccionario contra su criterio adjudicado. Todas las cifras son didácticas.
 
@@ -278,7 +278,7 @@ Hay además lenguas. Fuentes en mapudungun, quechua o aymara, y fuentes en caste
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en tríos): construir y certificar una variable textual.** El trío elige un periódico o una serie de documentos de dominio público y define una categoría, por ejemplo «noticia de paralización laboral». En 30 minutos escribe el manual de codificación. En 35, dos integrantes codifican por separado 60 fragmentos seleccionados al azar por la tercera persona, que calcula la kappa. En 25 revisan desacuerdos y corrigen el manual. En los 30 finales escriben un diccionario en Python y lo evalúan contra 40 fragmentos nuevos. El entregable es un certificado de una página: definición, kappa, precisión, exhaustividad, composición de la muestra y cinco errores comentados con su referencia a la fuente.
+**Taller: construir y certificar una variable textual.** Elige un periódico o una serie de documentos de dominio público y define una categoría, por ejemplo «noticia de paralización laboral». Escribe el manual de codificación, saca 60 fragmentos al azar y codifícalos. Deja pasar unos días y vuelve a codificarlos sin mirar lo que pusiste: la kappa entre tus dos rondas mide cuánto depende la variable de tu humor (es acuerdo intracodificador, más benigno que el de dos personas, y debes decirlo). Revisa los desacuerdos, corrige el manual, escribe un diccionario en Python y evalúalo contra 40 fragmentos nuevos. El entregable es un certificado de una página: definición, kappa, precisión, exhaustividad, composición de la muestra y cinco errores comentados con su referencia a la fuente. Si lo haces con otras personas, reemplaza la segunda ronda por una lectura independiente.
 
 **Ejercicio 1 (básico).** Un extractor marca 120 documentos; 90 son correctos. En el corpus hay 150 documentos de la categoría. Calcula precisión y exhaustividad.
 
@@ -341,7 +341,7 @@ De $q_t=f+(r-f)\pi_t$ se sigue $q_t-q_s=(r-f)(\pi_t-\pi_s)$. Como $r-f>0$, los s
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Abre mentalmente un diario de hace cien años y piensa cuántas veces dice «orden público». Ahora cierra la clase y contesta por escrito qué harías antes de convertir ese conteo en historia.
 
 1. Enumera las seis transformaciones de la cadena y da un ejemplo de tendencia espuria para tres de ellas.
 2. ¿Por qué el hallazgo de Pechenick y coautores afecta a la interpretación de curvas de frecuencia en libros?
