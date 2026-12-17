@@ -61,17 +61,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Enlentecimiento crítico.** Es la disminución de la velocidad con que un sistema se recupera de perturbaciones pequeñas a medida que se acerca a ciertas bifurcaciones. *Definición operacional:* el autovalor dominante del equilibrio tiende a cero y el tiempo característico de retorno crece sin cota. *Contraejemplo:* una institución que responde despacio porque siempre fue lenta no exhibe enlentecimiento crítico; el concepto se refiere a un cambio en la velocidad.
+**Enlentecimiento crítico.** Es la pérdida de agilidad de un sistema para recuperarse de golpes pequeños a medida que se acerca a ciertas bifurcaciones. Piensa en una pelota en un valle que se va aplanando: cada empujón tarda más en corregirse. En términos del modelo, el autovalor dominante del equilibrio tiende a cero y el tiempo de retorno crece sin cota. Lo que cuenta es el cambio de velocidad, no la lentitud en sí: una institución que siempre respondió despacio no muestra enlentecimiento crítico.
 
-**Ventana móvil.** Es un tramo de longitud fija que se desplaza a lo largo de la serie y sobre el cual se recalcula un estadístico. *Definición operacional:* para cada fecha $t$ se usan únicamente las observaciones entre $t-w+1$ y $t$. *Contraejemplo:* una ventana centrada en $t$ usa información posterior a $t$ y no puede emplearse para evaluar una alarma en tiempo real.
+**Ventana móvil.** Es un tramo de longitud fija que se desliza a lo largo de la serie y sobre el cual se recalcula un estadístico, como si miraras la serie por un marco que avanza. Para cada fecha $t$ se usan únicamente las observaciones entre $t-w+1$ y $t$: lo que ya se sabía. Una ventana centrada en $t$ usa también datos posteriores, de modo que sirve para describir el pasado pero no para evaluar una alarma en tiempo real.
 
-**Indicador de alerta temprana.** Es un estadístico de la serie cuya trayectoria se propone como aviso de una transición. *Definición operacional:* debe estar definido, con sus parámetros de cálculo y su regla de disparo, antes de conocer el desenlace del caso al que se aplica. *Contraejemplo:* un rasgo de la serie descubierto mirando la víspera de un colapso conocido es una hipótesis, todavía no un indicador.
+**Indicador de alerta temprana.** Es un estadístico de la serie cuya subida o bajada se propone como aviso de una transición. Para merecer el nombre, debe estar definido por completo (sus parámetros de cálculo y su regla de disparo) antes de conocer el desenlace del caso al que se aplica. Un rasgo descubierto mirando la víspera de un colapso conocido es una hipótesis, no un indicador.
 
-**Modelo nulo.** Es un proceso sin acercamiento a ninguna transición, con propiedades comparables a la serie, que sirve para calibrar cuán raro es el valor observado del indicador. *Definición operacional:* se simulan muchas series nulas de la misma longitud y se les aplica exactamente el mismo procedimiento. *Contraejemplo:* un valor p calculado suponiendo independencia entre ventanas móviles solapadas no es un modelo nulo válido.
+**Modelo nulo.** Es un proceso sin acercamiento a ninguna transición, con propiedades comparables a las de la serie, que sirve para saber cuán raro es el valor que mostró el indicador. Se simulan muchas series nulas de la misma longitud, se les aplica exactamente el mismo procedimiento y se ve con qué frecuencia el azar produce algo igual. Un valor p calculado como si las ventanas solapadas fueran independientes no es un modelo nulo válido, porque esas ventanas comparten casi todos sus datos.
 
-**Tasa base.** Es la frecuencia con que ocurre el evento en la población de unidades y períodos a la que se aplicará la alarma. *Definición operacional:* se estima sobre todas las unidades en riesgo, incluidas las que nunca tuvieron el evento. *Contraejemplo:* la proporción de crisis en una muestra construida tomando diez crisis y diez controles es del 50 % por diseño y no es la tasa base.
+**Tasa base.** Es la frecuencia con que ocurre el evento en la población de unidades y períodos a la que se aplicará la alarma, contando todas las unidades en riesgo, incluidas las que nunca lo tuvieron. Si de cien ciudades solo cuatro sufren disturbios en un bienio, la tasa base es el 4 %, y eso condiciona cuánto vale cualquier aviso. No es la proporción en una muestra armada con diez crisis y diez controles: ahí el 50 % lo puso el diseño.
 
-**Falacia del fiscal en alerta temprana.** Es la confusión entre la probabilidad de observar la señal dado que hubo colapso y la probabilidad de colapso dado que se observó la señal. *Definición operacional:* se comete cuando la evidencia consiste en mostrar la señal antes de eventos seleccionados por haber ocurrido. *Contraejemplo:* un estudio que aplica una regla fija a todas las unidades y reporta la tabla completa de aciertos y errores no la comete.
+**Falacia del fiscal en alerta temprana.** Es confundir dos probabilidades que se parecen y no son lo mismo: la de ver la señal sabiendo que hubo colapso, y la de que haya colapso sabiendo que se vio la señal. Se comete cuando la evidencia consiste en mostrar la señal antes de eventos seleccionados precisamente por haber ocurrido. Un estudio que aplica una regla fija a todas las unidades y publica la tabla completa de aciertos y errores no la comete.
 
 ## 📖 Desarrollo
 
@@ -123,7 +123,7 @@ flowchart TD
     J --> K[Decisión según costos de cada error]
 ```
 
-Obsérvese que, incluso al final de la mejor rama, todavía falta un paso entre tener una señal y tener una alarma útil.
+Fíjate en que, incluso al final de la mejor rama, todavía falta un paso entre tener una señal y tener una alarma útil.
 
 ### Qué se ha observado
 
@@ -247,15 +247,13 @@ Tres extensiones. Primera: reproduce la falacia del fiscal. Genera diez mil seri
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que, en modelos con pérdida gradual de estabilidad local y ruido pequeño, la autocorrelación y la varianza de las fluctuaciones aumentan al acercarse a la bifurcación. Es un resultado matemático, confirmado en simulaciones y en experimentos controlados.
+Lo sólido es teórico: en modelos donde la estabilidad local se pierde gradualmente y el ruido es pequeño, la autocorrelación y la varianza de las fluctuaciones aumentan al acercarse a la bifurcación. Es un resultado matemático, confirmado en simulaciones y en experimentos controlados.
 
-**Sostiene moderadamente** que señales de este tipo pueden detectarse en algunos sistemas físicos y ecológicos fuera del laboratorio cuando hay series largas y un mecanismo conocido. Los resultados dependen de elecciones de procesamiento y conviven con casos negativos.
+Fuera del laboratorio la confianza baja. Señales de este tipo pueden detectarse en algunos sistemas físicos y ecológicos cuando hay series largas y un mecanismo conocido, pero los resultados dependen de elecciones de procesamiento y conviven con casos negativos.
 
-**Es materia de debate** su utilidad operativa como alarma. La discusión incluye tasas de falsas alarmas, transiciones sin aviso, selección retrospectiva y la sensibilidad a la ventana y al filtrado. Hay investigadores que las consideran una herramienta valiosa dentro de sistemas de monitoreo más amplios y otros que advierten contra presentarlas a decisores como avisos.
+Se discute si sirven como alarma operativa. La discusión incluye las falsas alarmas, las transiciones que llegan sin aviso, la selección retrospectiva de casos y la sensibilidad a la ventana y al filtrado. Hay investigadores que ven en ellas una herramienta valiosa dentro de sistemas de monitoreo más amplios, y otros que advierten contra presentarlas a quienes deciden como si fueran avisos.
 
-**Es débil** la evidencia de enlentecimiento crítico antes de revoluciones, guerras civiles o colapsos estatales. No hay, hasta donde llega una lectura prudente de la literatura, un indicador genérico de este tipo validado prospectivamente para crisis políticas.
-
-**No sostiene** que la ausencia de señales garantice seguridad, que una subida de varianza en una serie social anuncie una crisis, ni que un estudio retrospectivo de crisis conocidas mida la capacidad de predecir. Tampoco autoriza a derivar de una alarma estadística la legitimidad de una medida coercitiva.
+Para crisis políticas la evidencia casi no existe. No hay, hasta donde llega una lectura prudente de la literatura, un indicador genérico de enlentecimiento crítico validado prospectivamente antes de revoluciones, guerras civiles o colapsos estatales. Y conviene no leer de más en esa ausencia: no se puede sostener que la falta de señales garantice seguridad, que una subida de varianza en una serie social anuncie una crisis, ni que un estudio retrospectivo de crisis conocidas mida la capacidad de predecir. Tampoco una alarma estadística legitima por sí misma una medida coercitiva.
 
 ## 🌎 Desde Chile y América Latina
 

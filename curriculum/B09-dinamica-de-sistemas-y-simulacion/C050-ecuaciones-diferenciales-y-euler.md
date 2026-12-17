@@ -65,17 +65,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Ecuación diferencial ordinaria.** Es una regla que asigna a cada estado, y eventualmente a cada instante, la velocidad con que ese estado cambia: $dx/dt=f(x,t)$. *Definición operacional:* dado un valor inicial $x(t_0)$ y la función $f$, queda determinada una trayectoria (bajo condiciones de regularidad que los modelos habituales cumplen). *Contraejemplo:* «la producción de este año es una función de la lluvia del año pasado» no es una ecuación diferencial; es una ecuación en diferencias con un retraso.
+**Ecuación diferencial ordinaria.** Es una regla que dice, para cada estado del sistema, con qué velocidad está cambiando en ese instante: $dx/dt=f(x,t)$. Con ella y un punto de partida $x(t_0)$ queda fijada una única trayectoria (siempre que $f$ sea regular, como lo son los modelos habituales). Piensa en una guarnición que pierde soldados en proporción a los que tiene: la regla es «cada instante, pierdo la mitad por año de lo que hay ahora». No es una ecuación diferencial, en cambio, decir «la producción de este año depende de la lluvia del año pasado»; eso es una ecuación en diferencias con retraso, otro tipo de objeto.
 
-**Paso de integración.** Es la duración $h$ de cada salto con que el algoritmo aproxima el tiempo continuo. *Definición operacional:* es un parámetro del método, y por tanto el resultado interpretado debe ser insensible a reducirlo. *Contraejemplo:* el intervalo entre dos censos es la frecuencia de observación; confundirlo con el paso de integración es el error del caso de apertura.
+**Paso de integración.** Es la duración $h$ de cada salto con que el programa aproxima el tiempo continuo. Es una decisión de quien calcula, no una propiedad del mundo, y por eso el resultado que interpretes no debe cambiar si lo reduces. No lo confundas con el intervalo entre dos censos, que es la frecuencia con que alguien observó; mezclar ambas cosas es el error de la estudiante del caso de apertura.
 
-**Error local de truncamiento.** Es la diferencia entre lo que avanza la solución exacta y lo que avanza el método en un solo paso, partiendo ambos del mismo punto. *Definición operacional:* se obtiene comparando con la serie de Taylor; en Euler es proporcional a $h^2$. *Contraejemplo:* la discrepancia entre la simulación y un censo histórico no es error de truncamiento; mezcla error del modelo, de parámetros y de medición.
+**Error local de truncamiento.** Es lo que se desvía un solo paso del método respecto de la solución exacta, partiendo los dos del mismo punto. Se calcula comparando con el desarrollo de Taylor, y en Euler es proporcional a $h^2$. Se llama «de truncamiento» porque el método descarta los términos de orden superior de esa serie. No es la diferencia entre tu simulación y un censo histórico: esa brecha mezcla error del modelo, de los parámetros y de la medición, y nada de eso lo causa el integrador.
 
-**Orden de convergencia.** Es el exponente $p$ con que el error global en un horizonte fijo decrece al reducir el paso: error $\approx Ch^p$. *Definición operacional:* se estima como $\log_2$ del cociente entre el error con paso $h$ y el error con paso $h/2$. *Contraejemplo:* que dos corridas «se vean parecidas» en pantalla no establece orden alguno; la resolución del gráfico puede ocultar diferencias del diez por ciento.
+**Orden de convergencia.** Dice qué tan rápido mejora el resultado cuando achicas el paso: el error global en un horizonte fijo se comporta como $Ch^p$, y $p$ es el orden. Se mide en la práctica corriendo con $h$ y con $h/2$ y tomando $\log_2$ del cociente entre ambos errores; si el cociente es 2, el orden es 1; si es 16, el orden es 4. Que dos corridas «se vean parecidas» en pantalla no establece nada, porque la resolución de un gráfico puede esconder diferencias del diez por ciento.
 
-**Estabilidad numérica.** Es la propiedad de que el método no amplifique perturbaciones que la ecuación amortigua. *Definición operacional:* para la ecuación de prueba $dx/dt=-kx$ con $k>0$, Euler explícito es estable si $|1-hk|<1$, es decir, si $h<2/k$. *Contraejemplo:* un sistema que diverge porque contiene un bucle reforzador no es numéricamente inestable; diverge porque la ecuación diverge.
+**Estabilidad numérica.** Es la propiedad de que el método no agrande errores que la ecuación, por sí sola, iría apagando. Para la ecuación de prueba $dx/dt=-kx$ con $k>0$, Euler explícito es estable cuando $|1-hk|<1$, es decir, cuando $h<2/k$; pasado ese umbral, cada paso multiplica el error en lugar de reducirlo. Distínguela de la divergencia legítima: un sistema con un bucle reforzador que crece sin freno no es numéricamente inestable, porque la ecuación misma crece.
 
-**Verificación.** Es la comprobación de que se están resolviendo correctamente las ecuaciones propuestas, y se distingue de la validación, que pregunta si esas ecuaciones son adecuadas para el mundo (Oberkampf y Roy, 2010). *Definición operacional:* incluye pruebas contra soluciones conocidas, estudios de convergencia e invariantes. *Contraejemplo:* mostrar que la trayectoria simulada se parece a la población de Chile no verifica nada sobre el integrador.
+**Verificación.** Es la comprobación de que el programa resuelve bien las ecuaciones que escribiste (Oberkampf y Roy, 2010); no te dice si esas ecuaciones describen el mundo, que es la tarea de la validación. En la práctica significa comparar con soluciones conocidas, hacer estudios de convergencia y vigilar invariantes. Que la trayectoria simulada se parezca a la población de Chile no verifica nada sobre el integrador: lo único que puede decir es que quizá el modelo sea razonable.
 
 ## 📖 Desarrollo
 
@@ -89,9 +89,9 @@ $$
 x_{n+1}=x_n+h\,f(x_n,t_n).
 $$
 
-Obsérvese que es exactamente la ecuación de actualización de stocks de [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md), con $f$ en el lugar de «entradas menos salidas». La diferencia es conceptual: allí el paso formaba parte de la descripción; aquí es un artificio que querríamos llevar a cero.
+Fíjate en que es exactamente la ecuación de actualización de stocks de [C049](../B09-dinamica-de-sistemas-y-simulacion/C049-dinamica-de-sistemas.md), con $f$ en el lugar de «entradas menos salidas». La diferencia es conceptual: allí el paso formaba parte de la descripción; aquí es un artificio que querríamos llevar a cero.
 
-Obsérvese también la unidad. Si $x$ se mide en personas y $t$ en años, $f$ se mide en personas por año y $h$ en años. Cambiar la unidad de tiempo del modelo sin cambiar el valor de las tasas es un error frecuente y silencioso: una tasa de 0,02 por año es 0,2 por década en la ecuación diferencial, y en una recurrencia decenal sería $1{,}02^{10}-1\approx 0{,}219$.
+Cuidado también con la unidad. Si $x$ se mide en personas y $t$ en años, $f$ se mide en personas por año y $h$ en años. Cambiar la unidad de tiempo del modelo sin cambiar el valor de las tasas es un error frecuente y silencioso: una tasa de 0,02 por año es 0,2 por década en la ecuación diferencial, y en una recurrencia decenal sería $1{,}02^{10}-1\approx 0{,}219$.
 
 ### De dónde viene el error
 
@@ -145,7 +145,7 @@ flowchart TD
     K -->|Sí| L["Rasgo de la ecuación: ahora discutir el modelo"]
 ```
 
-Nótese dónde termina la rama buena: en la posibilidad de *empezar* a discutir el modelo. La verificación numérica no aporta ninguna evidencia sobre el pasado.
+Mira dónde termina la rama buena: en la posibilidad de *empezar* a discutir el modelo. La verificación numérica no aporta ninguna evidencia sobre el pasado.
 
 ### Métodos mejores, y cuánto mejores
 
@@ -207,7 +207,7 @@ El cociente se acerca a 2: cada vez que el paso se divide por dos, el error se d
 
 **Paso 7. Buscar el límite de estabilidad.** Aquí $2/k=4$ años. Con $h=5$ el factor sería $1-2{,}5=-1{,}5$: tras un paso, −1.500 soldados; tras dos, 2.250; tras tres, −3.375. Una guarnición que en la ecuación se extingue suavemente, en la simulación alterna entre ejércitos negativos y ejércitos cada vez mayores.
 
-**Paso 8. Redactar la frase.** «La dotación simulada a los cuatro años es de 135 soldados. Con Euler explícito, un paso de 0,125 años subestima ese valor en un 6 %; el orden observado es 1. Ninguna conclusión del informe depende de diferencias menores que ese error.» Obsérvese que un 6 % con un paso de mes y medio puede ser inaceptable si la pregunta era si la guarnición superaba los 130 efectivos.
+**Paso 8. Redactar la frase.** «La dotación simulada a los cuatro años es de 135 soldados. Con Euler explícito, un paso de 0,125 años subestima ese valor en un 6 %; el orden observado es 1. Ninguna conclusión del informe depende de diferencias menores que ese error.» Ten presente que un 6 % con un paso de mes y medio puede ser inaceptable si la pregunta era si la guarnición superaba los 130 efectivos.
 
 ## 💻 Práctica en código
 
@@ -270,15 +270,13 @@ Tres extensiones. Primera: integra el decaimiento de la guarnición con $h=3{,}9
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** los resultados matemáticos de la clase: el orden de Euler explícito es 1 para problemas suaves, el del Runge-Kutta clásico es 4, y la condición de estabilidad $h<2/k$ para la ecuación lineal de prueba es exacta. Son teoremas, y además se comprueban en la práctica con el código anterior.
+Lo que está fuera de discusión son los resultados matemáticos: Euler explícito es de primer orden en problemas suaves, el Runge-Kutta clásico es de cuarto, y la condición $h<2/k$ para la ecuación lineal de prueba es exacta. Son teoremas, y el código de la clase los reproduce. Con la misma firmeza se sostiene que los artefactos numéricos pueden fabricar conductas cualitativas —oscilaciones, sobrepasos, divergencias— que la ecuación no tiene; el caso de apertura lo demuestra construyéndolo.
 
-**Sostiene con firmeza** también que los artefactos numéricos pueden producir conductas cualitativas —oscilaciones, sobrepasos, divergencias— ausentes de la ecuación. El caso de apertura es una demostración constructiva.
+Más débil es la recomendación de informar estudios de convergencia como estándar en la modelación social. El argumento es sólido y en ingeniería y física computacional ya es norma, pero nadie ha medido qué fracción de las conclusiones publicadas en modelación histórica cambiaría si se aplicara. Afirmar que muchas lo harían sería adelantarse a lo que se sabe.
 
-**Sostiene moderadamente** la recomendación de informar estudios de convergencia como estándar en modelación social. El argumento es fuerte y la práctica es norma en ingeniería y física computacional; lo que falta es evidencia sistemática sobre qué fracción de las conclusiones publicadas en modelación histórica cambiaría si se aplicara. Sería un error afirmar que muchas lo harían sin haberlo medido.
+Se discute, y sin respuesta general, si los procesos sociales se describen mejor en tiempo continuo o discreto. Una posición dice que los procesos agrarios, fiscales y políticos tienen calendarios propios (la cosecha, el presupuesto, la elección) y que la recurrencia es su descripción natural. La otra responde que esos calendarios no coinciden entre sí y que, al agregar, se difuminan hasta justificar el tiempo continuo. Conviene decidirlo caso por caso, argumentándolo, y comprobar si la conclusión sobrevive a las dos formulaciones.
 
-**Es materia de debate** la elección entre formulaciones continuas y discretas para procesos sociales. Hay quien defiende que la mayor parte de los procesos agrarios, fiscales y políticos tiene calendarios propios y que la recurrencia es la descripción natural, y hay quien señala que los calendarios de distintos procesos no coinciden y que la agregación los difumina hasta justificar el tiempo continuo. No hay respuesta general: la decisión se argumenta caso por caso y conviene comprobar si la conclusión sobrevive a ambas.
-
-**No sostiene** que un modelo bien integrado sea un modelo correcto. Un Runge-Kutta impecable sobre una ecuación equivocada produce errores con ocho decimales. Tampoco sostiene que las trayectorias suaves sean más realistas que las bruscas, ni que la historia «sea» continua.
+Lo que esta evidencia no autoriza es creer que un modelo bien integrado es un modelo correcto: un Runge-Kutta impecable sobre una ecuación equivocada produce errores con ocho decimales. Tampoco muestra que las trayectorias suaves sean más realistas que las bruscas, ni que la historia sea continua.
 
 ## 🌎 Desde Chile y América Latina
 

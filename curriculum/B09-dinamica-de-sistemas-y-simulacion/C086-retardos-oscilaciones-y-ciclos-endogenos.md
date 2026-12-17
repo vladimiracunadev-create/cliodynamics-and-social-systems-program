@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Retardo.** Es el intervalo entre el momento en que se produce una condición y el momento en que su consecuencia actúa sobre el sistema. *Definición operacional:* la tasa de cambio en $t$ depende del estado en $t-\tau$, con $\tau>0$ estimable a partir del mecanismo. *Contraejemplo:* un ajuste lento sin memoria, como el decaimiento exponencial hacia un objetivo, es gradual y no contiene un retardo en este sentido.
+**Retardo.** Es el tiempo que pasa entre que se produce una condición y que su consecuencia llega a actuar: el agua caliente que tarda en recorrer la cañería, el cerdo que tarda meses en estar listo para la venta, el escribano que tarda años en formarse. En las ecuaciones aparece cuando la tasa de cambio en $t$ depende del estado en $t-\tau$, con $\tau>0$, y lo que lo hace honesto es que ese $\tau$ pueda estimarse a partir del mecanismo. No es lo mismo que un ajuste lento sin memoria, como el decaimiento exponencial hacia un objetivo: ese es gradual, pero reacciona al estado de ahora, no al de hace un rato.
 
-**Sobrepaso.** Es la superación transitoria del nivel de equilibrio por una variable que se aproxima a él. *Definición operacional:* partiendo por debajo, la trayectoria excede el equilibrio antes de estabilizarse o de invertir su marcha. *Contraejemplo:* un máximo alcanzado porque el propio equilibrio subió y después bajó no es sobrepaso.
+**Sobrepaso.** Es pasarse del nivel de equilibrio al aproximarse a él: la ducha que quema antes de llegar a tibia. Se reconoce porque, partiendo por debajo, la trayectoria excede el equilibrio antes de estabilizarse o de invertir su marcha. No cuenta como sobrepaso un máximo alcanzado porque el propio equilibrio subió y luego bajó; ahí el sistema siguió a una meta móvil y no se pasó de ninguna.
 
-**Ciclo endógeno.** Es una oscilación autosostenida generada por la estructura del sistema, en ausencia de forzantes periódicos y de choques. *Definición operacional:* en el modelo, apagando todo ruido y toda entrada variable, la oscilación persiste con amplitud característica. *Contraejemplo:* una oscilación que se extingue al eliminar el ruido es excitada, aunque su período lo fije la estructura interna.
+**Ciclo endógeno.** Es una oscilación que se sostiene sola, generada por la estructura del sistema, sin que ningún forzante periódico ni ningún choque la alimente. La prueba es mental pero exigente: en el modelo, si apagas todo ruido y toda entrada variable, la oscilación debe persistir con una amplitud característica. Si desaparece al quitar el ruido, era una oscilación excitada, aunque el período lo fijara la estructura interna.
 
-**Oscilación excitada.** Es la fluctuación cuasiperiódica de un sistema con foco estable sometido a choques aleatorios. *Definición operacional:* la autocorrelación muestra lóbulos negativos y positivos que se apagan con el retraso, y la fase se desplaza al azar en el tiempo. *Contraejemplo:* un ciclo estacional fijado por el calendario conserva su fase indefinidamente.
+**Oscilación excitada.** Es la fluctuación casi periódica que ocurre cuando un sistema con un foco estable (que por sí solo se apagaría, como un columpio con roce) recibe golpes aleatorios que lo reactivan. Se reconoce por su autocorrelación, con lóbulos positivos y negativos que se apagan al aumentar el desfase, y por una fase que se desplaza al azar de un ciclo a otro. Se distingue de un ciclo estacional fijado por el calendario, que conserva su fase indefinidamente.
 
-**Forzante externo.** Es una entrada variable cuya trayectoria no depende del estado del sistema. *Definición operacional:* puede tratarse como función dada del tiempo y su historia se reconstruye con fuentes independientes del proceso estudiado. *Contraejemplo:* los precios internos de una economía grande no son un forzante externo de esa economía.
+**Forzante externo.** Es una entrada que varía en el tiempo sin depender del estado del sistema: el clima para una economía agraria, un precio internacional para una economía pequeña. Se puede tratar como una función dada del tiempo, y su historia se reconstruye con fuentes independientes de lo que se estudia. Los precios internos de una economía grande no sirven de ejemplo, porque esa economía los empuja ella misma.
 
-**Efecto Slutzky-Yule.** Es la aparición de ondulaciones de apariencia cíclica al sumar, promediar o filtrar una secuencia de choques independientes. *Definición operacional:* se obtiene aplicando la misma transformación a ruido blanco y observando periodicidad aparente. *Contraejemplo:* una periodicidad que aparece en la serie cruda, se replica en series independientes y predice fuera de muestra no se explica por este efecto.
+**Efecto Slutzky-Yule.** Es la aparición de ondulaciones de aspecto cíclico cuando se suman, promedian o filtran choques que en realidad eran independientes. La manera de comprobarlo es aplicar la misma transformación a ruido blanco y ver si también aparece periodicidad. Una periodicidad presente en la serie cruda, que se repite en series independientes y que predice fuera de muestra no se explica por este efecto.
 
 ## 📖 Desarrollo
 
@@ -260,15 +260,13 @@ Extensiones. Primera: sustituye el retardo fijo de Hutchinson por una cadena de 
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que los retardos en bucles compensadores pueden generar sobrepaso, oscilaciones amortiguadas y ciclos límite; que la condición depende conjuntamente de la demora y de la intensidad de la respuesta; y que el filtrado de series sin memoria puede producir ciclos aparentes. Son resultados analíticos y reproducibles.
+Lo seguro es de naturaleza analítica y reproducible: los retardos en bucles compensadores pueden generar sobrepaso, oscilaciones amortiguadas y ciclos límite; que se den o no depende conjuntamente de la demora y de la intensidad de la respuesta; y filtrar una serie sin memoria puede producir ciclos aparentes.
 
-**Sostiene moderadamente** que actores humanos gestionando sistemas con demoras tienden a sobrerreaccionar y a subestimar lo ya encargado. Hay evidencia experimental robusta en tareas de inventario y observaciones de campo compatibles. El traslado a Estados y élites a lo largo de generaciones es una extrapolación.
+Menos definitivo es que los actores humanos, al gestionar sistemas con demoras, tiendan a sobrerreaccionar y a subestimar lo que ya han encargado. Hay evidencia experimental robusta en tareas de inventario y observaciones de campo compatibles, pero llevar eso a Estados y élites a lo largo de generaciones es una extrapolación.
 
-**Es materia de debate** la existencia de ciclos seculares endógenos de dos o tres siglos en sociedades agrarias. Hay casos en los que la coincidencia de varias series es sugerente y hay críticas fuertes sobre periodización, selección de casos, número efectivo de ciclos y rivales climáticos o epidémicos. [C048](../B08-teoria-estructural-demografica/C048-criticas-y-alternativas-teoricas.md) y [C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md) presentan ambos lados.
+Se discute, en cambio, la existencia de ciclos seculares endógenos de dos o tres siglos en sociedades agrarias. En algunos casos la coincidencia de varias series es sugerente; las críticas fuertes apuntan a la periodización, la selección de casos, el número efectivo de ciclos y los rivales climáticos o epidémicos. [C048](../B08-teoria-estructural-demografica/C048-criticas-y-alternativas-teoricas.md) y [C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md) presentan ambos lados.
 
-**Es débil** la evidencia de ondas largas de período fijo, políticas o económicas, inferidas de series suavizadas y de unos pocos máximos. Es el terreno donde el efecto Slutzky-Yule y la elección posterior de fechas tienen más poder.
-
-**No sostiene** que toda recurrencia sea un ciclo, que identificar un ciclo pasado autorice a fechar la próxima crisis, ni que un modelo con retardo ajustable explique algo por el solo hecho de reproducir el período: con $\tau$ libre se puede obtener casi cualquier período.
+Donde la evidencia es más frágil es en las ondas largas de período fijo, políticas o económicas, inferidas de series suavizadas y de unos pocos máximos: es el terreno en que el efecto Slutzky-Yule y la elección posterior de fechas tienen más poder. De ahí que no se pueda sostener que toda recurrencia sea un ciclo, que identificar uno en el pasado autorice a fechar la próxima crisis, ni que un modelo con retardo ajustable explique algo por reproducir el período: con $\tau$ libre se obtiene casi cualquier período.
 
 ## 🌎 Desde Chile y América Latina
 
