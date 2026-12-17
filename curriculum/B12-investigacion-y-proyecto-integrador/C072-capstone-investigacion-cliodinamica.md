@@ -63,23 +63,23 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Trazabilidad.** Es la propiedad de un informe en el que cada afirmación empírica puede seguirse hasta la fuente que la sostiene. *Definición operacional:* un lector elige una cifra del resumen y, con el paquete, llega en menos de diez minutos a la salida que la produce, al código y a los datos. *Contraejemplo:* un informe cuyas cifras fueron copiadas a mano desde una consola hace tres meses no es trazable aunque todas sean correctas.
+**Trazabilidad.** Un informe es trazable cuando cada afirmación empírica puede seguirse hasta la fuente que la sostiene. La prueba es concreta: un lector elige al azar una cifra del resumen y, con tu paquete, llega en menos de diez minutos a la salida que la produjo, al código y a los datos. Un informe cuyas cifras se copiaron a mano desde una consola hace tres meses no es trazable, aunque todas sean correctas, porque nadie puede comprobarlo.
 
-**Matriz de afirmaciones.** Es una tabla que lista las afirmaciones principales del informe con su evidencia, su tipo, su fuerza y su principal rival no excluido. *Definición operacional:* cada frase del resumen y de las conclusiones corresponde a una fila. *Contraejemplo:* una sección genérica de «limitaciones» al final no dice qué afirmación queda afectada por qué límite.
+**Matriz de afirmaciones.** Es una tabla en que cada frase del resumen y de las conclusiones tiene su fila, con la evidencia que la sostiene, su tipo, su fuerza y su principal rival no excluido. Su gracia es que obliga a mirar frase por frase. Una sección genérica de «limitaciones» al final, en cambio, no te dice qué afirmación queda afectada por qué límite.
 
-**Escalera de inferencia.** Es la ordenación de una afirmación según cuánto se aleja de lo observado: lo que dice la fuente, lo que se mide, lo que se asocia, lo que se predice, lo que se atribuye causalmente, lo que se generaliza. *Definición operacional:* a cada peldaño corresponde un tipo de evidencia adicional exigible. *Contraejemplo:* pasar de «los pleitos registrados aumentan» a «la escasez genera violencia» sube tres peldaños en una frase.
+**Escalera de inferencia.** Es una manera de ordenar una afirmación según cuánto se aleja de lo observado. El primer peldaño es lo que dice la fuente; después, lo que se mide, lo que se asocia, lo que se predice, lo que se atribuye causalmente y, arriba, lo que se generaliza. Cada peldaño exige un tipo de evidencia adicional. Pasar de «los pleitos registrados aumentan» a «la escasez genera violencia» sube tres peldaños en una sola frase, y es el tipo de salto que la escalera sirve para detectar.
 
-**Análisis de fallo previo.** Es el ejercicio de suponer que el proyecto ya fracasó y enumerar las causas; Gary Klein lo difundió con el nombre de *premortem* (Klein, 2007). *Definición operacional:* antes de la defensa, se escribe el informe lapidario que haría un evaluador informado y se prepara una respuesta a cada punto. *Contraejemplo:* preguntar a un amigo si «se ve bien».
+**Análisis de fallo previo.** Consiste en imaginar que el proyecto ya fracasó y escribir por qué; Gary Klein lo difundió con el nombre de *premortem* (Klein, 2007). Es distinto de preguntarle a un amigo si «se ve bien»: aquí escribes, antes de la defensa, el informe lapidario que redactaría un evaluador informado, y preparas una respuesta a cada punto. Funciona porque es más fácil encontrar fallas cuando se te autoriza a darlas por seguras.
 
-**Presupuesto de defensa.** Es la asignación explícita de los veinte minutos de exposición a sus componentes, con una versión reducida preparada. *Definición operacional:* el expositor sabe qué diapositiva debe estar en pantalla en el minuto 10 y qué omitiría si le quitaran cinco. *Contraejemplo:* cuarenta diapositivas y la esperanza de ir rápido.
+**Presupuesto de defensa.** Es repartir de antemano los veinte minutos de exposición entre sus partes, y tener lista una versión reducida. Sabes que lo tienes cuando puedes decir qué diapositiva debe estar en pantalla en el minuto 10 y qué omitirías si te quitaran cinco. Cuarenta diapositivas y la esperanza de ir rápido no son un presupuesto.
 
-**Declaración de contribuciones.** Es la descripción de quién hizo qué en el trabajo, incluidas tareas como codificar, programar, revisar y conseguir fuentes; taxonomías como CRediT ofrecen un vocabulario estándar (Brand et al., 2015). *Definición operacional:* toda persona y toda herramienta que produjo contenido material del trabajo figura con su función. *Contraejemplo:* agradecer «al equipo» a quien codificó la variable de resultado entera.
+**Declaración de contribuciones.** Dice quién hizo qué en el trabajo, incluidas tareas como codificar, programar, revisar y conseguir fuentes; taxonomías como CRediT ofrecen un vocabulario estándar (Brand et al., 2015). Toda persona y toda herramienta que produjo contenido material del trabajo figura con su función. Agradecer «al equipo» a quien codificó entera la variable de resultado no cuenta como declaración.
 
 ## 📖 Desarrollo
 
 ### Qué es una contribución
 
-Antes de ensamblar conviene contestar una pregunta de fondo: ¿qué aporta esto? En cliodinámica hay al menos cinco respuestas respetables, y un capstone necesita una.
+Antes de ensamblar conviene contestar una pregunta de fondo: ¿qué aporta esto? En cliodinámica hay al menos cinco respuestas respetables, y tu capstone necesita elegir una.
 
 Puede aportar **un dato**: una serie que no existía, construida y documentada de modo que otros la usen. Puede aportar **una prueba**: una hipótesis conocida contrastada por primera vez en una región o con un diseño más exigente. Puede aportar **un nulo**: la demostración de que, con estos datos y esta potencia, una relación que se daba por supuesta no aparece. Puede aportar **una corrección**: la réplica que muestra que un resultado dependía de una decisión. O puede aportar **un límite**: la demostración de que cierta pregunta no puede contestarse con las fuentes disponibles, con la indicación de cuáles harían falta.
 
@@ -269,19 +269,17 @@ Extensiones. Primera: haz que lea los resultados desde el archivo JSON que produ
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que la separación entre afirmaciones preespecificadas y posteriores, la trazabilidad de cifras y la disponibilidad de código permiten detectar errores que de otro modo pasan a la versión final. Las clases anteriores del bloque reunieron los casos y la evidencia.
+Lo más firme es que separar las afirmaciones preespecificadas de las posteriores, trazar las cifras y disponer del código permite detectar errores que de otro modo pasan a la versión final; las clases anteriores del bloque reunieron los casos y la evidencia.
 
-**Sostiene moderadamente** que prácticas como listas de verificación, análisis de fallo previo y ensayo adversarial mejoran la calidad de entregas complejas. Hay argumentos sólidos y experiencia profesional amplia; la evidencia controlada específica sobre tesis de historia cuantitativa es escasa.
+Que las listas de verificación, el análisis de fallo previo y el ensayo adversarial mejoran las entregas complejas es muy razonable, con argumentos sólidos y mucha experiencia profesional detrás; sobre tesis de historia cuantitativa, en cambio, casi no hay evidencia controlada.
 
-**Es materia de debate** qué debe contar como contribución suficiente en un posgrado. La valoración de resultados nulos, de datasets y de réplicas varía mucho entre departamentos y disciplinas, y un estudiante hace bien en conocer los criterios de su institución antes de diseñar. Este programa toma posición a favor de evaluarlos igual que los hallazgos positivos.
+Se discute qué debe contar como contribución suficiente en un posgrado. La valoración de los resultados nulos, de los datasets y de las réplicas varía mucho entre departamentos y disciplinas, y el estudiante hace bien en conocer los criterios de su institución antes de diseñar. Este programa toma posición: se evalúan igual que los hallazgos positivos.
 
-**Es débil** la inferencia desde una buena defensa hacia un buen resultado. La fluidez oral, la seguridad y la calidad de las diapositivas correlacionan imperfectamente con la solidez del trabajo, y una comisión debería mirar el paquete además de escuchar.
-
-**No sostiene** que un capstone aprobado establezca la verdad de sus conclusiones. Establece que una persona hizo una investigación competente y la expuso a crítica. El estado de la afirmación sustantiva seguirá cambiando con réplicas, fuentes nuevas y mejores argumentos.
+Lo más débil es inferir un buen resultado a partir de una buena defensa. La fluidez oral, la seguridad y la calidad de las diapositivas se relacionan solo imperfectamente con la solidez del trabajo, y por eso una comisión debería mirar el paquete además de escuchar. Y un capstone aprobado no establece la verdad de sus conclusiones: establece que una persona hizo una investigación competente y la expuso a crítica. El estado de la afirmación sustantiva seguirá cambiando con réplicas, fuentes nuevas y mejores argumentos.
 
 ## 🌎 Desde Chile y América Latina
 
-Un capstone cliodinámico hecho en Chile o en la región se defiende ante, al menos, tres públicos con exigencias distintas, y conviene prepararse para los tres.
+Un capstone cliodinámico hecho en Chile o en la región se defiende ante al menos tres públicos con exigencias distintas, y cada uno hace preguntas de otro tipo.
 
 El primero es el de **los historiadores del caso**. Sus preguntas serán sobre fuentes, categorías y contexto, y serán con frecuencia las mejores. Preguntarán qué era exactamente un «comunero» en ese valle y en esa década, por qué el corte es 1950, qué historiografía regional no está citada. Llevar a la defensa la imagen de un expediente y poder leer en voz alta tres líneas de él comunica más sobre la seriedad del trabajo que cualquier tabla. Y conviene haber leído a quienes trabajaron ese archivo antes.
 
@@ -342,9 +340,9 @@ Medición: los años de crisis tienen cuentas peores, y la caída puede ser de r
 
 ## ⚠️ Errores frecuentes
 
-**Ensamblar por yuxtaposición.** Pegar los cinco entregables uno tras otro produce cien páginas con cinco introducciones. El informe tiene un argumento; las piezas se reescriben para servirlo.
+**Ensamblar por yuxtaposición.** Pegar los cinco entregables uno tras otro produce cien páginas con cinco introducciones. El informe tiene un argumento y las piezas se reescriben para servirlo.
 
-**Redactar el resumen al final y deprisa.** Es la parte que más personas leerán y la que concentra las sobreafirmaciones. Pásalo por la matriz frase por frase.
+**Redactar el resumen al final y deprisa.** Es la parte que más personas leerán y la que concentra las sobreafirmaciones. Pásalo por la matriz, frase por frase.
 
 **Dedicar la defensa a mostrar cuánto trabajaste.** La comisión evalúa qué se puede concluir. Los cuatro meses de archivo se notan en la calidad de la tercera respuesta, sin necesidad de contarlos.
 

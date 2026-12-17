@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Reproducción computacional.** Es la obtención de los mismos resultados con los mismos datos y el mismo código. Roger Peng la situó como estándar mínimo para la ciencia computacional cuando la replicación completa es costosa (Peng, 2011). *Definición operacional:* un tercero ejecuta el paquete y obtiene tablas y figuras idénticas hasta una tolerancia declarada. *Contraejemplo:* que el autor vuelva a correr su código en su propio computador no es una reproducción por un tercero.
+**Reproducción computacional.** Es obtener los mismos resultados partiendo de los mismos datos y el mismo código, y Roger Peng la propuso como estándar mínimo para la ciencia computacional cuando replicar todo el estudio sale demasiado caro (Peng, 2011). Lo que la hace valiosa es que la haga otra persona: un tercero ejecuta tu paquete y obtiene tablas y figuras idénticas, o iguales dentro de una tolerancia declarada. Que tú vuelvas a correr tu código en tu propio computador solo prueba que no cambió nada.
 
-**Verificación.** Es la comprobación de que el procedimiento descrito fue efectivamente el ejecutado y está libre de errores de implementación. *Definición operacional:* se contrasta el texto de métodos con el código y los datos, línea por línea en los puntos críticos. *Contraejemplo:* un paquete puede reproducir exactamente un resultado producido por un error de indexación.
+**Verificación.** Es comprobar que el procedimiento descrito es de verdad el que se ejecutó, y que no hay errores en la implementación. Se hace poniendo lado a lado el texto de métodos, el código y los datos, y siguiéndolos línea por línea en los puntos críticos. Es distinta de la reproducción, porque un paquete puede reproducir exactamente un resultado que sale de un error de indexación; reproducir y verificar responden preguntas diferentes.
 
-**Reanálisis de robustez.** Es la estimación del mismo parámetro con los mismos datos bajo decisiones alternativas razonables. *Definición operacional:* se declara el conjunto de variaciones antes de correrlas y se informan todas. *Contraejemplo:* buscar la única especificación en la que el efecto desaparece e informar esa no es un reanálisis de robustez.
+**Reanálisis de robustez.** Es estimar la misma cantidad con los mismos datos, pero tomando otras decisiones igual de razonables que las del autor: otro umbral, otro horizonte, otra definición del evento. Para que cuente como robustez, la lista de variaciones se declara antes de correrlas y se informan todas. Buscar la única especificación en la que el efecto se desvanece e informar solo esa es lo contrario.
 
-**Replicación con datos nuevos.** Es el contraste de la misma hipótesis con una muestra distinta, recolectada o construida de manera independiente. *Definición operacional:* los datos no participaron en el estudio original y el plan se fija antes de verlos. *Contraejemplo:* añadir cinco años a la misma serie comparte la mayor parte de la información con el original.
+**Replicación con datos nuevos.** Es poner a prueba la misma hipótesis con una muestra distinta, reunida o construida de manera independiente, con el plan fijado antes de verla. Sumar cinco años a la misma serie no lo es, porque comparte casi toda su información con el original.
 
-**Curva de especificaciones.** Es la representación ordenada de las estimaciones obtenidas en todas las combinaciones de un conjunto declarado de decisiones analíticas, junto con qué decisión corresponde a cada una; es pariente del análisis de multiverso (Steegen et al., 2016). *Definición operacional:* permite leer el rango de estimaciones y atribuir su variación a decisiones concretas. *Contraejemplo:* tres columnas de «controles adicionales» elegidas por el autor no constituyen una curva.
+**Curva de especificaciones.** Es un gráfico que ordena las estimaciones obtenidas al combinar todas las decisiones analíticas razonables de un conjunto declarado, indicando qué decisión corresponde a cada punto; es pariente del análisis de multiverso (Steegen et al., 2016). Sirve porque te deja leer cuánto varía la respuesta y a qué decisiones se debe esa variación. Tres columnas de «controles adicionales» elegidas por el autor no hacen una curva.
 
-**Corrección del registro.** Es el conjunto de actos públicos por los que se enmienda un resultado ya difundido: versión nueva, fe de erratas o retractación. *Definición operacional:* la versión anterior permanece localizable y la nueva dice qué cambió y por qué. *Contraejemplo:* reemplazar en silencio un PDF en una página personal.
+**Corrección del registro.** Son los actos públicos con que se enmienda un resultado ya difundido: una versión nueva, una fe de erratas o una retractación. Lo que los distingue de un simple arreglo es que la versión anterior sigue localizable y la nueva dice qué cambió y por qué. Reemplazar en silencio un PDF en una página personal no es corregir el registro, es borrarlo.
 
 ## 📖 Desarrollo
 
@@ -79,7 +79,7 @@ Esos números se refieren sobre todo a experimentos, donde es posible recolectar
 
 ### Vocabulario: qué cuenta como replicar
 
-Existe un desorden terminológico considerable, con consecuencias. Michael Clemens propuso distinguir con cuidado entre pruebas que reestiman sobre la misma población con las mismas especificaciones, que pueden establecer que el original contenía un error, y pruebas de robustez que cambian población o especificación, cuyo resultado distinto **no demuestra que el original estuviera mal hecho** (Clemens, 2017). Llamar «replicación fallida» a lo segundo atribuye un defecto donde puede haber solo un límite de generalidad.
+Las palabras «replicar», «reproducir» y «reanalizar» se usan de manera muy desordenada, y eso tiene consecuencias. Michael Clemens propuso distinguir con cuidado entre pruebas que reestiman sobre la misma población con las mismas especificaciones, que pueden establecer que el original contenía un error, y pruebas de robustez que cambian población o especificación, cuyo resultado distinto **no demuestra que el original estuviera mal hecho** (Clemens, 2017). Llamar «replicación fallida» a lo segundo atribuye un defecto donde puede haber solo un límite de generalidad.
 
 Brian Nosek y Timothy Errington ofrecieron después una formulación que desplaza el foco: una replicación es un estudio cuyo resultado, cualquiera que sea, se consideraría diagnóstico de la afirmación original (Nosek y Errington, 2020). La pregunta útil pasa a ser qué habría aceptado el autor, antes de conocer el resultado, como prueba en contra. Es la misma pregunta del criterio de abandono de [C067](../B12-investigacion-y-proyecto-integrador/C067-pregunta-revision-sistematica-y-protocolo.md).
 
@@ -261,19 +261,17 @@ Extensiones. Primera: cambia el mecanismo para que no haya ningún efecto y obse
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que analistas competentes pueden obtener estimaciones muy distintas con los mismos datos y la misma pregunta, y que en psicología experimental y en experimentos destacados de ciencias sociales una fracción importante de resultados no se replicó con la magnitud original. Hay proyectos sistemáticos que lo documentan.
+Hay dos cosas bien establecidas. Analistas competentes pueden obtener estimaciones muy distintas con los mismos datos y la misma pregunta, como mostró el experimento de los 29 equipos; y en psicología experimental y en experimentos destacados de ciencias sociales, una fracción importante de los resultados no se replicó con la magnitud original. Hay proyectos sistemáticos que lo documentan.
 
-**Sostiene moderadamente** que exigir materiales de replicación mejora la detección de errores. Hay casos influyentes que solo pudieron corregirse gracias al acceso a archivos y código, y la lógica es sólida; la medición del efecto de las políticas editoriales sobre la calidad general es más difícil.
+Que exigir materiales de replicación ayuda a detectar errores es muy plausible: existen casos influyentes que solo pudieron corregirse gracias al acceso a archivos y código. Medir el efecto de las políticas editoriales sobre la calidad general es, en cambio, mucho más difícil.
 
-**Es materia de debate** cómo interpretar una replicación con resultado distinto. Diferencias de población, de contexto y de implementación pueden explicar la discrepancia, y esa defensa es a veces legítima y a veces ilimitada. El criterio razonable es preguntar si la condición invocada fue declarada como relevante antes de conocer el resultado.
+Se discute cómo interpretar una replicación con resultado distinto. Las diferencias de población, de contexto y de implementación pueden explicar la discrepancia; esa defensa es a veces legítima y a veces no tiene límite. Un criterio razonable es preguntar si la condición que se invoca fue declarada como relevante antes de conocer el resultado.
 
-**Es débil** la evidencia sistemática sobre tasas de replicación en historia cuantitativa y cliodinámica. Lo que hay son casos, algunos muy instructivos, que no permiten estimar una frecuencia.
-
-**No sostiene** que un resultado no replicado sea fraudulento, que uno reproducido computacionalmente sea correcto, ni que la existencia de una especificación contraria baste para descartar una conclusión. Tampoco que la publicación de datos sea siempre obligatoria: hay restricciones legales y éticas legítimas, que se declaran.
+De lo que menos sabemos es de la historia cuantitativa y la cliodinámica: no hay evidencia sistemática sobre qué fracción de sus resultados se replica, solo casos, algunos muy instructivos, que no permiten estimar una frecuencia. Y conviene no sacar de ellos más de lo que dan. Un resultado no replicado no es por eso fraudulento, uno reproducido computacionalmente no es por eso correcto, y que exista una especificación contraria no basta para descartar una conclusión. Tampoco es siempre obligatorio publicar los datos: hay restricciones legales y éticas legítimas, y se declaran.
 
 ## 🌎 Desde Chile y América Latina
 
-Replicar y publicar desde la región tiene condiciones propias, algunas adversas y otras favorables.
+Replicar y publicar desde la región tiene condiciones propias: unas ayudan y otras estorban.
 
 Entre las favorables está una **infraestructura de acceso abierto** con tradición: SciELO, nacido en Brasil a fines de los años noventa y con participación chilena temprana, y Redalyc, impulsado desde México, hicieron del acceso abierto sin barreras para el lector una práctica extendida antes de que fuera exigencia en buena parte del mundo. En Chile, la agencia pública de investigación y desarrollo ha promovido políticas de ciencia abierta. Un estudiante del programa puede publicar texto y materiales sin pagar por que otros los lean.
 
@@ -342,7 +340,7 @@ Plan: reproducir el error y la corrección en una copia del paquete; comprobar s
 
 **Replicar para ganar.** El replicador que busca variaciones hasta que el efecto desaparece comete el mismo error que denuncia. Declara antes e informa todo.
 
-**Atribuir intenciones.** Los informes describen qué hace el código y qué consecuencias tiene. La inferencia de mala fe exige evidencia de otro tipo y corresponde a otras instancias.
+**Atribuir intenciones.** El informe describe qué hace el código y qué consecuencias tiene. Sospechar mala fe exige evidencia de otro tipo y corresponde a otras instancias.
 
 **Responder a una réplica defendiendo cada línea.** Parte de las observaciones será correcta. Conceder pronto lo que corresponde da credibilidad a la defensa de lo que sí se sostiene.
 

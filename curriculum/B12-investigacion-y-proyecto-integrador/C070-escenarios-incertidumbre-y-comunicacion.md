@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Pronóstico.** Es una afirmación sobre lo que ocurrirá, con una probabilidad asignada, un horizonte y un criterio de resolución. *Definición operacional:* llegada la fecha, dos personas independientes pueden decidir si ocurrió y puntuar la probabilidad anunciada. *Contraejemplo:* «se avecinan tiempos turbulentos» no tiene evento, plazo ni probabilidad.
+**Pronóstico.** Es una afirmación sobre lo que va a ocurrir que trae tres cosas pegadas: una probabilidad, un horizonte de tiempo y un criterio para decidir después si se cumplió. La prueba práctica es que, llegada la fecha, dos personas que no se conocen pueden decidir si el evento ocurrió y calificar la probabilidad anunciada. «Se avecinan tiempos turbulentos» no pasa la prueba: no tiene evento, ni plazo, ni probabilidad.
 
-**Escenario.** Es la descripción de una trayectoria coherente bajo un conjunto de premisas, sin afirmación sobre la probabilidad de esas premisas. *Definición operacional:* puede escribirse como «si P1 y P2, entonces el modelo M produce T», con P1, P2 y M identificados. *Contraejemplo:* tres líneas rotuladas bajo, medio y alto, con el lector invitado a creer que la del medio es la más probable, funcionan como un pronóstico encubierto.
+**Escenario.** Es el relato de una trayectoria coherente bajo ciertas premisas, que no dice cuán probables son esas premisas. Se puede escribir siempre con la forma «si P1 y P2, entonces el modelo M produce T», dejando a la vista las premisas y el modelo. El problema típico son tres líneas rotuladas bajo, medio y alto: el lector entiende que la del medio es la más probable, y el escenario se convirtió en un pronóstico encubierto.
 
-**Proyección.** Es la prolongación de un modelo desde el estado actual bajo supuestos declarados sobre lo que se mantiene. *Definición operacional:* se falsea si el modelo, alimentado con los valores que efectivamente tomaron sus supuestos, no reproduce lo ocurrido. *Contraejemplo:* una proyección demográfica con fecundidad constante no se equivoca por el hecho de que la fecundidad haya cambiado.
+**Proyección.** Es seguir un modelo hacia adelante desde el estado actual, suponiendo que ciertas cosas se mantienen. Su virtud es que se puede juzgar de forma justa: si alimentas el modelo con los valores que de hecho tomaron esos supuestos y aun así no reproduce lo ocurrido, el modelo falló. Una proyección demográfica con fecundidad constante, en cambio, no se equivoca porque la fecundidad haya cambiado; lo que falló fue el supuesto, y eso estaba dicho.
 
-**Frecuencia natural.** Es la expresión de un riesgo como número de casos sobre una población concreta de referencia. *Definición operacional:* «de cada 100 municipios como este, unos 12 tendrían el problema». *Contraejemplo:* «la sensibilidad es de 0,83 con una tasa base de 0,04» contiene la misma información y la mayoría de los lectores no puede operar con ella.
+**Frecuencia natural.** Es decir un riesgo como cantidad de casos dentro de un grupo concreto, en lugar de como probabilidad: «de cada 100 municipios como este, unos 12 tendrían el problema». Comparada con «la sensibilidad es de 0,83 con una tasa base de 0,04», dice lo mismo, pero casi cualquier lector puede hacer algo con la primera forma y casi ninguno con la segunda.
 
-**Incertidumbre directa e indirecta.** Es la distinción entre la incertidumbre sobre una cantidad (un rango) y la incertidumbre derivada de la calidad de la evidencia que sostiene esa cantidad, propuesta en la revisión de Anne Marthe van der Bles y colaboradores (van der Bles et al., 2019). *Definición operacional:* la primera se comunica con intervalos o distribuciones; la segunda, con una calificación y sus razones. *Contraejemplo:* un intervalo estrecho calculado sobre una fuente dudosa comunica la primera y oculta la segunda.
+**Incertidumbre directa e indirecta.** Son dos preguntas distintas sobre una cifra, según la distinción de la revisión de Anne Marthe van der Bles y colaboradores (van der Bles et al., 2019). La directa pregunta cuánto puede variar la cantidad, y se comunica con un rango o una distribución. La indirecta pregunta cuán buena es la evidencia detrás de esa cantidad, y se comunica con una calificación y sus razones. Un intervalo estrecho calculado sobre una fuente dudosa comunica la primera y esconde la segunda.
 
-**Criterio de resolución.** Es la regla, fijada al emitir un pronóstico, que determinará si el evento ocurrió. *Definición operacional:* nombra la fuente, el umbral y la fecha. *Contraejemplo:* «consideraremos cumplido el pronóstico si hay una crisis grave» traslada toda la decisión al futuro.
+**Criterio de resolución.** Es la regla, escrita en el momento de emitir un pronóstico, que dirá después si el evento ocurrió: nombra la fuente, el umbral y la fecha. Sin él, el pronóstico se puede salvar siempre. «Consideraremos cumplido el pronóstico si hay una crisis grave» deja para el futuro toda la decisión, y es justo la que hay que tomar antes.
 
 ## 📖 Desarrollo
 
@@ -81,7 +81,7 @@ Karl Popper dedicó *The Poverty of Historicism* a combatir la idea de que las c
 
 El uso sistemático de escenarios tiene una historia en planificación estratégica. Pierre Wack contó cómo el equipo de Shell los usó antes de la crisis petrolera de 1973, y su lección principal es poco técnica: su valor estaba en cambiar lo que los directivos consideraban posible, obligándolos a pensar qué harían en mundos que habían descartado (Wack, 1985). Peter Schwartz convirtió esa práctica en un método de divulgación amplia (Schwartz, 1991). En investigación sobre cambio climático, la comunidad científica ha desarrollado familias de escenarios que separan explícitamente trayectorias de emisiones, supuestos socioeconómicos y respuestas de los modelos (Moss et al., 2010).
 
-Para un proyecto de investigación, un procedimiento en cinco pasos es suficiente.
+Para un proyecto de investigación basta un procedimiento corto, que el diagrama resume:
 
 ```mermaid
 flowchart TD
@@ -101,7 +101,7 @@ Tres decisiones hacen o deshacen el resultado. **Elegir incertidumbres críticas
 
 ### Cómo se entienden mal
 
-Hay regularidades conocidas en la recepción. La primera: **el detalle aumenta la credibilidad y reduce la probabilidad**. Amos Tversky y Daniel Kahneman mostraron que las personas juzgan con frecuencia más probable una conjunción de eventos que uno de sus componentes, cuando la conjunción cuenta una historia más representativa (Tversky y Kahneman, 1983). Un escenario vívido, con devaluación, huelga minera y renuncia ministerial, parecerá más probable que «una crisis fiscal», aunque lógicamente no puede serlo. Quien escribe escenarios está manipulando este resultado, lo quiera o no.
+Se sabe bastante sobre cómo se lee mal un escenario. La primera regularidad: **el detalle aumenta la credibilidad y reduce la probabilidad**. Amos Tversky y Daniel Kahneman mostraron que las personas juzgan con frecuencia más probable una conjunción de eventos que uno de sus componentes, cuando la conjunción cuenta una historia más representativa (Tversky y Kahneman, 1983). Un escenario vívido, con devaluación, huelga minera y renuncia ministerial, parecerá más probable que «una crisis fiscal», aunque lógicamente no puede serlo. Quien escribe escenarios está manipulando este resultado, lo quiera o no.
 
 La segunda: **el escenario del medio se lee como pronóstico central**. Con tres opciones ordenadas, el lector asigna la mayor probabilidad a la intermedia. Usar cuatro escenarios cruzados, sin centro, reduce ese efecto.
 
@@ -133,7 +133,7 @@ David Spiegelhalter, Mike Pearson e Ian Short revisaron formas de visualizar inc
 
 Philip Tetlock siguió durante años miles de predicciones políticas de expertos y encontró que su desempeño promedio era modesto, frecuentemente superado por reglas simples, y que la fama y la confianza no eran buenos indicadores de acierto (Tetlock, 2005). La implicación para un investigador es incómoda y liberadora: si vas a pronosticar, **registra y puntúa**.
 
-Puntuar exige una regla propia, es decir, una en la que la mejor estrategia sea decir lo que realmente crees. Tilmann Gneiting y Adrian Raftery dan el tratamiento general (Gneiting y Raftery, 2007); el puntaje de Brier que usaste en [C069](../B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md) es suficiente. Una hoja con veinte pronósticos sobre tu región, fechados, con probabilidad y criterio de resolución, revisada dos años después, enseña más sobre tu propia calibración que cualquier curso.
+Para puntuar necesitas una regla de puntaje propia, es decir, una en la que la mejor estrategia sea decir lo que realmente crees. Tilmann Gneiting y Adrian Raftery dan el tratamiento general (Gneiting y Raftery, 2007); el puntaje de Brier que usaste en [C069](../B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md) es suficiente. Una hoja con veinte pronósticos sobre tu región, fechados, con probabilidad y criterio de resolución, revisada dos años después, enseña más sobre tu propia calibración que cualquier curso.
 
 ### La prueba de lectura
 
@@ -236,19 +236,17 @@ Extensiones. Primera: añade una correlación entre renovación del convenio y a
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que el formato de presentación afecta de manera considerable la comprensión de información probabilística, y en particular que las frecuencias naturales mejoran el razonamiento sobre tasas base en muchas tareas. La evidencia experimental es amplia.
+Lo mejor documentado es que el formato en que se presenta la información probabilística cambia mucho cómo se entiende, y en particular que las frecuencias naturales mejoran el razonamiento sobre tasas base en muchas tareas. La evidencia experimental es amplia.
 
-**Sostiene moderadamente** que comunicar explícitamente la incertidumbre no tiene por qué destruir la confianza del público en la fuente. Los resultados dependen del tipo de incertidumbre, del formato y del tema, y la línea de investigación sigue activa. También se sostiene moderadamente que registrar y puntuar pronósticos mejora la calibración de quien los hace.
+Con más cautela se puede afirmar dos cosas. Comunicar abiertamente la incertidumbre no tiene por qué hacer perder confianza en la fuente, aunque los resultados varían con el tipo de incertidumbre, el formato y el tema, y la investigación sigue activa. Y registrar y puntuar los propios pronósticos mejora la calibración de quien los hace.
 
-**Es materia de debate** la utilidad de los escenarios en política pública. Sus defensores señalan que amplían el conjunto de futuros considerados y preparan respuestas; sus críticos, que pueden funcionar como pronósticos sin rendición de cuentas y que rara vez se evalúan sistemáticamente. Ambas cosas ocurren.
+Se discute la utilidad de los escenarios en política pública. Sus defensores dicen que amplían el conjunto de futuros considerados y preparan respuestas; sus críticos, que pueden operar como pronósticos sin rendición de cuentas y que casi nunca se evalúan de forma sistemática. Ambas cosas ocurren.
 
-**Es débil** la capacidad de modelos cliodinámicos para emitir pronósticos probabilísticos calibrados de crisis políticas a horizontes de una década o más. Hay proyecciones estructurales interesantes y muy poca evaluación prospectiva con criterios fijados de antemano.
-
-**No sostiene** que un escenario que se parece a lo ocurrido valide el modelo que lo produjo, que la ausencia de números sea más prudente que un rango honesto, ni que exista un formato que impida toda mala lectura.
+Donde menos sabemos es en lo que más tentaría: que los modelos cliodinámicos emitan pronósticos probabilísticos calibrados de crisis políticas a una década o más. Hay proyecciones estructurales interesantes y muy poca evaluación prospectiva con criterios fijados de antemano. Por eso conviene no tomar un escenario que se parece a lo ocurrido como validación del modelo que lo produjo, no creer que callar los números sea más prudente que dar un rango honesto, y recordar que ningún formato impide toda mala lectura.
 
 ## 🌎 Desde Chile y América Latina
 
-La región ofrece razones fuertes para tomarse en serio esta clase.
+Desde Chile y la región hay buenas razones para tomarse en serio esta clase, y aquí van cuatro.
 
 Chile tiene una institución que comunica incertidumbre a diario y que conviene estudiar como caso: el Banco Central publica en su *Informe de Política Monetaria* proyecciones con rangos y analiza escenarios de sensibilidad alrededor del escenario central. Un ejercicio valioso es tomar tres informes de años pasados, extraer qué se proyectó y con qué rango, compararlo con lo ocurrido y observar cómo tituló la prensa cada uno. Se ve en vivo el deslizamiento del caso de apertura, de proyección con rango a número único en un titular.
 
@@ -309,11 +307,11 @@ Propuesta: «Con los datos que pudimos reunir, saber que un gobierno sufrió una
 
 ## ⚠️ Errores frecuentes
 
-**Llamar base a un escenario.** La palabra asigna probabilidad sin decirla. Si no tienes un caso más probable, no nombres ninguno como central; si lo tienes, di por qué y con qué número.
+**Llamar «base» a un escenario.** La palabra asigna una probabilidad sin decirla. Si no tienes un caso más probable, no nombres ninguno como central; si lo tienes, di por qué y con qué número.
 
 **Dejar la condición para una nota al pie.** Lo que no está en la misma frase que la conclusión se pierde en la primera cita. Redacta de modo que cortar la condición rompa la gramática.
 
-**Comunicar solo incertidumbre estadística.** Un intervalo estrecho sobre una fuente dudosa tranquiliza sin razón. Añade la calificación de la evidencia.
+**Comunicar solo incertidumbre estadística.** Un intervalo estrecho sobre una fuente dudosa tranquiliza sin razón. Agrega la calificación de la evidencia.
 
 **Acumular advertencias.** Doce salvedades genéricas equivalen a ninguna, porque el lector deja de leerlas. Elige las dos que cambiarían su decisión y ponlas arriba.
 

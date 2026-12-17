@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Arquitectura en capas.** Es la separación del dataset en tablas con distinto grado de intervención: transcripción fiel de la fuente, codificación en categorías y tabla analítica derivada. *Definición operacional:* la tabla analítica puede regenerarse por completo ejecutando código sobre las dos anteriores. *Contraejemplo:* una planilla única en la que alguien pegó cifras, corrigió algunas a mano y calculó promedios en la columna de al lado no tiene capas.
+**Arquitectura en capas.** Es separar tu dataset en tres tablas según cuánto las has tocado: primero la transcripción, que copia la fuente tal cual; luego la codificación, donde asignas categorías; y al final la tabla analítica, que se calcula a partir de las anteriores. La prueba de que las capas existen es que puedes borrar la tabla analítica y regenerarla entera ejecutando código. Una planilla única, donde alguien pegó cifras, corrigió unas a mano y calculó promedios en la columna de al lado, mezcla todo y no tiene capas: cuando algo no cuadra, ya no hay forma de saber en qué momento se coló el problema.
 
-**Formato ordenado.** Es la organización en la que cada variable es una columna, cada observación una fila y cada tipo de unidad una tabla, formulada por Hadley Wickham (Wickham, 2014). *Definición operacional:* añadir un año nuevo agrega filas y no columnas. *Contraejemplo:* una hoja con una columna por año, `1891`, `1892`, `1893`, guarda el valor de una variable en los nombres de las columnas.
+**Formato ordenado.** Es una manera de organizar tablas en que cada variable ocupa una columna, cada observación una fila y cada tipo de unidad su propia tabla; la formulación es de Hadley Wickham (Wickham, 2014). Un buen indicio: si llega un año nuevo, agregas filas y no columnas. La forma típica de romperlo es la hoja con una columna por año (`1891`, `1892`, `1893`), que guarda el valor de una variable en los nombres de las columnas y hace incómodo casi cualquier cálculo.
 
-**Clave.** Es el conjunto mínimo de columnas que identifica de manera única cada fila. *Definición operacional:* no existen dos filas con la misma combinación y ninguna fila la tiene incompleta. *Contraejemplo:* el nombre del país no es parte de una clave fiable si aparece a veces como «Perú» y a veces como «Peru».
+**Clave.** Es la columna, o la combinación mínima de columnas, que identifica una fila sin ambigüedad: en nuestro proyecto, país más año. Dos filas no pueden compartirla y ninguna puede tenerla incompleta. Suele fallar por cosas pequeñas: si el país aparece a veces como «Perú» y a veces como «Peru», para el computador son dos países y tu clave ya no sirve.
 
-**Linaje.** Es el registro que conecta cada valor con su fuente y con las transformaciones que sufrió. *Definición operacional:* dado un valor de la tabla analítica, puede obtenerse el identificador del documento, el folio o página y la secuencia de pasos de código. *Contraejemplo:* una bibliografía al final del informe nombra fuentes y no permite saber de cuál salió una cifra.
+**Linaje.** Es el rastro que une cada valor de tu tabla con su fuente y con las transformaciones que sufrió en el camino. Lo reconoces porque, dada cualquier celda de la tabla analítica, puedes responder tres preguntas: de qué documento viene, en qué folio o página, y qué pasos de código la calcularon. No es lo mismo que la bibliografía final de un informe, que nombra fuentes pero no te dice de cuál salió una cifra concreta.
 
-**Acuerdo entre codificadores.** Es la medida en que dos personas, aplicando el mismo manual de manera independiente, asignan los mismos valores a los mismos casos. *Definición operacional:* se calcula sobre una muestra doblemente codificada a ciegas, con un coeficiente que descuente el acuerdo esperado por azar, como la kappa de Cohen (Cohen, 1960). *Contraejemplo:* que una segunda persona revise lo que hizo la primera, viéndolo, no mide acuerdo independiente.
+**Acuerdo entre codificadores.** Mide cuánto coinciden dos personas que aplican el mismo manual a los mismos casos sin consultarse. La condición clave es la independencia: se codifica a ciegas una muestra y se calcula un coeficiente que descuenta las coincidencias que habría por puro azar, como la kappa de Cohen (Cohen, 1960). Que una segunda persona revise lo que hizo la primera, viéndolo, no es una medida de acuerdo: la revisión tiende a aprobar.
 
-**Ficha del dataset.** Es el documento que describe motivación, composición, proceso de recolección, preprocesamiento, usos previstos y mantenimiento de una base, en la línea propuesta por Timnit Gebru y colaboradores (Gebru et al., 2021). *Definición operacional:* responde por escrito a la pregunta de para qué no debe usarse. *Contraejemplo:* un archivo `README` que solo explica cómo abrir los archivos.
+**Ficha del dataset.** Es el documento que cuenta de dónde viene una base y qué se puede esperar de ella: motivación, composición, cómo se recolectó, qué preprocesamiento sufrió, usos previstos y mantenimiento, en la línea propuesta por Timnit Gebru y colaboradores (Gebru et al., 2021). Su sección más reveladora es la que responde para qué no debe usarse la base. Un `README` que solo explica cómo abrir los archivos es un manual de instrucciones, no una ficha.
 
 ## 📖 Desarrollo
 
@@ -125,7 +125,7 @@ Dos decisiones de esta capa merecen atención histórica. La **deflactación**: 
 
 ### Validar como quien espera encontrar errores
 
-Las validaciones son afirmaciones ejecutables sobre lo que debe ser cierto. Hay cinco familias que cubren la mayor parte de los accidentes:
+Una validación es una afirmación que el computador puede comprobar sola sobre lo que debe ser cierto en tus datos («los ingresos son positivos»), y que corre cada vez que reconstruyes la tabla. Hay cinco familias que cubren la mayor parte de los accidentes:
 
 1. **Claves**: no hay duplicados y no faltan combinaciones país-año esperadas.
 2. **Dominios**: los ingresos son positivos, las indicadoras valen 0, 1 o un código de faltante, los años están dentro del rango.
@@ -147,7 +147,7 @@ Vale 1 con acuerdo perfecto y 0 con acuerdo igual al del azar. Tiene limitacione
 
 ### Congelar, describir y entregar
 
-Antes de correr el análisis principal se congela una versión: se calcula una huella criptográfica de la tabla analítica, se anota con fecha y se archiva. Si después aparece un error, se publica una versión nueva con su registro de cambios; la anterior no se sobrescribe.
+Antes de correr el análisis principal se congela una versión: se calcula una huella criptográfica de la tabla analítica (una cadena corta de letras y números que cambia por completo si se altera un solo carácter del archivo), se anota con fecha y se archiva. Si después aparece un error, se publica una versión nueva con su registro de cambios; la anterior no se sobrescribe.
 
 La entrega incluye la ficha, el diccionario, el manual, el informe de acuerdo y una licencia explícita. Los principios FAIR —datos encontrables, accesibles, interoperables y reutilizables— ofrecen la lista de verificación estándar (Wilkinson et al., 2016). Cuando los datos se refieren a pueblos indígenas o provienen de ellos, esos principios deben leerse junto con los principios CARE, que ponen en el centro el beneficio colectivo, la autoridad para controlar, la responsabilidad y la ética (Carroll et al., 2020). Que algo pueda compartirse técnicamente no contesta si debe compartirse.
 
@@ -269,19 +269,17 @@ Extensiones. Primera: añade una validación de coherencia territorial con una t
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que errores de construcción de datos pueden alterar resultados publicados e influyentes, y que la separación de capas, la derivación por código y las validaciones automáticas detectan clases enteras de esos errores. Hay casos documentados en detalle y la lógica es verificable.
+Lo mejor establecido es que los errores de construcción de datos pueden cambiar resultados publicados e influyentes, como muestra el caso de apertura, y que la separación en capas, la derivación por código y las validaciones automáticas atrapan clases enteras de esos errores. Los casos están documentados con detalle y la lógica se puede verificar uno mismo.
 
-**Sostiene moderadamente** que la doble codificación y la medición del acuerdo mejoran la fiabilidad de variables que requieren juicio. Es práctica estándar en análisis de contenido. Un acuerdo alto, sin embargo, puede alcanzarse con un manual que codifica de manera consistente la cosa equivocada: fiabilidad y validez son propiedades distintas.
+Con la doble codificación pasa algo parecido, pero con una salvedad. Es práctica estándar en análisis de contenido y mejora la fiabilidad de las variables que requieren juicio. Aun así, un acuerdo alto puede lograrse con un manual que codifica de manera consistente la cosa equivocada: que dos personas coincidan muestra que miden lo mismo, no que midan lo que importa. Fiabilidad y validez son propiedades distintas.
 
-**Es materia de debate** cuánto debe estandarizarse la codificación histórica. Los proyectos comparativos de gran escala ganan alcance imponiendo categorías comunes, y muchos especialistas objetan que esas categorías aplanan diferencias que eran el objeto de estudio. Ninguna ficha resuelve la disputa; puede al menos registrar qué se aplanó.
+Se discute cuánto conviene estandarizar la codificación histórica. Los proyectos comparativos grandes ganan alcance al imponer categorías comunes; muchos especialistas replican que esas categorías aplanan diferencias que eran justamente el objeto de estudio. Ninguna ficha zanja la disputa, aunque sí puede dejar escrito qué se aplanó.
 
-**Es débil** la corrección de faltantes no aleatorios mediante imputación basada solo en las variables observadas. Cuando la ausencia depende del valor que falta, ningún procedimiento automático recupera la información sin supuestos adicionales.
-
-**No sostiene** que un dataset bien documentado sea representativo, que datos abiertos sean datos correctos, ni que datos sintéticos bien construidos aporten evidencia alguna sobre el pasado. Sirven para probar código.
+Y hay un punto donde la evidencia es floja: corregir faltantes que no son aleatorios imputando valores a partir de las variables observadas. Cuando la ausencia depende del valor que falta, ningún procedimiento automático recupera esa información sin suponer algo más. Por último, un dataset bien documentado no es por eso representativo, que sea abierto no lo hace correcto, y los datos sintéticos, por bien construidos que estén, no dicen nada del pasado: sirven para probar código.
 
 ## 🌎 Desde Chile y América Latina
 
-Construir series históricas en la región obliga a resolver algunos problemas recurrentes que conviene tener en el manual desde la primera semana.
+Construir series históricas en la región te hará toparte con cinco problemas recurrentes; conviene tenerlos en el manual desde la primera semana.
 
 **Monedas y unidades de cuenta.** Un proyecto chileno de larga duración atraviesa pesos de distinta paridad, el escudo introducido en 1960 y el retorno al peso en 1975, con conversiones de mil a uno; uno argentino o peruano encontrará varias cadenas de reemplazos monetarios. La capa de transcripción guarda la unidad original y la conversión ocurre en la capa 3, con una tabla de conversiones que cita su fuente. Un error de tres ceros en esa tabla es exactamente el tipo de salto que la validación de unidades debe atrapar.
 
@@ -344,17 +342,17 @@ Primero: comparar el conjunto de identificadores de país que entra en cada agre
 
 ## ⚠️ Errores frecuentes
 
-**Corregir en la tabla analítica.** La corrección a mano desaparece en la siguiente derivación o, peor, sobrevive sin que nadie sepa por qué ese número es distinto. Corrige en la capa de origen.
+**Corregir en la tabla analítica.** La corrección a mano desaparece en la siguiente derivación o, peor, sobrevive sin que nadie sepa por qué ese número es distinto. Corrige siempre en la capa donde nació el error.
 
-**Usar cero para no sé.** Convierte ignorancia en evidencia de ausencia. Es el error que organiza la controversia de [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md).
+**Usar cero para «no sé».** Así conviertes ignorancia en evidencia de ausencia: el cero afirma que no ocurrió, y tú solo sabías que no había información. Es el error que organiza la controversia de [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md).
 
-**Codificar exposición mirando el resultado.** Las celdas ambiguas se resuelven, sin mala fe, en la dirección que hace sentido con lo que se sabe que pasó después. Separa las tareas.
+**Codificar la exposición mirando el resultado.** Cuando una celda es ambigua, sin mala fe la resuelves en la dirección que cuadra con lo que sabes que pasó después. Por eso las dos tareas las hacen personas distintas, o la misma en momentos separados.
 
 **Informar solo el acuerdo bruto.** Con eventos raros, un 95 % de coincidencia puede convivir con desacuerdo en la mitad de los eventos. Informa la tabla completa.
 
-**Seguir mejorando los datos después de ver el resultado.** Cada ronda de limpieza posterior al análisis es una oportunidad de limpiar selectivamente. Congela antes; si hay correcciones posteriores, versiona e informa ambos resultados.
+**Seguir mejorando los datos después de ver el resultado.** Cada ronda de limpieza posterior al análisis es una oportunidad de limpiar a favor de lo que esperabas. Congela antes; si hay correcciones después, versiona e informa ambos resultados.
 
-**Dejar la documentación para el final.** El diccionario escrito seis meses después describe lo que el autor recuerda. Se escribe a medida que se crean las columnas.
+**Dejar la documentación para el final.** El diccionario escrito seis meses más tarde describe lo que el autor recuerda, no lo que hizo. Se escribe a medida que se crean las columnas.
 
 ## ✅ Autoevaluación y rúbrica
 

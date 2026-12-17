@@ -63,31 +63,33 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Línea de base.** Es un modelo deliberadamente simple que fija el desempeño alcanzable sin la idea que se quiere evaluar. *Definición operacional:* usa solo la tasa histórica del evento, la persistencia o una tendencia, y se evalúa con exactamente los mismos datos y métrica. *Contraejemplo:* un modelo rival mal especificado a propósito, para que pierda, no es una línea de base; es un espantapájaros.
+**Línea de base.** Es el modelo más humilde que puedas construir, y sirve para saber cuánto se logra sin tu idea. Puede usar solo la tasa histórica del evento, o la persistencia (lo que pasó el año pasado), o una tendencia; lo esencial es que se evalúe con los mismos datos y la misma métrica que tu modelo. No es una línea de base un modelo rival mal armado a propósito para que pierda: eso es un espantapájaros, y vencerlo no enseña nada.
 
-**Rival sustantivo.** Es una explicación alternativa del fenómeno, implementada con el mismo cuidado que la principal. *Definición operacional:* una persona que defienda esa explicación firmaría su especificación. *Contraejemplo:* añadir «controles» a la regresión principal no equivale a enfrentarla con un rival.
+**Rival sustantivo.** Es una explicación alternativa del fenómeno, programada con el mismo cuidado que la tuya. El criterio para saber si lo es: alguien que defienda esa explicación firmaría tu versión de ella sin sentir que la caricaturizaste. Agregar «controles» a tu regresión principal no equivale a enfrentarla con un rival, porque los controles viven dentro de tu explicación y el rival propone otra.
 
-**Puntaje propio.** Es una métrica para pronósticos probabilísticos cuyo valor esperado se optimiza informando la probabilidad que realmente se cree; el puntaje de Brier es el ejemplo clásico (Brier, 1950). *Definición operacional:* $\mathrm{BS}=\frac{1}{n}\sum_i(p_i-y_i)^2$, con $p_i$ la probabilidad anunciada e $y_i\in\{0,1\}$. *Contraejemplo:* la exactitud con un umbral de 0,5 puede mejorarse deformando las probabilidades y es inútil con eventos raros.
+**Puntaje propio.** Es una forma de calificar pronósticos que dan probabilidades, diseñada para que a la larga convenga decir la probabilidad que de verdad crees. El caso clásico es el puntaje de Brier (Brier, 1950): para cada caso se toma la diferencia entre la probabilidad anunciada $p_i$ y lo que ocurrió $y_i$ (1 si el evento ocurrió, 0 si no), se eleva al cuadrado y se promedia,
 
-**Validación temporal.** Es la evaluación en la que cada predicción se hace con un modelo ajustado únicamente con información anterior a la fecha predicha. *Definición operacional:* para predecir el año $t$, entrenamiento y preprocesamiento usan datos hasta $t-1$. *Contraejemplo:* la validación cruzada con particiones aleatorias de filas mezcla pasado y futuro.
+$$\mathrm{BS}=\frac{1}{n}\sum_i(p_i-y_i)^2,$$
 
-**Fuga de información.** Es la entrada, en el ajuste o en los predictores, de información que no habría estado disponible en el momento de predecir o que proviene del conjunto de prueba. *Definición operacional:* existe un camino desde el valor del resultado en prueba hasta alguna cantidad usada para producir su predicción. *Contraejemplo:* usar el tipo de régimen vigente el 31 de diciembre anterior para predecir el año siguiente es información legítima, aunque sea muy predictiva.
+de modo que menos es mejor. Se contrapone a la exactitud con corte en 0,5, que se puede inflar deformando las probabilidades y que no sirve con eventos raros, como vimos con el modelo de Valentina.
 
-**Puntaje de habilidad.** Es la mejora proporcional de un modelo respecto de una referencia. *Definición operacional:* $1-\mathrm{BS}_{\text{modelo}}/\mathrm{BS}_{\text{referencia}}$; vale 0 si iguala a la referencia, es positivo si la supera y negativo si es peor. *Contraejemplo:* un Brier de 0,07 aislado no dice nada, porque su valor alcanzable depende de la frecuencia del evento.
+**Validación temporal.** Es evaluar un modelo como si estuvieras en el pasado: para predecir el año $t$ solo puedes ajustar con datos hasta $t-1$, y esa regla alcanza también al preprocesamiento. Es lo contrario de la validación cruzada con particiones aleatorias de filas, que mezcla pasado y futuro y deja que el modelo «aprenda» de años posteriores al que intenta predecir.
+
+**Fuga de información.** Ocurre cuando al ajustar el modelo o construir sus predictores entra algo que no habrías sabido en el momento de predecir, o algo que viene del conjunto de prueba. Se reconoce buscando un camino que lleve desde el valor del resultado en la prueba hasta alguna cantidad usada para producir su predicción. Ojo con no confundirla con información legítima solo porque predice mucho: el tipo de régimen vigente el 31 de diciembre anterior es perfectamente usable para predecir el año siguiente.
 
 ## 📖 Desarrollo
 
 ### Explicar y predecir no son lo mismo
 
-Galit Shmueli ordenó con claridad una distinción que atraviesa toda esta clase (Shmueli, 2010). Un modelo **explicativo** busca estimar sin sesgo el efecto de una causa postulada; su calidad depende del diseño de identificación y de que no haya confusores relevantes. Un modelo **predictivo** busca minimizar el error en casos no vistos; puede usar variables sin interpretación causal, aceptar sesgo a cambio de menor varianza y predecir muy bien con una correlación espuria estable.
+Galit Shmueli ordenó con claridad una distinción que atraviesa toda esta clase (Shmueli, 2010). Un modelo **explicativo** busca estimar sin sesgo el efecto de una causa que se postula; su calidad depende de que el diseño permita aislar esa causa (lo que se llama identificación) y de que no haya confusores relevantes, es decir, terceras variables que muevan a la vez causa y efecto. Un modelo **predictivo** busca minimizar el error en casos que no ha visto; puede usar variables sin interpretación causal, aceptar algo de sesgo a cambio de menor varianza y predecir muy bien apoyándose en una correlación espuria, mientras esa correlación se mantenga estable.
 
 De ahí salen dos errores simétricos. El primero es concluir que una variable es causa porque mejora la predicción: «años desde el último golpe» predice y no explica casi nada por sí sola. El segundo es concluir que una causa no existe porque no mejora la predicción: un efecto real, moderado, sobre un evento raro puede añadir muy poco al desempeño fuera de muestra.
 
-¿Para qué, entonces, evaluar predictivamente una hipótesis histórica? Porque es una prueba de estrés contra la flexibilidad. Una relación que solo existe dentro de la muestra en que se descubrió es sospechosa, y la predicción fuera de muestra es la manera más barata de averiguarlo. Ward, Greenhill y Bakke mostraron para modelos influyentes de guerra civil que variables con alta significación estadística aportaban muy poco a la capacidad de predecir, y argumentaron por incorporar esa evaluación de manera rutinaria (Ward et al., 2010).
+¿Para qué, entonces, evaluar predictivamente una hipótesis histórica? Porque es una prueba de estrés contra la flexibilidad analítica que viste en C067. Una relación que solo existe dentro de la muestra en que se descubrió es sospechosa, y la predicción fuera de muestra es la manera más barata de averiguarlo. Ward, Greenhill y Bakke mostraron para modelos influyentes de guerra civil que variables con alta significación estadística aportaban muy poco a la capacidad de predecir, y argumentaron por incorporar esa evaluación de manera rutinaria (Ward et al., 2010).
 
 ### Elegir los contendientes
 
-Un torneo informativo tiene, como mínimo, cuatro participantes. **M0, la tasa base**: la frecuencia histórica del evento, igual para todas las unidades. **M1, la persistencia**: probabilidad condicionada a la historia reciente del propio resultado. **M2, la hipótesis principal**: M1 más la exposición postulada. **M3, el rival sustantivo**: M1 más la variable de la explicación alternativa, por ejemplo los términos de intercambio si el rival es la causa común.
+Un torneo que enseñe algo tiene, como mínimo, cuatro participantes. **M0, la tasa base**: la frecuencia histórica del evento, igual para todas las unidades. **M1, la persistencia**: probabilidad condicionada a la historia reciente del propio resultado. **M2, la hipótesis principal**: M1 más la exposición postulada. **M3, el rival sustantivo**: M1 más la variable de la explicación alternativa, por ejemplo los términos de intercambio si el rival es la causa común.
 
 La estructura anidada tiene una ventaja: la pregunta interesante deja de ser si M2 predice bien, cosa que hará en la medida en que M1 lo haga, y pasa a ser **si M2 mejora sobre M1 y cómo se compara esa mejora con la de M3**. John Platt llamó inferencia fuerte a la práctica de diseñar contrastes cuyo resultado excluya alguna de las hipótesis en competencia (Platt, 1964), y la recomendación de Chamberlin de trabajar con hipótesis múltiples, vista en [C067](../B12-investigacion-y-proyecto-integrador/C067-pregunta-revision-sistematica-y-protocolo.md), encuentra aquí su forma operativa.
 
@@ -133,7 +135,7 @@ Antes de creer un buen resultado, recorre esta lista:
 
 ### La incertidumbre de la diferencia
 
-Que M2 obtenga un Brier de 0,071 y M1 uno de 0,074 no significa que M2 sea mejor. Hay que poner un intervalo a la diferencia. Las observaciones no son independientes, de modo que remuestrear filas sueltas da intervalos demasiado estrechos; una solución sencilla es remuestrear **bloques**: países enteros o tramos de años. Para pronósticos de series, Francis Diebold y Roberto Mariano propusieron una prueba clásica de igualdad de capacidad predictiva que opera sobre la serie de diferencias de pérdida y admite correlación serial (Diebold y Mariano, 1995).
+Que M2 obtenga un Brier de 0,071 y M1 uno de 0,074 no significa que M2 sea mejor. Hay que poner un intervalo a la diferencia. Como las observaciones de un panel no son independientes (un año se parece al siguiente), sortear filas sueltas con reposición da intervalos demasiado estrechos; una solución sencilla es remuestrear **bloques**: países enteros o tramos de años. Para pronósticos de series, Francis Diebold y Roberto Mariano propusieron una prueba clásica de igualdad de capacidad predictiva que opera sobre la serie de diferencias de pérdida y admite correlación serial (Diebold y Mariano, 1995).
 
 Con pocos eventos, el intervalo será ancho. Es información. Antes de correr, conviene haber fijado en el protocolo **qué mejora sería relevante**, por ejemplo una habilidad de 5 % sobre persistencia, para poder distinguir entre «no hay mejora relevante» y «no tengo datos para saberlo».
 
@@ -262,19 +264,17 @@ Extensiones. Primera: introduce un efecto fiscal verdadero moderado y encuentra 
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que la evaluación dentro de muestra, la exactitud con eventos raros y la presencia de fugas de información pueden producir apariencias de desempeño muy superiores a la realidad. Hay demostraciones, simulaciones y revisiones de literatura que lo documentan.
+Hay un punto en que la evidencia es clara: evaluar dentro de la muestra, usar exactitud con eventos raros y dejar pasar fugas de información producen apariencias de desempeño muy superiores a la realidad. Lo demuestran simulaciones, casos concretos y revisiones de literatura.
 
-**Sostiene moderadamente** que incorporar validación fuera de muestra y líneas de base mejora la calidad de la investigación histórica cuantitativa. El argumento es fuerte y la experiencia en estudios de conflicto es informativa; con los tamaños muestrales típicos de la historia, la propia evaluación fuera de muestra es ruidosa.
+Que incorporar validación fuera de muestra y líneas de base mejora la investigación histórica cuantitativa es muy razonable y la experiencia en estudios de conflicto va en esa dirección, pero con los tamaños de muestra típicos de la historia la propia evaluación fuera de muestra es ruidosa, y conviene no pedirle más de lo que da.
 
-**Es materia de debate** cuánto peso debe tener la capacidad predictiva al juzgar teorías históricas. Hay quien la considera el árbitro principal y quien responde que las teorías estructurales hacen predicciones sobre riesgos en horizontes largos, mal captadas por pronósticos anuales. Una posición razonable exige que cada teoría diga de antemano qué predicción aceptaría como prueba.
+Cuánto debe pesar la capacidad predictiva al juzgar una teoría histórica es una discusión abierta. Algunos la tratan como el árbitro principal; otros responden que las teorías estructurales hablan de riesgos en horizontes largos, que un pronóstico anual capta mal. Una posición sensata es exigir que cada teoría diga de antemano qué predicción aceptaría como prueba.
 
-**Es débil** la inferencia causal obtenida por comparación de desempeño predictivo. Ganar un torneo no identifica un efecto.
-
-**No sostiene** que un resultado nulo demuestre la inexistencia de la relación, que el modelo ganador sea verdadero ni que un desempeño alcanzado en un período se mantenga en otro con instituciones distintas.
+Lo que casi seguro no se puede hacer es inferir causalidad a partir de quién gana el torneo: ganar no identifica un efecto. Tampoco se sigue que un resultado nulo demuestre que la relación no existe, que el modelo ganador sea verdadero, ni que un desempeño logrado en un período se mantenga en otro con instituciones distintas.
 
 ## 🌎 Desde Chile y América Latina
 
-La región plantea tres problemas particulares a un torneo de modelos.
+Un torneo de modelos sobre la región enfrenta tres problemas particulares.
 
 El primero es el **agrupamiento temporal y regional de los eventos**. Los quiebres institucionales latinoamericanos han llegado con frecuencia en oleadas: los posteriores a la crisis de 1929 y los de los años sesenta y setenta en el contexto de la Guerra Fría. Si el conjunto de prueba contiene una oleada y el de entrenamiento no, todos los modelos parecerán malos; si la oleada está en ambos, todos parecerán buenos. La partición con origen móvil, informada tramo por tramo, muestra esa heterogeneidad en lugar de promediarla. Y la coincidencia de eventos entre países vecinos obliga a tomarse en serio la no independencia ([C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md), [C108](../B14-guerra-revolucion-y-colapso/C108-contagio-regional-y-olas-de-protesta.md)).
 
@@ -335,17 +335,17 @@ Variable: variación de los términos de intercambio o del precio real del princ
 
 ## ⚠️ Errores frecuentes
 
-**Presentar un modelo sin línea de base.** Sin referencia no hay manera de saber si un puntaje es bueno. La persistencia toma cinco minutos de programar.
+**Presentar un modelo sin línea de base.** Sin referencia no hay cómo saber si un puntaje es bueno o malo. La persistencia toma cinco minutos de programar.
 
-**Construir un rival débil.** Vencer a una caricatura no informa nada. Pide a alguien que crea en el rival que revise su especificación.
+**Construir un rival débil.** Vencer a una caricatura no informa nada. Pide a alguien que crea en el rival que revise cómo lo especificaste.
 
-**Usar el conjunto de prueba varias veces.** Cada iteración de mejora tras mirar la prueba la convierte en entrenamiento. Si hace falta iterar, se hace dentro del entrenamiento.
+**Usar el conjunto de prueba varias veces.** Cada vez que mejoras el modelo tras mirar la prueba, esa parte de los datos pasa a ser entrenamiento sin que lo notes. Si hay que iterar, se itera dentro del entrenamiento.
 
-**Informar la diferencia sin su intervalo.** Con pocos eventos, diferencias grandes de puntaje pueden deberse a un episodio. Mira qué observaciones producen la ventaja.
+**Informar la diferencia sin su intervalo.** Con pocos eventos, una gran diferencia de puntaje puede deberse a un solo episodio. Mira qué observaciones producen la ventaja.
 
 **Traducir habilidad predictiva en efecto causal.** «Mejora la predicción en 10 %» no significa «explica el 10 % de los golpes» ni «evitar caídas fiscales reduciría los golpes».
 
-**Esconder el nulo.** Reformular la pregunta hasta que algún modelo gane destruye el valor del protocolo. El resultado nulo con su intervalo es el resultado.
+**Esconder el nulo.** Si reformulas la pregunta hasta que algún modelo gane, destruyes el valor del protocolo. El resultado nulo, con su intervalo, es el resultado.
 
 ## ✅ Autoevaluación y rúbrica
 

@@ -59,25 +59,25 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Pregunta contestable.** Es una pregunta para la cual puede describirse de antemano al menos un conjunto de observaciones que llevaría a responder que sí y otro que llevaría a responder que no. *Definición operacional:* especifica unidad, población, exposición, resultado, horizonte y comparación. *Contraejemplo:* «¿qué papel jugó el fisco en la inestabilidad latinoamericana?» admite cualquier respuesta, porque todo factor jugó algún papel.
+**Pregunta contestable.** Es una pregunta que te deja decir de antemano qué datos te harían responder «sí» y qué datos te harían responder «no». Para lograrlo hay que fijar seis cosas: la unidad (qué es una fila de tu tabla), la población, la exposición, el resultado, el horizonte y la comparación. Compara: «¿qué papel jugó el fisco en la inestabilidad latinoamericana?» no es contestable, porque todo factor jugó algún papel y cualquier hallazgo cabe en la respuesta. «¿Suben los golpes de Estado en los dos años siguientes a una caída real de ingresos del 15 % o más?» sí lo es.
 
-**Revisión sistemática.** Es una síntesis de literatura cuyo procedimiento de búsqueda, selección y extracción está documentado de modo que otra persona pueda repetirlo. *Definición operacional:* se informan bases consultadas, cadenas de búsqueda, fechas, criterios y número de documentos en cada etapa; la guía PRISMA 2020 fija el estándar en ciencias de la salud y se adapta a otros campos (Page et al., 2021). *Contraejemplo:* citar treinta trabajos bien escogidos que apoyan la hipótesis es una bibliografía, por buena que sea.
+**Revisión sistemática.** Es una revisión de la literatura hecha de tal modo que otra persona, siguiendo tus pasos, llegue al mismo conjunto de textos. Eso exige anotar qué bases consultaste, con qué cadenas de búsqueda, en qué fecha, con qué criterios dejaste entrar o salir un trabajo y cuántos documentos quedaron en cada etapa; la guía PRISMA 2020 ordena ese registro y nació en las ciencias de la salud, de donde otros campos la adaptan (Page et al., 2021). Se confunde con una bibliografía bien escogida, y la diferencia es enorme: treinta trabajos elegidos porque apoyan tu hipótesis te informan de lo que ya piensas, mientras que una búsqueda documentada te muestra también lo que no encaja.
 
-**Protocolo.** Es el plan escrito y fechado de una investigación, anterior a la observación del resultado principal. *Definición operacional:* permite decidir, al leer el informe final, qué se hizo como estaba previsto y qué no. *Contraejemplo:* una sección de métodos redactada después de obtener los resultados puede ser impecable y no es un protocolo.
+**Protocolo.** Piensa en una receta escrita y fechada antes de cocinar: el protocolo es el plan de tu investigación, redactado antes de conocer el resultado principal. Su utilidad aparece al final, cuando alguien lo pone junto al informe y puede ver qué se hizo como estaba previsto y qué no. Una sección de métodos redactada después de obtener los resultados puede ser impecable y aun así no ser un protocolo, porque no se puede saber si se escribió para describir lo hecho o para guiarlo.
 
-**HARKing.** Es presentar como hipótesis previa una formulada después de conocer los resultados, del inglés *hypothesizing after the results are known*; el término y su análisis se deben a Norbert Kerr (Kerr, 1998). *Definición operacional:* la hipótesis del informe no figura en ningún documento anterior a los resultados y no se declara como posterior. *Contraejemplo:* formular una hipótesis nueva a partir de un hallazgo inesperado y presentarla explícitamente como exploratoria no es HARKing; es ciencia normal.
+**HARKing.** Es presentar como hipótesis de partida una que en realidad se formuló después de ver los datos; la sigla viene del inglés *hypothesizing after the results are known* y el análisis clásico es de Norbert Kerr (Kerr, 1998). Se reconoce con una pregunta simple: ¿existe algún documento anterior a los resultados que contenga esa hipótesis? Si no existe y el informe no declara que es posterior, hay HARKing. No lo es, en cambio, que un hallazgo inesperado te dé una idea nueva y la presentes abiertamente como exploratoria: eso es ciencia normal y a menudo la mejor parte del trabajo.
 
-**Hipótesis rival.** Es una explicación alternativa del mismo fenómeno que hace, al menos en algún punto, predicciones distintas de las de la hipótesis principal. *Definición operacional:* puede nombrarse una observación que la favorecería frente a la principal. *Contraejemplo:* «la relación se debe al azar» es la hipótesis nula y no sustituye a un rival sustantivo como la causalidad inversa.
+**Hipótesis rival.** Es otra explicación del mismo fenómeno que, en algún punto concreto, predice algo distinto de tu hipótesis principal. Lo que la hace útil es ese punto: puedes nombrar una observación que la favorecería a ella y no a ti. Por eso «es puro azar» no cuenta como rival, ya que es la hipótesis nula y no te dice qué mirar; sí cuenta, en cambio, la causalidad inversa («el desorden hundió la recaudación y no al revés»), que te manda a buscar fechas más finas.
 
-**Criterio de abandono.** Es la condición, fijada de antemano, bajo la cual se concluirá que la hipótesis principal no recibió apoyo. *Definición operacional:* se expresa sobre una cantidad calculable, con su umbral. *Contraejemplo:* «revisaremos la hipótesis si la evidencia es contraria» deja para después la decisión de qué cuenta como contrario, que es la única decisión difícil.
+**Criterio de abandono.** Es la condición, fijada antes de mirar, bajo la cual aceptarás que tu hipótesis principal no recibió apoyo. Para que funcione tiene que hablar de una cantidad que se pueda calcular y traer su umbral, por ejemplo «una diferencia menor de 3 puntos porcentuales». La versión floja, «revisaremos la hipótesis si la evidencia es contraria», deja para después justamente la decisión difícil, que es qué cuenta como contrario.
 
 ## 📖 Desarrollo
 
 ### De un tema a una pregunta en seis casillas
 
-Casi todo proyecto empieza como tema: fisco e inestabilidad, sequías y migración, élites y reforma. El trabajo de convertirlo en pregunta puede hacerse llenando seis casillas, y cada casilla en blanco es una decisión que alguien tomará más tarde mirando los datos.
+Casi todo proyecto empieza como un tema: fisco e inestabilidad, sequías y migración, élites y reforma. Para convertirlo en pregunta puedes llenar seis casillas, y conviene hacerlo con cuidado, porque cada casilla en blanco es una decisión que alguien tomará más tarde mirando los datos.
 
-**Unidad.** ¿Qué es una fila? País-año, provincia-década, gobierno, batalla. La unidad decide qué variación se explotará y cuántas observaciones independientes puede haber ([C009](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md)).
+**Unidad.** ¿Qué es una fila de tu tabla? País-año, provincia-década, gobierno, batalla. La unidad decide qué variación podrás aprovechar y cuántas observaciones realmente independientes tendrás ([C009](../B02-fuentes-historia-y-datos/C009-paneles-sociedad-tiempo.md)).
 
 **Población.** ¿Sobre qué conjunto se quiere concluir? Incluye territorio y período, con su justificación escrita antes de ver el resultado. «Desde 1870, porque antes las cuentas no existen de manera comparable» es una justificación; debe poder verificarse sin mirar la variable de resultado.
 
@@ -130,7 +130,7 @@ flowchart TD
     L --> N[Informar ambos análisis con sus etiquetas]
 ```
 
-Dos elementos merecen comentario. El **análisis principal es uno**. Puede haber diez análisis de sensibilidad, pero la pregunta se contesta con uno designado de antemano; los demás informan cuánto depende la respuesta de decisiones razonables. Y el protocolo incluye una **sección de desviaciones vacía**, lista para llenarse. Desviarse no es una falta. Ocultar la desviación lo es.
+Dos elementos del esquema merecen comentario. El **análisis principal es uno**. Puede haber diez análisis de sensibilidad, pero la pregunta se contesta con uno designado de antemano; los demás informan cuánto depende la respuesta de decisiones razonables. Y el protocolo incluye una **sección de desviaciones vacía**, lista para llenarse. Desviarse no es una falta. Ocultar la desviación lo es.
 
 ### ¿Se puede preregistrar la historia?
 
@@ -250,27 +250,25 @@ Extensiones. Primera: añade una cuarta flexibilidad, dos definiciones del resul
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que la flexibilidad analítica dependiente de los datos infla la tasa de falsos positivos. Es un resultado matemático, reproducible por simulación y documentado empíricamente en varias disciplinas. También está bien documentado que los resultados nulos se publican menos.
+Lo más sólido es el problema que motiva la clase. Cuando el análisis se va ajustando a lo que muestran los datos (el corte temporal, el retraso, los países incluidos), la tasa de falsos positivos sube por encima de lo que anuncia el 5 %. No es una opinión: sale de la aritmética, se reproduce por simulación y se ha documentado en varias disciplinas. De la misma familia es otro hecho bien establecido, que los resultados nulos se publican mucho menos que los positivos, de modo que la literatura visible exagera la fuerza de las relaciones.
 
-**Sostiene moderadamente** que el preregistro y los protocolos públicos mejoran la credibilidad de la literatura. La lógica es sólida y hay evidencia de cambios en los patrones de resultados informados tras su adopción en algunos campos. Su eficacia depende de la calidad del plan y de que alguien compare el informe con él.
+Sobre la solución hay menos certeza, aunque sí buenas razones. Que el preregistro y los protocolos públicos mejoran la credibilidad de lo que se publica es plausible por lógica y hay cambios medibles en los patrones de resultados tras su adopción en algunos campos. Pero un protocolo vale lo que vale su calidad, y solo sirve si alguien lo compara después con el informe.
 
-**Es materia de debate** su adecuación a la investigación histórica y cualitativa. Hay quien sostiene que impone un modelo de ciencia experimental a un trabajo cuyo valor está en dejar que las fuentes reformulen la pregunta, y quien responde que basta con separar con honestidad la fase exploratoria de la confirmatoria. Ambas posiciones coinciden en lo esencial: no presentar lo encontrado como si hubiera sido predicho.
+Donde de verdad se discute es en su aplicación a la historia y a la investigación cualitativa. Una posición dice que se importa un molde experimental a un oficio cuyo valor está en dejar que las fuentes reformulen la pregunta; la otra responde que basta con separar con honestidad lo que se planeó de lo que se descubrió. Ambas coinciden en lo esencial, que es no presentar lo encontrado como si se hubiera predicho.
 
-**Es débil** la idea de que una revisión sistemática elimine el sesgo de la literatura disponible. Documenta la búsqueda; no hace aparecer los estudios que nunca se escribieron ni las fuentes que nadie conservó.
-
-**No sostiene** que un resultado preregistrado sea verdadero, que uno exploratorio sea falso, ni que la existencia de un protocolo compense una pregunta trivial o una medición inválida.
+Tampoco conviene esperar demasiado de la revisión sistemática: documenta tu búsqueda, pero no hace aparecer los estudios que nunca se escribieron ni las fuentes que nadie conservó. Y un protocolo no garantiza verdad: un resultado preregistrado puede ser falso, uno exploratorio puede ser cierto, y ningún plan compensa una pregunta trivial o una medición inválida.
 
 ## 🌎 Desde Chile y América Latina
 
-Hacer este entregable desde América Latina tiene particularidades que conviene incorporar al protocolo desde el comienzo.
+Hacer este proyecto desde América Latina trae cuatro particularidades que conviene escribir en el protocolo desde el comienzo.
 
-La primera es la **geografía de la literatura**. Una parte sustancial de la historia fiscal, agraria y política de la región está en libros publicados por editoriales universitarias latinoamericanas, en revistas nacionales y en tesis. Los índices internacionales la cubren mal. Para Chile, una búsqueda razonable incluye el catálogo de la Biblioteca Nacional, Memoria Chilena, los repositorios de tesis de universidades y revistas como *Historia*, de la Pontificia Universidad Católica de Chile. Si la cadena de búsqueda está solo en inglés, la matriz de evidencia describirá lo que se ha dicho sobre la región desde fuera.
+La primera es dónde está la literatura. Buena parte de la historia fiscal, agraria y política de la región está en libros de editoriales universitarias latinoamericanas, en revistas nacionales y en tesis, y los índices internacionales la cubren mal. Para Chile, una búsqueda razonable incluye el catálogo de la Biblioteca Nacional, Memoria Chilena, los repositorios de tesis de las universidades y revistas como *Historia*, de la Pontificia Universidad Católica de Chile. Si tu cadena de búsqueda está solo en inglés, la matriz de evidencia describirá lo que se ha dicho de la región desde fuera.
 
-La segunda es la **disponibilidad desigual de series**. Chile cuenta con una compilación larga y documentada, la de Díaz, Lüders y Wagner (Díaz et al., 2016), y otros países de la región tienen compilaciones de calidad y extensión diversas. Eso crea la tentación de elegir los países por la comodidad de sus datos, que puede estar correlacionada con su estabilidad institucional y, por tanto, con la variable de resultado. El protocolo debe decir cómo se eligió la muestra y qué países quedaron fuera por falta de datos.
+La segunda es que las series de datos están repartidas de manera desigual. Chile cuenta con una compilación larga y documentada, la de Díaz, Lüders y Wagner (Díaz et al., 2016), y otros países tienen compilaciones de calidad y extensión diversas. La tentación es elegir los países por la comodidad de sus datos, y ahí hay una trampa: los países con buenas series suelen ser los de instituciones más estables, y eso está relacionado con tu variable de resultado. Por eso el protocolo debe decir cómo se eligió la muestra y qué países quedaron fuera por falta de datos.
 
-La tercera es el **acceso a archivos y sus tiempos**. Un plan que dependa de documentación en el Archivo Nacional Histórico o en archivos provinciales debe incluir un piloto: dos días de trabajo para estimar cuántos folios por hora se pueden procesar y qué proporción de los años tiene la información. Ese dato entra en el conteo del paso 2 del ejemplo.
+La tercera es el tiempo que cuesta llegar a los archivos. Si tu plan depende de documentos del Archivo Nacional Histórico o de archivos provinciales, incluye un piloto de dos días para estimar cuántos folios por hora puedes procesar y en qué proporción de los años hay información. Ese dato entra en el conteo del paso 2 del ejemplo.
 
-La cuarta es **ética y situada**. Preguntas sobre desorden político en la región tocan pasados recientes, con víctimas y familiares vivos, y categorías como «motín», «subversión» o «pacificación» fueron con frecuencia producidas por una de las partes. El protocolo debe definir el vocabulario de codificación, justificar sus términos y, cuando haya personas o comunidades identificables, incluir la revisión ética correspondiente, con los criterios de [C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md) y [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md).
+La cuarta es ética y de lugar. Las preguntas sobre desorden político tocan pasados recientes, con víctimas y familiares vivos, y palabras como «motín», «subversión» o «pacificación» fueron con frecuencia producidas por una de las partes del conflicto. El protocolo debe definir el vocabulario de codificación, justificar sus términos y, cuando haya personas o comunidades identificables, pasar por la revisión ética correspondiente, con los criterios de [C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md) y [C094](../B11-historia-comparada-america-latina-y-chile/C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md).
 
 ## 🛠️ Taller y ejercicios
 
@@ -323,15 +321,15 @@ Con 73 exposiciones y una tasa base de 2 %, se esperan alrededor de 1,5 episodio
 
 ## ⚠️ Errores frecuentes
 
-**Empezar por los datos disponibles.** Encontrar una base atractiva y buscarle una pregunta produce preguntas cuya forma es la de las columnas de la base. Primero la pregunta, después el inventario de qué haría falta.
+**Empezar por los datos disponibles.** Encuentras una base atractiva y le buscas una pregunta; el resultado es una pregunta con la forma de las columnas de esa base. Conviene invertir el orden: primero la pregunta, después el inventario de lo que haría falta para contestarla.
 
-**Seleccionar por la variable de resultado.** Estudiar solo países con golpes, o solo provincias con revueltas, impide estimar qué aumenta su probabilidad.
+**Seleccionar por la variable de resultado.** Si estudias solo países con golpes o solo provincias con revueltas, no tienes con qué comparar, y entonces no puedes decir qué hace más probable un golpe o una revuelta.
 
-**Escribir un protocolo de veinte páginas.** Un documento que nadie puede comparar con el informe final no restringe nada. Seis páginas con decisiones claras valen más que veinte con intenciones.
+**Escribir un protocolo de veinte páginas.** Un documento tan largo que nadie puede cotejarlo con el informe final no restringe nada. Seis páginas con decisiones claras valen más que veinte con intenciones.
 
-**No contar antes de prometer.** Muchos proyectos son incapaces, por tamaño, de distinguir la hipótesis de su negación. El cálculo del paso 2 toma diez minutos y puede ahorrar un año.
+**No contar antes de prometer.** Muchos proyectos, por su tamaño, no tienen cómo distinguir la hipótesis de su contraria. El cálculo del paso 2 toma diez minutos y puede ahorrar un año.
 
-**Tratar la desviación como fracaso.** El miedo a registrar cambios empuja a ocultarlos. La sección de desviaciones existe para que desviarse sea barato y visible.
+**Tratar la desviación como un fracaso.** Si registrar un cambio da vergüenza, la gente lo oculta. La sección de desviaciones existe para que desviarse sea barato y visible.
 
 **Confundir revisión con autoridad.** Que diecisiete trabajos afirmen la relación no la establece, sobre todo si catorce usan la misma cronología y ninguno publicó sus nulos. La matriz de evidencia sirve para ver eso.
 
