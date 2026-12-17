@@ -11,7 +11,7 @@
 > **Bloque:** [B08 · Teoría estructural-demográfica](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — la redistribución hacia arriba en ciertos periodos está documentada, pero su magnitud reciente se disputa entre equipos que usan datos tributarios, y su vínculo causal con la inestabilidad política no está establecido.
 
-![Mapa de la clase C083](../../assets/diagramas/clases/C083.svg)
+![Escena con dos estanques unidos por una bomba: el ingreso pasa de quienes trabajan a quienes poseen, lo que eleva a la vez el potencial de protesta y el número de aspirantes a élite.](../../assets/diagramas/clases/C083.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,13 +37,11 @@ La Francia del siglo XVIII ofrece otra combinación, con presión sobre la tierr
 
 ## 🎯 Propósito
 
-[C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md) estudió qué ocurre cuando hay demasiados aspirantes para las posiciones disponibles y dejó pendiente una pregunta: ¿con qué se paga el crecimiento de una élite? Una familia no se vuelve rica por decreto. Si el producto total crece poco y la porción de la cima crece mucho, alguien está recibiendo una porción menor.
+Para decidir en una provincia francesa cuánto del deterioro campesino se debió a la población y cuánto a la redistribución necesitas, antes que nada, saber distinguir las dos cosas. Es el problema de esta clase. [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md) estudió qué ocurre cuando hay demasiados aspirantes para las posiciones disponibles y dejó pendiente una pregunta: ¿con qué se paga el crecimiento de una élite? Una familia no se vuelve rica por decreto. Si el producto total crece poco y la porción de la cima crece mucho, alguien recibe una porción menor.
 
-Turchin ha dado a ese proceso un nombre memorable, la **bomba de riqueza** (*wealth pump*): un conjunto de condiciones bajo las cuales el ingreso se transfiere de forma sostenida desde quienes viven de su trabajo hacia quienes viven de la propiedad o de posiciones de mando (Turchin, 2023). La imagen une dos componentes de la teoría estructural-demográfica que hasta aquí hemos tratado por separado. La misma transferencia deprime el ingreso popular, lo que eleva el potencial de movilización de [C044](../B08-teoria-estructural-demografica/C044-potencial-de-movilizacion-popular.md), y enriquece a la cima, lo que multiplica a los aspirantes de [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md). Un solo flujo alimenta dos presiones.
+Peter Turchin dio a ese proceso un nombre memorable, la **bomba de riqueza** (*wealth pump*): condiciones bajo las cuales el ingreso se transfiere de forma sostenida desde quienes viven de su trabajo hacia quienes viven de la propiedad o de posiciones de mando (Turchin, 2023). La imagen une dos componentes de la teoría estructural-demográfica que hasta aquí tratamos por separado. La misma transferencia deprime el ingreso popular, lo que eleva el potencial de movilización de [C044](../B08-teoria-estructural-demografica/C044-potencial-de-movilizacion-popular.md), y enriquece a la cima, lo que multiplica a los aspirantes de C045. Un solo flujo alimenta dos presiones.
 
-La decisión de investigación que esta clase habilita es: **cuantificar una redistribución del ingreso entre grupos a partir de identidades contables, atribuirla entre causas candidatas y determinar qué parte del argumento político se sigue de ella y qué parte requiere evidencia adicional**. Para eso hay que dominar tres cosas: la aritmética de participaciones, la disputa sobre su medición y la diferencia entre describir quién ganó y explicar por qué hubo conflicto.
-
-El caso conductor del bloque aporta la versión preindustrial, con rentas, salarios y cercamientos en Inglaterra y derechos señoriales e impuestos en Francia. La discusión contemporánea sobre Estados Unidos y Chile aporta la versión industrial y sus controversias de datos.
+Vas a aprender a cuantificar una redistribución con identidades contables, a repartirla entre causas candidatas y a decidir qué parte del argumento político se sigue de ella y qué parte necesita evidencia adicional. Para eso hay que dominar tres cosas: la aritmética de las participaciones, la disputa sobre cómo se miden y la diferencia entre describir quién ganó y explicar por qué hubo conflicto. El caso conductor aporta la versión preindustrial, con rentas, salarios y cercamientos en Inglaterra y derechos señoriales e impuestos en Francia; la discusión contemporánea sobre Estados Unidos y Chile aporta la versión industrial y sus controversias de datos.
 
 ## 📋 Resultados de aprendizaje
 
@@ -60,57 +58,57 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Participación factorial.** Es la fracción del ingreso total que remunera a un factor o grupo de factores. *Definición operacional:* masa salarial, incluida la remuneración en especie y una imputación declarada para trabajadores por cuenta propia, dividida por el ingreso total en el mismo periodo. *Contraejemplo:* la razón entre el salario de un albañil y el precio de la tierra indica un precio relativo y no es una participación, porque ignora cantidades.
+**Participación factorial.** Es la porción de la torta que le toca a cada grupo de «factores»: trabajo, tierra, capital. Si la torta es el ingreso total y los trabajadores se llevan 65 de cada 100, su participación es 0,65. Se calcula dividiendo la masa salarial, incluida la remuneración en especie y una imputación declarada para quienes trabajan por cuenta propia, entre el ingreso total del periodo. No es lo mismo que un precio relativo: la razón entre el salario de un albañil y el precio de la tierra ignora cantidades, y por tanto no dice qué porción del ingreso se lleva cada uno.
 
-**Salario relativo.** Es la remuneración típica del trabajo dividida por el ingreso por habitante. *Definición operacional:* salario mediano o de un oficio de referencia sobre producto o ingreso nacional per cápita, con la fuente de ambos. *Contraejemplo:* un salario relativo que cae porque entran a trabajar muchas personas con menos experiencia puede reflejar un cambio de composición sin que ningún trabajador concreto haya perdido posición.
+**Salario relativo.** Es cuánto gana un trabajador típico en comparación con el ingreso medio del país. Si todos mejoran, pero el trabajador mejora menos que el promedio, su salario relativo baja. Se calcula como el salario mediano, o el de un oficio de referencia, dividido por el producto o ingreso nacional por habitante, con la fuente de ambos. Hay que mirar la composición: si cae porque entraron a trabajar muchas personas con poca experiencia, ningún trabajador concreto perdió posición.
 
-**Ingreso de élite por cabeza.** Es el ingreso total del grupo superior dividido por su número de miembros. *Definición operacional:* participación del grupo en el ingreso, por el ingreso total, sobre el tamaño del grupo definido por una regla estable. *Contraejemplo:* la participación del 1 % superior no informa sobre este concepto en una sociedad donde la élite jurídica pasó del 1 % al 3 % de la población.
+**Ingreso de élite por cabeza.** Es cuánto le toca, en promedio, a cada miembro de la élite, no al grupo entero. Una torta que crece puede repartirse entre muchos más comensales. Se obtiene multiplicando la participación del grupo por el ingreso total y dividiendo por el número de integrantes, definido con una regla estable. Por eso la participación del 1 % superior no sirve para este concepto en una sociedad donde la élite jurídica pasó del 1 % al 3 % de la población.
 
-**Bomba de riqueza.** Es un proceso sostenido de transferencia de ingreso o riqueza desde la población trabajadora hacia la cima, mantenido por condiciones de mercado, reglas o ambas. *Definición operacional:* caída del salario relativo durante al menos una década, acompañada de aumento de la participación superior, no atribuible por completo a cambios de composición. *Contraejemplo:* un auge bursátil de tres años que eleva la participación superior y se revierte no constituye una bomba.
+**Bomba de riqueza.** Es una transferencia sostenida de ingreso o riqueza desde quienes trabajan hacia la cima, mantenida por condiciones de mercado, por reglas o por ambas. La palabra clave es «sostenida»: se reconoce por una caída del salario relativo durante al menos una década, acompañada de un aumento de la participación superior, que no se explique del todo por cambios de composición. Un auge bursátil de tres años que eleva la participación superior y se revierte no constituye una bomba.
 
-**Poder de negociación.** Es la capacidad de una parte de obtener una fracción mayor del excedente por sus opciones externas, su organización o el respaldo estatal. *Definición operacional:* se aproxima con tasas de sindicalización, legislación sobre trabajo y movilidad, concentración de empleadores o derechos de tenencia. *Contraejemplo:* un aumento de salarios por escasez súbita de brazos tras una epidemia puede ocurrir sin ningún cambio en la organización de los trabajadores.
+**Poder de negociación.** Es la capacidad de una parte para quedarse con más del excedente, gracias a sus alternativas fuera de la relación, a su organización o al respaldo del Estado. Un trabajador que puede irse a otro empleo, o que pertenece a un sindicato fuerte, negocia mejor que uno que no. Se aproxima con tasas de sindicalización, legislación laboral y de movilidad, concentración de empleadores o derechos de tenencia. Los salarios pueden subir sin él: tras una epidemia escasean los brazos y el salario sube aunque los trabajadores no se hayan organizado.
 
-**Nivelación.** Es una reducción sustancial de la concentración del ingreso o la riqueza. *Definición operacional:* caída sostenida de la participación superior o de un índice de desigualdad, medida con el mismo concepto antes y después. *Contraejemplo:* una guerra que destruye viviendas de ricos y pobres por igual reduce la riqueza y puede no nivelar.
+**Nivelación.** Es una reducción sustancial de la concentración del ingreso o de la riqueza. Para decir que hubo nivelación, la caída de la participación superior o de un índice de desigualdad debe ser sostenida y medirse con el mismo concepto antes y después. No toda pérdida de los ricos nivela: una guerra que destruye las viviendas de ricos y pobres por igual reduce la riqueza y puede no nivelar nada.
 
 ## 📖 Desarrollo
 
 ### Origen intelectual: de la renta ricardiana a las series tributarias
 
-La idea de que el crecimiento demográfico redistribuye hacia los propietarios de la tierra está en la economía política clásica: con tierra fija, cada unidad adicional de población empuja el cultivo hacia suelos peores, eleva la renta diferencial y comprime el resto. Es el esqueleto del mecanismo agrario de la TED, desarrollado históricamente por Turchin y Nefedov en sus ciclos, donde salarios, rentas e ingresos de élite se mueven de forma acoplada (Turchin y Nefedov, 2009).
+La idea de que el crecimiento demográfico redistribuye hacia los propietarios de la tierra está en la economía política clásica: con tierra fija, cada unidad adicional de población empuja el cultivo hacia suelos peores; la renta diferencial (la diferencia entre lo que produce un buen suelo y lo que produce el peor que ya se cultiva) se la queda el propietario, y el resto se comprime. Es el esqueleto del mecanismo agrario de la TED, desarrollado históricamente por Turchin y Nefedov en sus ciclos, donde salarios, rentas e ingresos de élite se mueven de forma acoplada (Turchin y Nefedov, 2009).
 
-Una segunda línea es la medición moderna de la concentración con registros tributarios. Thomas Piketty y Emmanuel Saez reconstruyeron para Estados Unidos la participación de los ingresos más altos desde 1913 y mostraron una curva en U: alta antes de la Segunda Guerra, baja durante las décadas de posguerra y de nuevo en ascenso desde alrededor de 1980 (Piketty y Saez, 2003). Esa curva se convirtió en uno de los hechos organizadores de la discusión pública y es una de las entradas empíricas de la versión estadounidense de la TED (Turchin, 2016).
+Una segunda línea es la medición moderna de la concentración con registros tributarios. Thomas Piketty y Emmanuel Saez reconstruyeron para Estados Unidos la participación de los ingresos más altos desde 1913 y mostraron una curva en U (alta, baja y de nuevo alta): alta antes de la Segunda Guerra, baja durante las décadas de posguerra y de nuevo en ascenso desde alrededor de 1980 (Piketty y Saez, 2003). Esa curva se convirtió en uno de los hechos organizadores de la discusión pública y es una de las entradas empíricas de la versión estadounidense de la TED (Turchin, 2016).
 
 La tercera es la historia de la nivelación. Claudia Goldin y Robert Margo documentaron la «gran compresión» de la estructura salarial estadounidense hacia mediados del siglo XX (Goldin y Margo, 1992). Walter Scheidel sostuvo, para la larga duración, que las reducciones grandes de la desigualdad han estado asociadas sobre todo a guerra de masas, revolución, colapso estatal y pandemias (Scheidel, 2017), una tesis que [C118](../B16-replicaciones-y-controversias/C118-el-gran-nivelador.md) audita. Para la TED la pregunta es directa: si la bomba solo se detiene con catástrofes, el ciclo termina mal por construcción; si puede detenerse con reformas, hay salida, que es el tema de [C109](../B14-guerra-revolucion-y-colapso/C109-salidas-de-la-crisis.md).
 
 ### Mecanismo: un flujo, dos presiones y un bucle
 
-Escribamos la contabilidad mínima. Sea $Y$ el ingreso total, $s$ la participación del trabajo, $L$ el número de trabajadores y $E$ el número de miembros de la élite. El ingreso por trabajador y el ingreso por miembro de la élite son
+Antes de mirar el diagrama, escribamos la contabilidad mínima, que es la parte que no se discute. Sea $Y$ el ingreso total, $s$ la participación del trabajo, $L$ el número de trabajadores y $E$ el número de miembros de la élite. El ingreso por trabajador y el ingreso por miembro de la élite son
 
 $$
 w=\frac{sY}{L},\qquad e=\frac{(1-s)Y}{E}.
 $$
 
-Tres cosas pueden deprimir $w$: que $Y$ crezca menos que $L$, que es saturación; que $s$ caiga, que es bomba; o ambas. Y tres cosas determinan $e$: el producto, la participación y el número de comensales. De ahí sale la dinámica característica. Mientras $(1-s)Y$ crece más deprisa que $E$, la élite prospera y atrae aspirantes por movilidad ascendente. Cuando $E$ alcanza y supera ese ritmo, el ingreso por cabeza de la élite se estanca o cae, **incluso con la bomba funcionando**, y la competencia interna se agudiza.
+En palabras: lo que gana cada trabajador es su porción de la torta dividida entre los trabajadores, y lo que gana cada miembro de la élite es la porción restante dividida entre los miembros de la élite. Tres cosas pueden deprimir $w$: que $Y$ crezca menos que $L$, que es saturación; que $s$ caiga, que es bomba; o ambas. Y tres cosas determinan $e$: el producto, la participación y el número de comensales. De ahí sale la dinámica característica. Mientras $(1-s)Y$ crece más deprisa que $E$, la élite prospera y atrae aspirantes por movilidad ascendente. Cuando $E$ alcanza y supera ese ritmo, el ingreso por cabeza de la élite se estanca o cae, **incluso con la bomba funcionando**, y la competencia interna se agudiza.
 
 ```mermaid
 flowchart TD
-    A[Exceso de trabajo o menor poder de negociacion] --> B[Cae la participacion del trabajo]
-    R[Reglas fiscales y de propiedad favorables a la cima] --> B
-    B --> C[Cae el ingreso por trabajador]
-    B --> D[Sube el ingreso de la cima]
-    C --> E[Potencial de movilizacion popular]
-    D --> F[Movilidad ascendente y mas aspirantes]
-    F --> G[Mas miembros de elite]
-    G -->|diluye| H[Ingreso por miembro de elite]
-    G -->|presionan por mantener renta| R
-    H -->|cae| I[Competencia intraelite]
-    E --> J[Coalicion entre contraelites y sectores populares]
+    A["Exceso de trabajo o menor poder de negociación"] --> B["Cae la participación del trabajo"]
+    R["Reglas fiscales y de propiedad favorables a la cima"] --> B
+    B --> C["Cae el ingreso por trabajador"]
+    B --> D["Sube el ingreso de la cima"]
+    C --> E["Potencial de movilización popular"]
+    D --> F["Movilidad ascendente y más aspirantes"]
+    F --> G["Más miembros de élite"]
+    G -->|"diluye"| H["Ingreso por miembro de élite"]
+    G -->|"presionan por mantener su renta"| R
+    H -->|"cae"| I["Competencia dentro de la élite"]
+    E --> J["Coalición entre contraélites y sectores populares"]
     I --> J
-    J -->|reforma| K[Correccion de reglas: la bomba se detiene]
-    J -->|ruptura| L[Depuracion violenta]
+    J -->|"reforma"| K["Corrección de reglas: la bomba se detiene"]
+    J -->|"ruptura"| L["Depuración violenta"]
 ```
 
-El bucle decisivo es el que va de `G` a `R`. Una élite más numerosa, cuyos miembros defienden un nivel de vida, tiene incentivos para usar su influencia en favor de reglas que sostengan su participación: límites a salarios, debilitamiento de sindicatos, traslado de la carga tributaria, conversión de derechos comunales. Si ese bucle existe, la bomba se refuerza a sí misma. Un antecedente histórico claro es la legislación laboral inglesa posterior a la peste negra, que intentó fijar salarios y restringir la movilidad cuando la escasez de brazos empujaba la participación del trabajo hacia arriba. Muestra también el límite del bucle: a la larga, esos intentos no impidieron un periodo prolongado de salarios altos.
+Léelo como dos cadenas que nacen en la misma transferencia: una hacia abajo (menos ingreso por trabajador, más potencial popular) y otra hacia arriba (más aspirantes, más miembros de élite). El bucle decisivo es el que va de `G` a `R`. Una élite más numerosa, cuyos miembros defienden un nivel de vida, tiene incentivos para usar su influencia en favor de reglas que sostengan su participación: límites a salarios, debilitamiento de sindicatos, traslado de la carga tributaria, conversión de derechos comunales. Si ese bucle existe, la bomba se refuerza a sí misma. Un antecedente histórico claro es la legislación laboral inglesa posterior a la peste negra, que intentó fijar salarios y restringir la movilidad cuando la escasez de brazos empujaba la participación del trabajo hacia arriba. Muestra también el límite del bucle: a la larga, esos intentos no impidieron un periodo prolongado de salarios altos.
 
 ### Medición: la misma década, dos historias
 
@@ -146,7 +144,7 @@ Hay además un problema de causalidad inversa. La inestabilidad redistribuye. Gu
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C083](../../assets/diagramas/clases/C083-ejemplo.svg)
+![Gráfico de cascada: el crecimiento del producto suma 0,588, el aumento de trabajadores resta 0,371 y la caída de su participación resta 0,190; quedan 0,027.](../../assets/diagramas/clases/C083-ejemplo.svg)
 
 Haremos la contabilidad de un país **ficticio**, Lusitania Sintética, en dos fechas separadas por cuarenta años. Todas las cifras son inventadas y están en unidades reales.
 
@@ -226,19 +224,13 @@ La lección está en qué decide el resultado. El parámetro `captura` represent
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** la aritmética. Una caída de la participación del trabajo puede coexistir con salarios reales crecientes, y un aumento de la participación superior puede coexistir con una caída del ingreso por miembro de la élite. Estas son identidades, y conocerlas evita muchas discusiones vacías.
+Lo más firme es la aritmética. Una caída de la participación del trabajo puede coexistir con salarios reales crecientes, y un aumento de la participación superior puede coexistir con una caída del ingreso por miembro de la élite. Son identidades, y conocerlas evita muchas discusiones vacías. También está bien establecido que en el siglo XX hubo en Estados Unidos una compresión importante de ingresos hacia mediados de siglo (Goldin y Margo, 1992) y que la concentración de ingresos fiscales antes de impuestos aumentó desde alrededor de 1980 (Piketty y Saez, 2003).
 
-**Sostiene con firmeza también** que en el siglo XX hubo en Estados Unidos una compresión importante de ingresos hacia mediados de siglo (Goldin y Margo, 1992) y que la concentración de ingresos fiscales antes de impuestos aumentó desde alrededor de 1980 (Piketty y Saez, 2003).
+Con menos seguridad, los episodios preindustriales de presión sobre la tierra estuvieron acompañados de redistribución hacia los propietarios, y en algunos casos estudiados, como ciertos cercamientos ingleses, el componente redistributivo fue grande frente al de eficiencia (Allen, 1992). Generalizar desde regiones bien documentadas pide cautela.
 
-**Sostiene moderadamente** que episodios preindustriales de presión sobre la tierra estuvieron acompañados de redistribución hacia los propietarios, y que en algunos casos estudiados, como ciertos cercamientos ingleses, el componente redistributivo fue grande respecto del de eficiencia (Allen, 1992). La generalización desde regiones bien documentadas requiere cautela.
+Dos cosas están en disputa abierta. La primera es la magnitud del aumento reciente de la concentración en Estados Unidos, sobre todo después de impuestos y transferencias. La distancia entre Piketty et al. (2018) y Auten y Splinter (2024) es grande y depende de supuestos que personas competentes resuelven de modo distinto; citar una sola de las dos series como «el dato» es un error. La segunda es el motor. Demografía, instituciones, técnica, comercio y política tienen cada uno evidencia a favor en episodios particulares. El rótulo de bomba de riqueza describe un resultado sostenido y no resuelve su causa; en su uso menos cuidadoso, sugiere un operador intencional donde puede haber varios procesos sin coordinación.
 
-**Es materia de debate** la magnitud del aumento reciente de la concentración en Estados Unidos, sobre todo después de impuestos y transferencias. La distancia entre Piketty et al. (2018) y Auten y Splinter (2024) es grande y depende de supuestos que personas competentes resuelven de modo distinto. Citar una sola de las dos series como «el dato» es un error.
-
-**Es materia de debate asimismo** el motor. Demografía, instituciones, técnica, comercio y política tienen cada uno evidencia a favor en episodios particulares. El rótulo de bomba de riqueza describe un resultado sostenido y no resuelve su causa; en su uso menos cuidadoso, sugiere un operador intencional donde puede haber varios procesos sin coordinación.
-
-**Es exploratoria** la afirmación de que la bomba causa inestabilidad política con un rezago generacional. Es una hipótesis coherente con la teoría, ilustrada con casos, y sin una prueba comparativa sistemática fuera de muestra.
-
-**No sostiene** que exista un nivel de desigualdad a partir del cual una sociedad se desestabiliza, que solo las catástrofes puedan nivelar ni que la identificación de una transferencia implique por sí misma un juicio de ilegitimidad sobre quienes la recibieron. Esos pasos requieren, respectivamente, evidencia de umbral, evidencia histórica exhaustiva y argumentos normativos.
+Y hay un territorio todavía exploratorio: la afirmación de que la bomba causa inestabilidad política con un rezago generacional. Es una hipótesis coherente con la teoría, ilustrada con casos, y sin una prueba comparativa sistemática con datos nuevos. De ahí que no se pueda afirmar que exista un nivel de desigualdad a partir del cual una sociedad se desestabiliza, ni que solo las catástrofes puedan nivelar, ni que identificar una transferencia implique por sí misma un juicio de ilegitimidad sobre quienes la recibieron. Esos pasos requieren, respectivamente, evidencia de umbral, evidencia histórica exhaustiva y argumentos normativos.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -250,7 +242,7 @@ El caso admite una lectura de bomba institucional. Tras 1973 cambiaron en pocos 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la doble estimación.** Cada pareja elige un país latinoamericano para el que existan dos estimaciones publicadas de concentración del ingreso que difieran, por ejemplo una basada en encuestas de hogares y otra corregida con datos tributarios. Debe producir: una tabla con concepto de ingreso, unidad, periodo, fuente e imputaciones de cada una; un párrafo que explique qué parte de la diferencia es de concepto y cuál de datos; y una respuesta argumentada a la pregunta «¿cuál de las dos usaría para el componente popular de la TED y cuál para el componente de élites?». Se cierra con una frase sobre una conclusión que cambiaría de signo o de magnitud al cambiar de serie.
+**Taller: la doble estimación.** Elige un país latinoamericano para el que existan dos estimaciones publicadas de concentración del ingreso que difieran, por ejemplo una basada en encuestas de hogares y otra corregida con datos tributarios. Produce: una tabla con concepto de ingreso, unidad, periodo, fuente e imputaciones de cada una; un párrafo que explique qué parte de la diferencia es de concepto y cuál de datos; y una respuesta argumentada a la pregunta «¿cuál de las dos usaría para el componente popular de la TED y cuál para el componente de élites?». Cierra con una frase sobre una conclusión que cambiaría de signo o de magnitud al cambiar de serie. Si lo haces con otra persona, que cada una defienda una de las dos series.
 
 **Ejercicio 1 (básico).** El ingreso total pasa de 500 a 700, los trabajadores de 400 a 500 y la participación del trabajo de 0,70 a 0,65. Calcula el cambio porcentual del ingreso por trabajador.
 
@@ -313,7 +305,7 @@ Muestra: panel de países con series de salario relativo o participación del tr
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Si quisieras explicarle a alguien por qué «los ricos se llevan más» no basta para explicar una crisis política, ¿qué le dirías? Escribe tus respuestas sin mirar la clase:
 
 1. ¿Por qué la misma transferencia puede elevar a la vez el potencial de movilización popular y la competencia de élites?
 2. ¿Cómo puede caer el ingreso por miembro de la élite mientras sube la participación de la cima?

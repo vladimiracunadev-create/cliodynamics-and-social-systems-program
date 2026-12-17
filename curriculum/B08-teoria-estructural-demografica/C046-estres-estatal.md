@@ -11,7 +11,7 @@
 > **Bloque:** [B08 · Teoría estructural-demográfica](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — la relación entre crisis fiscales graves y vulnerabilidad política está bien documentada en la Europa moderna, pero su origen demográfico y la medición del componente de legitimidad son bastante menos firmes.
 
-![Mapa de la clase C046](../../assets/diagramas/clases/C046.svg)
+![Árbol de decisión para diagnosticar el estrés estatal: insolvencia, bloqueo político o iliquidez, con el remedio de cada una.](../../assets/diagramas/clases/C046.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,13 +37,13 @@ Así pues, antes de leer el desarrollo, intenta clasificar tres situaciones: la 
 
 ## 🎯 Propósito
 
-En 1788 la deuda pública británica era, en proporción al tamaño de la economía, bastante mayor que la francesa. Un año después, fue la monarquía francesa la que se deshizo. Cualquier indicador de estrés estatal que se limite a la razón entre deuda y producto se equivoca en el caso más famoso de la disciplina, y por eso ese caso es un buen lugar para aprender.
+Tu clasificación de las tres situaciones, la Inglaterra de 1640, la Gran Bretaña de 1784 y la Francia de 1788, habrá chocado con un hecho incómodo: en 1788 la deuda pública británica era, en proporción al tamaño de la economía, bastante mayor que la francesa, y un año después fue la monarquía francesa la que se deshizo. Cualquier indicador de estrés estatal que se quede en la razón entre deuda y producto se equivoca en el caso más famoso de la disciplina, y por eso ese caso es un buen lugar para aprender.
 
-El tercer componente de la teoría estructural-demográfica es la pérdida de capacidad del Estado para financiar lo que necesita para sostenerse: coerción, patronazgo, guerra, administración y, en alguna medida, el abasto y el socorro. En la literatura se abrevia SFD, por *state fiscal distress*, y en sus formulaciones habituales combina una variable de carga financiera con una de confianza o legitimidad.
+El tercer componente de la teoría estructural-demográfica es la pérdida de capacidad del Estado para financiar lo que necesita para sostenerse: coerción, patronazgo, guerra, administración y, en alguna medida, abasto y socorro. La literatura lo abrevia SFD, por *state fiscal distress*, y en sus formulaciones habituales combina una medida de carga financiera con otra de confianza o legitimidad.
 
-La decisión de investigación que esta clase habilita es: **diagnosticar el estrés fiscal de un Estado histórico con un conjunto pequeño de magnitudes que distinga entre insolvencia, iliquidez y bloqueo político, y argumentar cuál de las tres está operando**. La distinción no es escolástica. Un Estado insolvente necesita reducir obligaciones; uno ilíquido necesita crédito puente; uno bloqueado políticamente puede tener una economía capaz de pagar y carecer del consentimiento para cobrar. Las tres situaciones pueden mostrar el mismo déficit.
+Lo que vas a aprender es a diagnosticar el estrés fiscal de un Estado histórico con unas pocas magnitudes y a distinguir tres situaciones que pueden mostrar el mismo déficit. Un Estado insolvente no puede pagar sus obligaciones en ningún escenario razonable y necesita reducirlas. Uno ilíquido podría pagarlas con el tiempo, pero hoy no tiene caja, y necesita crédito puente. Uno bloqueado políticamente tiene una economía capaz de pagar y carece del consentimiento para cobrar. No es una distinción escolástica: cada una pide remedios distintos y conduce a conflictos distintos.
 
-Trabajaremos con la aritmética de la deuda, con la comparación entre Inglaterra y Francia que organiza el bloque y con una pregunta que la teoría no siempre enfrenta de frente: cuánto del estrés estatal proviene de la presión demográfica interna y cuánto de la guerra. [B06](../B06-economia-historica-y-fragilidad-fiscal/README.md) estudió la fragilidad fiscal desde la economía histórica, sobre todo en [C035](../B06-economia-historica-y-fragilidad-fiscal/C035-fragilidad-fiscal-y-deuda.md) y [C081](../B06-economia-historica-y-fragilidad-fiscal/C081-dinero-credito-y-defaults-soberanos-en-la-larga-duracion.md); aquí la integramos en el mecanismo de [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md).
+Trabajaremos con la aritmética de la deuda, con la comparación anglo-francesa que organiza el bloque y con una pregunta que la teoría no siempre enfrenta de frente: cuánto del estrés viene de la presión demográfica interna y cuánto de la guerra. [B06](../B06-economia-historica-y-fragilidad-fiscal/README.md) estudió la fragilidad fiscal desde la economía histórica, sobre todo en [C035](../B06-economia-historica-y-fragilidad-fiscal/C035-fragilidad-fiscal-y-deuda.md) y [C081](../B06-economia-historica-y-fragilidad-fiscal/C081-dinero-credito-y-defaults-soberanos-en-la-larga-duracion.md); aquí la integramos en el mecanismo de [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md).
 
 ## 📋 Resultados de aprendizaje
 
@@ -60,17 +60,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Carga de la deuda.** Es el peso de las obligaciones financieras respecto de la capacidad de pago. *Definición operacional:* dos razones complementarias, servicio anual de la deuda sobre ingresos ordinarios y saldo de la deuda sobre ingresos ordinarios. *Contraejemplo:* la deuda sobre PIB es informativa sobre la base económica y puede ser irrelevante para el problema inmediato de un tesoro que solo logra recaudar el 8 % de ese PIB.
+**Carga de la deuda.** Es cuánto pesan las obligaciones financieras frente a lo que el Estado puede pagar. Piensa en una familia: no importa solo cuánto debe, sino qué parte de su sueldo se va cada mes en cuotas. Se mide con dos razones que se complementan: el servicio anual de la deuda (lo que se paga por intereses y amortización) sobre los ingresos ordinarios, y el saldo de la deuda sobre esos mismos ingresos. La deuda sobre PIB, en cambio, informa sobre la base económica y puede no decir nada del problema inmediato de un tesoro que solo logra recaudar el 8 % de ese PIB.
 
-**Iliquidez.** Es la incapacidad de hacer frente a pagos en una fecha determinada a pesar de que el valor presente de los ingresos futuros alcanzaría. *Definición operacional:* vencimientos de corto plazo superiores a la caja más el crédito accesible en el periodo, con solvencia bajo supuestos razonables de crecimiento. *Contraejemplo:* un Estado cuyo servicio de la deuda supera de forma permanente lo que podría recaudar incluso con consentimiento pleno no está ilíquido; está insolvente.
+**Iliquidez.** Es no tener cómo pagar *hoy* aunque a la larga sí se podría. Es la situación de quien tiene una casa valiosa y no le alcanza para la cuota de este mes. Se reconoce cuando los vencimientos de corto plazo superan la caja más el crédito accesible en ese periodo, y, al mismo tiempo, los ingresos futuros bastarían bajo supuestos razonables de crecimiento. Se confunde con la insolvencia, que es otra cosa: un Estado cuyo servicio de la deuda supera de forma permanente lo que podría recaudar incluso con consentimiento pleno no está ilíquido, está insolvente.
 
-**Bloqueo del consentimiento.** Es la incapacidad de elevar la recaudación por falta de acuerdo con quienes pueden autorizar u obstruir los impuestos. *Definición operacional:* existencia de una brecha entre la recaudación efectiva y una estimación defendible de la recaudable, junto con intentos documentados de reforma derrotados por actores identificables. *Contraejemplo:* una sociedad devastada por una epidemia puede recaudar poco sin que nadie obstruya nada.
+**Bloqueo del consentimiento.** Es cuando el Estado podría recaudar más y no puede porque quienes deben autorizar los impuestos, o pueden obstruirlos, no están de acuerdo. Es como una comunidad de copropietarios que necesita arreglar el techo y no logra reunir los votos para subir los gastos comunes. Se reconoce por una brecha entre lo que se recauda y lo que razonablemente se podría recaudar, junto con intentos de reforma documentados y derrotados por actores identificables. No es lo mismo que recaudar poco por debilidad: una sociedad devastada por una epidemia puede aportar poco sin que nadie obstruya nada.
 
-**Legitimidad fiscal.** Es el grado en que contribuyentes y acreedores consideran aceptable la manera en que el Estado obtiene y gasta recursos. *Definición operacional:* se aproxima con evasión, resistencia fiscal registrada, primas de riesgo en el crédito o quejas sistemáticas en fuentes representativas. *Contraejemplo:* la ausencia de protesta contra un impuesto pequeño y mal cobrado no indica legitimidad alta.
+**Legitimidad fiscal.** Es cuánto aceptan contribuyentes y acreedores la manera en que el Estado obtiene y gasta el dinero. Es difícil de observar directamente, y se la rastrea por huellas: evasión, resistencia fiscal registrada, primas de riesgo en el crédito (el sobreprecio que piden los prestamistas para arriesgarse) o quejas sistemáticas en fuentes representativas. Una advertencia: que no haya protesta contra un impuesto pequeño y mal cobrado no significa que la legitimidad sea alta; puede que no valga la pena protestar.
 
-**Saldo primario.** Es la diferencia entre ingresos y gastos antes de intereses. *Definición operacional:* ingresos ordinarios menos gasto excluido el servicio de intereses, en la misma unidad monetaria y periodo. *Contraejemplo:* un superávit logrado vendiendo tierras de la Corona no es un superávit primario sostenible, porque agota el activo que lo genera.
+**Saldo primario.** Es lo que le queda al Estado después de pagar sus gastos corrientes, sin contar los intereses de la deuda: ingresos ordinarios menos gasto excluido el servicio de intereses. Sirve para ver si el Estado, antes de pagarle a los acreedores, genera un excedente que pueda destinarse a ellos. Un superávit conseguido vendiendo tierras de la Corona no cuenta como superávit primario sostenible, porque agota el activo que lo producía.
 
-**Expediente.** Es un recurso fiscal extraordinario que obtiene dinero presente a costa de ingresos, reputación o capacidad futuros. *Definición operacional:* venta de cargos, monopolios, anticipos de recaudación, alteraciones monetarias o impuestos de legalidad disputada. *Contraejemplo:* un impuesto nuevo aprobado por el procedimiento reconocido y destinado a servir deuda de largo plazo no es un expediente en este sentido, aunque sea impopular.
+**Expediente.** Es un recurso de emergencia que consigue dinero ahora a costa de ingresos, reputación o capacidad en el futuro: vender cargos, entregar monopolios, adelantar recaudaciones, alterar la moneda o cobrar impuestos de legalidad discutida. Es como pagar una deuda con otra tarjeta. Lo que lo distingue del endeudamiento ordinario es que gasta el dinero de mañana sin el consentimiento amplio que respalda la recaudación regular. Un impuesto nuevo aprobado por el procedimiento reconocido, y destinado a servir deuda de largo plazo, no es un expediente, aunque sea impopular.
 
 ## 📖 Desarrollo
 
@@ -86,24 +86,24 @@ El proceso tiene una forma reconocible. Aparece una brecha entre gasto e ingreso
 
 ```mermaid
 flowchart TD
-    A[Inflacion, guerra o patronazgo] --> B[Brecha entre gasto e ingreso]
-    B --> C[Expedientes sin consentimiento amplio]
-    C --> D[Mas servicio de deuda]
-    C --> E[Menos patrimonio y menos ingreso futuro]
-    C --> F[Menos legitimidad fiscal]
+    A["Inflación, guerra o patronazgo"] --> B["Brecha entre gasto e ingreso"]
+    B --> C["Expedientes sin consentimiento amplio"]
+    C --> D["Más servicio de deuda"]
+    C --> E["Menos patrimonio y menos ingreso futuro"]
+    C --> F["Menos legitimidad fiscal"]
     D --> B
     E --> B
-    D --> G[Acreedores exigen mayor tasa]
+    D --> G["Acreedores exigen mayor tasa"]
     G --> D
-    F --> H{Peticion de consentimiento}
+    F --> H{"¿Se pide consentimiento?"}
     G --> H
-    H -->|Elites cooperan| I[Reforma e ingresos nuevos]
-    H -->|Elites bloquean y exigen poder| J[Crisis constitucional]
-    J --> K[Menor capacidad coercitiva]
-    I --> L[Estres decrece]
+    H -->|"Las élites cooperan"| I["Reforma e ingresos nuevos"]
+    H -->|"Las élites bloquean y exigen poder"| J["Crisis constitucional"]
+    J --> K["Menor capacidad coercitiva"]
+    I --> L["El estrés disminuye"]
 ```
 
-El diagrama contiene dos bucles de refuerzo, el del servicio de la deuda y el de la tasa exigida por los acreedores, y un nodo de bifurcación. Ese nodo conecta el componente fiscal con el de élites de [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md). Con élites relativamente unidas, la petición de consentimiento puede terminar en reforma. Con élites fracturadas, la misma petición abre una disputa sobre quién gobierna. La interacción multiplicativa propuesta en [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md) encuentra aquí su justificación más clara.
+Sigue el diagrama desde arriba: algo abre una brecha entre lo que se gasta y lo que se cobra; el gobierno la tapa con expedientes; cada expediente agrava la brecha o la desconfianza; y al final hay que pedir consentimiento, con dos desenlaces posibles. El diagrama contiene dos bucles de refuerzo, el del servicio de la deuda y el de la tasa exigida por los acreedores, y un nodo de bifurcación. Ese nodo conecta el componente fiscal con el de élites de [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md). Con élites relativamente unidas, la petición de consentimiento puede terminar en reforma. Con élites fracturadas, la misma petición abre una disputa sobre quién gobierna. La interacción multiplicativa propuesta en [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md) encuentra aquí su justificación más clara.
 
 Falta un eslabón: la coerción. Un Estado que puede pagar a su ejército sobrevive a mucha impopularidad. Cuando la tropa no cobra o duda de a quién obedecer, el costo de desafiar al gobierno cae de golpe. Parte de lo que distingue una crisis fiscal grave de una revolución ocurre en ese punto.
 
@@ -123,7 +123,7 @@ $$
 
 La lectura es inmediata. Si la tasa supera al crecimiento, hace falta un superávit proporcional a la deuda solo para que la razón no suba. Dos puntos adicionales de interés sobre una deuda grande pueden exigir un esfuerzo fiscal que ningún acuerdo político disponible entregue.
 
-Ahora bien, para un Estado moderno temprano el denominador relevante suele ser el ingreso fiscal, porque el producto era desconocido para los contemporáneos y la capacidad de extraer fracciones de él era precisamente lo disputado. La razón entre servicio e ingresos es por eso el indicador más informativo. Hacia 1788 el servicio de la deuda absorbía aproximadamente la mitad del gasto de la monarquía francesa, con diferencias entre reconstrucciones según qué se cuente. El servicio británico después de 1783 representaba también una fracción muy alta, del orden de la mitad o más del gasto en tiempo de paz. **Las dos cifras eran comparables; la diferencia estaba en la capacidad de elevar ingresos y en el precio al que se renovaba el crédito.** François Velde y Thomas Sargent han analizado la situación fiscal francesa en esos términos, incluyendo la credibilidad y las opciones de repudio, inflación y reforma (Sargent y Velde, 1995), y Eugene White estudió la economía política de esas finanzas entre 1770 y 1815 (White, 1995).
+Una aclaración sobre qué dividir entre qué. Para un Estado moderno temprano el denominador relevante suele ser el ingreso fiscal, porque el producto era desconocido para los contemporáneos y la capacidad de extraer fracciones de él era precisamente lo disputado. La razón entre servicio de la deuda (lo que se paga al año por intereses y devolución del capital) e ingresos es por eso el indicador más informativo. Hacia 1788 el servicio de la deuda absorbía aproximadamente la mitad del gasto de la monarquía francesa, con diferencias entre reconstrucciones según qué se cuente. El servicio británico después de 1783 representaba también una fracción muy alta, del orden de la mitad o más del gasto en tiempo de paz. **Las dos cifras eran comparables; la diferencia estaba en la capacidad de elevar ingresos y en el precio al que se renovaba el crédito.** François Velde y Thomas Sargent han analizado la situación fiscal francesa en esos términos, incluyendo la credibilidad y las opciones de repudio (declarar que la deuda no se pagará), inflación y reforma (Sargent y Velde, 1995), y Eugene White estudió la economía política de esas finanzas entre 1770 y 1815 (White, 1995).
 
 Para el componente de legitimidad las opciones son peores. Se han usado primas de riesgo, resistencia fiscal registrada, frecuencia de conflictos con asambleas y, en aplicaciones contemporáneas, encuestas de confianza en el gobierno. Cada una mide algo distinto: la prima de riesgo recoge la opinión de acreedores, la resistencia fiscal la de contribuyentes con capacidad de resistir y el conflicto parlamentario la de élites representadas. Un índice que las promedie debe decir qué teoría justifica la mezcla. [C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md) vuelve sobre esto.
 
@@ -151,7 +151,7 @@ Un diseño capaz de arbitrar necesita variación independiente en las tres: Esta
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C046](../../assets/diagramas/clases/C046-ejemplo.svg)
+![Gráfico de mariposa: dos coronas ficticias con 80 % de deuda sobre producto difieren en intereses sobre ingresos (20 % y 53 %) y en vencimientos (25 % y 222 %).](../../assets/diagramas/clases/C046-ejemplo.svg)
 
 Dos coronas **ficticias**, Albión Sintética y Galia Sintética, tienen economías del mismo tamaño, 1.000 unidades, y la misma deuda, 800 unidades. Todas las cifras son inventadas y están elegidas para aislar tres diferencias: recaudación, tasa de interés y estructura de vencimientos.
 
@@ -223,17 +223,13 @@ Dos ejercicios de extensión. Primero, cambia solo la estructura de vencimientos
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que las crisis de 1640 en Inglaterra y de 1787-1789 en Francia fueron precedidas por problemas fiscales que obligaron a la Corona a solicitar consentimiento, y que esa solicitud abrió el proceso político que terminó en ruptura. La secuencia está documentada y la aceptan historiadores de orientaciones muy distintas.
+Hay dos cosas que se pueden afirmar con mucha confianza. La primera es que las crisis de 1640 en Inglaterra y de 1787-1789 en Francia fueron precedidas por problemas fiscales que obligaron a la Corona a solicitar consentimiento, y que esa solicitud abrió el proceso político que terminó en ruptura. La secuencia está documentada y la aceptan historiadores de orientaciones muy distintas. La segunda es que el nivel de deuda por sí solo ordena mal los casos: la comparación anglo-francesa del siglo XVIII basta para mostrarlo, y la historia larga de los impagos soberanos enseña que hay Estados que dejan de pagar con deudas moderadas y otros que sostienen deudas enormes.
 
-**Sostiene con firmeza también** que el nivel de deuda por sí solo ordena mal los casos. La comparación anglo-francesa del siglo XVIII basta para mostrarlo, y la historia larga de los impagos soberanos enseña que hay Estados que dejan de pagar con deudas moderadas y otros que sostienen deudas enormes.
+Con menos firmeza, pero con respaldo importante, la credibilidad institucional explica parte de la diferencia de costos de financiamiento. La tesis de North y Weingast (1989) ha recibido críticas serias sobre el calendario y sobre el peso relativo de la capacidad administrativa, y la línea de Brewer (1989) sugiere que, sin una maquinaria recaudadora eficaz, la credibilidad formal habría valido poco.
 
-**Sostiene moderadamente** que la credibilidad institucional explica una parte de la diferencia de costos de financiamiento. La tesis de North y Weingast (1989) ha recibido críticas serias sobre el calendario y sobre el peso relativo de la capacidad administrativa, y la línea de Brewer (1989) sugiere que sin una maquinaria recaudadora eficaz la credibilidad formal habría valido poco.
+Lo discutido es sobre todo el origen del estrés. Que la inflación asociada al crecimiento de la población erosionara ingresos rígidos es plausible para la Inglaterra de los primeros Estuardo. Que ese canal domine sobre la guerra y sobre la inflación de origen monetario está lejos de haberse demostrado, y la objeción bélico-institucional, en su versión fuerte, dice que se puede predecir qué monarquías quebraron conociendo sus guerras y sus reglas de consentimiento, sin consultar ninguna serie de población. Se discute también cómo medir la legitimidad. Con frecuencia se infiere de la propia resistencia que se quiere explicar, lo que produce circularidad: un término de desconfianza que sube porque hubo conflicto no puede usarse después para explicar ese conflicto.
 
-**Es materia de debate** la raíz demográfica del estrés. Que la inflación asociada al crecimiento de la población erosionara ingresos rígidos es plausible para la Inglaterra de los primeros Estuardo. Que ese canal domine sobre la guerra y sobre la inflación de origen monetario está lejos de haberse demostrado. En su versión fuerte, la objeción bélico-institucional dice que se puede predecir qué monarquías quebraron conociendo sus guerras y sus reglas de consentimiento, sin consultar ninguna serie de población.
-
-**Es materia de debate asimismo** la medición de la legitimidad. Con frecuencia se infiere de la propia resistencia que se quiere explicar, lo que produce circularidad. Un término de desconfianza que sube porque hubo conflicto no puede usarse después para explicar el conflicto.
-
-**No sostiene** que exista un umbral universal de deuda o de servicio a partir del cual un Estado colapsa. No sostiene que la austeridad reduzca el estrés estructural, ya que comprimir el gasto puede elevar el potencial de movilización popular de [C044](../B08-teoria-estructural-demografica/C044-potencial-de-movilizacion-popular.md) o expulsar clientelas de élite. Tampoco sostiene que impago y ruptura política sean el mismo evento: la monarquía hispánica suspendió pagos repetidas veces entre mediados del siglo XVI y mediados del XVII y siguió existiendo.
+Y hay cosas que no se pueden decir. No existe un umbral universal de deuda o de servicio a partir del cual un Estado colapsa. Tampoco se sigue que la austeridad reduzca el estrés estructural, porque comprimir el gasto puede elevar el potencial de movilización popular de [C044](../B08-teoria-estructural-demografica/C044-potencial-de-movilizacion-popular.md) o expulsar clientelas de élite. Y el impago no equivale a la ruptura política: la monarquía hispánica suspendió pagos repetidas veces entre mediados del siglo XVI y mediados del XVII y siguió existiendo.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -245,7 +241,7 @@ La comparación regional añade el factor bélico por contraste. Miguel Ángel C
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): memorándum al ministro.** Cada pareja asume el papel de asesora de un ministro de Hacienda en un país latinoamericano y en un año elegidos entre tres opciones: Chile 1930, México 1861 o Perú 1875. Con literatura secundaria debe producir dos páginas: estimación aproximada de ingresos, servicio y vencimientos, con fuente para cada cifra o la marca «no disponible»; diagnóstico entre insolvencia, iliquidez y bloqueo, ordenados; dos medidas posibles y el actor que vetaría cada una; y un recuadro final titulado «Qué diría el diagnóstico rival». Está prohibido usar información posterior al año elegido en el cuerpo del memorándum; puede usarse en un apéndice de evaluación.
+**Taller: memorándum al ministro.** Ponte en el papel de asesora o asesor de un ministro de Hacienda, en un país latinoamericano y un año elegidos entre tres opciones: Chile 1930, México 1861 o Perú 1875. Con literatura secundaria, escribe dos páginas con: estimación aproximada de ingresos, servicio y vencimientos, con fuente para cada cifra o la marca «no disponible»; diagnóstico entre insolvencia, iliquidez y bloqueo, ordenados; dos medidas posibles y el actor que vetaría cada una; y un recuadro final titulado «Qué diría el diagnóstico rival». No uses información posterior al año elegido en el cuerpo del memorándum; puede ir en un apéndice de evaluación. Si lo haces con otras personas, que una defienda el diagnóstico y otra el del rival.
 
 **Ejercicio 1 (básico).** Un Estado recauda 250, paga 75 en intereses y tiene deuda de 1.250. Calcula servicio de intereses sobre ingresos, deuda sobre ingresos y tasa media.
 
@@ -308,7 +304,7 @@ Unidad: Estado-década. Resultado: inicio de crisis fiscal con regla externa (su
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que debes explicarle a un ministro por qué mirar solo la deuda sobre producto lo llevaría a decidir mal. Antes de redactarlo, responde estas preguntas sin mirar la clase:
 
 1. ¿Por qué Gran Bretaña pudo sostener en la década de 1780 una deuda proporcionalmente mayor que la francesa?
 2. ¿De qué manera puede una crisis de liquidez convertirse en una de solvencia?

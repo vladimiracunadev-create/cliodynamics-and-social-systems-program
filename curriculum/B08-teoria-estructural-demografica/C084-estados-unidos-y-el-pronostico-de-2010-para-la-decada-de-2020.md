@@ -11,7 +11,7 @@
 > **Bloque:** [B08 · Teoría estructural-demográfica](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — la inestabilidad aumentó en la dirección anunciada en 2010, pero la formulación admitía márgenes amplios, la evaluación principal fue hecha por el propio autor con un colaborador y un solo acierto no identifica el mecanismo.
 
-![Mapa de la clase C084](../../assets/diagramas/clases/C084.svg)
+![Documento anotado con la frase central del pronóstico de Turchin de 2010: tiene dirección, horizonte y población; la variable es ambigua y faltan magnitud y probabilidad.](../../assets/diagramas/clases/C084.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,11 +37,11 @@ El contraste con el caso conductor del bloque es instructivo. Sobre Inglaterra e
 
 ## 🎯 Propósito
 
-En febrero de 2010, *Nature* publicó una carta breve de Peter Turchin titulada «Political instability may be a contributor in the coming decade». Advertía que la década siguiente sería probablemente un periodo de inestabilidad creciente en Estados Unidos y Europa occidental, y apoyaba la advertencia en indicadores estructural-demográficos: salarios estancados, brecha creciente de riqueza, sobreproducción de jóvenes con títulos avanzados y deuda pública en aumento (Turchin, 2010). Diez años más tarde, con protestas masivas en 2020 y el asalto al Capitolio el 6 de enero de 2021, la carta se había convertido en la pieza de evidencia más citada a favor de la cliodinámica.
+Las tres preguntas del caso de apertura, la probabilidad que le habrías dado en enero de 2010, lo que la habría refutado y cuánto debías a la teoría, son las mismas que cualquiera debería hacerle a un pronóstico. En febrero de 2010, *Nature* publicó una carta breve de Peter Turchin, «Political instability may be a contributor in the coming decade». Advertía que la década siguiente sería probablemente un periodo de inestabilidad creciente en Estados Unidos y Europa occidental, y apoyaba la advertencia en indicadores estructural-demográficos: salarios estancados, brecha creciente de riqueza, sobreproducción de jóvenes con títulos avanzados y deuda pública en aumento (Turchin, 2010). Diez años después, con protestas masivas en 2020 y el asalto al Capitolio el 6 de enero de 2021, la carta se había convertido en la pieza de evidencia más citada a favor de la cliodinámica.
 
-Es un caso excepcional para un curso, porque es raro que una teoría histórica ponga algo por escrito antes de que ocurra. También es un caso peligroso, porque el desenlace fue tan visible que invita a saltarse las preguntas que habría que hacerle a cualquier pronóstico: qué se predijo exactamente, con qué probabilidad, contra qué alternativa, medido por quién y con qué datos.
+Es un caso excepcional para un curso, porque rara vez una teoría histórica pone algo por escrito antes de que ocurra. También es peligroso, porque el desenlace fue tan visible que invita a saltarse lo que habría que preguntarle a cualquier pronóstico: qué se predijo exactamente, con qué probabilidad, contra qué alternativa, medido por quién y con qué datos.
 
-La decisión de investigación que esta clase habilita es: **evaluar un pronóstico sociopolítico ya vencido con un procedimiento que habría podido darle mala nota, y redactar uno nuevo de forma que su evaluación futura no dependa de la buena voluntad del evaluador**. Trabajaremos con el texto de 2010, con la evaluación retrospectiva publicada en 2020, con reglas de puntuación y con una simulación sobre el papel del punto de partida. La clase cierra el recorrido del bloque: teoría, componentes, índices, críticas, ciclos y redistribución se encuentran aquí con un resultado.
+En esta clase vas a evaluar un pronóstico ya vencido con un procedimiento que habría podido darle mala nota, y vas a redactar uno nuevo de manera que su evaluación futura no dependa de la buena voluntad del evaluador. Trabajarás con el texto de 2010, con la evaluación retrospectiva publicada en 2020, con reglas de puntuación y con una simulación sobre el papel del punto de partida. La clase cierra el recorrido del bloque: la teoría, sus componentes, los índices, las críticas, los ciclos y la redistribución se encuentran aquí con un resultado.
 
 ## 📋 Resultados de aprendizaje
 
@@ -59,17 +59,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Criterio de resolución.** Es la regla que determina, llegada la fecha, si un pronóstico se cumplió. *Definición operacional:* fuente de datos, variable, umbral, fecha de corte y tratamiento de revisiones, fijados al emitir el pronóstico. *Contraejemplo:* «habrá mayor turbulencia política» no tiene criterio de resolución, porque casi cualquier década ofrece material para declararlo cumplido.
+**Criterio de resolución.** Es la regla que, llegada la fecha, dice si el pronóstico se cumplió o no. Se escribe al emitir el pronóstico e incluye la fuente de datos, la variable, el umbral, la fecha de corte y qué hacer si la fuente se revisa. «Habrá mayor turbulencia política» no tiene criterio de resolución: casi cualquier década ofrece material para declararlo cumplido.
 
-**Línea de base.** Es el pronóstico que emitiría una regla simple sin usar la teoría evaluada. *Definición operacional:* tasa histórica del evento, persistencia del valor actual o reversión hacia la media de largo plazo, calculadas con información disponible en la fecha de emisión. *Contraejemplo:* comparar el pronóstico contra «no saber nada» cuando existía una regla trivial mejor infla su mérito.
+**Línea de base.** Es lo que pronosticaría una regla simple, sin usar la teoría que se evalúa. Sirve para saber si acertar fue mérito de la teoría o habría salido gratis. Las más usadas son la tasa histórica del evento, la persistencia (que mañana sea igual que hoy) y la reversión hacia la media de largo plazo, siempre calculadas con la información disponible el día en que se emitió el pronóstico. Compararse con «no saber nada», cuando existía una regla trivial mejor, infla el mérito.
 
-**Calibración.** Es la concordancia entre probabilidades anunciadas y frecuencias observadas. *Definición operacional:* entre todos los eventos a los que se asignó cerca de 70 %, ocurrió cerca del 70 %. *Contraejemplo:* un pronosticador que acertó una vez diciendo 95 % no ha demostrado estar calibrado; la propiedad se predica de series de pronósticos.
+**Calibración.** Es que las probabilidades anunciadas coincidan con las frecuencias reales. Si dijiste «70 %» en cien ocasiones, debería haber ocurrido en cerca de setenta. Por eso es una propiedad de una serie de pronósticos y no de uno solo: quien acertó una vez diciendo 95 % no ha demostrado estar calibrado.
 
-**Acierto direccional.** Es la coincidencia entre el signo anunciado del cambio y el signo observado. *Definición operacional:* valor de la variable en la ventana final mayor que en la ventana de referencia, ambas definidas antes. *Contraejemplo:* si la ventana de referencia se elige después, por ejemplo el año más tranquilo disponible, el acierto puede ser un producto de la elección.
+**Acierto direccional.** Es acertar el signo del cambio: dijiste que subiría y subió. Se comprueba comparando el valor de la variable en una ventana final con el de una ventana de referencia, ambas definidas antes. Cuidado con elegir la ventana de referencia después, por ejemplo el año más tranquilo que haya, porque entonces el acierto puede ser producto de la elección.
 
-**Indicador de tensión política.** Es el índice compuesto que combina potencial de movilización popular, competencia de élites y estrés fiscal. *Definición operacional:* la función, series y normalización con que se calcula, suficientes para que un tercero lo reproduzca; véase [C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md). *Contraejemplo:* una curva publicada sin datos ni código puede mirarse y no puede auditarse.
+**Indicador de tensión política.** Es el índice compuesto que combina potencial de movilización popular, competencia de élites y estrés fiscal. Para ser algo más que un dibujo, debe poder reproducirse: la función, las series y la normalización con que se calcula tienen que estar a disposición de un tercero (véase [C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md)). Una curva publicada sin datos ni código se puede mirar, pero no auditar.
 
-**Confirmación del mecanismo.** Es el apoyo que recibe la explicación causal, distinto del que recibe la predicción. *Definición operacional:* los componentes se movieron como la teoría decía, con el orden temporal predicho, y las rivales asignaban menor probabilidad a lo observado. *Contraejemplo:* que haya subido la protesta por un choque sanitario sin precedente puede cumplir la predicción y aportar poco al mecanismo.
+**Confirmación del mecanismo.** Es el apoyo que recibe la explicación causal, que es distinto del que recibe la predicción. Se necesita que los componentes se movieran como decía la teoría, en el orden temporal predicho, y que las rivales hubieran dado menos probabilidad a lo observado. Una protesta que sube por un choque sanitario sin precedente puede cumplir la predicción y aportar poco al mecanismo.
 
 ## 📖 Desarrollo
 
@@ -85,29 +85,29 @@ La versión estadounidense de la TED, desarrollada por extenso en *Ages of Disco
 
 ```mermaid
 flowchart TD
-    A[Desde fines de los 70: cae el salario relativo] --> B[Potencial de movilizacion popular]
-    A --> C[Sube el ingreso de la cima]
-    C --> D[Mas aspirantes con credenciales y fortunas]
-    D --> E[Competencia intraelite y polarizacion]
-    F[Deuda publica en alza y confianza en baja] --> G[Estres estatal]
-    B --> H[Indicador de tension politica]
+    A["Desde fines de los 70: cae el salario relativo"] --> B["Potencial de movilización popular"]
+    A --> C["Sube el ingreso de la cima"]
+    C --> D["Más aspirantes con credenciales y fortunas"]
+    D --> E["Competencia dentro de la élite y polarización"]
+    F["Deuda pública en alza y confianza en baja"] --> G["Estrés estatal"]
+    B --> H["Indicador de tensión política"]
     E --> H
     G --> H
-    H --> I[Pronostico 2010: inestabilidad creciente en la decada]
-    J[Choques de corto plazo: pandemia, casos de violencia policial, elecciones] --> K[Episodios observados 2020-2021]
-    I -.->|fija riesgo de fondo| K
-    L[Rivales: polarizacion, redes sociales, reaccion cultural] -.-> K
+    H --> I["Pronóstico 2010: inestabilidad creciente en la década"]
+    J["Choques de corto plazo: pandemia, casos de violencia policial, elecciones"] --> K["Episodios observados 2020-2021"]
+    I -.->|"fija el riesgo de fondo"| K
+    L["Rivales: polarización, redes sociales, reacción cultural"] -.-> K
 ```
 
-El diagrama separa con líneas punteadas lo que la teoría no produce por sí sola. El pronóstico fija, en el mejor caso, un riesgo de fondo. Los episodios concretos pasan por choques de corto plazo y son compatibles con mecanismos rivales: polarización partidista con causas propias, cambios en la tecnología de comunicación, reacción cultural a la diversificación demográfica. Parte de esos rivales puede reinterpretarse como consecuencia de la competencia de élites. Cuando esa reinterpretación se hace después del hecho, no añade apoyo a la teoría.
+Léelo de izquierda a derecha: los tres componentes alimentan el indicador, y el indicador sustenta el pronóstico. El diagrama separa con líneas punteadas lo que la teoría no produce por sí sola. El pronóstico fija, en el mejor caso, un riesgo de fondo. Los episodios concretos pasan por choques de corto plazo y son compatibles con mecanismos rivales: polarización partidista con causas propias, cambios en la tecnología de comunicación, reacción cultural a la diversificación demográfica. Parte de esos rivales puede reinterpretarse como consecuencia de la competencia de élites. Cuando esa reinterpretación se hace después del hecho, no añade apoyo a la teoría.
 
 ### Medición: la evaluación retrospectiva
 
-En 2020, Turchin y Andrey Korotayev publicaron en *PLOS ONE* una evaluación del pronóstico (Turchin y Korotayev, 2020). Usaron el Cross-National Time-Series Data Archive, una base de eventos de uso extendido, y examinaron indicadores como manifestaciones antigubernamentales y disturbios para Estados Unidos, el Reino Unido y varios países grandes de Europa occidental. Informan que esas medidas aumentaron con fuerza durante la década de 2010 en los países estudiados, y subrayan que el pronóstico no era una extrapolación de la tendencia inmediata, porque en los años previos a 2010 varias de esas series venían a la baja.
+En 2020, Turchin y Andrey Korotayev publicaron en *PLOS ONE* una evaluación del pronóstico (Turchin y Korotayev, 2020). Usaron el Cross-National Time-Series Data Archive, una base de eventos de uso extendido (se construye a partir de prensa y registra, año por año y país por país, manifestaciones, disturbios y otros sucesos), y examinaron indicadores como manifestaciones antigubernamentales y disturbios para Estados Unidos, el Reino Unido y varios países grandes de Europa occidental. Informan que esas medidas aumentaron con fuerza durante la década de 2010 en los países estudiados, y subrayan que el pronóstico no era una extrapolación de la tendencia inmediata, porque en los años previos a 2010 varias de esas series venían a la baja.
 
 El ejercicio tiene méritos claros. Se hizo, cosa poco habitual. Usó una fuente externa a los autores. Y el argumento sobre la tendencia previa es pertinente: una regla de persistencia ingenua no habría anunciado un aumento.
 
-Un árbitro pediría, además, seis cosas. Primero, **independencia**: la evaluación fue realizada por el autor del pronóstico con un colaborador cercano al programa, y la elección de variables y ventanas después de conocer la década es un grado de libertad. Segundo, **cobertura mediática**: las bases de eventos construidas a partir de prensa son sensibles a cambios en la producción y digitalización de noticias, que fueron grandes en ese periodo. Tercero, **pluralidad de medidas**: manifestaciones, disturbios, violencia política letal, terrorismo doméstico y crisis constitucionales no tienen por qué moverse juntos, y conviene informar todas. Cuarto, **línea de base de reversión**: si las series partían de niveles bajos para su historia, un aumento tenía probabilidad alta por razones puramente estadísticas. Quinto, **casos de control**: cuánto aumentó la protesta en países donde los indicadores estructurales no anunciaban tensión, porque la década de 2010 fue de movilización elevada en muchas regiones del mundo. Sexto, **el índice mismo**: acertar en la dirección de la inestabilidad no valida la curva del indicador de tensión salvo que se muestre que sus variaciones entre países o subperiodos ordenan las variaciones de la inestabilidad.
+Un árbitro pediría, además, seis cosas. Primero, **independencia**: la evaluación fue realizada por el autor del pronóstico con un colaborador cercano al programa, y la elección de variables y ventanas después de conocer la década es un grado de libertad. Segundo, **cobertura mediática**: las bases de eventos construidas a partir de prensa son sensibles a cambios en la producción y digitalización de noticias, que fueron grandes en ese periodo. Tercero, **pluralidad de medidas**: manifestaciones, disturbios, violencia política letal, terrorismo doméstico y crisis constitucionales no tienen por qué moverse juntos, y conviene informar todas. Cuarto, **línea de base de reversión** (la tendencia de una serie a volver hacia su promedio de largo plazo): si las series partían de niveles bajos para su historia, un aumento tenía probabilidad alta por razones puramente estadísticas. Quinto, **casos de control**: cuánto aumentó la protesta en países donde los indicadores estructurales no anunciaban tensión, porque la década de 2010 fue de movilización elevada en muchas regiones del mundo. Sexto, **el índice mismo**: acertar en la dirección de la inestabilidad no valida la curva del indicador de tensión salvo que se muestre que sus variaciones entre países o subperiodos ordenan las variaciones de la inestabilidad.
 
 ### Variantes: qué cuenta como «acertó»
 
@@ -135,7 +135,7 @@ La tercera es el **techo de predictibilidad**. Incluso en la predicción de conf
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C084](../../assets/diagramas/clases/C084-ejemplo.svg)
+![Recta con el puntaje de Brier de cuatro pronosticadores ficticios: reversión a la media 0,079, estructural 0,136, tasa histórica 0,210 y persistencia 0,390.](../../assets/diagramas/clases/C084-ejemplo.svg)
 
 Construiremos un torneo **ficticio** para aprender a puntuar. Cuatro pronosticadores asignan, al comienzo de una década, la probabilidad de que la protesta antigubernamental aumente en cada uno de ocho países sintéticos. Las probabilidades y los resultados son inventados; ninguna cifra corresponde a Turchin ni a países reales.
 
@@ -222,17 +222,13 @@ Como extensión, sustituye el proceso por una sinusoide de periodo cinco década
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que el pronóstico fue emitido y publicado antes de los hechos, en una revista de alta visibilidad, con dirección y horizonte reconocibles (Turchin, 2010). En un campo donde la mayor parte del ajuste es retrospectivo, esto es un activo real.
+Hay dos cosas firmes. El pronóstico fue emitido y publicado antes de los hechos, en una revista de alta visibilidad, con dirección y horizonte reconocibles (Turchin, 2010), y en un campo donde casi todo el ajuste es retrospectivo eso es un activo real. Y varias medidas de protesta y disturbios en Estados Unidos fueron marcadamente más altas hacia el final de la década que a su comienzo o que en la década anterior: Turchin y Korotayev (2020) lo documentan con una base externa, y el dato es congruente con lo ampliamente registrado sobre 2020.
 
-**Sostiene con firmeza también** que varias medidas de protesta y disturbios en Estados Unidos fueron marcadamente más altas hacia el final de la década que a su comienzo o en la década anterior. Turchin y Korotayev (2020) lo documentan con una base externa, y el dato es congruente con lo ampliamente registrado sobre 2020.
+Con menos seguridad, el pronóstico contenía información no trivial: no se seguía de extrapolar la tendencia inmediata. Falta cuantificar cuánto se seguía de reglas simples alternativas, como la reversión desde niveles bajos, el antecedente de una crisis financiera grave o una tendencia de polarización ya visible en 2010.
 
-**Sostiene moderadamente** que el pronóstico contenía información no trivial. No se seguía de extrapolar la tendencia inmediata. Queda por cuantificar cuánto se seguía de reglas simples alternativas: reversión desde niveles bajos, el antecedente de una crisis financiera grave o la existencia de una tendencia de polarización ya visible en 2010.
+La discusión empieza al preguntar si el acierto valida la teoría estructural-demográfica. La objeción, en su versión fuerte, dice que se evaluó una proposición direccional y amplia en una década que resultó de movilización elevada en buena parte del mundo, incluidos países con perfiles estructurales muy distintos; una predicción que muchas teorías habrían hecho, o que un choque global habría cumplido por ellas, discrimina poco. La defensa, en su versión fuerte, responde que la teoría dio *razones* específicas antes de los hechos y que los componentes señalados siguieron deteriorándose. Se discute también la localización de un máximo en torno a 2020 y la existencia de un componente regular de cincuenta años: la serie estadounidense contiene muy pocas oscilaciones de esa longitud, con los problemas estadísticos de [C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md).
 
-**Es materia de debate** que el acierto valide la teoría estructural-demográfica. La versión fuerte de la objeción: se evaluó una proposición direccional, amplia, en una década que resultó ser de movilización elevada en buena parte del mundo, incluidos países con perfiles estructurales muy distintos. Una predicción que muchas teorías habrían hecho, o que un choque global habría cumplido por ellas, discrimina poco. La versión fuerte de la defensa: la teoría dio *razones* específicas antes de los hechos, y los componentes que señaló continuaron deteriorándose.
-
-**Es materia de debate asimismo** la localización de un máximo en torno a 2020 y la existencia de un componente regular de cincuenta años. La serie estadounidense contiene muy pocas oscilaciones de esa longitud, con los problemas estadísticos discutidos en [C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md).
-
-**No sostiene** que la violencia política siga un calendario, que el indicador de tensión permita estimar la probabilidad de una guerra civil en Estados Unidos, ni que el episodio autorice pronósticos de fecha para otros países. Tampoco sostiene que el pronóstico haya fracasado porque su autor lo evaluó o porque fuera poco preciso: la falta de precisión reduce cuánto puede aprenderse de él, lo que es distinto de mostrar que era falso.
+Lo que no se puede concluir es que la violencia política siga un calendario, que el indicador de tensión permita estimar la probabilidad de una guerra civil en Estados Unidos, ni que el episodio autorice pronósticos de fecha para otros países. Tampoco se puede decir que el pronóstico haya fracasado porque su autor lo evaluó o porque fuera poco preciso: la falta de precisión reduce cuánto puede aprenderse de él, lo que es distinto de mostrar que era falso.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -246,7 +242,7 @@ Para la región hay además una advertencia sobre datos. Las bases internacional
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de cuatro): el sobre cerrado.** Cada grupo redacta un pronóstico estructural-demográfico a cinco años para un país latinoamericano. El documento, de dos páginas, debe contener: variable de resultado con fuente y umbral; probabilidad numérica; componentes medidos hoy, con fuentes; probabilidad que asignarían tres líneas de base (tasa histórica, persistencia y reversión); la predicción de una teoría rival; regla de resolución, incluido qué hacer si la fuente deja de publicarse; y una cláusula sobre reflexividad. Se intercambia con otro grupo, que actúa como árbitro de resolución e inventa tres desenlaces ambiguos para comprobar si el texto permite decidirlos. Los documentos revisados se depositan con fecha en el repositorio del curso.
+**Taller: el sobre cerrado.** Redacta un pronóstico estructural-demográfico a cinco años para un país latinoamericano. El documento, de dos páginas, debe contener: variable de resultado con fuente y umbral; probabilidad numérica; componentes medidos hoy, con fuentes; probabilidad que asignarían tres líneas de base (tasa histórica, persistencia y reversión); la predicción de una teoría rival; regla de resolución, incluido qué hacer si la fuente deja de publicarse; y una cláusula sobre reflexividad. Después deja pasar unos días y ponte en el papel de árbitro: inventa tres desenlaces ambiguos para comprobar si tu texto permite decidirlos, y reescribe lo que haga falta. Guarda el documento revisado con fecha, por ejemplo en el repositorio del curso. Si lo haces con otras personas, intercambien los documentos para que el árbitro sea alguien que no los escribió.
 
 **Ejercicio 1 (básico).** Descompón en población, variable, dirección, magnitud, horizonte y probabilidad la frase: «Es muy posible que en los próximos años Europa oriental viva convulsiones importantes». Indica qué falta.
 
@@ -309,10 +305,10 @@ Primer problema: es condicional a una intervención cuya ocurrencia es endógena
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que alguien afirma «la teoría lo predijo en 2010, así que funciona». Escribe tu respuesta sin mirar la clase, apoyándote en estas preguntas:
 
 1. ¿Qué elementos de un pronóstico evaluable tenía la carta de 2010 y cuáles le faltaban?
-2. ¿Qué muestra la evaluación de Turchin y Korotayev y qué tres cosas pediría un árbitro?
+2. ¿Qué muestra la evaluación de Turchin y Korotayev y qué pediría un árbitro para darla por sólida?
 3. ¿Por qué la reversión a la media es una línea de base más exigente que la persistencia en este caso?
 4. ¿Qué diferencia hay entre los niveles direccional, comparativo y causal de la afirmación «acertó»?
 5. ¿Cómo complica la reflexividad la evaluación y qué diseño la mitiga?

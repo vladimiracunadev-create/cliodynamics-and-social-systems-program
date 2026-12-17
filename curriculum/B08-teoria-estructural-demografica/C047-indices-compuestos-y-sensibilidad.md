@@ -11,7 +11,7 @@
 > **Bloque:** [B08 · Teoría estructural-demográfica](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — la construcción de indicadores compuestos y el análisis de incertidumbre y sensibilidad son técnicas establecidas y documentadas; lo discutible es la validez de cada índice concreto al que se apliquen.
 
-![Mapa de la clase C047](../../assets/diagramas/clases/C047.svg)
+![Árbol de decisiones que se bifurca desde unas mismas series hasta tres curvas esquemáticas de tensión con máximos en momentos distintos.](../../assets/diagramas/clases/C047.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,13 +37,13 @@ La discrepancia es el objeto de esta clase. La pregunta productiva deja de ser c
 
 ## 🎯 Propósito
 
-Las tres clases anteriores construyeron los componentes de la teoría estructural-demográfica: potencial de movilización popular, competencia de élites y estrés fiscal. Esta se ocupa del momento en que alguien los junta en un solo número, dibuja una curva que sube antes de una revolución y la muestra en una conferencia.
+Tu apuesta sobre qué decisión pesó más entre los dos equipos es una buena puerta de entrada a este problema: ocurre cada vez que alguien junta varias series en un solo número. Las tres clases anteriores construyeron los componentes de la teoría estructural-demográfica, la presión popular, la competencia de élites y el estrés fiscal. Esta se ocupa del momento en que alguien los reúne en una curva que sube antes de una revolución y la muestra en una conferencia.
 
-Ese momento es peligroso por una razón técnica. Entre las series originales y la curva final hay una cadena de decisiones: qué indicadores entran, cómo se rellenan los años faltantes, cómo se llevan a una escala común, qué año sirve de base, qué pesos recibe cada uno, cómo se agregan y cómo se suaviza el resultado. Cada eslabón admite varias opciones defendibles. Con siete decisiones y tres opciones por decisión hay 2.187 índices posibles, todos presentables con un párrafo de justificación. Si se informa uno solo, el lector no puede saber si ve un hecho sobre la historia o un hecho sobre la elección.
+Ese momento es delicado porque, entre las series originales y la curva final, hay una cadena de decisiones: qué indicadores entran, cómo se rellenan los años sin datos, cómo se llevan variables en unidades distintas a una escala común, qué año sirve de base, qué peso recibe cada una, cómo se combinan y cómo se suaviza el resultado. Cada eslabón admite varias opciones defendibles. Con siete decisiones y tres opciones por decisión hay 3⁷ = 2.187 índices posibles, y todos se pueden presentar con un párrafo de justificación. Si se informa solo uno, el lector no sabe si está viendo un hecho sobre la historia o un hecho sobre la elección.
 
-La decisión de investigación que esta clase habilita es: **publicar un índice compuesto junto con la evidencia de cuánto dependen sus conclusiones de las decisiones con que fue construido, e identificar qué decisión concentra esa dependencia**. Las herramientas son conocidas: normalización explícita, comparación de reglas de agregación, análisis de incertidumbre por muestreo del espacio de especificaciones y análisis de sensibilidad para atribuir la variación a sus fuentes.
+Aprenderás a publicar un índice junto con la evidencia de cuánto dependen sus conclusiones de cómo fue construido, y a señalar qué decisión concentra esa dependencia. Las herramientas son conocidas: normalizar de forma explícita, comparar reglas de combinación, recorrer muchas especificaciones razonables para ver cuánto varía el resultado, y atribuir esa variación a sus fuentes.
 
-La clase es de método y sirve fuera del bloque. Todo lo que aquí se aplica a un indicador de tensión política vale para un índice de capacidad estatal, de complejidad social o de vulnerabilidad climática. Presupone [C016](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md), donde se introduce la normalización, y prepara [C048](../B08-teoria-estructural-demografica/C048-criticas-y-alternativas-teoricas.md), donde el índice se enfrenta a resultados.
+Es una clase de método y te servirá fuera del bloque: lo que vale para un indicador de tensión política vale para un índice de capacidad estatal o de vulnerabilidad climática. Presupone [C016](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md), donde se introduce la normalización, y prepara [C048](../B08-teoria-estructural-demografica/C048-criticas-y-alternativas-teoricas.md), donde el índice se enfrenta a resultados.
 
 ## 📋 Resultados de aprendizaje
 
@@ -61,17 +61,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Indicador compuesto.** Es una función que reduce varias variables a una puntuación, con el propósito de representar un concepto multidimensional. *Definición operacional:* lista de variables, transformaciones, pesos y regla de agregación, escritos de modo que un tercero obtenga el mismo número desde los mismos datos. *Contraejemplo:* un «semáforo de riesgo» asignado por expertos tras discutir varias series puede ser valioso y no es un indicador compuesto, porque la función no está definida.
+**Indicador compuesto.** Es una receta que convierte varias variables en una sola puntuación para representar algo que tiene muchas dimensiones, como la «tensión estructural». Lo importante es que sea una receta completa: la lista de variables, las transformaciones, los pesos y la regla para combinarlas, escritas de modo que otra persona, con los mismos datos, obtenga el mismo número. Un «semáforo de riesgo» que un panel de expertos asigna después de discutir varias series puede ser muy valioso, pero no es un indicador compuesto, porque no hay una función que lo defina.
 
-**Normalización.** Es la transformación que hace comparables variables con unidades distintas. *Definición operacional:* razón respecto de una base, reescalamiento mínimo-máximo, puntaje tipificado o rango, con la población de referencia y el periodo de referencia declarados. *Contraejemplo:* expresar precios en moneda constante es deflactar, una operación necesaria que no resuelve por sí sola cómo sumar precios con proporciones de jóvenes.
+**Normalización.** Es el paso que pone variables de distinta naturaleza en una escala común, como cuando conviertes pesos, kilos y minutos a una misma «nota» para poder sumarlos. Hay varias maneras: dividir por un valor base, reescalar entre el mínimo y el máximo, restar el promedio y dividir por la dispersión, o usar rangos. Siempre hay que declarar con respecto a qué población y a qué periodo se calcula. Deflactar los precios a moneda constante es otra operación, necesaria, pero que por sí sola no te dice cómo sumar precios con proporciones de jóvenes.
 
-**Compensabilidad.** Es el grado en que un valor alto en un componente puede compensar uno bajo en otro. *Definición operacional:* la media aritmética es totalmente compensatoria, con tasas de sustitución constantes; la geométrica penaliza el desequilibrio; el mínimo no admite compensación alguna. *Contraejemplo:* cambiar los pesos dentro de una media aritmética altera las tasas de sustitución y no elimina la compensabilidad.
+**Compensabilidad.** Es la pregunta de si un valor muy alto en un componente puede «tapar» uno muy bajo en otro. La media aritmética es totalmente compensatoria: un 0,9 y un 0,1 dan lo mismo que dos 0,5. La media geométrica castiga el desequilibrio, y el mínimo no deja compensar nada. Cambiar los pesos dentro de una media aritmética modifica cuánto cuesta sustituir un componente por otro, pero no elimina la compensabilidad.
 
-**Análisis de incertidumbre.** Es la propagación de la indeterminación en datos y decisiones hacia la salida del índice. *Definición operacional:* se muestrean especificaciones de un conjunto declarado y se reporta la distribución de la cantidad de interés, por ejemplo el año del máximo. *Contraejemplo:* una banda de confianza calculada solo a partir del error muestral de una serie, manteniendo fijas todas las decisiones de construcción, no lo es.
+**Análisis de incertidumbre.** Es dejar que la duda sobre los datos y sobre las decisiones llegue hasta el resultado. En la práctica se muestrean muchas especificaciones de un conjunto declarado y se mira la distribución de la cantidad que interesa, por ejemplo el año en que el índice alcanza su máximo. No es lo mismo que una banda de confianza calculada solo con el error de una serie, que mantiene fijas todas las decisiones de construcción.
 
-**Análisis de sensibilidad.** Es la atribución de la variación de la salida a sus fuentes. *Definición operacional:* se estima qué parte de la varianza de la cantidad de interés se asocia a cada decisión, sola o en interacción (Saltelli et al., 2008). *Contraejemplo:* mover un parámetro un 10 % alrededor del valor preferido explora el vecindario de una especificación y puede no decir nada sobre las otras.
+**Análisis de sensibilidad.** Va un paso más allá: reparte la variación del resultado entre sus causas. Pregunta qué parte de la varianza de la cantidad de interés se asocia a cada decisión, sola o combinada con otras (Saltelli et al., 2008). Mover un parámetro un 10 % alrededor de tu valor preferido solo explora el vecindario de esa especificación y puede no decir nada de las demás.
 
-**Fuga temporal.** Es el uso, al calcular el valor del índice en el año $t$, de información que solo estuvo disponible después de $t$. *Definición operacional:* existe fuga si al truncar los datos en $t$ cambia el valor calculado para $t$. *Contraejemplo:* corregir hoy una serie de 1600 con un descubrimiento de archivo reciente introduce información nueva sobre 1600, pero no introduce información sobre lo ocurrido después de 1600.
+**Fuga temporal.** Ocurre cuando el valor del índice en el año $t$ usa información que solo se conoció después de $t$, como quien corrige el examen con las respuestas. Se detecta con una prueba simple: recorta los datos en $t$ y vuelve a calcular; si el valor de $t$ cambió, hay fuga. Corregir hoy una serie de 1600 con un hallazgo de archivo reciente es otra cosa: aporta información nueva sobre 1600, pero no sobre lo que pasó después.
 
 ## 📖 Desarrollo
 
@@ -81,7 +81,7 @@ Los índices compuestos se volvieron ubicuos con la medición internacional del 
 
 En la teoría estructural-demográfica, el índice tiene una función distinta de la de un ranking de países. El indicador de tensión política pretende representar una *hipótesis de interacción*: que el riesgo depende de la coincidencia de tres deterioros. De ahí la forma multiplicativa que Goldstone propone y que Turchin conserva en su aplicación a Estados Unidos (Turchin, 2016). Esto da a la elección de agregación un estatuto particular. Pasar del producto a la suma no es un análisis de robustez neutro, porque cambia la proposición que se está evaluando. Volveremos sobre ello.
 
-La tercera herencia es la metodología de ciencia abierta. La observación de que la flexibilidad no declarada en el análisis infla la tasa de hallazgos espurios fue formulada con fuerza para la psicología (Simmons et al., 2011), y la respuesta de presentar el conjunto completo de análisis razonables se conoce como análisis de multiverso (Steegen et al., 2016). Un índice histórico es un terreno ideal para ambas cosas: muchas decisiones, pocas crisis contra las cuales evaluarse y un desenlace conocido por quien decide.
+La tercera herencia es la metodología de ciencia abierta, el movimiento que pide declarar de antemano cómo se va a analizar. La observación de que la flexibilidad no declarada en el análisis infla la tasa de hallazgos espurios fue formulada con fuerza para la psicología (Simmons et al., 2011), y la respuesta de presentar el conjunto completo de análisis razonables se conoce como análisis de multiverso: no escoger un camino, sino mostrar el resultado en todos los caminos razonables (Steegen et al., 2016). Un índice histórico es un terreno ideal para ambas cosas: muchas decisiones, pocas crisis contra las cuales evaluarse y un desenlace conocido por quien decide.
 
 ### Mecanismo: la cadena de decisiones
 
@@ -89,20 +89,20 @@ Conviene ver la construcción como un árbol. Cada nivel es una decisión y cada
 
 ```mermaid
 flowchart TD
-    A[Concepto: tension estructural] --> B[Seleccion de indicadores]
-    B --> C[Tratamiento de anos faltantes]
-    C --> D[Denominadores y deflactores]
-    D --> E[Normalizacion y ano base]
-    E --> F[Pesos]
-    F --> G[Agregacion: suma, producto o minimo]
-    G --> H[Suavizado]
-    H --> I[Cantidad de interes: ano del maximo, pendiente o umbral]
-    I --> J{Conclusion}
-    B -.->|decision conceptual| K[Justificar con teoria]
-    C -.->|decision de medicion| L[Justificar con fuentes]
-    E -.->|decision de calculo| M[Justificar con multiverso]
-    G -.->|decision conceptual| K
-    H -.->|decision de calculo| M
+    A["Concepto: tensión estructural"] --> B["Selección de indicadores"]
+    B --> C["Tratamiento de años faltantes"]
+    C --> D["Denominadores y deflactores"]
+    D --> E["Normalización y año base"]
+    E --> F["Pesos"]
+    F --> G["Agregación: suma, producto o mínimo"]
+    G --> H["Suavizado"]
+    H --> I["Cantidad de interés: año del máximo, pendiente o umbral"]
+    I --> J{"Conclusión"}
+    B -.->|"decisión conceptual"| K["Justificar con teoría"]
+    C -.->|"decisión de medición"| L["Justificar con fuentes"]
+    E -.->|"decisión de cálculo"| M["Justificar con multiverso"]
+    G -.->|"decisión conceptual"| K
+    H -.->|"decisión de cálculo"| M
 ```
 
 Las líneas punteadas distinguen tres clases de decisión, y la distinción gobierna qué hacer con cada una. Las **conceptuales** definen de qué trata el índice: si el componente de élites es credencial o patrimonial, si la agregación es interactiva. Se justifican con teoría y se fijan antes; variar sobre ellas es comparar hipótesis distintas. Las **de medición** responden a la calidad de las fuentes: qué serie salarial, cómo tratar un hueco de doce años. Se justifican con crítica documental y conviene propagarlas. Las **de cálculo** son en gran medida convencionales: año base, ventana de suavizado, tipo de reescalamiento. Una conclusión que dependa de ellas es una mala noticia, porque no debería.
@@ -111,7 +111,7 @@ Este triaje evita dos errores opuestos. El primero es el índice único presenta
 
 ### Medición: normalizar y agregar
 
-Sea $x_{it}$ el valor del componente $i$ en el año $t$. Las tres normalizaciones más usadas son la razón a una base, el reescalamiento mínimo-máximo y la tipificación:
+Sea $x_{it}$ el valor del componente $i$ en el año $t$. Las tres normalizaciones más usadas son la razón a una base, el reescalamiento mínimo-máximo (lleva la serie al intervalo de 0 a 1) y la tipificación (mide cuántas desviaciones estándar se aparta cada valor del promedio):
 
 $$
 z^{base}_{it}=\frac{x_{it}}{x_{i0}},\qquad z^{mm}_{it}=\frac{x_{it}-\min_s x_{is}}{\max_s x_{is}-\min_s x_{is}},\qquad z^{tip}_{it}=\frac{x_{it}-\bar{x}_i}{\sigma_i}.
@@ -119,7 +119,7 @@ $$
 
 Cada una tiene una propiedad que conviene conocer antes de usarla. La razón a una base conserva la magnitud relativa de los cambios y hace depender todo del año elegido: si ese año fue excepcionalmente bueno, el deterioro posterior se exagera para siempre. El mínimo-máximo estira cada componente hasta ocupar todo el intervalo, de modo que una variable que osciló 3 % pesa tanto como otra que se triplicó, y su valor cero vuelve inutilizable un producto, porque anula el índice en el año del mínimo de cualquier componente. La tipificación produce valores negativos, incompatibles con la media geométrica, y depende de la varianza muestral.
 
-Además, mínimo-máximo y tipificación calculados sobre toda la serie tienen **fuga temporal**. El valor asignado a 1600 depende del máximo alcanzado en 1645. Para describir retrospectivamente puede ser aceptable. Para sostener que el índice «anticipaba» la crisis es inadmisible, porque la escala misma fue fijada por la crisis. La versión correcta para afirmaciones predictivas usa ventanas expansivas, que en cada año solo emplean el pasado.
+Además, mínimo-máximo y tipificación calculados sobre toda la serie tienen **fuga temporal**. El valor asignado a 1600 depende del máximo alcanzado en 1645. Para describir retrospectivamente puede ser aceptable. Para sostener que el índice «anticipaba» la crisis es inadmisible, porque la escala misma fue fijada por la crisis. La versión correcta para afirmaciones predictivas usa ventanas expansivas: en cada año, mínimos, máximos y promedios se calculan solo con los datos hasta ese año.
 
 Para agregar tres componentes positivos con pesos $w_i$ que suman uno, las opciones canónicas son
 
@@ -133,7 +133,7 @@ Los pesos merecen un comentario. «Pesos iguales» es una elección sustantiva q
 
 ### Variantes: análisis de incertidumbre y de sensibilidad
 
-El procedimiento básico tiene cinco pasos. Primero, fijar la **cantidad de interés**: no «la curva», sino una afirmación evaluable, como «el máximo del índice cae entre 1630 y 1650» o «el valor de 1640 supera al de 1597». Segundo, declarar el **conjunto de especificaciones** admisibles, con sus opciones por decisión. Tercero, **recorrerlo**, por enumeración completa si es pequeño o por muestreo aleatorio con semilla registrada si es grande, incluyendo pesos tomados de una distribución sobre el símplex. Cuarto, **reportar la distribución** de la cantidad de interés y la fracción de especificaciones en que la afirmación se cumple. Quinto, **atribuir**: calcular cuánto cambia esa fracción al fijar cada decisión en cada una de sus opciones.
+El procedimiento básico tiene cinco pasos. Primero, fijar la **cantidad de interés**: no «la curva», sino una afirmación evaluable, como «el máximo del índice cae entre 1630 y 1650» o «el valor de 1640 supera al de 1597». Segundo, declarar el **conjunto de especificaciones** admisibles, con sus opciones por decisión. Tercero, **recorrerlo**, por enumeración completa si es pequeño o por muestreo aleatorio con semilla registrada si es grande, incluyendo pesos tomados al azar de entre todos los repartos posibles que suman uno (el conjunto que los matemáticos llaman símplex). Cuarto, **reportar la distribución** de la cantidad de interés y la fracción de especificaciones en que la afirmación se cumple. Quinto, **atribuir**: calcular cuánto cambia esa fracción al fijar cada decisión en cada una de sus opciones.
 
 El quinto paso es el análisis de sensibilidad propiamente dicho. En su versión formal, los índices de Sobol descomponen la varianza de la salida en contribuciones de primer orden y de interacción; Saisana, Saltelli y Tarantola mostraron su aplicación a la evaluación de indicadores compuestos (Saisana et al., 2005). Para un curso introductorio basta la versión de primer orden con decisiones discretas: si $Y$ es la cantidad de interés y $D_k$ la decisión $k$,
 
@@ -141,13 +141,13 @@ $$
 S_k=\frac{\operatorname{Var}\!\big(\mathbb{E}[Y\mid D_k]\big)}{\operatorname{Var}(Y)}.
 $$
 
-El numerador mide cuánto se mueve el promedio de $Y$ cuando cambia $D_k$. Un $S_k$ cercano a uno dice que esa sola decisión gobierna la conclusión. Si todos los $S_k$ son pequeños y la varianza total es grande, la dependencia está en interacciones.
+El numerador mide cuánto se mueve el promedio de $Y$ cuando cambia $D_k$. En palabras: es la fracción de la variación total que se explica solo por saber qué se eligió en esa decisión. Un $S_k$ cercano a uno dice que esa sola decisión gobierna la conclusión. Si todos los $S_k$ son pequeños y la varianza total es grande, la dependencia está en interacciones.
 
 ### Frontera: un índice robusto puede ser inválido
 
 El análisis de sensibilidad responde a la pregunta «¿depende mi conclusión de mis elecciones?». No responde a «¿mide mi índice lo que digo que mide?». Las dos preguntas se confunden con facilidad.
 
-Considérese un índice cuyos tres componentes tienen tendencia creciente por la sola razón de que la población creció y ninguno fue bien normalizado por tamaño. Será extraordinariamente robusto: con cualquier peso y cualquier agregación subirá. Será robustamente un indicador de tamaño demográfico. La prueba contra este problema es de **validez discriminante**: compararlo con un índice trivial construido solo con población o solo con el tiempo, y exigir que añada algo.
+Considérese un índice cuyos tres componentes tienen tendencia creciente por la sola razón de que la población creció y ninguno fue bien normalizado por tamaño. Será extraordinariamente robusto: con cualquier peso y cualquier agregación subirá. Será robustamente un indicador de tamaño demográfico. La prueba contra este problema es de **validez discriminante**, que pregunta si el índice distingue lo que dice medir de otra cosa más simple que se le parece: compararlo con un índice trivial construido solo con población o solo con el tiempo, y exigir que añada algo.
 
 La segunda frontera es la **validez predictiva**. Un índice de tensión debe ordenar mejor que el azar, y mejor que alternativas simples, los periodos que terminan en crisis, con evaluación fuera de la muestra usada para diseñarlo. En los estudios de conflicto se ha mostrado que variables estadísticamente significativas pueden mejorar muy poco la predicción (Ward et al., 2010). Ese contraste se desarrolla en [C048](../B08-teoria-estructural-demografica/C048-criticas-y-alternativas-teoricas.md).
 
@@ -155,7 +155,7 @@ La tercera es el problema de la **ramificación dependiente de los datos**. Andr
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C047](../../assets/diagramas/clases/C047-ejemplo.svg)
+![Matriz de cuatro reglas de agregación por tres años ficticios: según la regla, el año de máxima tensión es 1597, 1640 o 1622.](../../assets/diagramas/clases/C047-ejemplo.svg)
 
 Tenemos tres años **ficticios** de una sociedad sintética, con los tres componentes ya expresados en una escala común de 0 a 1, donde más es peor. Las cifras están elegidas para que el ordenamiento sea sensible. La cantidad de interés es: ¿cuál es el año de mayor tensión?
 
@@ -261,17 +261,13 @@ Como extensión, añade un cuarto año ficticio que sea peor que 1640 en los tre
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Está establecido** que las puntuaciones y los ordenamientos producidos por indicadores compuestos pueden cambiar de manera sustancial con la normalización, los pesos y la regla de agregación. Es un resultado matemático, ilustrado además en numerosas aplicaciones y recogido en la guía metodológica estándar (OECD, 2008; Saisana et al., 2005).
+Hay dos cosas que son resultados técnicos y no admiten mayor discusión. Las puntuaciones y los ordenamientos de un indicador compuesto pueden cambiar mucho según la normalización, los pesos y la regla de combinación: es un resultado matemático, ilustrado en numerosas aplicaciones y recogido en la guía metodológica estándar (OECD, 2008; Saisana et al., 2005). Y el análisis de incertidumbre y sensibilidad permite cuantificar esa dependencia y localizar sus fuentes, con fundamentos conocidos y software abundante (Saltelli et al., 2008).
 
-**Está establecido también** que el análisis de incertidumbre y sensibilidad permite cuantificar esa dependencia y localizar sus fuentes. Las técnicas tienen fundamentos conocidos y software abundante (Saltelli et al., 2008).
+Algo menos asentado, aunque bien respaldado, es que declarar el conjunto de especificaciones mejora la inferencia frente a informar solo una. La evidencia proviene sobre todo del estudio de la flexibilidad analítica en otras disciplinas (Simmons et al., 2011; Gelman y Loken, 2014). Trasladarlo a la historia cuantitativa parece directo, aunque se ha sistematizado menos.
 
-**Está razonablemente respaldado** que declarar el conjunto de especificaciones mejora la calidad de la inferencia frente a informar una sola. La evidencia proviene sobre todo del estudio de la flexibilidad analítica en otras disciplinas (Simmons et al., 2011; Gelman y Loken, 2014). Su traslado a la historia cuantitativa parece directo, aunque haya sido menos sistematizado.
+Donde hay discusión de fondo es en la regla de combinación cuando esta expresa la teoría. Un defensor de la TED puede sostener, con razón, que promediar resultados de índices aditivos y multiplicativos es absurdo, porque el aditivo niega la hipótesis. Un crítico puede responder, también con razón, que si solo la forma multiplicativa produce el ascenso previo a la crisis, ese ascenso no es evidencia independiente a favor de la forma multiplicativa. La salida es evaluar ambas formas como hipótesis rivales contra casos que no se usaron para elegirlas. Se discute asimismo si conviene agregar. Ravallion (2012) da argumentos fuertes a favor de no hacerlo cuando ninguna teoría fija las tasas de sustitución; quien necesita comunicar un diagnóstico o evaluar un pronóstico tiene razones para agregar.
 
-**Es materia de debate** cómo debe tratarse la regla de agregación cuando expresa la teoría. Un defensor de la TED puede sostener, con razón, que promediar resultados de índices aditivos y multiplicativos es absurdo, porque el aditivo niega la hipótesis. Un crítico puede responder, también con razón, que si solo la forma multiplicativa produce el ascenso previo a la crisis, entonces el ascenso no es evidencia independiente a favor de la forma multiplicativa. La salida es evaluar ambas formas como hipótesis rivales contra casos no usados para elegirlas.
-
-**Es materia de debate asimismo** la utilidad de los índices agregados frente a trabajar con los componentes por separado. Ravallion (2012) da argumentos fuertes a favor de no agregar cuando no hay teoría que fije las tasas de sustitución. Quien necesita comunicar un diagnóstico o evaluar un pronóstico tiene argumentos para agregar.
-
-**No está sostenido** que un índice robusto sea válido, que un análisis de sensibilidad corrija datos malos ni que la fracción de especificaciones favorables a una conclusión sea la probabilidad de que la conclusión sea verdadera. Tampoco que la curva ascendente de un índice construido después de conocer la crisis constituya una predicción. Esta última distinción, entre ajuste retrospectivo y anticipación, es la que separa la mayor parte de los gráficos persuasivos de la evidencia.
+Conviene tener presente lo que no se sigue de todo esto. Un índice robusto no es por eso válido, un análisis de sensibilidad no corrige datos malos, y la fracción de especificaciones favorables a una conclusión no es la probabilidad de que la conclusión sea verdadera. Tampoco es una predicción la curva ascendente de un índice construido después de conocer la crisis. Esta última distinción, entre ajuste retrospectivo y anticipación, es la que separa la mayor parte de los gráficos persuasivos de la evidencia.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -285,7 +281,7 @@ El tercero es **político**. Un índice de «tensión estructural» para un paí
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): ficha de índice y ataque cruzado.** Primera hora: cada grupo diseña un indicador de estrés fiscal o de presión popular para un país latinoamericano entre 1900 y 1930 y redacta una ficha de una página con concepto, indicadores y fuentes, normalización, pesos, agregación, tratamiento de faltantes, cantidad de interés y conjunto de especificaciones alternativas, marcando cada decisión como conceptual, de medición o de cálculo. No calcula nada. Segunda hora: intercambia la ficha con otro grupo, que debe encontrar dos especificaciones admisibles según la propia ficha que, a su juicio, producirían conclusiones opuestas, y señalar cualquier punto donde exista fuga temporal. El grupo autor responde por escrito aceptando, rebatiendo o restringiendo la ficha.
+**Taller: ficha de índice y ataque propio.** Primero, diseña un indicador de estrés fiscal o de presión popular para un país latinoamericano entre 1900 y 1930 y redacta una ficha de una página con concepto, indicadores y fuentes, normalización, pesos, agregación, tratamiento de faltantes, cantidad de interés y conjunto de especificaciones alternativas, marcando cada decisión como conceptual, de medición o de cálculo. No calcules nada todavía. Después, ponte en el papel del crítico: deja pasar un rato, relee tu ficha como si fuera de otra persona y busca dos especificaciones admisibles según la propia ficha que, a tu juicio, producirían conclusiones opuestas, y señala cualquier punto donde exista fuga temporal. Responde por escrito aceptando, rebatiendo o restringiendo tu ficha. Si lo haces con otras personas, intercambien las fichas y que cada quien ataque la ajena.
 
 **Ejercicio 1 (básico).** Dos años tienen componentes $(0{,}9;\,0{,}1)$ y $(0{,}5;\,0{,}5)$. Calcula su media aritmética y su media geométrica con pesos iguales e interpreta.
 
@@ -348,7 +344,7 @@ Sea $f$ no decreciente en cada argumento y sea $z_i^A\ge z_i^B$ para todo $i$. P
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Antes de dar la clase por vista, comprueba si podrías convencer a alguien de que una curva bonita no prueba nada. Responde por escrito, sin mirar el texto:
 
 1. ¿Por qué elegir entre suma y producto es, en la teoría estructural-demográfica, una decisión conceptual?
 2. ¿Qué problema introduce un reescalamiento mínimo-máximo cuando después se multiplican los componentes?

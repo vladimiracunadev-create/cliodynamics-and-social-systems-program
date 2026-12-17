@@ -64,6 +64,8 @@ Una aclaración sobre la actitud que se te pide. No tienes que terminar el bloqu
 
 ## 🧭 De dónde viene el problema
 
+![De dónde viene la teoría estructural-demográfica: explicaciones de clase y de privación, luego Tilly y Skocpol, Goldstone y Turchin, y en paralelo la crítica de la contingencia y de la predicción.](../../assets/diagramas/bloques/B08-origen.svg)
+
 La idea de que la población presiona sobre los recursos y que esa presión tiene consecuencias políticas es muy anterior a la cliodinámica, y en su forma malthusiana la conoces desde B05. Lo que tiene historia propia es la idea de que esa presión actúa de manera indirecta, a través de élites y Estado, y para entender por qué hizo falta formularla conviene recordar contra qué se escribió.
 
 En las décadas posteriores a la Segunda Guerra Mundial, el estudio de las revoluciones estuvo repartido entre explicaciones de clase, de inspiración marxista, que leían 1640 y 1789 como revoluciones burguesas, y explicaciones por privación y desajuste, que ponían el acento en la frustración de expectativas. Ambas sufrieron. La primera, porque la investigación de archivo mostró alineamientos que no seguían líneas de clase: nobles en el campo reformador, burgueses en el conservador. La segunda, porque el agravio está mucho más extendido que la revolución.
@@ -77,6 +79,8 @@ Peter Turchin llegó desde la ecología de poblaciones, donde es habitual estudi
 Hay un último hilo, que corre en contra. Mientras la teoría ganaba alcance, buena parte de la historiografía política se movía hacia la contingencia. Para la guerra civil inglesa, Conrad Russell mostró cuánto dependió del problema de gobernar tres reinos, de la religión y de decisiones personales difíciles de deducir de ninguna estructura (Russell, 1990). Y en ciencia política creció una crítica metodológica que exige validación predictiva fuera de muestra (Ward, Greenhill y Bakke, 2010). La forma actual del problema es el cruce de esas tres corrientes: una teoría estructural ambiciosa, una historia que sabe cuánto pudo ser distinto y una estadística que no acepta el ajuste retrospectivo como prueba.
 
 ## 🏛️ El caso del bloque
+
+![Tres casos con presiones parecidas: Inglaterra en 1640 y Francia en 1789 terminaron en ruptura, la Gran Bretaña de la década de 1790 no, y la teoría debe explicar las tres.](../../assets/diagramas/bloques/B08-caso.svg)
 
 El banco de pruebas es la comparación entre Inglaterra y Francia modernas. Son los casos para los que la teoría fue pensada, y por eso mismo obligan a una pregunta incómoda: qué habría contado como fracaso.
 
@@ -239,6 +243,8 @@ Lo que cuesta entender es mantener juntas dos afirmaciones. El pronóstico tiene
 La clase cierra el bloque porque lo reúne todo: mecanismo, componentes, índice, rivales, ciclos y redistribución frente a un resultado. Sobre 1640 y 1789 la teoría solo pudo hablar después. Aquí habló antes, y terminas aprendiendo a redactar un pronóstico cuya evaluación no dependa de la buena voluntad de quien lo evalúe.
 
 ## ⚖️ Debates abiertos
+
+![Cinco debates abiertos del bloque: el motor, la contingencia, la medición, los ciclos y la predicción, con quién sostiene qué y qué evidencia podría separarlos.](../../assets/diagramas/bloques/B08-debate.svg)
 
 El primer debate es el del motor. Pocos discuten que las crisis de 1640 y 1789 estuvieran precedidas por problemas fiscales, fricciones de élite y malestar popular. Lo discutido es que la población esté en el origen. Una lectura estatista puede ordenar los mismos hechos empezando por la guerra y la competencia internacional (Skocpol, 1979), y en su versión fuerte sostiene que se puede predecir qué monarquías quebraron conociendo sus guerras y sus reglas de consentimiento, sin consultar ninguna serie de población. Los defensores replican que la guerra no explica por qué se deterioran a la vez salarios y carreras. Resolverlo exige casos con presión demográfica alta y presión bélica baja, y viceversa, que no abundan.
 

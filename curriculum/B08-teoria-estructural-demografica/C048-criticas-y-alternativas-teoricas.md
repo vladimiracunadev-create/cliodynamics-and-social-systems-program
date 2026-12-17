@@ -11,7 +11,7 @@
 > **Bloque:** [B08 · Teoría estructural-demográfica](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — existen explicaciones rivales maduras de las mismas revoluciones y muy pocas comparaciones formales, con casos negativos y fuera de muestra, que permitan decidir entre ellas.
 
-![Mapa de la clase C048](../../assets/diagramas/clases/C048.svg)
+![Cuatro críticos en globos de diálogo interrogan una explicación de la Gran Bretaña de 1790: no prohíbe nada, atribuye mal, mide mal o no añade nada; bajo cada uno, cómo se le responde.](../../assets/diagramas/clases/C048.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -39,11 +39,11 @@ Antes de seguir, decide qué tendría que entregarte un defensor de la TED para 
 
 ## 🎯 Propósito
 
-A estas alturas del bloque sabes construir los tres componentes de la teoría estructural-demográfica y combinarlos en un índice. Esta clase intenta quitártelos de las manos. La pregunta es qué quedaría de la teoría después de pasar por cuatro adversarios competentes: un historiador que cree en la contingencia, una socióloga del Estado, un especialista en acción colectiva y un estadístico que solo se fía de la predicción fuera de muestra.
+Acabas de escribir qué le exigirías a un defensor de la teoría para que su respuesta sobre la Gran Bretaña de 1790 contara como evidencia. Esa exigencia es justo lo que esta clase pone a prueba, y de paso a tu propia teoría de la inestabilidad. A estas alturas del bloque sabes construir los tres componentes de la teoría estructural-demográfica y combinarlos en un índice. Ahora te toca quitártelos de las manos: ¿qué quedaría de la teoría después de pasar por cuatro adversarios competentes? Un historiador que cree en la contingencia, una socióloga del Estado, un especialista en acción colectiva y un estadístico que solo se fía de la predicción con datos nuevos.
 
-Criticar una teoría es una técnica y puede hacerse mal. Se hace mal cuando se la acusa de determinismo sin citar ninguna proposición suya, cuando se exhibe un contraejemplo que la teoría no prohibía o cuando se exige de ella lo que ninguna rival cumple. Se hace bien cuando se distingue entre cuatro tipos de objeción: que la teoría **no prohíbe nada**, que **mide mal**, que **atribuye mal** la causa o que **no añade** nada a modelos más simples. Cada tipo se responde con evidencia distinta.
+Criticar una teoría es una técnica y puede hacerse mal. Se hace mal cuando se la acusa de determinismo sin citar ninguna proposición suya, cuando se exhibe un contraejemplo que la teoría no prohibía o cuando se le exige lo que ninguna rival cumple. Se hace bien cuando se sabe de qué tipo es la objeción, porque cada tipo se responde con evidencia distinta. El desarrollo de la clase distingue cuatro.
 
-La decisión de investigación que esta clase habilita es: **diseñar la comparación entre la TED y al menos una rival en un conjunto de casos, fijando de antemano la regla de selección de casos, la métrica de desempeño y el resultado que haría preferir a la rival**. Es la clase donde el bloque se expone a perder, y por eso es también la que más aporta a su credibilidad. Retoma la epistemología de [C005](../B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md) y la causalidad de [C004](../B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md), y se apoya en el instrumental de índices de [C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md).
+Al terminar vas a poder diseñar la comparación entre la TED y una rival en un conjunto de casos, dejando escrito de antemano cómo se eligen los casos, con qué métrica se mide el desempeño y qué resultado te haría preferir a la rival. Es la clase donde el bloque se expone a perder, y por eso es también la que más aporta a su credibilidad. Retoma la epistemología de [C005](../B01-fundamentos-y-epistemologia/C005-epistemologia-falsacion-y-prediccion.md) y la causalidad de [C004](../B01-fundamentos-y-epistemologia/C004-causalidad-historica-y-mecanismos.md), y se apoya en el instrumental de índices de [C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md).
 
 ## 📋 Resultados de aprendizaje
 
@@ -60,17 +60,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Selección por el resultado.** Es la elección de casos en función de que haya ocurrido el fenómeno que se quiere explicar. *Definición operacional:* la probabilidad de que un caso entre en la muestra depende del valor de la variable dependiente. *Contraejemplo:* estudiar en profundidad una revolución para reconstruir su mecanismo es legítimo; el problema aparece cuando desde ese estudio se afirma que la configuración encontrada *predice* revoluciones.
+**Selección por el resultado.** Es elegir los casos porque en ellos ocurrió lo que se quiere explicar. Si estudias solo las revoluciones, siempre encontrarás que antes había «presiones»; no sabes cuántas sociedades tuvieron las mismas presiones y no se rompieron. Estudiar a fondo una revolución para reconstruir su mecanismo es legítimo. El problema aparece cuando desde ese estudio se afirma que la configuración encontrada *predice* revoluciones, porque la probabilidad de que un caso entre en la muestra depende del valor de lo que se quiere explicar.
 
-**Tasa base.** Es la frecuencia del resultado en la población de referencia, antes de usar ninguna información específica. *Definición operacional:* número de unidades-periodo con inicio de crisis dividido por el número total de unidades-periodo observadas. *Contraejemplo:* «acertó ocho de diez crisis» no informa sobre la calidad de una regla hasta saber cuántas veces dio la alarma sin que hubiera crisis.
+**Tasa base.** Es la frecuencia con que ocurre algo en general, antes de usar ninguna información específica. Si de cada diez décadas solo una termina en crisis, un adivino que siempre dice «no habrá crisis» acierta el 90 % de las veces. Se calcula dividiendo las unidades-periodo en que empezó una crisis por todas las unidades-periodo observadas. Por eso «acertó ocho de diez crisis» no dice nada de una regla hasta saber cuántas veces dio la alarma sin que hubiera crisis.
 
-**Valor agregado predictivo.** Es la mejora de desempeño fuera de muestra atribuible a incorporar la teoría o sus variables a un modelo de referencia. *Definición operacional:* diferencia en una métrica fijada de antemano, como el puntaje de Brier, entre el modelo con y sin los componentes. *Contraejemplo:* un coeficiente estadísticamente significativo dentro de la muestra no es valor agregado predictivo.
+**Valor agregado predictivo.** Es cuánto mejora un modelo cuando le sumas la teoría, medido con datos que no se usaron para ajustarlo. Se calcula como la diferencia, en una métrica fijada de antemano (por ejemplo el puntaje de Brier), entre el modelo con los componentes y el modelo sin ellos. Se confunde con la significación estadística: un coeficiente significativo dentro de la muestra no es valor agregado predictivo.
 
-**Infradeterminación.** Es la situación en que dos o más teorías incompatibles son compatibles con la misma evidencia disponible. *Definición operacional:* no existe, en el conjunto de observaciones considerado, ninguna a la que las teorías asignen probabilidades sustancialmente distintas. *Contraejemplo:* dos teorías que coinciden sobre Francia en 1789 y discrepan sobre Prusia en 1789 no están infradeterminadas por la evidencia europea, solo por la evidencia francesa.
+**Infradeterminación.** Ocurre cuando teorías incompatibles entre sí son compatibles con la misma evidencia, como dos detectives con historias distintas que explican igual de bien todas las pruebas. Se reconoce cuando no existe, entre las observaciones consideradas, ninguna a la que las teorías asignen probabilidades sustancialmente distintas. Es relativa a la evidencia: dos teorías que coinciden sobre Francia en 1789 y discrepan sobre Prusia en 1789 no están infradeterminadas por la evidencia europea, solo por la francesa.
 
-**Contingencia.** Es la dependencia del resultado respecto de sucesos o decisiones que no estaban fijados por las condiciones estructurales anteriores. *Definición operacional:* existe un contrafáctico de reescritura mínima, coherente con lo que se sabía entonces, bajo el cual el resultado cambia. *Contraejemplo:* que la fecha exacta sea contingente no implica que la ocurrencia dentro de una ventana de veinte años lo fuera.
+**Contingencia.** Es que el resultado dependa de sucesos o decisiones que las condiciones anteriores no fijaban: un rey que no cede, una enfermedad, una votación por un voto. La prueba que se usa es contrafáctica: ¿existe una reescritura mínima del pasado, coherente con lo que se sabía entonces, bajo la cual el resultado cambia? Hay que tener cuidado con el alcance: que la fecha exacta fuera contingente no implica que la ocurrencia dentro de una ventana de veinte años lo fuera.
 
-**Conocimiento privado.** Es la diferencia entre lo que los individuos prefieren políticamente y lo que manifiestan cuando expresarlo es costoso. *Definición operacional:* brecha entre preferencias declaradas en público y en condiciones de anonimato, o inferida por cambios súbitos de conducta tras señales sobre la conducta ajena. *Contraejemplo:* un aumento gradual y público del descontento, visible en elecciones libres, no requiere este mecanismo.
+**Conocimiento privado.** Es la diferencia entre lo que cada persona prefiere en política y lo que dice cuando decirlo es costoso. En una dictadura todos aplauden, y cada uno puede estar esperando que otro se atreva primero. Se detecta con una brecha entre preferencias declaradas en público y en anonimato, o con cambios súbitos de conducta después de una señal sobre lo que hacen los demás. Un aumento gradual y público del descontento, visible en elecciones libres, no necesita este mecanismo.
 
 ## 📖 Desarrollo
 
@@ -79,6 +79,8 @@ Al finalizar la clase podrás:
 El estudio de las revoluciones se ha contado como una sucesión de generaciones teóricas, y [C105](../B14-guerra-revolucion-y-colapso/C105-teorias-de-la-revolucion-en-cuatro-generaciones.md) lo desarrolla. Para esta clase importa la forma del desacuerdo. Goldstone mismo, al hacer balance del campo, sostuvo que las explicaciones estructurales centradas en Estado, élites y movilización debían completarse con liderazgo, ideología, identidades y redes, y describió una cuarta generación que intenta integrar esos elementos (Goldstone, 2001). Esto es relevante para la honestidad del debate: varias de las críticas que siguen fueron asumidas, en alguna medida, por el propio fundador de la teoría.
 
 A la vez, el programa cliodinámico ha empujado en dirección contraria, hacia la formalización, la periodicidad y el pronóstico, desde los primeros trabajos de dinámica histórica de Turchin en adelante. La tensión entre ambas direcciones explica por qué una misma crítica puede ser devastadora para una versión e irrelevante para otra. Conviene tener presente la taxonomía de [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md): versión histórico-comparativa, de ciclos seculares, industrial y predictiva.
+
+Antes de conocer a los adversarios, conviene saber de qué manera se critica una teoría, porque la respuesta depende del tipo de crítica. Hay cuatro. Puede decirse que la teoría **no prohíbe nada**, que se acomoda a cualquier desenlace, y eso se contesta mostrando qué observación la contradiría. Puede decirse que **mide mal**, y se contesta con mejores series y con análisis de sensibilidad, como en [C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md). Puede decirse que **atribuye mal** la causa, que lo decisivo es la competencia internacional, la organización de los desafiantes o una decisión contingente, y eso solo se contesta buscando casos donde las teorías rivales predigan cosas distintas. Y puede decirse que **no añade** nada a un modelo más simple, algo que únicamente se resuelve comparando desempeño predictivo en datos que no sirvieron para ajustar el modelo. Si no sabes a cuál de las cuatro pertenece una objeción, no sabes todavía qué responder.
 
 ### Mecanismo: cuatro rivales en su mejor forma
 
@@ -92,19 +94,19 @@ A la vez, el programa cliodinámico ha empujado en dirección contraria, hacia l
 
 ### Medición: cómo se comparan teorías
 
-La comparación seria tiene cuatro requisitos, que el diagrama ordena.
+La comparación seria tiene cuatro requisitos, que el diagrama ordena. Léelo como una receta de arriba abajo: nada de lo que haya en un paso puede depender de lo que se sepa en los siguientes.
 
 ```mermaid
 flowchart TD
-    A[Definir poblacion de casos sin mirar desenlaces] --> B[Codificar variables de cada teoria con codificadores ciegos]
-    B --> C[Escribir la prediccion de cada teoria caso por caso]
-    C --> D{Las teorias discrepan en algun caso}
-    D -->|No| E[Infradeterminacion: ampliar o cambiar la muestra]
-    D -->|Si| F[Revelar desenlaces]
-    F --> G[Evaluar con metrica fijada antes]
-    G --> H{Supera a la tasa base y a un modelo simple}
-    H -->|No| I[Sin valor agregado predictivo]
-    H -->|Si| J[Comparar entre teorias en los casos discrepantes]
+    A["Definir la población de casos sin mirar desenlaces"] --> B["Codificar las variables de cada teoría con codificadores ciegos"]
+    B --> C["Escribir la predicción de cada teoría caso por caso"]
+    C --> D{"¿Las teorías discrepan en algún caso?"}
+    D -->|"No"| E["Infradeterminación: ampliar o cambiar la muestra"]
+    D -->|"Sí"| F["Revelar los desenlaces"]
+    F --> G["Evaluar con una métrica fijada antes"]
+    G --> H{"¿Supera a la tasa base y a un modelo simple?"}
+    H -->|"No"| I["Sin valor agregado predictivo"]
+    H -->|"Sí"| J["Comparar entre teorías en los casos discrepantes"]
     E --> A
 ```
 
@@ -116,7 +118,7 @@ $$
 B=\frac{1}{N}\sum_{j=1}^{N}(p_j-y_j)^2.
 $$
 
-Menos es mejor. Un pronosticador que asigna siempre la tasa base $\pi$ obtiene $\pi(1-\pi)$ en esperanza, y ese es el número que hay que batir.
+Menos es mejor, porque el puntaje mide cuánto se equivocó en promedio. Un pronosticador que asigna siempre la tasa base $\pi$ obtiene $\pi(1-\pi)$ en esperanza, y ese es el número que hay que batir.
 
 ### Variantes: las críticas internas
 
@@ -138,7 +140,7 @@ Hay un contrapunto. El modelo del Political Instability Task Force logró, con p
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C048](../../assets/diagramas/clases/C048-ejemplo.svg)
+![Doscientos puntos clasifican aciertos, falsas alarmas, crisis no anticipadas y casos tranquilos; abajo, el índice estructural mejora la tasa base pero pierde contra una regla de persistencia.](../../assets/diagramas/clases/C048-ejemplo.svg)
 
 Un equipo **ficticio** evalúa la regla «dar alarma cuando el índice estructural supere 3,0» sobre 200 unidades país-década, también ficticias. El resultado es el inicio de una crisis estatal dentro de la década siguiente, definido con una regla externa. Los conteos son inventados.
 
@@ -239,17 +241,13 @@ Haz tres variaciones. Reduce la búsqueda a un solo umbral y una sola ventana fi
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que ninguna de las grandes revoluciones modernas está infradeterminada a favor de una sola teoría. Francia en 1789 es compatible con la lectura estructural-demográfica (Goldstone, 1991), con la estatista (Skocpol, 1979) y con una de soberanía múltiple (Tilly, 1993). Esto es un hecho sobre el poder discriminante de ese caso.
+Lo más claro tiene forma de advertencia. Ninguna de las grandes revoluciones modernas está infradeterminada a favor de una sola teoría: Francia en 1789 es compatible con la lectura estructural-demográfica (Goldstone, 1991), con la estatista (Skocpol, 1979) y con una de soberanía múltiple (Tilly, 1993), y eso es un hecho sobre el poder discriminante del caso, no sobre ninguna teoría. También está bien documentado, con datos contemporáneos, que la significación dentro de la muestra y el ajuste retrospectivo sobreestiman la capacidad predictiva en los estudios de conflicto (Ward et al., 2010), y no hay razón para esperar que sea menor con datos históricos.
 
-**Sostiene con firmeza también** que la significación dentro de muestra y el ajuste retrospectivo sobreestiman la capacidad predictiva en estudios de conflicto. El punto está documentado con datos contemporáneos (Ward et al., 2010) y no hay razón para esperar que sea menor con datos históricos.
+Con menos fuerza, hay respaldo para que variables estructurales e institucionales permitan ordenar el riesgo de inestabilidad mejor que el azar (Goldstone et al., 2010). Lo dejamos en moderado porque el desempeño depende del diseño muestral, del horizonte y de la definición del evento.
 
-**Sostiene moderadamente** que variables estructurales e institucionales permiten ordenar el riesgo de inestabilidad mejor que el azar (Goldstone et al., 2010). Moderadamente, porque el desempeño depende del diseño muestral, del horizonte y de la definición del evento.
+Lo que está realmente en disputa es el valor agregado del motor demográfico. Los defensores señalan la concordancia de calendarios entre periodos de presión y periodos de crisis en muchas sociedades. Los críticos replican que esa concordancia se estableció sobre todo con casos seleccionados y codificados por quienes proponen la teoría, y que las rivales institucionales explican la variación entre Estados sometidos a presiones similares. Se discute también el alcance de la contingencia: la posición de Russell (1990) es fuerte respecto de la ocurrencia de una guerra civil en esos años y menos obviamente aplicable a la afirmación de que Inglaterra atravesaba un periodo de riesgo elevado. Buena parte de la disputa se disolvería si cada parte declarara su horizonte temporal.
 
-**Es materia de debate** el valor agregado del motor demográfico. Los defensores señalan la concordancia de calendarios entre periodos de presión y periodos de crisis en muchas sociedades. Los críticos señalan que esa concordancia se ha establecido mayormente con casos seleccionados y codificados por quienes proponen la teoría, y que las rivales institucionales explican la variación entre Estados sometidos a presiones similares.
-
-**Es materia de debate asimismo** el alcance de la contingencia. La posición de Russell (1990) para 1642 es fuerte respecto de la ocurrencia de una guerra civil en esos años y menos obviamente aplicable a la afirmación de que Inglaterra atravesaba un periodo de riesgo elevado. Buena parte de la disputa se disolvería si cada parte declarara su horizonte temporal.
-
-**No sostiene** que la TED haya sido refutada. La ausencia de validación sólida no es evidencia de falsedad, y varias rivales están en una situación probatoria igual o peor. Tampoco sostiene que la predicción política sea imposible en general a partir del argumento de Kuran (1991): ese mecanismo limita la anticipación del momento de ciertas revoluciones bajo regímenes represivos, y eso es compatible con estimar riesgos de mediano plazo. Y no autoriza el eclecticismo perezoso de concluir que «todas tienen algo de razón». Si todas tienen algo, el trabajo es estimar cuánto.
+Y hay conclusiones que no se pueden sacar. La TED no ha sido refutada: la ausencia de validación sólida no es evidencia de falsedad, y varias rivales están en una situación probatoria igual o peor. Tampoco se sigue del argumento de Kuran (1991) que la predicción política sea imposible en general: ese mecanismo limita la anticipación del momento de ciertas revoluciones bajo regímenes represivos, y eso es compatible con estimar riesgos de mediano plazo. Y nada de esto autoriza el eclecticismo perezoso de concluir que «todas tienen algo de razón». Si todas tienen algo, el trabajo es estimar cuánto.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -261,7 +259,7 @@ La región aporta además una objeción de alcance. Gran parte de la teoría sup
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en equipos de cuatro): colaboración adversarial.** Cada equipo se divide en dos parejas. Una defiende la TED y la otra una rival sorteada entre las cuatro de la clase. En la primera hora deben redactar *juntas* un protocolo de dos páginas: población de casos, horizonte temporal, definición de crisis, variables y fuentes de cada teoría, predicciones divergentes en al menos tres casos, métrica y, firmada por cada pareja, la frase «Consideraremos que nuestra teoría ha salido perjudicada si...». En la segunda hora, el protocolo se somete a otro equipo, que busca cualquier desenlace bajo el cual ambas parejas pudieran declararse vencedoras. Si lo encuentra, el protocolo se devuelve para revisión.
+**Taller: colaboración adversarial, jugando los dos lados.** Elige una de las cuatro rivales de la clase y ponte, por turnos, en el lugar de quien defiende la TED y de quien defiende a la rival. Redacta un protocolo de dos páginas como si lo firmaran ambos: población de casos, horizonte temporal, definición de crisis, variables y fuentes de cada teoría, predicciones divergentes en al menos tres casos, métrica y, firmada por cada lado, la frase «Consideraremos que nuestra teoría ha salido perjudicada si...». Después deja pasar un tiempo y atácalo tú mismo: busca cualquier desenlace bajo el cual ambos lados pudieran declararse vencedores. Si lo encuentras, el protocolo vuelve a revisión. Si lo haces con otras personas, repartan los dos papeles y que un tercer grupo intente encontrar ese desenlace.
 
 **Ejercicio 1 (básico).** Clasifica cada objeción como problema de falsabilidad, medición, atribución o valor agregado: (a) «la serie de salarios representa solo a albañiles»; (b) «la teoría admite crisis con cualquier rezago»; (c) «con años de guerra se predice lo mismo»; (d) «la competencia de élites fue consecuencia del conflicto religioso».
 
@@ -324,7 +322,7 @@ Puede ser complemento: la TED describiría el desplazamiento de preferencias pri
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que alguien te dice «esa teoría ya fue refutada» o, al contrario, «ya fue confirmada». Contesta por escrito, sin mirar la clase, qué le preguntarías a cada uno, ayudándote con estas preguntas:
 
 1. ¿Cuáles son los cuatro tipos de objeción y qué evidencia responde a cada uno?
 2. ¿Qué predice la rival estatista que no predice la TED?

@@ -11,7 +11,7 @@
 > **Bloque:** [B08 · Teoría estructural-demográfica](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — hay buena evidencia de expansión de aspirantes antes de varias crisis modernas, pero la frontera del grupo, el recuento de posiciones y la dirección causal hacia la inestabilidad siguen en disputa.
 
-![Mapa de la clase C045](../../assets/diagramas/clases/C045.svg)
+![Escena: una larga fila de aspirantes frente a tres sillas ocupadas; los excluidos pueden irse, cambiar de carrera o organizarse como contraélite.](../../assets/diagramas/clases/C045.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,13 +37,13 @@ Antes de continuar, responde por escrito: si tuvieras acceso a un solo archivo p
 
 ## 🎯 Propósito
 
-La sobreproducción de élites es probablemente la idea más citada y la peor usada de la cliodinámica. Ha saltado a columnas de opinión, pódcast y discusiones sobre universidades en la forma de un eslogan: hay demasiados titulados y por eso hay radicalismo. En esa forma no es contrastable, porque «demasiados» no tiene denominador, «titulados» no equivale a élite y «por eso» se da por probado.
+Si tuvieras que decidir entre las tres lecturas del edicto de Ségur con un solo legajo, lo que pidieras dependería de lo que entiendas por «demasiada gente con aspiraciones». Esa expresión es el problema de la clase. La sobreproducción de élites es probablemente la idea más citada y la peor usada de la cliodinámica: circula en columnas de opinión y pódcast como eslogan, «hay demasiados titulados, por eso hay radicalismo». Dicho así no se puede comprobar, porque «demasiados» no tiene denominador, «titulados» no equivale a élite y «por eso» se da por probado.
 
-En su versión técnica, la idea es más precisa y más interesante. Afirma que cuando el número de personas con recursos, credenciales y expectativas para ocupar posiciones de poder crece de forma sostenida más rápido que esas posiciones, la competencia cambia de naturaleza: se encarecen las vías de acceso, se endurecen los criterios de exclusión, se forman facciones y una parte de los perdedores se convierte en contraélite, es decir, en oferta de liderazgo para coaliciones contra el orden vigente.
+La versión técnica es más precisa y más interesante. Dice que cuando el número de personas con recursos, credenciales y expectativas para ocupar posiciones de poder crece de forma sostenida más rápido que esas posiciones, la competencia cambia de naturaleza: se encarecen las vías de acceso, quienes ya están dentro endurecen los criterios, se forman facciones y una parte de los perdedores se convierte en *contraélite*, es decir, en oferta de liderazgo para coaliciones contra el orden vigente.
 
-La decisión de investigación que esta clase habilita es: **diseñar la medición de la sobreproducción de élites en un caso concreto, fijando la frontera del grupo, el inventario de posiciones y el rezago temporal, de modo que el resultado pudiera haber salido negativo**. Para ello estudiaremos el mecanismo como un problema de existencias y flujos, lo mediremos con fuentes de la Inglaterra y la Francia modernas, y compararemos la explicación con alternativas que predicen conflictos de élite sin recurrir a números de aspirantes.
+Vas a aprender a medirla de modo que el resultado pudiera haber salido negativo. Eso exige decidir tres cosas antes de mirar los datos: quién cuenta como parte del grupo, qué posiciones forman el inventario con que compite y cuánto tiempo tarda el efecto en aparecer. Lo trabajarás como un problema de existencias y flujos, con fuentes de la Inglaterra y la Francia modernas, y lo compararás con explicaciones del conflicto de élites que no necesitan contar aspirantes.
 
-Esta clase desarrolla uno de los tres componentes presentados en [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md). Presupone [C039](../B07-instituciones-cohesion-y-poder/C039-elites-movilidad-y-competencia.md), donde se estudian élites y movilidad en general, y prepara [C083](../B08-teoria-estructural-demografica/C083-la-bomba-de-riqueza-y-la-redistribucion-del-ingreso.md), donde se examina de dónde salen los recursos que permiten a la élite crecer.
+La clase desarrolla uno de los tres componentes de [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md), presupone [C039](../B07-instituciones-cohesion-y-poder/C039-elites-movilidad-y-competencia.md) y prepara [C083](../B08-teoria-estructural-demografica/C083-la-bomba-de-riqueza-y-la-redistribucion-del-ingreso.md), donde se examina de dónde sale el dinero que permite a una élite crecer.
 
 ## 📋 Resultados de aprendizaje
 
@@ -60,17 +60,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Élite.** Es el conjunto de personas que controlan una fracción desproporcionada del poder coercitivo, económico, administrativo o ideológico. *Definición operacional:* una regla de pertenencia explícita y aplicable en toda la serie, por ejemplo titulares de cargos por encima de cierto rango, hogares en el 1 % superior de la riqueza o miembros de un estamento jurídico. *Contraejemplo:* «la gente influyente según sus contemporáneos» no es operacional, porque el conjunto se expande o contrae con la producción de textos.
+**Élite.** Son las personas que controlan una parte desproporcionada del poder, sea coercitivo, económico, administrativo o ideológico. Para poder contarlas necesitas una regla de pertenencia que se pueda aplicar igual a todo el periodo: titulares de cargos por encima de cierto rango, hogares en el 1 % superior de la riqueza, miembros de un estamento jurídico. «La gente influyente según sus contemporáneos» no sirve como regla, porque el conjunto se infla o se encoge según cuántos textos se hayan escrito sobre cada época.
 
-**Aspirante.** Es quien posee los requisitos habituales para competir por una posición de élite y orienta su conducta a obtenerla. *Definición operacional:* requiere un marcador de elegibilidad (título, nacimiento, patrimonio) y, idealmente, evidencia de postulación. *Contraejemplo:* un graduado universitario en una sociedad donde la mitad de cada cohorte se gradúa no es, por ese solo hecho, aspirante a la élite.
+**Aspirante.** Es quien reúne los requisitos habituales para competir por una posición de élite y actúa para conseguirla. Dos cosas lo definen: un marcador de elegibilidad (título, nacimiento, patrimonio) y, si hay datos, alguna prueba de que postuló. No basta con tener el título. En una sociedad donde la mitad de cada cohorte se gradúa, un graduado no es por eso aspirante a la élite.
 
-**Posición.** Es un lugar que confiere poder, renta o estatus de élite y cuya cantidad puede contarse. *Definición operacional:* inventario de cargos, escaños, beneficios, plazas o propiedades sobre un umbral, con reglas sobre creación y supresión. *Contraejemplo:* un cargo honorífico creado en masa y sin atribuciones aumenta el número de títulos y puede no aumentar el número de posiciones en el sentido relevante.
+**Posición.** Es un lugar que da poder, renta o estatus de élite y que puedes contar: un cargo, un escaño, un beneficio eclesiástico, una plaza de oficial, una propiedad sobre cierto tamaño. Para inventariarlas hay que saber también cómo se crean y se suprimen. Ojo con las que solo existen de nombre: un cargo honorífico fabricado en masa y sin atribuciones aumenta el número de títulos sin aumentar el de posiciones en el sentido que importa.
 
-**Razón de saturación.** Es el cociente entre aspirantes activos y posiciones disponibles. *Definición operacional:* debe especificarse si se calcula sobre existencias (todos los aspirantes vivos sobre todas las posiciones) o sobre flujos (nuevos aspirantes del periodo sobre vacantes del periodo). *Contraejemplo:* comparar la existencia de abogados con las vacantes anuales de juez produce un número enorme y sin interpretación.
+**Razón de saturación.** Es cuántos aspirantes hay por cada lugar disponible, y puede calcularse de dos maneras que responden preguntas distintas. Sobre existencias, divide todos los aspirantes vivos por todas las posiciones. Sobre flujos, divide los aspirantes que entran en el periodo por las vacantes que se abren en ese mismo periodo. Mezclarlas produce cifras sin sentido: comparar todos los abogados con las vacantes anuales de juez da un número enorme que no se interpreta.
 
-**Contraélite.** Es el subconjunto de aspirantes excluidos o de élites desplazadas que destina recursos a desafiar la distribución vigente de posiciones o las reglas que la producen. *Definición operacional:* participación documentada en facciones, coaliciones o redes opositoras, codificada de manera independiente del éxito posterior. *Contraejemplo:* llamar contraélite a todo dirigente revolucionario después de la revolución introduce selección por el resultado.
+**Contraélite.** Es la parte de los aspirantes excluidos, o de élites desplazadas, que pone recursos al servicio de desafiar el reparto vigente de posiciones o las reglas que lo producen. Se reconoce por participación documentada en facciones, coaliciones o redes opositoras, anotada sin saber cómo les fue después. Hay una trampa muy común: llamar contraélite a todo dirigente revolucionario una vez ocurrida la revolución, porque eso selecciona por el resultado.
 
-**Cierre social.** Es la modificación de reglas de acceso por parte de incumbentes para reducir el conjunto de competidores legítimos. *Definición operacional:* cambio fechable en requisitos de nacimiento, costo, credencial o examen que reduce la proporción de elegibles. *Contraejemplo:* elevar un estándar técnico porque la tarea cambió, por ejemplo exigir matemáticas a oficiales de artillería, no es necesariamente cierre, aunque excluya.
+**Cierre social.** Es cuando quienes ya están dentro cambian las reglas de entrada para que compitan menos personas. Se detecta en un cambio fechable de requisitos de nacimiento, costo, credencial o examen que reduce la proporción de elegibles. No toda exclusión es cierre: exigir matemáticas a los oficiales de artillería porque la tarea se volvió más técnica excluye, pero no necesariamente para cerrar el paso a nadie.
 
 ## 📖 Desarrollo
 
@@ -90,33 +90,33 @@ $$
 A_{t+1}=A_t+g_t-c_t-r_t.
 $$
 
-Tres consecuencias se siguen de esta identidad. La primera es que la existencia de aspirantes frustrados puede seguir creciendo mucho después de que se frene la entrada, porque la salida depende de vacantes y de envejecimiento, ambos lentos. La segunda es que las vacantes dependen de cuándo fueron ocupadas las posiciones: un sistema que incorporó a muchos jóvenes de golpe, por ejemplo tras una guerra, ofrecerá muy pocas vacantes durante una generación. La tercera es que crear posiciones alivia la presión hoy a costa del presupuesto o del valor de cada posición, lo que conecta este canal con el fiscal de [C046](../B08-teoria-estructural-demografica/C046-estres-estatal.md).
+En palabras: los aspirantes de mañana son los de hoy, más los que llegan, menos los que consiguen plaza y menos los que se rinden o mueren. Es la misma lógica de una cola en una oficina. Tres consecuencias se siguen de esta identidad. La primera es que la existencia de aspirantes frustrados puede seguir creciendo mucho después de que se frene la entrada, porque la salida depende de vacantes y de envejecimiento, ambos lentos. La segunda es que las vacantes dependen de cuándo fueron ocupadas las posiciones: un sistema que incorporó a muchos jóvenes de golpe, por ejemplo tras una guerra, ofrecerá muy pocas vacantes durante una generación. La tercera es que crear posiciones alivia la presión hoy a costa del presupuesto o del valor de cada posición, lo que conecta este canal con el fiscal de [C046](../B08-teoria-estructural-demografica/C046-estres-estatal.md).
 
 El diagrama sigue la cadena desde la entrada hasta la conducta política, e incluye las salidas no conflictivas.
 
 ```mermaid
 flowchart TD
-    A[Riqueza nueva y familias numerosas] --> B[Inversion en credenciales]
-    B --> C[Existencia de aspirantes]
-    D[Posiciones que crecen despacio] --> E{Razon de saturacion}
+    A["Riqueza nueva y familias numerosas"] --> B["Inversión en credenciales"]
+    B --> C["Existencia de aspirantes"]
+    D["Posiciones que crecen despacio"] --> E{"Razón de saturación"}
     C --> E
-    E -->|Sube| F[Encarecimiento del acceso]
-    E -->|Sube| G[Cierre social por incumbentes]
-    F --> H[Perdedores con recursos]
+    E -->|"Sube"| F["Encarecimiento del acceso"]
+    E -->|"Sube"| G["Cierre social por quienes ya están dentro"]
+    F --> H["Perdedores con recursos"]
     G --> H
-    H --> I{Que hacen los perdedores}
-    I -->|Emigran o colonizan| J[Exportacion de la presion]
-    I -->|Cambian de carrera| K[Movilidad lateral]
-    I -->|Forman facciones| L[Contraelite]
-    L --> M[Alianza con descontento popular]
-    L --> N[Disputa por reglas fiscales y politicas]
-    M --> O[Riesgo de ruptura]
+    H --> I{"¿Qué hacen los perdedores?"}
+    I -->|"Emigran o colonizan"| J["Exportación de la presión"]
+    I -->|"Cambian de carrera"| K["Movilidad lateral"]
+    I -->|"Forman facciones"| L["Contraélite"]
+    L --> M["Alianza con descontento popular"]
+    L --> N["Disputa por reglas fiscales y políticas"]
+    M --> O["Riesgo de ruptura"]
     N --> O
 ```
 
-El nodo decisivo es `I`. La saturación por sí misma no produce contraélites. Debe pasar por una elección de los perdedores, condicionada por las alternativas disponibles. Un imperio en expansión, una economía privada dinámica o una frontera abierta pueden absorber segundones. Por eso la proposición contrastable no es «más aspirantes, más conflicto», sino «más aspirantes *sin salidas comparables*, más faccionalismo».
+Léelo de arriba abajo: la riqueza nueva y las familias numerosas llenan de aspirantes un sistema cuyas posiciones crecen despacio; si la razón sube, el acceso se encarece o se cierra, y quedan perdedores con recursos. El nodo decisivo es `I`, el de la pregunta sobre qué hacen esos perdedores. La saturación por sí misma no produce contraélites. Debe pasar por una elección de los perdedores, condicionada por las alternativas disponibles. Un imperio en expansión, una economía privada dinámica o una frontera abierta pueden absorber segundones. Por eso la proposición contrastable no es «más aspirantes, más conflicto», sino «más aspirantes *sin salidas comparables*, más faccionalismo».
 
-Hay además un mecanismo de selección en la competencia. Cuando las posiciones se asignan por torneos con muchos competidores y premios concentrados, la recompensa por diferenciarse aumenta, incluido diferenciarse rompiendo normas. Este es el puente teórico entre sobreproducción y polarización del discurso, y es también uno de los eslabones con menos evidencia directa en contextos históricos.
+Hay además un mecanismo de selección en la competencia. Cuando las posiciones se asignan por torneos, es decir, con muchos competidores y premios concentrados en pocos ganadores, la recompensa por diferenciarse aumenta, incluido diferenciarse rompiendo normas. Este es el puente teórico entre sobreproducción y polarización del discurso, y es también uno de los eslabones con menos evidencia directa en contextos históricos.
 
 ### Medición: qué se puede contar
 
@@ -126,7 +126,7 @@ Los **títulos y estamentos** permiten contar pertenencia jurídica. En Inglater
 
 Las **matrículas y admisiones** miden producción de credenciales. Sirven para flujos de entrada. Exigen corregir por registros incompletos, por estudiantes que no buscaban carrera alguna y por el crecimiento de la población relevante. La expansión educativa inglesa fue además socialmente muy desigual, lo que afecta a quién puede contarse como aspirante.
 
-Los **cargos venales** son una fuente excepcional para Francia, porque tenían precio. Si la demanda de posiciones crece más que la oferta, el precio de mercado de los cargos debería subir en relación con su rendimiento. William Doyle estudió el sistema en el siglo XVIII, con decenas de miles de cargos y con trayectorias de precios muy distintas según el tipo: algunos se depreciaron durante buena parte del siglo y otros se encarecieron con fuerza hacia su final (Doyle, 1996). Ese resultado es instructivo: un indicador agregado de «presión de élites» ocultaría que la demanda se desplazaba entre carreras.
+Los **cargos venales**, que se compraban y vendían con precio de mercado, son una fuente excepcional para Francia, porque tenían precio. Si la demanda de posiciones crece más que la oferta, el precio de mercado de los cargos debería subir en relación con su rendimiento. William Doyle estudió el sistema en el siglo XVIII, con decenas de miles de cargos y con trayectorias de precios muy distintas según el tipo: algunos se depreciaron durante buena parte del siglo y otros se encarecieron con fuerza hacia su final (Doyle, 1996). Ese resultado es instructivo: un indicador agregado de «presión de élites» ocultaría que la demanda se desplazaba entre carreras.
 
 La **prosopografía**, es decir la biografía colectiva sistemática, permite seguir cohortes: cuántos miembros de la promoción de admitidos en una década ocupaban veinte años después una posición del inventario. Es la medida más cercana al concepto y la más cara.
 
@@ -138,7 +138,7 @@ Conviene distinguir cuatro situaciones que el mismo rótulo suele cubrir. La **s
 
 Las cuatro elevan la razón de saturación y sus implicaciones difieren. La demográfica predice conflictos sucesorios y presión sobre la tierra. La movilidad predice conflictos entre antiguos y nuevos, del tipo que sugiere el edicto de Ségur. La credencial predice protagonismo de profesionales y letrados de rango medio. La contracción predice reacciones rápidas, porque golpea a personas que ya tenían algo que perder. Un estudio que declare de antemano cuál de las cuatro espera encontrar se expone más a fallar, y por eso aprende más.
 
-En aplicaciones contemporáneas, la variante credencial ha dominado la discusión, con doctores, abogados y aspirantes políticos como ejemplos, a menudo acompañada por la concentración de la riqueza en la cima como fuente adicional de competidores capaces de financiar carreras políticas (Turchin, 2023). Aquí el riesgo de definición ad hoc es máximo, porque una economía moderna crea continuamente posiciones que no figuraban en ningún inventario anterior.
+En aplicaciones contemporáneas, la variante credencial ha dominado la discusión, con doctores, abogados y aspirantes políticos como ejemplos, a menudo acompañada por la concentración de la riqueza en la cima como fuente adicional de competidores capaces de financiar carreras políticas (Turchin, 2023). Aquí el riesgo de definición *ad hoc* (hecha a la medida de lo que se quiere demostrar) es máximo, porque una economía moderna crea continuamente posiciones que no figuraban en ningún inventario anterior.
 
 ### Frontera: tres rivales serios
 
@@ -152,7 +152,7 @@ Ninguna de las tres excluye a la sobreproducción. Las tres obligan a formular s
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C045](../../assets/diagramas/clases/C045-ejemplo.svg)
+![Curva de aspirantes en cola: parte en 80, sube a 291 durante veinte años de expansión y baja lentamente a 154 en el año 30 y 106 en el año 40.](../../assets/diagramas/clases/C045-ejemplo.svg)
 
 Consideremos la magistratura de un reino **ficticio**, con 400 plazas fijas. Todas las cifras son inventadas. Queremos saber qué le ocurre a la cola de aspirantes cuando las facultades de derecho duplican su producción durante veinte años y luego vuelven al nivel inicial.
 
@@ -220,15 +220,13 @@ Como extensión, haz que las vacantes dependan de la historia: cuando se creen 1
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que en la Inglaterra de 1560-1640 se expandieron la educación superior y el número de personas con título o pretensiones de rango, y que contemporáneos informados expresaron preocupación por la colocación de graduados (Curtis, 1962; Stone, 1964). Sostiene asimismo que en la Francia del siglo XVIII el acceso a cargos, honores y carreras fue un terreno de conflicto intenso dentro de los estratos superiores (Chaussinand-Nogaret, 1985; Doyle, 1996).
+Lo más seguro es lo que antecede a cualquier interpretación. En la Inglaterra de 1560 a 1640 se expandieron la educación superior y el número de personas con título o pretensiones de rango, y contemporáneos informados se preocuparon por la colocación de los graduados (Curtis, 1962; Stone, 1964). Y en la Francia del siglo XVIII el acceso a cargos, honores y carreras fue un terreno de conflicto intenso dentro de los estratos superiores (Chaussinand-Nogaret, 1985; Doyle, 1996).
 
-**Sostiene moderadamente** que la razón de aspirantes por posición aumentó en carreras concretas antes de 1640. La dirección es plausible y está apoyada por varias fuentes. Una serie completa con numerador y denominador de la misma competencia es mucho más rara que las afirmaciones que la presuponen.
+Un escalón más arriba, con apoyo razonable pero no completo, la razón de aspirantes por posición aumentó en carreras concretas antes de 1640. La dirección es plausible y varias fuentes la respaldan. Lo que escasea es la serie completa, con numerador y denominador de la misma competencia, mucho más rara que las afirmaciones que la dan por supuesta.
 
-**Es materia de debate** el paso de la saturación a la ruptura. Que hubiera graduados frustrados y que hubiera guerra civil no establece que los primeros fueran una causa relevante de la segunda. La objeción más fuerte es de alineación: si la sobreproducción importa por el canal de la contraélite, los perdedores de la competencia deberían estar sobrerrepresentados en el bando desafiante, controlando por religión, región y clientela. Los estudios prosopográficos no ofrecen una respuesta uniforme, y la historiografía revisionista niega que la alineación de 1642 se deje ordenar por frustración de carreras (Russell, 1990).
+El debate empieza en el paso de la saturación a la ruptura. Que hubiera graduados frustrados y que hubiera guerra civil no prueba que los primeros fueran una causa relevante de la segunda. La objeción más fuerte es de alineación: si la sobreproducción importa por el canal de la contraélite, los perdedores de la competencia deberían estar sobrerrepresentados en el bando desafiante, controlando por religión, región y clientela. Los estudios prosopográficos no dan una respuesta uniforme, y la historiografía revisionista niega que la alineación de 1642 se deje ordenar por frustración de carreras (Russell, 1990). El caso francés tiene su propio matiz: si nobles y burgueses acomodados formaban en gran medida un mismo estrato de propietarios y titulares de cargos (Lucas, 1973), la imagen de una contraélite excluida frente a una élite instalada hay que reconstruirla con más cuidado, aunque no desaparece.
 
-**Es materia de debate asimismo** el caso francés. Si nobles y burgueses acomodados formaban en gran medida un mismo estrato de propietarios y titulares de cargos (Lucas, 1973), la imagen de una contraélite excluida enfrentada a una élite incumbente debe reconstruirse con más cuidado, aunque no desaparece.
-
-**No sostiene** que la expansión educativa sea políticamente peligrosa. Esta inferencia, frecuente en el uso público del concepto, omite las salidas productivas, omite que la educación tiene valor con independencia de los cargos y convierte una proposición condicional en una receta restrictiva. Con la misma teoría puede argumentarse a favor de ampliar posiciones útiles o de reducir la concentración de premios. Tampoco sostiene que los dirigentes opositores actúen movidos por resentimiento: un mecanismo agregado sobre oferta de liderazgo no autoriza a diagnosticar las motivaciones de personas concretas.
+Lo que la evidencia no autoriza es una conclusión muy repetida: que la expansión educativa sea políticamente peligrosa. Esa inferencia omite las salidas productivas, omite que la educación vale por sí misma y convierte una proposición condicional en una receta restrictiva. Con la misma teoría puede argumentarse a favor de ampliar posiciones útiles o de reducir la concentración de premios. Tampoco permite decir que los dirigentes opositores actúen por resentimiento: un mecanismo agregado sobre oferta de liderazgo no sirve para diagnosticar las motivaciones de personas concretas.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -240,7 +238,7 @@ El caso reciente invita a la misma disciplina. La matrícula chilena en educaci�
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): prosopografía mínima.** Cada grupo elige una corporación latinoamericana con nómina publicada y fechable antes de 1950: una promoción universitaria, un cabildo, una corte de apelaciones, un Congreso. Debe definir en una página la competencia (quién compite por qué), construir una muestra de veinte nombres con tres campos obtenidos de fuentes secundarias o diccionarios biográficos (credencial, primera posición del inventario, edad al obtenerla), calcular la mediana de espera y redactar un párrafo sobre qué faltaría para hablar de sobreproducción. La pieza central del informe es la lista de personas que compitieron y no llegaron: el grupo debe explicar qué fuente podría hacerlas visibles.
+**Taller: prosopografía mínima.** Una prosopografía es una biografía colectiva: la misma ficha para cada integrante de un grupo. Elige una corporación latinoamericana con nómina publicada y fechable antes de 1950: una promoción universitaria, un cabildo, una corte de apelaciones, un Congreso. Define en una página la competencia (quién compite por qué), construye una muestra de veinte nombres con tres campos obtenidos de fuentes secundarias o diccionarios biográficos (credencial, primera posición del inventario, edad al obtenerla), calcula la mediana de espera y redacta un párrafo sobre qué faltaría para hablar de sobreproducción. La pieza central del informe es la lista de personas que compitieron y no llegaron: explica qué fuente podría hacerlas visibles. Si trabajas con otras personas, repartan los veinte nombres y comparen cómo codificó cada una los casos dudosos.
 
 **Ejercicio 1 (básico).** En 1600 hay 1.200 aspirantes activos a 9.000 beneficios que generan 300 vacantes al año. Calcula la razón por vacante anual y la razón por posición total, y di cuál usarías para medir tiempo de espera.
 
@@ -303,7 +301,7 @@ Población: admitidos a una Inn of Court o a un college en una ventana fija, por
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Prueba a explicarle por escrito a alguien que solo conoce el eslogan por qué «demasiados titulados» no es una hipótesis. Estas preguntas te ayudan a ordenar la respuesta:
 
 1. ¿Qué diferencia hay entre una razón de saturación calculada sobre existencias y una calculada sobre flujos?
 2. ¿Por qué puede aumentar la presión de élites después de que la matrícula universitaria haya vuelto a su nivel inicial?

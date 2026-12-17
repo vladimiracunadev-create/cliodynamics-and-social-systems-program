@@ -11,7 +11,7 @@
 > **Bloque:** [B08 · Teoría estructural-demográfica](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — está bien documentado que carestía y deterioro material acompañan a muchas protestas, pero se disputan tanto las series que miden ese deterioro como el paso desde el agravio agregado hasta la movilización efectiva.
 
-![Mapa de la clase C044](../../assets/diagramas/clases/C044.svg)
+![Dos episodios franceses dibujados como puertas con tres candados: en 1775 hay agravio y capacidad pero no oportunidad; en 1789 se abren los tres.](../../assets/diagramas/clases/C044.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -39,13 +39,11 @@ Antes de seguir, haz un ejercicio breve. Dispones de fondos para reconstruir una
 
 ## 🎯 Propósito
 
-De los tres componentes de la teoría estructural-demográfica presentada en [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md), el popular es el que parece más fácil de medir y el que más a menudo se mide mal. Parece fácil porque el sentido común ofrece la respuesta antes de abrir una fuente: la gente se rebela cuando tiene hambre, luego basta con encontrar el precio del pan. Se mide mal porque esa respuesta confunde al menos cuatro cosas distintas: el nivel de vida absoluto, el cambio respecto de lo que se esperaba, la distancia respecto de otros grupos y la capacidad de actuar en común.
+En el caso de apertura elegiste una serie para anticipar la protesta popular en Francia, y es probable que dudaras entre un precio, un salario, una razón o una edad. Esa duda es el problema de la clase. De los tres componentes de la teoría estructural-demográfica que viste en [C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md), el popular parece el más fácil de medir y es el que más a menudo se mide mal. Parece fácil porque el sentido común responde antes de abrir una fuente: la gente se rebela cuando tiene hambre, luego basta con el precio del pan. Se mide mal porque esa respuesta mezcla cosas distintas: cuánto se tiene, cuánto se esperaba tener, cómo se está respecto de otros y si hay alguna posibilidad de actuar en común.
 
-El potencial de movilización popular (en la literatura, *mass mobilization potential*, MMP) intenta capturar la disposición agregada de la población no perteneciente a las élites a participar en acciones colectivas contra el orden vigente. En la tradición de Goldstone y de Turchin se aproxima combinando un indicador de ingreso del trabajo, un indicador de concentración urbana y un indicador de juventud de la población.
+La literatura llama a esa disposición *potencial de movilización popular* (MMP, por *mass mobilization potential*) y la aproxima combinando un indicador de ingreso del trabajo, uno de concentración urbana y uno de juventud. En esta clase vas a construir uno para una sociedad y un periodo concretos, y a hacerlo con las cuentas a la vista: qué deflactor usas para descontar la subida de precios, entre qué lo divides y cómo juntas las tres piezas. Importa porque esas decisiones, que parecen técnicas, deciden la conclusión. Con los mismos jornales y los mismos precios se puede mostrar un deterioro del 50 % o del 15 %, y esa diferencia basta para que un estudio confirme o desmienta la teoría.
 
-La decisión de investigación que esta clase habilita es: **construir un indicador de presión popular para una sociedad y un periodo concretos, justificando el deflactor, el denominador y la forma de combinación, y declarar qué inferencias sobre protesta autoriza y cuáles no**. Es una decisión con consecuencias. Un mismo conjunto de jornales y precios puede mostrar un deterioro del 50 % o del 15 % según cómo se construya la canasta y qué se suponga sobre los días trabajados, y esa diferencia basta para que un estudio confirme o desmienta la teoría.
-
-Trabajaremos con el caso conductor del bloque, Inglaterra y Francia modernas, porque ahí están tanto algunas de las mejores series como algunas de las controversias más instructivas sobre ellas.
+Trabajaremos con el caso conductor del bloque, Inglaterra y Francia modernas, porque ahí están algunas de las mejores series y algunas de las controversias más instructivas sobre ellas. Al terminar sabrás qué puede afirmarse sobre protesta a partir de un indicador así y qué queda fuera de lo que autoriza.
 
 ## 📋 Resultados de aprendizaje
 
@@ -62,17 +60,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Salario real.** Es la cantidad de bienes que puede adquirirse con una remuneración dada. *Definición operacional:* remuneración nominal dividida por el costo, en el mismo lugar y año, de una canasta de consumo explícita, con ponderaciones declaradas. *Contraejemplo:* dividir un jornal por el precio del trigo produce un salario en trigo, que sobreestima la volatilidad del nivel de vida de hogares que sustituían cereales, cultivaban parte de su alimento o gastaban fracciones relevantes en alquiler y combustible.
+**Salario real.** Es lo que alcanza a comprar una paga, no cuánto dice el papel. Si tu sueldo sube 10 % y los precios 30 %, tu salario real bajó. Se calcula dividiendo la remuneración nominal por el costo, en el mismo lugar y año, de una canasta de consumo explícita, con las ponderaciones a la vista. Hay un atajo que engaña: dividir el jornal por el precio del trigo da un «salario en trigo», que exagera cuánto sube y baja el nivel de vida de los hogares que sustituían cereales, cultivaban parte de su comida o gastaban mucho en alquiler y combustible.
 
-**Salario relativo.** Es la remuneración del trabajo en proporción al producto por habitante o por trabajador. *Definición operacional:* salario nominal típico dividido por el PIB nominal per cápita, o alguna aproximación documentada a ese cociente. *Contraejemplo:* un salario real que crece 10 % mientras el producto por persona crece 60 % es una mejora absoluta y un deterioro relativo muy fuerte; un índice de privación no lo detectaría.
+**Salario relativo.** Es lo que gana el trabajo en proporción a lo que produce el país. Puedes vivir mejor que tus abuelos y aun así sentir que te quedas atrás, si los demás subieron mucho más. Se calcula dividiendo el salario típico por el producto nominal por habitante, o por alguna aproximación documentada de ese cociente. Un salario real que crece 10 % mientras el producto por persona crece 60 % es una mejora absoluta y un deterioro relativo muy fuerte, y un índice de privación absoluta no lo vería.
 
-**Privación relativa.** Es la brecha percibida entre lo que un grupo cree merecer o esperar y lo que obtiene. *Definición operacional:* requiere medir expectativas o usar una referencia defendible, por ejemplo el ingreso de la misma cohorte a la edad de sus padres. La formulación clásica en ciencia política es de Gurr (1970). *Contraejemplo:* una comunidad pobre cuyos miembros no conocen ni imaginan una situación mejor para gente como ellos tiene privación absoluta alta y privación relativa posiblemente baja.
+**Privación relativa.** Es la brecha entre lo que un grupo cree merecer y lo que obtiene. La clave está en «cree»: depende de con quién se compara y de qué conoció antes. La formulación clásica en ciencia política es de Gurr (1970). Medirla exige expectativas, que casi nunca están registradas, o una referencia defendible, como el ingreso de la misma cohorte a la edad de sus padres. Una comunidad pobre cuyos miembros no conocen ni imaginan algo mejor para gente como ellos tiene privación absoluta alta y puede tener privación relativa baja. No son sinónimos.
 
-**Peso juvenil.** Es la participación de adultos jóvenes en la población adulta. *Definición operacional:* habitantes de 15 a 24 años, o de 20 a 29, divididos por la población de 15 años o más, con el intervalo declarado. *Contraejemplo:* la proporción de menores de 15 años puede ser altísima en una población que crece rápido y no mide el concepto, porque los niños no forman las multitudes que la hipótesis tiene en mente.
+**Peso juvenil.** Responde a una pregunta sencilla: ¿qué parte de los adultos son jóvenes? Los jóvenes asumen más riesgos, tienen menos que perder y son quienes llenan las calles. Se mide con los habitantes de 15 a 24 años, o de 20 a 29, divididos por la población de 15 años o más, con el intervalo declarado. Cuidado con un error frecuente: la proporción de menores de 15 años puede ser altísima en una población que crece rápido y no mide el concepto, porque los niños no forman las multitudes que la hipótesis tiene en mente.
 
-**Concentración urbana.** Es la facilidad con que muchas personas agraviadas pueden encontrarse, comunicarse y alcanzar los centros de decisión. *Definición operacional:* proporción de la población en localidades sobre un umbral fijo de tamaño, complementada con el peso de la capital. *Contraejemplo:* una región de aldeas densas unidas por mercados semanales puede tener baja urbanización estadística y alta capacidad de coordinación, como mostraron muchas revueltas campesinas.
+**Concentración urbana.** Una ciudad funciona como un amplificador: junta personas que comparten un agravio, les permite hablar y las deja a pocas cuadras de quienes deciden. Se mide con la proporción de la población que vive en localidades sobre un tamaño fijo, complementada con el peso de la capital. El indicador tiene un punto ciego: una región de aldeas densas unidas por mercados semanales puede aparecer como poco urbana y tener una gran capacidad de coordinación, como mostraron muchas revueltas campesinas.
 
-**Capacidad de acción colectiva.** Es la disponibilidad de organizaciones, repertorios conocidos, liderazgos y recursos que convierten disposición en conducta. *Definición operacional:* presencia de gremios, comunidades con instituciones propias, congregaciones, redes laborales o experiencia reciente de movilización. *Contraejemplo:* una población con salario relativo en caída, joven y urbana, pero sometida a vigilancia densa y sin ninguna organización autónoma, puede permanecer quieta durante décadas.
+**Capacidad de acción colectiva.** Es lo que transforma el malestar en conducta: gremios, comunidades con instituciones propias, congregaciones, redes de trabajo, liderazgos, recursos y la memoria de haberlo hecho antes. Se rastrea buscando esas organizaciones o experiencias recientes de movilización. Sin ella, el resto no basta: una población con salario relativo en caída, joven y urbana, pero vigilada de cerca y sin organizaciones autónomas, puede permanecer quieta durante décadas.
 
 ## 📖 Desarrollo
 
@@ -88,33 +86,33 @@ Goldstone adoptó una síntesis particular. El potencial popular combina deterio
 
 ### Mecanismo: de la tierra escasa a la plaza llena
 
-El mecanismo agrario tiene una secuencia reconocible. Cuando la población crece sobre una base de tierra que se amplía poco, aumenta la oferta de trabajo, baja su producto marginal, suben los precios de los alimentos y suben las rentas. Los hogares responden trabajando más días, incorporando a mujeres y niños al trabajo remunerado, retrasando el matrimonio, migrando. Una parte de la migración se dirige a ciudades, donde la mortalidad es alta y el empleo irregular. Y el propio crecimiento demográfico rejuvenece la estructura por edades. De este modo un único proceso de fondo mueve a la vez los tres indicadores del MMP.
+El mecanismo agrario tiene una secuencia reconocible. Cuando la población crece sobre una base de tierra que se amplía poco, aumenta la oferta de trabajo, baja su producto marginal (lo que añade cada trabajador adicional), suben los precios de los alimentos y suben las rentas. Los hogares responden trabajando más días, incorporando a mujeres y niños al trabajo remunerado, retrasando el matrimonio, migrando. Una parte de la migración se dirige a ciudades, donde la mortalidad es alta y el empleo irregular. Y el propio crecimiento demográfico rejuvenece la estructura por edades. De este modo un único proceso de fondo mueve a la vez los tres indicadores del MMP.
 
 ```mermaid
 flowchart LR
-    A[Crecimiento demografico] --> B[Exceso de mano de obra]
-    A --> C[Cohortes jovenes mas numerosas]
-    B --> D[Caida del salario relativo]
-    B --> E[Migracion a ciudades]
-    D --> F[Agravio]
-    E --> G[Capacidad de concentracion]
-    C --> H[Disponibilidad biografica]
-    F --> I[Potencial de movilizacion]
+    A["Crecimiento demográfico"] --> B["Exceso de mano de obra"]
+    A --> C["Cohortes jóvenes más numerosas"]
+    B --> D["Caída del salario relativo"]
+    B --> E["Migración a ciudades"]
+    D --> F["Agravio"]
+    E --> G["Capacidad de concentración"]
+    C --> H["Disponibilidad biográfica"]
+    F --> I["Potencial de movilización"]
     G --> I
     H --> I
-    I --> J{Organizacion y oportunidad}
-    J -->|Presentes| K[Protesta sostenida]
-    J -->|Ausentes| L[Protesta dispersa, evasion o quietud]
-    R[Economia moral: regla percibida como violada] --> F
+    I --> J{"¿Organización y oportunidad?"}
+    J -->|"Presentes"| K["Protesta sostenida"]
+    J -->|"Ausentes"| L["Protesta dispersa, evasión o quietud"]
+    R["Economía moral: regla percibida como violada"] --> F
 ```
 
 El diagrama muestra dos cosas que suelen omitirse. La primera es que los tres indicadores **no son independientes**, porque comparten causa. Multiplicarlos y luego celebrar que el producto se mueve mucho puede equivaler a contar tres veces el crecimiento demográfico. La segunda es que entre el potencial y la protesta hay un nodo de decisión que el índice no contiene. Por eso la palabra «potencial» debe tomarse en serio: el MMP es una variable de disposición, y su validación contra recuentos de protestas está mediada por represión, organización y registro.
 
-Hay además un mecanismo de salida. La presión puede disiparse sin conflicto a través de emigración, colonización de tierras nuevas, expansión de la protoindustria o transferencias. La Inglaterra isabelina y Estuardo desarrolló un sistema de socorro parroquial a los pobres de alcance considerable, que junto con los mercados y el cambio agrario contribuyó a separar en Inglaterra la escasez de la mortalidad masiva antes que en Francia. Una sociedad puede por tanto tener salarios en caída y válvulas eficaces.
+Hay además un mecanismo de salida. La presión puede disiparse sin conflicto a través de emigración, colonización de tierras nuevas, expansión de la protoindustria (talleres artesanales dispersos en el campo, como el hilado y el tejido a domicilio) o transferencias. La Inglaterra isabelina y Estuardo desarrolló un sistema de socorro parroquial a los pobres de alcance considerable, que junto con los mercados y el cambio agrario contribuyó a separar en Inglaterra la escasez de la mortalidad masiva antes que en Francia. Una sociedad puede por tanto tener salarios en caída y válvulas eficaces.
 
 ### Medición: qué hay dentro de una serie salarial
 
-La serie que ha organizado gran parte de la discusión inglesa es la de Phelps Brown y Hopkins, que divide jornales de trabajadores de la construcción por el costo de una canasta de consumibles (Phelps Brown y Hopkins, 1956). En ella, el poder de compra del jornal cae del orden de la mitad o más entre fines del siglo XV y comienzos del XVII. Es una caída espectacular, muy compatible con la teoría. Antes de usarla hay que hacerle cinco preguntas.
+Una serie salarial parece un dato, y en realidad es una cadena de decisiones: a quién se mide, qué se cuenta como pago, cuántos días se supone que trabajaba, con qué se descuentan los precios. Cuando alguien cambia una, la historia cambia. La serie que ha organizado gran parte de la discusión inglesa es la de Phelps Brown y Hopkins, que divide jornales de trabajadores de la construcción por el costo de una canasta de consumibles (Phelps Brown y Hopkins, 1956). En ella, el poder de compra del jornal cae del orden de la mitad o más entre fines del siglo XV y comienzos del XVII. Es una caída espectacular, muy compatible con la teoría. Antes de usarla hay que hacerle cinco preguntas.
 
 ¿A quién representa? Los trabajadores de la construcción contratados por día en ciudades y por instituciones que llevaban cuentas no son una muestra de la población trabajadora, que era mayoritariamente rural.
 
@@ -128,7 +126,7 @@ La serie que ha organizado gran parte de la discusión inglesa es la de Phelps B
 
 La consecuencia práctica es una regla: **todo MMP debe calcularse al menos con dos series de ingreso construidas con supuestos distintos, y la conclusión debe enunciarse para ambas**.
 
-Las otras dos variables tienen problemas más modestos. La urbanización depende del umbral de tamaño y de los límites administrativos. La estructura por edades preindustrial suele provenir de retroproyección o de reconstitución de familias, por lo que su suavidad temporal puede ser en parte un producto del método.
+Las otras dos variables tienen problemas más modestos. La urbanización depende del umbral de tamaño y de los límites administrativos. La estructura por edades preindustrial suele provenir de retroproyección o de reconstitución de familias, por lo que su suavidad temporal puede ser en parte un producto del método: una reconstrucción que estira unas pocas observaciones sobre décadas enteras produce curvas lisas aunque la realidad no lo fuera.
 
 ### Variantes: agrario, industrial, contemporáneo
 
@@ -144,7 +142,7 @@ Sobre el componente juvenil existe además evidencia comparada fuera de la TED. 
 
 ¿Cómo se valida una variable de disposición? Hay tres estrategias, de calidad creciente.
 
-La primera es la **coincidencia de curvas**: se dibuja el MMP junto a un recuento de disturbios. Es débil, porque dos series con tendencia se parecerán por motivos triviales y porque los recuentos de disturbios dependen de la intensidad del registro, que crece con la prensa y la policía.
+La primera es la **coincidencia de curvas**: se dibuja el MMP junto a un recuento de disturbios. Es débil, porque dos series que suben o bajan con el tiempo se parecerán por motivos triviales (como dos plantas que crecen en el mismo jardín, no porque una cause a la otra) y porque los recuentos de disturbios dependen de la intensidad del registro, que crece con la prensa y la policía.
 
 La segunda es la **variación de corto plazo alrededor de la tendencia**. Se pregunta si los años con deterioro inusual tienen más protesta que sus vecinos. John Bohstedt, estudiando los motines ingleses y galeses en torno a 1790-1810, mostró que la probabilidad y la forma del motín dependían mucho del tipo de comunidad y de las relaciones políticas locales, incluso bajo presiones de precios compartidas (Bohstedt, 1983). Ese tipo de diseño es el que permite separar agravio y capacidad.
 
@@ -154,7 +152,7 @@ La frontera abierta está en construir paneles regionales donde precios, edades,
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C044](../../assets/diagramas/clases/C044-ejemplo.svg)
+![Barras apiladas: con la canasta de trigo el 59 % del aumento se atribuye al ingreso; con la canasta barata y más días trabajados, el 56 % se atribuye a la urbanización.](../../assets/diagramas/clases/C044-ejemplo.svg)
 
 Trabajaremos con un condado **ficticio**, Westmarch, observado en 1580 y en 1630. Todas las cifras son inventadas. El objetivo es calcular el cambio del potencial de movilización con dos medidas de ingreso y ver qué parte de la conclusión depende de la elección.
 
@@ -240,17 +238,13 @@ Como extensión, añade una columna de alquiler con su propio precio y su propia
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que en la Europa moderna las crisis de subsistencias fueron ocasiones recurrentes de acción colectiva, y que esa acción tenía formas reconocibles, objetivos limitados con frecuencia y una relación estrecha con ideas sobre abasto legítimo. La historiografía del motín, de Thompson (1971) a Bouton (1993) y Bohstedt (1983), es amplia y convergente en ese punto.
+Lo más sólido es el patrón de las crisis de subsistencias. En la Europa moderna fueron ocasiones recurrentes de acción colectiva, con formas reconocibles, objetivos con frecuencia limitados y una relación estrecha con ideas sobre cuál era un abasto legítimo. La historiografía del motín, de Thompson (1971) a Bouton (1993) y Bohstedt (1983), es amplia y converge en este punto, así que podemos darlo por bastante firme.
 
-**Sostiene moderadamente** que el crecimiento demográfico del largo siglo XVI estuvo acompañado en buena parte de Europa por un deterioro del poder de compra del trabajo remunerado por día. La dirección general aparece en muchas series. La magnitud es otra cuestión, y su traducción a ingreso familiar anual está abierta tras trabajos como el de Humphries y Weisdorf (2019).
+Con menos seguridad, pero con apoyo razonable, el crecimiento demográfico del largo siglo XVI se acompañó en buena parte de Europa de un deterioro del poder de compra del trabajo pagado por día. La dirección general aparece en muchas series; la magnitud es otra cuestión, y su traducción a ingreso familiar anual está abierta tras trabajos como el de Humphries y Weisdorf (2019). Algo parecido ocurre con la asociación entre cohortes juveniles grandes y violencia política, que se observa en paneles contemporáneos (Urdal, 2006). Llevarla hacia atrás, a sociedades con otra estructura de edades, otra mortalidad y otro significado de la juventud, es un paso adicional que no está demostrado.
 
-**Sostiene moderadamente también** la asociación entre cohortes juveniles grandes y violencia política en paneles contemporáneos (Urdal, 2006). Extenderla hacia atrás, a sociedades con otra estructura de edades, otra mortalidad y otro significado de la juventud, es una inferencia adicional.
+La discusión empieza en dos lugares. El primero es si la combinación de ingreso, urbanización y juventud mide algo mejor que cada pieza. Como las tres comparten una causa demográfica, su producto puede comportarse como una transformación no lineal del tamaño de la población. Un defensor de la teoría responderá, con razón, que la predicción relevante es la interacción con los otros dos componentes; un crítico preguntará entonces por qué no se exhibe esa interacción en un panel con casos negativos. El segundo es el orden entre agravio y organización: la posición de Tilly (1978), en su versión fuerte, sostiene que, controlando por capacidad organizativa y oportunidad, el deterioro material añade poco. Como los datos históricos rara vez permiten medir ambas cosas con calidad comparable, la disputa suele decidirse según cuál variable está mejor documentada en el caso.
 
-**Es materia de debate** que la combinación particular de ingreso, urbanización y juventud mida algo mejor que cualquiera de sus partes. Como las tres comparten causa demográfica, su producto puede comportarse como una transformación no lineal del tamaño de la población. Un defensor de la teoría responderá, con razón, que la predicción relevante es la interacción con los otros dos componentes. Un crítico preguntará entonces por qué no se exhibe esa interacción en un panel con casos negativos.
-
-**Es materia de debate asimismo** el orden entre agravio y organización. La posición de Tilly (1978), en su versión fuerte, sostiene que controlando por capacidad organizativa y oportunidad el deterioro material añade poco. Los datos históricos disponibles rara vez permiten medir ambas cosas con calidad comparable, de modo que la disputa se decide con frecuencia por cuál variable está mejor documentada en el caso.
-
-**No sostiene** que exista un umbral de salario real por debajo del cual las sociedades se rebelan; que la ausencia de protesta registrada indique ausencia de agravio, puesto que la resistencia cotidiana, la evasión fiscal y la emigración dejan otras huellas o ninguna; ni que un MMP alto permita atribuir intenciones a grupos o personas. Tampoco autoriza a leer toda protesta como síntoma patológico. Muchas movilizaciones populares fueron demandas de derechos con contenido propio, y describirlas solo como descarga de presión borra lo que sus participantes querían, un problema discutido en [C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md).
+Hay cosas que la evidencia no permite decir. No hay un umbral de salario real por debajo del cual las sociedades se rebelen. Que no haya protesta registrada no indica ausencia de agravio, porque la resistencia cotidiana, la evasión fiscal y la emigración dejan otras huellas o ninguna. Un MMP alto tampoco permite atribuir intenciones a grupos o personas, y no autoriza a leer toda protesta como un síntoma patológico: muchas movilizaciones populares fueron demandas de derechos con contenido propio, y describirlas solo como descarga de presión borra lo que sus participantes querían, un problema discutido en [C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md).
 
 ## 🌎 Desde Chile y América Latina
 
@@ -262,7 +256,7 @@ El estallido de octubre de 2019 es el caso contemporáneo obligado. Ocurrió tra
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): auditoría de una serie salarial.** Cada pareja toma una serie de remuneraciones publicada para alguna región latinoamericana antes de 1930, de un libro o artículo disponible en su biblioteca. Debe producir una ficha de dos páginas con: población de trabajadores representada; unidad de pago y componentes en especie; deflactor y ponderaciones; supuesto sobre días trabajados; años faltantes y método de relleno; dos especificaciones alternativas razonables; y un párrafo final titulado «Qué puedo afirmar sobre presión popular con esta serie». Si la fuente no permite completar un campo, se escribe «no informado»; no se infiere.
+**Taller: auditoría de una serie salarial.** Toma una serie de remuneraciones publicada para alguna región latinoamericana antes de 1930, de un libro o artículo que puedas conseguir en una biblioteca. Produce una ficha de dos páginas con: población de trabajadores representada; unidad de pago y componentes en especie; deflactor y ponderaciones; supuesto sobre días trabajados; años faltantes y método de relleno; dos especificaciones alternativas razonables; y un párrafo final titulado «Qué puedo afirmar sobre presión popular con esta serie». Si la fuente no permite completar un campo, escribe «no informado» y no lo infieras. Si lo haces con otra persona, comparen sus fichas y discutan dónde difieren.
 
 **Ejercicio 1 (básico).** El salario nominal sube de 20 a 30, la canasta de 100 a 125 y el producto nominal por persona de 200 a 420. Calcula el cambio del salario real y el del salario relativo.
 
@@ -325,7 +319,7 @@ Unidades: regiones-año. Variables: desviación del precio real del pan y peso u
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que una amiga te cuenta que «los salarios cayeron, así que habrá protestas». Intenta contestarle por escrito, sin mirar la clase, con ayuda de estas preguntas:
 
 1. ¿Qué mecanismo de movilización presupone cada uno: salario real, salario relativo y privación relativa?
 2. ¿Por qué el supuesto sobre días trabajados puede cambiar la conclusión sobre deterioro, y qué medida elegirías según el concepto?

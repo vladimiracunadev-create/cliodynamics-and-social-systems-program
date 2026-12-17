@@ -11,7 +11,7 @@
 > **Bloque:** [B08 · Teoría estructural-demográfica](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — la teoría organiza de forma convincente varios casos estudiados en detalle, pero sus pruebas dependen en buena medida de casos conocidos de antemano y de operacionalizaciones elegidas por quienes la defienden.
 
-![Mapa de la clase C043](../../assets/diagramas/clases/C043.svg)
+![Diagrama de Venn: deterioro popular, exceso de élites y crisis fiscal se cruzan en el riesgo de quiebra estatal; un detonante decide cuándo.](../../assets/diagramas/clases/C043.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -27,7 +27,7 @@
 
 El caso conductor de este bloque es la comparación entre Inglaterra y Francia modernas. Conviene comenzar por el problema que esa comparación plantea, antes de introducir ninguna teoría.
 
-En la Inglaterra de 1640, Carlos I se ve obligado a convocar al Parlamento después de once años de gobierno personal. Necesita dinero porque una guerra contra sus súbditos escoceses ha agotado los expedientes con que la Corona venía financiándose. El Parlamento que reúne no está dispuesto a concederlo sin reformas profundas, una parte considerable de la nobleza y la *gentry* desconfía del rey en materia religiosa y fiscal, y Londres dispone de una población numerosa y movilizable. En menos de dos años hay guerra civil.
+En la Inglaterra de 1640, Carlos I se ve obligado a convocar al Parlamento después de once años de gobierno personal. Necesita dinero porque una guerra contra sus súbditos escoceses ha agotado los expedientes con que la Corona venía financiándose. El Parlamento que reúne no está dispuesto a concederlo sin reformas profundas, una parte considerable de la nobleza y de la *gentry* (los terratenientes sin título que dominaban la política local) desconfía del rey en materia religiosa y fiscal, y Londres dispone de una población numerosa y movilizable. En menos de dos años hay guerra civil.
 
 En la Francia de 1787 y 1788, Luis XVI se ve obligado a buscar el consentimiento de cuerpos privilegiados para una reforma fiscal. Necesita dinero porque el servicio de una deuda acumulada, en parte por la intervención en la guerra de independencia norteamericana, absorbe una fracción enorme del gasto. Los notables y los parlamentos bloquean la reforma, la convocatoria de los Estados Generales abre una disputa sobre quién representa a la nación, la cosecha de 1788 es mala y el precio del pan alcanza un máximo en el verano de 1789.
 
@@ -39,11 +39,11 @@ Antes de continuar, escribe en media página tu propia respuesta: ¿qué tendrí
 
 ## 🎯 Propósito
 
-Entre 1640 y 1660 Inglaterra tuvo guerra civil, ejecutó a su rey y ensayó una república. En esas mismas décadas, o muy cerca de ellas, la monarquía francesa atravesó la Fronda, el Imperio otomano encadenó deposiciones y revueltas y la dinastía Ming cayó. Siglo y medio después, Francia inició una revolución que arrastró a buena parte de Europa. Un historiador puede contar cada episodio con sus propios protagonistas y quedar satisfecho. Un científico social se hace otra pregunta: si hay configuraciones de condiciones que vuelven más probable la quiebra de un Estado, y si esas configuraciones pueden describirse antes de saber cómo terminó la historia.
+Acabas de escribir qué tendrías que ver en la Inglaterra de 1790 para esperar que no siguiera el camino de Francia. Esa pregunta es el corazón de la clase, y el problema que hay detrás es más general: ¿existen configuraciones de condiciones que vuelven más probable la quiebra de un Estado, y se pueden describir *antes* de saber cómo terminó la historia? Entre 1640 y 1660 Inglaterra tuvo guerra civil, ejecutó a su rey y ensayó una república. Por esos mismos años la monarquía francesa atravesó la Fronda, el Imperio otomano encadenó deposiciones y revueltas, y la dinastía Ming cayó. Un historiador puede contar cada episodio con sus protagonistas y quedar conforme. A ti te sirve más una regla que puedas llevar a otros casos.
 
-La teoría estructural-demográfica (TED en esta clase) es la respuesta más desarrollada a esa pregunta dentro de la cliodinámica. Sostiene que la presión demográfica no produce crisis por sí sola, sino a través de tres intermediarios: deterioro de la situación de la población común, competencia creciente entre élites y sus aspirantes, y debilitamiento fiscal y político del Estado. Cuando los tres coinciden, el riesgo de ruptura sube de forma no proporcional.
+La teoría estructural-demográfica (TED, en esta clase) es el intento más desarrollado de encontrarla dentro de la cliodinámica. «Estructural» quiere decir que habla de condiciones lentas y no de decisiones de personas; «demográfica», que parte del número de habitantes. Su tesis es que el crecimiento de la población no produce crisis por sí solo. Actúa a través de tres intermediarios: la situación de la gente común, la competencia entre élites y aspirantes, y la caja del Estado. Cuando los tres empeoran a la vez, el riesgo de ruptura sube mucho más de lo que sugiere cada uno por separado.
 
-La decisión de investigación que esta clase habilita es la siguiente: **ante una explicación que invoca «presiones estructurales», determinar si constituye una aplicación contrastable de la TED o una narración que acomoda cualquier desenlace**. Para eso hay que saber nombrar los componentes, dibujar las relaciones causales entre ellos, decir qué observación contaría en contra y separar tres afirmaciones de distinta fuerza: que la teoría *describe* bien ciertos casos, que *explica* esos casos mejor que sus rivales y que *anticipa* casos no usados para construirla. Las otras ocho clases del bloque desarrollan cada pieza. Esta levanta el plano del edificio.
+Lo que vas a hacer es aprender a usarla con sentido crítico. Eso significa nombrar los tres componentes, dibujar cómo se empujan entre sí, decir qué observación contaría en contra y notar cuándo alguien invoca «presiones estructurales» para acomodar cualquier desenlace. Esta clase levanta el plano del edificio; las otras ocho del bloque construyen cada pieza.
 
 ## 📋 Resultados de aprendizaje
 
@@ -61,17 +61,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Potencial de movilización popular (MMP, por *mass mobilization potential*).** Es la disposición agregada de la población común a participar en acciones colectivas contra el orden vigente. *Definición operacional:* se aproxima con indicadores de ingreso real o relativo de los trabajadores, concentración urbana y peso de las cohortes jóvenes, medidos para un territorio y un periodo explícitos. *Contraejemplo:* una población muy pobre, dispersa, envejecida y con ingresos estables respecto de lo que conoció la generación anterior puede tener bajo potencial de movilización. La pobreza absoluta no es el concepto. [C044](../B08-teoria-estructural-demografica/C044-potencial-de-movilizacion-popular.md) lo desarrolla.
+**Potencial de movilización popular (MMP, por *mass mobilization potential*).** Es cuánta disposición hay, entre la gente común, a juntarse y actuar contra el orden vigente. Imagina dos barrios igual de pobres: en uno la gente viene de años de ingresos estables y vive dispersa y envejecida; en el otro, los salarios cayeron hace poco, hay mucha juventud y todos se cruzan en la misma plaza. El segundo tiene más potencial, aunque no sea más pobre. Por eso se aproxima con tres señales: ingreso real o relativo de los trabajadores, concentración urbana y peso de las cohortes jóvenes, siempre para un territorio y un periodo declarados. Se confunde con la pobreza absoluta, y no son lo mismo. [C044](../B08-teoria-estructural-demografica/C044-potencial-de-movilizacion-popular.md) lo desarrolla.
 
-**Potencial de movilización de élites (EMP).** Es la intensidad de la competencia entre quienes tienen o aspiran a tener posiciones de poder, riqueza y prestigio, en tanto puede convertirse en apoyo a facciones contrarias al gobierno. *Definición operacional:* razón entre aspirantes calificados y posiciones disponibles, o combinación del tamaño relativo de la élite y la evolución de su ingreso relativo. *Contraejemplo:* una nobleza que se duplica mientras se duplican en igual medida los cargos, las rentas y las vías de carrera ha crecido sin sobreproducirse. [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md) lo desarrolla.
+**Potencial de movilización de élites (EMP).** Piensa en un partido con más candidatos que cargos: los que se quedan sin silla no se van a casa, arman otra lista. El EMP mide esa presión, la intensidad de la competencia entre quienes tienen o aspiran a tener poder, riqueza y prestigio, en cuanto puede convertirse en apoyo a facciones contrarias al gobierno. Se calcula como razón entre aspirantes calificados y posiciones disponibles, o combinando el tamaño relativo de la élite con la evolución de su ingreso. Más élite no es sobreproducción: si una nobleza se duplica y los cargos, las rentas y las carreras también se duplican, creció sin sobreproducirse. [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md) lo desarrolla.
 
-**Estrés fiscal del Estado (SFD, por *state fiscal distress*).** Es la pérdida de capacidad del gobierno para financiar coerción, patronazgo y servicios con medios que la sociedad considere aceptables. *Definición operacional:* combinación de la carga de la deuda respecto de los ingresos, el costo de refinanciarla y algún indicador de confianza o legitimidad. *Contraejemplo:* un Estado con deuda muy alta pero recaudación elástica y crédito barato, como Gran Bretaña después de 1763, puede tener un estrés menor que otro con deuda inferior y crédito caro. [C046](../B08-teoria-estructural-demografica/C046-estres-estatal.md) lo desarrolla.
+**Estrés fiscal del Estado (SFD, por *state fiscal distress*).** Es la dificultad del gobierno para pagar lo que necesita para mantenerse (ejército, favores a los poderosos, servicios) sin recurrir a medios que la sociedad rechace. La deuda sola no lo dice. Hay que mirar tres cosas juntas: cuánto pesa la deuda frente a los ingresos, cuánto cuesta refinanciarla y si hay confianza en el gobierno. Gran Bretaña después de 1763 tenía una deuda enorme, pero recaudaba con eficacia y pedía prestado barato; su estrés era menor que el de un Estado con menos deuda y crédito caro. [C046](../B08-teoria-estructural-demografica/C046-estres-estatal.md) lo desarrolla.
 
-**Interacción.** Es la proposición de que el efecto de un componente sobre el riesgo depende del nivel de los otros. *Definición operacional:* en un modelo estadístico, término de interacción distinto de cero o forma funcional multiplicativa que supera fuera de muestra a la aditiva. *Contraejemplo:* si el estrés fiscal elevara la probabilidad de crisis en la misma cantidad con élites unidas que con élites fracturadas, la afirmación característica de la TED sería falsa aunque el estrés fiscal importara.
+**Interacción.** Es la idea de que un problema pesa más o menos según cómo estén los otros. Un resfrío con las defensas bajas no es lo mismo que un resfrío en una persona sana. Para la TED, una caja fiscal debilitada es mucho más peligrosa cuando las élites están divididas que cuando están unidas. Se reconoce en los datos de dos maneras: un término de interacción distinto de cero en un modelo estadístico, o una fórmula multiplicativa que predice mejor, con datos nuevos, que una aditiva. Si el estrés fiscal subiera el riesgo lo mismo con élites unidas que con élites fracturadas, la afirmación característica de la TED sería falsa, aunque el estrés fiscal siguiera importando.
 
-**Detonante.** Es un acontecimiento de corta duración que convierte una situación de riesgo en una crisis efectiva: una derrota, una sucesión disputada, una mala cosecha, una muerte. *Definición operacional:* evento fechable cuya distribución temporal no puede predecirse a partir de los componentes estructurales. *Contraejemplo:* una deuda que crece durante treinta años no es un detonante; la negativa de unos prestamistas a renovar un vencimiento en una semana concreta sí puede serlo.
+**Detonante.** Es el golpe puntual que convierte una situación de riesgo en crisis efectiva: una derrota militar, una sucesión disputada, una mala cosecha, una muerte. Se reconoce porque es un evento con fecha y porque su momento no se deduce de los componentes estructurales. Una deuda que crece durante treinta años no es un detonante, es parte del terreno; que unos prestamistas se nieguen a renovar un vencimiento en una semana concreta sí puede serlo. Es la chispa sobre el pasto seco: el pasto explica cuánto arde, la chispa explica el día.
 
-**Caso negativo.** Es un caso con valores altos en las variables causales propuestas y sin el resultado, o con el resultado y sin las variables. *Definición operacional:* debe identificarse con los mismos criterios de medición que los casos positivos y antes de consultar el desenlace, cuando sea posible. *Contraejemplo:* mostrar la Suiza del siglo XIX como prueba de que la estabilidad acompaña a la baja presión, después de haber elegido Suiza por ser estable, no aporta un caso negativo en sentido metodológico.
+**Caso negativo.** Es un caso que contradice la teoría: tiene valores altos en las variables causales y no hay crisis, o hay crisis sin las variables. Es la prueba más valiosa de cualquier teoría, y por eso hay que reconocerlo con las mismas reglas de medición que se usan con los casos positivos, y antes de saber cómo terminó la historia. Elegir la Suiza del siglo XIX porque fue estable, y luego mostrar que tenía baja presión, no es un caso negativo: es un caso elegido por su desenlace.
 
 ## 📖 Desarrollo
 
@@ -83,31 +83,31 @@ La segunda conversación es la sociología histórica de la revolución. Theda S
 
 La tercera es la discusión sobre la llamada crisis general del siglo XVII, que es el caso conductor de [B01](../B01-fundamentos-y-epistemologia/README.md): la sospecha de que la simultaneidad de crisis en Eurasia pedía una explicación que no fuera local.
 
-Goldstone unió las tres. Su movimiento central fue negarse a la vía corta del maltusianismo. La población importa, sostuvo, pero sus efectos políticos decisivos pasan por canales institucionales: la inflación erosiona ingresos estatales que están fijados en términos nominales o responden con rezago; el crecimiento de familias acomodadas multiplica a los pretendientes a cargos y tierras; el exceso de mano de obra abarata el trabajo y encarece la subsistencia. Ninguno de esos canales requiere que la gente se muera de hambre (Goldstone, 1991). Peter Turchin formalizó después el argumento en términos de sistemas dinámicos con retroalimentación (Turchin, 2003) y, con Sergey Nefedov, lo extendió a una serie de ciclos seculares en sociedades agrarias (Turchin y Nefedov, 2009), materia de [C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md).
+Goldstone unió las tres. Su movimiento central fue negarse a la vía corta del maltusianismo. La población importa, sostuvo, pero sus efectos políticos decisivos pasan por canales institucionales: la inflación erosiona ingresos estatales que están fijados en cifras nominales (un impuesto de cantidad fija pesa menos cuando todo sube de precio) o que se ajustan con retraso; el crecimiento de familias acomodadas multiplica a los pretendientes a cargos y tierras; el exceso de mano de obra abarata el trabajo y encarece la subsistencia. Ninguno de esos canales requiere que la gente se muera de hambre (Goldstone, 1991). Peter Turchin formalizó después el argumento en términos de sistemas dinámicos con retroalimentación (Turchin, 2003) y, con Sergey Nefedov, lo extendió a una serie de ciclos seculares en sociedades agrarias (Turchin y Nefedov, 2009), materia de [C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md).
 
 ### Mecanismo: tres canales y sus retroalimentaciones
 
-La versión mínima de la teoría puede escribirse como seis proposiciones. Primera: en una economía con tierra y empleo poco elásticos, el crecimiento sostenido de la población deprime el ingreso del trabajo y eleva precios y rentas. Segunda: esa redistribución favorece inicialmente a propietarios y empleadores, lo que permite que crezca el número de familias con nivel y expectativas de élite. Tercera: cuando ese número supera la capacidad de absorción de cargos, tierras y patronazgo, la competencia se intensifica y se forman facciones. Cuarta: los ingresos estatales tienden a rezagarse respecto de precios y obligaciones, mientras aumentan las demandas de patronazgo y de gasto militar. Quinta: un Estado que intenta cerrar la brecha con nuevos impuestos o expedientes afecta a élites ya divididas y a una población ya presionada, con pérdida de legitimidad. Sexta: la coincidencia de los tres deterioros permite coaliciones entre contraélites y sectores populares capaces de desafiar al Estado.
+La versión mínima de la teoría puede escribirse como seis proposiciones. Primera: en una economía con tierra y empleo poco elásticos (es decir, que no se estiran cuando llega más gente), el crecimiento sostenido de la población deprime el ingreso del trabajo y eleva precios y rentas. Segunda: esa redistribución favorece inicialmente a propietarios y empleadores, lo que permite que crezca el número de familias con nivel y expectativas de élite. Tercera: cuando ese número supera la capacidad de absorción de cargos, tierras y patronazgo, la competencia se intensifica y se forman facciones. Cuarta: los ingresos estatales tienden a rezagarse respecto de precios y obligaciones, mientras aumentan las demandas de patronazgo y de gasto militar. Quinta: un Estado que intenta cerrar la brecha con nuevos impuestos o expedientes afecta a élites ya divididas y a una población ya presionada, con pérdida de legitimidad. Sexta: la coincidencia de los tres deterioros permite coaliciones entre contraélites y sectores populares capaces de desafiar al Estado.
 
-Lo que convierte esto en algo más que una lista es la estructura de retroalimentación. El diagrama la ordena.
+Lo que convierte esto en algo más que una lista es la retroalimentación: cada efecto vuelve a empujar a su propia causa. El diagrama ordena esas idas y vueltas; léelo siguiendo las flechas con el dedo.
 
 ```mermaid
 flowchart TD
-    P[Crecimiento demografico] -->|abarata trabajo| W[Caida del ingreso relativo del trabajo]
-    W -->|eleva rentas y margenes| E[Expansion de elites y aspirantes]
-    E -->|compiten por cargos y rentas| F[Faccionalismo de elite]
-    P -->|sube precios| S[Estres fiscal]
-    E -->|demandan patronazgo| S
-    S -->|nuevos impuestos| L[Perdida de legitimidad]
-    W --> M[Potencial de movilizacion popular]
-    F --> C[Coalicion desafiante]
+    P["Crecimiento demográfico"] -->|"abarata el trabajo"| W["Caída del ingreso relativo del trabajo"]
+    W -->|"eleva rentas y márgenes"| E["Expansión de élites y aspirantes"]
+    E -->|"compiten por cargos y rentas"| F["Facciones dentro de la élite"]
+    P -->|"sube los precios"| S["Estrés fiscal"]
+    E -->|"demandan patronazgo"| S
+    S -->|"nuevos impuestos"| L["Pérdida de legitimidad"]
+    W --> M["Potencial de movilización popular"]
+    F --> C["Coalición desafiante"]
     M --> C
     L --> C
-    D[Detonante contingente] --> Q{Crisis politica}
+    D["Detonante contingente"] --> Q{"Crisis política"}
     C --> Q
-    Q -->|guerra y mortalidad| P
-    Q -->|destruccion o depuracion| E
-    Q -->|reforma o default| S
+    Q -->|"guerra y mortalidad"| P
+    Q -->|"destrucción o depuración"| E
+    Q -->|"reforma o impago"| S
 ```
 
 Hay dos bucles que conviene seguir con el dedo. El primero es un bucle de refuerzo: la caída del ingreso del trabajo alimenta la expansión de las élites, y unas élites más numerosas que intentan conservar su nivel de vida presionan sobre rentas y salarios, lo que deprime más el ingreso del trabajo. [C083](../B08-teoria-estructural-demografica/C083-la-bomba-de-riqueza-y-la-redistribucion-del-ingreso.md) le da nombre propio, la bomba de riqueza. El segundo es un bucle de corrección, lento y con frecuencia violento: la crisis reduce población, depura élites o fuerza una reorganización fiscal, y con ello baja las presiones que la produjeron. La combinación de un refuerzo relativamente rápido con una corrección retardada es la razón por la que la teoría puede generar oscilaciones de largo periodo, un punto formal que se estudia en [C086](../B09-dinamica-de-sistemas-y-simulacion/C086-retardos-oscilaciones-y-ciclos-endogenos.md).
@@ -140,7 +140,7 @@ Existe además una variante operativa que no es estrictamente estructural-demogr
 
 ### Frontera: qué contaría en contra
 
-Una teoría con tres factores, interacción, rezagos variables y detonantes exógenos tiene muchos grados de libertad. Para que siga siendo científica, sus usuarios deben comprometerse con observaciones prohibidas. Propongo cuatro, en orden creciente de exigencia.
+Una teoría con tres factores, interacción, rezagos variables y detonantes exógenos tiene muchos grados de libertad. Para que siga siendo científica, sus usuarios deben comprometerse con observaciones prohibidas, hechos que, si aparecieran, la dejarían en mala posición. Propongo cuatro, en orden creciente de exigencia.
 
 Primera: una población de casos con valores altos y simultáneos en los tres componentes durante dos o tres décadas que, en proporción similar a los casos de valores bajos, no experimente inestabilidad. Esto atacaría la relación básica.
 
@@ -150,11 +150,13 @@ Tercera: que la sobreproducción de élites medida con datos de carreras no aume
 
 Cuarta: que un modelo rival más simple, por ejemplo uno que use solo tipo de régimen, inestabilidad previa y conflicto en países vecinos, iguale su capacidad predictiva. Esto no refutaría los mecanismos, pero retiraría la razón práctica para preferir la teoría.
 
+Antes de seguir conviene separar tres afirmaciones de fuerza muy distinta. La más modesta es que la teoría *describe* bien ciertos casos: ordena lo que ya sabemos. La intermedia es que los *explica* mejor que sus rivales. La más exigente es que *anticipa* casos que no se usaron para construirla. El respaldo que tiene la primera es bastante mayor que el de la tercera, y gran parte de las discusiones del bloque consisten en no dejar que el prestigio de una se transfiera a la otra.
+
 La disciplina predictiva es particularmente dura en este terreno. En los estudios de conflicto, variables con coeficientes significativos pueden aportar muy poco a la predicción fuera de muestra, de modo que significación y capacidad anticipatoria deben reportarse por separado. El bloque vuelve sobre ello en [C048](../B08-teoria-estructural-demografica/C048-criticas-y-alternativas-teoricas.md).
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C043](../../assets/diagramas/clases/C043-ejemplo.svg)
+![Barras del índice de tres reinos ficticios: promediados dan 1,47, 1,63 y 1,53; multiplicados dan 2,40, 4,35 y 2,60, con rangos de error que se solapan.](../../assets/diagramas/clases/C043-ejemplo.svg)
 
 Vamos a construir el razonamiento multiplicativo con tres reinos **ficticios**: Albania del Norte Sintética (A), Borgoña Sintética (B) y Cornualles Sintético (C). Para cada uno disponemos de los tres componentes expresados como razones respecto de su propio nivel en un año base, de modo que 1,0 significa «igual que hace cincuenta años». Todas las cifras son inventadas para el ejercicio.
 
@@ -232,15 +234,13 @@ Esa es la lección principal. El modelo produce crisis recurrentes porque fue es
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con bastante firmeza** varios hechos de base para el caso conductor. Inglaterra aproximadamente duplicó su población entre la década de 1540 y la de 1650, de algo menos de tres millones a algo más de cinco, según la reconstrucción de Wrigley y Schofield (1981) y con los márgenes propios de la retroproyección. Los precios de los alimentos subieron mucho en ese intervalo. Tanto la monarquía Estuardo antes de 1640 como la borbónica antes de 1789 enfrentaron problemas fiscales graves que las obligaron a buscar consentimiento de cuerpos capaces de condicionarlas. Ninguna de estas afirmaciones depende de aceptar la TED.
+Empecemos por lo que está bastante bien establecido, porque no depende de aceptar la teoría. Inglaterra aproximadamente duplicó su población entre la década de 1540 y la de 1650, de algo menos de tres millones a algo más de cinco, según la reconstrucción de Wrigley y Schofield (1981), con los márgenes propios de una cifra reconstruida hacia atrás. Los precios de los alimentos subieron mucho en ese intervalo. Y tanto la monarquía Estuardo antes de 1640 como la borbónica antes de 1789 enfrentaron problemas fiscales graves que las obligaron a buscar el consentimiento de cuerpos capaces de condicionarlas.
 
-**Sostiene moderadamente** que los tres componentes empeoraron de forma concurrente antes de varias grandes crisis modernas y que la combinación ofrece una lectura coherente de ellas. La evidencia aquí es la acumulada por Goldstone (1991) y por Turchin y Nefedov (2009). Su fuerza está en la densidad de los casos; su debilidad, en que esos casos fueron estudiados por investigadores que conocían el desenlace y que eligieron los indicadores.
+El paso siguiente ya es menos firme, aunque tiene apoyo. Que los tres componentes empeoraron a la vez antes de varias grandes crisis modernas, y que esa coincidencia ofrece una lectura coherente de ellas, es lo que muestran Goldstone (1991) y Turchin y Nefedov (2009). Su fuerza está en la densidad de los casos. Su debilidad es que fueron estudiados por investigadores que ya conocían el desenlace y que eligieron los indicadores. De ahí que la confianza deba ser moderada: los casos encajan, pero encajar con lo que uno sabía de antemano cuesta poco.
 
-**Es materia de debate** la interpretación causal. Una lectura estatista a la manera de Skocpol (1979) puede absorber gran parte de los mismos hechos poniendo la competencia internacional en el origen. Una lectura política al estilo de Tilly (1978) preguntará por qué la coalición desafiante logró organizarse. Los historiadores revisionistas de la guerra civil inglesa han subrayado el peso de decisiones personales, de la religión y del problema de gobernar tres reinos a la vez; Conrad Russell es la formulación clásica de esa posición (Russell, 1990). En su versión fuerte, la objeción dice que el mismo nivel de presión estructural era compatible con que en 1642 no hubiera guerra, y que por tanto la estructura explica poco de lo que se quería explicar.
+Donde de verdad se discute es en la causalidad. Una lectura estatista como la de Skocpol (1979) absorbe gran parte de los mismos hechos poniendo la competencia internacional en el origen. Una lectura política al estilo de Tilly (1978) pregunta por qué la coalición desafiante logró organizarse. Los historiadores revisionistas de la guerra civil inglesa subrayan decisiones personales, religión y el problema de gobernar tres reinos a la vez; Conrad Russell es la formulación clásica (Russell, 1990). En su versión fuerte, la objeción dice que el mismo nivel de presión era compatible con que en 1642 no hubiera guerra, y que entonces la estructura explica poco de lo que queríamos explicar. También se discute cómo medir el deterioro popular, porque las series salariales no coinciden (Humphries y Weisdorf, 2019), y cuánto creció la élite, que depende de dónde se trace la frontera del grupo.
 
-**Es materia de debate también** la medición del deterioro popular, por la discrepancia entre series salariales ya mencionada (Humphries y Weisdorf, 2019), y la del crecimiento de élites, que depende de dónde se trace la frontera del grupo.
-
-**No sostiene** que la teoría permita fechar revoluciones, que un valor alto de $\Psi$ sea una probabilidad de crisis, que el crecimiento demográfico sea causa suficiente de inestabilidad ni que los ciclos tengan un periodo fijo. Tampoco sostiene inferencias sobre individuos: que una sociedad tenga alto potencial de movilización no dice nada sobre si una persona concreta es peligrosa, y usar el índice para vigilar grupos sería un error científico además de ético, en la línea de lo discutido en [C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md).
+Lo que la evidencia no permite decir es bastante. No permite fechar revoluciones, ni leer un valor alto de $\Psi$ como una probabilidad de crisis, ni afirmar que el crecimiento demográfico sea causa suficiente de inestabilidad, ni que los ciclos tengan un periodo fijo. Tampoco autoriza inferencias sobre individuos: que una sociedad tenga alto potencial de movilización no dice nada sobre si una persona concreta es peligrosa, y usar el índice para vigilar grupos sería un error científico además de ético, en la línea de lo discutido en [C006](../B01-fundamentos-y-epistemologia/C006-etica-enfoque-humanista-y-pluralismo.md).
 
 Un resumen defendible sería este: la TED es un marco fértil para formular hipótesis sobre riesgo político de mediano plazo y para organizar la recolección de datos históricos. Su estatuto como teoría confirmada depende de pruebas prospectivas y de comparaciones con casos negativos que todavía son escasas.
 
@@ -254,7 +254,7 @@ Esa particularidad plantea una pregunta teórica seria para América Latina. La 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): el diagrama que puede perder.** Cada grupo elige una crisis política anterior a 1950, chilena o latinoamericana, y produce tres documentos en este orden. Primero, un diagrama causal estructural-demográfico de no más de doce nodos, con signo en cada flecha. Segundo, una tabla de medición que asigne a cada nodo un indicador, una fuente posible y una fecha de inicio de la serie que sea anterior en al menos treinta años a la crisis. Tercero, una «cláusula de derrota»: tres observaciones que, de encontrarse, llevarían al grupo a abandonar la interpretación. Los grupos intercambian sus documentos; el grupo lector intenta cumplir la cláusula de derrota con literatura secundaria en treinta minutos y redacta un párrafo con el resultado.
+**Taller: el diagrama que puede perder.** Elige una crisis política anterior a 1950, chilena o latinoamericana, y produce tres documentos en este orden. Primero, un diagrama causal estructural-demográfico de no más de doce nodos, con signo en cada flecha. Segundo, una tabla de medición que asigne a cada nodo un indicador, una fuente posible y una fecha de inicio de la serie que sea anterior en al menos treinta años a la crisis. Tercero, una «cláusula de derrota»: tres observaciones que, de encontrarse, te llevarían a abandonar la interpretación. Para cerrar, deja pasar unos días y vuelve a leer tus documentos como si fueran de otra persona: intenta cumplir tu propia cláusula de derrota con literatura secundaria y redacta un párrafo con el resultado. Si lo haces con otras personas, pueden intercambiar los documentos y revisarse mutuamente.
 
 **Ejercicio 1 (básico).** Clasifica cada elemento como componente estructural, mecanismo intermedio o detonante: (a) la negativa escocesa a aceptar el nuevo libro de oración en 1637; (b) el crecimiento demográfico inglés entre 1540 y 1640; (c) la multiplicación de graduados universitarios sin beneficio eclesiástico disponible.
 
@@ -297,7 +297,7 @@ El intervalo de sesenta y dos años entre presión alta y crisis no está acotad
 <details>
 <summary>Solución</summary>
 
-Unidad: país-década o región-década. Resultado: inicio de un episodio de inestabilidad definido con una regla externa al equipo. Modelos: regresión logística con los tres componentes en niveles frente a la misma con su producto, más una tercera con interacciones libres. Partición: estimar en un conjunto de regiones o en el periodo anterior a una fecha de corte y evaluar en regiones o periodos reservados. Criterio: diferencia en puntaje de Brier o en pérdida logarítmica fuera de muestra, con intervalos por remuestreo de regiones completas para respetar la dependencia temporal. Si la diferencia no se distingue de cero, se reporta que los datos no permiten elegir la forma funcional.
+Unidad: país-década o región-década. Resultado: inicio de un episodio de inestabilidad definido con una regla externa al equipo. Modelos: regresión logística con los tres componentes en niveles frente a la misma con su producto, más una tercera con interacciones libres. Partición: estimar en un conjunto de regiones o en el periodo anterior a una fecha de corte y evaluar en regiones o periodos reservados. Criterio: diferencia en puntaje de Brier (el error cuadrático medio de las probabilidades predichas) o en pérdida logarítmica, medida fuera de muestra, es decir, en datos que no sirvieron para ajustar el modelo, con intervalos por remuestreo de regiones completas para respetar la dependencia temporal. Si la diferencia no se distingue de cero, se reporta que los datos no permiten elegir la forma funcional.
 
 </details>
 
@@ -317,7 +317,7 @@ Unidad: país-década o región-década. Resultado: inicio de un episodio de ine
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Cierra la clase y explícale la teoría, por escrito, a alguien que no sepa nada de ella. Estas preguntas te marcan el camino; las que te cuesten indican qué releer:
 
 1. ¿Por qué canales actúa el crecimiento demográfico sobre el riesgo de quiebra estatal en la versión de Goldstone?
 2. ¿Qué bucle es de refuerzo y cuál es de corrección en el diagrama de la clase, y por qué importa que operen a velocidades distintas?
@@ -333,7 +333,7 @@ El taller se evalúa con esta rúbrica:
 | Diagrama causal | 25 % | Lista de factores con flechas | Signos y mecanismos explícitos | Identifica bucles y separa detonantes |
 | Tabla de medición | 25 % | Indicadores sin fuente | Indicador, fuente y unidad por nodo | Evalúa además sesgo y cobertura fuera de la crisis |
 | Cláusula de derrota | 30 % | Observaciones imposibles | Tres observaciones factibles | Incluye un caso negativo concreto y un plazo |
-| Revisión del trabajo ajeno | 20 % | Comentario genérico | Intenta cumplir la cláusula con literatura | Distingue qué parte del argumento cae y cuál sobrevive |
+| Revisión con ojos ajenos | 20 % | Comentario genérico | Intenta cumplir la cláusula con literatura | Distingue qué parte del argumento cae y cuál sobrevive |
 
 <!-- resumen -->
 > ### 🎒 En pocas palabras
