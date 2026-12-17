@@ -11,7 +11,7 @@
 > **Bloque:** [B13 · Evolución cultural y selección multinivel](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — los sesgos de aprendizaje social están bien documentados en laboratorio y los modelos formales son sólidos como matemática, pero identificar qué mecanismo generó una serie histórica concreta sigue siendo difícil.
 
-![Mapa de la clase C095](../../assets/diagramas/clases/C095.svg)
+![Una misma curva de adopción en S, compatible con cinco maneras distintas de transmitirse, y qué habría que buscar en cada caso](../../assets/diagramas/clases/C095.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ El caso conecta con la pregunta del bloque de forma directa. La cooperación a g
 
 ## 🎯 Propósito
 
-El bloque B13 se organiza alrededor de una pregunta que parece ingenua y no lo es: **¿por qué cooperan sociedades de millones de personas?** Un contribuyente en Arica financia un hospital en Punta Arenas que probablemente nunca pisará; un conductor se detiene ante un semáforo a las cuatro de la mañana; decenas de miles de funcionarios aplican reglas escritas por gente que ya murió. Ninguna explicación basada solo en el parentesco o en la reciprocidad cara a cara alcanza para esa escala. La familia de respuestas que estudia este bloque sostiene que una parte del asunto está en que los seres humanos heredan conductas, normas y técnicas por aprendizaje social, y que esa herencia tiene una dinámica propia.
+Con la S de la hora oficial en la mano, el problema queda planteado: tienes un resultado y cinco historias que lo producen. Vamos a resolverlo al revés de como se suele. En lugar de elegir la historia que suena mejor, escribirás cada una como una regla sobre **cómo se transmite un rasgo de unas personas a otras**, dejarás correr la regla unos periodos y mirarás qué le pasa a la frecuencia. Verás que copiar al azar, copiar lo que funciona, copiar a la mayoría y copiar a quien tiene prestigio se separan bastante en situaciones concretas, por ejemplo cuando la práctica todavía es rara. Esas situaciones te dicen qué documento ir a buscar.
 
-Antes de hablar de selección de grupos, de asabiya, de dioses o de ejércitos hace falta la pieza más básica: **cómo se transmite un rasgo de unas personas a otras y qué le ocurre a su frecuencia mientras lo hace**. Esa es la materia de esta clase. La decisión de investigación que habilita es la siguiente: cuando un historiador o una cientista social observa que una práctica se volvió común, y propone que «se difundió porque era útil», «porque la adoptaron las élites» o «porque todos imitaban a todos», poder convertir cada frase en un modelo con predicciones distintas y preguntarse si la serie disponible permite distinguirlas.
+Importa porque toda la pregunta del bloque, **por qué cooperan sociedades de millones de personas**, descansa sobre esta pieza. Si la disposición a pagar impuestos, a respetar un turno de riego o a fiarse de una pesa se aprende de otros, entonces explicar que sea común exige explicar ese aprendizaje. La ecuación de Price de [C096](../B13-evolucion-cultural-y-seleccion-multinivel/C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md) y el derrumbe de normas de [C101](../B13-evolucion-cultural-y-seleccion-multinivel/C101-normas-confianza-y-colapso-de-la-cooperacion.md) suponen que ya manejas estas reglas.
 
-La clase no pretende que la cultura sea un gen ni que la historia sea biología aplicada. Pretende algo más acotado: dar un vocabulario formal mínimo para que las afirmaciones sobre difusión, imitación y tradición dejen de ser intercambiables. Quien termina esta clase debería sentir incomodidad ante una curva en S presentada como prueba de contagio, porque habrá visto que procesos muy distintos producen curvas casi iguales.
+No te voy a pedir que creas que la cultura es un gen. El vocabulario viene de la genética de poblaciones (Cavalli-Sforza y Feldman, 1981; Boyd y Richerson, 1985) y tiene críticos serios que discuten si aquí se copia algo en absoluto (Sperber, 1996). Te pido algo menor: que la próxima vez que leas «se difundió por imitación», sepas preguntar «¿frente a qué otra cosa?».
 
 ## 📋 Resultados de aprendizaje
 
@@ -113,17 +113,17 @@ El diagrama siguiente resume cómo se pasa de una afirmación verbal a una predi
 
 ```mermaid
 flowchart TD
-    A[Observacion: una practica se volvio comun] --> B{Que rompe la simetria}
-    B -->|Nada| C[Copia insesgada: deriva]
-    B -->|Propiedad de la practica| D[Sesgo de contenido]
-    B -->|Cuantos la usan| E[Sesgo conformista]
-    B -->|Quien la usa| F[Sesgo de prestigio]
-    B -->|Alguien la impone| G[Coercion o politica]
-    C --> H[Sin direccion comun entre poblaciones]
-    D --> I[Crece aun siendo rara]
-    E --> J[Umbral y dependencia del estado inicial]
-    F --> K[Saltos tras adopcion por figuras concretas]
-    G --> L[Quiebres alineados con jurisdicciones]
+    A["Observación: una práctica se volvió común"] --> B{"¿Qué rompe la simetría?"}
+    B -->|Nada| C["Copia insesgada: deriva"]
+    B -->|Propiedad de la práctica| D["Sesgo de contenido"]
+    B -->|Cuántos la usan| E["Sesgo conformista"]
+    B -->|Quién la usa| F["Sesgo de prestigio"]
+    B -->|Alguien la impone| G["Coerción o política"]
+    C --> H["Sin dirección común entre poblaciones"]
+    D --> I["Crece aun siendo rara"]
+    E --> J["Umbral y dependencia del estado inicial"]
+    F --> K["Saltos tras la adopción por figuras concretas"]
+    G --> L["Quiebres alineados con jurisdicciones"]
 ```
 
 ### Medición: del laboratorio al archivo
@@ -162,7 +162,7 @@ La otra frontera es la identificación. Con la proliferación de corpus digitali
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C095](../../assets/diagramas/clases/C095-ejemplo.svg)
+![Uso de la fanega nueva en tres periodos, desde un mismo 30 %, con copia insesgada, sesgo de contenido y conformismo](../../assets/diagramas/clases/C095-ejemplo.svg)
 
 Trabajaremos con una comarca **ficticia** en la que se introduce una medida de áridos normalizada (llamémosla la fanega nueva) que compite con la medida tradicional. Queremos saber qué predice cada regla a partir de la misma situación inicial: un 30 % de los comerciantes usa la medida nueva, es decir, $p_0=0{,}30$.
 
@@ -289,7 +289,7 @@ Para un proyecto chileno hay fuentes en que el canal es parcialmente observable:
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de tres): diseñar una codificación que conserve el canal.** Elijan una práctica cuya difusión en Chile o en otro país latinoamericano les interese: una técnica agrícola, una forma asociativa como la sociedad de socorros mutuos, un tipo de protesta. Entreguen tres productos. Primero, tres mecanismos rivales escritos como reglas de adopción, cada uno con una predicción que los otros dos no hagan. Segundo, un diccionario de datos de no más de doce variables para codificar eventos de adopción, indicando qué fuente alimenta cada variable y qué valor recibe lo desconocido. Tercero, una tabla falsa, rotulada como ficticia, con ocho filas que mostrarían apoyo al mecanismo preferido del grupo y ocho que lo contradirían. El grupo vecino debe intentar explicar la primera tabla con uno de los mecanismos rivales.
+**Taller: diseña una base de datos que no pierda el canal.** Escoge una práctica cuya difusión en Chile o en otro país latinoamericano te dé curiosidad: una técnica agrícola, la sociedad de socorros mutuos, un tipo de protesta. Haz tres cosas. Primero, escribe tres mecanismos rivales como reglas de adopción, cada uno con una predicción que los otros dos no hagan. Segundo, arma un diccionario de no más de doce variables para codificar eventos de adopción, con la fuente que alimenta cada una y el valor que recibe lo desconocido. Tercero, inventa una tabla, rotulada como ficticia, con ocho filas que apoyarían tu mecanismo preferido y ocho que lo contradirían. Déjala un día y trata de explicar las ocho favorables con uno de los rivales: si te resulta fácil, a tu diccionario le falta una variable. Si lo haces con otras personas, pídele ese ataque a alguien que no haya visto tu diseño.
 
 **Ejercicio 1 (básico).** Clasifica como transmisión vertical, oblicua u horizontal, o indica que la información no alcanza: (a) una aprendiz de imprenta adquiere técnicas de un maestro sin parentesco, treinta años mayor; (b) dos conscriptos de la misma clase se enseñan canciones en el cuartel; (c) una nieta habla aimara y su abuela también.
 
@@ -352,7 +352,7 @@ El equilibrio iguala pagos: $1-x=1-c$, de donde $x=c=0{,}4$. En ese punto ambos 
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito antes de revisar la clase:
+Piensa en alguna costumbre que aprendiste sin darte cuenta, tenla presente y prueba a contestar esto con tus palabras:
 
 1. ¿Por qué la copia insesgada no cambia la frecuencia esperada y, sin embargo, puede universalizar una variante en una aldea?
 2. ¿Qué predicción distingue el sesgo de contenido del sesgo conformista cuando la variante es rara?

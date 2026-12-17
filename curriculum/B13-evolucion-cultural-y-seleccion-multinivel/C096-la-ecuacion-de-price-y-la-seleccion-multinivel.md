@@ -11,7 +11,7 @@
 > **Bloque:** [B13 · Evolución cultural y selección multinivel](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — la descomposición de Price es una identidad matemática establecida; su interpretación causal y su aplicación a la selección cultural de grupos en la historia están en disputa.
 
-![Mapa de la clase C096](../../assets/diagramas/clases/C096.svg)
+![Balanza con la selección dentro de los grupos en un plato y la selección entre grupos en el otro](../../assets/diagramas/clases/C096.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Esas respuestas pueden ser verdaderas o falsas, pero no se pueden ni siquiera di
 
 ## 🎯 Propósito
 
-Hay un argumento que reaparece en casi toda discusión sobre cooperación a gran escala y que se puede formular en dos frases. Dentro de un grupo, a quien coopera le va peor que a quien se aprovecha de la cooperación ajena. Entre grupos, a los que tienen más cooperadores les va mejor que a los que tienen menos. Si ambas frases son ciertas, **¿sube o baja la cooperación en la población total?** La respuesta verbal es «depende». La ecuación de Price dice exactamente de qué depende.
+Lo que acabas de leer parece un truco: ¿cómo va a bajar algo en todas las partes y subir en el total? Antes de sospechar de la base de datos, conviene formular bien la tensión. Dentro de un canal, a quien limpia le va peor que al vecino que no limpia. Entre canales, a los que tienen más gente limpiando les va mejor. Las dos frases son ciertas a la vez, de modo que la pregunta es **cuál de las dos pesa más**. La ecuación de Price (Price, 1970) es la manera de hacer esa cuenta, y la vamos a construir desde cero, calcularla a mano y después programarla.
 
-Esta clase enseña esa ecuación desde cero, la calcula a mano, la implementa en Python y, sobre todo, enseña qué no se le puede pedir. La decisión de investigación que habilita es concreta: cuando un autor afirma que una institución, una norma o una técnica se expandió «por selección de grupos», poder exigirle las cantidades que esa frase implica (cuáles son los grupos, qué se hereda, qué cuenta como aptitud, cuánta varianza hay entre grupos y cuánta dentro) y reconocer cuándo la afirmación es una descripción contable presentada como explicación causal.
+Aprenderla te da sobre todo un juego de preguntas. Cuando alguien escriba que una institución, una norma o un tipo de ejército se expandió «por selección de grupos», vas a poder responderle: ¿cuáles son los grupos?, ¿qué se hereda?, ¿qué cuenta como tener descendencia?, ¿cuánto difieren los grupos entre sí y cuánto difieren por dentro? Y vas a poder notar cuándo, después de contestar todo eso, lo que queda es una contabilidad correcta que todavía no explica nada.
 
-El asunto importa para el resto del bloque. La teoría de la asabiya ([C097](../B13-evolucion-cultural-y-seleccion-multinivel/C097-asabiya-y-la-teoria-de-la-frontera-metaetnica.md)), parte de los argumentos sobre religión ([C098](../B13-evolucion-cultural-y-seleccion-multinivel/C098-religion-rituales-y-dioses-moralizantes.md)) y la tesis de que la guerra seleccionó Estados grandes ([C099](../B13-evolucion-cultural-y-seleccion-multinivel/C099-tecnologia-militar-y-difusion-de-innovaciones.md)) son, en su versión evolutiva, afirmaciones sobre el término entre grupos de una descomposición de Price. Quien no entienda ese término terminará aceptándolas o rechazándolas por afinidad.
+Vale la pena detenerse aquí porque tres clases que vienen se apoyan en el mismo término entre grupos: la asabiya ([C097](../B13-evolucion-cultural-y-seleccion-multinivel/C097-asabiya-y-la-teoria-de-la-frontera-metaetnica.md)), parte de los argumentos sobre religión ([C098](../B13-evolucion-cultural-y-seleccion-multinivel/C098-religion-rituales-y-dioses-moralizantes.md)) y la idea de que la guerra seleccionó Estados grandes ([C099](../B13-evolucion-cultural-y-seleccion-multinivel/C099-tecnologia-militar-y-difusion-de-innovaciones.md)). Si ahora entiendes la acequia, después podrás discutir imperios.
 
 ## 📋 Resultados de aprendizaje
 
@@ -121,18 +121,18 @@ Hay cuatro palancas. La cooperación se favorece si aumenta el rendimiento grupa
 
 ```mermaid
 flowchart TD
-    A[Cambio en la frecuencia de cooperadores] --> B[Seleccion]
-    A --> C[Transmision]
-    B --> D[Componente entre grupos]
-    B --> E[Componente dentro de grupos]
-    D --> D1[Rendimiento grupal de cooperar]
-    D --> D2[Varianza entre grupos]
-    E --> E1[Penalizacion interna por cooperar]
-    E --> E2[Varianza dentro de grupos]
-    C --> C1[Asimilacion de migrantes]
-    C --> C2[Erosion o reforzamiento de normas]
-    D2 -.conformismo y fronteras.-> D
-    E1 -.castigo y reputacion.-> E
+    A["Cambio en la frecuencia de cooperadores"] --> B["Selección"]
+    A --> C["Transmisión"]
+    B --> D["Componente entre grupos"]
+    B --> E["Componente dentro de grupos"]
+    D --> D1["Rendimiento grupal de cooperar"]
+    D --> D2["Varianza entre grupos"]
+    E --> E1["Penalización interna por cooperar"]
+    E --> E2["Varianza dentro de grupos"]
+    C --> C1["Asimilación de migrantes"]
+    C --> C2["Erosión o reforzamiento de normas"]
+    D2 -."conformismo y fronteras".-> D
+    E1 -."castigo y reputación".-> E
 ```
 
 ### Medición: por qué la cultura cambia la aritmética
@@ -169,7 +169,7 @@ La salida consiste en tratar la partición como el comienzo de un problema causa
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C096](../../assets/diagramas/clases/C096-ejemplo.svg)
+![La proporción de cumplidores baja en los dos canales y sube en el valle porque el canal cumplidor pasa de 100 a 228 regantes](../../assets/diagramas/clases/C096-ejemplo.svg)
 
 Volvamos a la acequia con dos canales **ficticios**. El canal Alto tiene 100 regantes, de los cuales 80 cumplen. El canal Bajo tiene 100 regantes, de los cuales 20 cumplen. Supondremos transmisión fiel (cada descendiente conserva el tipo de su progenitor), de modo que el término de transmisión es cero.
 
@@ -283,7 +283,7 @@ La historia estatal ofrece una segunda cautela. Las repúblicas hispanoamericana
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): traducir una frase.** Elijan una frase del tipo «los Estados con servicio militar universal desplazaron a los que dependían de mercenarios». Produzcan un documento de tres páginas con: la definición de unidad y de borde; el rasgo y su codificación en cuatro valores o menos; la definición de descendencia; la lista de unidades perdedoras que deberían estar en la base y dónde se buscarían; qué fuente mediría el término dentro de grupos; un diagrama causal con al menos un confusor; y la frase original reescrita de manera que no afirme más de lo que ese diseño podría establecer. La pareja vecina actúa como crítica y debe proponer una explicación por imitación y otra por coerción.
+**Taller: traduce una frase grande a algo que se pueda contar.** Toma una frase como «los Estados con servicio militar universal desplazaron a los que dependían de mercenarios», o una parecida que hayas leído. Escribe unas tres páginas con: qué es una unidad y dónde termina; el rasgo, codificado en cuatro valores o menos; qué contaría como descendencia; qué unidades perdedoras deberían estar en la base y dónde las buscarías; qué fuente mediría lo que pasa dentro de cada unidad; un diagrama causal con al menos un confusor. Termina reescribiendo la frase original para que no afirme más de lo que ese diseño puede establecer, y ensaya contra ella una explicación por imitación y otra por coerción. Si lo haces con otras personas, repártanse esas dos réplicas.
 
 **Ejercicio 1 (básico).** Tres ciudades ficticias de igual tamaño tienen valores del rasgo 0, 1 y 2 y aptitudes 1, 1 y 2. Con transmisión fiel, calcula $\Delta\bar z$ con la ecuación de Price y verifica calculando la nueva media directamente.
 
@@ -352,7 +352,7 @@ Con los valores dados, $F>0{,}4/2{,}0=0{,}20$. Al menos un quinto de la varianza
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que un amigo te dice «eso es matemáticamente imposible» frente al caso de la acequia. Con esa conversación en mente, contesta:
 
 1. Deriva la ecuación de Price partiendo de la definición de la media en la generación siguiente.
 2. Explica a alguien sin formación matemática cómo puede bajar la cooperación en cada pueblo y subir en la región.

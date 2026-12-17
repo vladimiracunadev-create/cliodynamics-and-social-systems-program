@@ -11,7 +11,7 @@
 > **Bloque:** [B13 · Evolución cultural y selección multinivel](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — la asociación entre sistemas de registro y sociedades grandes es fuerte, pero se discute si la escritura fue condición, consecuencia o una de varias tecnologías sustituibles, y el propio registro escrito sesga la medición.
 
-![Mapa de la clase C100](../../assets/diagramas/clases/C100.svg)
+![Un khipu esquemático con cuatro cuerdas: registro, transmisión, procesamiento y autenticación](../../assets/diagramas/clases/C100.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Lo que el caso sugiere es cambiar la pregunta. En lugar de «¿tenían escritura
 
 ## 🎯 Propósito
 
-Cooperar entre millones exige recordar quién debe qué a quién. Exige saber cuántos contribuyentes hay, qué parcela es de quién, qué se prometió hace veinte años, cuánto grano queda en un depósito a cientos de kilómetros y qué ordenó alguien que ya murió. Ninguna memoria individual sostiene eso. De ahí una tesis antigua y plausible: **la escala de la cooperación está limitada por la capacidad de almacenar, transmitir y procesar información**, y la escritura fue la tecnología que levantó ese límite.
+El Tawantinsuyu acaba de arruinar la pregunta cómoda. Si preguntas «¿tenían escritura?», contestas que no y te quedas sin explicar cómo movían tropas, tributos y turnos de trabajo de millones de personas. Así que cambiaremos de pregunta: **¿qué necesita recordar, mover, calcular y certificar una autoridad para sostener la cooperación a esa escala, y con qué lo resolvió cada sociedad?** La escritura pasa a ser una de las respuestas posibles, al lado de cuerdas, sellos, rutinas y personas entrenadas.
 
-Esta clase somete la tesis a examen. Su decisión de investigación es doble. Por un lado, cómo medir capacidad informacional de una sociedad sin reducirla a la presencia de un alfabeto, algo que dejaría fuera al Estado inca y sobrevaloraría a sociedades con escritura confinada a unos pocos usos. Por otro, cómo razonar cuando **la variable explicativa es también el instrumento de observación**: sabemos más de las sociedades que escribieron, y sabemos más sobre su complejidad precisamente porque escribieron.
+Harás tres cosas con esa pregunta. Vas a descomponer la capacidad informacional en cuatro funciones que se pueden buscar por separado en un archivo. Vas a hacer una cuenta muy sencilla sobre por qué agregar pisos a una jerarquía ahorra canales y a la vez deforma las cifras que suben por ella. Y vas a simular una trampa que es fácil pasar por alto: **la variable explicativa es también el instrumento con que miramos**. Sabemos más de las sociedades que escribieron, así que un índice de complejidad puede salir más alto en ellas aunque no fueran más complejas.
 
-La clase aporta herramientas concretas: una descomposición de la capacidad informacional en funciones, un cálculo elemental de cómo crecen los costos de coordinación con el tamaño y con la jerarquía, y una simulación que muestra cómo un índice de complejidad puede inflarse por mera observabilidad. Es el complemento informacional de [C008](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md) sobre codificación histórica y el antecedente de [C120](../B16-replicaciones-y-controversias/C120-complejidad-social-en-una-dimension.md) sobre la medida sintética de complejidad.
+Esa trampa reaparece cada vez que trabajas con datos históricos codificados. Ya la rozaste en [C008](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md), al ver cómo se construye una base como Seshat, y volverás a ella en [C120](../B16-replicaciones-y-controversias/C120-complejidad-social-en-una-dimension.md), cuando se discuta si la complejidad social cabe en un solo número.
 
 ## 📋 Resultados de aprendizaje
 
@@ -89,19 +89,19 @@ El argumento tiene también una cara política. El registro que permite a un gob
 
 ```mermaid
 flowchart TD
-    A[Mas poblacion bajo una autoridad] --> B[Mas obligaciones que recordar]
-    B --> C{Como se resuelve}
-    C --> D[Mas niveles jerarquicos]
-    C --> E[Soportes de registro]
-    C --> F[Especialistas de memoria]
-    D --> G[Retraso y manipulacion]
-    E --> H[Menor costo de cotejar]
-    F --> I[Dependencia de personas]
+    A["Más población bajo una autoridad"] --> B["Más obligaciones que recordar"]
+    B --> C{"¿Cómo se resuelve?"}
+    C --> D["Más niveles jerárquicos"]
+    C --> E["Soportes de registro"]
+    C --> F["Especialistas de memoria"]
+    D --> G["Retraso y manipulación"]
+    E --> H["Menor costo de cotejar"]
+    F --> I["Dependencia de personas"]
     G --> E
-    H --> J[Mayor escala sostenible]
-    H --> K[Mayor capacidad extractiva]
-    E --> L[Mas huellas para el investigador]
-    L --> M[Complejidad medida mayor]
+    H --> J["Mayor escala sostenible"]
+    H --> K["Mayor capacidad extractiva"]
+    E --> L["Más huellas para el investigador"]
+    L --> M["Complejidad medida mayor"]
 ```
 
 El último tramo del diagrama, de `E` a `M`, no es un efecto sobre la sociedad sino sobre nuestros datos. Conviene dibujarlo siempre.
@@ -141,7 +141,7 @@ Las cautelas son tres. Primera, las variables informacionales forman parte del �
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C100](../../assets/diagramas/clases/C100-ejemplo.svg)
+![Gobernar 4.096 hogares de boca en boca deja intacto el 66 % de las cifras; con registro cotejado, el 98 %](../../assets/diagramas/clases/C100-ejemplo.svg)
 
 Calcularemos el costo informacional de gobernar una provincia **ficticia** de 4.096 hogares tributarios bajo distintas soluciones. Es un modelo didáctico.
 
@@ -233,7 +233,7 @@ Para Chile, la construcción de capacidad informacional estatal en los siglos XI
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la ficha de capacidad informacional.** Elijan un Estado latinoamericano y dos cortes temporales separados por unos cincuenta años. Construyan una ficha con las cuatro funciones, dos indicadores por función, valor en cada corte, fuente y grado de certeza. Luego redacten: (1) qué cambió más; (2) qué parte del cambio observado podría deberse a que se conserva mejor la documentación del segundo corte; (3) un choque externo entre ambos cortes que permitiera discutir dirección causal; (4) a quién benefició y a quién perjudicó el aumento de legibilidad. Intercambien la ficha con otra pareja, que debe encontrar un indicador que mida existencia normativa en lugar de uso efectivo.
+**Taller: dos fotos de un mismo Estado.** Elige un Estado latinoamericano y dos momentos separados por unos cincuenta años. Para cada momento llena una ficha con las cuatro funciones, dos indicadores por función, su valor, la fuente y cuánto confías en él. Después escribe cuatro párrafos: qué cambió más; qué parte del cambio podría ser solo que se conservan mejor los papeles del segundo momento; qué choque externo entre ambos te dejaría discutir la dirección causal, y a quién benefició y a quién perjudicó volverse más legible para el Estado. Antes de cerrarla, revisa si algún indicador mide que una norma existía en vez de que se cumplía. Si lo haces con otras personas, esa revisión funciona mejor sobre la ficha ajena.
 
 **Ejercicio 1 (básico).** Asigna cada elemento a registro, transmisión, procesamiento o autenticación: (a) un servicio de postas; (b) un presupuesto nacional con totales por ministerio; (c) un protocolo notarial; (d) un sello de cera en una real provisión.
 
@@ -302,7 +302,7 @@ Como $\ln f<0$, el exponente es negativo y la fidelidad decae como potencia del 
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito antes de volver al texto:
+Con el khipu en la cabeza, que es el mejor examinador de esta clase, prueba a contestar:
 
 1. ¿Qué cuatro funciones componen la capacidad informacional en esta clase y por qué conviene separarlas?
 2. ¿Qué objetó Street al modelo autónomo de la alfabetización y qué implica para estimar un coeficiente?

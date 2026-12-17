@@ -11,7 +11,7 @@
 > **Bloque:** [B13 · Evolución cultural y selección multinivel](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — que las técnicas militares se difunden por redes de contacto y competencia está bien documentado; cuánto explican por sí solas la formación de Estados grandes depende de modelos y de rivales institucionales.
 
-![Mapa de la clase C099](../../assets/diagramas/clases/C099.svg)
+![Escalera de cuatro umbrales de adopción militar, con el caballo llegando arriba y el arcabuz atascado abajo](../../assets/diagramas/clases/C099.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Quien responda «porque la tecnología militar se difunde hacia quien la necesit
 
 ## 🎯 Propósito
 
-Entre las respuestas a la pregunta por la cooperación a gran escala hay una incómoda: millones de personas cooperan, en parte, porque alguna vez no hacerlo significaba ser conquistado por quienes sí lo hacían. Si la competencia militar es un motor de selección entre sociedades, entonces **la tecnología con que se compite y la velocidad con que se difunde** pasan a ser variables centrales de la evolución cultural. Esta clase las estudia.
+El caballo y el arcabuz llegaron en los mismos barcos y tuvieron suertes muy distintas en manos mapuches. Esa diferencia es lo que esta clase quiere que aprendas a explicar, porque desarma la respuesta fácil: si la tecnología fluyera hacia quien la necesita, las dos cosas se habrían adoptado igual.
 
-La decisión de investigación que habilita es doble. La primera parte es técnica: dada una serie de fechas de adopción de un arma o de una técnica militar, saber modelar su difusión, distinguir entre adopción impulsada por una fuente externa y adopción impulsada por contacto, y reconocer qué datos hacen falta para no confundirlas. La segunda es sustantiva: ante la frase «tal tecnología hizo posible tal imperio», saber preguntar qué se difundió exactamente, porque **un artefacto puede cruzar una frontera en una temporada y el sistema organizativo que lo vuelve decisivo puede tardar generaciones o no cruzarla nunca**.
+Lo atacaremos por dos lados. Uno es formal: con una serie de fechas de adopción y un modelo muy simple, el de Bass, verás cómo distinguir lo que se propaga porque alguien lo ofrece desde afuera de lo que se propaga porque el vecino ya lo tiene, y verás también por qué esas dos cosas se confunden con tanta facilidad en tiempos de guerra. El otro es histórico: cada vez que leas «tal arma hizo posible tal imperio», aprenderás a preguntar qué fue exactamente lo que cruzó la frontera. **Un artefacto puede pasar en una temporada; la herrería, los impuestos y el mando que lo vuelven decisivo pueden tardar generaciones o no pasar nunca.**
 
-La clase enlaza con [C095](../B13-evolucion-cultural-y-seleccion-multinivel/C095-herencia-cultural-y-modelos-de-transmision.md), de donde toma las reglas de transmisión; con [C096](../B13-evolucion-cultural-y-seleccion-multinivel/C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md), porque la guerra es el candidato principal a producir selección entre grupos; y con [C097](../B13-evolucion-cultural-y-seleccion-multinivel/C097-asabiya-y-la-teoria-de-la-frontera-metaetnica.md), porque los modelos que explican la geografía de los imperios cargan una parte grande del peso sobre la difusión de la guerra a caballo. Terminará en un caso que ningún determinismo tecnológico digiere bien: la adopción mapuche del caballo.
+Para la pregunta del bloque esto pesa mucho, porque la guerra es el candidato más fuerte a producir selección entre sociedades y también el más fácil de contar mal. Vas a reutilizar las reglas de copia de [C095](../B13-evolucion-cultural-y-seleccion-multinivel/C095-herencia-cultural-y-modelos-de-transmision.md), el término entre grupos de [C096](../B13-evolucion-cultural-y-seleccion-multinivel/C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md) y la frontera de [C097](../B13-evolucion-cultural-y-seleccion-multinivel/C097-asabiya-y-la-teoria-de-la-frontera-metaetnica.md). Es un tema de violencia, y lo trataremos sin perder de vista a quién le ocurrió.
 
 ## 📋 Resultados de aprendizaje
 
@@ -105,17 +105,17 @@ El diagrama ordena la cadena completa, desde la aparición de una técnica hasta
 
 ```mermaid
 flowchart TD
-    A[Innovacion disponible en algun punto] --> B{Hay contacto}
-    B -->|No| C[No hay difusion]
-    B -->|Si| D{Artefacto obtenible}
-    D -->|Depende del adversario| E[Adopcion fragil]
-    D -->|Reproducible localmente| F{Complejo organizativo alcanzable}
-    F -->|No| G[Posesion sin efecto sostenido]
-    F -->|Si| H[Adopcion profunda]
-    H --> I[Erosion de la ventaja inicial]
-    H --> J[Cambio fiscal y organizativo]
-    J --> K[Posible escalamiento estatal]
-    J --> L[Posible crisis por costo]
+    A["Innovación disponible en algún punto"] --> B{"¿Hay contacto?"}
+    B -->|No| C["No hay difusión"]
+    B -->|Sí| D{"¿Artefacto obtenible?"}
+    D -->|Depende del adversario| E["Adopción frágil"]
+    D -->|Reproducible localmente| F{"¿Complejo organizativo alcanzable?"}
+    F -->|No| G["Posesión sin efecto sostenido"]
+    F -->|Sí| H["Adopción profunda"]
+    H --> I["Erosión de la ventaja inicial"]
+    H --> J["Cambio fiscal y organizativo"]
+    J --> K["Posible escalamiento estatal"]
+    J --> L["Posible crisis por costo"]
 ```
 
 ### Medición: qué cuenta como haber adoptado
@@ -154,7 +154,7 @@ Para que pase de coherente a establecido faltan cosas identificables. Hace falta
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C099](../../assets/diagramas/clases/C099-ejemplo.svg)
+![Difusión de una lanza y de una pieza de artillería entre 40 señoríos ficticios: la que iba atrás en el año 5 va delante en el año 25](../../assets/diagramas/clases/C099-ejemplo.svg)
 
 Compararemos dos innovaciones **ficticias** ofrecidas a un mismo conjunto de 40 señoríos en una región imaginaria: una lanza de caballería que cualquier herrero puede reproducir tras verla, y una pieza de artillería que se compra a mercaderes extranjeros.
 
@@ -278,7 +278,7 @@ Hay otros materiales regionales con gran potencial. Las guerras de independencia
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de tres): codificar una adopción en cuatro umbrales.** Elijan una innovación militar adoptada en América del Sur entre 1530 y 1930. Entreguen: (1) la definición de presencia, uso regular, producción o reparación local y reorganización para esa innovación; (2) una fecha o intervalo para cada umbral y cada uno de al menos tres actores, con la fuente secundaria que la sostiene y el valor «desconocido» donde corresponda; (3) una tabla de capacidad de adopción previa a la adopción, con indicadores financieros y organizativos; (4) un mecanismo de difusión por contacto y uno por exposición externa común, con la observación que los separaría. Se penaliza más una fecha inventada que una celda vacía.
+**Taller: la biografía de una adopción.** Elige una innovación militar adoptada en América del Sur entre 1530 y 1930 y síguele la pista por los cuatro umbrales. Primero define qué significan, para esa innovación en particular, presencia, uso regular, producción o reparación local y reorganización. Luego ponle fecha o intervalo a cada umbral en al menos tres actores distintos, con la fuente secundaria que lo sostiene y «desconocido» donde no sepas; una celda vacía vale más que una fecha inventada. Agrega qué recursos y qué organización tenía cada actor antes de adoptar, y termina con dos explicaciones, una por contacto y otra por un empujón externo común, junto con la observación que las separaría. Si lo haces con otras personas, intercambien las fichas y cacen fechas sin respaldo.
 
 **Ejercicio 1 (básico).** Clasifica por umbral alcanzado: (a) un cacique recibe dos fusiles como regalo diplomático; (b) un ejército mantiene una maestranza que repara su artillería; (c) una provincia crea un impuesto permanente para sostener un regimiento de caballería de línea.
 
@@ -341,7 +341,7 @@ El ritmo de adopción como función de $F$ es $g(F)=(p+qF)(1-F)=p+(q-p)F-qF^2$. 
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Antes de seguir, imagina que alguien te dice que «conquistaron porque tenían armas de fuego». Mira cuánto puedes contestarle:
 
 1. ¿Qué significan $p$ y $q$ en el modelo de Bass y por qué $q$ es ambiguo en contextos de guerra?
 2. ¿Por qué una innovación que va detrás en el año 5 puede ir delante en el año 25?

@@ -62,6 +62,8 @@ Al terminar deberías poder hacer cinco cosas: escribir la dinámica de un rasgo
 
 ## 🧭 De dónde viene el problema
 
+![Línea de tiempo en cinco carriles del problema de la cooperación: la cohesión desde Ibn Jaldún, el altruismo con Williams y Price, la herencia cultural, las objeciones de Sperber y West, y la síntesis con Ostrom y Turchin.](../../assets/diagramas/bloques/B13-origen.svg)
+
 La pregunta por lo que mantiene unida a una sociedad grande es mucho más antigua que la teoría evolutiva. En el siglo XIV, Ibn Jaldún propuso que la capacidad de un grupo para imponerse y gobernar depende de una solidaridad, la *asabiya*, que es fuerte en los márgenes pobres y se disuelve con la vida cortesana (Ibn Khaldun, 1958). Ya está ahí una intuición que reaparecerá en todo el bloque: la cohesión es una variable, tiene causas y puede agotarse. A comienzos del siglo XX, la sociología de Durkheim buscó esa fuerza en el ritual y en la experiencia de lo sagrado. El funcionalismo que vino después multiplicó las explicaciones de este tipo y heredó su defecto: mostrar que una institución es útil para el grupo no explica cómo surgió ni por qué no la desmantelan quienes ganarían haciéndolo.
 
 El segundo hilo viene de la biología. Darwin había notado el problema del altruismo y, durante buena parte del siglo XX, se lo resolvió con ligereza diciendo que ciertos rasgos existen por el bien de la especie o del grupo. George Williams desarmó esa costumbre con un argumento que sigue siendo lectura obligada: si dentro de un grupo el egoísta se reproduce más que el altruista, invocar el beneficio colectivo no basta, porque la selección entre individuos suele ser más rápida y más fuerte que la selección entre grupos (Williams, 1966). Poco después, George Price encontró una identidad algebraica que permite escribir ambos procesos en la misma ecuación (Price, 1970). La pregunta dejó de ser si existe selección entre grupos y pasó a ser cuánto pesa, en qué condiciones y con qué derecho se la llama causa.
@@ -73,6 +75,8 @@ Desde el comienzo hubo oposición seria. Dan Sperber objetó que la transmisión
 El último hilo es el que conecta todo esto con la cliodinámica. Peter Turchin tomó la *asabiya*, la selección cultural y los modelos formales y los convirtió en una teoría de por qué surgen Estados grandes en ciertos lugares y no en otros (Turchin, 2003). En paralelo, una tradición distinta, la de Elinor Ostrom, había mostrado con casos de riego, bosques y pesquerías que las comunidades construyen y sostienen reglas propias para cooperar, contra la predicción de que solo el Estado o la propiedad privada pueden hacerlo (Ostrom, 1990). Entre esas dos escalas, la del imperio y la de la acequia, se mueve este bloque.
 
 ## 🏛️ El caso del bloque
+
+![La pregunta por qué cooperan sociedades de millones de personas se descompone, como la luz en un prisma, en cuatro: origen, mantenimiento, alcance y composición entre cooperación y coerción.](../../assets/diagramas/bloques/B13-caso.svg)
 
 La pregunta que acompaña las siete clases es directa: **¿por qué cooperan sociedades de millones de personas?** Parece una sola pregunta y contiene por lo menos cuatro. Separarlas es la primera cosa útil que puedes hacer con ella.
 
@@ -92,6 +96,10 @@ A lo largo del bloque, aplica a cada candidato la misma rutina. Pregunta qué ra
 
 ### C095 · Herencia cultural y modelos de transmisión
 
+![Herencia cultural y modelos de transmisión, en un dibujo](../../assets/diagramas/clases/C095.svg)
+
+*[Abrir la clase C095 completa →](C095-herencia-cultural-y-modelos-de-transmision.md)*
+
 La clase parte de una pregunta que parece trivial: cuando observas que una práctica se volvió común, ¿qué has aprendido sobre cómo se difundió? Su caso de apertura es la hora oficial. La adopción de una hora común puede deberse a que es más útil, a que ya la usan los demás, a que la usan los prestigiosos, a que se enseña en la escuela o a que un decreto la impone, y las cinco historias pueden dibujar la misma curva en forma de S.
 
 La idea central es el pensamiento poblacional. En lugar de preguntar por qué una persona adopta algo, escribes la frecuencia $p$ de una variante en una población y especificas la regla que la lleva de un periodo al siguiente. Con copia insesgada, en una población grande $p$ no cambia. Con sesgo de contenido, la variante preferible crece de manera logística. Con conformismo, la que ya es mayoría gana y la minoritaria pierde, de modo que aparece un umbral. Con prestigio, la dinámica depende de quién porta la variante. Cada regla es simple; lo instructivo es que sus consecuencias agregadas son cualitativamente distintas (Boyd y Richerson, 1985).
@@ -103,6 +111,10 @@ Lo que cuesta entender es la identificación. Los modelos van con facilidad de m
 Esta es la primera clase del bloque y entrega el vocabulario para todas. Deja abierta una pregunta que C096 recoge: hemos modelado cómo cambia la frecuencia de un rasgo en una población, pero el rasgo que nos interesa es costoso para quien lo porta. ¿Cómo puede crecer una conducta que pierde en cada comunidad donde se practica?
 
 ### C096 · La ecuación de Price y la selección multinivel
+
+![La ecuación de Price y la selección multinivel, en un dibujo](../../assets/diagramas/clases/C096.svg)
+
+*[Abrir la clase C096 completa →](C096-la-ecuacion-de-price-y-la-seleccion-multinivel.md)*
 
 La pregunta se presenta con una acequia. En cada canal, quien no acude a la limpieza ahorra jornales y recibe casi la misma agua, así que la proporción de cumplidores baja dentro de todos los canales. Y sin embargo la proporción de cumplidores en el valle sube. ¿Cómo pueden ser verdaderas ambas cosas?
 
@@ -116,6 +128,10 @@ C095 te dio reglas de transmisión; C096 te da la contabilidad por niveles, y ex
 
 ### C097 · Asabiya y la teoría de la frontera metaétnica
 
+![Asabiya y la teoría de la frontera metaétnica, en un dibujo](../../assets/diagramas/clases/C097.svg)
+
+*[Abrir la clase C097 completa →](C097-asabiya-y-la-teoria-de-la-frontera-metaetnica.md)*
+
 La pregunta es por qué ciertos lugares producen Estados grandes. La teoría que estudias responde con una cadena: en las fronteras donde se enfrentan durante generaciones poblaciones separadas por religión, lengua y modo de vida, los grupos que no logran coordinarse desaparecen o son absorbidos; los que sobreviven acumulan capacidad de acción colectiva; esa capacidad les permite expandirse; y la expansión, al alejar el núcleo de la frontera, termina por erosionar lo que la hizo posible (Turchin, 2003).
 
 La idea central tiene una parte heredada y una nueva. De Ibn Jaldún viene la noción de una solidaridad que se forja en la dureza y se gasta en el éxito, aunque su unidad era la dinastía y su ancla el parentesco (Ibn Khaldun, 1958). Lo nuevo es el papel de la distancia cultural y la formulación como modelo. La predicción propiamente metaétnica es precisa: **a igual intensidad de guerra, pelear contra un otro culturalmente distante debería producir más escalamiento que pelear contra parientes culturales**. Si esa diferencia no aparece, lo que queda es la tesis más vieja de que la guerra hace Estados.
@@ -127,6 +143,10 @@ Cuesta entender que la mayor amenaza está en la codificación. Quien puntúa la
 Esta clase es la primera aplicación histórica del aparato de C095 y C096: la *asabiya* es un rasgo que se transmite y la guerra es el mecanismo de selección entre grupos. C098 propone un candidato distinto para producir cohesión entre desconocidos, uno que no necesita, al menos en principio, un enemigo en la frontera.
 
 ### C098 · Religión, rituales y dioses moralizantes
+
+![Religión, rituales y dioses moralizantes, en un dibujo](../../assets/diagramas/clases/C098.svg)
+
+*[Abrir la clase C098 completa →](C098-religion-rituales-y-dioses-moralizantes.md)*
 
 La pregunta es si la religión hace posible cooperar con quien no conoces. La clase la abre con las comunas estadounidenses del siglo XIX, que intentaron vivir con propiedad compartida entre no parientes. Sosis y Bressler encontraron que las religiosas duraban más que las seculares y que, entre las religiosas, imponer más exigencias costosas a los miembros se asociaba con mayor longevidad (Sosis y Bressler, 2003).
 
@@ -140,6 +160,10 @@ Frente a C097, esta clase ofrece una fuente de cohesión que puede operar sin fr
 
 ### C099 · Tecnología militar y difusión de innovaciones
 
+![Tecnología militar y difusión de innovaciones, en un dibujo](../../assets/diagramas/clases/C099.svg)
+
+*[Abrir la clase C099 completa →](C099-tecnologia-militar-y-difusion-de-innovaciones.md)*
+
 Antes de terminar el siglo XVI, grupos mapuches criaban caballos y combatían con una caballería propia, construida con un animal que sus abuelos no conocían. Las armas de fuego, en cambio, se incorporaron mucho menos. La pregunta de la clase sale de ese contraste: ¿qué determina que una innovación militar se adopte rápido, lento o nunca?
 
 La idea central es que se difunde un paquete y que sus componentes viajan a velocidades distintas. Con el caballo vienen la cría, la doma, los arreos, las tácticas y una economía capaz de sostener caballadas; todo eso puede reproducirse en territorio propio. Con el arcabuz vienen la pólvora, el plomo y la reparación, que dependen de cadenas controladas por el adversario. Por eso la clase distingue cuatro umbrales de adopción: presencia del artefacto, uso regular, producción o reparación local y reorganización de la sociedad alrededor de la técnica. Decir que un pueblo «adoptó» algo sin decir cuál de los cuatro es decir muy poco.
@@ -151,6 +175,10 @@ Cuesta entender dos cosas. La primera es la dirección causal. La tesis de la re
 La clase recoge de C095 los modelos de difusión y de C097 la guerra como presión selectiva, y une ambas cosas. Deja sobre la mesa un requisito que se repite en cada umbral alto: sostener una técnica compleja exige contar, pagar, abastecer y auditar. Esa es la puerta de entrada a C100.
 
 ### C100 · Escritura, información y complejidad social
+
+![Escritura, información y complejidad social, en un dibujo](../../assets/diagramas/clases/C100.svg)
+
+*[Abrir la clase C100 completa →](C100-escritura-informacion-y-complejidad-social.md)*
 
 ¿Se puede gobernar a millones de personas sin escribir? La clase empieza donde la respuesta intuitiva se rompe. El Tawantinsuyu organizaba turnos de trabajo, depósitos, caminos y ejércitos con *khipus*, especialistas que los mantenían y rutinas de verificación, y esos registros siguieron teniendo vida administrativa y comunitaria mucho después de la conquista (Salomon, 2004).
 
@@ -164,6 +192,10 @@ Respecto de C099, esta clase explica uno de los requisitos de la adopción profu
 
 ### C101 · Normas, confianza y colapso de la cooperación
 
+![Normas, confianza y colapso de la cooperación, en un dibujo](../../assets/diagramas/clases/C101.svg)
+
+*[Abrir la clase C101 completa →](C101-normas-confianza-y-colapso-de-la-cooperacion.md)*
+
 La última pregunta invierte todas las anteriores: ¿cómo deja de cooperar una población que cooperaba? El caso de apertura es la evasión en el transporte público de Santiago, donde subir los precios, perder la fe en la justicia del servicio, ver a otros evadir sin consecuencias y sumarse a una protesta son cuatro explicaciones que recomiendan políticas enteramente distintas.
 
 La idea central es que mucha gente coopera de manera **condicional**: hace su parte mientras crea que suficientes otros la hacen. Eso vuelve a la cooperación dependiente de expectativas, y las expectativas pueden moverse en cascada. Granovetter dio a la idea su forma más económica: cada persona tiene un umbral de participación ajena a partir del cual se suma, y el resultado agregado depende de toda la distribución de umbrales, no de su promedio (Granovetter, 1978).
@@ -175,6 +207,8 @@ Cuesta aceptar que la solución obvia puede fallar. Ostrom mostró que comunidad
 La clase cierra el círculo abierto en C095, porque los umbrales son conformismo formalizado, y somete a prueba a C097, C098 y C100: cohesión, fe y registro pueden subir la cooperación y ninguno la garantiza. También abre la puerta a B14, donde la ruptura deja de ocurrir en un bus y ocurre en un Estado.
 
 ## ⚖️ Debates abiertos
+
+![Cinco debates abiertos del bloque B13, cada uno con sus dos posiciones enfrentadas y, al centro, lo que las separa: selección de grupos, darwinismo cultural, guerra, laboratorio e historia, y el problema normativo.](../../assets/diagramas/bloques/B13-debate.svg)
 
 El primero es si la **selección cultural de grupos** ha sido una causa importante de la cooperación humana a gran escala. Sus defensores señalan que las diferencias culturales entre poblaciones son mucho mayores que las genéticas, de modo que la objeción cuantitativa clásica pierde fuerza, y que la competencia entre polidades ha eliminado o absorbido a innumerables unidades. Sus críticos responden con tres argumentos de desigual naturaleza: que el formalismo es equivalente a la aptitud inclusiva y no añade predicciones (West, Griffin y Gardner, 2007); que la difusión de instituciones por imitación deliberada produce el mismo patrón agregado sin ninguna reproducción diferencial de grupos; y que la coerción estatal explica buena parte de lo que se atribuye a disposiciones cooperativas. Ninguno de los tres está zanjado. El segundo y el tercero son, además, contrastables con fuentes históricas, lo que los hace especialmente interesantes para ti.
 

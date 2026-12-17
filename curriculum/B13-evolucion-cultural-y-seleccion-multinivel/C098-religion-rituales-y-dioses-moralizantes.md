@@ -11,7 +11,7 @@
 > **Bloque:** [B13 · Evolución cultural y selección multinivel](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — hay asociaciones comparadas y algunos resultados de campo sugerentes, pero la evidencia experimental es heterogénea y la dirección causal entre religión y cooperación a gran escala no está establecida.
 
-![Mapa de la clase C098](../../assets/diagramas/clases/C098.svg)
+![Tres rutas por las que la religión podría sostener la cooperación: el ritual compartido, el costo de entrar y la creencia en alguien que vigila](../../assets/diagramas/clases/C098.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Ninguna de las cuatro es absurda. Las dos primeras son teorías de la religión 
 
 ## 🎯 Propósito
 
-Cuando se pregunta por qué cooperan millones de personas que no se conocen, la religión aparece enseguida como candidata. Congrega, ordena el calendario, define quién es de los nuestros, promete premios y castigos, administra juramentos y sobrevive a quienes la practican. La tentación es saltar de esa lista a una conclusión: la religión existe porque sostiene la cooperación. Ese salto contiene por lo menos cuatro afirmaciones distintas, y esta clase enseña a separarlas.
+Las comunas de Sosis y Bressler te dejan con cuatro historias para un mismo resultado, y dos de ellas ni siquiera dicen que la religión haya hecho algo. Ese es el punto de partida. Es muy fácil recorrer la lista de cosas que la religión hace (congrega, ordena el año, promete castigos, toma juramentos) y concluir que existe porque sostiene la cooperación. En ese salto se cuelan varias teorías distintas, y lo que vas a aprender es a separarlas.
 
-La decisión de investigación que habilita es la siguiente: **ante una correlación entre un rasgo religioso y un resultado cooperativo, identificar qué mecanismo se está proponiendo, qué predice ese mecanismo que los otros no, y qué diseño podría contrastarlo**. Estudiaremos tres familias: el ritual como tecnología de cohesión, la conducta costosa como señal de compromiso y el castigo sobrenatural como sustituto de la vigilancia humana. Cada una opera a una escala diferente, deja huellas diferentes en las fuentes y fracasa de manera diferente.
+Trabajaremos tres mecanismos. El primero dice que hacer cosas juntos, de cierta manera y con cierta intensidad, crea un vínculo. El segundo, que una exigencia cara funciona como filtro, porque al que viene a aprovecharse no le sale a cuenta pagarla. El tercero, que la gente se porta distinto cuando cree que alguien no humano la está mirando. Ante una cofradía, una iglesia pentecostal o una hermandad minera, cada uno te manda a buscar un papel distinto en el archivo, y cada uno se cae por un lado diferente.
 
-Esta clase es la de la **teoría sustantiva**. La controversia sobre la secuencia temporal entre complejidad social y dioses moralizantes, con su artículo retractado y el problema de los valores faltantes, tiene una clase propia en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) y aquí no se reconstruye. Lo que se construye aquí es lo que hay que saber antes de poder arbitrarla: qué dicen las teorías, qué mecanismos proponen y qué evidencia distinta de la historia comparada se ha reunido sobre ellos.
+Aquí estudiamos la **teoría**: qué propone cada ruta y qué evidencia de laboratorio, de campo y de archivo tiene a favor y en contra. La pelea sobre si los dioses moralizantes aparecieron antes o después de las sociedades complejas, con su artículo retractado y sus valores faltantes, tiene clase propia en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md). Llegarás mejor a ella sabiendo primero qué se está discutiendo.
 
 ## 📋 Resultados de aprendizaje
 
@@ -89,14 +89,14 @@ La tercera ruta pasa por **la vigilancia**. El castigo humano es caro y tiene un
 
 ```mermaid
 flowchart TD
-    A[Problema: cooperar con quien puede aprovecharse] --> B[Ruta 1: identidad y vinculo]
-    A --> C[Ruta 2: seleccion de miembros]
-    A --> D[Ruta 3: vigilancia sobrenatural]
-    B --> B1[Prediccion: la forma del ritual importa]
-    C --> C1[Prediccion: el costo importa antes de entrar]
-    D --> D1[Prediccion: el contenido de la creencia importa]
-    E[Rival: subproducto cognitivo] --> F[Prediccion: prevalencia sin efecto cooperativo]
-    G[Rival: el poder usa la religion] --> H[Prediccion: el rasgo sigue a la coercion]
+    A["Problema: cooperar con quien puede aprovecharse"] --> B["Ruta 1: identidad y vínculo"]
+    A --> C["Ruta 2: selección de miembros"]
+    A --> D["Ruta 3: vigilancia sobrenatural"]
+    B --> B1["Predicción: la forma del ritual importa"]
+    C --> C1["Predicción: el costo importa antes de entrar"]
+    D --> D1["Predicción: el contenido de la creencia importa"]
+    E["Rival: subproducto cognitivo"] --> F["Predicción: prevalencia sin efecto cooperativo"]
+    G["Rival: el poder usa la religión"] --> H["Predicción: el rasgo sigue a la coerción"]
 ```
 
 El diagrama sugiere la regla metodológica de la clase. Si un diseño mide «religiosidad» como una sola variable, no puede distinguir entre las tres rutas, porque cada una apunta a una dimensión diferente: forma, costo de entrada y contenido.
@@ -133,7 +133,7 @@ Un programa de investigación maduro respondería a los tres a la vez: unidades 
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C098](../../assets/diagramas/clases/C098-ejemplo.svg)
+![Ventana de horas de noviciado que deja entrar solo a los comprometidos, antes y después de que exista un seguro público](../../assets/diagramas/clases/C098-ejemplo.svg)
 
 Calcularemos la condición bajo la cual una exigencia costosa filtra polizones en una hermandad **ficticia** de socorros mutuos. Es un modelo didáctico de señalización, construido para la clase.
 
@@ -235,7 +235,7 @@ En los tres terrenos hay personas vivas cuya religión es el objeto de estudio. 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de tres): separar mecanismos en un archivo.** Reciben este encargo: una diócesis ficticia conserva los libros de 140 cofradías activas entre 1780 y 1930, con fecha de fundación y de extinción, cuotas, obligaciones rituales, número de miembros por década y prestaciones ofrecidas. Deben producir: (1) una predicción para cada una de las tres rutas y una para la hipótesis de patrocinio por la autoridad, todas expresables con esas variables o con una variable adicional justificada; (2) un plan de medición que evite el problema de la simulación de esta clase; (3) un evento externo del periodo que pudiera servir como fuente de variación; (4) la tabla de resultados que esperarían bajo cada hipótesis, dibujada antes de cualquier dato. El producto cabe en tres páginas.
+**Taller: un archivo de cofradías y cuatro sospechosos.** Imagina que te abren el archivo de una diócesis ficticia con los libros de 140 cofradías activas entre 1780 y 1930: fundación y extinción, cuotas, obligaciones rituales, miembros por década, prestaciones. En unas tres páginas, escribe qué predeciría cada una de las tres rutas y qué predeciría la hipótesis de que todo lo explica el patrocinio de la autoridad, usando esas variables o una más que sepas justificar. Añade un plan de medición que no caiga en el problema de la simulación de esta clase y un evento externo del periodo que pudiera servirte de fuente de variación. Cierra dibujando, antes de tener ningún dato, la tabla de resultados que esperarías bajo cada hipótesis. Si lo haces con otras personas, que cada una sea abogada de un sospechoso.
 
 **Ejercicio 1 (básico).** Clasifica como más cercano al modo doctrinal, al imagístico o a ninguno: (a) misa dominical; (b) iniciación secreta con privación de sueño, realizada una vez en la vida; (c) pago anual de una cuota parroquial por transferencia bancaria.
 
@@ -298,7 +298,7 @@ Si $R_0$ son las reglas fundacionales, $T$ la duración y cada año se añade un
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Sin necesidad de creer ni de dejar de creer en nada, comprueba si podrías explicarle estos mecanismos a alguien que sí pertenece a una comunidad de fe:
 
 1. ¿Cuál es el problema general de las explicaciones funcionalistas y cómo intenta resolverlo la selección cultural?
 2. Da una predicción que separe la ruta de señalización de la ruta de vigilancia sobrenatural.

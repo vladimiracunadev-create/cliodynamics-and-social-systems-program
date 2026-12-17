@@ -11,7 +11,7 @@
 > **Bloque:** [B13 · Evolución cultural y selección multinivel](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — la cooperación condicional y su deterioro sin sanción están bien documentados en experimentos, y los modelos de umbral son sólidos como lógica; su extensión a quiebres de cooperación en sociedades enteras es menos segura.
 
-![Mapa de la clase C101](../../assets/diagramas/clases/C101.svg)
+![Paisaje con dos valles: en uno casi todos pagan y en el otro casi nadie, separados por una loma](../../assets/diagramas/clases/C101.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Cada lectura recomienda políticas distintas: fiscalizar, mejorar el servicio o 
 
 ## 🎯 Propósito
 
-Las clases anteriores del bloque preguntaron cómo llega a existir la cooperación a gran escala: por herencia cultural, por competencia entre grupos, por fronteras, por religión, por guerra, por capacidad de registrar. Esta última pregunta lo inverso: **¿cómo deja de existir?** Y, en particular, por qué puede deteriorarse de golpe después de parecer estable durante mucho tiempo, sin que las preferencias de la mayoría hayan cambiado gran cosa.
+Cuatro lecturas de la misma evasión, y cada una manda a hacer algo diferente: fiscalizar, bajar la tarifa, hacer visible que la gente paga o sentarse a negociar. Equivocarse de lectura sale caro. Por eso la última clase del bloque le da la vuelta a la pregunta. Hasta aquí vimos cómo la cooperación a gran escala podría llegar a existir; ahora veremos **cómo puede dejar de existir, y por qué a veces lo hace de golpe después de años de parecer firme**.
 
-La idea central es que gran parte de la cooperación humana es **condicional**: muchas personas cumplen mientras creen que suficientes otras cumplen. Si eso es así, la variable de estado relevante incluye las expectativas, y los sistemas con expectativas pueden tener más de un equilibrio. Una sociedad en que casi todos pagan sus impuestos y otra en que casi nadie lo hace pueden estar compuestas por personas parecidas.
+La pieza central es simple: mucha gente cumple mientras cree que suficientes otros cumplen. Con esa sola condición, una sociedad puede tener dos estados estables, uno en el que casi todos pagan y otro en el que casi nadie lo hace, habitados por personas muy parecidas. Lo calcularás con cuatro tipos de pasajeros y verás algo que cuesta creer hasta que se hace la cuenta: se pueden revertir por completo los golpes que iniciaron la caída y que la evasión se quede arriba.
 
-La decisión de investigación que habilita la clase es esta: ante un episodio de quiebre de la cooperación (evasión masiva, corrida, abandono de un bien común, ola de desobediencia), poder distinguir entre **un cambio de preferencias, un cambio de incentivos y un cambio de expectativas**, escribir qué observaría cada explicación y reconocer cuándo el relato de «pérdida de confianza» está renombrando el resultado en lugar de explicarlo. Con ello se cierra el caso conductor del bloque y se abre el camino hacia la guerra, la revolución y el colapso de [B14](../B14-guerra-revolucion-y-colapso/README.md).
+Con eso en la mano podrás tomar un episodio real (una corrida, un canal de riego abandonado, una ola de no pago) y preguntar si cambiaron las **preferencias**, los **incentivos** o las **expectativas**, qué se vería en cada caso, y si «se perdió la confianza» está explicando algo o solo le puso nombre al resultado. Es también el cierre del caso que te acompañó en todo B13 y la puerta hacia la guerra, la revolución y el colapso de [B14](../B14-guerra-revolucion-y-colapso/README.md).
 
 ## 📋 Resultados de aprendizaje
 
@@ -101,15 +101,15 @@ De ahí salen tres consecuencias que la historia social conoce bien. La primera:
 
 ```mermaid
 flowchart TD
-    A[Choque: precio, escandalo o sancion fallida] --> B[Algunas personas de umbral bajo incumplen]
-    B --> C[Otros observan el incumplimiento]
-    C --> D{Se cruza el equilibrio inestable}
-    D -->|No| E[Retorno al cumplimiento alto]
-    D -->|Si| F[Cascada de incumplimiento]
-    F --> G[La sancion se diluye entre mas infractores]
-    G --> H[Baja el costo esperado de incumplir]
+    A["Choque: precio, escándalo o sanción fallida"] --> B["Algunas personas de umbral bajo incumplen"]
+    B --> C["Otros observan el incumplimiento"]
+    C --> D{"¿Se cruza el equilibrio inestable?"}
+    D -->|No| E["Retorno al cumplimiento alto"]
+    D -->|Sí| F["Cascada de incumplimiento"]
+    F --> G["La sanción se diluye entre más infractores"]
+    G --> H["Baja el costo esperado de incumplir"]
     H --> F
-    F --> I[Histeresis: quitar el choque no basta]
+    F --> I["Histéresis: quitar el choque no basta"]
 ```
 
 El lazo entre `G` y `H` merece atención. Con capacidad de fiscalización fija, la probabilidad de ser sancionado cae cuando aumenta el número de infractores. Es un segundo mecanismo de refuerzo, de incentivos, que opera junto al de expectativas y que produce una curva parecida.
@@ -140,7 +140,7 @@ La frontera del campo está en pasar de modelos a predicciones. La literatura de
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C101](../../assets/diagramas/clases/C101-ejemplo.svg)
+![Evasión del pasaje en una ciudad ficticia: sube de 10 a 75 % con dos golpes pequeños y no baja al revertirlos](../../assets/diagramas/clases/C101-ejemplo.svg)
 
 Trabajaremos con una ciudad **ficticia** y un problema de pago de pasaje. La población se divide en cuatro tipos según su umbral de evasión, es decir, la proporción de evasores observada a partir de la cual dejan de pagar.
 
@@ -256,7 +256,7 @@ En el resto de la región, las rondas campesinas peruanas, las juntas de acción
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de cuatro): diagnóstico de un quiebre.** Elijan un episodio latinoamericano de deterioro de la cooperación que puedan documentar con fuentes secundarias serias: una corrida bancaria, el abandono de un sistema de riego comunitario, una ola de no pago de servicios. Entreguen cuatro páginas con: (1) la serie o cronología de la conducta, con sus lagunas; (2) una explicación por preferencias, una por incentivos y una por expectativas, cada una en su versión más fuerte; (3) para cada una, una observación que la contradiría; (4) una evaluación con los principios de Ostrom que sean aplicables, declarando cuáles no lo son; (5) un párrafo sobre si codificar la conducta como «no cooperación» prejuzga el caso. Defiendan el documento ante otro grupo que tiene la tarea de encontrar una circularidad.
+**Taller: diagnostica un quiebre.** Elige un episodio latinoamericano de cooperación que se deshizo y que puedas documentar con fuentes secundarias serias: una corrida bancaria, un sistema de riego comunitario abandonado, una ola de no pago de servicios. En unas cuatro páginas, reconstruye la cronología de la conducta con sus lagunas a la vista; escribe una explicación por preferencias, otra por incentivos y otra por expectativas, cada una tan fuerte como la escribiría quien cree en ella, y anota qué observación la contradiría. Aplica los principios de Ostrom que vengan al caso y di cuáles no vienen. Termina con un párrafo sobre si llamar «no cooperación» a lo que hizo esa gente ya es tomar partido. Al releer, busca tú la circularidad; si lo haces con otras personas, dales ese encargo a ellas.
 
 **Ejercicio 1 (básico).** Cuatro personas reciben 20 fichas cada una. El fondo común se multiplica por 1,6 y se reparte por igual. Calcula el pago de cada una si todas aportan 20 y el pago de una persona que aporta 0 mientras las otras tres aportan 20.
 
@@ -319,7 +319,7 @@ La ecuación es $r=3r^2-2r^3$, es decir $2r^3-3r^2+r=0$, que factoriza como $r(2
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Acuérdate de la última vez que hiciste algo solo porque «todo el mundo lo hace», o dejaste de hacerlo por lo mismo, y responde:
 
 1. ¿Qué dos creencias exige la definición de norma social de Bicchieri?
 2. ¿Por qué decaen las contribuciones en un juego de bienes públicos aunque la mitad de los participantes sean cooperadores condicionales?

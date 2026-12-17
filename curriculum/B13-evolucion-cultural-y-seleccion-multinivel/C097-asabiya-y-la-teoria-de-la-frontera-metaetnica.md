@@ -11,7 +11,7 @@
 > **Bloque:** [B13 · Evolución cultural y selección multinivel](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — la asociación entre ciertas fronteras conflictivas y la formación de Estados grandes tiene apoyo comparado, pero el mecanismo cohesivo rara vez se mide de forma independiente del resultado y existen explicaciones rivales serias.
 
-![Mapa de la clase C097](../../assets/diagramas/clases/C097.svg)
+![Mapa esquemático: la cohesión es máxima junto a la frontera de guerra y se va gastando hacia el interior pacificado](../../assets/diagramas/clases/C097.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Si cada respuesta posible puede contarse como confirmación, la teoría no dice 
 
 ## 🎯 Propósito
 
-La pregunta del bloque es por qué cooperan sociedades de millones de personas. Esta clase examina una respuesta con nombre propio: cooperan, o llegaron alguna vez a cooperar, porque sus núcleos fundadores **se formaron bajo la presión prolongada de un enemigo muy distinto**. La palabra que condensa la idea es *asabiya*, tomada de Ibn Jaldún, y su reformulación contemporánea es la teoría de la frontera metaétnica de Peter Turchin.
+El Biobío deja sobre la mesa una sospecha incómoda: con un poco de habilidad, ese caso se puede contar como triunfo o como fracaso de la misma teoría. Así que primero vamos a escuchar la teoría en su mejor versión. Dice que un grupo que vive durante generaciones bajo la presión de un enemigo muy distinto de él desarrolla una capacidad poco común de actuar unido, que esa capacidad le permite construir un Estado grande y que la pierde cuando la frontera se aleja. Ibn Jaldún la llamó *asabiya* (Ibn Khaldun, 1958) y Peter Turchin le dio la forma contemporánea (Turchin, 2003).
 
-Es una teoría atractiva y peligrosa por la misma razón: explica mucho. Puede contar el ascenso de Roma, de Moscovia, de los otomanos, de Castilla. Una teoría que narra bien los casos conocidos corre el riesgo de medir la cohesión por sus victorias y luego explicar las victorias por la cohesión. La decisión de investigación que esta clase habilita es, por tanto, muy concreta: **cómo convertir una tesis sobre cohesión de grupo en un diseño que pueda salir mal**, con la frontera codificada antes de conocer el resultado, con los casos fronterizos que no produjeron imperios incluidos en la muestra y con rivales geográficos, fiscales y militares compitiendo en el mismo modelo.
+Su atractivo es también su peligro. Roma, Moscovia, los otomanos y Castilla caben en ella con comodidad, pero es muy fácil decir que un pueblo estaba cohesionado porque venció y luego explicar que venció porque estaba cohesionado. En esta clase aprenderás a romper ese círculo: codificar la frontera antes de conocer el desenlace, contar también las fronteras donde no surgió nada y poner a competir a la geografía, la guerra fiscal y los caballos dentro del mismo análisis. Al final deberías poder escribir por adelantado qué resultado te haría decir que la teoría falló.
 
-[C092](../B11-historia-comparada-america-latina-y-chile/C092-el-mundo-islamico-e-ibn-jaldun-puesto-a-prueba.md) examina a Ibn Jaldún frente a la historia del mundo islámico. Aquí el interés es distinto: la teoría general de la frontera, su formalización, sus pruebas y su posible aplicación a un caso que la incomoda desde Chile, el de la frontera del Biobío.
+Si ya pasaste por [C092](../B11-historia-comparada-america-latina-y-chile/C092-el-mundo-islamico-e-ibn-jaldun-puesto-a-prueba.md), reconocerás al autor: allí se lo confronta con la historia del mundo islámico. Aquí lo sacamos de casa y lo llevamos a una frontera chilena.
 
 ## 📋 Resultados de aprendizaje
 
@@ -93,18 +93,18 @@ Cada eslabón puede fallar por separado, y eso es una virtud: permite pruebas pa
 
 ```mermaid
 flowchart TD
-    A[Frontera conflictiva prolongada] --> B[Eliminacion diferencial de grupos poco cohesivos]
-    A --> C[Amenaza comun y coaliciones mayores]
-    B --> D[Mayor capacidad de accion colectiva]
+    A["Frontera conflictiva prolongada"] --> B["Eliminación diferencial de grupos poco cohesivos"]
+    A --> C["Amenaza común y coaliciones mayores"]
+    B --> D["Mayor capacidad de acción colectiva"]
     C --> D
-    D --> E[Expansion y Estado grande]
-    E --> F[Interior pacificado]
-    F --> G[Decaimiento de la cohesion]
-    A --> H[Ejercitos permanentes y aparato fiscal]
+    D --> E["Expansión y Estado grande"]
+    E --> F["Interior pacificado"]
+    F --> G["Decaimiento de la cohesión"]
+    A --> H["Ejércitos permanentes y aparato fiscal"]
     H --> E
-    A --> I[Difusion de caballos y armas]
+    A --> I["Difusión de caballos y armas"]
     I --> E
-    J[Geografia favorable a ejercitos moviles] --> A
+    J["Geografía favorable a ejércitos móviles"] --> A
     J --> E
 ```
 
@@ -142,7 +142,7 @@ Nada de esto es imposible con bases como Seshat ([C008](../B02-fuentes-historia-
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C097](../../assets/diagramas/clases/C097-ejemplo.svg)
+![Panel de 200 celdas ficticias: 17 de 20 imperios nacen en frontera, pero 103 fronteras no producen ninguno](../../assets/diagramas/clases/C097-ejemplo.svg)
 
 Construiremos la comparación de tasas con un panel **ficticio** de 200 celdas región-siglo. El objetivo es ver cómo la misma base puede parecer una confirmación rotunda o un resultado modesto según qué se ponga en el denominador.
 
@@ -251,7 +251,7 @@ La objeción de Villalobos debe entrar en la codificación y no solo en la discu
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de cuatro): un preregistro de una página por sección.** Redacten el protocolo para probar la teoría de la frontera metaétnica en Sudamérica entre 1550 y 1880. Deben entregar: (1) la grilla de unidades región-medio siglo y por qué esos bordes; (2) la regla de codificación de distancia cultural y, por separado, la de intensidad de conflicto, con fuentes; (3) dos indicadores de cohesión que no utilicen victorias; (4) el resultado y su ventana; (5) dos rivales con la variable que los representa; (6) la frase exacta que publicarían si el coeficiente de la interacción entre distancia e intensidad fuera nulo. Este último punto es obligatorio y se redacta antes que los demás.
+**Taller: escribe tu preregistro antes de enamorarte de la teoría.** Redacta el protocolo con el que pondrías a prueba la frontera metaétnica en Sudamérica entre 1550 y 1880. Empieza por el final, que es lo difícil: la frase exacta que publicarías si el coeficiente de la interacción entre distancia cultural e intensidad del conflicto saliera nulo. Después completa, con unas líneas cada uno: la grilla de regiones por medio siglo y por qué esos bordes; la regla para codificar distancia cultural y, aparte, la de conflicto, con sus fuentes; dos indicadores de cohesión que no usen victorias; el resultado y su ventana temporal; dos rivales con la variable que los representa. Si lo haces con otras personas, denle a alguien el trabajo de buscar cláusulas de escape en tu frase inicial.
 
 **Ejercicio 1 (básico).** Clasifica cada indicador como admisible o circular para medir asabiya en 1600: (a) proporción de convocados que acudió a las levas entre 1570 y 1595; (b) extensión territorial en 1700; (c) número de rebeliones internas entre 1550 y 1600; (d) valoración de su «espíritu» por un cronista que escribió tras su victoria.
 
@@ -314,7 +314,7 @@ La solución es $S(t)=0{,}8e^{-0{,}01t}$. Igualando a 0,2, $e^{-0{,}01t}=0{,}25$
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito antes de consultar:
+Vuelve mentalmente al Biobío y mira si ahora puedes defender la teoría y atacarla con la misma soltura:
 
 1. ¿Cuáles son los dos tiempos del argumento de Ibn Jaldún y cuál es su unidad de análisis?
 2. Enumera los cinco eslabones de la versión de Turchin y señala el peor medido.
