@@ -11,7 +11,7 @@
 > **Bloque:** [B11 · Historia comparada, América Latina y Chile](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — la contracción fiscal y territorial de varios imperios está bien documentada, pero su atribución causal y la aplicación del concepto de resiliencia a sociedades históricas siguen disputadas.
 
-![Mapa de la clase C062](../../assets/diagramas/clases/C062.svg)
+![Bandas temporales paralelas: el gobierno romano occidental, el oriental, sus ingresos egipcios, las ciudades y el derecho terminan en fechas muy distintas](../../assets/diagramas/clases/C062.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Y hay una cuarta complicación. La respuesta depende de qué es «Roma». Si es 
 
 ## 🎯 Propósito
 
-Un imperio es una respuesta cara a la pregunta del bloque. Obtiene recursos de poblaciones que no se consideran a sí mismas parte del grupo gobernante, a distancias que hacen lenta la información y costoso el castigo, y sostiene el orden combinando fuerza, intermediarios locales y alguna promesa de utilidad. Esta clase trata de lo que ocurre cuando esa combinación se estresa: por qué algunos imperios se rompen ante un golpe que otros absorben, y por qué la palabra «caída» suele esconder varios procesos con fechas distintas.
+Acabas de ver que «¿por qué cayó Roma?» esconde al menos cuatro preguntas. No es un problema romano: le pasa a cualquier imperio, porque un imperio es una manera cara de resolver la pregunta del bloque. Hay que sacarle recursos a gente que no se siente parte del grupo que manda, a distancias donde la información llega tarde, y sostener el orden mezclando fuerza, intermediarios locales y alguna promesa de utilidad. Cuando esa mezcla se tensa, unas piezas se rompen y otras siguen funcionando.
 
-La decisión de investigación que la clase habilita es **cómo formular y medir una afirmación de resiliencia sin definirla por la supervivencia**. La circularidad es fácil: si llamamos resiliente al imperio que sobrevivió, la proposición «los imperios resilientes sobreviven» no dice nada. Para que la afirmación tenga contenido hay que nombrar el sistema cuya persistencia se evalúa (una dinastía, una administración fiscal, una red urbana, una población campesina, una lengua), el tipo de perturbación, el indicador de desempeño y el horizonte temporal.
+El problema que vas a resolver es cómo decir que un imperio fue **resiliente** sin hacer trampa. La trampa es casi invisible: si llamas resiliente al que sobrevivió, la frase «los imperios resilientes sobreviven» no afirma nada. Para que diga algo tienes que nombrar qué es lo que persiste (una dinastía, un fisco, unas ciudades, una lengua), frente a qué golpe, medido con qué indicador y durante cuántos años.
 
-Al terminar, deberías poder descomponer un episodio de «caída imperial» en series paralelas con cronologías propias, distinguir absorción, adaptación y transformación, calcular métricas elementales de pérdida y recuperación sobre una serie, y contrastar una explicación endógena (el imperio se había debilitado por dentro) con una exógena (recibió un golpe inusualmente grande) usando una predicción que pueda fallar.
+Lo harás separando una «caída» en series con fechas propias, midiendo cuánto se hundió y cuánto tardó en volver una recaudación, y enfrentando la explicación de desgaste interno, al estilo de Tainter (1988), con la de un golpe externo fuera de lo común. Vale la pena porque la misma serie puede contar un derrumbe o una reorganización exitosa, y después de esta clase vas a saber preguntar de cuál te están hablando.
 
 ## 📋 Resultados de aprendizaje
 
@@ -89,16 +89,16 @@ Las cuatro no son excluyentes, y una forma productiva de combinarlas es secuenci
 
 ```mermaid
 flowchart LR
-    A[Tendencias lentas: costos crecientes] --> B[Reserva fiscal reducida]
-    C[Shock: guerra, epidemia o clima] --> D{El ingreso cubre el gasto coercitivo}
+    A["Tendencias lentas: costos crecientes"] --> B["Reserva fiscal reducida"]
+    C["Golpe: guerra, epidemia o clima"] --> D{"¿El ingreso cubre el gasto coercitivo?"}
     B --> D
-    D -->|Si| E[Absorcion: caida y recuperacion]
-    D -->|No| F[Impagos a tropas e intermediarios]
-    F --> G{Los intermediarios se quedan}
-    G -->|Si, a cambio de concesiones| H[Transformacion: nuevo arreglo]
-    G -->|No| I[Fragmentacion territorial]
-    H --> J[Persistencia del nombre con otra estructura]
-    I --> K[Continuidades locales bajo otros gobiernos]
+    D -->|"Sí"| E["Absorción: caída y recuperación"]
+    D -->|"No"| F["Impagos a tropas e intermediarios"]
+    F --> G{"¿Los intermediarios se quedan?"}
+    G -->|"Sí, a cambio de concesiones"| H["Transformación: nuevo arreglo"]
+    G -->|"No"| I["Fragmentación territorial"]
+    H --> J["Persistencia del nombre con otra estructura"]
+    I --> K["Continuidades locales bajo otros gobiernos"]
 ```
 
 ### Medición: series paralelas en lugar de una fecha
@@ -127,7 +127,7 @@ Peter Turchin ha propuesto que los grandes imperios agrarios surgieron con frecu
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C062](../../assets/diagramas/clases/C062-ejemplo.svg)
+![Curvas de ingreso fiscal de dos imperios ficticios: Levante cae de golpe y se recupera; Poniente declina, pero recauda más por habitante tras ceder territorio](../../assets/diagramas/clases/C062-ejemplo.svg)
 
 Dos imperios **ficticios**, el de Levante y el de Poniente, reciben en el año 0 una guerra de magnitud comparable. Sus índices de ingreso fiscal ordinario (base 100 en el año anterior) se observan cada cinco años.
 
@@ -216,7 +216,7 @@ Chile agrega un caso dentro del caso. La frontera del Biobío fue para la Corona
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de cuatro): cronologías paralelas.** Cada grupo elige un episodio de contracción imperial documentado por al menos dos monografías. Construye una lámina con cinco bandas temporales alineadas: ingreso o sus proxies, territorio administrado, vida urbana, continuidad institucional y composición de la coalición. En cada banda marca el comienzo estimado del cambio, el rango de incertidumbre y la fuente. Después escribe tres frases: cuál de las cuatro explicaciones predice mejor el orden observado, qué banda contradice esa explicación y qué dato faltante podría cambiar la respuesta. El grupo vecino revisa la lámina buscando una sola cosa: fechas que hayan sido elegidas porque convenían a la explicación.
+**Taller: cronologías paralelas.** Elige un episodio de contracción imperial que esté documentado por al menos dos monografías. Dibuja en una hoja cinco bandas temporales alineadas: ingreso o sus proxies, territorio administrado, vida urbana, continuidad institucional y composición de la coalición. En cada banda marca el comienzo estimado del cambio, el rango de incertidumbre y la fuente. Después escribe tres frases: cuál de las cuatro explicaciones predice mejor el orden que observas, qué banda contradice esa explicación y qué dato faltante podría cambiar tu respuesta. Para cerrar, revisa la lámina buscando una sola cosa: fechas que hayas elegido porque le convenían a tu explicación. Si lo haces con otras personas, intercambien láminas y hagan esa revisión cruzada.
 
 **Ejercicio 1 (básico).** Indica si cada afirmación describe resistencia, recuperación o transformación: (a) tras perder una provincia, el ejército pasa a financiarse con asignaciones de tierra en lugar de salario; (b) la recaudación cae apenas 5 % durante una epidemia; (c) diez años después de una guerra, la emisión de moneda de plata vuelve a su nivel anterior y se mantiene.
 
@@ -279,7 +279,7 @@ Primera: causalidad inversa, porque los imperios que duran más tienen más tiem
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Un amigo te dice que un imperio duró porque era resiliente. Antes de darle la razón, trata de contestar por tu cuenta:
 
 1. ¿Cuáles son los cinco complementos que debe llevar una afirmación de resiliencia?
 2. ¿Por qué la magnitud del shock no basta para explicar la diferencia entre el Occidente y el Oriente romanos?

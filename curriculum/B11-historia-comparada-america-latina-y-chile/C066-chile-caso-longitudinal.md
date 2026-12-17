@@ -11,7 +11,7 @@
 > **Bloque:** [B11 · Historia comparada, América Latina y Chile](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — Chile dispone de series largas documentadas y de una historiografía densa, pero los empalmes, la periodización y la atribución causal de sus quiebres admiten lecturas distintas.
 
-![Mapa de la clase C066](../../assets/diagramas/clases/C066.svg)
+![Serie fiscal chilena esquemática de 1833 a 2010 con cinco marcas donde cambian la medición, el territorio, la fuente o la definición](../../assets/diagramas/clases/C066.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Escribe, antes de continuar, tres fechas en las que esperarías ver un quiebre g
 
 ## 🎯 Propósito
 
-Un caso longitudinal hace la pregunta del bloque a la misma unidad muchas veces seguidas. En lugar de comparar Chile con otro país, compara Chile consigo mismo: cómo obtenía recursos y sostenía el orden en 1840, en 1890, en 1925, en 1960, en 1980 y en 2010. La ventaja es que muchas cosas permanecen relativamente constantes. El riesgo es creer que la unidad es la misma cuando han cambiado su territorio, su población, su moneda, su constitución y, sobre todo, la manera en que se producen los datos con que la observamos.
+Ese gráfico de 1833 a 2010 es una maravilla y es peligroso por la misma razón: parece una sola cosa. Hasta ahora comparaste sociedades distintas. Aquí vas a hacerle la pregunta del bloque a la misma sociedad muchas veces seguidas, cómo obtenía recursos y cómo sostenía el orden en 1840, en 1890, en 1925, en 1960, en 1980 y en 2010, con la ilusión de que todo lo demás se queda quieto. No se queda: cambian el territorio, la población, la moneda, la constitución y la manera misma de producir los datos.
 
-La decisión de investigación que esta clase habilita es **cómo construir y defender una serie histórica larga para un país, y cómo formular sobre ella una afirmación de quiebre o de continuidad que resista a un lector hostil**. Eso incluye tareas poco vistosas: empalmar índices con bases distintas, documentar cambios de cobertura, decidir qué hacer con años de hiperinflación o de guerra, y resistir la tentación de elegir los puntos de corte después de mirar el gráfico.
+El problema concreto es **cómo construir una serie larga y decir sobre ella «aquí hubo un quiebre» de manera que resista a un lector hostil**. Buena parte del trabajo es poco vistosa: empalmar índices con bases distintas, anotar cuándo cambió la cobertura, decidir qué haces con los años de inflación extrema o de guerra. Y hay una disciplina más incómoda, sobre todo con un país que te toca de cerca, que es escribir dónde esperas el quiebre antes de mirar la línea.
 
-Al terminar, deberías poder entregar un expediente longitudinal breve: una pregunta, tres series con su ficha de procedencia, una periodización justificada antes del análisis, una prueba de sensibilidad a esa periodización y un párrafo que separe lo que la serie muestra de lo que la historiografía interpreta.
+Partiendo de compilaciones como la de Díaz et al. (2016), vas a armar un expediente pequeño y completo: una pregunta, tres series con su ficha de procedencia, una periodización justificada de antemano y una prueba de qué pasa con tu conclusión si mueves esa periodización. Quien lo lea tiene que poder separar, sin ayuda tuya, lo que muestra la serie de lo que interpreta la historiografía.
 
 ## 📋 Resultados de aprendizaje
 
@@ -93,19 +93,19 @@ Las tres pueden narrar toda la serie. Para que compitan hay que pedirles algo qu
 
 ```mermaid
 flowchart TD
-    A[Pregunta sobre un quiebre] --> B{Cambio la definicion o la fuente}
-    B -->|Si| C[Empalmar y reportar sensibilidad]
-    B -->|No| D{Cambio el territorio o la poblacion cubierta}
+    A["Pregunta sobre un quiebre"] --> B{"¿Cambió la definición o la fuente?"}
+    B -->|"Sí"| C["Empalmar y reportar sensibilidad"]
+    B -->|"No"| D{"¿Cambió el territorio o la población cubierta?"}
     C --> D
-    D -->|Si| E[Reconstruir con unidad constante]
-    D -->|No| F{La fecha se fijo antes de mirar}
+    D -->|"Sí"| E["Reconstruir con unidad constante"]
+    D -->|"No"| F{"¿La fecha se fijó antes de mirar?"}
     E --> F
-    F -->|No| G[Corregir por busqueda o declarar exploratorio]
-    F -->|Si| H[Contrastar quiebre]
+    F -->|"No"| G["Corregir por búsqueda o declarar exploratorio"]
+    F -->|"Sí"| H["Contrastar quiebre"]
     G --> H
-    H --> I{Hay mecanismo documentado}
-    I -->|Si| J[Contrastar lecturas rivales]
-    I -->|No| K[Describir sin atribuir]
+    H --> I{"¿Hay mecanismo documentado?"}
+    I -->|"Sí"| J["Contrastar lecturas rivales"]
+    I -->|"No"| K["Describir sin atribuir"]
 ```
 
 ### Medición: el archivo chileno y sus rupturas
@@ -130,7 +130,7 @@ Hay además una obligación de lenguaje. Cuando la serie cruza 1973-1990, «cost
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C066](../../assets/diagramas/clases/C066-ejemplo.svg)
+![Dos curvas de salario real con los mismos datos ficticios: según el año en que se empalman los índices de precios, crece 4,2 % o 16,7 %](../../assets/diagramas/clases/C066-ejemplo.svg)
 
 Vamos a ver cómo un empalme puede fabricar o borrar un quiebre. Los datos son **ficticios** y representan el salario nominal y dos índices de precios de un país imaginario que cambió su canasta de consumo.
 
@@ -211,7 +211,7 @@ Hay también un intercambio de herramientas. Los problemas de empalme de este ca
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): el expediente longitudinal.** Cada pareja formula una pregunta sobre fiscalidad u orden en Chile que abarque al menos cincuenta años. Antes de abrir ninguna serie, entrega por escrito dos fechas candidatas de quiebre con su justificación histórica. Luego reúne tres series de compilaciones publicadas o de organismos oficiales, completa una ficha de procedencia por serie, identifica toda ruptura de definición, territorio o base, y produce un gráfico con las rupturas marcadas. El expediente cierra con 400 palabras estructuradas en cuatro párrafos: qué muestra la serie, qué podría ser artefacto, qué dirían dos lecturas rivales y qué fuente de archivo pedirías a continuación. No se admiten datos individuales identificables.
+**Taller: el expediente longitudinal.** Formula una pregunta sobre fiscalidad u orden en Chile que abarque al menos cincuenta años. Antes de abrir ninguna serie, escribe dos fechas candidatas de quiebre con su justificación histórica. Luego reúne tres series de compilaciones publicadas o de organismos oficiales, llena una ficha de procedencia por serie, identifica toda ruptura de definición, territorio o base y haz un gráfico con esas rupturas marcadas. Cierra con unas 400 palabras en cuatro párrafos: qué muestra la serie, qué podría ser artefacto, qué dirían dos lecturas rivales y qué fuente de archivo pedirías a continuación. No uses datos individuales identificables. Si lo haces con otras personas, intercambien las fechas candidatas antes de ver los gráficos.
 
 **Ejercicio 1 (básico).** Un índice antiguo vale 250 en 1990 y un índice nuevo vale 100 en ese mismo año. El nuevo llega a 160 en 1995. Expresa 1995 en la base antigua.
 
@@ -274,7 +274,7 @@ El estadístico divide la diferencia de medias por un error estándar que supone
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Alguien señala un salto en una serie chilena y exclama: «¡ahí nació el Estado!». Escribe qué le preguntarías antes de celebrar, con ayuda de estos puntos:
 
 1. ¿Qué cuatro preguntas deben hacerse antes de atribuir un salto en una serie fiscal a un cambio político?
 2. En el ejemplo trabajado, ¿por qué dos empalmes correctos en lo aritmético dieron 4 % y 17 %?

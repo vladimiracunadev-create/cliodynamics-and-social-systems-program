@@ -11,7 +11,7 @@
 > **Bloque:** [B11 · Historia comparada, América Latina y Chile](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — la continuidad de técnicas burocráticas y fiscales en China está ampliamente documentada; la existencia de un ciclo dinástico con regularidad propia, más allá de una plantilla historiográfica, es discutida.
 
-![Mapa de la clase C091](../../assets/diagramas/clases/C091.svg)
+![Página imaginaria de una historia dinástica oficial con notas al margen sobre quién la escribió, por qué se acumulan los desastres al final y cómo la doctrina fija el desenlace](../../assets/diagramas/clases/C091.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ El episodio contiene además, en pocas décadas, la forma de un ciclo: problema,
 
 ## 🎯 Propósito
 
-Ninguna otra región ofrece a la pregunta del bloque un archivo comparable en longitud: dos milenios de registros sobre hogares, tierras, impuestos, funcionarios, hambrunas y rebeliones, producidos por Estados que se concebían a sí mismos en continuidad con sus predecesores. Para un programa cliodinámico, China es a la vez una oportunidad extraordinaria y una trampa particular, porque el propio archivo viene organizado según una teoría: la del ciclo dinástico, en la que una casa virtuosa funda, prospera, se corrompe y pierde el mandato.
+El episodio de Yongzheng tiene una forma sospechosamente redonda: problema, reforma, mejora, erosión. Y China ofrece dos milenios de registros de hogares, tierras, impuestos, hambrunas y rebeliones para buscar esa forma en grande. Ahí está la oportunidad y también la trampa, porque buena parte de ese archivo fue ordenado por personas que ya sabían cómo debía ir la historia: una casa virtuosa funda, prospera, se corrompe y pierde el mandato del Cielo.
 
-La decisión de investigación que esta clase habilita es **cómo contrastar una hipótesis cíclica cuando las fuentes fueron escritas por personas que ya creían en el ciclo**. Eso exige distinguir tres cosas: la periodicidad estadística de los quiebres, la existencia de un mecanismo acumulativo que vuelva más probable el quiebre a medida que envejece el régimen y la regularidad de la narración. Pueden darse la tercera sin las otras dos.
+Tu primer problema será entonces **cómo poner a prueba una hipótesis cíclica cuando quienes escribieron la fuente creían en el ciclo**. Para eso hay que separar tres cosas que la palabra «ciclo» mezcla: que los quiebres lleguen cada cierto tiempo, que exista un mecanismo que se acumule y vuelva más frágil al régimen a medida que envejece, y que el relato esté contado como ciclo. Puedes tener la tercera sin ninguna de las otras dos.
 
-Además, la clase estudia la herramienta con la que esos Estados intentaron resolver el problema de gobernar a distancia: una burocracia reclutada en parte por examen, pagada por el centro y vigilada con rotación, informes e inspecciones. Al terminar, deberías poder modelar el dilema de agencia de un emperador, interpretar una serie fiscal baja sin confundir incapacidad con decisión, calcular qué esperaríamos ver en duraciones dinásticas con y sin envejecimiento y situar a Corea y Japón como comparadores que no son apéndices de China.
+El segundo problema es el del emperador: cómo se gobierna a semanas de viaje por medio de funcionarios que saben más que tú. Vas a modelar ese dilema de agencia con cuatro números, y con él entenderás por qué una recaudación central baja puede ser incapacidad, una política deliberada (Wong, 1997) o dinero que se quedó por el camino (Zelin, 1984). Corea y Japón entrarán como comparadores con historia propia.
 
 ## 📋 Resultados de aprendizaje
 
@@ -97,16 +97,16 @@ Las tres divergen ante la crisis del siglo XIX. La primera predice aumentos posi
 
 ```mermaid
 flowchart TD
-    A[Centro fija tasa oficial] --> B[Magistrado cobra]
-    B --> C{Puede el centro observar lo cobrado}
-    C -->|Poco| D[Recargos informales altos]
-    C -->|Bastante| E[Recargos acotados]
-    D --> F[Carga campesina alta con remision baja]
-    F --> G[Riesgo de resistencia local]
-    G -->|El centro responde bajando la tasa| H[Recaudacion central baja]
-    E --> I[Salario legal y auditoria]
-    I --> J[Remision mayor]
-    J -->|Precios y poblacion cambian con tasas rigidas| K[Erosion de la reforma]
+    A["El centro fija la tasa oficial"] --> B["El magistrado cobra"]
+    B --> C{"¿Puede el centro observar lo cobrado?"}
+    C -->|"Poco"| D["Recargos informales altos"]
+    C -->|"Bastante"| E["Recargos acotados"]
+    D --> F["Carga campesina alta con remisión baja"]
+    F --> G["Riesgo de resistencia local"]
+    G -->|"El centro responde bajando la tasa"| H["Recaudación central baja"]
+    E --> I["Salario legal y auditoría"]
+    I --> J["Remisión mayor"]
+    J -->|"Precios y población cambian con tasas rígidas"| K["Erosión de la reforma"]
     K --> D
 ```
 
@@ -132,7 +132,7 @@ El Japón Tokugawa (1603-1868) sostuvo dos siglos y medio de relativa paz intern
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C091](../../assets/diagramas/clases/C091-ejemplo.svg)
+![Barras de cuatro distritos ficticios: el campesino paga siempre 200, pero lo que llega al centro va de 180 a 40 según la distancia y sube a 150 con reforma](../../assets/diagramas/clases/C091-ejemplo.svg)
 
 Construiremos un **modelo didáctico** del dilema del magistrado, inspirado en la lógica de agencia de Sng sin reproducir su modelo. Todas las cifras son **ficticias**.
 
@@ -216,7 +216,7 @@ Para Chile hay además una conexión directa con Asia oriental que suele quedar 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): diseñar el contraste.** Cada pareja recibe la tarea de escribir un preregistro de tres páginas para responder: «¿Son más propensos a caer los regímenes viejos?». Debe definir la población de regímenes y su fuente; fijar reglas para inicio, fin, simultaneidad y regímenes efímeros; elegir el estimador de riesgo; enumerar dos amenazas derivadas de la historiografía oficial; y escribir, antes de ver dato alguno, qué forma de la función de riesgo contaría como apoyo, cuál como rechazo y cuál como indecidible. Luego intercambia el preregistro con otra pareja, cuyo encargo es encontrar una decisión que pueda tomarse de dos maneras después de ver los datos.
+**Taller: diseñar el contraste.** Escribe un preregistro breve para responder esta pregunta: ¿son más propensos a caer los regímenes viejos? Define la población de regímenes y su fuente; fija reglas para inicio, fin, simultaneidad y regímenes efímeros; elige el estimador de riesgo; enumera dos amenazas que vengan de la historiografía oficial y escribe, antes de ver dato alguno, qué forma de la función de riesgo contaría como apoyo, cuál como rechazo y cuál como indecidible. Cuando lo termines, léelo como alguien que quiere que la hipótesis gane y busca una decisión que todavía pueda tomarse de dos maneras después de ver los datos; ciérrala. Si lo haces con otras personas, denle ese papel a otra.
 
 **Ejercicio 1 (básico).** En el modelo didáctico del ejemplo, calcula la tasa oficial máxima y la recaudación central para un distrito a seis semanas de viaje, sin reforma.
 
@@ -279,7 +279,7 @@ Sin reforma, el centro obtiene $1\,000(0{,}20-0{,}02d)$. Con reforma obtiene $15
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Ponte en el lugar de quien acaba de encontrar que los desastres se disparan al final de cada dinastía y quiere publicarlo mañana. Antes de dejarle enviar el artículo, contesta:
 
 1. ¿Qué tres cosas distintas puede querer decir «hay un ciclo dinástico»?
 2. ¿Por qué el problema de agencia puede producir recaudación central baja y carga campesina alta a la vez?

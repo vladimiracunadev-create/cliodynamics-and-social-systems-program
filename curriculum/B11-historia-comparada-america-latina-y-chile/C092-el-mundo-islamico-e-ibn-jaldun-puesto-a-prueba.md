@@ -11,7 +11,7 @@
 > **Bloque:** [B11 · Historia comparada, América Latina y Chile](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — el modelo jalduniano describe bien algunas secuencias magrebíes y falla o se vuelve elástico en Estados longevos como el otomano; su contraste sistemático es incipiente.
 
-![Mapa de la clase C092](../../assets/diagramas/clases/C092.svg)
+![Bucle causal de la Muqaddima: un grupo unido conquista la ciudad, se desune con el lujo, paga mercenarios, sube impuestos y cae ante otro grupo unido](../../assets/diagramas/clases/C092.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ El modelo jalduniano predice algo sobre cada uno. Antes de seguir, escribe qué 
 
 ## 🎯 Propósito
 
-A fines del siglo XIV, un jurista y funcionario nacido en Túnez escribió la respuesta premoderna más articulada a la pregunta de este bloque. Ibn Jaldún sostuvo que el poder nace en grupos de fuerte solidaridad situados en márgenes pobres, que conquistan ciudades ricas y poco belicosas; que la vida sedentaria y el lujo disuelven esa solidaridad en unas pocas generaciones; que la dinastía sustituye entonces a sus parientes por mercenarios y clientes, a los que debe pagar; que para pagarles sube los impuestos; que los impuestos altos deprimen la actividad y, con ella, la recaudación; y que un Estado así debilitado cae ante un nuevo grupo cohesionado (Ibn Jaldún, 1958).
+Ibn Jaldún colgando de una muralla para hablar con Timur es una buena imagen de lo que vas a hacer: llevar una teoría hasta los casos que pueden hundirla. Porque lo que escribió a fines del siglo XIV es, seguramente, la respuesta premoderna más articulada a la pregunta de este bloque. El poder nace en grupos muy unidos de márgenes pobres, esos grupos conquistan ciudades ricas, la vida sedentaria los desune, sustituyen a los parientes por mercenarios, suben los impuestos para pagarles, deprimen la actividad de la que viven y terminan cayendo ante otro grupo unido (Ibn Jaldún, 1958).
 
-Es un modelo con variables, retroalimentaciones y una escala temporal, lo que permite hacer con él algo mejor que admirarlo. La decisión de investigación que la clase habilita es **cómo transformar una teoría clásica en hipótesis que puedan fallar, contrastarla dentro y fuera del ámbito para el que fue pensada y distinguir una confirmación de una acomodación**. La tentación es grande en ambas direcciones: encontrar ciclos jaldunianos en cualquier parte, o descartarlos porque el Imperio otomano duró seis siglos.
+Tiene variables, retroalimentaciones y una escala de tiempo, así que puedes hacer con ella algo mejor que admirarla. El problema es **cómo convertir un clásico en hipótesis que puedan fallar, y cómo distinguir cuando un caso la confirma de cuando tú la acomodaste para que lo confirmara**. Es fácil ver ciclos jaldunianos en todas partes, y es igual de fácil descartarlos porque los otomanos duraron seis siglos.
 
-Al terminar, deberías poder descomponer el modelo en proposiciones separadas, asignar a cada una un observable, identificar sus condiciones de alcance, comparar sus predicciones con explicaciones rivales —esclavitud militar, institución jurídica, legitimidad religiosa— y decir qué datos de gobernantes, impuestos o guerras decidirían entre ellas.
+Vas a partir la teoría en seis proposiciones, buscarle a cada una algo observable antes del desenlace y hacerla competir con explicaciones rivales, como la esclavitud militar o la institución jurídica de Blaydes y Chaney (2013). Al final volverás al añadido que anotaste para el caso otomano y decidirás si era una condición de alcance legítima o un rescate.
 
 ## 📋 Resultados de aprendizaje
 
@@ -77,16 +77,16 @@ Separarlas importa porque pueden tener suertes distintas. P1 puede ser verdadera
 
 ```mermaid
 flowchart TD
-    A[Grupo marginal cohesionado] -->|P1 y P2| B[Conquista de ciudades]
-    B --> C[Vida urbana y lujo]
-    C -->|P3| D[Erosion de la asabiya]
-    D -->|P4| E[Tropas pagadas y clientes]
-    E --> F[Mayor gasto]
-    F -->|P5| G[Impuestos mas altos]
-    G --> H[Menos cultivo y comercio]
-    H --> I[Menos recaudacion]
+    A["Grupo marginal cohesionado"] -->|"P1 y P2"| B["Conquista de ciudades"]
+    B --> C["Vida urbana y lujo"]
+    C -->|"P3"| D["Erosión de la ʿasabiyya"]
+    D -->|"P4"| E["Tropas pagadas y clientes"]
+    E --> F["Mayor gasto"]
+    F -->|"P5"| G["Impuestos más altos"]
+    G --> H["Menos cultivo y comercio"]
+    H --> I["Menos recaudación"]
     I --> F
-    I -->|P6| J[Vulnerabilidad ante otro grupo marginal]
+    I -->|"P6"| J["Vulnerabilidad ante otro grupo marginal"]
     J --> A
 ```
 
@@ -130,7 +130,7 @@ Esta distinción, que aquí se aprende sobre un autor del siglo XIV, es la misma
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C092](../../assets/diagramas/clases/C092-ejemplo.svg)
+![Dieciséis gobernantes ficticios en dos grupos, con sus años en el poder y su modo de salida: se depone seis veces más donde el ejército es de soldados esclavos](../../assets/diagramas/clases/C092-ejemplo.svg)
 
 Queremos comparar el riesgo de deposición en dos conjuntos **ficticios** de gobernantes: Estados con ejército de soldados esclavos (grupo A) y Estados con ejército aportado por élites territoriales (grupo B). Para cada gobernante conocemos los años en el poder y cómo terminó.
 
@@ -228,7 +228,7 @@ En Chile, el caso es aún menos jalduniano: un centro que se consolidó relativa
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de cuatro): la mesa de falsación.** Cada grupo recibe o elige dos dinastías islámicas documentadas por síntesis académicas, una breve y una longeva. Primero construye una tabla con P1 a P6 como filas y, para cada dinastía, cuatro columnas: observable propuesto, fuente, valor (apoya, contradice, desconocido) y fecha en que el observable se produjo respecto de la caída. Después, dos integrantes actúan como defensores del modelo y dos como defensores de la explicación institucional; cada pareja dispone de diez minutos para proponer una condición de alcance que la favorezca. El grupo decide por escrito si cada condición propuesta es legítima o es un rescate, aplicando los dos requisitos de la clase.
+**Taller: la mesa de falsación.** Elige dos dinastías islámicas documentadas por síntesis académicas, una breve y una longeva. Haz primero una tabla con P1 a P6 como filas y, para cada dinastía, cuatro columnas: observable propuesto, fuente, valor (apoya, contradice o desconocido) y fecha en que se produjo ese observable respecto de la caída. Después juega los dos papeles por escrito: propón la mejor condición de alcance que salvaría al modelo y luego la mejor que favorecería a la explicación institucional. Decide si cada una es legítima o es un rescate, aplicando los dos requisitos de la clase. Si lo haces con otras personas, que cada bando defienda una explicación.
 
 **Ejercicio 1 (básico).** Clasifica cada afirmación según la proposición a la que corresponde: (a) los sultanes de tercera generación gastaban una fracción creciente en tropas contratadas; (b) el fundador venía de una confederación montañesa; (c) tras duplicarse el diezmo se abandonaron aldeas.
 
@@ -291,7 +291,7 @@ En equilibrio $-e\,a+c(1-a)=0$, de donde $a^*=c/(c+e)$. La condición $a^*>0{,}5
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Haz como si Ibn Jaldún te pidiera cuentas de lo que le hiciste a su teoría. Mira si puedes explicárselo:
 
 1. Enuncia las seis proposiciones y un observable para cada una.
 2. ¿De qué manera la solución mameluca es a la vez un desafío y un posible apoyo para el modelo?

@@ -11,7 +11,7 @@
 > **Bloque:** [B11 · Historia comparada, América Latina y Chile](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — los grandes rasgos de la extracción mexica en bienes y de la inca en trabajo están bien apoyados por arqueología y fuentes; poblaciones, tasas efectivas y grado de centralización siguen siendo muy inciertos.
 
-![Mapa de la clase C093](../../assets/diagramas/clases/C093.svg)
+![Dos fiscos prehispánicos ilustrados: el mexica como un folio de bienes por entregar y el inca como hileras de depósitos sostenidas con trabajo por turnos](../../assets/diagramas/clases/C093.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Ahora haz la pregunta del árbitro. El folio fue hecho dos décadas después de 
 
 ## 🎯 Propósito
 
-Cuando los españoles llegaron a Tenochtitlan y luego a los Andes encontraron dos de los sistemas políticos más extensos que se hayan construido sin caballos, sin bueyes, sin vehículos de rueda para el transporte y, en el caso andino, sin escritura de tipo glotográfico reconocida con seguridad. Esas ausencias no los hacen versiones incompletas de un imperio euroasiático. Los hacen extraordinariamente informativos para la pregunta del bloque, porque obligan a separar lo que un Estado necesita de lo que los Estados más estudiados casualmente tenían.
+Un folio pintado y una ladera llena de depósitos: con esos dos objetos vas a volver a hacer la pregunta del bloque en un mundo sin caballos ni bueyes, sin transporte sobre ruedas, sin moneda acuñada y, en los Andes, sin una escritura glotográfica reconocida con seguridad. Es tentador describir a mexicas e incas por esa lista de ausencias, como imperios euroasiáticos a los que les faltaron piezas. Aquí se hace lo contrario, porque esas ausencias sirven para algo: te obligan a separar lo que un Estado necesita de lo que los Estados más estudiados casualmente tenían.
 
-La decisión de investigación que la clase habilita es **cómo comparar capacidad extractiva y orden entre sistemas que obtenían recursos en formas distintas —bienes, trabajo, control de tierras— y que conocemos por combinaciones distintas de arqueología, registros nativos y textos coloniales**. La comparación exige una unidad común, como la jornada de trabajo, y una disciplina de fuentes: cada cifra debe saber decir quién la produjo, cuándo y para qué.
+El problema es **cómo comparar la capacidad de extraer y de mantener el orden entre sistemas que cobraban en cosas distintas**. ¿Cómo pones en la misma tabla tres mantas y noventa días de servicio? Una salida es llevar ambas a jornadas de trabajo por hogar, y vas a hacerlo, incluido el límite que impone cargar alimentos a la espalda. Otra parte del problema son las fuentes: cada cifra tiene que poder decirte quién la produjo, cuándo y con qué pleito en mente.
 
-Al terminar, deberías poder reconstruir la lógica de la extracción mexica e inca, calcular el límite que impone el transporte humano de alimentos, convertir una obligación en trabajo a jornadas por hogar, incorporar al análisis el caso maya como sistema de entidades en competencia y escribir sobre fuentes coloniales sin tratarlas ni como espejo ni como ficción.
+Partirás de Berdan y Anawalt (1997) para México y de D'Altroy (2002) para los Andes, sumarás el caso maya como un mundo de entidades en competencia y terminarás sabiendo leer un documento colonial sin tratarlo como espejo ni como ficción.
 
 ## 📋 Resultados de aprendizaje
 
@@ -91,16 +91,16 @@ El diagrama resume la diferencia en la cadena de extracción.
 
 ```mermaid
 flowchart TD
-    A[Hogares productores] --> B{Forma dominante de la obligacion}
-    B -->|Bienes| C[Entrega periodica por provincias]
-    B -->|Trabajo| D[Turnos en campos, obras y ejercito]
-    C --> E[Transporte hacia el centro]
-    E --> F[Friccion: distancia limita los bienes voluminosos]
-    D --> G[Produccion estatal cerca del lugar de uso]
-    G --> H[Depositos locales]
-    H --> I[Alimento para trabajadores y tropas]
-    F --> J[Orden hegemonico: senores locales y amenaza]
-    I --> K[Orden mas territorial: administracion, caminos, reasentamiento]
+    A["Hogares productores"] --> B{"¿Forma dominante de la obligación?"}
+    B -->|"Bienes"| C["Entrega periódica por provincias"]
+    B -->|"Trabajo"| D["Turnos en campos, obras y ejército"]
+    C --> E["Transporte hacia el centro"]
+    E --> F["Fricción: la distancia limita los bienes voluminosos"]
+    D --> G["Producción estatal cerca del lugar de uso"]
+    G --> H["Depósitos locales"]
+    H --> I["Alimento para trabajadores y tropas"]
+    F --> J["Orden hegemónico: señores locales y amenaza"]
+    I --> K["Orden más territorial: administración, caminos, reasentamiento"]
 ```
 
 Las predicciones que se derivan son contrastables. Un sistema de tributo en bienes debería mostrar un gradiente de composición con la distancia y relativamente poca infraestructura imperial en provincias. Un sistema de trabajo con producción estatal debería mostrar inversión en almacenamiento e infraestructura en provincias y cambios arqueológicos en la organización del trabajo local. Ambas predicciones se cumplen en términos generales y ambas tienen excepciones: los mexicas mantuvieron guarniciones en algunas zonas y los incas recibieron bienes y gobernaron de manera laxa en otras.
@@ -133,7 +133,7 @@ Para la comparación, esto sugiere añadir a la ficha de cada sistema tres campo
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C093](../../assets/diagramas/clases/C093-ejemplo.svg)
+![Barras de jornadas anuales por hogar en dos provincias ficticias: tres mantas cuestan de 47 a 92 días y los turnos de 30 a 46 según comida y calendario](../../assets/diagramas/clases/C093-ejemplo.svg)
 
 Compararemos la carga anual sobre un hogar en dos provincias **ficticias**. En la provincia del Algodón, la obligación es en bienes; en la provincia de la Papa, en trabajo. Todas las cifras son inventadas.
 
@@ -211,7 +211,7 @@ Hay además una lección para las series coloniales chilenas. Cuando documentos 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de tres): dossier de una afirmación.** Cada grupo elige una afirmación cuantitativa que circule sobre una sociedad mesoamericana o andina prehispánica: una población, una longitud de caminos, un número de depósitos, un monto de tributo. Debe rastrearla hasta su fuente más antigua localizable y producir un dossier de dos páginas: cadena de citas; fuente primaria o conjunto de datos de origen; productor, fecha y propósito; operaciones aritméticas o de extrapolación intermedias; número de archivos independientes que la sostienen; y una reformulación de la afirmación con el intervalo y los calificativos que la evidencia permita. Se valora especialmente encontrar el eslabón en que un «quizá» se volvió un número.
+**Taller: dossier de una afirmación.** Elige una afirmación cuantitativa que circule sobre una sociedad mesoamericana o andina prehispánica: una población, una longitud de caminos, un número de depósitos, un monto de tributo. Rastréala hasta su fuente más antigua que puedas localizar y arma un dossier breve con la cadena de citas; la fuente primaria o el conjunto de datos de origen; productor, fecha y propósito; las operaciones aritméticas o extrapolaciones intermedias; cuántos archivos independientes la sostienen, y la misma afirmación reescrita con el intervalo y los calificativos que la evidencia permita. El mejor hallazgo posible es el eslabón en que un «quizá» se volvió un número. Si lo haces con otras personas, pásense los dossiers e intenten llegar un paso más atrás en la cadena.
 
 **Ejercicio 1 (básico).** Con los parámetros del programa, calcula a mano qué fracción neta de una carga de maíz llega al centro tras 5 días de marcha.
 
@@ -274,7 +274,7 @@ La carga neta de Papa sin estacionalidad es unas 29,6 jornadas. Si una fracción
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Estás en un museo, frente al Códice Mendoza, y alguien a tu lado dice: «así que esto es lo que pagaban». Fíjate cuánto le podrías explicar:
 
 1. ¿Qué predice sobre infraestructura provincial un sistema de extracción en trabajo y qué uno de tributo en bienes?
 2. ¿Por qué el valor por kilogramo de un bien determina hasta dónde puede extraerse?

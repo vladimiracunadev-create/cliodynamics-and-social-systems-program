@@ -11,7 +11,7 @@
 > **Bloque:** [B11 · Historia comparada, América Latina y Chile](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — el cambio de escala en producción y en tamaño del Estado está bien documentado; las causas del arranque industrial y de la expansión fiscal admiten explicaciones rivales con apoyo parcial.
 
-![Mapa de la clase C064](../../assets/diagramas/clases/C064.svg)
+![Curva esquemática del gasto público británico que sube en escalones con cada guerra mundial y no vuelve a bajar, con tres explicaciones posibles](../../assets/diagramas/clases/C064.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Cada pregunta define un contraste. La última es especialmente barata: si Suecia
 
 ## 🎯 Propósito
 
-A comienzos del siglo XIX, la mayoría de los gobiernos en tiempos de paz manejaba del orden de una décima parte del producto de su país o menos, con excepciones como la Gran Bretaña endeudada por las guerras napoleónicas, cuyo gasto superó con claridad esa fracción en la década de 1820 y [todavía rondaba el 11 % en 1841](https://www.nber.org/books-and-chapters/growth-public-expenditure-united-kingdom/growth-government-expenditure-and-national-income). Dos siglos después, en muchos países de ingreso alto el gasto público ronda o supera el 40 % del producto. En el intervalo, la respuesta a la pregunta del bloque —cómo obtiene recursos quien gobierna y cómo sostiene el orden— cambió de naturaleza: apareció una base productiva que crece de manera sostenida, un aparato capaz de gravar ingresos personales en la fuente y una población que recibe del Estado escuelas, pensiones y atención sanitaria, además de órdenes.
+Peacock y Wiseman miraron una serie y vieron escalones: cada guerra subió el gasto británico y ninguna paz lo devolvió a su sitio. El cambio de fondo es enorme. A comienzos del siglo XIX, la mayoría de los gobiernos manejaba en tiempos de paz del orden de una décima parte del producto o menos (la Gran Bretaña endeudada por Napoleón era una excepción, y su gasto [todavía rondaba el 11 % en 1841](https://www.nber.org/books-and-chapters/growth-public-expenditure-united-kingdom/growth-government-expenditure-and-national-income)). Hoy, en muchos países de ingreso alto, ronda o supera el 40 %.
 
-La decisión de investigación que esta clase habilita es **cómo atribuir ese cambio entre sus componentes sin confundir una identidad contable con una explicación**. Que la recaudación se multiplicara puede deberse a que creció la población, a que creció el producto por persona, a que subió la fracción recaudada o a que subieron los precios. Cada componente pide una historia causal distinta. Y aun después de separarlos, la pregunta de por qué subió la fracción —guerra, democracia, urbanización, tecnología administrativa— sigue abierta.
+En medio, la pregunta del bloque cambió de naturaleza. Aparecieron una economía que crece de manera sostenida, la posibilidad de cobrar sobre el sueldo antes de que llegue al bolsillo y una población que espera del Estado escuelas, pensiones y hospitales además de órdenes. Tu problema va a ser **repartir ese cambio entre sus componentes sin creer que repartirlo es explicarlo**. Una recaudación puede multiplicarse porque hay más gente, porque cada persona produce más, porque subieron los precios o porque el fisco se queda con una fracción mayor, y cada cosa pide una historia distinta.
 
-Al terminar, deberías poder descomponer el crecimiento de un agregado fiscal, detectar un efecto trinquete en una serie, comparar explicaciones bélicas, políticas y estructurales con predicciones que puedan fallar y situar una serie latinoamericana sin leerla como copia atrasada de una europea.
+Vas a aprender a hacer esa descomposición, a reconocer un trinquete en una serie y a enfrentar explicaciones bélicas, políticas y estructurales con predicciones que puedan salir mal. Y lo probarás también con series latinoamericanas, sin leerlas como una copia atrasada de Europa.
 
 ## 📋 Resultados de aprendizaje
 
@@ -95,20 +95,20 @@ La tercera es **política**: la ampliación del sufragio y la organización de g
 
 ```mermaid
 flowchart TD
-    A[Cambio productivo] --> B[Base gravable mas legible]
-    A --> C[Urbanizacion y riesgos nuevos]
-    D[Guerra de movilizacion masiva] --> E[Emergencia y demanda de sacrificio compartido]
-    F[Ampliacion del sufragio] --> G[Demanda de educacion y proteccion]
-    C --> H[Presion por gasto]
+    A["Cambio productivo"] --> B["Base gravable más legible"]
+    A --> C["Urbanización y riesgos nuevos"]
+    D["Guerra de movilización masiva"] --> E["Emergencia y demanda de sacrificio compartido"]
+    F["Ampliación del sufragio"] --> G["Demanda de educación y protección"]
+    C --> H["Presión por gasto"]
     G --> H
     E --> H
-    B --> I{Puede recaudarse}
+    B --> I{"¿Puede recaudarse?"}
     H --> I
-    I -->|Si| J[Sube la presion fiscal]
-    I -->|No| K[Deuda, inflacion o gasto frustrado]
-    J --> L{Persiste tras el shock}
-    L -->|Si| M[Trinquete]
-    L -->|No| N[Retorno a la tendencia]
+    I -->|"Sí"| J["Sube la presión fiscal"]
+    I -->|"No"| K["Deuda, inflación o gasto frustrado"]
+    J --> L{"¿Persiste tras el golpe?"}
+    L -->|"Sí"| M["Trinquete"]
+    L -->|"No"| N["Retorno a la tendencia"]
 ```
 
 ### Medición: denominadores que se mueven
@@ -135,7 +135,7 @@ Las salidas razonables son de diseño: comparar beligerantes con neutrales simil
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C064](../../assets/diagramas/clases/C064-ejemplo.svg)
+![Escalera descendente que descompone un crecimiento fiscal ficticio: de 240 veces más pesos a 12, 6 y 3 veces al quitar inflación, población y crecimiento](../../assets/diagramas/clases/C064-ejemplo.svg)
 
 La República **ficticia** de Ferrolandia recaudaba 50 millones de pesos en 1880 y 12.000 millones en 1930. El discurso oficial celebra que el Estado se ha vuelto «240 veces más fuerte». Vamos a descomponer esa cifra.
 
@@ -240,7 +240,7 @@ Esto matiza la teoría del trinquete. En un Estado rentista, un auge puede produ
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de tres): informe de descomposición.** Cada grupo elige un país y dos años separados por al menos treinta, para los que existan series publicadas de recaudación, precios, población y PIB. Debe producir: la tabla de cuatro factores con fuente y cobertura de cada serie; la descomposición en logaritmos; una versión alternativa con otra estimación del PIB o con otro nivel de gobierno; y un párrafo que nombre dos explicaciones causales del cambio en la presión fiscal junto con la observación que permitiría preferir una. La última media hora se dedica a defender el informe ante otro grupo, cuyo encargo es hallar una frase en que la identidad contable se haya usado como explicación.
+**Taller: informe de descomposición.** Elige un país y dos años separados por al menos treinta, para los que existan series publicadas de recaudación, precios, población y PIB. Arma la tabla de cuatro factores con la fuente y la cobertura de cada serie, haz la descomposición en logaritmos y repítela una vez con otra estimación del PIB o con otro nivel de gobierno. Cierra con un párrafo que nombre dos explicaciones causales del cambio en la presión fiscal y la observación que te permitiría preferir una. Después relee tu informe con un solo encargo: subrayar toda frase en la que la identidad contable se te haya colado como explicación, y reescribirla. Si lo haces con otras personas, defiende el informe y pídeles que busquen esas frases.
 
 **Ejercicio 1 (básico).** La recaudación nominal de un país ficticio se multiplica por 50, los precios por 10 y la población por 2,5. ¿Por cuánto se multiplicó la recaudación real por habitante?
 
@@ -303,7 +303,7 @@ La descomposición mantiene los demás factores en sus valores observados, pero 
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Te toca leer mañana un titular que dice «el Estado se ha vuelto diez veces más grande». Comprueba si ya tienes con qué discutirlo:
 
 1. ¿Qué predice la tesis de Allen sobre la adopción de máquinas en una región de salarios bajos y carbón caro?
 2. ¿Qué observación en países neutrales debilitaría la hipótesis del desplazamiento bélico?

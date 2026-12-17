@@ -11,7 +11,7 @@
 > **Bloque:** [B11 · Historia comparada, América Latina y Chile](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — la historia del despojo territorial mapuche por los Estados chileno y argentino está ampliamente documentada y los principios de gobernanza indígena de datos están formulados; su traducción a protocolos de investigación cuantitativa está en desarrollo y es discutida.
 
-![Mapa de la clase C094](../../assets/diagramas/clases/C094.svg)
+![Los datos de una investigación sobre la Araucanía repartidos en tres destinos: publicar abierto, guardar con acceso acordado o no guardar, con la pregunta de quién decide](../../assets/diagramas/clases/C094.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ El caso conductor del bloque pregunta por capacidad fiscal y orden. Aquí el pro
 
 ## 🎯 Propósito
 
-El bloque ha preguntado diez veces cómo obtiene recursos quien gobierna y cómo sostiene el orden. Esta última clase hace dos cosas con esa pregunta. Primero, la formula desde el otro lado: cómo sostuvo orden, justicia y defensa un pueblo que durante siglos no tuvo un Estado centralizado, y qué le ocurrió cuando dos Estados obtuvieron recursos tomando su territorio. Segundo, la vuelve sobre quien investiga: **quién tiene derecho a decidir qué se cuenta, cómo se codifica, dónde se guarda y para qué se usa la información sobre ese pueblo**.
+La estudiante del caso no hizo nada de mala fe, y eso es lo que vuelve difícil esta clase. Durante todo el bloque preguntaste cómo obtiene recursos quien gobierna y cómo sostiene el orden. Ahora esa pregunta se da vuelta dos veces. Primero la harás desde el otro lado: cómo sostuvo orden, justicia y defensa el pueblo mapuche durante siglos sin un Estado centralizado, y qué le ocurrió cuando dos Estados consiguieron recursos tomando su territorio (Bengoa, 1985).
 
-La segunda pregunta no es un apéndice ético que se agregue después del análisis. Cambia decisiones técnicas: qué variables se construyen, con qué categorías, a qué nivel de desagregación se publican, qué se deposita en un repositorio abierto y qué no. Una base de datos cliodinámica que ubica sitios sagrados, identifica comunidades en conflicto territorial o construye un índice de «riesgo» por comuna puede producir daños reales a personas vivas, con independencia de la intención de sus autores.
+Después te la harás a ti, que investigas: **quién tiene derecho a decidir qué se cuenta, cómo se codifica, dónde se guarda y para qué se usa la información sobre ese pueblo**. Sería cómodo tratarla como un párrafo de ética que se agrega al final, pero cambia decisiones técnicas desde el primer día: qué variables construyes, con qué categorías, con cuánto detalle publicas y qué va a un repositorio abierto. Un mapa con sitios sagrados o un índice de «riesgo» por comuna puede dañar a personas vivas, sea cual sea la intención de su autora.
 
-La decisión de investigación que la clase habilita es cómo diseñar un proyecto cuantitativo que involucre a pueblos indígenas con un protocolo de gobernanza de datos explícito, que aplique los principios FAIR y CARE, que evalúe riesgos de reidentificación y que deje por escrito quién puede detenerlo. Al terminar, deberías poder redactar ese protocolo y también reconocer los proyectos que no deberían hacerse.
+Vas a aprender a escribir un protocolo de gobernanza de datos que ponga a trabajar juntos los principios FAIR y CARE (Carroll et al., 2020), a detectar cuándo una tabla permite reidentificar a alguien y a dejar por escrito quién puede detener el proyecto. Y también a reconocer los proyectos que es mejor no hacer.
 
 ## 📋 Resultados de aprendizaje
 
@@ -99,19 +99,19 @@ Los principios se vuelven operativos cuando cada fase del proyecto tiene un punt
 
 ```mermaid
 flowchart TD
-    A[Idea de investigacion] --> B{Involucra pueblos, territorios o saberes indigenas}
-    B -->|No| C[Protocolo general de datos]
-    B -->|Si| D[Identificar autoridades y organizaciones pertinentes]
-    D --> E{Hay consentimiento para formular el proyecto}
-    E -->|No| F[No se realiza o se rediseña]
-    E -->|Si| G[Acordar preguntas, categorias y beneficios]
-    G --> H[Clasificar datos: abierto, controlado, no recolectar]
-    H --> I[Evaluar reidentificacion y usos duales]
-    I --> J[Revision de resultados antes de publicar]
-    J --> K[Deposito con metadatos publicos y acceso acordado]
-    K --> L{Aparece un dano o se retira el consentimiento}
-    L -->|Si| M[Suspender acceso y revisar]
-    L -->|No| N[Rendicion periodica de cuentas]
+    A["Idea de investigación"] --> B{"¿Involucra pueblos, territorios o saberes indígenas?"}
+    B -->|"No"| C["Protocolo general de datos"]
+    B -->|"Sí"| D["Identificar autoridades y organizaciones pertinentes"]
+    D --> E{"¿Hay consentimiento para formular el proyecto?"}
+    E -->|"No"| F["No se realiza o se rediseña"]
+    E -->|"Sí"| G["Acordar preguntas, categorías y beneficios"]
+    G --> H["Clasificar datos: abierto, controlado, no recolectar"]
+    H --> I["Evaluar reidentificación y usos duales"]
+    I --> J["Revisión de resultados antes de publicar"]
+    J --> K["Depósito con metadatos públicos y acceso acordado"]
+    K --> L{"¿Aparece un daño o se retira el consentimiento?"}
+    L -->|"Sí"| M["Suspender acceso y revisar"]
+    L -->|"No"| N["Rendición periódica de cuentas"]
 ```
 
 El marco jurídico acompaña y no sustituye. El Convenio 169 de la Organización Internacional del Trabajo, vigente en Chile desde 2009, establece deberes de consulta respecto de medidas susceptibles de afectar directamente a pueblos indígenas, y la Declaración de las Naciones Unidas sobre los derechos de los pueblos indígenas reconoce derechos sobre su patrimonio y sus conocimientos. Cumplir un formulario de consentimiento individual aprobado por un comité universitario no agota esas obligaciones ni equivale a la autoridad colectiva que plantea CARE.
@@ -140,7 +140,7 @@ La columna es la de procedencia política del dato: quién produjo la categoría
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C094](../../assets/diagramas/clases/C094-ejemplo.svg)
+![Tres pasos de un ataque por diferencia en una comuna ficticia: se tapa la celda con tres estudiantes y un vecino la recupera restando del total](../../assets/diagramas/clases/C094-ejemplo.svg)
 
 Un equipo quiere publicar, con fines legítimos, la matrícula en programas de educación intercultural en una comuna **ficticia**, Puerto Ejemplo Sur, desagregada por localidad. Todas las cifras son inventadas.
 
@@ -242,7 +242,7 @@ Para quien estudia en una universidad chilena, la recomendación práctica es mo
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de cuatro): el protocolo.** Cada grupo recibe el paquete del caso de apertura y redacta un protocolo de gobernanza de cuatro páginas con: inventario de datos, fuente y productor de cada uno; clasificación en abierto, controlado o no recolectar, con razón; identificación de interlocutores y de los riesgos de elegirlos mal; evaluación de los cuatro componentes de riesgo; régimen de acceso y de verificación científica; espacios de disenso sobre conclusiones; y condiciones de detención, incluidas quién puede invocarlas y qué ocurre con los datos. En la última media hora, otro grupo actúa como adversario y debe encontrar un modo de dañar a una comunidad usando únicamente lo clasificado como abierto. El protocolo se corrige con lo hallado.
+**Taller: el protocolo.** Toma el paquete del caso de apertura y redacta su protocolo de gobernanza en unas cuatro páginas: inventario de datos, con fuente y productor de cada uno; clasificación en abierto, controlado o no recolectar, con razones; a quién habría que acudir y qué riesgos tiene elegir mal a ese interlocutor; evaluación de los cuatro componentes de riesgo; régimen de acceso y de verificación científica; espacio para el disenso sobre las conclusiones, y condiciones de detención, incluido quién puede invocarlas y qué pasa con los datos. Cuando lo tengas, cámbiate de silla: intenta dañar a una comunidad usando únicamente lo que clasificaste como abierto, y corrige el protocolo con lo que encuentres. Si lo haces con otras personas, que ese ataque lo haga otra.
 
 **Ejercicio 1 (básico).** Clasifica como FAIR, CARE, ambos o ninguno: (a) asignar un identificador persistente a un conjunto de datos; (b) acordar con una organización mapuche quién autoriza el acceso a entrevistas; (c) publicar metadatos completos y licencia de un archivo de acceso controlado por decisión comunitaria; (d) agradecer a las comunidades en una nota al pie.
 
@@ -305,7 +305,7 @@ Con las cuatro primeras, no: la suma de la primera y la tercera es igual a la su
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que la estudiante del caso de apertura te escribe la noche antes de subir su repositorio y te pregunta qué hace. Antes de contestarle, piensa:
 
 1. ¿Cómo responde la organización política mapuche precedente a la ocupación a la pregunta por los recursos de quien gobierna?
 2. ¿En qué sentido la ocupación de la Araucanía fue una operación fiscal?

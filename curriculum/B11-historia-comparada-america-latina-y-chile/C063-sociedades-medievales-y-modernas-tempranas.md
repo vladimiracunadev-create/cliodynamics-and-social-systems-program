@@ -11,7 +11,7 @@
 > **Bloque:** [B11 · Historia comparada, América Latina y Chile](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — existen series fiscales y salariales comparadas de calidad desigual pero auditables; la interpretación de qué produjo la divergencia en capacidad fiscal sigue abierta.
 
-![Mapa de la clase C063](../../assets/diagramas/clases/C063.svg)
+![Cadena de cuatro eslabones, de la moneda del libro de cuentas a los días de trabajo, con la pregunta que amenaza cada conversión](../../assets/diagramas/clases/C063.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Nada de esto invalida la comparación. La brecha es tan grande que sobrevive a e
 
 ## 🎯 Propósito
 
-Entre aproximadamente 1300 y 1800 la pregunta del bloque se vuelve, por primera vez, medible con alguna continuidad. Tesorerías, contadurías, registros de aduana, libros de fábrica de iglesias y cuentas de hospitales permiten reconstruir cuánto recaudaban ciertos gobiernos, qué costaba el pan y cuánto ganaba un peón de la construcción. Con esas tres piezas se puede formular una comparación que sería imposible para Uruk: cuántos días de trabajo de una persona corriente capturaba el fisco central en un año.
+La brecha entre el fisco británico y el otomano era tan grande que aguantaba errores considerables. Pero la mayoría de las comparaciones interesantes no son así, y ahí empieza tu problema. Entre 1300 y 1800 aparecen por fin tesorerías, aduanas, libros de obras y cuentas de hospitales que dejan preguntar algo que para Uruk era impensable: **cuántos días de trabajo de una persona corriente se llevaba el gobierno central en un año**.
 
-La decisión de investigación que la clase habilita es **cómo hacer comparables cifras fiscales de sociedades con monedas, precios, poblaciones y estructuras de gobierno diferentes, y cómo decir qué se perdió al hacerlo**. Cada conversión incorpora un supuesto. Pasar de libras tornesas a gramos de plata supone conocer la ley monetaria; pasar de plata a días de salario supone que el salario observado representa algo; dividir por población supone un censo que no existía. Un estudiante que recibe la tabla terminada ve precisión. Un investigador debe ver la cadena.
+Responder suena a aritmética y es, en realidad, una cadena de decisiones. Para pasar de libras tornesas a gramos de plata tienes que conocer la ley de la moneda. Para pasar de plata a jornales tienes que creer que un albañil urbano representa a alguien. Para dividir por población necesitas un censo que no existía. Cuando la tabla llega terminada parece precisa, y esa apariencia es la que hace que un ordenamiento entre países se cite durante décadas sin que nadie revise los eslabones.
 
-Al terminar, deberías poder construir esa cadena para dos economías preindustriales, propagar la incertidumbre de cada eslabón, decidir cuándo un ordenamiento entre países es robusto y cuándo es un artefacto del deflactor, y contrastar tres explicaciones del aumento de la capacidad fiscal —guerra, representación e integración territorial— sin tomar la trayectoria inglesa como norma.
+Vas a armar esa cadena con tus manos para dos economías preindustriales, arrastrar la incertidumbre hasta el final y decidir cuándo puedes decir «este gravaba más que aquel» y cuándo lo honesto es decir que no se sabe. Con eso podrás poner a prueba tres explicaciones del crecimiento fiscal (la guerra, la representación y la integración territorial) sin usar a Inglaterra como la regla con la que se mide al resto del mundo (Karaman y Pamuk, 2010).
 
 ## 📋 Resultados de aprendizaje
 
@@ -97,18 +97,18 @@ El diagrama sitúa las tres explicaciones sobre la misma cadena.
 
 ```mermaid
 flowchart TD
-    A[Presion de gasto: guerra] --> B[Demanda de ingreso]
-    B --> C{Que limita la respuesta}
-    C -->|Credibilidad ante pagadores y acreedores| D[Representacion y compromiso]
-    C -->|Barreras y privilegios internos| E[Integracion jurisdiccional]
-    C -->|Base gravable escasa| F[Comercio, ciudades y monetizacion]
-    D --> G[Deuda de largo plazo]
-    E --> H[Impuestos uniformes]
-    F --> I[Aduanas y consumo]
-    G --> J[Capacidad fiscal central]
+    A["Presión de gasto: guerra"] --> B["Demanda de ingreso"]
+    B --> C{"¿Qué limita la respuesta?"}
+    C -->|"Credibilidad ante pagadores y acreedores"| D["Representación y compromiso"]
+    C -->|"Barreras y privilegios internos"| E["Integración jurisdiccional"]
+    C -->|"Base gravable escasa"| F["Comercio, ciudades y monetización"]
+    D --> G["Deuda de largo plazo"]
+    E --> H["Impuestos uniformes"]
+    F --> I["Aduanas y consumo"]
+    G --> J["Capacidad fiscal central"]
     H --> J
     I --> J
-    J -->|Financia| A
+    J -->|"Financia"| A
 ```
 
 La flecha de retorno importa. La capacidad fiscal financia guerras, de modo que la exposición bélica observada es en parte consecuencia de la capacidad. Toda regresión de ingresos sobre guerras hereda esa simultaneidad.
@@ -133,7 +133,7 @@ La tercera cautela es de agregación. Los promedios por Estado esconden que la c
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C063](../../assets/diagramas/clases/C063-ejemplo.svg)
+![Dos reinos ficticios cambian de orden según la medida usada, y sus intervalos de carga fiscal en jornales se solapan](../../assets/diagramas/clases/C063-ejemplo.svg)
 
 Compararemos dos reinos **ficticios**, Almara y Borealia, en una década de paz. Queremos saber cuál imponía una mayor carga fiscal central.
 
@@ -217,7 +217,7 @@ En Chile colonial, la guerra, el servicio personal y la esclavización de cautiv
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la tabla de equivalencias.** Cada pareja elige dos gobiernos preindustriales de regiones distintas para los que exista una reconstrucción fiscal publicada. Debe producir una tabla con las columnas: magnitud, valor o rango, unidad original, conversión aplicada, fuente y supuesto. Luego calcula la carga en jornales con dos deflactores o dos estimaciones de población y escribe un párrafo de no más de 150 palabras que diga si los dos gobiernos pueden ordenarse. La entrega incluye una sección de «canales no incluidos». El docente asignará a otra pareja la tarea de encontrar un doble conteo, una unidad mal convertida o un rango omitido; cada hallazgo debe venir con la corrección.
+**Taller: la tabla de equivalencias.** Elige dos gobiernos preindustriales de regiones distintas para los que exista una reconstrucción fiscal publicada. Arma una tabla con estas columnas: magnitud, valor o rango, unidad original, conversión aplicada, fuente y supuesto. Luego calcula la carga en jornales con dos deflactores o con dos estimaciones de población y escribe un párrafo corto que diga si los dos gobiernos pueden ordenarse. Agrega una sección de «canales no incluidos». Antes de darla por lista, recórrela como árbitro hostil buscando tres cosas: un doble conteo, una unidad mal convertida y un rango omitido, y corrige lo que encuentres. Si lo haces con otras personas, intercambien tablas para esa cacería.
 
 **Ejercicio 1 (básico).** Un reino ficticio recauda 40 toneladas de plata, tiene 4 millones de habitantes y el jornal de referencia es de 2,5 g. Calcula la carga en jornales por habitante.
 
@@ -280,7 +280,7 @@ Para un país, $\operatorname{Var}(\log C)=0{,}01+0{,}04+0{,}0225=0{,}0725$, con
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Piensa que tienes que explicarle a alguien de economía por qué no puede simplemente dividir recaudación por población y listo. Prueba a hacerlo con estas preguntas:
 
 1. ¿Qué tres conversiones separan una cifra de tesorería de una carga en jornales, y qué supone cada una?
 2. ¿Por qué la brecha anglo-otomana puede afirmarse con seguridad y la comparación Almara-Borealia no?

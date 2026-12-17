@@ -11,7 +11,7 @@
 > **Bloque:** [B11 · Historia comparada, América Latina y Chile](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — el orden de magnitud de la trata atlántica está sólidamente establecido; sus efectos sobre la formación estatal, la demografía interior y el desarrollo de largo plazo se disputan.
 
-![Mapa de la clase C090](../../assets/diagramas/clases/C090.svg)
+![Mapa esquemático de un Estado con población escasa: la autoridad se apaga lejos de la capital, se sostiene por rutas y puntos de paso, y la gente puede irse](../../assets/diagramas/clases/C090.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Un estudio comparado tiene que poder sostener ambas cosas a la vez. Antes de seg
 
 ## 🎯 Propósito
 
-Durante mucho tiempo, África entró en la historia comparada del Estado como respuesta a la pregunta «qué faltó». Esta clase la trata como lo que es: un continente con una variedad de soluciones al problema del bloque —imperios sahelianos sostenidos por el control de rutas, reinos de sabana y de bosque, ciudades-Estado costeras, sociedades densas sin gobierno central— y sometido, además, durante siglos a una economía de captura y venta de personas que alteró el valor relativo de cada solución.
+Asante te obliga a sostener dos afirmaciones a la vez: hubo un Estado africano que hizo la guerra, negoció y decidió, y hubo una demanda atlántica que cambió por completo lo que rendía capturar personas. Durante mucho tiempo la historia comparada del Estado le preguntó a África «qué faltó». Vas a hacerle una pregunta mejor, la misma que al resto del bloque, a un continente con imperios sahelianos sostenidos por rutas, reinos de sabana y de bosque, ciudades-Estado costeras y sociedades densas sin gobierno central.
 
-La pregunta fiscal adopta aquí una forma específica. En gran parte de Europa y de Asia oriental, el recurso escaso fue la tierra, y gobernar consistía en buena medida en gravarla. En muchas regiones africanas, con densidades bajas y tierra disponible, el recurso escaso fue la gente. **Obtener recursos significaba controlar personas o los puntos por donde pasaban los bienes, y sostener el orden significaba impedir que se marcharan.** La esclavitud y la trata llevan esa lógica a su forma más destructiva.
+La pregunta fiscal cambia de forma. Donde lo escaso es la tierra, gobernar consiste en buena medida en gravarla. En muchas regiones africanas, con densidades bajas, **lo escaso era la gente: obtener recursos significaba controlar personas o los puntos por donde pasaban los bienes, y sostener el orden significaba que esas personas no se fueran** (Herbst, 2000). La esclavitud y la trata llevan esa lógica a su forma más destructiva.
 
-La decisión de investigación que la clase habilita es cómo formular y contrastar hipótesis sobre formación estatal y efectos de la trata con fuentes producidas en gran parte por quienes compraban, con denominadores demográficos reconstruidos y con una responsabilidad moral que no admite tratar millones de vidas como un regresor. Al terminar, deberías poder auditar un estudio de efectos de largo plazo de la trata, calcular cómo cambia un ordenamiento con el denominador elegido y redactar con precisión y sin eufemismos.
+El problema de método viene con un problema moral. Vas a trabajar con fuentes escritas en gran parte por quienes compraban, con poblaciones reconstruidas y con estudios influyentes como el de Nunn (2008), que hay que saber auditar. Aprenderás a ver cómo cambia una conclusión con el denominador elegido y a escribir sobre ello con precisión, sin eufemismos y sin olvidar que cada unidad de esas tablas fue una persona.
 
 ## 📋 Resultados de aprendizaje
 
@@ -95,18 +95,18 @@ Una cadena causal mínima tiene al menos cuatro ramas: la demanda externa eleva 
 
 ```mermaid
 flowchart TD
-    A[Demanda externa de personas cautivas] --> B[Sube el valor de capturar]
-    B --> C[Guerras y razias]
-    B --> D[Secuestro y abuso de la justicia]
-    C --> E[Estados esclavizadores mas fuertes]
-    C --> F[Estados victima desarticulados]
-    D --> G[Erosion de la confianza entre vecinos]
-    C --> H[Huida a zonas defendibles]
-    E --> I[Mas esclavitud interna]
-    F --> J[Fragmentacion politica]
-    A --> K[Extraccion selectiva por sexo y edad]
-    K --> L[Desequilibrio demografico y cambio en el trabajo]
-    E -->|Compra de armas| C
+    A["Demanda externa de personas cautivas"] --> B["Sube el valor de capturar"]
+    B --> C["Guerras y razias"]
+    B --> D["Secuestro y abuso de la justicia"]
+    C --> E["Estados esclavizadores más fuertes"]
+    C --> F["Estados víctima desarticulados"]
+    D --> G["Erosión de la confianza entre vecinos"]
+    C --> H["Huida a zonas defendibles"]
+    E --> I["Más esclavitud interna"]
+    F --> J["Fragmentación política"]
+    A --> K["Extracción selectiva por sexo y edad"]
+    K --> L["Desequilibrio demográfico y cambio en el trabajo"]
+    E -->|"Compra de armas"| C
 ```
 
 La flecha de retorno es la parte más conocida del argumento: armas obtenidas vendiendo cautivos permiten capturar más, y un Estado que se abstiene queda expuesto frente a uno que no lo hace. Patrick Manning modeló los efectos demográficos de ese sistema y sostuvo que, en las regiones más afectadas, la población se estancó o disminuyó durante periodos largos y la proporción entre mujeres y hombres se alteró de manera marcada (Manning, 1990). Walter Rodney había formulado antes la tesis política más amplia, que situaba la trata y luego el colonialismo en el centro del subdesarrollo africano (Rodney, 1972).
@@ -127,7 +127,7 @@ Sobre el lenguaje: esta clase habla de personas esclavizadas y de personas cauti
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C090](../../assets/diagramas/clases/C090-ejemplo.svg)
+![Cuatro regiones ficticias cambian de puesto en el ranking de exposición a la trata según se mida en absoluto, por superficie o por población](../../assets/diagramas/clases/C090-ejemplo.svg)
 
 Queremos ordenar cuatro regiones **ficticias** según su exposición a la trata durante dos siglos. Los números son inventados para mostrar un problema de método.
 
@@ -209,7 +209,7 @@ Para el trabajo cuantitativo, esto plantea un problema de categorías censales. 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de tres): auditoría de un estudio de persistencia.** Cada grupo lee el artículo de Nunn (2008) y el de Austin (2008) y produce un informe de arbitraje de dos páginas. Debe contener: la cadena de medición desde un registro de puerto hasta una observación país; la identificación de tres decisiones que podrían cambiar el coeficiente; para cada una, el análisis de sensibilidad que pediría; una evaluación de la restricción de exclusión con al menos una vía alternativa concreta; y un párrafo final de no más de cien palabras que diga qué se puede afirmar en un manual escolar y qué no. Los últimos veinte minutos se dedican a leer en voz alta esos párrafos y a corregir verbos causales.
+**Taller: auditoría de un estudio de persistencia.** Lee el artículo de Nunn (2008) y el de Austin (2008) y escribe un informe de arbitraje de unas dos páginas. Incluye la cadena de medición desde un registro de puerto hasta una observación por país; tres decisiones que podrían cambiar el coeficiente y el análisis de sensibilidad que pedirías para cada una; una evaluación de la restricción de exclusión con al menos una vía alternativa concreta; y un párrafo final corto sobre qué se puede afirmar en un manual escolar y qué no. Lee ese último párrafo en voz alta y revisa uno por uno sus verbos causales. Si lo haces con otras personas, intercambien los párrafos finales y corríjanse los verbos.
 
 **Ejercicio 1 (básico).** Con las cifras atlánticas citadas en la clase, calcula la proporción aproximada de personas embarcadas que no llegaron con vida o no desembarcaron, y explica por qué ese porcentaje no es la mortalidad total causada por la trata.
 
@@ -272,7 +272,7 @@ Supón dos regiones con la misma extracción verdadera, 100.000 personas, y la m
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que una profesora de historia te escribe: «¿puedo decirles a mis alumnos que la trata explica la pobreza actual de África?». Arma tu respuesta pasando por aquí:
 
 1. ¿Por qué la abundancia de tierra cambia la técnica de gobierno en el argumento de Herbst?
 2. ¿Qué órdenes de magnitud puedes afirmar sobre la trata atlántica y qué excluyen esas cifras?

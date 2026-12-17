@@ -11,7 +11,7 @@
 > **Bloque:** [B11 · Historia comparada, América Latina y Chile](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — la volatilidad fiscal y externa de la región está bien documentada, pero las explicaciones de sus diferencias de capacidad estatal (guerra, élites, dotaciones, desigualdad, momento de formación) compiten sin que ninguna domine.
 
-![Mapa de la clase C065](../../assets/diagramas/clases/C065.svg)
+![Dos Estados dibujados como edificios: uno apoyado solo en la renta de una exportación y otro en cuatro bases tributarias distintas](../../assets/diagramas/clases/C065.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Tres explicaciones serias para el mismo par de casos. Con dos países y tres var
 
 ## 🎯 Propósito
 
-América Latina reúne una combinación que incomoda a varias teorías generales. Sus Estados se formaron temprano respecto de la mayor parte de África y Asia poscolonial, han sobrevivido con fronteras notablemente estables, han librado pocas guerras interestatales grandes para los estándares europeos y, sin embargo, muchos han tenido durante dos siglos una capacidad limitada para gravar ingresos internos, para hacer presente la ley en todo el territorio y para atravesar un ciclo de precios sin crisis de deuda o de régimen. Aplicada a la región, la pregunta del bloque se vuelve: **por qué gobiernos que pueden sobrevivir tanto tiempo pueden extraer tan poco de sus propias élites y ordenar de modo tan desigual su territorio**.
+El guano le dio al Perú lo que cualquier ministro querría: dinero abundante sin tener que pelearse con nadie para cobrarlo. Ahí está el nudo de esta clase. América Latina tiene Estados antiguos para los estándares poscoloniales, fronteras bastante estables y pocas guerras interestatales grandes, y al mismo tiempo muchos de esos Estados han pasado dos siglos con dificultades para gravar a sus propias élites, para hacer presente la ley en todo el territorio y para atravesar una caída de precios sin una crisis. **¿Cómo puede un gobierno durar tanto y extraer tan poco?**
 
-La decisión de investigación que la clase habilita es cómo convertir esa pregunta en una comparación controlada dentro de la región. Hablar de «América Latina» como unidad produce generalizaciones sobre un promedio que nadie habita. Las diferencias entre Uruguay y Guatemala, o entre Chile y Bolivia, son tan informativas como cualquier contraste con Europa, y permiten mantener relativamente constantes la herencia ibérica, el calendario de independencia y la inserción exportadora.
+La respuesta fácil habla de «América Latina» en singular, y con eso se vuelve inútil, porque describe un promedio en el que no vive nadie. La comparación que enseña es la de adentro: Chile con el Perú, Uruguay con Guatemala, países que comparten herencia ibérica, calendario de independencia e inserción exportadora y que aun así terminaron con fiscos muy distintos. Por eso Saylor (2014), Kurtz (2013) y Soifer (2015) pueden discutir entre sí mirando casi los mismos casos.
 
-Al terminar, deberías poder formular un diseño de casos más similares para un resultado de capacidad estatal, ajustar una serie fiscal por el ciclo del producto exportado, someter al menos tres teorías de formación estatal a predicciones contrastables y escribir sobre fragilidad sin convertirla en un atributo cultural o en un destino.
+Vas a aprender a elegir esos pares, a distinguir cuánto de una buena recaudación es administración y cuánto es el precio de un mineral, y a obligar a cada teoría a predecir algo que pueda fallar. Y vas a practicar una cosa más difícil: escribir sobre fragilidad sin convertirla en carácter nacional ni en destino.
 
 ## 📋 Resultados de aprendizaje
 
@@ -95,18 +95,18 @@ El diagrama ordena las cinco familias según el punto de la cadena en que interv
 
 ```mermaid
 flowchart TD
-    A[Insercion exportadora] --> B[Renta externa y credito]
-    C[Dotaciones y trabajo agrario] --> D[Estructura y conflicto de elites]
-    E[Amenaza o guerra] --> F[Demanda de ingreso]
-    B --> G{Se puede pagar sin gravar a las elites}
+    A["Inserción exportadora"] --> B["Renta externa y crédito"]
+    C["Dotaciones y trabajo agrario"] --> D["Estructura y conflicto de élites"]
+    E["Amenaza o guerra"] --> F["Demanda de ingreso"]
+    B --> G{"¿Se puede pagar sin gravar a las élites?"}
     F --> G
-    D --> H{Hay coalicion para construir Estado}
-    G -->|Si| I[Gasto sin capacidad interna]
-    G -->|No| H
-    H -->|Si, con agentes externos a la localidad| J[Capacidad extractiva interna]
-    H -->|No| K[Pactos con poderes locales]
-    K --> L[Presencia territorial diferenciada]
-    I --> M[Fragilidad ante caida de precios]
+    D --> H{"¿Hay coalición para construir Estado?"}
+    G -->|"Sí"| I["Gasto sin capacidad interna"]
+    G -->|"No"| H
+    H -->|"Sí, con agentes externos a la localidad"| J["Capacidad extractiva interna"]
+    H -->|"No"| K["Pactos con poderes locales"]
+    K --> L["Presencia territorial diferenciada"]
+    I --> M["Fragilidad ante caída de precios"]
 ```
 
 ### Medición: fragilidad en plural
@@ -133,7 +133,7 @@ La agenda razonable combina ambas escalas: diseño subnacional para establecer q
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C065](../../assets/diagramas/clases/C065-ejemplo.svg)
+![Barras de cinco años en un país ficticio: el superávit que ve el ministro frente al balance estructural, que termina en déficit](../../assets/diagramas/clases/C065-ejemplo.svg)
 
 La República **ficticia** de Cuprina exporta un solo mineral. Su ministro de Hacienda presenta al Congreso cinco años de superávit y propone crear programas permanentes por 4 puntos de producto. Vamos a preguntar cuánto de ese superávit era Estado y cuánto era precio.
 
@@ -233,7 +233,7 @@ Hay, por último, una institución chilena que conecta directamente con el ejemp
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de cuatro): la tríada.** Cada grupo elige tres países latinoamericanos y un periodo de al menos treinta años. Antes de reunir datos, escribe qué ordenamiento de capacidad fiscal interna predicen dos de las teorías de la clase y sella esa predicción en un documento fechado. Después reúne, de fuentes publicadas, tres indicadores por país y completa una tabla con valores, fuente, cobertura y faltantes. Finalmente, compara el ordenamiento observado con los predichos y redacta una página que incluya: qué teoría salió peor, qué excusa tendría disponible esa teoría y por qué esa excusa sería o no legítima. Se entregan la predicción sellada y la página, sin reescribir la primera.
+**Taller: la tríada.** Elige tres países latinoamericanos y un periodo de al menos treinta años. Antes de reunir un solo dato, escribe qué orden de capacidad fiscal interna predicen dos de las teorías de la clase y guarda esa predicción en un documento fechado. Después reúne, de fuentes publicadas, tres indicadores por país y llena una tabla con valores, fuente, cobertura y faltantes. Termina comparando lo observado con lo predicho en una página: qué teoría salió peor, qué excusa tendría disponible y por qué esa excusa sería o no legítima. La predicción original no se reescribe, aunque dé vergüenza. Si lo haces con otras personas, que cada una selle su predicción antes de conversar.
 
 **Ejercicio 1 (básico).** Un país ficticio tiene ingreso fiscal de 24 puntos de producto con el precio de su exportación en 140, sensibilidad de 0,08 puntos por punto de índice y referencia 100. Calcula el ingreso estructural.
 
@@ -296,7 +296,7 @@ Sea un fondo inicial de 4 puntos, gasto objetivo de 20 e ingresos de 18, 18, 14,
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Supón que te invitan a explicar en diez líneas por qué el guano no hizo fuerte al Estado peruano. Estas preguntas te sirven para ver qué te faltaría:
 
 1. ¿Bajo qué condición, según Centeno, una guerra deja de construir capacidad fiscal?
 2. ¿Qué diferencia hay entre formación de países y construcción de Estados en Mazzuca?

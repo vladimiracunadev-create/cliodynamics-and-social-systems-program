@@ -11,7 +11,7 @@
 > **Bloque:** [B11 · Historia comparada, América Latina y Chile](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — hay consenso sobre muchas secuencias arqueológicas regionales, pero no sobre qué combinación de guerra, riego, apropiabilidad de los cultivos, comercio o acción colectiva produjo los primeros Estados, ni sobre qué cuenta como Estado.
 
-![Mapa de la clase C061](../../assets/diagramas/clases/C061.svg)
+![Uruk y Mohenjo-daro comparadas: la primera dejó cuentas legibles y la segunda no, así que la extracción queda como presente en una y desconocida en la otra](../../assets/diagramas/clases/C061.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ La tercera fila es la que se puede comparar. Y contiene una lección que acompa�
 
 ## 🎯 Propósito
 
-Este bloque hace una sola pregunta once veces: **cómo obtiene recursos quien gobierna y cómo sostiene el orden**. La primera vez hay que hacerla en el lugar más difícil, allí donde todavía no es evidente que exista alguien que gobierne en el sentido habitual. En los valles del Tigris y el Éufrates durante el cuarto milenio antes de nuestra era, en el Nilo, en la llanura central de China, en la costa peruana o en los valles de Oaxaca, lo que encontramos primero son graneros, templos, muros, sellos, raciones, plataformas y tumbas desiguales. Que de ahí se siga «había un Estado» es una inferencia, y esta clase trata de hacerla con disciplina.
+Uruk y Mohenjo-daro te dejan con un problema incómodo: la pregunta del bloque, **cómo obtiene recursos quien gobierna y cómo sostiene el orden**, tiene en una ciudad miles de tablillas para contestarla y en la otra pesas, ladrillos y silencio. Y eso se repite en el Nilo, en la llanura central de China, en la costa peruana o en los valles de Oaxaca. Lo que encuentras primero son graneros, muros, sellos, plataformas y tumbas desiguales. Decir «había un Estado» a partir de ahí es hacer una inferencia, y aquí vas a aprender a hacerla paso a paso.
 
-La decisión de investigación que la clase habilita es esta: **cómo construir una comparación entre casos antiguos de formación estatal sin que la definición elegida decida el resultado y sin que la cantidad de evidencia conservada se confunda con la cantidad de Estado**. Las dos trampas son frecuentes. Si definimos Estado por la presencia de escritura, los Andes quedan fuera o entran tarde por una decisión nuestra. Si medimos capacidad administrativa por el número de documentos, Mesopotamia parece enormemente más estatal que el valle del Indo por la sola diferencia entre la arcilla cocida y una escritura breve y no descifrada.
+Importa porque hay dos maneras muy fáciles de engañarse. Si defines Estado por la escritura, dejas fuera a los Andes antes de mirar un solo dato. Si mides administración contando documentos, Mesopotamia te parecerá mucho más estatal que el Indo solo porque la arcilla cocida se conserva y porque sabemos leerla. En ambos casos la conclusión estaba metida en la regla de medir.
 
-Al terminar, deberías poder tomar tres casos antiguos, escribir un criterio explícito de equivalencia funcional para «extracción», «coerción» y «administración», codificar cada uno distinguiendo presencia, ausencia argumentada y desconocido, y someter a ese material al menos dos teorías rivales con predicciones distintas. También deberías poder decir qué hallazgo te haría abandonar cada una.
+Por eso vas a trabajar en tres movimientos: traducir restos distintos a una misma función (extraer, coaccionar, administrar), codificar cada caso distinguiendo lo presente, lo ausente con argumento y lo desconocido, y enfrentar a ese material teorías que predicen cosas diferentes, del riego de Wittfogel (1957) a la apropiabilidad del cereal de Mayshar et al. (2022). La prueba de que lo lograste es simple: que puedas decir qué hallazgo te haría cambiar de opinión.
 
 ## 📋 Resultados de aprendizaje
 
@@ -93,19 +93,19 @@ El diagrama resume cómo se distinguen.
 
 ```mermaid
 flowchart TD
-    A[Agricultura o recurso concentrado] --> B{Que hace posible la extraccion recurrente}
-    B -->|Gestion del agua| C[Hidraulica: riego central antes del Estado]
-    B -->|Imposibilidad de huir| D[Circunscripcion: guerra antes del Estado]
-    B -->|Facilidad de confiscar| E[Apropiabilidad: cereal antes que excedente]
-    B -->|Consentimiento negociado| F[Accion colectiva: bienes publicos con ingreso interno]
-    C --> G[Predicciones observables distintas]
+    A["Agricultura o recurso concentrado"] --> B{"¿Qué hace posible la extracción recurrente?"}
+    B -->|"Gestión del agua"| C["Hidráulica: riego central antes del Estado"]
+    B -->|"Imposibilidad de huir"| D["Circunscripción: guerra antes del Estado"]
+    B -->|"Facilidad de confiscar"| E["Apropiabilidad: cereal antes que excedente"]
+    B -->|"Consentimiento negociado"| F["Acción colectiva: bienes públicos con ingreso interno"]
+    C --> G["Predicciones observables distintas"]
     D --> G
     E --> G
     F --> G
-    G --> H[Contraste con cronologia regional]
-    H --> I{Sobrevive a casos de otra region}
-    I -->|Si| J[Mecanismo candidato]
-    I -->|No| K[Explicacion local o reformulacion]
+    G --> H["Contraste con cronología regional"]
+    H --> I{"¿Sobrevive a casos de otra región?"}
+    I -->|"Sí"| J["Mecanismo candidato"]
+    I -->|"No"| K["Explicación local o reformulación"]
 ```
 
 ### Medición: traducir restos en variables
@@ -132,7 +132,7 @@ Lo que sigue fuera de alcance es la identificación causal fuerte. Las variables
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C061](../../assets/diagramas/clases/C061-ejemplo.svg)
+![Barras con los hogares necesarios para alimentar a 5.000 personas según la tasa de tributo, y lo que le queda a una familia en año normal y en año malo (datos ficticios)](../../assets/diagramas/clases/C061-ejemplo.svg)
 
 Vamos a someter a una cuenta simple una afirmación habitual: «la ciudad albergaba cinco mil personas dedicadas a tareas no agrícolas sostenidas por tributo». Todos los números que siguen son **ficticios** y describen un valle inventado, al que llamaremos Valle de Arena. El objetivo es aprender qué población de apoyo implica una afirmación así.
 
@@ -232,7 +232,7 @@ Para Chile, la pregunta tiene un borde particular. El territorio actual contiene
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de tres): la tabla de equivalencias.** Cada grupo elige tres casos antiguos de tres regiones distintas, uno de ellos sin escritura descifrada. Para cada caso debe producir una ficha de dos páginas con: periodo y área; indicios de extracción, de coerción y de administración; clase de evidencia de cada indicio; código asignado (presente, ausencia argumentada, desconocido); y una fuente secundaria especializada por caso. Después, el grupo redacta una columna de «diferencias irreductibles», es decir, aspectos que la tabla no logra poner en común sin deformarlos. En los últimos treinta minutos los grupos intercambian tablas y cada uno intenta cambiar un código ajeno con un argumento escrito. Se entregan la tabla, los códigos impugnados y la resolución.
+**Taller: la tabla de equivalencias.** Elige tres casos antiguos de tres regiones distintas, uno de ellos sin escritura descifrada. Haz de cada uno una ficha breve con periodo y área; indicios de extracción, de coerción y de administración; clase de evidencia de cada indicio; el código que le asignas (presente, ausencia argumentada o desconocido) y una fuente especializada. Después añade una columna de «diferencias irreductibles»: lo que la tabla no puede poner en común sin deformarlo. Deja reposar el trabajo un día, vuelve como si fuera de otra persona e intenta cambiar por escrito el código del que estás más seguro. Guarda la tabla, el código impugnado y cómo lo resolviste. Si lo haces con otras personas, intercambien tablas e impugnen un código ajeno.
 
 **Ejercicio 1 (básico).** Clasifica cada semejanza como herencia, difusión o convergencia: (a) uso de la escritura cuneiforme para registros contables en Asiria y en Babilonia; (b) arquitectura de plataformas monumentales en Mesoamérica y en la costa peruana; (c) adopción de la escritura china en la administración de la península coreana.
 
@@ -295,7 +295,7 @@ La derivada de $\tau(1-\tau)Y$ es $(1-2\tau)Y$, que se anula en $\tau=0{,}5$: co
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que alguien te muestra la foto de un granero enorme y te dice: «¿ves?, aquí había un Estado». Contéstale por escrito, apoyándote en estas preguntas y sin volver todavía a la clase:
 
 1. ¿Por qué la diferencia entre excedente y apropiabilidad produce predicciones distintas en una región productora de tubérculos?
 2. ¿Qué problema de inferencia crea estudiar solo regiones donde surgieron Estados?

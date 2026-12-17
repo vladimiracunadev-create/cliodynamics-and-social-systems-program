@@ -68,6 +68,8 @@ No saldrás de aquí siendo especialista en ninguna de estas regiones. Nadie pod
 
 ## 🧭 De dónde viene el problema
 
+![Línea de tiempo de la comparación histórica: de Aristóteles e Ibn Jaldún a la escalera europea, Tilly, sus críticos y los principios CARE](../../assets/diagramas/bloques/B11-origen.svg)
+
 Comparar sociedades para entender el poder es una práctica tan antigua como la reflexión política. Aristóteles hizo reunir constituciones de ciudades griegas. Ibn Jaldún contrastó sociedades de vida rural y urbana para explicar por qué las dinastías envejecen. Sima Qian y la historiografía china posterior compararon dinastías entre sí para juzgar gobiernos. Ninguna región tiene la patente.
 
 Lo que sí ocurrió en la Europa de los siglos XVIII y XIX fue que la comparación se organizó como escala temporal. Las sociedades contemporáneas de otras partes del mundo pasaron a leerse como etapas anteriores de la trayectoria europea: cazadores, pastores, agricultores, comerciantes; después salvajismo, barbarie, civilización. Viajar en el espacio se volvió viajar en el tiempo. Esa operación acompañó y justificó la expansión colonial, y sobrevivió con otros nombres en la teoría de la modernización de mediados del siglo XX.
@@ -85,6 +87,8 @@ Paralelamente creció la cuantificación de larga duración: series de salarios 
 El último giro es político. Durante siglos, la información sobre pueblos indígenas fue producida por otros, a menudo como instrumento de conquista, reducción o despojo. Movimientos y académicos indígenas han formulado en las últimas décadas exigencias de autoridad sobre esos datos, sintetizadas entre otros lugares en los principios CARE: beneficio colectivo, autoridad para controlar, responsabilidad y ética (Carroll et al., 2020). Con ellos, la pregunta comparativa adquiere un interlocutor que puede contestar. Recibes, entonces, un método con una historia larga y comprometida. El bloque no te propone abandonarlo. Te propone usarlo con sus costuras visibles.
 
 ## 🏛️ El caso del bloque
+
+![La misma pregunta fiscal hecha a incas, Qing y Chile republicano en una tabla que muestra qué se puede comparar y qué no](../../assets/diagramas/bloques/B11-caso.svg)
 
 El caso es hacer la misma pregunta, la de capacidad fiscal y orden, en regiones distintas. Trabajarás con tres sociedades de tres regiones. Para mostrarte el procedimiento, sigamos una terna posible: el Tawantinsuyu en vísperas de la invasión europea, la China de los Qing en el siglo XVIII y Chile en las décadas posteriores a 1830.
 
@@ -104,6 +108,10 @@ El caso se da por bien hecho cuando otra persona puede discrepar de una celda co
 
 ### C061 · Civilizaciones antiguas y surgimiento estatal
 
+![Civilizaciones antiguas y surgimiento estatal, en un dibujo](../../assets/diagramas/clases/C061.svg)
+
+*[Abrir la clase C061 completa →](C061-civilizaciones-antiguas-y-surgimiento-estatal.md)*
+
 La pregunta parece de manual: ¿cómo y por qué aparecen los Estados? La clase te enseña a notar que contiene otra escondida: ¿qué vas a aceptar como prueba de que hay uno?
 
 La idea central es descomponer la «complejidad social». Urbanización, jerarquía, escritura, administración, monumentalidad y coerción organizada suelen viajar juntas en los relatos y no tienen por qué hacerlo en el registro. La comparación entre Mesopotamia y las ciudades del valle del Indo lo muestra bien. De la primera se han excavado [cientos de miles de tablillas](https://en.wikipedia.org/wiki/Cuneiform), muchas de ellas cuentas. De la segunda hay urbanismo planificado, pesos estandarizados y una escritura que no ha sido descifrada, mientras que la identificación de palacios o de tumbas reales es, como mínimo, muy disputada. Si tu indicador de Estado es la contabilidad legible, el Indo puntúa bajo por una razón que pertenece a nuestra ignorancia.
@@ -116,6 +124,10 @@ La clase abre el recorrido y recoge de B02 la crítica de fuentes. La siguiente 
 
 ### C062 · Imperios, transformaciones y resiliencia
 
+![Imperios, transformaciones y resiliencia, en un dibujo](../../assets/diagramas/clases/C062.svg)
+
+*[Abrir la clase C062 completa →](C062-imperios-transformaciones-y-resiliencia.md)*
+
 ¿Qué es exactamente lo que cae cuando cae un imperio? La clase parte de que la palabra «colapso» suele sumar cosas que ocurren a ritmos distintos: la pérdida de un centro político, la contracción fiscal, la desurbanización, la caída demográfica y la desaparición de una lengua o de una identidad.
 
 La idea central es desagregar y fechar por separado. Joseph Tainter dio la formulación teórica más influyente al definir el colapso como una pérdida rápida y significativa de complejidad sociopolítica, explicada por rendimientos marginales decrecientes de la inversión en esa complejidad (Tainter, 1988). Es una definición útil porque no identifica colapso con exterminio: para parte de la población, un nivel menor de complejidad puede haber significado menos cargas.
@@ -127,6 +139,10 @@ Lo que cuesta entender es el concepto de resiliencia, porque se vuelve tautológ
 La clase invierte la de C061. La siguiente entra en periodos con más documentación serial, donde el problema pasa a ser qué representan los números.
 
 ### C063 · Sociedades medievales y modernas tempranas
+
+![Sociedades medievales y modernas tempranas, en un dibujo](../../assets/diagramas/clases/C063.svg)
+
+*[Abrir la clase C063 completa →](C063-sociedades-medievales-y-modernas-tempranas.md)*
 
 A partir de la Baja Edad Media europea, y antes en algunas otras regiones, aparecen series: salarios de obras, precios de mercado, cuentas de hospitales y catedrales. La pregunta de la clase es qué puede decirse con ellas sobre cómo vivía la gente y qué no.
 
@@ -142,6 +158,10 @@ La clase da densidad cuantitativa a las preguntas de C062 y prepara la ruptura m
 
 ### C064 · Industrialización y mundo contemporáneo
 
+![Industrialización y mundo contemporáneo, en un dibujo](../../assets/diagramas/clases/C064.svg)
+
+*[Abrir la clase C064 completa →](C064-industrializacion-y-mundo-contemporaneo.md)*
+
 La pregunta es qué ocurre con la relación entre recursos, población y orden cuando el crecimiento deja de estar acotado, como antes, por la tierra. Para un programa que viene de estudiar ciclos seculares agrarios, esto es un problema de dominio de validez.
 
 La idea central es que la industrialización es un paquete: fuentes de energía fósil, técnicas, organización del trabajo, mercados, instituciones, educación y una transición demográfica que termina desacoplando ingreso y fecundidad. Ningún componente por sí solo sirve de resumen, y por eso la clase te pide no conformarte con el producto por habitante. Salarios reales, esperanza de vida, estatura, escolaridad, desigualdad y estructura del empleo pueden moverse en direcciones distintas durante décadas.
@@ -154,6 +174,10 @@ La clase cierra el primer tramo, de vocabulario general. La siguiente mira el mu
 
 ### C065 · América Latina: desarrollo y fragilidad
 
+![América Latina: desarrollo y fragilidad, en un dibujo](../../assets/diagramas/clases/C065.svg)
+
+*[Abrir la clase C065 completa →](C065-america-latina-desarrollo-y-fragilidad.md)*
+
 ¿Por qué una región independiente en su mayor parte desde hace dos siglos, con episodios de crecimiento notable, combina ingresos medios, desigualdad persistente y crisis fiscales recurrentes? La clase toma esa pregunta y la primera cosa que hace es sospechar del singular: hay varias Américas Latinas.
 
 La idea central es cruzar tres dimensiones. La inserción externa: qué se exporta, con qué volatilidad de precios y con qué acceso a financiamiento. La distribución: quién controla la tierra, las minas y, después, el Estado. Y la capacidad fiscal: cuánto y a quién se puede gravar. Bértola y Ocampo ofrecen el mejor hilo de conjunto, organizado en grandes fases desde la independencia y atento a la heterogeneidad entre países (Bértola y Ocampo, 2013).
@@ -165,6 +189,10 @@ Lo que cuesta entender es la multiplicidad de explicaciones parcialmente compati
 La clase aplica el mundo de C064 a una región y prepara el cambio de escala de C066, que abre uno de sus casos hasta ver los tornillos.
 
 ### C066 · Chile: caso longitudinal
+
+![Chile: caso longitudinal, en un dibujo](../../assets/diagramas/clases/C066.svg)
+
+*[Abrir la clase C066 completa →](C066-chile-caso-longitudinal.md)*
 
 La pregunta es qué se aprende siguiendo un solo país durante mucho tiempo, con sus propias fuentes, que no se aprende en un panel de cien.
 
@@ -180,6 +208,10 @@ La clase baja al detalle lo planteado en C065. Con C090 comienza la salida hacia
 
 ### C090 · África: Estados, comercio y esclavitud en la larga duración
 
+![África: Estados, comercio y esclavitud en la larga duración, en un dibujo](../../assets/diagramas/clases/C090.svg)
+
+*[Abrir la clase C090 completa →](C090-africa.md)*
+
 ¿Cómo se gobierna y se recauda allí donde la tierra es abundante y la gente escasa? Esa pregunta desordena una premisa que los modelos agrarios euroasiáticos suelen traer sin declarar: que controlar territorio equivale a controlar contribuyentes.
 
 La idea central, desarrollada por Herbst, es que con densidades bajas y altos costos de transporte proyectar autoridad lejos del núcleo es caro, mientras que para la población irse es relativamente barato. De ahí formas de poder construidas sobre personas, redes de dependencia, puntos de paso y comercio, con soberanías superpuestas y fronteras graduales (Herbst, 2000). Dibujar Songhay, Asante o Kongo como manchas de color de borde nítido es ya imponerles una teoría del Estado.
@@ -191,6 +223,10 @@ Lo que cuesta entender es sostener dos cosas a la vez. Hubo agencia africana, in
 Después del detalle chileno de C066, esta clase prueba el vocabulario fiscal donde peor calza. La siguiente va al extremo opuesto: una región con burocracia escrita durante dos milenios.
 
 ### C091 · Asia oriental: ciclos dinásticos y burocracia
+
+![Asia oriental: ciclos dinásticos y burocracia, en un dibujo](../../assets/diagramas/clases/C091.svg)
+
+*[Abrir la clase C091 completa →](C091-asia-oriental.md)*
 
 China parece hecha para la cliodinámica: una sucesión larga de dinastías, registros de población y de impuestos, historias oficiales. La pregunta de la clase es cuánto de la regularidad que se ve está en el proceso y cuánto en el género que lo cuenta.
 
@@ -204,6 +240,10 @@ La clase es el contrapunto de C090. La siguiente toma una teoría del ciclo form
 
 ### C092 · El mundo islámico e Ibn Jaldún puesto a prueba
 
+![El mundo islámico e Ibn Jaldún puesto a prueba, en un dibujo](../../assets/diagramas/clases/C092.svg)
+
+*[Abrir la clase C092 completa →](C092-el-mundo-islamico-e-ibn-jaldun-puesto-a-prueba.md)*
+
 En la *Muqaddima*, escrita en el siglo XIV, Ibn Jaldún propone algo que un cliodinamista reconoce de inmediato: un mecanismo endógeno de ascenso y caída. Grupos de la periferia con fuerte *ʿasabiyya*, una solidaridad capaz de sostener la acción armada, conquistan dinastías urbanas debilitadas; instalados, se habitúan al lujo, sustituyen a sus compañeros por mercenarios, aumentan los gastos, suben los impuestos hasta deprimir la actividad y, en unas pocas generaciones, quedan a merced de un nuevo grupo cohesionado. La pregunta de la clase es qué ocurre cuando se trata eso como hipótesis.
 
 La idea central es operacionalizar sin vaciar. Si *ʿasabiyya* se infiere del éxito militar, la teoría se vuelve circular: ganaron porque eran solidarios y eran solidarios porque ganaron. Hay que buscar indicadores anteriores al resultado, como composición tribal de los ejércitos, dependencia de tropas pagadas o trayectoria de los tipos impositivos, y preguntar si anticipan la duración de las dinastías.
@@ -216,6 +256,10 @@ La clase prolonga la pregunta de C091 por la relación entre teoría y fuente. L
 
 ### C093 · Mesoamérica y los Andes antes de la conquista
 
+![Mesoamérica y los Andes antes de la conquista, en un dibujo](../../assets/diagramas/clases/C093.svg)
+
+*[Abrir la clase C093 completa →](C093-mesoamerica-y-los-andes-antes-de-la-conquista.md)*
+
 ¿Cómo se ve un sistema fiscal sin moneda acuñada, sin animales de tiro y, en los Andes, sin escritura alfabética ni logográfica reconocida? La pregunta sirve para descubrir qué partes de nuestro concepto de fiscalidad eran esenciales y cuáles eran costumbre.
 
 La idea central es que hubo soluciones distintas y sofisticadas. La Triple Alianza mexica obtenía tributo en bienes, registrado en documentos pictográficos, a través de un dominio en gran parte indirecto sobre ciudades que conservaban a sus señores, en un mundo con mercados muy activos. El Tawantinsuyu organizó sobre todo prestaciones de trabajo por turnos, produjo en tierras asignadas al Estado y al culto, almacenó en miles de depósitos, contabilizó con *khipus* y desplazó poblaciones (D'Altroy, 2002). Puestos lado a lado, obligan a distinguir entre extraer producto y extraer trabajo, y entre gobernar por intermediarios y administrar la producción. Blanton y Fargher ofrecen un marco para comparar estas fuentes de ingreso con formas de gobierno, dentro y fuera de América (Blanton y Fargher, 2008).
@@ -227,6 +271,10 @@ Lo que cuesta entender es la procedencia de la evidencia. Crónicas, visitas y p
 La clase recoge de C092 el problema de teoría y fuente en su forma más aguda. Y abre la última: estas historias no terminaron en el siglo XVI.
 
 ### C094 · Pueblos originarios, Wallmapu y soberanía sobre los datos
+
+![Pueblos originarios, Wallmapu y soberanía sobre los datos, en un dibujo](../../assets/diagramas/clases/C094.svg)
+
+*[Abrir la clase C094 completa →](C094-pueblos-originarios-wallmapu-y-soberania-sobre-los-datos.md)*
 
 La última clase hace la pregunta que un diccionario de variables no contiene: ¿quién tiene derecho a decidir cómo se codifica la historia de un pueblo que sigue vivo?
 
@@ -241,6 +289,8 @@ Lo que cuesta entender es que hay tensiones reales. Ciencia abierta y control co
 Con ella se cierra el bloque volviendo sobre su primera clase: quién define qué cuenta como Estado. Y prepara B12, donde los permisos y la ética formarán parte del protocolo.
 
 ## ⚖️ Debates abiertos
+
+![Cinco debates abiertos de la historia comparada, cada uno con las dos posiciones enfrentadas: teoría fiscal-militar, categorías, persistencia, colapso y soberanía de datos](../../assets/diagramas/bloques/B11-debate.svg)
 
 **¿Viaja la teoría fiscal-militar?** Para algunos investigadores, la relación entre guerra, extracción y construcción estatal es uno de los mecanismos más generales de la ciencia social histórica y las excepciones se explican añadiendo condiciones, como el tipo de guerra o la disponibilidad de crédito y de rentas. Para otros, cuando un modelo necesita una condición nueva por región ha dejado de ser general y se ha vuelto una descripción de Europa con anexos. Lee a Tilly, Centeno y Herbst en ese orden (Tilly, 1990; Centeno, 2002; Herbst, 2000) y pregúntate en cada paso qué observación habría contado en contra.
 
