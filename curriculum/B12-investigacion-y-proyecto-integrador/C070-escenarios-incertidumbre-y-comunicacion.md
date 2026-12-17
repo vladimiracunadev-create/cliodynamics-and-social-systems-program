@@ -11,7 +11,7 @@
 > **Bloque:** [B12 · Investigación y proyecto integrador](README.md) · **Nivel:** Aplicado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — hay evidencia experimental considerable sobre qué formatos mejoran la comprensión de riesgos e incertidumbre; su traslado a resultados de investigación histórica y a audiencias políticas está menos estudiado.
 
-![Mapa de la clase C070](../../assets/diagramas/clases/C070.svg)
+![La afirmación de 2010 pierde la condición, la probabilidad y el criterio de fallo a medida que se repite](../../assets/diagramas/clases/C070.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Haz el ejercicio antes de seguir. Reescribe la afirmación de 2010 en una versi�
 
 ## 🎯 Propósito
 
-En algún momento alguien que no ha leído tu informe te hará la única pregunta que le importa: «entonces, ¿qué va a pasar?». Puede ser una periodista, un diputado, un jurado o tu abuela. Lo que contestes en los treinta segundos siguientes es, para la mayor parte del mundo, tu investigación.
+Si hiciste el ejercicio, tu versión te habrá salido tres o cuatro veces más larga que el titular. Ese es el aprieto: la frase honesta es larga y la que viaja es corta. Y tarde o temprano alguien que no va a leer tu informe, una periodista, un concejal o tu abuela, te va a preguntar: «entonces, ¿qué va a pasar?». Lo que contestes en los treinta segundos siguientes será, para esa persona, tu investigación entera.
 
-Esta clase trata de esos treinta segundos y de todo lo necesario para merecerlos. Tiene tres partes. La primera es conceptual: distinguir un pronóstico, que asigna probabilidades a lo que ocurrirá, de un escenario, que describe qué se seguiría si ciertas premisas se cumplieran, y de una proyección, que prolonga un modelo bajo supuestos declarados. La segunda es técnica: construir escenarios a partir de un modelo de manera transparente y representar su incertidumbre sin fabricarla ni esconderla. La tercera es comunicativa: escribir frases, números y gráficos que una persona sin formación estadística entienda correctamente.
+En [C069](../B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md) averiguaste cuánto puede tu modelo frente a sus rivales. Ahora hay que decidir qué tipo de frase te permite decir ese resultado. Si evaluaste probabilidades contra lo que ocurrió, quizá puedas pronosticar. Si solo sabes qué hace tu modelo cuando le pones ciertas premisas, tienes escenarios. Si prolongas tendencias manteniendo supuestos, tienes una proyección. Son tres compromisos distintos, y un lector los confundirá salvo que la redacción se lo impida.
 
-La decisión de investigación que esta clase habilita es: **qué tipo de afirmación sobre el futuro o sobre lo contrafactual autoriza tu evidencia, y en qué formato entregarla para que no se convierta en otra al salir de tus manos**. Al terminar deberías poder producir una página para público no técnico sobre tu proyecto, con un conjunto de escenarios etiquetados, probabilidades en frecuencias naturales donde corresponda, un gráfico legible y una sección de lo que no se sabe. Y deberías poder someterla a la prueba más simple y menos practicada: dársela a alguien y preguntarle qué entendió.
+Vas a aprender a construir escenarios a partir de un modelo, a mostrar la incertidumbre sin inflarla ni esconderla y a escribir números y gráficos que entienda alguien sin formación estadística. El producto es una sola página sobre tu proyecto. Y la prueba es la más barata y la menos practicada: se la das a alguien, te callas y le preguntas qué entendió. Si te devuelve una afirmación más fuerte que la tuya, la que hay que corregir es la página.
 
 ## 📋 Resultados de aprendizaje
 
@@ -85,15 +85,15 @@ Para un proyecto de investigación, un procedimiento en cinco pasos es suficient
 
 ```mermaid
 flowchart TD
-    A[Pregunta del decisor o del lector] --> B[Listar lo que no se sabe]
-    B --> C[Separar predeterminado, incierto critico e incierto menor]
-    C --> D[Elegir dos incertidumbres criticas]
-    D --> E[Cruzarlas: cuatro escenarios con nombre descriptivo]
-    E --> F[Correr el modelo en cada uno, con su incertidumbre interna]
+    A[Pregunta de quien decide o de quien lee] --> B[Listar lo que no se sabe]
+    B --> C["Separar predeterminado, incierto crítico e incierto menor"]
+    C --> D[Elegir dos incertidumbres críticas]
+    D --> E["Cruzarlas: cuatro escenarios con nombre descriptivo"]
+    E --> F["Correr el modelo en cada uno, con su incertidumbre interna"]
     F --> G[Identificar un indicador temprano por escenario]
-    G --> H[Redactar premisas, resultado y que vigilar]
-    H --> I{Un lector cree que hay uno mas probable sin que se haya dicho}
-    I -->|Si| J[Revisar nombres, orden y colores]
+    G --> H["Redactar premisas, resultado y qué vigilar"]
+    H --> I{"¿Un lector cree que hay uno más probable sin que se haya dicho?"}
+    I -->|Sí| J["Revisar nombres, orden y colores"]
     I -->|No| K[Publicar con la etiqueta de condicional]
 ```
 
@@ -141,7 +141,7 @@ El último paso cuesta quince minutos. Entrega tu página a tres personas que no
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C070](../../assets/diagramas/clases/C070-ejemplo.svg)
+![Matriz de cuatro escenarios para las reservas de salud de una comuna minera](../../assets/diagramas/clases/C070-ejemplo.svg)
 
 Un concejo municipal **ficticio**, en una comuna minera, pide una página sobre la pregunta: ¿puede el municipio sostener su programa de salud primaria en los próximos cinco años? Todas las cifras son inventadas. Partimos de un modelo de reservas como el de [C053](../B09-dinamica-de-sistemas-y-simulacion/C053-monte-carlo-e-incertidumbre.md).
 
@@ -260,7 +260,7 @@ Por último, **la memoria política de la predicción**. En sociedades que vivie
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de cuatro): la página.** Cada integrante llega con los resultados de su [C069](../B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md). En 40 minutos redacta una página para público no técnico, con escenarios o pronóstico según lo que su evidencia autorice, y un gráfico hecho a mano o en computador. En 40 minutos, la somete a la prueba de lectura con los otros tres, que no conocen su proyecto en detalle, con las cuatro preguntas del desarrollo. En los últimos 40 la corrige y la vuelve a probar con una persona de otro grupo. **Entregable del bloque, pieza 4:** la página final, la primera versión, las respuestas textuales de los lectores y media página sobre qué cambió y por qué.
+**Taller: la página.** Toma los resultados de tu [C069](../B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md) y escribe una página para público no técnico, con escenarios o con pronóstico según lo que tu evidencia permita, y un gráfico hecho a mano o en computador. Antes de enseñársela a nadie, escribe tú qué debería contestar un lector que la entendió bien a las cuatro preguntas del desarrollo. Después pásasela a alguien que no conozca tu proyecto (sirve alguien de tu casa), sin explicarle nada, hazle esas cuatro preguntas y anota sus respuestas con sus palabras. Compara con lo que esperabas, corrige la página donde se torció la lectura y pruébala de nuevo con otra persona. **Entregable del bloque, pieza 4:** la página final, la primera versión, las respuestas textuales de los lectores y media página sobre qué cambió y por qué. Si lo haces con otras personas, pueden turnarse como lectores de prueba, siempre que cada página la lea alguien que no vio el borrador anterior.
 
 **Ejercicio 1 (básico).** Clasifica: (a) «Hay un 15 % de probabilidad de un cambio de gabinete mayor antes del 30 de junio, definido como la salida de tres o más ministros en una semana»; (b) «Si la sequía se prolonga tres años más y no se construyen desaladoras, el racionamiento alcanzaría a la capital»; (c) «Con la fecundidad y la migración de este año mantenidas, la población llegaría a tal cifra en 2050»; (d) «Sin la caída del salitre, la reforma tributaria se habría postergado».
 
@@ -323,7 +323,7 @@ Propuesta: «Con los datos que pudimos reunir, saber que un gobierno sufrió una
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Suena el teléfono: es una periodista que leyó el resumen de tu proyecto y sale al aire en diez minutos. Antes de devolverle la llamada, ordena tus ideas por escrito:
 
 1. ¿Qué diferencia un escenario de un pronóstico, y qué hace que un lector los confunda?
 2. ¿Qué tres cosas se perdieron entre la carta de 2010 y los titulares posteriores?

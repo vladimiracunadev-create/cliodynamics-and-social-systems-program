@@ -11,7 +11,7 @@
 > **Bloque:** [B12 · Investigación y proyecto integrador](README.md) · **Nivel:** Aplicado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — hay razones sólidas y evidencia empírica para exigir búsquedas documentadas y planes de análisis previos; su aplicación a investigación histórica con fuentes ya conocidas requiere adaptaciones que siguen en discusión.
 
-![Mapa de la clase C067](../../assets/diagramas/clases/C067.svg)
+![Cuatro decisiones razonables tomadas mirando los datos llevan a Tomás hasta un p = 0,012](../../assets/diagramas/clases/C067.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,13 +37,11 @@ Antes de seguir, escribe qué debería haber tenido Tomás en un cajón, fechado
 
 ## 🎯 Propósito
 
-Aquí empieza el proyecto integrador. Durante seis clases vas a hacer una investigación entera: formularla, construir sus datos, enfrentar modelos, comunicar su incertidumbre, someterla a una réplica ajena y defenderla. Cada clase termina en un entregable y los entregables se acumulan. El de esta es el que condiciona a todos los demás: un protocolo.
+Lo que le faltaba a Tomás cabía en unas pocas páginas y había que escribirlas antes. Si hubiera anotado, con fecha, que miraría golpes de Estado, con dos años de rezago, en esos ocho países y desde 1870, el mismo coeficiente sería una predicción cumplida. Como lo decidió sobre la marcha, es la descripción del mejor camino que encontró. Ese documento previo se llama protocolo, y es lo primero que vas a construir en este bloque.
 
-Un protocolo es un documento breve, fechado antes de mirar los resultados, que dice qué se va a preguntar, qué se sabe ya, con qué unidades y variables se va a trabajar, qué análisis se va a correr, qué resultado contaría a favor, cuál en contra y qué se hará cuando algo salga distinto de lo previsto. Su función es protegerte de ti. Un investigador honesto y competente que mira sus datos sin plan previo encontrará, casi con seguridad, algún patrón interesante, algún corte temporal razonable y alguna especificación que lo sostiene, y creerá de buena fe haberlo predicho.
+Un protocolo dice qué vas a preguntar, qué se sabe ya, con qué unidades y variables vas a trabajar, qué análisis vas a correr, qué resultado contaría a favor, cuál en contra y qué harás cuando algo salga distinto de lo previsto. Importa porque te protege de ti: una persona honesta y competente que mira sus datos sin plan encontrará casi siempre algún corte temporal razonable y alguna especificación que sostiene su idea, y creerá de buena fe haberla predicho.
 
-La decisión de investigación que esta clase habilita es: **convertir un interés en una pregunta contestable y fijar por escrito, antes de ver el resultado, qué respuesta te obligaría a abandonar tu hipótesis**. Al terminar deberías tener una pregunta con unidad, población, horizonte y rival; una revisión de literatura con búsqueda reproducible; y un protocolo de no más de seis páginas que otra persona pudiera ejecutar.
-
-Trabajaremos un ejemplo conductor durante todo el bloque: *¿aumentan las caídas abruptas de ingresos fiscales la probabilidad de episodios de desorden político en los dos años siguientes, en repúblicas hispanoamericanas?* Puedes adoptarlo, con datos sintéticos para el aprendizaje, o usar el tuyo.
+El problema de esta clase es, entonces, cómo pasar de «me interesan las crisis fiscales» a algo que te pueda llevar la contraria. Trabajaremos con una pregunta que te acompañará seis clases: *¿aumentan las caídas abruptas de ingresos fiscales la probabilidad de desorden político en los dos años siguientes, en repúblicas hispanoamericanas?* Puedes adoptarla, con datos sintéticos, o usar la tuya. Al cerrar deberías tener la pregunta acotada, una búsqueda bibliográfica que otra persona pueda repetir y un protocolo de no más de seis páginas, incluido el umbral bajo el cual dirás que tu hipótesis no se sostuvo.
 
 ## 📋 Resultados de aprendizaje
 
@@ -118,18 +116,18 @@ La tabla hace visibles tres cosas que la prosa oculta. Que varios «apoyos indep
 ```mermaid
 flowchart TD
     A[Tema] --> B[Pregunta en seis casillas]
-    B --> C[Busqueda reproducible y matriz de evidencia]
-    C --> D[Hipotesis principal y tres rivales]
+    B --> C[Búsqueda reproducible y matriz de evidencia]
+    C --> D[Hipótesis principal y tres rivales]
     D --> E[Variables, fuentes y regla de faltantes]
-    E --> F[Analisis principal unico]
+    E --> F[Análisis principal único]
     F --> G[Criterio de apoyo y criterio de abandono]
-    G --> H[Lista de analisis de sensibilidad]
+    G --> H[Lista de análisis de sensibilidad]
     H --> I[Fechar y depositar el protocolo]
     I --> J[Mirar los resultados]
-    J --> K{Hubo que desviarse}
-    K -->|Si| L[Registrar la desviacion, la razon y la fecha]
+    J --> K{"¿Hubo que desviarse?"}
+    K -->|Sí| L[Registrar la desviación, la razón y la fecha]
     K -->|No| M[Informar como confirmatorio]
-    L --> N[Informar ambos analisis con sus etiquetas]
+    L --> N[Informar ambos análisis con sus etiquetas]
 ```
 
 Dos elementos merecen comentario. El **análisis principal es uno**. Puede haber diez análisis de sensibilidad, pero la pregunta se contesta con uno designado de antemano; los demás informan cuánto depende la respuesta de decisiones razonables. Y el protocolo incluye una **sección de desviaciones vacía**, lista para llenarse. Desviarse no es una falta. Ocultar la desviación lo es.
@@ -154,7 +152,7 @@ Con diez análisis, 40 %. Con veinte, 64 %. Los análisis de Tomás no eran inde
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C067](../../assets/diagramas/clases/C067-ejemplo.svg)
+![Golpes esperados tras 73 caídas fiscales según no haya efecto, suba el riesgo 20 % o se duplique](../../assets/diagramas/clases/C067-ejemplo.svg)
 
 Escribamos la versión abreviada del protocolo del proyecto conductor. Los países, fechas de búsqueda y cifras de cribado son **ficticios**; la estructura es la que debes entregar.
 
@@ -276,7 +274,7 @@ La cuarta es **ética y situada**. Preguntas sobre desorden político en la regi
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos): revisión cruzada de protocolos.** Llega con un borrador de protocolo de tu proyecto, de no más de seis páginas, con la estructura del ejemplo trabajado. En los primeros 50 minutos, un compañero intenta *ejecutarlo mentalmente*: anota cada punto en que tendría que tomar una decisión que el documento no toma. En los 40 siguientes, actúa como abogado del rival más fuerte y propone la especificación con la que intentaría hundir tu hipótesis. En los últimos 30, corriges el documento. **Entregable del bloque, pieza 1:** el protocolo fechado, con la lista de objeciones recibidas y lo que hiciste con cada una.
+**Taller: ataca tu propio protocolo.** Escribe un borrador de no más de seis páginas con la estructura del ejemplo trabajado y déjalo reposar un día. Vuelve a leerlo como si lo hubiera escrito otra persona y tuvieras que ejecutarlo al pie de la letra: marca cada punto en que te verías obligado a tomar una decisión que el documento no toma. Después cambia de bando. Eres quien defiende al rival más fuerte: escribe la especificación con la que intentarías hundir tu hipótesis. Con esas dos listas, corrige. **Entregable del bloque, pieza 1:** el protocolo fechado, con las objeciones que encontraste y lo que hiciste con cada una. Si lo haces con otras personas, intercambien borradores: un lector ajeno ve huecos que tú ya rellenas de memoria.
 
 **Ejercicio 1 (básico).** Convierte en pregunta de seis casillas el tema «sequías y conflicto rural en Chile central».
 
@@ -339,7 +337,7 @@ Con 73 exposiciones y una tasa base de 2 %, se esperan alrededor de 1,5 episodio
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que Tomás te manda su resultado, entusiasmado, y te pide una opinión antes de enviarlo a una revista. Contéstale por escrito, apoyándote en estas preguntas y sin volver al texto:
 
 1. ¿Por qué el resultado de Tomás vale poco si cada una de sus decisiones era defendible?
 2. Nombra las seis casillas de una pregunta contestable y llénalas para tu proyecto.

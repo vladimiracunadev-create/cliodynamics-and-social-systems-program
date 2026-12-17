@@ -11,7 +11,7 @@
 > **Bloque:** [B12 · Investigación y proyecto integrador](README.md) · **Nivel:** Aplicado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — hay evidencia sistemática de que una fracción apreciable de resultados publicados en ciencias sociales no se replica y de que los materiales abiertos facilitan detectar errores; la evidencia específica sobre investigación histórica cuantitativa es más fragmentaria.
 
-![Mapa de la clase C071](../../assets/diagramas/clases/C071.svg)
+![Los mismos datos entregados a 29 equipos: veinte encuentran un efecto y nueve no](../../assets/diagramas/clases/C071.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,13 +35,11 @@ El caso ordena la clase. Hay una pregunta barata —¿salen los números?— y u
 
 ## 🎯 Propósito
 
-Tienes un protocolo, un dataset, un torneo de modelos y una página para público general. Todo eso ha pasado por una sola cabeza, o por una cabeza y algunos compañeros benévolos. Antes de publicar falta la prueba que más enseña: que otra persona, sin tu ayuda, intente obtener lo que dices haber obtenido.
+Lo inquietante del caso es que no hay villano. Ninguno de los 29 equipos hizo trampa y cualquiera habría pasado la revisión que solemos pedir: entregar el código y comprobar que da lo que dice dar. Por eso, antes de publicar, a tu trabajo hay que hacerle dos preguntas distintas. La primera es barata: ¿salen los números? La segunda es cara: ¿seguirías concluyendo lo mismo si hubieras tomado otra de las decisiones razonables que tenías a mano?
 
-Esta clase te pone en ambos lados. Como autor, aprenderás a preparar un paquete de replicación que funcione en un computador ajeno. Como replicador, aprenderás a tomar el trabajo de otro, reproducirlo, someterlo a variaciones razonables y escribir un informe que distinga con precisión entre cuatro cosas que suelen mezclarse: que el código no corra, que corra y dé otros números, que dé los mismos números pero la conclusión dependa de una decisión frágil, y que la conclusión sobreviva. Y aprenderás el último tramo: cómo se convierte todo eso en un texto publicable, qué se declara y qué se hace cuando el error aparece después.
+Hasta aquí todo tu proyecto ha pasado por una sola cabeza, la tuya, que sabe en qué orden correr los archivos, qué fila era rara y por qué se excluyó aquel país. Esta clase saca ese conocimiento de tu cabeza. Como autora o autor vas a preparar un paquete que funcione en un computador ajeno sin que estés al lado. Como replicador vas a aprender a no mezclar cuatro situaciones: que el código no corra, que corra y dé otros números, que dé los mismos números pero la conclusión cuelgue de una decisión frágil y que la conclusión sobreviva. Cada una exige un informe y una respuesta diferentes.
 
-La decisión de investigación que esta clase habilita es: **dictaminar qué significa un intento de replicación —exitoso o fallido— sobre la credibilidad de un resultado, y decidir qué debe cambiar en el texto antes de publicarlo**. Al terminar deberías haber replicado el proyecto de un compañero, haber recibido la réplica del tuyo y haber respondido por escrito a ella.
-
-[C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) estudió un caso público de principio a fin, con retractación incluida. Aquí el objeto es más doméstico: tu trabajo.
+El final es lo menos entrenado y lo que más vas a usar: qué se cambia en el texto cuando la réplica encuentra algo, cómo se le contesta a quien lo encontró y qué se hace si el error aparece después de publicar. [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) lo muestra a escala pública, con retractación incluida. Aquí lo practicas en casa, donde equivocarse todavía es barato.
 
 ## 📋 Resultados de aprendizaje
 
@@ -105,19 +103,19 @@ La prueba de que el paquete funciona es simple: se copia a una carpeta nueva, en
 
 ```mermaid
 flowchart TD
-    A[Recibir paquete] --> B[Fijar por escrito que contaria como exito y que variaciones se haran]
+    A[Recibir paquete] --> B["Fijar por escrito qué contaría como éxito y qué variaciones se harán"]
     B --> C[Ejecutar sin contactar al autor]
-    C --> D{Corre}
-    D -->|No| E[Registrar fallo, pedir ayuda una vez y documentar]
+    C --> D{"¿Corre?"}
+    D -->|No| E["Registrar el fallo, pedir ayuda una vez y documentar"]
     E --> C
-    D -->|Si| F{Coinciden los numeros}
+    D -->|Sí| F{"¿Coinciden los números?"}
     F -->|No| G[Localizar la discrepancia y clasificarla]
-    F -->|Si| H[Verificar: texto de metodos contra codigo]
+    F -->|Sí| H["Verificar: texto de métodos contra código"]
     G --> H
     H --> I[Correr la curva de especificaciones declarada]
-    I --> J{La conclusion se mantiene en la mayoria}
-    J -->|Si| K[Informe: resultado robusto en este conjunto]
-    J -->|No| L[Informe: conclusion condicionada a decisiones identificadas]
+    I --> J{"¿La conclusión se mantiene en la mayoría?"}
+    J -->|Sí| K["Informe: resultado robusto en este conjunto"]
+    J -->|No| L["Informe: conclusión condicionada a decisiones identificadas"]
     K --> M[Respuesta del autor]
     L --> M
     M --> N[Texto revisado y paquete actualizado]
@@ -165,7 +163,7 @@ Lo que decide cómo se vive ese proceso es, en buena medida, lo hecho antes. Con
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C071](../../assets/diagramas/clases/C071-ejemplo.svg)
+![Mediana y rango de la estimación de Valentina bajo distintos umbrales y exclusiones, con la cifra del resumen marcada](../../assets/diagramas/clases/C071-ejemplo.svg)
 
 Diego replica el proyecto de Valentina, de [C069](../B12-investigacion-y-proyecto-integrador/C069-proyecto-comparativo-y-modelos-rivales.md). Ambos son **ficticios**, como todas las cifras. El manuscrito afirma: «una caída fiscal de 15 % o más se asocia con un aumento de 9 puntos porcentuales en la probabilidad de golpe en los dos años siguientes».
 
@@ -287,7 +285,7 @@ Por último, **devolver**. Un resultado sobre una región, una comunidad o un ar
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas cruzadas): réplica ciega.** Con anticipación, cada estudiante entrega su paquete completo a un compañero distinto de su pareja habitual. La sesión tiene tres tramos. En 50 minutos, cada quien intenta reproducir la tabla principal del paquete recibido, sin hablar con el autor, llevando bitácora con horas y fallos. En 40 minutos, corre tres variaciones que había declarado por escrito antes de abrir el paquete. En 30 minutos, redacta el informe de dos páginas con clasificación de discrepancias y lo entrega. **Entregable del bloque, pieza 5:** el informe recibido sobre tu trabajo, tu respuesta punto por punto, el paquete corregido y el manuscrito revisado.
+**Taller: réplica en frío.** Consigue un paquete de replicación que no hayas hecho tú: el material de un artículo publicado con código y datos abiertos sirve perfectamente. Antes de abrirlo, escribe qué resultado contarás como reproducido y tres variaciones que vas a probar. Luego intenta obtener la tabla principal sin escribirle a nadie, con una bitácora de cada tropiezo, corre tus tres variaciones y redacta un informe de dos páginas que clasifique las discrepancias. Después haz la operación inversa con lo tuyo: copia tu paquete a una carpeta vacía o a otro computador, síguelo usando solo tu `LEEME` y anota cada cosa que supiste por memoria y no por el documento. **Entregable del bloque, pieza 5:** el informe sobre el paquete ajeno, la lista de defectos del tuyo con lo que hiciste ante cada uno, el paquete corregido y el manuscrito revisado. Si lo haces con otras personas, intercambien paquetes y respóndanse el informe punto por punto.
 
 **Ejercicio 1 (básico).** Clasifica como reproducción, verificación, robustez o replicación con datos nuevos: (a) correr el código de un artículo y comparar la tabla 2; (b) codificar golpes en seis países africanos para contrastar la misma hipótesis; (c) repetir el análisis con umbral de 10 % en lugar de 15 %; (d) comprobar que la variable descrita como «ingresos reales» fue efectivamente deflactada.
 
@@ -350,7 +348,7 @@ Plan: reproducir el error y la corrección en una copia del paquete; comprobar s
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Ponte en los zapatos de Valentina la mañana en que le llega el informe de Diego. Antes de contestarle, comprueba por escrito que tienes claro lo siguiente:
 
 1. ¿Por qué el estudio de los 29 equipos muestra un problema que la reproducción computacional no detecta?
 2. ¿Qué siete piezas componen tu paquete y cuál te falta hoy?

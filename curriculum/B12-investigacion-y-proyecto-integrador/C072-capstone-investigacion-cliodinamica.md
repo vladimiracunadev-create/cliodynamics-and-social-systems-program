@@ -11,7 +11,7 @@
 > **Bloque:** [B12 · Investigación y proyecto integrador](README.md) · **Nivel:** Aplicado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — esta clase integra procedimientos de diseño, documentación y defensa de una investigación; la solidez sustantiva de cada capstone depende de sus fuentes y de sus resultados, y se juzga caso por caso.
 
-![Mapa de la clase C072](../../assets/diagramas/clases/C072.svg)
+![Tres maneras de contestar una objeción en la defensa: derrumbarse, negar o delimitar](../../assets/diagramas/clases/C072.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -41,13 +41,11 @@ Treinta segundos. Contiene una delimitación, una hipótesis rival, una predicci
 
 ## 🎯 Propósito
 
-Si hiciste los entregables de las cinco clases anteriores, la investigación está terminada. Tienes un protocolo fechado, un dataset documentado, un torneo de modelos, una página que la gente entiende y un informe de replicación con tu respuesta. Falta convertir esas piezas en un solo objeto coherente y defenderlo de viva voz ante personas cuyo trabajo consiste en encontrar por dónde se rompe.
+Lo que salvó a Camila fue saber con exactitud hasta dónde llegaba su trabajo. Tenía cuatrocientos expedientes, así que podía hablar de pleitos; no tenía las actas de los canalistas, así que no podía hablar de conflicto en general. Cuando tienes trazada esa frontera antes de entrar a la sala, la pregunta más difícil de la tarde se vuelve contestable. Cuando no la tienes, te quedan las otras dos respuestas.
 
-Esa es la materia de esta clase. Tiene dos partes. La primera es el **ensamblaje**: un informe en el que cada afirmación puede seguirse hacia atrás hasta un análisis, cada análisis hasta un dato y cada dato hasta una fuente, y en el que no hay ninguna frase más fuerte que la evidencia que la sostiene. La segunda es la **defensa oral de veinte minutos**: cómo estructurarla, cómo anticipar las objeciones serias, cómo contestar lo que sabes, lo que no sabes y lo que te acaban de hacer ver.
+Si hiciste los entregables de las cinco clases anteriores, casi todo está ya hecho: un protocolo fechado, un dataset documentado, un torneo de modelos, una página que la gente entiende y una réplica con sus correcciones. El problema que queda es de junturas. Esas piezas se escribieron en meses distintos, y es fácil que la conclusión conteste una pregunta algo más favorable que la del protocolo, o que el resumen diga «conflictos» donde el diccionario de variables decía «expedientes».
 
-La decisión de investigación que esta clase habilita es la última del programa: **qué estás dispuesto a afirmar, con tu nombre, sobre el pasado a partir de lo que hiciste, y qué no**. Al terminar deberías poder entregar informe, datos y código como un paquete único, auditar tus propias conclusiones con una matriz de afirmaciones, sobrevivir a un análisis de fallo anticipado y defender un resultado —incluido uno nulo— sin inflarlo ni disculparte por él.
-
-El criterio de evaluación se repite por última vez: un resultado llamativo no suma puntos. Un resultado nulo, bien obtenido y bien documentado, aprueba con la nota máxima.
+Por eso esta última clase tiene dos movimientos. Primero ensamblas: recorres tu informe frase por frase con una matriz de afirmaciones y bajas, corriges o eliminas todo lo que sea más fuerte que su evidencia. A veces, en esa revisión, descubres que lo mejor que encontraste estaba enterrado en la página 22. Después preparas la defensa de veinte minutos: qué mostrar, qué objeciones esperar y cómo decir «no lo sé con esta fuente» sin disculparte. Si tu hipótesis no se sostuvo, ese es tu resultado y se defiende igual: un nulo bien obtenido y bien documentado aprueba con la nota máxima.
 
 ## 📋 Resultados de aprendizaje
 
@@ -106,19 +104,19 @@ La página para público general de [C070](../B12-investigacion-y-proyecto-integ
 
 ```mermaid
 flowchart TD
-    A[C067 Protocolo fechado] --> F[Informe unico]
+    A[C067 Protocolo fechado] --> F[Informe único]
     B[C068 Dataset congelado] --> F
     C[C069 Torneo de modelos] --> F
-    D[C070 Pagina publica] --> F
-    E[C071 Replica y respuesta] --> F
+    D[C070 Página pública] --> F
+    E[C071 Réplica y respuesta] --> F
     F --> G[Matriz de afirmaciones]
-    G --> H{Alguna frase supera su evidencia}
-    H -->|Si| I[Bajar la frase o anadir analisis declarado]
+    G --> H{"¿Alguna frase supera su evidencia?"}
+    H -->|Sí| I[Bajar la frase o añadir análisis declarado]
     I --> G
-    H -->|No| J[Verificacion automatica de cifras]
-    J --> K[Analisis de fallo previo y ensayo]
+    H -->|No| J[Verificación automática de cifras]
+    J --> K["Análisis de fallo previo y ensayo"]
     K --> L[Defensa oral de 20 minutos]
-    L --> M[Version final con correcciones de la comision]
+    L --> M[Versión final con correcciones de la comisión]
 ```
 
 ### La matriz de afirmaciones
@@ -176,7 +174,7 @@ Y queda una última decisión, opcional y recomendable: elegir una afirmación d
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C072](../../assets/diagramas/clases/C072-ejemplo.svg)
+![El resumen del capstone anotado frase por frase según la evidencia que sostiene cada una](../../assets/diagramas/clases/C072-ejemplo.svg)
 
 Auditemos el resumen del capstone de Camila, **ficticio**, antes y después de pasarlo por la matriz. Todas las cifras son inventadas.
 
@@ -295,7 +293,7 @@ Hay, por último, una recomendación de oficio para quien trabaja en universidad
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de cuatro): ensayo general.** Cada integrante dispone de 30 minutos: veinte para su defensa completa, cronometrada y sin interrupciones, y diez de preguntas. Los otros tres tienen papeles asignados que rotan: una historiadora del caso, un metodólogo y una persona de la localidad o comunidad a la que se refiere el trabajo. Cada uno prepara dos preguntas leyendo de antemano el resumen y la matriz de afirmaciones. Tras cada ensayo, el expositor anota qué pregunta no pudo contestar bien. **Entregable del bloque, pieza 6 y final:** informe completo, paquete de datos y código depositado, matriz de afirmaciones, registro de cambios posteriores al ensayo y defensa oral de 20 minutos.
+**Taller: ensayo general.** Escribe seis preguntas en tarjetas: dos como las haría quien mejor conoce la historia de tu caso, dos como las haría alguien que desconfía de tu método y dos como las haría una persona de la localidad o comunidad de la que habla tu trabajo. Grábate dando la defensa completa de veinte minutos, sin detenerte. Después saca las tarjetas de a una, al azar, y contesta en voz alta, todavía grabando. Mira la grabación con tu matriz de afirmaciones al lado y marca cada momento en que dijiste algo más fuerte que lo que la matriz permite, y cada pregunta a la que respondiste negando o derrumbándote. Reescribe esas respuestas y repite con esas. **Entregable del bloque, pieza 6 y final:** informe completo, paquete de datos y código depositado, matriz de afirmaciones, registro de cambios posteriores al ensayo y defensa oral de 20 minutos. Si lo haces con otras personas, repárteles los tres papeles y pídeles que traigan sus propias preguntas.
 
 **Ejercicio 1 (básico).** Sitúa cada frase en la escalera de inferencia: (a) «El libro de cargo registra 3.210 pesos por alcabalas en 1788»; (b) «Los años de malas cosechas tienen más motines registrados»; (c) «Las malas cosechas provocaron los motines»; (d) «La escasez produce rebelión en las sociedades agrarias».
 
@@ -358,7 +356,7 @@ Medición: los años de crisis tienen cuentas peores, y la caída puede ser de r
 
 ## ✅ Autoevaluación y rúbrica
 
-Antes de solicitar fecha de defensa, contesta por escrito:
+La comisión sale a deliberar y tú te quedas solo en la sala. Antes de que llegue ese día, comprueba por escrito que podrías contestar con calma a esto:
 
 1. ¿Cuál es, en una frase, la contribución de tu trabajo y de cuál de los cinco tipos es?
 2. Elige una cifra de tu resumen: ¿cuántos minutos te toma llegar de ella a los datos?

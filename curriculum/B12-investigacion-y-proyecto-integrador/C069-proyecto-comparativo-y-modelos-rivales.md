@@ -11,7 +11,7 @@
 > **Bloque:** [B12 · Investigación y proyecto integrador](README.md) · **Nivel:** Aplicado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — la comparación de modelos fuera de muestra contra rivales y líneas de base es práctica establecida; qué autoriza a concluir sobre mecanismos históricos es una cuestión distinta y más difícil.
 
-![Mapa de la clase C069](../../assets/diagramas/clases/C069.svg)
+![Cuatro preguntas de seminario que desmontan un modelo con 91 % de aciertos](../../assets/diagramas/clases/C069.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -41,13 +41,11 @@ Valentina sale deprimida del seminario y no debería. Entró con un resultado fa
 
 ## 🎯 Propósito
 
-Tienes un protocolo y un dataset. Ahora toca la pregunta que da sentido a ambos: si tu explicación es mejor que las otras. «Mejor» es una relación entre al menos dos cosas, y sin embargo la forma más común de presentar un resultado cuantitativo es un modelo solo, con sus coeficientes, sus asteriscos y ningún adversario. Un modelo sin rival siempre gana.
+Fíjate en que a Valentina nadie le discutió la teoría ni le pidió un algoritmo mejor. Le preguntaron contra qué estaba ganando. Esa es la pregunta de toda esta clase, porque «mi explicación es buena» es una frase incompleta: solo se puede ser mejor que algo, y un modelo presentado solo, con sus coeficientes y sus asteriscos, gana siempre por incomparecencia.
 
-Esta clase enseña a organizar la competencia. Hay que elegir los contendientes, que deben incluir una línea de base humilde y al menos una explicación alternativa en su mejor versión; fijar la métrica antes de mirar; diseñar la partición de los datos de modo que ningún modelo vea el examen; medir la incertidumbre de la diferencia entre modelos; y leer el resultado sin pedirle más de lo que da. Un modelo puede predecir mejor y explicar peor, o identificar correctamente una causa y predecir poco.
+Ya tienes el protocolo y el dataset, así que te toca organizar la competencia antes de saber quién la gana. Vas a elegir contendientes (una línea de base humilde, tu hipótesis y al menos un rival en su mejor versión), fijar la métrica, partir los datos de modo que ningún modelo vea el examen, revisar por dónde se te pudo colar información del futuro y ponerle un intervalo a la diferencia entre modelos. Parte del oficio es saber qué no contesta el torneo: un modelo puede predecir mejor y explicar peor, o identificar bien una causa y predecir poco.
 
-La decisión de investigación que esta clase habilita es: **determinar, con un procedimiento fijado de antemano, qué puede afirmarse sobre una hipótesis histórica a la luz de su desempeño frente a rivales, incluido el caso en que el ganador es la línea de base**. Al terminar deberías poder implementar una validación temporal, calcular puntajes de Brier contra la tasa base, poner un intervalo a la diferencia entre dos modelos, detectar fugas de información y redactar la sección de resultados de tu proyecto con una frase de conclusión que un adversario aceptaría.
-
-El criterio del bloque vale aquí más que en ninguna otra clase: **un resultado nulo, bien obtenido y bien documentado, aprueba con la nota máxima**.
+Te conviene entrar a la clase habiendo aceptado de antemano que puede ganar la línea de base. Si necesitas que gane tu modelo, encontrarás un rezago, un corte o una exclusión que lo haga ganar. En este bloque un resultado nulo, bien obtenido y bien documentado, aprueba con la nota máxima. Lo que se evalúa es la frase de conclusión que escribas al final: tendría que poder firmarla alguien que apostaba por el rival.
 
 ## 📋 Resultados de aprendizaje
 
@@ -107,19 +105,19 @@ La **partición temporal con origen móvil** contesta: ¿habría servido este mo
 
 ```mermaid
 flowchart TD
-    A[Protocolo: metrica y contendientes fijados] --> B[Particion temporal con origen movil]
-    B --> C[Para cada origen: ajustar solo con el pasado]
-    C --> D[Predecir el bloque siguiente con M0 M1 M2 M3]
-    D --> E{Alguna cantidad uso informacion posterior}
-    E -->|Si| F[Fuga: corregir y repetir]
+    A["Protocolo: métrica y contendientes fijados"] --> B[Partición temporal con origen móvil]
+    B --> C["Para cada origen: ajustar solo con el pasado"]
+    C --> D["Predecir el bloque siguiente con M0, M1, M2, M3"]
+    D --> E{"¿Alguna cantidad usó información posterior?"}
+    E -->|Sí| F["Fuga: corregir y repetir"]
     F --> C
     E -->|No| G[Acumular predicciones fuera de muestra]
-    G --> H[Puntajes y calibracion]
-    H --> I[Intervalo para la diferencia M2 menos M1]
-    I --> J{El intervalo excluye una mejora relevante}
-    J -->|Si| K[Informar resultado nulo acotado]
-    J -->|No, y excluye cero| L[Informar mejora y contrastar mecanismo]
-    J -->|No, e incluye cero| M[Informar no concluyente]
+    G --> H[Puntajes y calibración]
+    H --> I["Intervalo para la diferencia M2 menos M1"]
+    I --> J{"¿El intervalo excluye una mejora relevante?"}
+    J -->|Sí| K[Informar resultado nulo acotado]
+    J -->|"No, y excluye cero"| L[Informar mejora y contrastar mecanismo]
+    J -->|"No, e incluye cero"| M[Informar no concluyente]
 ```
 
 ### Inventario de fugas
@@ -155,7 +153,7 @@ La sección de resultados de un estudio comparativo cabe en cuatro frases. Una s
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C069](../../assets/diagramas/clases/C069-ejemplo.svg)
+![Probabilidades anunciadas por tres modelos en diez años de prueba, con los dos años de golpe destacados](../../assets/diagramas/clases/C069-ejemplo.svg)
 
 Hagamos a mano un torneo mínimo con datos **ficticios**: un solo país, diez años reservados para la prueba, en los que hubo golpe en dos, los años 4 y 7. Tres modelos, ajustados con datos anteriores, anuncian estas probabilidades:
 
@@ -288,7 +286,7 @@ Un consejo de escala para proyectos de magíster: es preferible un torneo honest
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): el adversario.** Cada estudiante llega con su torneo corrido: al menos una línea de base, su modelo y un rival, con validación fuera de muestra. Su pareja recibe el código y tiene 50 minutos para atacar en tres frentes: encontrar una fuga de información; proponer una línea de base simple que iguale el resultado; y proponer la mejor versión del rival. Los siguientes 40 minutos se dedican a correr lo propuesto. Los últimos 30, a redactar juntos las cuatro frases de la sección de resultados. **Entregable del bloque, pieza 3:** informe comparativo de ocho páginas como máximo, con tabla de contendientes, puntajes con intervalos, inventario de fugas revisadas y el intercambio con el adversario en apéndice.
+**Taller: hazte las cuatro preguntas de Valentina.** Corre tu torneo con al menos una línea de base, tu modelo y un rival, y con validación fuera de muestra. Antes de redactar nada, atácalo en tres frentes, uno por vez. Primero busca una fuga: recorre variable por variable y anota en qué fecha se habría podido conocer cada valor. Después intenta igualar tu resultado con la regla más tonta que se te ocurra. Por último, ponte en la piel de quien cree en el rival y dale la mejor versión posible: el rezago, la fuente y la forma funcional que esa persona elegiría. Corre lo que hayas encontrado y solo entonces escribe las cuatro frases de la sección de resultados. **Entregable del bloque, pieza 3:** informe comparativo de ocho páginas como máximo, con tabla de contendientes, puntajes con intervalos, inventario de fugas revisadas y los ataques que hiciste en un apéndice. Si lo haces con otras personas, entrega el código a alguien y pídele que haga de adversario.
 
 **Ejercicio 1 (básico).** En un panel con 500 países-año y 25 golpes, ¿qué exactitud obtiene la regla «nunca hay golpe»? ¿Cuál es el Brier de anunciar siempre 0,05?
 
@@ -351,7 +349,7 @@ Variable: variación de los términos de intercambio o del precio real del princ
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Haz de cuenta que te toca ser la quinta persona que levanta la mano en el seminario de Valentina, y después que Valentina eres tú. Escribe qué contestarías:
 
 1. ¿Por qué el 91 % de aciertos de Valentina no valía nada?
 2. Distingue explicar y predecir, con una variable que sirva mucho para una cosa y poco para la otra.

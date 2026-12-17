@@ -11,7 +11,7 @@
 > **Bloque:** [B12 · Investigación y proyecto integrador](README.md) · **Nivel:** Aplicado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — los principios de organización, documentación y control de calidad de datos están bien establecidos; la validez de cada variable histórica concreta sigue dependiendo de fuentes y decisiones que deben argumentarse caso por caso.
 
-![Mapa de la clase C068](../../assets/diagramas/clases/C068.svg)
+![El recorrido de un valor desde el folio de hacienda hasta la celda del dataset, y el camino de vuelta](../../assets/diagramas/clases/C068.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,13 +35,11 @@ Mira ahora qué tipo de cosas fallaron. Una operación de selección invisible d
 
 ## 🎯 Propósito
 
-En [C067](../B12-investigacion-y-proyecto-integrador/C067-pregunta-revision-sistematica-y-protocolo.md) escribiste qué querías averiguar. Ahora hay que fabricar aquello con lo que se va a averiguar. La palabra es deliberada: un dataset histórico se fabrica. Entre el folio de un libro de hacienda y la celda `ingresos_reales` hay una veintena de decisiones —qué ramos sumar, en qué moneda, con qué deflactor, qué hacer con el año que falta, qué territorio contar— y cada una puede mover el resultado final más que cualquier elección de modelo estadístico.
+Herndon tuvo que conseguir la planilla para descubrir qué se había hecho. Esa es la situación que quieres evitarle a quien revise tu trabajo, incluida la persona que serás tú dentro de un año, cuando alguien te pregunte por qué Perú no tiene dato en 1881 y no te acuerdes. La pregunta de esta clase es muy concreta: ¿cómo se construye una base de datos en la que los tres accidentes de Reinhart y Rogoff se habrían visto a tiempo?
 
-Esta clase enseña a tomar esas decisiones de manera que queden a la vista. Los instrumentos son pocos: un esquema de tablas que separe lo transcrito de lo derivado, un diccionario que defina cada columna, un registro de linaje que permita volver de cualquier celda a su fuente, un conjunto de validaciones automáticas, una medida del acuerdo entre codificadores y una ficha que diga para qué sirve y para qué no sirve el resultado.
+Un dataset histórico se fabrica. Entre el folio de un libro de hacienda y la celda `ingresos_reales` hay una veintena de decisiones: qué ramos sumar, en qué moneda, con qué deflactor, qué hacer con el año que falta, qué territorio contar. Cualquiera de ellas puede mover el resultado más que la elección del modelo estadístico, y casi ninguna deja rastro si no te ocupas de que lo deje. Para eso vas a separar lo transcrito de lo derivado, definir cada columna en un diccionario, anotar el linaje, escribir validaciones que fallen cuando algo se rompa y medir si otra persona codifica lo mismo que tú.
 
-La decisión de investigación que esta clase habilita es: **construir un dataset del que puedas responder celda por celda, y decidir antes del análisis qué se hará con los valores faltantes, dudosos y contradictorios**. Al terminar deberías poder señalar cualquier número de tu base y decir de qué documento salió, qué se le hizo y quién lo revisó; deberías tener validaciones que fallen cuando algo se rompa; y deberías poder entregar la base a una persona que no te conoce sin acompañarla de una llamada telefónica.
-
-Seguimos con el proyecto conductor —caídas de ingresos fiscales y golpes de Estado— y con la misma regla: los datos de los ejemplos y del código son sintéticos y sirven para aprender el procedimiento. Ninguno es evidencia sobre ningún país.
+Lo harás sobre la pregunta que dejaste protocolizada en [C067](../B12-investigacion-y-proyecto-integrador/C067-pregunta-revision-sistematica-y-protocolo.md): caídas fiscales y golpes de Estado. Los datos de los ejemplos y del código son sintéticos; sirven para aprender el procedimiento y ninguno es evidencia sobre ningún país. Sabrás que lo lograste cuando puedas entregar la base a alguien que no te conoce sin tener que acompañarla de una llamada telefónica.
 
 ## 📋 Resultados de aprendizaje
 
@@ -79,17 +77,17 @@ El diseño se hace hacia atrás. Del protocolo sale la tabla que el análisis pr
 
 ```mermaid
 flowchart TD
-    A[Fuente: folio, pagina o archivo] -->|transcribir sin corregir| B[Capa 1: transcripcion]
-    B -->|manual de codificacion| C[Capa 2: codificacion]
+    A["Fuente: folio, página o archivo"] -->|transcribir sin corregir| B["Capa 1: transcripción"]
+    B -->|manual de codificación| C["Capa 2: codificación"]
     M[Manual versionado] --> C
-    C -->|doble codificacion de una muestra| K[Informe de acuerdo]
-    C -->|script de derivacion| D[Capa 3: tabla analitica]
-    V[Validaciones automaticas] --> D
-    D --> E{Pasan todas}
-    E -->|No| F[Corregir en la capa donde esta el error]
+    C -->|doble codificación de una muestra| K[Informe de acuerdo]
+    C -->|script de derivación| D["Capa 3: tabla analítica"]
+    V[Validaciones automáticas] --> D
+    D --> E{"¿Pasan todas?"}
+    E -->|No| F[Corregir en la capa donde está el error]
     F --> C
-    E -->|Si| G[Congelar version con huella]
-    G --> H[Analisis del protocolo]
+    E -->|Sí| G[Congelar versión con huella]
+    G --> H[Análisis del protocolo]
 ```
 
 La regla de oro está en la flecha de `F`: **los errores se corrigen en la capa donde se originan**. Si una cifra fue mal transcrita, se corrige en la transcripción y se vuelve a derivar. Editar a mano la tabla analítica rompe el linaje y garantiza que el error vuelva la próxima vez que se ejecute el código.
@@ -155,7 +153,7 @@ La entrega incluye la ficha, el diccionario, el manual, el informe de acuerdo y 
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C068](../../assets/diagramas/clases/C068-ejemplo.svg)
+![Dos cuadrículas de 100 países-año que muestran los desacuerdos entre dos codificadoras antes y después de corregir el manual](../../assets/diagramas/clases/C068-ejemplo.svg)
 
 El manual del proyecto conductor define «golpe intentado o consumado». Antes de codificar la serie completa, dos asistentes **ficticias**, Ana y Berta, codifican de manera independiente los mismos 100 países-año. Calculemos su acuerdo y decidamos qué hacer. Todas las cifras son inventadas.
 
@@ -297,7 +295,7 @@ Construir series históricas en la región obliga a resolver algunos problemas r
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): intercambio de bases.** Cada estudiante llega con una primera versión de su dataset, real o sintético, de al menos cien filas, con diccionario y script de validación. Durante 45 minutos, su pareja recibe solo esos archivos, sin explicación oral, y debe contestar por escrito: qué es una fila, de dónde sale un valor elegido al azar por el docente y qué significa una celda vacía. En los siguientes 45 minutos, la pareja planta tres errores en una copia, sin decir cuáles, y se comprueba cuántos detecta el validador. Los últimos 30 minutos se dedican a corregir. **Entregable del bloque, pieza 2:** dataset congelado con huella, diccionario, manual de codificación, informe de acuerdo sobre al menos una variable y ficha de dos páginas.
+**Taller: sé tu propio desconocido.** Arma una primera versión de tu dataset, real o sintético, de al menos cien filas, con diccionario y script de validación. Cierra todo durante un par de días. Al volver, abre solo esos archivos, sin tus notas, y contesta por escrito: qué es una fila, de dónde sale un valor elegido al azar (usa un generador de números para elegirlo) y qué significa una celda vacía. Después sabotea una copia: introduce tres errores de tipos distintos, como una unidad cambiada, un año duplicado y un país omitido, y comprueba cuántos detecta tu validador sin que le digas dónde mirar. Corrige lo que no pudiste contestar y lo que se le escapó. **Entregable del bloque, pieza 2:** dataset congelado con huella, diccionario, manual de codificación, informe de acuerdo sobre al menos una variable (puede ser entre dos codificaciones tuyas separadas en el tiempo, declarándolo) y ficha de dos páginas. Si lo haces con otras personas, intercambien bases sin explicación oral.
 
 **Ejercicio 1 (básico).** Una planilla tiene las columnas `pais`, `ingresos_1900`, `ingresos_1901`, `ingresos_1902`. Reorganízala en formato ordenado y di cuál es la clave.
 
@@ -360,7 +358,7 @@ Primero: comparar el conjunto de identificadores de país que entra en cada agre
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Abre tu propia base de datos y elige la celda que menos ganas tengas de que te pregunten. Con ella delante, intenta contestar esto de memoria, por escrito:
 
 1. ¿Qué tres decisiones de construcción estaban detrás de la diferencia entre −0,1 % y 2,2 % en el caso de apertura?
 2. ¿Por qué la transcripción debe conservar los errores de la fuente?

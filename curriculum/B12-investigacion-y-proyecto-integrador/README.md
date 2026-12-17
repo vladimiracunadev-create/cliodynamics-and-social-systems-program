@@ -65,6 +65,8 @@ Lo que te llevas al terminar es un informe, unos datos, un código y la experien
 
 ## 🧭 De dónde viene el problema
 
+![Línea de tiempo desde Chamberlin y Platt hasta la controversia de Seshat: cómo se descubrió que es fácil engañarse y qué reglas salieron de ahí.](../../assets/diagramas/bloques/B12-origen.svg)
+
 La preocupación por cómo organizar una investigación para no engañarse a uno mismo tiene una historia, y conocerla evita vivir sus reglas como burocracia.
 
 Una primera línea es la de las hipótesis múltiples. A fines del siglo XIX, el geólogo T. C. Chamberlin ya advertía que el investigador que trabaja con una sola hipótesis se encariña con ella y empieza a ver confirmaciones por todas partes, y proponía mantener varias vivas a la vez. John Platt recogió esa tradición en un ensayo muy leído: formular hipótesis alternativas, idear la observación cuyos resultados posibles excluyan alguna, hacerla y repetir (Platt, 1964). La exigencia de modelos rivales en este bloque es esa idea, aplicada a materiales históricos.
@@ -82,6 +84,8 @@ Hay en esta historia una advertencia para no convertir los procedimientos en tal
 De ahí viene la forma de este bloque. El protocolo responde a Kerr y a Gelman y Loken; los rivales, a Chamberlin y Platt; el contrato de datos, a Seshat; la aprobación del resultado nulo, a Rosenthal; la réplica por otra persona, a Peng. Cada exigencia es la cicatriz de un error que alguien cometió antes que tú.
 
 ## 🏛️ El caso del bloque
+
+![Una estudiante obtiene un error de 0,12 con salarios frente a 0,10 con persistencia y decide reportarlo sin retocar el análisis confirmatorio.](../../assets/diagramas/bloques/B12-caso.svg)
 
 El caso es una investigación completa, de la pregunta a la defensa. Para que se vea la forma, sigamos un proyecto hipotético de principio a fin. Todas las cifras que aparecen en él son inventadas con fines didácticos.
 
@@ -107,6 +111,10 @@ Nada en esta investigación es espectacular. Es una investigación excelente.
 
 ### C067 · Pregunta, revisión sistemática y protocolo
 
+![Pregunta, revisión sistemática y protocolo, en un dibujo](../../assets/diagramas/clases/C067.svg)
+
+*[Abrir la clase C067 completa →](C067-pregunta-revision-sistematica-y-protocolo.md)*
+
 La primera clase contesta cómo se pasa de un interés a una pregunta que pueda responderse mal, es decir, que tenga una respuesta capaz de contrariarte.
 
 La idea central tiene tres movimientos. El primero es acotar hasta que la pregunta sea **identificable**: unidad de análisis, población de casos, periodo, variable de resultado, comparación. Una prueba útil consiste en dibujar, antes de tener dato alguno, el gráfico o la tabla que contestaría la pregunta. Si no puedes dibujarlo, todavía no tienes pregunta. Una segunda prueba es dibujar dos versiones, la que confirmaría tu idea y la que la contradiría. Si no puedes imaginar la segunda, tampoco.
@@ -120,6 +128,10 @@ Lo que cuesta entender es que preregistrar no prohíbe explorar ni cambiar de op
 El entregable es el protocolo. La clase recoge la epistemología de B01 y entrega a C068 algo indispensable: una especificación de qué datos hacen falta, escrita antes de ir a ver qué datos hay.
 
 ### C068 · Diseño y construcción del dataset
+
+![Diseño y construcción del dataset, en un dibujo](../../assets/diagramas/clases/C068.svg)
+
+*[Abrir la clase C068 completa →](C068-diseno-y-construccion-del-dataset.md)*
 
 La pregunta es cómo se construye un conjunto de datos que otra persona pueda entender, verificar y corregir sin tenerte al lado.
 
@@ -135,6 +147,10 @@ Lo que cuesta es la proporción del tiempo. Esta etapa suele ocupar la mayor par
 
 ### C069 · Proyecto comparativo y modelos rivales
 
+![Proyecto comparativo y modelos rivales, en un dibujo](../../assets/diagramas/clases/C069.svg)
+
+*[Abrir la clase C069 completa →](C069-proyecto-comparativo-y-modelos-rivales.md)*
+
 ¿Cómo sabes que tu explicación es buena? La respuesta de esta clase es que la pregunta está incompleta. Solo puedes saber si es mejor que algo, y por eso hay que decidir qué es ese algo.
 
 La idea central es un torneo con al menos cuatro participantes. El primero es la **tasa base**: la frecuencia histórica del evento, sin más información. El segundo es la **persistencia**: predecir a partir de la historia reciente del propio resultado. El tercero es la **hipótesis principal**: la persistencia más la causa que postulas. El cuarto es el **rival sustantivo**: la persistencia más la variable de otro mecanismo que un colega inteligente propondría para los mismos hechos. Es la versión operativa de la inferencia fuerte de Platt (Platt, 1964): la pregunta interesante es qué observación separaría a los competidores.
@@ -148,6 +164,10 @@ Lo que cuesta entender es el jardín de senderos que se bifurcan. Entre tus dato
 La clase consume el dataset de C068 y produce resultados. La siguiente se ocupa de qué se puede decir con ellos, y a quién.
 
 ### C070 · Escenarios, incertidumbre y comunicación
+
+![Escenarios, incertidumbre y comunicación, en un dibujo](../../assets/diagramas/clases/C070.svg)
+
+*[Abrir la clase C070 completa →](C070-escenarios-incertidumbre-y-comunicacion.md)*
 
 La pregunta es cómo decir lo que encontraste a alguien que no va a leer tu código, sin decir más de lo que encontraste.
 
@@ -163,6 +183,10 @@ La clase toma los resultados de C069 y los convierte en afirmaciones con forma r
 
 ### C071 · Replicación crítica y publicación
 
+![Replicación crítica y publicación, en un dibujo](../../assets/diagramas/clases/C071.svg)
+
+*[Abrir la clase C071 completa →](C071-replicacion-critica-y-publicacion.md)*
+
 ¿Qué le ocurre a tu trabajo cuando deja de estar en tus manos? La clase sostiene que conviene averiguarlo antes de publicarlo.
 
 La idea central es distinguir operaciones que se suelen llamar igual. **Reproducir en sentido computacional** es regenerar los mismos resultados con los mismos datos y el mismo código; es el estándar mínimo que defiende Peng (Peng, 2011). **Reanalizar** es tomar los mismos datos y tomar otras decisiones razonables, para ver si la conclusión aguanta. **Replicar con evidencia nueva** es volver a hacer la pregunta con otros datos o en otros casos. Un trabajo puede pasar la primera y fallar la segunda, que es la situación más instructiva.
@@ -176,6 +200,10 @@ Después viene publicar: un texto que declare desviaciones del protocolo, result
 Lo que cuesta entender es afectivo: que alguien encuentre un error en tu trabajo es el sistema funcionando. La clase prueba todo lo producido desde C067 y deja el proyecto en condiciones de defenderse, que es la tarea de C072.
 
 ### C072 · Capstone: investigación cliodinámica
+
+![Capstone: investigación cliodinámica, en un dibujo](../../assets/diagramas/clases/C072.svg)
+
+*[Abrir la clase C072 completa →](C072-capstone-investigacion-cliodinamica.md)*
 
 La última pregunta es si puedes sostener la investigación completa, por escrito y de viva voz.
 
@@ -192,6 +220,8 @@ Lo que cuesta entender es que defender no consiste en no ceder. La respuesta «n
 Esta clase cierra el núcleo de este recorrido metodológico. Lo que sigue en el programa profundiza en temas y controversias, y lo leerás de otra manera, porque ya sabrás cuánto trabajo hay detrás de una sola afirmación defendible.
 
 ## ⚖️ Debates abiertos
+
+![Cinco debates abiertos del bloque, cada uno con las dos posiciones enfrentadas y la cuestión de fondo que las separa.](../../assets/diagramas/bloques/B12-debate.svg)
 
 **¿Tiene sentido preregistrar investigación histórica?** A favor: la flexibilidad analítica que el preregistro combate es, si acaso, mayor cuando se trabaja con fuentes heterogéneas y muchas decisiones de codificación (Simmons, Nelson y Simonsohn, 2011). En contra: el investigador suele conocer ya la historia que va a «predecir», y gran parte del descubrimiento en historia ocurre en el archivo, al encontrar lo que no se buscaba. Una posición razonable reserva el preregistro pleno para la fase confirmatoria, exige declarar el conocimiento previo y protege la exploración rotulándola. Queda abierto cuánto vale un preregistro cuando quien lo firma ya sabe que hubo una revolución en 1789.
 
