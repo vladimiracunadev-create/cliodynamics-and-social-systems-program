@@ -63,6 +63,8 @@ Al terminar deberías poder tomar una afirmación del tipo «la presión demogr�
 
 ## 🧭 De dónde viene el problema
 
+![Ocho obras en orden cronológico, de Malthus en 1798 a Urdal en 2006, agrupadas en cuatro hilos: población y alimentos, transiciones, fuentes y método, población y conflicto.](../../assets/diagramas/bloques/B05-origen.svg)
+
 La forma clásica del problema la fijó Thomas Robert Malthus a fines del siglo XVIII. Su ensayo sostiene que la población tiende a crecer más rápido que la capacidad de producir alimentos y que el ajuste ocurre por un aumento de la mortalidad o por frenos a la natalidad (Malthus, 1798). La fuerza del argumento está en su estructura: convierte la pobreza y la crisis en consecuencias de una relación entre dos tasas. Su peligro está en el mismo lugar, porque invita a leer cualquier miseria como exceso de gente y a dejar fuera de la pregunta quién posee la tierra, quién cobra impuestos y quién decide.
 
 Contra el pesimismo de esa relación se levantó, mucho después, una respuesta influyente. Ester Boserup argumentó que en la agricultura la causalidad puede correr en sentido inverso: la presión de población induce a intensificar el cultivo, a acortar barbechos y a adoptar técnicas que elevan lo que la tierra rinde, a menudo al precio de más trabajo por persona (Boserup, 1965). Entre Malthus y Boserup queda planteada una tensión que reaparecerá en la última clase del bloque: cuándo una presión es un techo y cuándo es un estímulo para adaptarse.
@@ -76,6 +78,8 @@ La otra mitad de la historia intelectual es la de las fuentes y los métodos. Du
 El último hilo lleva directamente a la cliodinámica. Si la población tiene estructura, y la estructura tiene efectos políticos, entonces la demografía puede entrar en modelos de conflicto. Jack Goldstone lo hizo para las crisis de la época moderna, insistiendo en que el crecimiento actúa a través de precios, finanzas estatales, carreras de élite y condiciones populares (Goldstone, 1991). Henrik Urdal lo puso a prueba para el mundo contemporáneo con la hipótesis del abultamiento juvenil (Urdal, 2006). Ambos trabajos heredan la promesa de Malthus, explicar política con población, y ambos tienen que responder a su riesgo, explicar demasiado con ella. El bloque se sitúa exactamente en esa discusión.
 
 ## 🏛️ El caso del bloque
+
+![La transición demográfica chilena desde 1854, con cuatro cosas que el promedio nacional esconde: el territorio cambió, las ciudades crecieron por migrantes, la brecha persiste y la cohorte joven coincidió con la movilización.](../../assets/diagramas/bloques/B05-caso.svg)
 
 El caso es la transición demográfica chilena desde el siglo XIX. Se ha elegido porque permite ver la secuencia completa en un solo país, con una serie de censos larga para los estándares latinoamericanos, un registro civil establecido por ley en 1884 y compilaciones estadísticas modernas que puedes consultar, entre ellas la de Mamalakis para demografía y fuerza de trabajo (Mamalakis, 1980) y la de Díaz, Lüders y Wagner para dos siglos de series republicanas (Díaz, Lüders y Wagner, 2016).
 
@@ -196,6 +200,8 @@ Lo que cuesta aquí es la inferencia ecológica. Que las comunas con más migran
 La clase cierra el bloque reuniendo sus cinco instrumentos: un flujo que entra en la ecuación compensadora, selectivo por edad, que redistribuye entre campo y ciudad, modifica exposiciones sanitarias y altera la fuerza de trabajo. Con ella estás en condiciones de preguntar, en B06, de qué vivía esa población.
 
 ## ⚖️ Debates abiertos
+
+![Cuatro debates abiertos del bloque, cada uno con dos polos: presión demográfica frente a instituciones, qué hizo caer la fecundidad, cuánto predice el abultamiento juvenil y cuánta precisión toleran las reconstrucciones.](../../assets/diagramas/bloques/B05-debate.svg)
 
 El primer debate es el más antiguo: si la presión demográfica tiene poder explicativo propio o si es el nombre que damos a los efectos de instituciones que distribuyen mal. Un malthusiano dirá que hay regularidades de salarios, rentas y mortalidad difíciles de explicar sin la relación entre gente y tierra. Un crítico institucional responderá que sociedades con densidades parecidas tuvieron destinos opuestos según quién controlaba la tierra y qué podía hacer el campesino para defenderse. La posición de Boserup complica a ambos, porque convierte la presión en causa de cambio técnico. Para avanzar no basta con elegir bando; hay que encontrar casos donde las dos explicaciones predigan cosas distintas, por ejemplo territorios con igual presión y distinta estructura de propiedad.
 

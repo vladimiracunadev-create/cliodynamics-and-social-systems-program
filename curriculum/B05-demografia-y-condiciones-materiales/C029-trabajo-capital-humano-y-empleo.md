@@ -11,7 +11,7 @@
 > **Bloque:** [B05 · Demografía y condiciones materiales](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — las identidades entre tasas laborales son exactas y la expansión educativa está bien documentada, pero las series históricas de ocupación son muy sensibles a definiciones y el efecto de la escolaridad sobre el crecimiento está en discusión.
 
-![Mapa de la clase C029](../../assets/diagramas/clases/C029.svg)
+![Una costurera a domicilio registrada como ocupada en un censo y como inactiva por quehaceres del hogar en el siguiente.](../../assets/diagramas/clases/C029.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Ahora lee esta frase, que podría pertenecer a una investigación cliodinámica:
 
 ## 🎯 Propósito
 
-«Bajó el desempleo», «las mujeres se incorporaron al trabajo», «la educación formó una fuerza laboral moderna». Son tres frases habituales en la historia social y económica, y las tres pueden ser falsas siendo verdaderas las cifras que las acompañan. La tasa de desocupación puede caer porque la gente dejó de buscar empleo. La participación femenina puede subir porque un censo empezó a contar como trabajo lo que el anterior llamaba quehaceres domésticos. Y la escolaridad media puede aumentar sin que ningún adulto haya estudiado un día más, solo porque murieron cohortes mayores menos escolarizadas.
+Piensa en tres frases que se leen a cada rato en historia social y económica: «bajó el desempleo», «las mujeres se incorporaron al trabajo», «la educación formó una fuerza laboral moderna». Las tres pueden ser falsas aunque las cifras que las acompañan sean verdaderas. La tasa de desocupación puede caer porque la gente se cansó de buscar empleo y dejó de buscar. La participación femenina puede subir porque un censo empezó a contar como trabajo lo que el anterior llamaba quehaceres domésticos. Y el promedio de escolaridad puede aumentar sin que ningún adulto haya estudiado un día más, solo porque van falleciendo las cohortes mayores, que habían ido menos a la escuela.
 
-La decisión de investigación que esta clase habilita es **elegir el indicador laboral o educativo que corresponde a una pregunta histórica, con su numerador, su denominador y su definición de trabajo explícitos, y reconstruir una serie comparable cuando la definición cambió**. Es una destreza poco glamorosa y con consecuencias grandes: buena parte de los modelos que en bloques posteriores usan salarios, empleo o educación como predictores de estabilidad heredan sin avisar las decisiones de un jefe de censo.
+Lo que necesitas, entonces, es aprender a elegir el indicador laboral o educativo que responde tu pregunta, con su numerador, su denominador y su definición de trabajo a la vista, y a reconstruir una serie comparable cuando la definición cambió a mitad de camino. Es una destreza poco vistosa con consecuencias grandes: buena parte de los modelos que en bloques posteriores usan salarios, empleo o educación como predictores de estabilidad heredan, sin avisar, las decisiones de un jefe de censo, como la que te hizo tropezar con las costureras a domicilio en el caso de apertura.
 
-En el caso conductor del bloque, la transición demográfica chilena, el trabajo es la articulación entre población y condiciones materiales. La estructura por edades de [C026](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md) determina cuántas personas *podrían* trabajar; la urbanización de [C027](../B05-demografia-y-condiciones-materiales/C027-urbanizacion-y-movilidad.md) cambia en qué; la mortalidad de [C028](../B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md), cuántos años rinde la formación de una persona. Al terminar la clase deberías poder mirar una serie chilena de ocupación o de alfabetismo y decir qué mide, qué deja fuera y qué parte de su movimiento es aritmética.
+En el caso del bloque, la transición demográfica chilena, el trabajo es la bisagra entre población y condiciones materiales. La estructura por edades de [C026](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md) dice cuántas personas *podrían* trabajar; la urbanización de [C027](../B05-demografia-y-condiciones-materiales/C027-urbanizacion-y-movilidad.md) cambia en qué; la mortalidad de [C028](../B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md) decide cuántos años rinde la formación de una persona. Al terminar podrás mirar una serie chilena de ocupación o de alfabetismo y decir qué mide, qué deja fuera y cuánto de su movimiento es pura aritmética.
 
 ## 📋 Resultados de aprendizaje
 
@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Población en edad de trabajar.** Personas por encima de una edad mínima convencional. *Definición operacional:* se fija la edad de corte (por ejemplo, 15 años) y se mantiene constante en toda la serie. *Contraejemplo:* comparar un censo que pregunta ocupación desde los 10 años con otro que pregunta desde los 15 cambia a la vez numerador y denominador, en sociedades donde el trabajo infantil era considerable.
+**Población en edad de trabajar.** Es el conjunto de personas que tienen más que una edad mínima convencional, por ejemplo 15 años, y es el denominador de casi todos los indicadores laborales. Lo importante es fijar el corte y mantenerlo en toda la serie. Si un censo pregunta por ocupación desde los 10 años y el siguiente desde los 15, cambian a la vez el numerador y el denominador, y en sociedades donde el trabajo infantil era considerable eso mueve mucho la tasa.
 
-**Fuerza de trabajo y participación.** La fuerza de trabajo $L$ es la suma de personas ocupadas $E$ y desocupadas $U$; la tasa de participación la divide por la población en edad de trabajar $P$. *Definición operacional:* $p=(E+U)/P$, con criterios explícitos de qué es estar ocupado y qué es buscar empleo. *Contraejemplo:* llamar participación a la proporción de personas con oficio declarado. Un oficio puede ser una identidad estable de alguien que hace años no trabaja en él.
+**Fuerza de trabajo y participación.** La fuerza de trabajo $L$ es la suma de las personas ocupadas $E$ y las desocupadas $U$ (las que buscan empleo sin encontrarlo); la tasa de participación es esa fuerza de trabajo dividida por la población en edad de trabajar $P$, es decir, $p=(E+U)/P$. Para calcularla necesitas criterios explícitos de qué es estar ocupado y qué es buscar. No la confundas con la proporción de personas que declaran tener un oficio: un oficio puede ser una identidad estable de alguien que hace años no trabaja en él.
 
-**Tasa de desocupación y tasa de ocupación.** *Definición operacional:* la desocupación es $u=U/(E+U)$, con la fuerza de trabajo como denominador; la ocupación es $e=E/P$, con la población en edad de trabajar. Están ligadas por la identidad $e=p(1-u)$. *Contraejemplo:* dividir los desocupados por la población total y comparar el resultado con una tasa oficial de desocupación.
+**Tasa de desocupación y tasa de ocupación.** Se parecen en el nombre y miran cosas distintas. La desocupación es $u=U/(E+U)$, con la fuerza de trabajo como denominador, y responde a «de quienes quieren trabajar, ¿cuántos no consiguen?». La ocupación es $e=E/P$, con toda la población en edad de trabajar, y responde a «¿qué parte de la gente trabaja?». Las une la identidad $e=p(1-u)$, que usarás para ver cómo una caída de la desocupación puede coexistir con una caída de la ocupación. Un error frecuente es dividir los desocupados por la población total y comparar el resultado con una tasa oficial.
 
-**Frontera de producción y definición de trabajo.** Regla que decide qué actividades cuentan como trabajo. *Definición operacional:* una lista de actividades y condiciones —remuneración, horas mínimas, destino del producto, relación con el jefe de hogar— que permite clasificar casos. *Contraejemplo:* una campesina que cultiva, hila y vende excedentes dos meses al año puede ser ocupada, inactiva o ayudante familiar según el manual, sin que cambie un minuto de su jornada.
+**Frontera de producción y definición de trabajo.** Es la regla que decide qué actividades cuentan como trabajo. En la práctica es una lista de actividades y condiciones (remuneración, horas mínimas, destino del producto, relación con el jefe de hogar) que permite clasificar casos. Una campesina que cultiva, hila y vende excedentes dos meses al año puede aparecer como ocupada, como inactiva o como ayudante familiar según el manual, sin que cambie un minuto de su jornada. Quien fija la frontera, fija la cifra.
 
-**Capital humano.** Conjunto de conocimientos, habilidades y salud incorporados en las personas y capaces de elevar su productividad. La formulación clásica trata la educación como inversión (Schultz, 1961; Becker, 1964). *Definición operacional:* ningún indicador lo mide entero; se usan años de escolaridad, alfabetismo, numeracia o pruebas, cada uno con su alcance. *Contraejemplo:* atribuir capital humano nulo a una sociedad de baja alfabetización, ignorando saberes agrícolas, mineros, textiles o náuticos transmitidos fuera de la escuela.
+**Capital humano.** Es el conjunto de conocimientos, habilidades y salud que viven en las personas y pueden elevar su productividad, de modo que estudiar se parece a invertir: pagas hoy para rendir más mañana. Esa es la formulación clásica (Schultz, 1961; Becker, 1964). Ningún indicador lo mide entero: se usan años de escolaridad, alfabetismo, numeracia o pruebas, y cada uno ve una parte. Cuidado con concluir que una sociedad de baja alfabetización no tiene capital humano; los saberes agrícolas, mineros, textiles o náuticos se transmitían fuera de la escuela.
 
-**Señalización.** Mecanismo por el cual una credencial educativa eleva el salario porque revela atributos que la persona ya tenía, sin que la educación los haya producido. El modelo de referencia es de Michael Spence (Spence, 1973). *Definición operacional:* bajo señalización pura, ampliar la credencial a todos no eleva la productividad agregada. *Contraejemplo:* un curso de soldadura que permite soldar lo que antes no se podía soldar tiene un componente de capital humano que ninguna teoría de la señal explica.
+**Señalización.** Es la idea contraria y complementaria: una credencial educativa puede elevar el salario no porque la educación haya producido habilidades, sino porque revela atributos que la persona ya tenía y que el empleador no puede ver, como la constancia. El modelo de referencia es de Michael Spence (Spence, 1973). Su consecuencia observable es llamativa: si todo fuera señalización pura, darle la credencial a todos no elevaría la productividad agregada. Un curso de soldadura que permite soldar lo que antes no se podía soldar, en cambio, tiene un componente de capital humano que ninguna teoría de la señal explica.
 
 ## 📖 Desarrollo
 
@@ -83,32 +83,32 @@ Cada herencia responde una pregunta diferente. Un historiador que quiera saber e
 
 ### Mecanismo: del número de personas al trabajo disponible
 
-La cadena que va de la demografía al empleo tiene varios pasos, y en cada uno hay un cociente. Es útil escribir el producto por habitante como
+La cadena que va de la demografía al empleo tiene varios pasos, y en cada uno hay un cociente. Para verlos todos juntos conviene escribir el producto por habitante (lo que produce el país dividido por su población) como una cadena de cuatro factores:
 
 $$
 \frac{Y}{N}=\frac{Y}{E}\times\frac{E}{L}\times\frac{L}{P}\times\frac{P}{N},
 $$
 
-donde $N$ es la población total. De izquierda a derecha: producto por persona ocupada, uno menos la tasa de desocupación, participación y proporción de población en edad de trabajar. La identidad obliga a localizar cualquier explicación. Si alguien dice que el país se enriqueció porque se educó, está hablando principalmente del primer factor; si dice que se enriqueció por el bono demográfico, del último; si dice que la crisis lo empobreció vía desempleo, del segundo.
+donde $Y$ es el producto y $N$ la población total. De izquierda a derecha: producto por persona ocupada, ocupados sobre fuerza de trabajo (que es uno menos la tasa de desocupación), participación y proporción de población en edad de trabajar. La identidad sirve para localizar cualquier explicación. Si alguien dice que el país se enriqueció porque se educó, está hablando principalmente del primer factor; si dice que se enriqueció por el bono demográfico, del último; si dice que la crisis lo empobreció vía desempleo, del segundo.
 
 ```mermaid
 flowchart TD
-    A[Poblacion total] --> B[Poblacion en edad de trabajar]
-    B --> C{Hace algo que la definicion llama trabajo}
-    C -->|Si| D[Ocupados]
-    C -->|No| E{Busca empleo}
-    E -->|Si| F[Desocupados]
-    E -->|No| G[Inactivos: cuidado, estudio, desaliento, trabajo no reconocido]
-    D --> H[Fuerza de trabajo]
+    A["Población total"] --> B["Población en edad de trabajar"]
+    B --> C{"¿Hace algo que la definición llama trabajo?"}
+    C -->|"Sí"| D["Ocupados"]
+    C -->|"No"| E{"¿Busca empleo?"}
+    E -->|"Sí"| F["Desocupados"]
+    E -->|"No"| G["Inactivos: cuidado, estudio, desaliento, trabajo no reconocido"]
+    D --> H["Fuerza de trabajo"]
     F --> H
-    H --> I[Tasa de desocupacion]
-    D --> J[Tasa de ocupacion]
-    H --> K[Tasa de participacion]
-    L[Cambio de manual censal] --> C
-    M[Perspectivas de encontrar empleo] --> E
+    H --> I["Tasa de desocupación"]
+    D --> J["Tasa de ocupación"]
+    H --> K["Tasa de participación"]
+    L["Cambio de manual censal"] --> C
+    M["Perspectivas de encontrar empleo"] --> E
 ```
 
-Los dos nodos inferiores son los que producen la mayor parte de los malentendidos. `L` mueve personas entre `D` y `G` por decisión administrativa. `M` mueve personas entre `F` y `G` por desaliento: cuando buscar parece inútil, se deja de buscar, y la tasa de desocupación mejora. Por eso la tasa de ocupación suele ser un indicador más robusto del estado del mercado de trabajo que la de desocupación, aunque siga expuesta a `L`.
+Los dos nodos inferiores, `L` y `M`, son los que producen la mayor parte de los malentendidos. `L` mueve personas entre `D` y `G` por decisión administrativa. `M` mueve personas entre `F` y `G` por desaliento: cuando buscar parece inútil, se deja de buscar, y la tasa de desocupación mejora. Por eso la tasa de ocupación suele ser un indicador más robusto del estado del mercado de trabajo que la de desocupación, aunque siga expuesta a `L`.
 
 ### Medición: qué fuente ve qué trabajo
 
@@ -126,9 +126,11 @@ La regla práctica es triangular y documentar. Cuando dos fuentes discrepan en l
 
 Bajo la palabra educación se miden al menos cuatro objetos. La **exposición escolar** (matrícula, asistencia, años aprobados) mide tiempo en una institución. El **alfabetismo** mide una competencia mínima, a menudo autodeclarada, con umbrales que van desde firmar hasta leer un texto. Las **habilidades** (numeracia, comprensión, oficio) se miden con pruebas o con indicadores indirectos como la atracción por dígitos vista en [C026](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md). Y las **credenciales** (certificados, títulos) miden un reconocimiento institucional con valor de cambio.
 
-Los cuatro pueden divergir. Una expansión de matrícula con escuelas sin maestros eleva la exposición y poco las habilidades. Una inflación de títulos eleva credenciales sin elevar productividad, como predeciría la señalización. Lant Pritchett planteó el problema en su forma más incómoda: en comparaciones entre países en desarrollo, el crecimiento acelerado de la escolaridad no mostraba la asociación con el crecimiento del producto por trabajador que la teoría simple haría esperar, y propuso explicaciones que van desde la baja calidad escolar hasta instituciones que dirigen a las personas educadas hacia actividades redistributivas en lugar de productivas (Pritchett, 2001).
+Los cuatro pueden divergir, y por eso un promedio de «educación» sin decir cuál de los cuatro es no te sirve. Una expansión de matrícula con escuelas sin maestros eleva la exposición y poco las habilidades. Una inflación de títulos eleva credenciales sin elevar productividad, como predeciría la señalización. Lant Pritchett planteó el problema en su forma más incómoda: en comparaciones entre países en desarrollo, el crecimiento acelerado de la escolaridad no mostraba la asociación con el crecimiento del producto por trabajador que la teoría simple haría esperar, y propuso explicaciones que van desde la baja calidad escolar hasta instituciones que dirigen a las personas educadas hacia actividades redistributivas en lugar de productivas (Pritchett, 2001).
 
-La última hipótesis conecta directamente con la cliodinámica. Si el número de personas con credenciales crece más deprisa que el número de posiciones que esas credenciales prometen, el resultado puede ser una masa de aspirantes frustrados. Esa es una de las piezas de la teoría de la sobreproducción de élites, que [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md) somete a examen. Para contrastarla hacen falta dos series independientes, credenciales y posiciones, y ambas tienen los problemas de definición de esta clase.
+Hay además un efecto puramente aritmético que conviene tener presente: el promedio de escolaridad de los adultos cambia cuando cohortes más educadas reemplazan a cohortes menos educadas, aunque nadie vuelva a la escuela. Por eso el promedio responde con retardo de décadas a cualquier reforma y no dice nada, por sí solo, sobre lo que pasó en cada generación.
+
+La última hipótesis de Pritchett conecta directamente con la cliodinámica. Si el número de personas con credenciales crece más deprisa que el número de posiciones que esas credenciales prometen, el resultado puede ser una masa de aspirantes frustrados. Esa es una de las piezas de la teoría de la sobreproducción de élites, que [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md) somete a examen. Para contrastarla hacen falta dos series independientes, credenciales y posiciones, y ambas tienen los problemas de definición de esta clase.
 
 ### Variantes: trabajo coercido, trabajo familiar, trabajo itinerante
 
@@ -142,11 +144,11 @@ La consecuencia metodológica es agregar siempre una variable o, como mínimo, u
 
 Tres líneas amplían hoy lo que puede saberse. La primera es el uso de **microdatos censales** digitalizados, que permite reclasificar ocupaciones con criterios uniformes en vez de heredar las tabulaciones publicadas. La segunda es la **extracción sistemática de actividades desde texto**: en lugar de buscar el sustantivo (costurera, peón), se buscan verbos (cosió, acarreó, lavó) en expedientes judiciales y otras fuentes, lo que recupera trabajo que no tenía nombre de oficio. Es un terreno natural para las técnicas de [C059](../B10-agentes-redes-e-inteligencia-artificial/C059-procesamiento-de-textos-y-evidencia.md), con la obligación de validar contra lectura humana. La tercera son las reconstrucciones del **trabajo no remunerado de cuidado y domésticos** mediante supuestos de uso del tiempo, que reintroducen en la contabilidad una masa de horas que la frontera de producción convencional deja fuera.
 
-Ninguna elimina el problema de fondo, que es conceptual. No existe la tasa verdadera de participación de 1907 esperando ser descubierta: existen varias tasas, correspondientes a varias definiciones defendibles de trabajo. Lo que sí puede exigirse es que una comparación en el tiempo mantenga constante la definición, o que muestre cuánto de su resultado depende de no hacerlo.
+Ninguna elimina el problema de fondo, que es conceptual. No existe una tasa verdadera de participación de 1907 esperando que alguien la descubra: existen varias tasas, correspondientes a varias definiciones defendibles de trabajo. Lo que sí puede exigirse es que una comparación en el tiempo mantenga constante la definición, o que muestre cuánto de su resultado depende de no hacerlo.
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C029](../../assets/diagramas/clases/C029-ejemplo.svg)
+![Gráfico de pendientes de la ocupación femenina en San Hilario: caída literal de 32 % a 13 %, cambio nulo con definición estrecha y franja de 21,2 % a 32,1 % con definición amplia.](../../assets/diagramas/clases/C029-ejemplo.svg)
 
 Trabajaremos con San Hilario, una ciudad **ficticia** con dos censos separados por veinte años. El primero contaba como ocupadas a las costureras y lavanderas a domicilio y a las ayudantes familiares; el segundo las clasificó como dedicadas a quehaceres del hogar. Todas las cifras son inventadas.
 
@@ -236,17 +238,13 @@ Como extensión, agrega a la segunda simulación una mortalidad menor para las p
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** las identidades contables entre participación, ocupación y desocupación, y por tanto la posibilidad de que la desocupación baje mientras el empleo cae. Sostiene también que la escolaridad y el alfabetismo se expandieron de manera muy grande en Chile a lo largo del siglo XX: hacia 1920, año de la ley de instrucción primaria obligatoria, alrededor de la mitad de la población no sabía leer, y a fines de siglo el analfabetismo adulto se medía en cifras de un dígito.
+Lo más sólido son las identidades contables entre participación, ocupación y desocupación, y con ellas la posibilidad de que la desocupación baje mientras el empleo cae. Igualmente seguro es que la escolaridad y el alfabetismo se expandieron muchísimo en Chile durante el siglo XX: hacia 1920, año de la ley de instrucción primaria obligatoria, alrededor de la mitad de la población no sabía leer, y a fines de siglo el analfabetismo adulto se medía con un dígito. También está bien documentado, en varios países con fuentes independientes e incluido Chile, que las estadísticas censales históricas subregistraron el trabajo de las mujeres. La dirección del sesgo no se discute; su magnitud varía por lugar, fecha y sector y hay que estimarla caso a caso.
 
-**Sostiene con firmeza, asimismo,** que las estadísticas censales históricas subregistraron el trabajo de las mujeres. La dirección del sesgo está documentada en varios países con fuentes independientes, incluido Chile. Su magnitud varía por lugar, fecha y sector y debe estimarse caso a caso.
+Con menos seguridad se sostiene que la educación eleva los ingresos individuales mediante una combinación de capital humano y señalización. La asociación entre escolaridad e ingreso de una persona es muy regular, pero repartir el efecto entre ambos mecanismos es mucho más difícil.
 
-**Sostiene moderadamente** que la educación eleva ingresos individuales a través de una combinación de capital humano y señalización. La asociación individual entre escolaridad e ingreso es muy regular; el reparto entre ambos mecanismos es más difícil de identificar.
+Donde de verdad se discute es en varios frentes. El efecto de la expansión educativa sobre el crecimiento agregado ha dado resultados decepcionantes en comparaciones entre países, y las explicaciones van de la medición a la calidad escolar y las instituciones. El modelo de oferta ilimitada de trabajo describe bien ciertos episodios de salarios estancados con producción creciente, pero compite con explicaciones basadas en poder de negociación y coerción, que predicen el mismo estancamiento por otra vía. Y la forma de largo plazo de la participación femenina sigue abierta: la hipótesis de una curva en U a lo largo del desarrollo tiene apoyo, y una parte del tramo descendente puede estar producida o exagerada por el subregistro que estudia esta clase.
 
-**Es materia de debate** el efecto de la expansión educativa sobre el crecimiento agregado, donde la comparación entre países ha producido resultados decepcionantes que admiten explicaciones de medición, de calidad e institucionales. Es materia de debate también la utilidad del modelo de oferta ilimitada de trabajo para periodos concretos: describe bien ciertos episodios de salarios estancados con producción creciente y compite con explicaciones basadas en poder de negociación y coerción, que predicen el mismo estancamiento por otra vía.
-
-**Es materia de debate** la forma de largo plazo de la participación femenina. La hipótesis de una curva en U a lo largo del desarrollo tiene apoyo, y una parte del tramo descendente puede estar producida o exagerada por el subregistro que esta clase estudia.
-
-**No sostiene** que una tasa de desocupación baja indique bienestar; que la ausencia de ocupación registrada indique ausencia de trabajo; que los años de escolaridad midan habilidades comparables entre épocas; ni que un aumento simultáneo de educación y conflicto demuestre sobreproducción de élites. Para esto último faltan, como mínimo, la serie de posiciones disponibles y una comparación con periodos donde la brecha creció sin conflicto.
+Lo que estos datos no autorizan es concluir que una tasa de desocupación baja indique bienestar; que la ausencia de ocupación registrada indique ausencia de trabajo; que los años de escolaridad midan habilidades comparables entre épocas; ni que un aumento simultáneo de educación y conflicto demuestre sobreproducción de élites. Para eso último faltan, como mínimo, la serie de posiciones disponibles y una comparación con períodos donde la brecha creció sin conflicto.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -260,7 +258,7 @@ Para construir series chilenas, la compilación de Díaz, Lüders y Wagner reún
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la misma ciudad, dos manuales.** Tomen dos censos chilenos, o dos tabulaciones ocupacionales cualesquiera separadas por al menos quince años, o bien construyan un par ficticio rotulado como tal. Elaboren: una tabla de correspondencia entre categorías de ambos, con las ambiguas marcadas; la tasa de ocupación por sexo bajo una definición estrecha y una amplia; una lista de tres fuentes que permitirían acotar las categorías ambiguas; la conclusión más fuerte que sobrevive a ambas definiciones, y la conclusión llamativa que no sobrevive. Añadan a la ficha demográfica de [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) la estructura ocupacional de su provincia en la fecha final, con la definición usada.
+**Taller: la misma ciudad, dos manuales.** Toma dos censos chilenos, o dos tabulaciones ocupacionales cualesquiera separadas por al menos quince años, o bien construye un par ficticio rotulado como tal. Elabora: una tabla de correspondencia entre categorías de ambos, con las ambiguas marcadas; la tasa de ocupación por sexo bajo una definición estrecha y una amplia; una lista de tres fuentes que permitirían acotar las categorías ambiguas; la conclusión más fuerte que sobrevive a ambas definiciones, y la conclusión llamativa que no sobrevive. Añade a la ficha demográfica de [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) la estructura ocupacional de tu provincia en la fecha final, con la definición usada. Si lo haces con otras personas, que cada una elija una definición distinta y comparen qué conclusiones sobreviven a todas.
 
 **Ejercicio 1 (básico).** En una localidad ficticia trabajan 80 personas, 20 buscan trabajo y 100 personas en edad de trabajar no participan. Calcula participación, ocupación y desocupación. Después supón que 10 desocupados dejan de buscar y recalcula.
 
@@ -331,7 +329,7 @@ Con $E=8\,000$, $U=1\,000$ y $k=700$: $s=1-\frac{1\,000\cdot 7\,300}{8\,000\cdot
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que debes explicarle a un amigo por qué una serie de empleo «dio un salto» en 1907 sin que pasara nada en la economía. Mide cuánto lo tienes claro contestando con tus palabras:
 
 1. Escribe la identidad que liga participación, ocupación y desocupación y construye un ejemplo en que la desocupación baje y la ocupación también.
 2. ¿Por qué el subregistro del trabajo femenino no puede corregirse con un factor único aplicado a toda la serie?

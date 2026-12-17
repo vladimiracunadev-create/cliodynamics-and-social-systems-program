@@ -11,7 +11,7 @@
 > **Bloque:** [B05 · Demografía y condiciones materiales](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — la aritmética de cohortes e inercia poblacional está establecida, pero la tesis de que un abultamiento juvenil eleva por sí mismo el riesgo de violencia política depende de la medida, del diseño y de condiciones intermedias en disputa.
 
-![Mapa de la clase C026](../../assets/diagramas/clases/C026.svg)
+![Tres pirámides de población esquemáticas de Chile: 1920, 1970 y años 2020.](../../assets/diagramas/clases/C026.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Antes de seguir, intenta escribir para cada frase qué comparación la pondría 
 
 ## 🎯 Propósito
 
-Dos sociedades con el mismo número de habitantes pueden ser mundos distintos. En una, cuatro de cada diez personas no han cumplido quince años, las escuelas se desbordan y cada año llega al mercado de trabajo una generación mayor que la anterior. En la otra, menos de dos de cada diez son niños, las pensiones dominan la discusión fiscal y cada generación que se jubila es más grande que la que la reemplaza. La población total no informa de nada de esto. La estructura por edades sí.
+Las tres frases del caso comparten una palabra, «jóvenes», y esconden una sola pregunta: ¿qué estás midiendo exactamente cuando hablas de edad? Una sociedad de mil personas con cuatrocientos niños y otra con doscientos veinte tienen el mismo tamaño y son mundos distintos. En la primera las escuelas se desbordan y cada año llega al empleo una generación mayor que la anterior; en la segunda la discusión fiscal gira en torno a las pensiones. El número total de habitantes no dice nada de esto. La estructura por edades, sí.
 
-Esta clase habilita una decisión de investigación precisa: **qué medida de la composición por edades corresponde a una hipótesis histórica dada, y qué se puede concluir de ella**. No es una decisión trivial. «Hay muchos jóvenes» puede significar que los jóvenes son una fracción alta de la población total, que son una fracción alta de los adultos, que su número absoluto crece deprisa o que una cohorte concreta es mayor que sus vecinas. Esas cuatro magnitudes pueden moverse en direcciones distintas en la misma década, y cada una se conecta con un mecanismo diferente: carga de cuidado, competencia política, demanda de empleo, congestión de cohorte.
+El problema práctico es que «hay muchos jóvenes» admite al menos cuatro lecturas: que son una fracción alta de la población total, que son una fracción alta de los adultos, que su número absoluto crece deprisa, o que una cohorte concreta es mayor que las vecinas. Las cuatro cifras pueden moverse en direcciones opuestas en la misma década, y cada una se conecta con un mecanismo distinto: carga de cuidado, competencia política, demanda de empleo, congestión en escuelas y oficinas. Elegir mal la medida es la forma más fácil de que un dato verdadero respalde una frase falsa.
 
-El caso conductor del bloque, la transición demográfica chilena, ofrece el escenario natural. La caída de la mortalidad antes que la de la fecundidad rejuveneció primero a la población y la envejeció después, y en el intervalo se abrió una ventana en la que la proporción de personas en edades laborales fue excepcionalmente alta. Al terminar la clase deberías poder dibujar esa secuencia, calcular sus indicadores básicos, detectar cuándo un censo histórico declara mal las edades y evaluar con sobriedad la frase «el conflicto se explica por el abultamiento juvenil».
+En esta clase aprenderás a elegir la medida que corresponde a una hipótesis histórica, a calcularla y a decir qué se puede concluir de ella. El caso del bloque, la transición chilena, te da el escenario: la mortalidad cayó antes que la fecundidad, la población rejuveneció primero y se envejeció después, y en el intervalo se abrió una ventana con muchas personas en edad de trabajar. Al terminar podrás dibujar esa secuencia, detectar un censo con edades mal declaradas y evaluar con sobriedad la frase «el conflicto se explica por el abultamiento juvenil».
 
 ## 📋 Resultados de aprendizaje
 
@@ -57,23 +57,23 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Cohorte.** Conjunto de personas que experimentan un mismo evento de origen en el mismo intervalo, por lo común nacer. Norman Ryder argumentó que la sucesión de cohortes es un motor del cambio social, porque cada una atraviesa las instituciones a una edad distinta cuando ocurren los acontecimientos (Ryder, 1965). *Definición operacional:* las personas nacidas entre 1950 y 1954 en un territorio definido. *Contraejemplo:* «la población de 20 a 24 años» no es una cohorte, es un grupo de edad; en 1970 y en 1980 lo componen personas completamente distintas.
+**Cohorte.** Es un grupo de personas que vivió el mismo acontecimiento de origen en el mismo período, casi siempre haber nacido en esos años: quienes nacieron en Chile entre 1950 y 1954 son una cohorte. Importa porque cada cohorte llega a las instituciones a una edad distinta cuando ocurren los grandes sucesos; Norman Ryder sostuvo por eso que el relevo de cohortes es un motor del cambio social (Ryder, 1965). No la confundas con un grupo de edad: «los de 20 a 24 años» es una casilla de la tabla, y en 1970 y en 1980 la ocupan personas completamente distintas.
 
-**Razón de dependencia demográfica.** Cociente entre la población en edades convencionalmente dependientes y la población en edades convencionalmente activas. *Definición operacional:* personas de 0 a 14 años más personas de 65 o más, divididas por personas de 15 a 64, por cien; se descompone en una parte juvenil y otra de vejez. *Contraejemplo:* interpretarla como el número de personas mantenidas por cada trabajador. En sociedades históricas muchos niños de diez años trabajaban y muchas personas de setenta no dejaban de hacerlo; la razón es una función de edades, ciega al empleo.
+**Razón de dependencia demográfica.** Es una forma de preguntar cuántas personas hay en edades en que se suele depender de otros por cada cien en edades en que se suele trabajar. Se calcula sumando los menores de 15 y los de 65 o más, dividiendo por los de 15 a 64 y multiplicando por cien, y se puede partir en una parte juvenil y otra de vejez. Fíjate en el «se suele»: la razón solo mira edades, no empleo. Un niño de diez años que trabajaba en el siglo XIX y una mujer de setenta que seguía cuidando y cultivando cuentan como dependientes, así que no es el número de personas mantenidas por cada trabajador.
 
-**Abultamiento juvenil.** Situación en que los jóvenes adultos representan una fracción inusualmente alta de la población de referencia. *Definición operacional:* debe declararse el intervalo de edad (por ejemplo, 15 a 24) y el denominador (población total o población de 15 años o más), además del criterio de «alto». *Contraejemplo:* calificar de abultamiento un aumento del *número* de jóvenes cuando la población entera crece al mismo ritmo. La cantidad sube y la proporción no se mueve.
+**Abultamiento juvenil.** Se dice que hay abultamiento cuando los jóvenes adultos pesan mucho en la población de referencia. Para que la expresión signifique algo tienes que decir qué edades cuentan (por ejemplo, 15 a 24), contra qué denominador (la población total o los mayores de 15) y a partir de cuándo es «mucho». Si no, es fácil confundirlo con que el *número* de jóvenes suba, lo que ocurre en cualquier población que crece, aunque su proporción no se mueva.
 
-**Inercia demográfica.** Tendencia de una población a seguir creciendo después de que su fecundidad ha caído al nivel de reemplazo, porque las generaciones que entran a las edades reproductivas son numerosas. El análisis clásico es de Nathan Keyfitz (Keyfitz, 1971). *Definición operacional:* razón entre la población a la que se converge, con fecundidad de reemplazo inmediata y sin migración, y la población inicial. *Contraejemplo:* atribuir el crecimiento de las dos décadas posteriores a una política de planificación familiar a un fracaso de la política, cuando parte de ese crecimiento ya estaba inscrito en la pirámide.
+**Inercia demográfica.** Es la tendencia de una población a seguir creciendo después de que la fecundidad bajó al nivel de reemplazo, simplemente porque las generaciones que están entrando a la edad de tener hijos son numerosas. Es como un tren que sigue avanzando después de cortar la tracción. Nathan Keyfitz la analizó con detalle (Keyfitz, 1971) y se puede medir comparando la población hacia la que se converge, si la fecundidad de reemplazo rigiera desde hoy y sin migración, con la población de partida. Sirve para no culpar a una política de planificación familiar por un crecimiento que ya estaba inscrito en la pirámide.
 
-**Bono o dividendo demográfico.** Posibilidad de un crecimiento mayor del producto por habitante durante el periodo en que la población en edad de trabajar crece más deprisa que la población total. *Definición operacional:* contribución aritmética del cambio en la proporción de personas de 15 a 64 años al cambio en el producto per cápita, manteniendo constantes empleo y productividad por trabajador. *Contraejemplo:* afirmar que un país «cobró» el bono porque su razón de dependencia cayó. La caída abre la posibilidad; que se realice depende de que esas personas encuentren trabajo productivo.
+**Bono o dividendo demográfico.** Es la oportunidad de que el producto por habitante crezca más mientras la población en edad de trabajar crece más rápido que la población total, de modo que hay más manos por cada boca. Aritméticamente es el aporte del cambio en la proporción de personas de 15 a 64 años al cambio del producto per cápita, suponiendo constantes el empleo y la productividad por trabajador. Que la razón de dependencia haya caído no significa que el país «cobró» el bono: la caída abre la posibilidad, y que se cumpla depende de que esas personas encuentren trabajo productivo.
 
-**Atracción por dígitos.** Concentración anómala de edades declaradas en números preferidos, habitualmente los terminados en 0 y 5. *Definición operacional:* el índice de Whipple compara la población que declara edades terminadas en 0 o 5, entre los 23 y los 62 años, con la quinta parte del total de esas edades, por cien; 100 indica ausencia de preferencia y 500, que todos declararon un múltiplo de cinco. *Contraejemplo:* un pico a los 40 años producido por una cohorte realmente grande no es atracción por dígitos, y se distingue porque se desplaza diez años en el censo siguiente.
+**Atracción por dígitos.** Ocurre cuando las edades declaradas se amontonan en ciertos números, sobre todo los terminados en 0 y en 5, porque la gente redondea cuando no sabe su edad con exactitud. El índice de Whipple la detecta: cuenta quiénes declaran edades terminadas en 0 o 5 entre los 23 y los 62 años y las compara con la quinta parte del total de esas edades, por cien. Un valor de 100 indica que no hay preferencia y uno de 500 que todos declararon un múltiplo de cinco. Ojo con confundirla con una cohorte grande: un pico a los 40 años que es real se desplaza diez años en el censo siguiente, y uno producido por redondeo se queda en el 40.
 
 ## 📖 Desarrollo
 
 ### Origen intelectual: de la tabla de vida a la política de las generaciones
 
-La idea de que la composición por edades tiene consecuencias propias llegó a la demografía por dos caminos. El primero es matemático. La teoría de poblaciones estables mostró que una población cerrada sometida durante suficiente tiempo a tasas de fecundidad y mortalidad constantes converge a una estructura por edades que depende de esas tasas y olvida la estructura inicial. De ese resultado salieron las tablas modelo, como las de Coale y Demeny, que permiten a los historiadores inferir niveles de mortalidad o de fecundidad a partir de información fragmentaria suponiendo una familia de patrones (Coale y Demeny, 1966). Es un recurso poderoso y circular si se olvida: la población reconstruida tendrá la forma que el modelo le presta.
+La idea de que la composición por edades tiene consecuencias propias llegó a la demografía por dos caminos. El primero es matemático. La teoría de poblaciones estables mostró que una población cerrada sometida durante suficiente tiempo a tasas de fecundidad y mortalidad constantes converge a una estructura por edades que depende de esas tasas y olvida la estructura inicial. De ese resultado salieron las tablas modelo, como las de Coale y Demeny, que permiten a los historiadores inferir niveles de mortalidad o de fecundidad a partir de información fragmentaria suponiendo una familia de patrones (Coale y Demeny, 1966). Es un recurso poderoso, y circular si se olvida: la población reconstruida tendrá la forma que el modelo le presta, igual que un traje a medida tiene la forma del maniquí.
 
 El segundo camino es sociológico e histórico. Si las personas se forman políticamente en la juventud y si los puestos, las tierras y los matrimonios se reparten por turnos generacionales, entonces el tamaño relativo de una cohorte importa para lo que esa cohorte puede conseguir. Jack Goldstone incorporó esta intuición a su teoría estructural-demográfica de las revoluciones modernas tempranas: el crecimiento de la población elevaba la proporción de jóvenes, deprimía salarios reales, llenaba las ciudades y multiplicaba a los aspirantes a posiciones de élite, de manera que la juventud era uno de los canales por los cuales la demografía llegaba a la crisis estatal (Goldstone, 1991). El desarrollo completo de esa teoría ocupa [B08](../B08-teoria-estructural-demografica/README.md).
 
@@ -81,31 +81,31 @@ Es importante notar la arquitectura del argumento de Goldstone, porque sus versi
 
 ### Mecanismo: cómo se construye y se desplaza un abultamiento
 
-Un abultamiento juvenil es un fenómeno con retardo. Supón que la mortalidad infantil cae con fuerza mientras la fecundidad se mantiene. De inmediato aumenta la proporción de niños. Quince o veinte años después, esos supervivientes engrosan los grupos de jóvenes adultos. Si entretanto la fecundidad ha comenzado a bajar, la proporción de jóvenes entre los *adultos* puede alcanzar su máximo y después caer, mientras la razón de dependencia total disminuye. El diagrama ordena la secuencia y los puntos en que cada hipótesis se engancha.
+Un abultamiento juvenil es un fenómeno con retardo. Supón que la mortalidad infantil cae con fuerza mientras la fecundidad se mantiene. De inmediato aumenta la proporción de niños. Quince o veinte años después, esos supervivientes engrosan los grupos de jóvenes adultos. Si entretanto la fecundidad ha comenzado a bajar, la proporción de jóvenes entre los *adultos* puede alcanzar su máximo y después caer, mientras la razón de dependencia total disminuye. El diagrama ordena la secuencia y muestra en qué puntos se engancha cada hipótesis. Léelo de arriba abajo, como una cadena de causas: cada rombo es una pregunta cuya respuesta decide por qué rama sigue la historia.
 
 ```mermaid
 flowchart TD
-    A[Cae la mortalidad infantil] --> B[Se ensancha la base de la piramide]
-    B --> C[Sube la dependencia juvenil]
-    B --> D[Quince a veinte anios despues crecen las cohortes de jovenes]
-    D --> E[Sube la demanda de educacion y empleo]
-    E --> F{Capacidad de absorcion}
-    F -->|Alta| G[Bono demografico]
-    F -->|Baja| H[Congestion de cohorte y agravios]
-    H --> I{Oportunidad politica y organizacion}
-    I -->|Presentes| J[Mayor riesgo de movilizacion]
-    I -->|Ausentes| K[Emigracion, informalidad o postergacion]
-    L[Cae la fecundidad] --> M[Se contrae la base]
-    M --> N[Envejecimiento posterior]
+    A["Cae la mortalidad infantil"] --> B["Se ensancha la base de la pirámide"]
+    B --> C["Sube la dependencia juvenil"]
+    B --> D["Quince a veinte años después crecen las cohortes de jóvenes"]
+    D --> E["Sube la demanda de educación y empleo"]
+    E --> F{"Capacidad de absorción"}
+    F -->|"Alta"| G["Bono demográfico"]
+    F -->|"Baja"| H["Congestión de cohorte y agravios"]
+    H --> I{"Oportunidad política y organización"}
+    I -->|"Presentes"| J["Mayor riesgo de movilización"]
+    I -->|"Ausentes"| K["Emigración, informalidad o postergación"]
+    L["Cae la fecundidad"] --> M["Se contrae la base"]
+    M --> N["Envejecimiento posterior"]
 ```
 
-Obsérvese cuántas bifurcaciones separan `A` de `J`. La hipótesis que va del abultamiento a la violencia atraviesa al menos dos condiciones: una sobre la capacidad de la economía y del sistema educativo para absorber a la cohorte, y otra sobre la oportunidad política. Un diseño que correlacione `D` con `J` omitiendo `F` e `I` estima un promedio sobre contextos donde el mecanismo está encendido y apagado.
+Fíjate en cuántas bifurcaciones separan `A` de `J`. La hipótesis que va del abultamiento a la violencia atraviesa al menos dos condiciones: una sobre la capacidad de la economía y del sistema educativo para absorber a la cohorte, y otra sobre la oportunidad política. Un diseño que correlacione `D` con `J` omitiendo `F` e `I` estima un promedio sobre contextos donde el mecanismo está encendido y apagado.
 
 ### Medición: denominadores, cohortes y edades mal declaradas
 
-El primer problema de medición es el denominador. Henrik Urdal, en uno de los estudios comparativos más citados sobre el tema, mide el abultamiento como la proporción de personas de 15 a 24 años *respecto de la población de 15 años o más*, argumentando que lo relevante es el peso de los jóvenes dentro de la población adulta (Urdal, 2006). La decisión tiene consecuencias. Con la población total como denominador, un país de fecundidad muy alta puede mostrar una proporción juvenil modesta, porque el denominador está lleno de niños. El ejemplo trabajado muestra dos poblaciones con idéntica proporción de jóvenes sobre el total y proporciones claramente distintas sobre los adultos.
+Retomemos las cuatro lecturas de «hay muchos jóvenes». El primer problema de medición es el denominador. Henrik Urdal, en uno de los estudios comparativos más citados sobre el tema, mide el abultamiento como la proporción de personas de 15 a 24 años *respecto de la población de 15 años o más*, argumentando que lo relevante es el peso de los jóvenes dentro de la población adulta (Urdal, 2006). La decisión tiene consecuencias. Con la población total como denominador, un país de fecundidad muy alta puede mostrar una proporción juvenil modesta, porque el denominador está lleno de niños. El ejemplo trabajado muestra dos poblaciones con idéntica proporción de jóvenes sobre el total y proporciones claramente distintas sobre los adultos.
 
-El segundo problema es la edad misma. En gran parte del pasado, muchas personas no conocían su edad con exactitud o no tenían razones para declararla con precisión. Las pirámides de censos históricos muestran dientes de sierra en 30, 40, 50 y 60 años. Esa imperfección se ha convertido en fuente: A'Hearn, Baten y Crayen argumentan que la intensidad de la atracción por dígitos es un indicador útil de competencias numéricas básicas y la relacionan con otras medidas de capital humano en series de larga duración (A'Hearn, Baten y Crayen, 2009). Para el demógrafo, en cambio, es primero un error que puede mover personas a través de los límites de un grupo de edad. Si quienes tienen 27 o 28 años tienden a declarar 25 o 30, los grupos 15–24 y 25–34 cambian de tamaño sin que haya cambiado nada real.
+El segundo problema es la edad misma. En gran parte del pasado, muchas personas no conocían su edad con exactitud o no tenían razones para declararla con precisión. Las pirámides de censos históricos muestran dientes de sierra en 30, 40, 50 y 60 años. Esa imperfección se ha convertido en fuente: A'Hearn, Baten y Crayen argumentan que la intensidad de la atracción por dígitos es un indicador útil de competencias numéricas básicas y la relacionan con otras medidas de capital humano en series de larga duración (A'Hearn, Baten y Crayen, 2009). Para el demógrafo, en cambio, es primero un error que puede pasar personas de un grupo de edad a otro. Si quienes tienen 27 o 28 años tienden a declarar 25 o 30, los grupos 15–24 y 25–34 cambian de tamaño sin que haya cambiado nada real.
 
 El tercer problema es la omisión diferencial por edad y sexo. Los hombres jóvenes, que son exactamente el grupo de interés para la hipótesis del conflicto, pueden estar subenumerados porque se mueven, porque evitan la conscripción o porque no tienen domicilio estable. Y pueden estar sobrerrepresentados localmente en campamentos mineros, puertos o guarniciones. Una provincia salitrera con muchos hombres jóvenes tiene un abultamiento producido por migración laboral, cuyo significado causal es el inverso: llegaron *porque* había empleo.
 
@@ -125,7 +125,7 @@ La explicación rival más fuerte, por su parte, sostiene que la variable operat
 
 ### Frontera: edad, período, cohorte y la medida de la vejez
 
-Dos debates muestran dónde se trabaja hoy. El primero es el problema de identificación edad-período-cohorte. Si una generación vota distinto, ¿es porque es joven (edad), porque vive en esta década (período) o porque se formó en otra (cohorte)? Como cohorte es igual a período menos edad, los tres efectos lineales no pueden separarse sin un supuesto adicional. Ningún tamaño de muestra lo arregla: es una dependencia exacta entre variables. Cualquier afirmación del tipo «la generación que creció bajo la dictadura es más» tal o cual debe revelar qué restricción impuso para poder decirlo.
+Dos debates muestran dónde se trabaja hoy. El primero es el problema de identificación edad-período-cohorte. Si una generación vota distinto, ¿es porque es joven (edad), porque vive en esta década (período) o porque se formó en otra (cohorte)? Como el año de nacimiento es igual al año del censo menos la edad (cohorte igual a período menos edad), los tres efectos lineales no pueden separarse sin un supuesto adicional. Es como querer repartir una cuenta entre tres personas sabiendo solo que cada una pagó lo que las otras dos no. Ningún tamaño de muestra lo arregla: es una dependencia exacta entre variables. Quien afirme que «la generación que creció bajo la dictadura es más» tal o cual cosa debe decir qué restricción impuso para poder afirmarlo.
 
 El segundo debate es qué cuenta como viejo. La razón de dependencia de vejez usa un umbral fijo de 65 años, pero tener 65 en una población donde a esa edad quedan diez años de vida no equivale a tenerlos donde quedan veinte. Sanderson y Scherbov propusieron medir el envejecimiento con la esperanza de vida restante y mostraron que, según esa métrica, una población puede envejecer en edad cronológica y al mismo tiempo aumentar sus años promedio por vivir (Sanderson y Scherbov, 2005). Para la historia comparada la lección es general: un umbral constante puede medir cosas distintas en siglos distintos.
 
@@ -133,7 +133,7 @@ Finalmente, la literatura sobre el dividendo demográfico ha conectado estructur
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C026](../../assets/diagramas/clases/C026-ejemplo.svg)
+![Barras de composición por edades de Aurora y Boreal: 20 % de jóvenes sobre el total en ambas, 33 % y 26 % sobre los adultos.](../../assets/diagramas/clases/C026-ejemplo.svg)
 
 Compararemos dos poblaciones **ficticias** de mil habitantes cada una. Aurora está al comienzo de su transición; Boreal lleva tres décadas de descenso de la fecundidad. Todas las cifras son inventadas.
 
@@ -236,17 +236,15 @@ Como extensión, haz que solo redondeen los varones que temen la conscripción y
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** la aritmética. La estructura por edades de una población es el resultado acumulado de su fecundidad, mortalidad y migración pasadas; tiene inercia; condiciona cuántas personas entrarán a la escuela, al trabajo y a la jubilación en las décadas siguientes, y modifica cualquier tasa bruta. Sostiene también que Chile y gran parte de América Latina pasaron, en aproximadamente medio siglo, de poblaciones muy jóvenes a poblaciones en envejecimiento.
+Lo más seguro es la aritmética. La estructura por edades de una población es el resultado acumulado de su fecundidad, su mortalidad y su migración pasadas; tiene inercia, condiciona cuántas personas entrarán a la escuela, al trabajo y a la jubilación en las décadas siguientes y modifica cualquier tasa bruta. También está bien establecido que Chile y buena parte de América Latina pasaron en cerca de medio siglo de poblaciones muy jóvenes a poblaciones que envejecen.
 
-**Sostiene moderadamente** que una proporción alta de población en edades laborales amplía la capacidad potencial de crecimiento del producto por habitante. El componente contable es seguro. La magnitud atribuible a la demografía en episodios concretos, como el del este asiático, depende de la especificación y de cómo se trate la endogeneidad, porque la propia fecundidad responde al crecimiento económico.
+Con menos firmeza se sostiene que una proporción alta de población en edades laborales amplía el potencial de crecimiento del producto por habitante. La parte contable no admite dudas. Lo que se discute es cuánto del crecimiento de un episodio concreto, como el del este de Asia, se debe a la demografía, porque depende de la especificación y de cómo se trate la endogeneidad: la propia fecundidad responde al crecimiento económico, de modo que causa y efecto se entrelazan.
 
-**Es materia de debate** el efecto del abultamiento juvenil sobre la violencia política. Hay asociaciones publicadas en paneles internacionales, con un marco teórico razonable y evidencia de que ciertas condiciones las modulan. Hay también problemas de confusión, de medición del denominador, de causalidad inversa y de dependencia respecto del tipo de conflicto y del periodo. La formulación defendible es que una cohorte joven numerosa *puede* elevar el riesgo en combinación con bloqueos laborales o políticos, y que su magnitud como efecto aislado no está establecida.
+Donde de verdad hay disputa es en el efecto del abultamiento juvenil sobre la violencia política. Hay asociaciones publicadas en paneles internacionales, un marco teórico razonable y evidencia de que ciertas condiciones las modulan. Hay también problemas de confusión, de medición del denominador, de causalidad inversa y de dependencia del tipo de conflicto y del período. Lo defendible es que una cohorte joven numerosa *puede* elevar el riesgo cuando se combina con bloqueos laborales o políticos, y que su magnitud como efecto aislado no está establecida. Se discute también cómo medir el envejecimiento para comparar épocas, y qué restricciones son aceptables para separar efectos de edad, período y cohorte.
 
-**Es materia de debate**, asimismo, cómo medir el envejecimiento para comparar épocas, y qué restricciones son aceptables para separar efectos de edad, período y cohorte.
+Lo que no se puede decir con estos datos es que una pirámide permita pronosticar un estallido; que una protesta protagonizada por jóvenes haya sido causada por la proporción de jóvenes; que la razón de dependencia mida cuántas personas viven del trabajo de otras; ni que el envejecimiento implique por sí mismo decadencia económica o política. Tampoco vale la inferencia inversa, frecuente en el ensayo público, de que una sociedad envejecida es inmune a crisis graves.
 
-**No sostiene** que se pueda pronosticar un estallido a partir de una pirámide; que una protesta protagonizada por jóvenes haya sido causada por la proporción de jóvenes; que una razón de dependencia mida cuántas personas viven del trabajo de otras; ni que el envejecimiento implique por sí mismo decadencia económica o política. Tampoco sostiene la inferencia inversa, frecuente en el ensayo público, de que una sociedad envejecida es inmune a crisis graves.
-
-Para graduar una afirmación propia conviene hacerse tres preguntas en orden. ¿Sobrevive si cambio el denominador? ¿Sobrevive si comparo con sociedades de la misma pirámide donde el resultado no ocurrió? ¿Sobrevive si el mecanismo intermedio que propongo (empleo, educación, bloqueo político) se mide directamente? Una frase que pasa la primera y no se ha sometido a las otras dos es una hipótesis.
+Para graduar una afirmación propia, hazte tres preguntas en orden. ¿Sobrevive si cambio el denominador? ¿Sobrevive si la comparo con sociedades de la misma pirámide donde el resultado no ocurrió? ¿Sobrevive si el mecanismo intermedio que propongo (empleo, educación, bloqueo político) se mide directamente? Una frase que pasa la primera y no se ha sometido a las otras dos es una hipótesis.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -258,7 +256,7 @@ Hay tres precauciones regionales. La primera es la heterogeneidad interna: la pi
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): auditar una frase generacional.** Cada grupo elige una afirmación publicada o construida sobre un episodio chileno o latinoamericano que invoque la juventud o el envejecimiento como causa. El producto es un informe de dos páginas con: la afirmación reescrita como hipótesis con unidad, horizonte y resultado; la medida de estructura por edades que corresponde a su mecanismo, con denominador justificado; el cálculo de esa medida en dos censos; un caso de comparación con pirámide parecida y resultado distinto; la explicación rival más fuerte, y una frase final que diga qué se puede sostener. Agreguen a la ficha demográfica iniciada en [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) la pirámide de su provincia en ambas fechas.
+**Taller: auditar una frase generacional.** Elige una afirmación publicada o construida sobre un episodio chileno o latinoamericano que invoque la juventud o el envejecimiento como causa. El producto es un informe de dos páginas con: la afirmación reescrita como hipótesis con unidad, horizonte y resultado; la medida de estructura por edades que corresponde a su mecanismo, con denominador justificado; el cálculo de esa medida en dos censos; un caso de comparación con pirámide parecida y resultado distinto; la explicación rival más fuerte, y una frase final que diga qué se puede sostener. Agrega a la ficha demográfica iniciada en [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) la pirámide de tu provincia en ambas fechas. Si lo haces con otras personas, elijan cada una una frase distinta y compárenlas al final: ¿qué medida de edad terminó pareciendo la adecuada en cada caso?
 
 **Ejercicio 1 (básico).** Una población ficticia tiene 20.000 menores de 15 años, 50.000 personas de 15 a 64 y 10.000 de 65 o más. Calcula la razón de dependencia total y sus dos componentes. Repite con 60.000 personas de 15 a 64.
 
@@ -321,7 +319,7 @@ Riesgo con abultamiento: $16/200=8\,\%$. Sin abultamiento: $24/800=3\,\%$. Riesg
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que alguien te dice «Chile era un país joven y por eso hubo tanta movilización». Antes de responderle, comprueba qué puedes decir con lo que aprendiste y escribe tus respuestas con tus palabras:
 
 1. ¿Por qué una caída de la mortalidad infantil rejuvenece a una población en vez de envejecerla?
 2. ¿Qué mecanismo justificaría usar la población adulta como denominador del abultamiento juvenil, y cuál justificaría usar el número absoluto de jóvenes?

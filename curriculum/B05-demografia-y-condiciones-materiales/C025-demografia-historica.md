@@ -11,7 +11,7 @@
 > **Bloque:** [B05 · Demografía y condiciones materiales](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — la contabilidad de la población es exacta y la existencia de una transición demográfica está fuera de duda, pero sus causas, su cronología fina y muchas de sus cifras históricas dependen de fuentes incompletas y de modelos en disputa.
 
-![Mapa de la clase C025](../../assets/diagramas/clases/C025.svg)
+![La población como un estanque: entran nacimientos e inmigrantes, salen muertes y emigrantes, y el censo solo mide el nivel.](../../assets/diagramas/clases/C025.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,11 +37,11 @@ Antes de continuar, escribe en una hoja qué documentos pedirías para poder sos
 
 ## 🎯 Propósito
 
-Casi toda explicación histórica de una crisis contiene, en alguna parte, una frase demográfica. Se dice que había demasiada gente para la tierra disponible, que la población se derrumbó, que los campos se vaciaron, que el norte absorbió a los trabajadores del centro, que la caída de la mortalidad desató un crecimiento que las instituciones no pudieron acomodar. Esas frases suelen llegar con la autoridad de lo evidente, y sin embargo cada una es una afirmación cuantitativa sobre nacimientos, muertes o desplazamientos que alguien tuvo que registrar, que alguien pudo registrar mal y que, con frecuencia, nadie registró.
+Volvamos a tu borrador: «creció lentamente, lo que refleja la altísima mortalidad». Esta clase trata de por qué esa frase no se puede sostener con lo que tienes en la mano, y de qué hacer en cambio. Con dos censos conoces cuánta gente había en dos fechas. Lo que pasó entre medio, cuántos nacieron, cuántos murieron, cuántos llegaron y cuántos se fueron, lo tienes a medias o no lo tienes, y la tentación es rellenar el hueco con la historia que más te gusta.
 
-La decisión de investigación que esta clase habilita es la siguiente: **ante dos recuentos de población separados en el tiempo, decidir qué se puede afirmar sobre lo que ocurrió entre ellos y con qué margen**. La herramienta central es vieja y austera: la ecuación compensadora, que dice que el cambio en el número de habitantes es igual a los nacimientos menos las defunciones más la inmigración menos la emigración. Por ser una identidad contable no puede ser falsa. Lo que sí puede ser falso es cada uno de los números que se le ponen dentro, y el arte consiste en saber hacia dónde viaja el error cuando uno de ellos se calcula por diferencia.
+Para no rellenarlo a ciegas vas a usar una herramienta vieja y austera, la **ecuación compensadora**: la población final es la inicial más los nacimientos, menos las defunciones, más los que llegan, menos los que se van. No es una teoría, así que no puede ser falsa. Lo que sí puede ser falso es cada número que le pones dentro, sobre todo el que calculas por resta. Aprenderás a ver hacia dónde viaja el error cuando un término se obtiene así, y a escribir una conclusión que diga qué se contó, qué se corrigió y qué se dedujo.
 
-El caso conductor de todo el bloque es la transición demográfica chilena desde el siglo XIX: el paso desde un régimen de natalidad y mortalidad altas hasta otro en que ambas son bajas. En esta primera clase construiremos el vocabulario y la contabilidad con los que ese proceso puede describirse; las cinco siguientes le agregarán edades, ciudades, enfermedad, trabajo y migración. Al terminar deberías poder leer una frase como «la población creció por la caída de la mortalidad» y preguntar, con precisión, qué tres tablas harían falta para creerla.
+Ese es también el primer paso del caso que acompaña todo el bloque, la transición demográfica chilena desde el siglo XIX, el paso de natalidad y mortalidad altas a ambas bajas. Aquí construyes el vocabulario y la contabilidad; las cinco clases siguientes le agregan edades, ciudades, enfermedad, trabajo y migración. Al terminar, cuando alguien escriba «la población creció porque cayó la mortalidad», sabrás qué tablas pedirle antes de creerle.
 
 ## 📋 Resultados de aprendizaje
 
@@ -59,23 +59,23 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Stock y flujo.** Un stock es una cantidad en un instante; un flujo es una cantidad acumulada durante un intervalo. *Definición operacional:* la población censada el día de referencia es un stock con unidad «personas»; los nacimientos de 1910 son un flujo con unidad «personas por año». Solo pueden sumarse flujos referidos al mismo intervalo y al mismo territorio. *Contraejemplo:* restar de la población de fines de 1920 las defunciones ocurridas en el año calendario 1918 en un territorio que después cambió de límites mezcla fecha, intervalo y espacio; la operación es aritméticamente posible y demográficamente vacía.
+**Stock y flujo.** Piensa en una bañera: el agua que hay en ella en este momento es un stock, y el agua que entra por la llave durante una hora es un flujo. En demografía, la población censada el día de referencia es un stock (se mide en «personas»), y los nacimientos de 1910 son un flujo (se miden en «personas por año»). La regla práctica es que solo se suman flujos del mismo intervalo y del mismo territorio. Si a la población de fines de 1920 le restas las muertes del año calendario 1918 en un territorio que después cambió de límites, la cuenta es posible en la aritmética y no significa nada.
 
-**Ecuación compensadora.** Es la identidad que vincula dos stocks con los flujos intermedios. *Definición operacional:*
+**Ecuación compensadora.** Es la cuenta que une dos fotos de una población con lo que ocurrió entre ellas:
 
 $$
 P_{t+n}=P_t+B_{t,t+n}-D_{t,t+n}+I_{t,t+n}-E_{t,t+n},
 $$
 
-donde $B$ son nacimientos, $D$ defunciones, $I$ inmigración y $E$ emigración, todos referidos a la misma población y al mismo intervalo. *Contraejemplo:* que la ecuación cierre con exactitud no valida ningún dato si uno de los términos se obtuvo despejándola. Un saldo migratorio calculado por residuo hará que la cuenta cierre siempre, incluso con un censo falsificado.
+donde $P$ es la población, $B$ los nacimientos, $D$ las defunciones, $I$ la inmigración y $E$ la emigración, todos del mismo territorio y del mismo intervalo de $n$ años. Es como el saldo de una cuenta corriente: abonos, cargos y saldo final. Su trampa es que *siempre cierra* si uno de los términos se calcula despejándolo. Un saldo migratorio obtenido por resta hará que la cuenta calce incluso con un censo falsificado, de modo que el cierre no prueba que los datos sean buenos.
 
-**Tasa bruta.** Es el cociente entre un flujo anual y la población expuesta, habitualmente multiplicado por mil. *Definición operacional:* la tasa bruta de natalidad divide los nacidos vivos del año por la población a mitad de año. *Contraejemplo:* comparar la tasa bruta de mortalidad de una población joven con la de una población envejecida y concluir que la segunda tiene peor salud. La tasa bruta mezcla el riesgo de morir a cada edad con la proporción de personas que hay en cada edad.
+**Tasa bruta.** Es un flujo anual dividido por la población que estaba expuesta a él, casi siempre multiplicado por mil. La tasa bruta de natalidad, por ejemplo, es los nacidos vivos del año divididos por la población a mitad de año. Sirve para comparar poblaciones de distinto tamaño, y engaña cuando comparas poblaciones de distinta edad: una ciudad joven tendrá una tasa bruta de mortalidad baja y una ciudad envejecida una alta aunque la salud sea idéntica, porque la tasa mezcla el riesgo de morir a cada edad con cuánta gente hay en cada edad.
 
-**Período y cohorte.** Una medida de período resume lo ocurrido en un intervalo calendario a personas de generaciones distintas; una medida de cohorte sigue a quienes comparten un evento de origen, por lo general el nacimiento. *Definición operacional:* la tasa global de fecundidad de 1960 suma tasas por edad observadas ese año; la descendencia final de las mujeres nacidas en 1930 suma los hijos que esas mujeres tuvieron a lo largo de su vida. *Contraejemplo:* leer una caída brusca de la fecundidad de período como evidencia de que las mujeres decidieron tener menos hijos en total, cuando puede deberse en parte a que los están teniendo más tarde.
+**Período y cohorte.** Hay dos maneras de resumir la fecundidad o la mortalidad. La medida de período toma un año calendario y junta a personas de generaciones distintas: la tasa global de fecundidad de 1960 suma lo que mujeres de todas las edades tuvieron ese año. La medida de cohorte sigue a un grupo que comparte un origen, normalmente el año de nacimiento: la descendencia final de las mujeres nacidas en 1930 cuenta los hijos que ellas tuvieron en toda su vida. Si la fecundidad de período cae de golpe, no concluyas de inmediato que las mujeres decidieron tener menos hijos; pueden estar teniéndolos más tarde, y entonces la cohorte terminará con más de lo que el año sugería.
 
-**Cobertura.** Es la fracción de los eventos o personas del universo que la fuente efectivamente registra. *Definición operacional:* si $c$ es la cobertura y $R$ el número registrado, el número verdadero se aproxima por $R/c$. *Contraejemplo:* aplicar una cobertura nacional a una provincia rural alejada. La omisión no se reparte de manera uniforme: suele ser mayor entre recién nacidos que mueren pronto, poblaciones móviles, habitantes de zonas aisladas y grupos con razones para evitar al Estado.
+**Cobertura.** Es qué fracción de los eventos o de las personas reales aparece de verdad en la fuente. Si se registraron 58.000 nacimientos y la cobertura era del 80 %, los nacimientos verdaderos fueron cerca de $58\,000/0{,}80$, o sea 72.500. Se confunde con el error aleatorio, pero no lo es: la omisión no se reparte pareja. Falta más en los recién nacidos que mueren a los pocos días, en la población que se mueve, en las zonas aisladas y en los grupos con razones para evitar al Estado, de modo que aplicar la cobertura nacional a una provincia rural remota es una apuesta.
 
-**Transición demográfica.** Es el paso histórico desde niveles altos de natalidad y mortalidad hacia niveles bajos de ambas, con un periodo intermedio de crecimiento acelerado porque la mortalidad suele caer antes. *Definición operacional:* se identifica con series de tasas, idealmente corregidas, que muestran un descenso sostenido de ambos componentes. *Contraejemplo:* una caída temporal de la natalidad durante una guerra o una depresión no es el inicio de la transición, aunque en una serie corta se le parezca.
+**Transición demográfica.** Es el paso, a lo largo de la historia, de una sociedad con natalidad y mortalidad altas a otra con ambas bajas. Como la mortalidad suele caer antes, hay un período intermedio en que nacen muchos más de los que mueren y la población crece rápido. Se reconoce en series de tasas, idealmente corregidas, que muestran un descenso sostenido de las dos. No toda caída cuenta: la natalidad baja durante una guerra o una depresión y luego se recupera, y en una serie corta eso se parece al comienzo de la transición sin serlo.
 
 ## 📖 Desarrollo
 
@@ -95,32 +95,32 @@ Como descripción de largo plazo, el esquema ha resistido notablemente bien. Pr�
 
 Como teoría causal, su estado es más modesto. El Proyecto de Princeton sobre la fecundidad europea, resumido por Coale y Watkins, encontró que la caída de la fecundidad marital comenzó en provincias con niveles muy distintos de urbanización, ingreso y mortalidad infantil, y que la lengua, la región y la cercanía cultural predecían el calendario de manera difícil de conciliar con un modelo de puro ajuste económico (Coale y Watkins, 1986). Francia inició su descenso antes que una Inglaterra más industrializada. Dudley Kirk, haciendo balance de medio siglo de debate, concluye que la teoría conserva valor como marco general mientras que ninguna variable aislada ha funcionado como umbral universal (Kirk, 1996).
 
-Conviene separar, entonces, tres afirmaciones que suelen viajar juntas. La primera: *ocurrió* un doble descenso. Es robusta. La segunda: la mortalidad *tendió a caer antes* que la fecundidad. Es cierta en muchos casos, con excepciones y con problemas de medición justo en el tramo inicial. La tercera: la caída de la mortalidad *causó* la de la fecundidad, por un mecanismo identificable y general. Es materia de debate. Un estudiante que cita «la transición demográfica» como explicación está usando la primera para dar autoridad a la tercera.
+Conviene separar, entonces, tres afirmaciones que suelen viajar juntas. La primera: *ocurrió* un doble descenso. Es robusta. La segunda: la mortalidad *tendió a caer antes* que la fecundidad. Es cierta en muchos casos, con excepciones y con problemas de medición justo en el tramo inicial. La tercera: la caída de la mortalidad *causó* la de la fecundidad, por un mecanismo identificable y general. Es materia de debate. Quien cita «la transición demográfica» como explicación está usando la primera afirmación, que es sólida, para darle autoridad a la tercera, que no lo es.
 
 ### Mecanismo: la contabilidad como disciplina
 
 La ecuación compensadora tiene una virtud que las teorías no tienen: obliga a que las historias sumen. Si alguien afirma que un valle perdió la mitad de sus habitantes en veinte años por emigración, la ecuación pregunta cuántas personas en edad de partir había, adónde llegaron y si los registros de destino muestran a esa gente. Si alguien atribuye un salto de población a una política sanitaria, la ecuación pregunta si el número de muertes evitadas alcanza para producir el salto.
 
-El diagrama siguiente muestra la cadena desde los hechos hasta la cifra publicada y señala los puntos donde entra error.
+Antes de seguir, mira el recorrido que hace un dato desde que ocurre hasta que aparece en una tabla publicada. El diagrama siguiente lo muestra y señala los puntos donde entra error: el registro deja pasar algunos eventos, el censo olvida a algunas personas, y lo que queda como «migración» es solo lo que sobra al final.
 
 ```mermaid
 flowchart TD
-    A[Nacimientos, muertes y traslados ocurridos] --> B[Eventos registrados]
-    A --> C[Personas presentes el dia censal]
-    C --> D[Personas censadas]
-    B --> E[Correccion por cobertura registral]
-    D --> F[Correccion por cobertura censal]
-    E --> G[Crecimiento natural estimado]
-    F --> H[Cambio intercensal estimado]
-    G --> I{Saldo migratorio por residuo}
+    A["Nacimientos, muertes y traslados ocurridos"] --> B["Eventos registrados"]
+    A --> C["Personas presentes el día del censo"]
+    C --> D["Personas censadas"]
+    B --> E["Corrección por cobertura del registro"]
+    D --> F["Corrección por cobertura del censo"]
+    E --> G["Crecimiento natural estimado"]
+    F --> H["Cambio entre censos estimado"]
+    G --> I{"Saldo migratorio por residuo"}
     H --> I
-    I --> J[Saldo aparente que absorbe todos los errores]
-    K[Fuente migratoria independiente] --> L[Contraste del residuo]
+    I --> J["Saldo aparente que absorbe todos los errores"]
+    K["Fuente migratoria independiente"] --> L["Contraste del residuo"]
     J --> L
-    L --> M[Conclusion con rango y supuestos]
+    L --> M["Conclusión con rango y supuestos"]
 ```
 
-El nodo que merece atención es `J`. Cuando la migración se calcula por diferencia, recibe la suma de los errores de todos los demás términos. Si se omitió el 15 % de los nacimientos, el crecimiento natural parece menor y la emigración parece menor o la inmigración mayor. Si el segundo censo omitió más personas que el primero, aparece una emigración que nunca existió. Un residuo es, por construcción, el lugar donde va a vivir la ignorancia.
+El nodo que merece atención es `J`, el saldo aparente. Cuando la migración se calcula por diferencia, recibe la suma de los errores de todos los demás términos. Si se omitió el 15 % de los nacimientos, el crecimiento natural parece menor y la emigración parece menor o la inmigración mayor. Si el segundo censo omitió más personas que el primero, aparece una emigración que nunca existió. Un residuo es, por construcción, el lugar donde va a vivir la ignorancia.
 
 La regla práctica se deduce sola. Si $M$ es el saldo migratorio y $N=B-D$ el crecimiento natural,
 
@@ -132,15 +132,15 @@ de modo que cualquier error en $\widehat{N}$ se traslada a $\widehat{M}$ con sig
 
 ### Medición: tasas de crecimiento y medidas que resisten
 
-La medida más usada para comparar intervalos de distinta longitud es la tasa media anual de crecimiento exponencial:
+Si un censo da 120.000 personas y otro, trece años después, 135.000, ¿cuánto creció la población «por año»? Para comparar intervalos de distinta longitud se usa la tasa media anual de crecimiento exponencial, que supone que la población crece cada año un mismo porcentaje sobre la del año anterior (el $\ln$ es el logaritmo natural, que deshace la exponencial que vimos en [C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md)):
 
 $$
 r=\frac{1}{n}\ln\left(\frac{P_{t+n}}{P_t}\right).
 $$
 
-De ella se deduce el tiempo de duplicación, $\ln 2 / r$. Dos advertencias. La primera es que $r$ es un resumen entre extremos y es ciega a lo que ocurrió en medio: una población que creció con fuerza diez años y cayó en una epidemia los tres últimos puede tener la misma $r$ que otra de crecimiento parejo. La segunda es que $r$ es muy sensible a la comparabilidad de los dos extremos. En un intervalo de diez años, una diferencia de tres puntos porcentuales en la cobertura de ambos censos altera la tasa anual en unas tres décimas de punto, lo que puede ser la tercera parte del crecimiento medido.
+De ella se deduce el tiempo de duplicación, $\ln 2 / r$, es decir, cuántos años tardaría la población en duplicarse si siguiera creciendo a ese ritmo. Dos advertencias. La primera es que $r$ es un resumen entre extremos y es ciega a lo que ocurrió en medio: una población que creció con fuerza diez años y cayó en una epidemia los tres últimos puede tener la misma $r$ que otra de crecimiento parejo. La segunda es que $r$ es muy sensible a la comparabilidad de los dos extremos. En un intervalo de diez años, una diferencia de tres puntos porcentuales en la cobertura de ambos censos altera la tasa anual en unas tres décimas de punto, lo que puede ser la tercera parte del crecimiento medido.
 
-Para la mortalidad, la medida que más conviene conocer es la esperanza de vida al nacer, que se obtiene de una tabla de vida y no depende de la estructura por edades de la población observada. Para la fecundidad, la tasa global de fecundidad, que suma tasas específicas por edad. El manual de Preston, Heuveline y Guillot desarrolla ambas con sus supuestos y es la referencia técnica de este bloque (Preston, Heuveline y Guillot, 2001). La trampa compartida es leer una medida de período como biografía: una esperanza de vida de 30 años en una población histórica no significa que la gente envejeciera a los 30, sino que la mortalidad de los primeros años de vida arrastra el promedio hacia abajo. Quien sobrevivía a la infancia podía esperar vivir varias décadas más.
+Para la mortalidad, la medida que más conviene conocer es la esperanza de vida al nacer. Se obtiene de una tabla de vida, que parte de 100.000 recién nacidos imaginarios y les aplica la mortalidad observada a cada edad, y por eso no depende de cuántos jóvenes o viejos tenga la población que se observó. Para la fecundidad, la tasa global de fecundidad, que suma tasas específicas por edad. El manual de Preston, Heuveline y Guillot desarrolla ambas con sus supuestos y es la referencia técnica de este bloque (Preston, Heuveline y Guillot, 2001). La trampa compartida es leer una medida de período como biografía: una esperanza de vida de 30 años en una población histórica no significa que la gente envejeciera a los 30, sino que la mortalidad de los primeros años de vida arrastra el promedio hacia abajo. Quien sobrevivía a la infancia podía esperar vivir varias décadas más.
 
 ### Variantes: cuando no hay censos ni registros
 
@@ -154,11 +154,11 @@ Los modelos cliodinámicos que veremos en [B08](../B08-teoria-estructural-demogr
 
 La disponibilidad de censos digitalizados a nivel individual y de algoritmos de enlace ha cambiado lo que es posible: seguir a la misma persona de un censo a otro, reconstruir trayectorias familiares, estimar movilidad y mortalidad diferencial a escalas que la reconstitución manual de familias nunca alcanzó. Es una ampliación real. Trae, sin embargo, un problema de selección propio. Se enlaza con mayor facilidad a quien tiene un nombre poco común, sabe su edad, no cambió de apellido y no se movió mucho. Las mujeres que cambian de apellido al casarse, los trabajadores itinerantes y quienes hablan una lengua que el enumerador transcribía a su manera quedan subrepresentados.
 
-La frontera metodológica consiste en tratar la probabilidad de enlace como parte del análisis: describirla, modelarla y reponderar. La frontera sustantiva consiste en combinar la contabilidad demográfica con mecanismos económicos, sanitarios y culturales sin permitir que la elegancia del mecanismo sustituya a la comprobación de que los números suman. Para el caso chileno, existe evidencia local detallada que permite hacer ambas cosas a escala pequeña. El estudio de Robert McCaa sobre el valle de Petorca entre 1840 y 1976 reconstruye nupcialidad, migración, mortalidad y fecundidad en un mismo territorio, y muestra una población que respondió al deterioro de sus condiciones primero postergando el matrimonio y emigrando, y que adoptó la limitación extendida de los nacimientos mucho después, cuando la mortalidad infantil ya había caído considerablemente (McCaa, 1983). Es un buen antídoto contra la tentación de narrar la transición como una sola curva nacional.
+La frontera metodológica consiste en tratar la probabilidad de enlace como parte del análisis: estimar a quiénes es más difícil enlazar y darles más peso en el resultado, de modo que los fáciles de seguir no representen por sí solos a toda la población. La frontera sustantiva consiste en combinar la contabilidad demográfica con mecanismos económicos, sanitarios y culturales sin permitir que la elegancia del mecanismo sustituya a la comprobación de que los números suman. Para el caso chileno, existe evidencia local detallada que permite hacer ambas cosas a escala pequeña. El estudio de Robert McCaa sobre el valle de Petorca entre 1840 y 1976 reconstruye nupcialidad, migración, mortalidad y fecundidad en un mismo territorio, y muestra una población que respondió al deterioro de sus condiciones primero postergando el matrimonio y emigrando, y que adoptó la limitación extendida de los nacimientos mucho después, cuando la mortalidad infantil ya había caído considerablemente (McCaa, 1983). Es un buen antídoto contra la tentación de narrar la transición como una sola curva nacional.
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C025](../../assets/diagramas/clases/C025-ejemplo.svg)
+![Tres estimaciones del saldo migratorio de Río Sintético: un punto en −3.000, un intervalo que cruza el cero y un intervalo enteramente negativo.](../../assets/diagramas/clases/C025-ejemplo.svg)
 
 Trabajaremos con una provincia **ficticia**, Río Sintético, censada en 1907 y en 1920. Todas las cifras que siguen están inventadas para la clase.
 
@@ -251,17 +251,15 @@ Como extensión, convierte las cotas en una simulación: extrae cada cobertura d
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que las poblaciones que hoy tienen baja mortalidad y baja fecundidad pasaron por un descenso de ambas desde niveles históricamente altos, y que Chile es uno de esos casos. La mortalidad infantil chilena pasó de valores del orden de un cuarto de los nacidos vivos o más a comienzos del siglo XX a menos de diez por mil en el siglo XXI, y la tasa global de fecundidad cayó desde alrededor de cinco hijos por mujer hacia 1960 hasta valores muy por debajo del nivel de reemplazo en años recientes. Ningún ajuste razonable por cobertura amenaza el sentido de esos cambios.
+De lo que estamos más seguros es de que las poblaciones que hoy tienen mortalidad y fecundidad bajas pasaron antes por un descenso de ambas desde niveles históricamente altos, y de que Chile es una de ellas. La mortalidad infantil chilena pasó de valores del orden de un cuarto de los nacidos vivos o más, a comienzos del siglo XX, a menos de diez por mil en el siglo XXI, y la tasa global de fecundidad cayó desde unos cinco hijos por mujer hacia 1960 hasta cifras muy por debajo del nivel de reemplazo. Ningún ajuste razonable por cobertura cambia el sentido de esos movimientos, porque son demasiado grandes. Con la misma firmeza se sostiene la contabilidad: una narración histórica cuyos números violen la ecuación compensadora contiene un error, aunque todavía no sepamos cuál.
 
-**Sostiene con firmeza, además,** la contabilidad misma. Cualquier narración histórica cuyos números violen la ecuación compensadora contiene un error, aunque no sepamos todavía cuál.
+Un escalón más abajo está la secuencia en que la mortalidad cae primero. Se observa en muchas poblaciones, pero el tramo inicial de las dos series es el peor medido, y una mejora del registro puede hacer subir en el papel la natalidad o la mortalidad justo cuando la transición empieza. Algo parecido pasa con las reconstrucciones agregadas como la inglesa: sus grandes tendencias se usan ampliamente, mientras que los factores de corrección y la técnica de proyección hacia atrás han recibido críticas técnicas.
 
-**Sostiene moderadamente** la secuencia en que la mortalidad cae primero. Se observa en muchas poblaciones, pero el tramo inicial de ambas series suele ser el peor medido, y la mejora del registro puede producir un aumento aparente de la natalidad o de la mortalidad justo cuando empieza la transición. También sostiene moderadamente la utilidad de reconstrucciones agregadas como la inglesa: sus grandes tendencias son ampliamente usadas, mientras que los factores de corrección y la técnica de proyección hacia atrás han recibido críticas técnicas.
+Donde la discusión sigue abierta es en por qué cayó la fecundidad. Una posición sostiene que las familias respondieron a que más hijos sobrevivían y a que criarlos costaba más y rendía menos, y que la cultura solo movió el calendario. Otra sostiene que limitar los nacimientos dentro del matrimonio fue en buena medida una innovación que se difundió por redes de lengua y cultura, y que las condiciones materiales la permitían mucho antes de que ocurriera. Ambas tienen hechos a favor, y los diseños capaces de separarlas exigen una variación que casi nunca se presenta limpia.
 
-**Es materia de debate** el mecanismo de la caída de la fecundidad. Las posiciones rivales, en su versión fuerte, no son caricaturas. Una sostiene que las familias responden a cambios en la supervivencia infantil y en el costo y el rendimiento de los hijos, y que la variación cultural modula el calendario sin alterar la lógica. Otra sostiene que la limitación deliberada dentro del matrimonio fue en buena medida una innovación que se difundió por redes lingüísticas y culturales, y que las condiciones materiales eran compatibles con ella mucho antes de que ocurriera. Ambas tienen hechos a favor, y los diseños capaces de separarlas requieren variación que casi nunca se presenta limpia.
+Lo que esta evidencia no autoriza, conviene decirlo sin rodeos: que exista un umbral universal de ingreso, urbanización o mortalidad que dispare la transición; que el crecimiento acelerado de la población cause por sí mismo inestabilidad política; que se pueda inferir el nivel de migración a partir de dos censos sin saber qué cobertura tuvieron; o que una cifra de población colonial o anterior, publicada con todos sus dígitos, tenga la precisión que esos dígitos sugieren.
 
-**No sostiene** que exista un umbral universal de ingreso, urbanización o mortalidad que dispare la transición; ni que el crecimiento poblacional acelerado cause por sí mismo inestabilidad política; ni que se pueda inferir el nivel de migración de dos censos sin información sobre cobertura; ni que una cifra de población precolonial o colonial publicada con todos sus dígitos tenga la precisión que esos dígitos sugieren.
-
-El criterio general para este bloque es graduar la confianza según la distancia entre la frase y la fuente. «El censo contó tantas personas» está cerca. «La población era de tantas personas» está a un ajuste de distancia. «La provincia expulsó trabajadores por la crisis» está a un ajuste, un residuo y una teoría causal de distancia, y debe escribirse con esa conciencia.
+Como criterio para todo el bloque, gradúa tu confianza según la distancia entre la frase y la fuente. «El censo contó tantas personas» está cerca. «La población era de tantas personas» está a un ajuste de distancia. «La provincia expulsó trabajadores por la crisis» está a un ajuste, un residuo y una teoría causal de distancia, y debe escribirse con esa conciencia.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -277,7 +275,7 @@ Para el trabajo regional, la recomendación es doble: usar compilaciones con doc
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la ficha demográfica.** Elijan una provincia o región chilena y dos censos. Construyan una ficha de dos páginas con: población censada en ambas fechas y fecha de referencia de cada censo; cambios de límites entre ambas; tasa media anual de crecimiento; flujos registrados de nacimientos y defunciones, si existen para esa unidad; rangos de cobertura, cada uno con su justificación o rotulado explícitamente como supuesto; cotas para el saldo migratorio; y un párrafo final con tres frases separadas, encabezadas «contado», «ajustado» e «inferido». Intercambien la ficha con otra pareja, cuya tarea es encontrar el supuesto que más movería la conclusión. Esta ficha crecerá durante el bloque y será la base del producto final.
+**Taller: la ficha demográfica.** Elige una provincia o región chilena y dos censos. Construye una ficha de dos páginas con: población censada en ambas fechas y fecha de referencia de cada censo; cambios de límites entre ambas; tasa media anual de crecimiento; flujos registrados de nacimientos y defunciones, si existen para esa unidad; rangos de cobertura, cada uno con su justificación o rotulado explícitamente como supuesto; cotas para el saldo migratorio; y un párrafo final con tres frases separadas, encabezadas «contado», «ajustado» e «inferido». Cuando la termines, relee tu ficha como si la hubiera escrito otra persona y busca el supuesto que más movería la conclusión. Si lo haces con otras personas, intercambien las fichas y que cada una busque ese supuesto en la ajena. Esta ficha crecerá durante el bloque y será la base del producto final.
 
 **Ejercicio 1 (básico).** Una población ficticia tiene 100.000 habitantes al inicio de un año. Durante el año hay 2.000 nacimientos, 1.000 defunciones, 600 inmigrantes y 400 emigrantes. Calcula la población final. Repite con 1.200 emigrantes y calcula en ambos casos la tasa bruta de natalidad usando la población media.
 
@@ -338,7 +336,7 @@ porque $c$ se cancela. El cambio absoluto verdadero, en cambio, es $(P_{t+n}-P_t
 
 **Sumar eventos y stocks de universos distintos.** Bautismos católicos, defunciones por lugar de ocurrencia y población residente de hecho no describen al mismo conjunto de personas. Antes de meterlos en una ecuación hay que verificar territorio, definición de residencia y cobertura.
 
-**Explicar una diferencia por uno de sus términos.** «Creció poco porque moría mucha gente» ignora que el crecimiento depende también de cuántos nacen y de cuántos se van. La atribución a un componente exige observar los otros.
+**Explicar el resultado con uno solo de los cuatro términos.** «Creció poco porque moría mucha gente» olvida que el crecimiento depende también de cuántos nacen y de cuántos llegan o se van; es la frase de tu borrador. Para atribuir el resultado a un componente tienes que haber mirado los otros tres.
 
 **Leer la esperanza de vida como edad típica de muerte.** Con mortalidad infantil alta, la distribución de edades al morir tiene dos concentraciones y el promedio cae en una zona donde moría relativamente poca gente.
 
@@ -348,7 +346,7 @@ porque $c$ se cancela. El cambio absoluto verdadero, en cambio, es $(P_{t+n}-P_t
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que una compañera te muestra su borrador con la frase «la población creció lentamente por la altísima mortalidad». Prueba qué tanto lo has entendido contestando con tus palabras:
 
 1. ¿Por qué la ecuación compensadora no puede ser falsa, y qué se sigue de eso cuando uno de sus términos se obtiene despejándola?
 2. ¿En qué dirección se sesga un saldo migratorio por residuo si el segundo censo es menos completo que el primero?

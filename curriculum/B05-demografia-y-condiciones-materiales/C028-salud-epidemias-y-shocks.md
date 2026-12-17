@@ -11,7 +11,7 @@
 > **Bloque:** [B05 · Demografía y condiciones materiales](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — la estimación de mortalidad en exceso es un procedimiento establecido y el descenso secular de la mortalidad es indiscutible, pero la magnitud de muchos episodios históricos depende de la línea de base y las causas del descenso siguen en debate.
 
-![Mapa de la clase C028](../../assets/diagramas/clases/C028.svg)
+![Curva esquemática de defunciones mensuales con un pico sobre la línea de base esperada y un valle posterior.](../../assets/diagramas/clases/C028.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,11 +37,11 @@ Ahora considera un manuscrito que afirma: «La pandemia agudizó la cuestión so
 
 ## 🎯 Propósito
 
-Cuando una epidemia, una hambruna o un desastre golpea a una sociedad, la primera pregunta es cuánta gente murió, y casi nunca tiene una respuesta directa. Los certificados de defunción atribuyen causas con el conocimiento y los incentivos de su momento; muchos muertos no reciben certificado; otros mueren de algo distinto de la enfermedad nombrada pero a causa de la crisis, porque no hubo cama, comida o quien cuidara; y algunos de los que mueren durante el episodio habrían muerto pocas semanas después. La cifra que entra en los libros de historia es el resultado de decisiones sobre todo eso.
+La pregunta que abre cualquier estudio de una epidemia, una hambruna o un desastre es cuánta gente murió, y casi nunca tiene una respuesta directa. Los certificados de defunción atribuyen causas con el conocimiento y los incentivos de su época; muchos muertos no reciben certificado; otros mueren de algo distinto de la enfermedad nombrada, pero a causa de la crisis, porque no hubo cama, ni comida, ni quien los cuidara; y algunos de los que mueren durante el episodio habrían muerto pocas semanas después de todos modos. La cifra que llega a los libros de historia resume decisiones sobre todo eso.
 
-La decisión de investigación que esta clase habilita es doble. Primero, **estimar la mortalidad en exceso de un episodio construyendo un contrafactual explícito**: cuántas personas habrían muerto si el shock no hubiese ocurrido. Segundo, **comparar la mortalidad de dos poblaciones o de dos fechas sin confundir un cambio en el riesgo de morir con un cambio en la composición**. Ambas operaciones son aritméticamente sencillas y ambas se hacen mal con frecuencia.
+Por eso, la pregunta que le harás a un manuscrito como el del caso no es «¿cuántos certificados dicen influenza?», sino «¿cuántas personas murieron de más, comparadas con las que habrían muerto si la epidemia no hubiera ocurrido?». Esa comparación con un mundo que no se observó se llama contrafactual, y construirlo con cuidado es la mitad del trabajo. La otra mitad llega cuando quieres comparar la mortalidad de dos poblaciones o de dos fechas: hay que separar un cambio en el riesgo de morir de un cambio en la composición por edades, dos cosas que la tasa bruta mezcla. Ambas operaciones son aritméticamente sencillas y se hacen mal con frecuencia.
 
-Dentro del caso conductor del bloque, la enfermedad ocupa un lugar central. La transición demográfica chilena comienza, en su lado de la mortalidad, en un país donde el cólera, la viruela, el tifus, la tuberculosis y las infecciones de la infancia formaban parte del régimen normal de la muerte, y donde la pandemia de gripe asociada al año 1918 produjo una de las grandes crisis del siglo XX. Al terminar la clase deberías poder distinguir mortalidad de fondo y mortalidad de crisis, calcular ambas sobre una serie mensual y decir qué se puede atribuir a la medicina, a la salud pública o al nivel de vida, y qué no.
+En el caso del bloque, la enfermedad ocupa un lugar central. La transición demográfica chilena empieza, por el lado de la mortalidad, en un país donde el cólera, la viruela, el tifus, la tuberculosis y las infecciones de la infancia eran parte del régimen normal de la muerte, y donde la gripe de 1918 fue una de las grandes crisis del siglo XX. Al terminar sabrás distinguir mortalidad de fondo de mortalidad de crisis, calcular ambas sobre una serie mensual y decir qué se le puede atribuir a la medicina, a la salud pública o al nivel de vida, y qué no.
 
 ## 📋 Resultados de aprendizaje
 
@@ -59,17 +59,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Mortalidad en exceso.** Diferencia entre las defunciones observadas en un intervalo y las esperadas en ausencia del shock. *Definición operacional:* $E=\sum_t (D_t-\hat{D}_t)$ sobre una ventana declarada, donde $\hat{D}_t$ proviene de un modelo de línea de base también declarado. *Contraejemplo:* restar las defunciones del año epidémico menos las del año inmediatamente anterior. Si el año anterior fue a su vez anómalo, o si la población creció, la resta mide otras cosas.
+**Mortalidad en exceso.** Son las muertes que ocurrieron de más: la diferencia entre las defunciones observadas durante un episodio y las que se esperaban si el shock no hubiera ocurrido. Se escribe $E=\sum_t (D_t-\hat{D}_t)$, sumando mes a mes sobre una ventana declarada, donde $\hat{D}_t$ viene de un modelo de línea de base también declarado. Es tentador restar sin más las muertes del año epidémico menos las del año anterior, y a veces sale una cifra razonable por casualidad. Pero si el año anterior ya fue raro, o si la población creció, esa resta está midiendo otra cosa.
 
-**Línea de base.** Estimación de la mortalidad contrafactual, incorporando estacionalidad y, cuando corresponda, tendencia y cambio poblacional. *Definición operacional:* para cada mes, el promedio o la mediana de ese mes en los años de referencia, o un modelo de regresión con términos estacionales como el propuesto por Serfling para neumonía e influenza (Serfling, 1963). *Contraejemplo:* incluir en los años de referencia otro año epidémico eleva la línea de base y borra parte del exceso que se quería medir.
+**Línea de base.** Es tu estimación de cuántas personas habrían muerto en cada mes sin la crisis, es decir, el contrafactual. En su versión más simple es el promedio, o la mediana, de ese mismo mes en unos años de referencia, de modo que respeta la estacionalidad (en Chile se muere más en invierno que en verano). Una versión más fina es un modelo de regresión con términos estacionales, como el que propuso Serfling para neumonía e influenza (Serfling, 1963). Cuidado con los años de referencia: si incluyes otro año epidémico, la línea de base sube y borra parte del exceso que querías medir.
 
-**Desplazamiento de la mortalidad.** Adelantamiento de defunciones que habrían ocurrido poco después, visible como un déficit respecto de la línea de base tras la crisis; en la literatura se lo llama también efecto de cosecha. *Definición operacional:* suma de los residuos negativos en una ventana posterior fijada de antemano. *Contraejemplo:* interpretar como desplazamiento una caída de las muertes registradas después de que colapsara la oficina del registro civil.
+**Desplazamiento de la mortalidad.** A veces, tras una crisis grave, las muertes caen por debajo de lo esperado, porque murieron antes quienes habrían muerto poco después; la literatura lo llama también efecto de cosecha. Se mide sumando los residuos negativos en una ventana posterior fijada antes de mirar los datos. Antes de interpretar una caída así, descarta la explicación más prosaica: que el registro civil haya colapsado en esos meses y no se estén anotando las defunciones.
 
-**Estandarización por edad.** Cálculo de la tasa que tendría una población si, conservando sus riesgos por edad, tuviera la estructura por edades de una población de referencia. *Definición operacional:* $\sum_a m_a w_a$, con $m_a$ la tasa específica de la edad $a$ y $w_a$ la proporción de esa edad en la referencia. *Contraejemplo:* comparar tasas brutas de una provincia minera de adultos jóvenes y de una provincia agrícola envejecida por emigración, y concluir que la primera es más sana.
+**Estandarización por edad.** Imagina dos ciudades con la misma salud, pero una joven y otra envejecida: la segunda tendrá más muertes por cada mil habitantes. Estandarizar es calcular qué tasa tendría una población si, conservando sus riesgos por edad, tuviera la estructura de edades de una población de referencia. La fórmula es $\sum_a m_a w_a$, con $m_a$ la tasa de mortalidad de la edad $a$ y $w_a$ la proporción de esa edad en la referencia. Sin ella, comparar la provincia minera de adultos jóvenes con la agrícola envejecida por emigración lleva a concluir, sin razón, que la primera es más sana.
 
-**Exposición, susceptibilidad y capacidad de respuesta.** Tres componentes analíticos del daño que produce un shock sanitario: la probabilidad de encontrarse con el agente, la probabilidad de enfermar gravemente o morir dado el contacto, y lo que individuos e instituciones pueden hacer durante el episodio. *Definición operacional:* cada componente requiere un indicador propio, por ejemplo conectividad, nutrición o enfermedad previa, y camas o abastecimiento. *Contraejemplo:* decir que un barrio murió más «porque era vulnerable» cuando la única evidencia de vulnerabilidad es que murió más.
+**Exposición, susceptibilidad y capacidad de respuesta.** Son tres preguntas que conviene separar cuando alguien dice que un shock sanitario «golpeó más» a un lugar. Exposición es qué tan probable era encontrarse con el agente (transporte, densidad, tipo de trabajo). Susceptibilidad es qué tan probable era enfermar gravemente o morir dado el contacto (edad, nutrición, enfermedad previa). Capacidad de respuesta es lo que personas e instituciones podían hacer durante el episodio (camas, abastecimiento, aislamiento). Cada una necesita su propio indicador. Decir que un barrio murió más «porque era vulnerable» cuando la única prueba de vulnerabilidad es que murió más es dar vueltas en círculo.
 
-**Transición epidemiológica.** Cambio de largo plazo desde un régimen dominado por enfermedades infecciosas, carenciales y crisis recurrentes hacia otro dominado por enfermedades crónicas y degenerativas, formulado por Abdel Omran (Omran, 1971). *Definición operacional:* cambio sostenido en la distribución de defunciones por causa y edad. *Contraejemplo:* tratar la secuencia como irreversible y concluir que una sociedad de enfermedades crónicas ya no puede sufrir una crisis infecciosa de gran escala.
+**Transición epidemiológica.** Es el cambio de largo plazo desde un régimen donde mandan las enfermedades infecciosas, las carencias y las crisis recurrentes hacia otro donde dominan las enfermedades crónicas y degenerativas, formulado por Abdel Omran (Omran, 1971). Se reconoce por un cambio sostenido en la distribución de las defunciones por causa y por edad. No es una escalera de un solo sentido: una sociedad con muchas enfermedades crónicas puede sufrir igualmente una crisis infecciosa de gran escala, como mostró la pandemia de COVID-19.
 
 ## 📖 Desarrollo
 
@@ -87,30 +87,30 @@ Una epidemia no golpea a una población homogénea. La cadena que va del agente 
 
 ```mermaid
 flowchart TD
-    A[Introduccion del agente] --> B[Exposicion: transporte, densidad, trabajo]
-    B --> C[Infeccion]
-    C --> D[Susceptibilidad: edad, nutricion, enfermedad previa, inmunidad]
-    D --> E[Enfermedad grave]
-    E --> F[Respuesta: cuidado, camas, abastecimiento, aislamiento]
-    F --> G[Defuncion]
-    G --> H{Se registra}
-    H -->|Si| I[Serie observada]
-    H -->|No| J[Subregistro]
-    K[Muertes indirectas por la crisis] --> G
-    I --> L[Exceso sobre la linea de base]
-    M[Modelo contrafactual] --> L
-    L --> N[Estimacion con rango y ventana declarados]
+    A["Introducción del agente"] --> B["Exposición: transporte, densidad, trabajo"]
+    B --> C["Infección"]
+    C --> D["Susceptibilidad: edad, nutrición, enfermedad previa, inmunidad"]
+    D --> E["Enfermedad grave"]
+    E --> F["Respuesta: cuidado, camas, abastecimiento, aislamiento"]
+    F --> G["Defunción"]
+    G --> H{"¿Se registra?"}
+    H -->|"Sí"| I["Serie observada"]
+    H -->|"No"| J["Subregistro"]
+    K["Muertes indirectas por la crisis"] --> G
+    I --> L["Exceso sobre la línea de base"]
+    M["Modelo contrafactual"] --> L
+    L --> N["Estimación con rango y ventana declarados"]
 ```
 
-Dos consecuencias se siguen del diagrama. La primera es que la mortalidad en exceso mide el efecto *conjunto* de todos los eslabones, incluidas las muertes indirectas, de modo que no es un estimador de la letalidad del agente. La segunda es que el nodo `H` puede responder al propio shock: una crisis suficientemente grave desorganiza el registro, y entonces el subregistro es mayor exactamente cuando la mortalidad es mayor. El sesgo tiende a achatar los peores episodios.
+Léelo de arriba abajo, como el camino de una persona desde el contacto hasta la estadística. Dos consecuencias se siguen del diagrama. La primera es que la mortalidad en exceso mide el efecto *conjunto* de todos los eslabones, incluidas las muertes indirectas, de modo que no es un estimador de la letalidad del agente. La segunda es que el nodo `H` puede responder al propio shock: una crisis suficientemente grave desorganiza el registro, y entonces el subregistro es mayor exactamente cuando la mortalidad es mayor. El sesgo tiende a achatar los peores episodios.
 
 ### Medición: la línea de base es la estimación
 
-Cuatro decisiones determinan casi toda estimación de exceso.
+Cuatro decisiones determinan casi toda estimación de exceso, y en cada una el resultado cambia según lo que elijas; por eso hay que declararlas.
 
-**Los años de referencia.** Pocos años dan una línea de base ruidosa; muchos años mezclan regímenes distintos, sobre todo en periodos de mortalidad descendente. Si la mortalidad venía cayendo, un promedio de años anteriores sobreestima lo esperado y subestima el exceso. Incluir una tendencia corrige ese problema e introduce otro, porque una tendencia estimada con pocos puntos puede extrapolarse mal.
+**Los años de referencia.** Pocos años dan una línea de base ruidosa; muchos años mezclan regímenes distintos, sobre todo en periodos de mortalidad descendente. Si la mortalidad venía cayendo, un promedio de años anteriores sobreestima lo esperado (los años pasados eran más mortíferos que el presente) y por eso subestima el exceso. Incluir una tendencia corrige ese problema e introduce otro, porque una tendencia estimada con pocos puntos puede extrapolarse mal.
 
-**La ventana.** Definir el episodio por el periodo en que la serie supera un umbral garantiza encontrar exceso, incluso en ruido. Definirla por el calendario puede partir una epidemia en dos, como mostró el caso chileno. La práctica razonable es fijarla con información externa a la serie de muertes cuando exista y reportar ventanas alternativas.
+**La ventana.** Si defines el episodio como el período en que la serie supera un umbral, vas a encontrar exceso siempre, incluso en puro ruido, porque eliges la ventana mirando el resultado. Definirla por el calendario puede partir una epidemia en dos, como mostró el caso chileno. La práctica razonable es fijarla con información externa a la serie de muertes cuando exista y reportar ventanas alternativas.
 
 **La población expuesta.** Comparar números absolutos de muertes supone población constante. Si la ciudad creció 15 % desde los años de referencia o si la mitad de sus habitantes huyó al comenzar la epidemia, el esperado debe reescalarse. La huida es un problema clásico: reduce el denominador urbano y traslada muertes al campo.
 
@@ -126,13 +126,13 @@ $$
 T_2-T_1=\sum_a (c_{2a}-c_{1a})\frac{m_{1a}+m_{2a}}{2}+\sum_a (m_{2a}-m_{1a})\frac{c_{1a}+c_{2a}}{2}.
 $$
 
-El primer sumando es cuánto se debe a la composición y el segundo cuánto a los riesgos. Para la historia, esta identidad resuelve muchas paradojas aparentes: ciudades que «empeoran» mientras cada grupo de edad mejora, o provincias mineras «sanas» que solo son jóvenes. El manual de Preston, Heuveline y Guillot desarrolla la estandarización y sus alternativas (Preston, Heuveline y Guillot, 2001).
+El primer sumando es cuánto de la diferencia se debe a que las poblaciones tienen edades distintas (composición) y el segundo cuánto a que los riesgos por edad son distintos. Para la historia, esta identidad resuelve muchas paradojas aparentes: ciudades que «empeoran» mientras cada grupo de edad mejora, o provincias mineras «sanas» que solo son jóvenes. El manual de Preston, Heuveline y Guillot desarrolla la estandarización y sus alternativas (Preston, Heuveline y Guillot, 2001).
 
 ### Variantes: ¿por qué dejó de morir la gente?
 
 El debate causal más conocido de la demografía histórica de la salud enfrenta, en su forma canónica, a Thomas McKeown y Simon Szreter. McKeown argumentó que la medicina clínica llegó demasiado tarde para explicar la mayor parte del descenso de la mortalidad en Inglaterra, puesto que muchas infecciones importantes habían retrocedido antes de que existieran tratamientos eficaces, y atribuyó por eliminación un papel principal al mejoramiento del nivel de vida, en particular de la nutrición (McKeown, 1976).
 
-La primera parte del argumento ha resistido bien. La segunda fue atacada con fuerza. Szreter sostuvo que el orden y la composición del descenso por enfermedad no encajan con una explicación nutricional y que la intervención pública —agua, alcantarillado, vivienda, inspección, administración sanitaria local— tuvo un papel central, lo que devuelve la política y los conflictos locales a la explicación (Szreter, 1988). Observa la estructura del desacuerdo: McKeown razonaba por descarte de alternativas, y la conclusión de un argumento por descarte es tan buena como la lista de alternativas consideradas.
+La primera parte del argumento ha resistido bien. La segunda fue atacada con fuerza. Szreter sostuvo que el orden y la composición del descenso por enfermedad no encajan con una explicación nutricional y que la intervención pública —agua, alcantarillado, vivienda, inspección, administración sanitaria local— tuvo un papel central, lo que devuelve la política y los conflictos locales a la explicación (Szreter, 1988). Fíjate en la estructura del desacuerdo: McKeown razonaba por descarte («no fue la medicina, luego fue la nutrición»), y la conclusión de un argumento por descarte es tan buena como la lista de alternativas que se consideraron.
 
 A escala internacional, Samuel Preston añadió una pieza que complica ambas posiciones. Graficando esperanza de vida contra ingreso por habitante en distintas décadas del siglo XX, mostró que la curva completa se desplazó hacia arriba: para un mismo ingreso, la gente vivía más en los años sesenta que en los treinta. De ahí que una parte grande de la ganancia no pueda atribuirse al crecimiento del ingreso y deba buscarse en factores como conocimiento, tecnología sanitaria y políticas (Preston, 1975). Para América Latina, donde el descenso fue rápido a mediados de siglo, esta lectura es especialmente pertinente.
 
@@ -146,7 +146,7 @@ La frontera metodológica actual combina reconstrucción de series vitales a esc
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C028](../../assets/diagramas/clases/C028-ejemplo.svg)
+![Tres cálculos del exceso de mortalidad en Puerto Lenga: 221, 188 y 286 muertes según población y subregistro.](../../assets/diagramas/clases/C028-ejemplo.svg)
 
 Estimaremos el exceso de mortalidad de una epidemia en Puerto Lenga, una ciudad **ficticia**. Se conocen las defunciones mensuales del año epidémico y el promedio de cada mes en los cinco años anteriores. Todas las cifras son inventadas.
 
@@ -256,19 +256,13 @@ Como extensión, haz que la cobertura del registro mejore de 70 % en el primer a
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que la mortalidad descendió de manera enorme durante los dos últimos siglos, con especial intensidad en la infancia y en las causas infecciosas, y que ese descenso es el origen de la primera fase de la transición demográfica. Sostiene igualmente que la pandemia de 1918–1920 y la de COVID-19 produjeron mortalidad en exceso de gran magnitud, muy superior a lo que muestran las defunciones atribuidas directamente.
+Lo mejor establecido es que la mortalidad descendió de manera enorme en los dos últimos siglos, con especial intensidad en la infancia y en las causas infecciosas, y que ese descenso es el origen de la primera fase de la transición demográfica. Igual de firme es que las pandemias de 1918–1920 y de COVID-19 produjeron una mortalidad en exceso de gran magnitud, muy superior a lo que muestran las defunciones atribuidas directamente. Y es seguro también que la línea de base, la ventana y la cobertura afectan materialmente cualquier estimación de exceso: una cifra histórica de muertos por una epidemia que no dice esas tres cosas no puede compararse con otra.
 
-**Sostiene con firmeza, además,** que la línea de base, la ventana y la cobertura afectan materialmente cualquier estimación de exceso. Una cifra histórica de muertos por una epidemia sin esas tres especificaciones no puede compararse con otra.
+Con una confianza más moderada se sostienen las estimaciones provinciales y nacionales de episodios como la gripe en Chile. Se hicieron con métodos apropiados sobre registros de calidad desigual, de modo que el orden de magnitud merece bastante confianza y las diferencias finas entre provincias, bastante menos. Con la misma cautela se afirma que la intervención sanitaria pública contribuyó de manera sustantiva al descenso de la mortalidad urbana e infecciosa: la evidencia es amplia, aunque saneamiento, ingreso, educación y capacidad administrativa crecieron juntos en muchos lugares y es difícil separarlos.
 
-**Sostiene moderadamente** las estimaciones provinciales y nacionales de episodios como la gripe en Chile. Están hechas con métodos apropiados sobre registros de calidad desigual: el orden de magnitud merece bastante confianza y las diferencias finas entre provincias, bastante menos.
+Lo que sigue en disputa es el peso relativo de la nutrición, el ingreso, la salud pública, la medicina y los cambios en los propios agentes infecciosos a lo largo del descenso, con respuestas distintas según el período, la enfermedad y la región. Se discute además si el esquema de etapas de Omran describe bien trayectorias fuera de Europa occidental, donde en muchos países han convivido durante décadas cargas altas de enfermedad infecciosa y crónica. Y la evidencia sobre efectos políticos generales de las epidemias es débil o mixta: hay casos convincentes de cambios institucionales y casos de continuidad, y como se estudian sobre todo los episodios famosos, el balance parece más favorable a los cambios de lo que quizá sea.
 
-**Sostiene moderadamente** que la intervención sanitaria pública contribuyó de modo sustantivo al descenso de la mortalidad urbana e infecciosa. La evidencia es amplia, con la dificultad de que saneamiento, ingreso, educación y capacidad administrativa crecieron juntos en muchos lugares.
-
-**Es materia de debate** el peso relativo de nutrición, ingreso, salud pública, medicina y cambio en los propios agentes a lo largo del descenso, con respuestas distintas según periodo, enfermedad y región. Es materia de debate también si el esquema de etapas de Omran describe bien trayectorias fuera de Europa occidental, donde en muchos países han coexistido por décadas cargas infecciosas y crónicas altas.
-
-**Es débil o mixta** la evidencia sobre efectos políticos generales de las epidemias. Hay casos convincentes de cambios institucionales y casos de continuidad, y la selección de episodios famosos favorece a los primeros.
-
-**No sostiene** que la mortalidad en exceso mida la letalidad de un patógeno; que un barrio con más muertos fuera necesariamente más pobre; que la tasa bruta de mortalidad compare la salud de dos poblaciones; ni que de un modelo poblacional se puedan derivar recomendaciones clínicas para personas. Esta clase trata de inferencia histórica y demográfica, y nada en ella es consejo médico.
+Lo que no se puede concluir es que la mortalidad en exceso mida la letalidad de un patógeno; que un barrio con más muertos fuera necesariamente más pobre; que la tasa bruta de mortalidad compare la salud de dos poblaciones; ni que de un modelo poblacional se deriven recomendaciones clínicas para personas. Esta clase trata de inferencia histórica y demográfica, y nada en ella es consejo médico.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -280,7 +274,7 @@ Para quien quiera trabajar con datos chilenos, el registro civil desde 1885 y lo
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): la cifra y su abanico.** Cada grupo recibe o construye una serie mensual de defunciones de una localidad en torno a un episodio de crisis; si usan datos inventados, deben rotularlos como ficticios. El producto es una nota de dos páginas con: ventana de crisis fijada con información externa a la serie; tres líneas de base alternativas y el exceso que produce cada una; un ajuste por población; un escenario de subregistro diferencial; un gráfico o tabla con el abanico completo; y una frase final que comunique la magnitud sin esconder el rango. Agreguen a la ficha demográfica de [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) un apartado sobre la mayor crisis de mortalidad conocida entre sus dos fechas censales, o la constancia de que no la pudieron documentar.
+**Taller: la cifra y su abanico.** Consigue o construye una serie mensual de defunciones de una localidad en torno a un episodio de crisis; si usas datos inventados, rotúlalos como ficticios. El producto es una nota de dos páginas con: ventana de crisis fijada con información externa a la serie; tres líneas de base alternativas y el exceso que produce cada una; un ajuste por población; un escenario de subregistro diferencial; un gráfico o tabla con el abanico completo; y una frase final que comunique la magnitud sin esconder el rango. Agrega a la ficha demográfica de [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) un apartado sobre la mayor crisis de mortalidad conocida entre sus dos fechas censales, o la constancia de que no pudiste documentarla. Si lo haces con otras personas, que cada una construya su línea de base por separado y comparen después cuánto difieren los excesos.
 
 **Ejercicio 1 (básico).** En una villa ficticia se esperaban 40, 42 y 45 defunciones en tres meses y se observaron 70, 95 y 58. En los dos meses siguientes se esperaban 41 y 39 y se observaron 33 y 35. Calcula exceso bruto, déficit posterior y exceso neto.
 
@@ -349,11 +343,11 @@ Es cero cuando $c_1(B+X)=c_0B$. Con $X=0{,}25B$: $c_1\cdot1{,}25=0{,}90$, así q
 
 **Explicar la mortalidad por una vulnerabilidad definida a partir de la mortalidad.** Es circular. La susceptibilidad debe medirse con indicadores anteriores al episodio.
 
-**Naturalizar la muerte.** Hablar de una epidemia como «ajuste» de una población excedente importa un juicio de valor disfrazado de mecanismo. Quién estaba expuesto, quién podía huir y quién recibió cuidado fueron, en buena medida, resultados de decisiones.
+**Naturalizar la muerte.** Hablar de una epidemia como «ajuste» de una población excedente cuela un juicio de valor disfrazado de mecanismo. Quién estaba expuesto, quién podía huir y quién recibió cuidado fueron, en buena medida, resultados de decisiones.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Alguien te cuenta que en su pueblo «la gripe mató a doscientas personas porque así lo dicen los certificados». Pregúntate qué le dirías y pon a prueba tu respuesta contestando con tus palabras:
 
 1. ¿Por qué la mortalidad en exceso de una epidemia puede ser varias veces mayor que las muertes atribuidas a ella, y por qué puede ser menor?
 2. ¿En qué dirección se sesga el exceso si la mortalidad venía descendiendo y se usa el promedio de diez años anteriores?

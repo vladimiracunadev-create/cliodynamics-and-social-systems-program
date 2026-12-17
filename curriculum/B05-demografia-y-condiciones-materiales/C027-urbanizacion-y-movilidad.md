@@ -11,7 +11,7 @@
 > **Bloque:** [B05 · Demografía y condiciones materiales](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — el aumento secular de la fracción urbana está bien establecido, pero su descomposición entre migración, crecimiento natural y reclasificación, y sus efectos sobre bienestar y conflicto, dependen de definiciones y de fuentes desiguales.
 
-![Mapa de la clase C027](../../assets/diagramas/clases/C027.svg)
+![Mapa esquemático de una provincia con tres caminos hacia más población urbana: migración, crecimiento natural y reclasificación de un pueblo.](../../assets/diagramas/clases/C027.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Antes de seguir, anota qué tabla pedirías para evaluar la segunda afirmación,
 
 ## 🎯 Propósito
 
-Pocas series históricas parecen tan fáciles de interpretar como la proporción de habitantes que vive en ciudades. Sube, y el relato se escribe solo: la gente dejó el campo, llegó a la ciudad, se concentró en barrios precarios, se organizó y presionó al sistema político. Cada uno de esos verbos es una afirmación empírica distinta, y la serie de urbanización no demuestra ninguno. La fracción urbana puede aumentar sin que una sola persona se mueva: basta con que los urbanos tengan más hijos supervivientes que los rurales, o con que un decreto o un manual censal declare urbano lo que ayer era rural.
+Pocas series históricas parecen tan fáciles de leer como la proporción de gente que vive en ciudades. Sube, y el relato se escribe solo: la gente dejó el campo, llegó a la ciudad, se hacinó en barrios precarios, se organizó y presionó al sistema político. Pero cada verbo de esa cadena es una afirmación distinta, y la serie de urbanización no demuestra ninguno. La fracción urbana puede subir sin que nadie se mueva de casa: basta con que los urbanos tengan más hijos que sobreviven que los rurales, o que un manual censal declare urbano un pueblo que antes no lo era.
 
-Esta clase habilita una decisión de investigación concreta: **atribuir un cambio en la fracción urbana a sus componentes —crecimiento natural diferencial, migración neta y reclasificación— y decidir si la definición de «urbano» soporta la comparación que se quiere hacer**. Sin esa operación, las frases sobre éxodo rural, macrocefalia o crisis urbana descansan sobre un cociente cuyo numerador cambió de significado.
+Así que el manuscrito de tu caso de apertura necesita otra cosa antes de hablar de éxodo rural: separar el cambio urbano en sus piezas. Una parte es **crecimiento natural** dentro de las ciudades, otra es **migración** y otra es pura **reclasificación**, o sea, vocabulario administrativo. Sin esa descomposición, las frases sobre «éxodo», «macrocefalia» o «crisis urbana» descansan sobre un cociente cuyo numerador cambió de significado sin avisar. Tendrás que decidir también si la definición de «urbano» aguanta la comparación que quieres hacer.
 
-El caso conductor del bloque da el material. A lo largo de la transición demográfica chilena, el país pasó de ser mayoritariamente rural a tener cerca de nueve de cada diez habitantes en localidades clasificadas como urbanas, con una concentración excepcional en Santiago. Ese proceso se solapó con la caída de la mortalidad estudiada en [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) y con los cambios de estructura por edades de [C026](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md), y preparará la discusión sobre epidemias ([C028](../B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md)), trabajo ([C029](../B05-demografia-y-condiciones-materiales/C029-trabajo-capital-humano-y-empleo.md)) y migración ([C030](../B05-demografia-y-condiciones-materiales/C030-migracion-recursos-y-adaptacion.md)). Al terminar, deberías poder recibir dos censos y decir qué parte del cambio urbano es movimiento de personas, qué parte es reproducción y qué parte es vocabulario administrativo.
+El caso del bloque pone el material sobre la mesa. En la transición demográfica chilena el país pasó de ser mayoritariamente rural a tener cerca de nueve de cada diez habitantes en localidades urbanas, con una concentración excepcional en Santiago, y ese proceso se cruzó con la caída de la mortalidad de [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) y con los cambios de edades de [C026](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md). Al terminar, con dos censos en la mano podrás decir qué parte del cambio es movimiento de personas, qué parte es reproducción y qué parte es cambio de etiqueta. Así queda preparada la discusión sobre epidemias ([C028](../B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md)), trabajo ([C029](../B05-demografia-y-condiciones-materiales/C029-trabajo-capital-humano-y-empleo.md)) y migración ([C030](../B05-demografia-y-condiciones-materiales/C030-migracion-recursos-y-adaptacion.md)).
 
 ## 📋 Resultados de aprendizaje
 
@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Fracción urbana.** Proporción de la población total que reside en localidades clasificadas como urbanas. *Definición operacional:* $U_t=P^{u}_t/P_t$, con definición de urbano, territorio y fecha declarados. *Contraejemplo:* comparar la fracción urbana de un país que llama urbana a toda localidad de 2.000 habitantes con la de otro que exige 20.000 y concluir que el primero está más urbanizado.
+**Fracción urbana.** Es la parte de la población total que vive en localidades que el censo llama urbanas. Se calcula como $U_t=P^{u}_t/P_t$, y para que sirva hay que declarar con qué definición de urbano, en qué territorio y en qué fecha. Con ella se cometen errores de comparación fáciles: un país que llama urbana a toda localidad de 2.000 habitantes no está necesariamente más urbanizado que otro que exige 20.000; simplemente cuenta distinto.
 
-**Definición de urbano.** Regla que asigna localidades a la categoría. Puede basarse en tamaño, densidad, empleo no agrícola, funciones administrativas, continuidad edificada o combinaciones. *Definición operacional:* un algoritmo que, aplicado a la lista de localidades con sus atributos, reproduce la clasificación publicada. *Contraejemplo:* «urbano es lo que el censo llama urbano» sirve para citar, pero no para comparar censos cuyos manuales cambiaron.
+**Definición de urbano.** Es la regla que decide qué localidades entran en la categoría. Puede mirar el tamaño, la densidad, cuánta gente trabaja fuera de la agricultura, si hay funciones administrativas, si las casas forman una mancha continua, o combinaciones de eso. Una buena definición se reconoce porque, dándole la lista de localidades con sus atributos, cualquiera reproduce la clasificación publicada. La respuesta «urbano es lo que el censo llama urbano» sirve para citar una cifra, no para comparar censos cuyos manuales cambiaron.
 
-**Reclasificación.** Aumento o disminución de la población urbana producido porque localidades o territorios cambian de categoría, sin movimiento de sus habitantes. *Definición operacional:* población, en la fecha final, de las unidades que eran rurales en la fecha inicial y son urbanas en la final, menos la de las que hicieron el camino inverso. *Contraejemplo:* contar como inmigrantes de la capital a los habitantes de un pueblo anexado al municipio capitalino.
+**Reclasificación.** Es el aumento (o la disminución) de la población urbana que ocurre porque una localidad cambia de categoría, aunque nadie se haya movido. Un pueblo de 1.900 habitantes que en el siguiente censo llega a 2.100 y cruza el umbral suma de golpe 2.100 «urbanos» sin que haya llegado un solo migrante. Se mide con la población final de las unidades que eran rurales al comienzo y pasaron a urbanas, menos la de las que hicieron el camino contrario. El error típico es contar como inmigrantes de la capital a los habitantes de un pueblo que el municipio capitalino se anexó.
 
-**Crecimiento natural urbano.** Diferencia entre nacimientos y defunciones de la población residente en áreas urbanas. *Definición operacional:* eventos asignados por lugar de residencia habitual y no de ocurrencia. *Contraejemplo:* atribuir a la ciudad los partos de mujeres rurales que viajaron a la maternidad urbana infla el crecimiento natural urbano y deprime la migración residual.
+**Crecimiento natural urbano.** Son los nacimientos menos las defunciones de la gente que reside en áreas urbanas. La palabra clave es *reside*: los eventos tienen que asignarse al lugar de residencia habitual y no al lugar donde ocurrieron. Si cuentas en la ciudad los partos de mujeres rurales que viajaron a la maternidad urbana, el crecimiento natural urbano sube de manera artificial y la migración que calculas por residuo baja.
 
-**Primacía.** Grado en que la ciudad mayor domina el sistema de ciudades. *Definición operacional:* razón entre la población de la primera ciudad y la de la segunda, o entre la primera y la suma de las tres siguientes, con perímetros funcionales comparables. *Contraejemplo:* inferir primacía creciente de que la capital gana habitantes. Si todas las ciudades crecen al mismo ritmo, la capital gana habitantes y la primacía no cambia.
+**Primacía.** Mide cuánto domina la ciudad mayor al resto del sistema de ciudades. Se puede expresar como la razón entre la población de la primera ciudad y la de la segunda, o entre la primera y la suma de las tres siguientes, con perímetros comparables. Que la capital gane habitantes no prueba que la primacía crezca: si todas las ciudades crecen al mismo ritmo, la capital suma gente y su peso relativo no cambia.
 
-**Movilidad.** Conjunto de desplazamientos de personas, de duración y propósito variables: diarios, estacionales, circulares o definitivos. *Definición operacional:* debe fijarse un umbral de distancia y de duración. *Contraejemplo:* medir la movilidad de peones que alternaban cosecha, obra pública y mina con una pregunta censal sobre residencia en una sola fecha, que captura dónde estaban ese día y pierde el circuito entero.
+**Movilidad.** Son todos los desplazamientos de personas, que pueden ser diarios, estacionales, circulares o definitivos. Para estudiarla hay que fijar qué distancia y cuánto tiempo fuera de casa cuentan como movimiento. Una pregunta censal sobre dónde vivía la persona en una sola fecha la mide mal: los peones que alternaban cosecha, obra pública y mina aparecen donde estaban ese día y el circuito entero se pierde.
 
 ## 📖 Desarrollo
 
@@ -87,37 +87,37 @@ $$
 P^{u}_{t+n}-P^{u}_t = N^{u}+R+M^{u},
 $$
 
-donde $N^u$ es el crecimiento natural urbano, $R$ la reclasificación neta y $M^u$ el saldo migratorio neto hacia áreas urbanas, rural o internacional. Es la ecuación compensadora de [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) con un término adicional para el cambio de fronteras de la categoría. El diagrama muestra cómo cada término responde a causas diferentes.
+donde $N^u$ es el crecimiento natural urbano, $R$ la reclasificación neta y $M^u$ el saldo migratorio neto hacia áreas urbanas, ya sea desde el campo o desde el extranjero. Es la ecuación compensadora de [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) con un término adicional para el cambio de fronteras de la categoría. Los tres términos suenan parecido y responden a causas muy distintas, que el diagrama separa: lo que ocurre dentro de las ciudades (nacer y morir), lo que ocurre entre el campo y la ciudad (mudarse) y lo que ocurre en los papeles (cambiar de categoría).
 
 ```mermaid
 flowchart TD
-    A[Sube la poblacion urbana] --> B[Crecimiento natural urbano]
-    A --> C[Saldo migratorio hacia ciudades]
-    A --> D[Reclasificacion de localidades]
-    B --> E[Caida de mortalidad urbana]
-    B --> F[Fecundidad urbana sostenida]
-    C --> G[Empuje rural: tierra, salarios, violencia]
-    C --> H[Atraccion urbana: empleo, servicios, redes]
-    D --> I[Cruce de umbral de tamano]
-    D --> J[Cambio de definicion censal]
-    D --> K[Anexion administrativa]
-    E --> L{La fraccion urbana sube solo si la poblacion urbana crece mas que la total}
+    A["Sube la población urbana"] --> B["Crecimiento natural urbano"]
+    A --> C["Saldo migratorio hacia ciudades"]
+    A --> D["Reclasificación de localidades"]
+    B --> E["Caída de la mortalidad urbana"]
+    B --> F["Fecundidad urbana sostenida"]
+    C --> G["Empuje rural: tierra, salarios, violencia"]
+    C --> H["Atracción urbana: empleo, servicios, redes"]
+    D --> I["Cruce del umbral de tamaño"]
+    D --> J["Cambio de definición censal"]
+    D --> K["Anexión administrativa"]
+    E --> L{"La fracción urbana sube solo si la población urbana crece más que la total"}
     G --> L
     H --> L
     I --> L
 ```
 
-El rombo final recuerda algo que se olvida con facilidad. Para que suba la *fracción* urbana, la población urbana debe crecer más deprisa que la total. Un crecimiento natural urbano igual al rural hace crecer las ciudades sin urbanizar el país. Por eso hay dos descomposiciones legítimas y distintas: la del aumento del número de urbanos y la del aumento de la proporción. Un mismo dato puede autorizar la frase «la mitad del crecimiento urbano fue incremento natural» y la frase «casi toda la urbanización fue migración y reclasificación», sin contradicción alguna.
+El rombo final recuerda algo que se olvida con facilidad. Para que suba la *fracción* urbana, la población urbana debe crecer más deprisa que la total. Un crecimiento natural urbano igual al rural hace crecer las ciudades sin urbanizar el país. Por eso hay dos descomposiciones legítimas y distintas: la del aumento del número de urbanos y la del aumento de la proporción. Con las mismas cifras puedes escribir «la mitad del crecimiento urbano fue incremento natural» y también «casi toda la urbanización fue migración y reclasificación», y ninguna contradice a la otra: una habla del número de urbanos y la otra de su proporción.
 
 Remi Jedwab, Luc Christiaensen y Marina Gindelsky han insistido en este punto para los países en desarrollo del siglo XX: junto al empuje rural y la atracción urbana proponen un «empuje urbano» endógeno, en que ciudades con alto incremento natural crecen por sí mismas, con consecuencias de congestión diferentes de las que tendría un crecimiento tirado por el empleo (Jedwab, Christiaensen y Gindelsky, 2017). Es un buen ejemplo de cómo la descomposición contable cambia la teoría.
 
 ### Medición: umbrales, perímetros y fuentes
 
-La primera decisión es el **umbral**. De Vries trabaja con 10.000 habitantes; otros historiadores usan 5.000; muchos censos latinoamericanos han combinado tamaños menores con criterios de servicios o de funciones administrativas. Con umbral fijo aparece un artefacto conocido: en una población que crece, las localidades van cruzando la línea por el solo hecho de crecer, de manera que la fracción urbana sube incluso si la jerarquía de asentamientos no cambió en nada. La práctica en código lo mostrará.
+La primera decisión es el **umbral**. De Vries trabaja con 10.000 habitantes; otros historiadores usan 5.000; muchos censos latinoamericanos han combinado tamaños menores con criterios de servicios o de funciones administrativas. Con umbral fijo aparece un artefacto conocido. Imagina que todos los pueblos de un país crecen un 2 % al año, de manera pareja: ninguno se vuelve más importante que otro, pero poco a poco van cruzando la línea de los 2.000 habitantes y la fracción urbana sube, aunque el orden entre asentamientos no haya cambiado en nada. La práctica en código lo mostrará.
 
 La segunda es el **perímetro**. «Santiago» puede ser la comuna histórica, el conjunto de comunas contiguas edificadas, la provincia o la región metropolitana. Una serie que empiece con una definición y termine con otra atribuirá a la ciudad el crecimiento del mapa. Las soluciones habituales son reconstruir hacia atrás con el perímetro final, reconstruir hacia adelante con el inicial o trabajar con un perímetro funcional en cada fecha. Ninguna es neutral: la primera incluye como santiaguinos a campesinos de 1875, y la segunda deja fuera a la mayor parte de la ciudad de 2017.
 
-La tercera es la **fuente sobre movimiento**. El saldo residual hereda todos los errores de los otros términos, por las razones vistas en [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md). La alternativa es la pregunta censal sobre lugar de nacimiento o sobre residencia cinco años antes, que observa stocks de personas nacidas en otro lugar. Esa fuente tiene sus propios límites: no ve a quien llegó y murió, a quien llegó y volvió, ni a quien se movió varias veces entre censos.
+La tercera es la **fuente sobre movimiento**. El saldo residual (lo que sobra al restar) hereda todos los errores de los otros términos, por las razones vistas en [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md). La alternativa es la pregunta censal sobre lugar de nacimiento o sobre residencia cinco años antes, que observa stocks de personas nacidas en otro lugar. Esa fuente tiene sus propios límites: no ve a quien llegó y murió, a quien llegó y volvió, ni a quien se movió varias veces entre censos.
 
 La cuarta es la **asignación de eventos vitales**. Las defunciones en hospitales urbanos de personas residentes fuera de la ciudad pueden elevar de manera apreciable la mortalidad urbana registrada. Los nacimientos en maternidades tienen el efecto análogo. Antes de calcular crecimiento natural urbano hay que saber si el registro civil anotaba por ocurrencia o por residencia en ese periodo.
 
@@ -125,21 +125,21 @@ La cuarta es la **asignación de eventos vitales**. Las defunciones en hospitale
 
 Uno de los debates más instructivos de la demografía urbana histórica trata de una afirmación que parece puramente contable. Para muchas ciudades europeas preindustriales, los registros muestran más entierros que bautismos durante periodos prolongados. La interpretación clásica es que esas ciudades eran sumideros demográficos: el hacinamiento, el agua contaminada y el contacto con el comercio elevaban la mortalidad de tal modo que la población urbana solo podía mantenerse o crecer con inmigración continua desde el campo.
 
-Allan Sharlin propuso una lectura rival que merece conocerse en su versión fuerte. El déficit natural, argumentó, podría ser en gran parte un efecto de composición producido por los propios migrantes: sirvientes, aprendices y jornaleros llegaban solteros, a menudo con restricciones para casarse, de modo que aportaban defunciones a la ciudad y muy pocos nacimientos. La población establecida y casada podía reproducirse con normalidad, y el déficit agregado sería consecuencia de la migración en vez de su causa (Sharlin, 1978).
+Allan Sharlin propuso una lectura rival, que conviene conocer en su versión más fuerte. El déficit natural, argumentó, podría ser en gran parte un efecto de composición producido por los propios migrantes: sirvientes, aprendices y jornaleros llegaban solteros, a menudo con restricciones para casarse, de modo que aportaban defunciones a la ciudad y muy pocos nacimientos. La población establecida y casada podía reproducirse con normalidad, y el déficit agregado sería consecuencia de la migración en vez de su causa (Sharlin, 1978).
 
-El intercambio es valioso porque las dos hipótesis producen el mismo agregado —más muertes que nacimientos, más inmigración— con flechas causales opuestas. Para decidir hay que desagregar: tasas por edad, estado civil y condición de residencia. Buena parte de los trabajos posteriores encontró que la mortalidad urbana de la infancia era efectivamente alta, lo que da sustento a la interpretación clásica, sin que ello elimine el componente de composición. La lección general es que una diferencia entre tasas brutas de dos poblaciones con composiciones distintas no informa sobre riesgos hasta que se descompone, asunto al que volveremos en [C028](../B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md).
+El intercambio es valioso porque las dos hipótesis producen el mismo agregado —más muertes que nacimientos, más inmigración— con flechas causales opuestas. Para decidir hay que desagregar los datos, es decir, calcular las tasas por separado según edad, estado civil y condición de residencia. Buena parte de los trabajos posteriores encontró que la mortalidad urbana de la infancia era efectivamente alta, lo que da sustento a la interpretación clásica, sin que ello elimine el componente de composición. La lección general es que una diferencia entre tasas brutas de dos poblaciones con composiciones distintas no informa sobre riesgos hasta que se descompone, asunto al que volveremos en [C028](../B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md).
 
 ### Frontera: movilidad, escala y política
 
 Wilbur Zelinsky propuso, en paralelo a la transición demográfica, una transición de la movilidad: a medida que las sociedades se modernizan cambiaría la mezcla de desplazamientos, con un auge de la migración del campo a la ciudad en la fase de crecimiento y un peso posterior de la movilidad entre ciudades y de la circulación cotidiana (Zelinsky, 1971). Como la teoría de la transición demográfica, es más sólida como inventario de regularidades que como secuencia obligada. En América Latina, la movilidad circular de trabajadores fue masiva mucho antes de la urbanización del siglo XX.
 
-El modelo económico que dominó la discusión sobre migración a ciudades es el de Harris y Todaro: las personas se desplazan comparando el ingreso rural con el ingreso urbano *esperado*, es decir, el salario urbano ponderado por la probabilidad de obtener empleo. De ahí se sigue un resultado incómodo: crear empleos urbanos bien pagados puede aumentar el desempleo urbano, porque atrae a más personas que puestos crea (Harris y Todaro, 1970). Sea o no correcto en un caso dado, el modelo enseña que la coexistencia de inmigración y desempleo no prueba irracionalidad de los migrantes.
+El modelo económico que dominó la discusión sobre migración a ciudades es el de Harris y Todaro: las personas se desplazan comparando el ingreso rural con el ingreso urbano *esperado*, es decir, el salario urbano multiplicado por la probabilidad de conseguir empleo (un sueldo alto que solo consigue uno de cada cuatro vale, para quien decide, la cuarta parte). De ahí se sigue un resultado incómodo: crear empleos urbanos bien pagados puede aumentar el desempleo urbano, porque atrae a más personas que puestos crea (Harris y Todaro, 1970). Sea o no correcto en un caso dado, el modelo enseña que la coexistencia de inmigración y desempleo no prueba irracionalidad de los migrantes.
 
-Para la cliodinámica, la urbanización entra sobre todo por dos vías. La primera es la capacidad de movilización: personas concentradas pueden coordinarse a menor costo, argumento que reaparece en la teoría estructural-demográfica ([B08](../B08-teoria-estructural-demografica/README.md)) y en los modelos de redes y difusión de [C056](../B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md). La segunda es la relación entre tamaño urbano y magnitudes que escalan con él, que [C075](../B03-matematicas-para-sistemas-sociales/C075-leyes-de-potencia-colas-pesadas-y-escalamiento.md) trata formalmente. En ambas, la variable relevante rara vez es la fracción urbana nacional. Para que haya coordinación importa el tamaño y la densidad de ciudades concretas, su distancia a la sede del poder y la existencia de organizaciones. Usar $U_t$ como sustituto de todo eso es cómodo y débil.
+Para la cliodinámica, la urbanización entra sobre todo por dos vías. La primera es la capacidad de movilización: personas concentradas pueden coordinarse a menor costo, argumento que reaparece en la teoría estructural-demográfica ([B08](../B08-teoria-estructural-demografica/README.md)) y en los modelos de redes y difusión de [C056](../B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md). La segunda es la relación entre tamaño urbano y magnitudes que escalan con él, que [C075](../B03-matematicas-para-sistemas-sociales/C075-leyes-de-potencia-colas-pesadas-y-escalamiento.md) trata formalmente. En ambas, la variable relevante rara vez es la fracción urbana nacional. Para que haya coordinación importa el tamaño y la densidad de ciudades concretas, su distancia a la sede del poder y la existencia de organizaciones. Usar $U_t$ como sustituto de todo eso es cómodo, y es un mal indicador.
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C027](../../assets/diagramas/clases/C027-ejemplo.svg)
+![Cascada de la fracción urbana de Los Copihues: de 40,0 % sube 7,6 puntos con definición constante y 4,1 por reclasificación hasta 51,7 %.](../../assets/diagramas/clases/C027-ejemplo.svg)
 
 Consideremos una provincia **ficticia**, Los Copihues, observada en dos censos separados por diez años. Todas las cifras son inventadas.
 
@@ -228,19 +228,15 @@ Como extensión, haz que las diez localidades mayores crezcan a 2,6 % anual y el
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que la proporción de población urbana aumentó enormemente en los últimos dos siglos, en el mundo y en Chile, por cualquier definición razonable. La diferencia entre un país donde la mayoría trabaja la tierra y uno donde cerca de nueve de cada diez personas viven en localidades urbanas no es un artefacto de umbrales.
+Hay una parte que no se discute: la proporción de población urbana aumentó enormemente en los últimos dos siglos, en el mundo y en Chile, por cualquier definición razonable. La distancia entre un país donde la mayoría trabaja la tierra y uno donde cerca de nueve de cada diez personas viven en localidades urbanas no es un artefacto de umbrales. Y es igual de firme, porque se puede demostrar, que la magnitud medida depende de la definición y que una parte del cambio registrado en cualquier período puede ser reclasificación, como mostró la práctica.
 
-**Sostiene con firmeza, también,** que la magnitud medida depende de la definición y que una parte del cambio registrado en cualquier periodo puede ser reclasificación. Esta es una proposición metodológica demostrable, como mostró la práctica.
+Con algo menos de firmeza se sostienen dos cosas. La primera, que el crecimiento natural urbano fue un componente importante del crecimiento de las ciudades en muchos países en desarrollo durante el siglo XX, incluida buena parte de América Latina: el argumento tiene apoyo comparativo, pero cuantificarlo caso por caso depende de la calidad de los eventos vitales urbanos y de cómo se asignaron. La segunda, que las grandes ciudades preindustriales y del siglo XIX tuvieron con frecuencia mortalidad más alta que su entorno rural, en particular infantil, aunque esa penalización varió mucho entre lugares y se redujo o se invirtió con el saneamiento.
 
-**Sostiene moderadamente** que el crecimiento natural urbano fue un componente importante del crecimiento de las ciudades en muchos países en desarrollo durante el siglo XX, incluida buena parte de América Latina. El argumento tiene apoyo comparativo, y su cuantificación caso por caso está limitada por la calidad de los eventos vitales urbanos y por la asignación por ocurrencia.
+Lo que sigue discutiéndose es *por qué* esas ciudades tenían tanta mortalidad en el agregado, donde compiten el riesgo ambiental y el efecto de composición por migración. Se discute también cuánto pesaron el empuje rural y la atracción urbana en episodios concretos, algo que no puede leerse del saldo migratorio, y qué efecto tiene la primacía sobre el desarrollo, con defensores de signos opuestos: economías de aglomeración por un lado, costos de congestión y captura política por otro.
 
-**Sostiene moderadamente** que las grandes ciudades preindustriales y del siglo XIX tuvieron con frecuencia mortalidad más alta que su entorno rural, en particular infantil. La penalización urbana varió mucho entre lugares y se redujo o invirtió con el saneamiento.
+Lo que estos datos no permiten afirmar es que la urbanización cause por sí misma inestabilidad; que un aumento de la fracción urbana demuestre un éxodo rural; que los migrantes que llegaron a ciudades con desempleo se hayan equivocado; ni que dos países con la misma cifra de urbanización tengan sistemas urbanos parecidos.
 
-**Es materia de debate** el mecanismo de esa mortalidad agregada, donde compiten el riesgo ambiental y la composición por migración. Es materia de debate, además, el peso relativo de empuje rural y atracción urbana en episodios concretos, que no puede leerse del saldo migratorio, y el efecto de la primacía sobre el desarrollo, que tiene defensores de signos opuestos: economías de aglomeración por un lado, costos de congestión y captura política por otro.
-
-**No sostiene** que la urbanización cause por sí misma inestabilidad; que un aumento de la fracción urbana demuestre un éxodo rural; que los migrantes a ciudades con desempleo se hayan equivocado; ni que dos países con la misma cifra de urbanización tengan sistemas urbanos parecidos.
-
-El estándar de escritura que se desprende es simple. Toda cifra de urbanización debe ir acompañada de su definición; toda comparación temporal, de una versión a definición constante o de una advertencia; y toda atribución a la migración, de la palabra «residuo» cuando lo sea.
+De ahí sale un estándar de escritura simple. Toda cifra de urbanización debe ir con su definición; toda comparación en el tiempo, con una versión a definición constante o con una advertencia; y toda atribución a la migración, con la palabra «residuo» cuando lo sea.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -256,7 +252,7 @@ Para trabajo de archivo, De Ramón ofrece la entrada santiaguina y Luis Alberto 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la ciudad en dos definiciones.** Elijan una provincia o región chilena, de preferencia la misma de su ficha demográfica de [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md), y dos censos. Produzcan: la fracción urbana publicada en ambas fechas, con la definición de urbano de cada censo copiada de su documentación; la lista de localidades que cambiaron de categoría, o una declaración de que no pudieron reconstruirla; la fracción urbana a definición constante o sus cotas; la descomposición del crecimiento urbano en los tres componentes, con cada término rotulado como observado, supuesto o residual; y un párrafo final de no más de 120 palabras. La pareja revisora debe intentar escribir un titular falso a partir de sus mismos datos; si lo logra sin violar ninguna frase del informe, el informe necesita otra advertencia.
+**Taller: la ciudad en dos definiciones.** Elige una provincia o región chilena, de preferencia la misma de tu ficha demográfica de [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md), y dos censos. Reúne: la fracción urbana publicada en ambas fechas, con la definición de urbano de cada censo copiada de su documentación; la lista de localidades que cambiaron de categoría, o una declaración de que no pudiste reconstruirla; la fracción urbana a definición constante o sus cotas; la descomposición del crecimiento urbano en los tres componentes, con cada término rotulado como observado, supuesto o residual; y un párrafo final de no más de 120 palabras. Para ponerlo a prueba, intenta escribir un titular falso a partir de tus mismos datos; si lo logras sin violar ninguna frase de tu informe, el informe necesita otra advertencia. Si lo haces con otras personas, que sea una de ellas quien intente escribir ese titular.
 
 **Ejercicio 1 (básico).** Un territorio ficticio pasa de 60 % a 70 % de población urbana. Su población total crece de 500.000 a 600.000. ¿Cuántos habitantes urbanos ganó, en qué porcentaje creció la población urbana y en qué porcentaje la rural?
 
@@ -315,11 +311,11 @@ La condición es $40=100\cdot E/L_u$, así que $E/L_u=0{,}4$ y la tasa de desemp
 
 **Confundir crecimiento de la capital con primacía.** La primacía es relativa. Requiere mirar a la segunda ciudad y a las siguientes.
 
-**Aceptar la mirada de la fuente alarmada.** Los informes de higiene, policía y beneficencia describen a los habitantes pobres desde quienes querían administrarlos. Son indispensables, y sus adjetivos no son datos.
+**Creerle el tono a la fuente alarmada.** Los informes de higiene, policía y beneficencia describen a los habitantes pobres desde quienes querían administrarlos. Los necesitas, porque casi no hay otras fuentes, pero sus adjetivos («miseria», «inmoralidad») no son datos.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Un amigo ve que la fracción urbana de su región subió veinte puntos y concluye que «todo el mundo se fue a la ciudad». Para ver si ya puedes ayudarlo, intenta responder con tus propias palabras:
 
 1. ¿Cómo puede subir la fracción urbana de un país en el que nadie ha cambiado de residencia? Da dos maneras.
 2. ¿Por qué un componente puede explicar 30 % del crecimiento urbano y 0 % de la urbanización?

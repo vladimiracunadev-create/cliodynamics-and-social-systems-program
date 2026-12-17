@@ -11,7 +11,7 @@
 > **Bloque:** [B05 · Demografía y condiciones materiales](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — está bien establecido que la migración es selectiva y que responde a ingresos, redes y políticas, pero sus efectos sobre salarios, conflicto y estabilidad, y el peso de la presión sobre los recursos como causa, siguen en disputa.
 
-![Mapa de la clase C030](../../assets/diagramas/clases/C030.svg)
+![Matriz de aspiración y capacidad de migrar: solo emigra quien quiere y puede; quien quiere y no puede queda inmovilizado.](../../assets/diagramas/clases/C030.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -39,11 +39,11 @@ Una misma frase general resulta inaplicable, equívoca y ambivalente en tres cas
 
 ## 🎯 Propósito
 
-Cuando las condiciones materiales se deterioran, las personas no tienen una sola respuesta disponible. Pueden trabajar más horas, cambiar de cultivo, postergar el matrimonio, endeudarse, organizarse, protestar o irse. La migración es una de esas respuestas, y ocupa un lugar peculiar en la explicación histórica: se la ha tratado como válvula que alivia las crisis, como mecha que las enciende y como síntoma que las delata. Las tres lecturas pueden documentarse con casos, lo que debería volvernos cautelosos con cualquiera de ellas.
+Cuando las condiciones materiales se deterioran, la gente no tiene una sola respuesta disponible. Puede trabajar más horas, cambiar de cultivo, postergar el matrimonio, endeudarse, organizarse, protestar o irse. La migración es una de esas respuestas, y ocupa un lugar curioso en la explicación histórica: se la ha tratado como válvula que alivia las crisis, como mecha que las enciende y como síntoma que las delata. Las tres lecturas se pueden documentar con casos, y eso debería volvernos cautelosos con cualquiera de ellas, como te pasó con la frase del manuscrito, que no se dejaba aplicar igual a los tres movimientos.
 
-La decisión de investigación que esta clase habilita es **evaluar una afirmación que vincule presión sobre los recursos, migración y un resultado social, separando tres preguntas: cuánta gente se movió, quiénes se movieron y qué habría ocurrido sin el movimiento**. La primera es contable y se resuelve con la ecuación compensadora de [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) y sus variantes. La segunda es un problema de selección y cambia la interpretación de casi todas las comparaciones entre migrantes y no migrantes. La tercera es un problema causal, con contrafactuales en origen y en destino.
+Esta clase te enseña a someter una afirmación que une presión sobre los recursos, migración y un resultado social a tres preguntas por separado. Cuánta gente se movió: es contable y se resuelve con la ecuación compensadora de [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) y sus variantes. Quiénes se movieron: es un problema de selección, porque quienes se van no son una muestra al azar de quienes se quedan y eso altera casi toda comparación entre ambos grupos. Y qué habría ocurrido sin el movimiento: es un problema causal que exige imaginar un contrafactual en el lugar de origen y en el de destino.
 
-Esta clase cierra el bloque sobre la transición demográfica chilena. Reúne la contabilidad ([C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md)), las edades ([C026](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md)), las ciudades ([C027](../B05-demografia-y-condiciones-materiales/C027-urbanizacion-y-movilidad.md)), los shocks sanitarios ([C028](../B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md)) y el trabajo ([C029](../B05-demografia-y-condiciones-materiales/C029-trabajo-capital-humano-y-empleo.md)), y añade el componente más volátil de la población. Al terminar deberías poder completar la ficha demográfica de una provincia chilena en dos fechas y escribir, con la sobriedad debida, qué papel pudo tener el movimiento de personas en su historia. Deberías poder hacerlo, además, sin tratar a quienes se movieron como un fluido ni como una amenaza.
+Esta clase cierra el bloque. Reúne la contabilidad ([C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md)), las edades ([C026](../B05-demografia-y-condiciones-materiales/C026-estructura-por-edades.md)), las ciudades ([C027](../B05-demografia-y-condiciones-materiales/C027-urbanizacion-y-movilidad.md)), los shocks sanitarios ([C028](../B05-demografia-y-condiciones-materiales/C028-salud-epidemias-y-shocks.md)) y el trabajo ([C029](../B05-demografia-y-condiciones-materiales/C029-trabajo-capital-humano-y-empleo.md)), y suma el componente más volátil de la población. Al terminar podrás completar la ficha demográfica de una provincia chilena en dos fechas y escribir, con sobriedad, qué papel pudo tener el movimiento de personas en su historia, sin tratar a quienes se movieron como un fluido ni como una amenaza.
 
 ## 📋 Resultados de aprendizaje
 
@@ -61,17 +61,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Flujo, stock y saldo.** El flujo es el número de desplazamientos en un intervalo; el stock, el número de personas que en una fecha residen fuera de su lugar de nacimiento o de su residencia anterior; el saldo, la diferencia entre entradas y salidas. *Definición operacional:* cada uno requiere territorio, umbral de duración y fecha o intervalo. *Contraejemplo:* inferir que hubo poca migración porque el saldo fue cercano a cero. Cien mil llegadas y cien mil partidas dan saldo cero y una sociedad transformada.
+**Flujo, stock y saldo.** Son tres maneras de contar la migración, y no equivalen. El flujo es el número de desplazamientos en un intervalo; el stock es el número de personas que, en una fecha, viven fuera de su lugar de nacimiento o de su residencia anterior; el saldo es la diferencia entre entradas y salidas. Cada uno necesita un territorio, un umbral de duración (¿cuánto tiempo fuera cuenta como migrar?) y una fecha o intervalo. Un saldo cercano a cero no significa poca migración: cien mil llegadas y cien mil partidas dan saldo cero y una sociedad transformada.
 
-**Selección migratoria.** Diferencia sistemática entre quienes se mueven y quienes no, en atributos previos al movimiento. *Definición operacional:* comparación de características de origen, medidas antes de partir, entre futuros migrantes y futuros no migrantes. *Contraejemplo:* concluir que emigrar duplica el ingreso porque los emigrados ganan el doble que quienes se quedaron. Si partieron quienes ya habrían ganado más, parte de la brecha existía de antemano.
+**Selección migratoria.** Quienes se mueven no se parecen en todo a quienes se quedan; difieren de manera sistemática en rasgos que existían antes de partir. Para detectarla hay que comparar características de origen, medidas antes del viaje, entre futuros migrantes y futuros no migrantes. Si los emigrados ganan el doble que quienes se quedaron, no concluyas que emigrar duplica el ingreso: si partieron quienes ya habrían ganado más, parte de la brecha existía de antemano.
 
-**Redes y causación acumulada.** Proceso por el cual cada migración reduce el costo y el riesgo de las siguientes, porque los primeros migrantes aportan información, alojamiento y contactos. *Definición operacional:* aumento de la probabilidad de migrar a un destino dado condicional a tener parientes o paisanos allí, con las condiciones económicas constantes. *Contraejemplo:* atribuir a redes que muchas personas de un valle fueran al mismo puerto cuando existía un solo camino.
+**Redes y causación acumulada.** Cada migración vuelve más barata y menos arriesgada la siguiente, porque los primeros migrantes aportan información, alojamiento y contactos. Es un círculo que se alimenta solo: cuantos más paisanos hay en un lugar, más fácil resulta que llegue otro. Se reconoce porque aumenta la probabilidad de migrar a un destino dado entre quienes tienen parientes o paisanos allí, manteniendo las condiciones económicas iguales. No bastan los números: que muchas personas de un valle fueran al mismo puerto puede deberse a que había un solo camino y no a una red.
 
-**Salida, voz y lealtad.** Esquema de Albert Hirschman según el cual los miembros descontentos de una organización pueden retirarse o intentar cambiarla desde dentro, con la lealtad modulando la elección (Hirschman, 1970). *Definición operacional:* aplicado a la migración, predice bajo ciertas condiciones que facilitar la salida reduce la protesta. *Contraejemplo:* usarlo para afirmar que toda emigración estabiliza. Si parten los moderados, o si la diáspora financia a la oposición, salida y voz pueden crecer juntas.
+**Salida, voz y lealtad.** Es el esquema de Albert Hirschman: cuando una organización no cumple, sus miembros descontentos pueden retirarse (salida) o intentar cambiarla desde dentro (voz), y la lealtad modula cuál escogen (Hirschman, 1970). Aplicado a la migración, predice que, bajo ciertas condiciones, facilitar la salida reduce la protesta. Pero no sirve para afirmar que toda emigración estabiliza: si parten los moderados, o si la diáspora financia a la oposición, salida y voz pueden crecer juntas.
 
-**Migración forzada.** Desplazamiento en que la opción de permanecer ha sido eliminada o vuelta intolerable por coerción, violencia o desastre. *Definición operacional:* se evalúa por el conjunto de alternativas disponibles y por el agente que lo restringió; entre lo plenamente voluntario y lo plenamente forzado hay un gradiente. *Contraejemplo:* modelar una deportación como respuesta óptima a diferenciales de salario.
+**Migración forzada.** Es el desplazamiento en que la opción de quedarse fue eliminada o se volvió intolerable por coerción, violencia o desastre. Entre lo plenamente voluntario y lo plenamente forzado hay un gradiente, y se evalúa mirando qué alternativas tenía la persona y quién las restringió. Por eso modelar una deportación como la respuesta óptima a diferenciales de salario es un error de concepto, no solo de precisión.
 
-**Adaptación.** Cambio en prácticas, asignación de recursos o instituciones que permite absorber una presión. La migración es una forma de adaptación entre otras, en origen, y genera a su vez necesidades de adaptación en destino. *Definición operacional:* se identifica el problema, el conjunto de respuestas disponibles y quién carga los costos de cada una. *Contraejemplo:* llamar resiliencia de una región a que su población se haya marchado.
+**Adaptación.** Es el cambio de prácticas, de uso de recursos o de instituciones que permite absorber una presión. La migración es una forma de adaptación entre otras, desde el punto de vista del origen, y genera a su vez necesidades de adaptación en el destino. Para analizarla identifica el problema, las respuestas que realmente estaban disponibles y quién cargó con los costos de cada una. Llamar «resiliencia» de una región a que su población se haya marchado confunde adaptarse con vaciarse.
 
 ## 📖 Desarrollo
 
@@ -85,30 +85,30 @@ A comienzos de la década de 1990, Douglas Massey y colaboradores ordenaron las 
 
 ### Mecanismo: la presión no se traduce sola
 
-El razonamiento malthusiano ingenuo tiene la forma «más personas por unidad de recurso, por lo tanto emigración». Entre el antecedente y el consecuente hay, sin embargo, una serie de bifurcaciones que el investigador debe recorrer.
+El razonamiento malthusiano ingenuo tiene la forma «más personas por unidad de recurso, por lo tanto emigración». Entre el antecedente y el consecuente hay, sin embargo, una serie de bifurcaciones que tienes que recorrer una por una. El diagrama las muestra: cada rombo es una pregunta cuya respuesta cambia el camino.
 
 ```mermaid
 flowchart TD
-    A[Deterioro de recursos por habitante o por hogar] --> B{Origen del deterioro}
-    B -->|Crecimiento, clima, mercado| C[Presion]
-    B -->|Despojo o violencia| D[Desplazamiento inducido]
-    C --> E{Hay adaptacion local viable}
-    E -->|Si| F[Intensificar, diversificar, postergar matrimonio]
-    E -->|No o insuficiente| G{Hay aspiracion y capacidad de partir}
-    G -->|Ambas| H[Emigracion selectiva]
-    G -->|Aspiracion sin capacidad| I[Inmovilidad involuntaria]
-    G -->|Capacidad sin aspiracion| J[Permanencia y posible voz]
-    H --> K[Efectos en origen: salarios, remesas, liderazgo perdido]
-    H --> L[Efectos en destino: trabajo, vivienda, politica]
+    A["Deterioro de recursos por habitante o por hogar"] --> B{"Origen del deterioro"}
+    B -->|"Crecimiento, clima, mercado"| C["Presión"]
+    B -->|"Despojo o violencia"| D["Desplazamiento inducido"]
+    C --> E{"¿Hay adaptación local viable?"}
+    E -->|"Sí"| F["Intensificar, diversificar, postergar el matrimonio"]
+    E -->|"No o insuficiente"| G{"¿Hay aspiración y capacidad de partir?"}
+    G -->|"Ambas"| H["Emigración selectiva"]
+    G -->|"Aspiración sin capacidad"| I["Inmovilidad involuntaria"]
+    G -->|"Capacidad sin aspiración"| J["Permanencia y posible voz"]
+    H --> K["Efectos en el origen: salarios, remesas, liderazgo perdido"]
+    H --> L["Efectos en el destino: trabajo, vivienda, política"]
     D --> L
-    I --> M[Protesta, deterioro o dependencia]
+    I --> M["Protesta, deterioro o dependencia"]
 ```
 
 Tres nodos merecen comentario. El nodo `B` obliga a preguntar de dónde viene la escasez, porque la misma cantidad de hectáreas por familia puede resultar de generaciones de partición hereditaria o de un remate de tierras. El nodo `E` recoge la objeción de Ester Boserup a Malthus, que [C111](../B15-clima-ecologia-y-energia/C111-trampas-maltusianas-y-la-respuesta-de-boserup.md) desarrolla: la presión puede inducir intensificación. Y el nodo `I` es el que más se olvida: quienes peor están pueden ser precisamente quienes no logran irse. Si eso ocurre, las regiones más golpeadas mostrarán poca emigración, y un análisis que use la emigración como indicador de sufrimiento leerá el mapa al revés.
 
 ### Medición: cómo se cuenta a quien se fue
 
-Hay cuatro familias de métodos, con errores distintos.
+Recuerda las tres preguntas del comienzo (cuánta gente, quiénes, qué habría pasado sin el movimiento). La primera es la de medición, y para responderla hay cuatro familias de métodos, con errores distintos.
 
 **Registros de cruce o de destino.** Listas de pasajeros, registros de colonización, contratos de enganche, permisos. Observan flujos, por lo general en una sola dirección, y dependen de que el cruce estuviera controlado. Una frontera cordillerana decimonónica no lo estaba.
 
@@ -116,7 +116,7 @@ Hay cuatro familias de métodos, con errores distintos.
 
 **Residuo de la ecuación compensadora.** Da el saldo total y hereda los errores de censos y registros vitales, como se demostró en [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md).
 
-**Razones de supervivencia intercensal.** Es la variante por edad del residuo, y suele ser la más útil en historia. Se toma a una cohorte en el primer censo, se le aplica la probabilidad de sobrevivir hasta el segundo y se compara el número esperado con el observado diez años después, cuando la cohorte tiene diez años más:
+**Razones de supervivencia intercensal.** Es la variante por edad del residuo, y suele ser la más útil en historia. La idea es seguir a un grupo de edad de un censo al siguiente: se toma una cohorte en el primer censo, se le aplica la probabilidad de sobrevivir diez años y se compara cuántos deberían quedar con cuántos hay realmente en el segundo censo, cuando la cohorte tiene diez años más. La diferencia es la migración neta de esa cohorte:
 
 $$
 \widehat{M}_{a}=P_{a+10,\,t+10}-S_a\,P_{a,\,t},
@@ -146,7 +146,7 @@ Lo aprendido en esta clase sugiere tres exigencias para esos modelos. Primera, l
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C030](../../assets/diagramas/clases/C030-ejemplo.svg)
+![Cuadrícula de 200 puntos que representa la cohorte de Quebrada Alta: 15.800 presentes, 1.400 fallecidos y 2.800 ausentes.](../../assets/diagramas/clases/C030-ejemplo.svg)
 
 Estimaremos la migración neta de una cohorte en Quebrada Alta, una provincia **ficticia**, entre dos censos separados por diez años. Todas las cifras son inventadas.
 
@@ -232,17 +232,13 @@ Como extensión, simula pares de hermanos que comparten la mitad de su component
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que la migración es selectiva por edad y, con signos que varían según el contexto, por ingreso, educación y otros atributos; que los jóvenes adultos están sobrerrepresentados en la mayoría de los flujos laborales; que las redes previas predicen fuertemente los destinos, y que las comparaciones simples entre migrantes y no migrantes no identifican el efecto de migrar.
+Hay un núcleo bastante firme: la migración es selectiva por edad y, con signos que varían según el contexto, por ingreso, educación y otros atributos; los jóvenes adultos están sobrerrepresentados en la mayoría de los flujos laborales; las redes previas predicen con fuerza los destinos; y las comparaciones simples entre migrantes y no migrantes no identifican el efecto de migrar.
 
-**Sostiene moderadamente** que la emigración masiva europea anterior a la Primera Guerra Mundial contribuyó a elevar salarios en varios países de origen y a la convergencia atlántica. La evidencia combina series, modelos de equilibrio y estudios más recientes con microdatos, y las magnitudes dependen de supuestos sobre movilidad del capital y contrafactuales.
+Con menos firmeza se sostiene que la emigración masiva europea anterior a la Primera Guerra Mundial contribuyó a elevar salarios en varios países de origen y a la convergencia atlántica. La evidencia combina series, modelos de equilibrio y estudios más recientes con microdatos, y las magnitudes dependen de supuestos sobre movilidad del capital y contrafactuales.
 
-**Es materia de debate** el efecto de la inmigración sobre los salarios de los trabajadores nativos menos calificados en el corto plazo, como muestra la controversia sobre Mariel. La posición que encuentra efectos pequeños y la que encuentra efectos apreciables en grupos específicos tienen defensores competentes, y parte del desacuerdo es de medición y parte de teoría sobre ajuste.
+Lo que sigue abierto es bastante. El efecto de la inmigración sobre los salarios de los trabajadores nativos menos calificados en el corto plazo, como muestra la controversia sobre Mariel: la posición que halla efectos pequeños y la que halla efectos apreciables en grupos específicos tienen defensores competentes, y parte del desacuerdo es de medición y parte de teoría sobre cómo se ajusta el mercado. La hipótesis de la válvula política: que la salida de descontentos reduzca la protesta es plausible y tiene casos a favor, pero que a largo plazo la emigración debilite la presión por reformas, o que por el contrario la alimente con remesas e ideas, depende del contexto, y no hay un signo general establecido. Y la magnitud de la migración atribuible a factores ambientales, por su interacción con todos los demás impulsores y por la existencia de inmovilidad involuntaria.
 
-**Es materia de debate** la hipótesis de la válvula política. Que la salida de descontentos reduzca la protesta es plausible y tiene casos a favor. Que la emigración debilite a largo plazo la presión por reformas, o que por el contrario la alimente mediante remesas e ideas, depende del contexto. No hay un signo general establecido.
-
-**Es materia de debate**, asimismo, la magnitud de la migración atribuible a factores ambientales, por la interacción con todos los demás impulsores y por la existencia de inmovilidad involuntaria.
-
-**No sostiene** que la presión demográfica produzca emigración de manera automática; que poca emigración indique buenas condiciones; que un saldo neto informe sobre flujos brutos; que la inmigración sea por sí misma una causa de inestabilidad; ni que correlaciones agregadas entre presencia de migrantes y algún resultado permitan atribuir conductas a las personas migrantes. Esta última es la falacia ecológica, y en este tema tiene consecuencias políticas directas.
+Lo que no se puede afirmar es que la presión demográfica produzca emigración de manera automática; que poca emigración indique buenas condiciones; que un saldo neto informe sobre flujos brutos; que la inmigración sea por sí misma una causa de inestabilidad; ni que correlaciones agregadas entre presencia de migrantes y algún resultado permitan atribuir conductas a las personas migrantes. Esta última es la falacia ecológica, y en este tema tiene consecuencias políticas directas.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -258,7 +254,7 @@ La tercera es la protección de personas vivas. Los microdatos sobre migración 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): cerrar la ficha demográfica.** Este taller entrega el producto del bloque. Reúnan la ficha iniciada en [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) y complétenla para su provincia o región en dos fechas: población y cambio intercensal con cobertura; estructura por edades con denominadores; fracción urbana con definición; mayor crisis de mortalidad documentable; estructura ocupacional con definición de trabajo, y, desde hoy, migración neta de al menos una cohorte por razones de supervivencia con análisis de sensibilidad. Cierren con una página titulada «Lo que esta ficha no permite afirmar». Intercámbienla con otra pareja, que debe verificar a mano tres cifras elegidas por ella y señalar la frase con mayor distancia entre fuente y conclusión.
+**Taller: cerrar la ficha demográfica.** Este taller entrega el producto del bloque. Reúne la ficha iniciada en [C025](../B05-demografia-y-condiciones-materiales/C025-demografia-historica.md) y complétala para tu provincia o región en dos fechas: población y cambio intercensal con cobertura; estructura por edades con denominadores; fracción urbana con definición; mayor crisis de mortalidad documentable; estructura ocupacional con definición de trabajo, y, desde hoy, migración neta de al menos una cohorte por razones de supervivencia con análisis de sensibilidad. Cierra con una página titulada «Lo que esta ficha no permite afirmar». Cuando termines, verifica a mano tres cifras elegidas por ti y señala la frase con mayor distancia entre fuente y conclusión. Si lo haces con otras personas, intercámbienla para que otra persona haga esa verificación.
 
 **Ejercicio 1 (básico).** Dos provincias ficticias tienen 100.000 habitantes. En diez años, a la primera llegan 3.000 personas y se van 2.000; a la segunda llegan 40.000 y se van 39.000. Calcula el saldo y la tasa de recambio (entradas más salidas, sobre la población). Discute qué diría un análisis basado solo en saldos.
 
@@ -327,7 +323,7 @@ Con los valores dados: $100\cdot\frac{1-1{,}08^{-T}}{0{,}08}\ge 900$, o sea $1-1
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Ahora que has recorrido todo el bloque, imagina que alguien te propone que «la migración fue la válvula de escape de la crisis chilena». Responde con tus propias palabras, como si fueras tú quien tiene que contestarle:
 
 1. ¿Qué observa y qué no observa una pregunta censal sobre lugar de nacimiento?
 2. ¿Por qué el método de supervivencia intercensal no necesita datos de nacimientos, y qué necesita en su lugar?
