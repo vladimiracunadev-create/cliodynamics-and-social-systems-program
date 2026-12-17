@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Generalización.** Es el desempeño de un modelo sobre casos que no intervinieron en su construcción y que proceden de la población de interés. *Definición operacional:* se mide la métrica declarada sobre un conjunto de prueba apartado antes de cualquier decisión de modelado, con una regla de separación que imita el uso previsto. *Contraejemplo:* el error calculado sobre los mismos datos con que se ajustó el modelo mide ajuste, y puede ser cero en un modelo inútil.
+**Generalización.** Es qué tan bien funciona el modelo con casos que nunca vio y que vienen de la situación que de verdad te interesa. Se mide con la métrica que declaraste, sobre un conjunto de prueba que apartaste antes de tomar cualquier decisión de modelado y cuya separación imita el uso previsto (por ejemplo, entrenar con el pasado y probar con el futuro). El error calculado sobre los mismos datos con que se ajustó el modelo mide otra cosa, el ajuste, y puede ser cero en un modelo inútil, igual que un estudiante que memorizó las respuestas del ensayo.
 
-**Fuga de información.** Es la presencia, durante el entrenamiento o la selección del modelo, de información que no estaría disponible en el momento real de predecir. *Definición operacional:* existe al menos una variable, transformación o decisión cuyo valor depende del resultado o de datos posteriores a la fecha de corte. *Contraejemplo:* usar la población censada en 1854 para predecir un evento de 1859 no es fuga, si el censo estaba hecho y publicado; usar una interpolación entre los censos de 1854 y 1865 sí lo es.
+**Fuga de información.** Es cuando, mientras construyes el modelo, se cuela algo que en el momento real de predecir no habrías sabido, y el modelo termina leyendo la respuesta. Basta con que exista una variable, una transformación o una decisión cuyo valor dependa del resultado o de datos posteriores a la fecha de corte. Usar la población censada en 1854 para predecir un evento de 1859 no es fuga si ese censo ya estaba hecho y publicado; usar una interpolación entre los censos de 1854 y 1865 sí lo es, porque esa cifra intermedia solo se pudo calcular después.
 
-**Línea base.** Es el predictor simple contra el que se compara el modelo. *Definición operacional:* se define antes de ajustar nada e incluye como mínimo la tasa histórica y, en series, la persistencia del último valor. *Contraejemplo:* comparar un bosque aleatorio contra una regresión deliberadamente mal especificada no establece el valor del bosque.
+**Línea base.** Es el predictor más simple posible, contra el que debes poder ganar para que el modelo valga la pena. Se define antes de ajustar nada e incluye, como mínimo, la tasa histórica del evento (predecir siempre «lo que suele pasar») y, en series de tiempo, la persistencia (suponer que mañana será igual que hoy). Comparar un bosque aleatorio, un modelo que combina muchos árboles de decisión, contra una regresión deliberadamente mal hecha no establece el valor del bosque: lo que importa es la línea base honesta.
 
-**Desbalance de clases.** Es la situación en que una de las categorías del resultado es mucho más frecuente. *Definición operacional:* la prevalencia del evento es lo bastante baja como para que el clasificador constante obtenga una exactitud alta. *Contraejemplo:* en un corpus de cartas donde la mitad son comerciales y la mitad privadas, la exactitud es una métrica razonable.
+**Desbalance de clases.** Ocurre cuando una de las categorías del resultado es mucho más frecuente que la otra, como las rebeliones frente a los años tranquilos. Se reconoce cuando la prevalencia del evento (qué fracción de los casos lo contiene) es tan baja que un clasificador que siempre responde «no» obtiene una exactitud alta. En un corpus de cartas donde la mitad son comerciales y la mitad privadas no hay desbalance, y la exactitud sí es una métrica razonable.
 
-**Calibración probabilística.** Es la correspondencia entre las probabilidades emitidas y las frecuencias observadas. *Definición operacional:* entre los casos a los que el modelo asignó probabilidad cercana a $p$, el evento ocurre en una fracción cercana a $p$. *Contraejemplo:* un modelo que ordena perfectamente los casos de menor a mayor riesgo pero asigna 0,9 a sucesos que ocurren una de cada diez veces discrimina bien y está mal calibrado.
+**Calibración probabilística.** Es que lo que el modelo dice se cumpla en la misma proporción. Si entre todos los casos a los que asignó probabilidad cercana a 0,3 el evento ocurre más o menos el 30 % de las veces, el modelo está bien calibrado. Es distinto de ordenar bien: un modelo que clasifica perfectamente los casos de menor a mayor riesgo, pero asigna 0,9 a sucesos que ocurren una de cada diez veces, discrimina bien y aun así está mal calibrado, y quien use sus probabilidades al pie de la letra se equivocará.
 
-**Importancia de una variable.** Es una medida de cuánto depende el desempeño del modelo de disponer de esa variable. *Definición operacional:* cambio en la métrica de prueba al permutar o retirar la variable, con el resto del procedimiento fijo. *Contraejemplo:* que la presencia de una guarnición sea la variable más importante para predecir motines no implica que instalar guarniciones los cause; pueden haberse instalado donde se los temía.
+**Importancia de una variable.** Responde cuánto empeora el modelo si le quitas esa variable. Se mide como el cambio en la métrica de prueba cuando se permuta (se baraja al azar) o se retira la variable, con todo lo demás fijo. Describe de qué se sirve el modelo, no qué causa el fenómeno: que la presencia de una guarnición sea la variable más importante para predecir motines no implica que instalar guarniciones los cause, porque pueden haberse instalado precisamente donde se los temía.
 
 ## 📖 Desarrollo
 
@@ -75,7 +75,7 @@ Al finalizar la clase podrás:
 
 En 2001 el estadístico Leo Breiman describió su disciplina como dividida en dos culturas. Una parte de suponer un modelo estocástico para el proceso que generó los datos, estima sus parámetros e interpreta. La otra trata ese proceso como desconocido y busca algoritmos que predigan bien, juzgándolos por su error fuera de muestra (Breiman, 2001). Breiman argumentaba a favor de dar mucho más espacio a la segunda, con el reproche de que la primera obtenía conclusiones sobre el mundo a partir de modelos cuyo ajuste nadie había puesto seriamente a prueba. El artículo se publicó con réplicas de estadísticos eminentes que defendían la interpretabilidad y el razonamiento sobre el mecanismo, y leerlas juntas sigue siendo formativo.
 
-Galit Shmueli precisó después la distinción en términos operativos. Modelar para explicar y modelar para predecir difieren en la elección de variables, en el tratamiento de la colinealidad, en la manera de seleccionar el modelo y en el criterio de éxito; un modelo con poder explicativo puede predecir mal y un modelo que predice bien puede usar como insumos síntomas sin ningún valor causal (Shmueli, 2010).
+Galit Shmueli precisó después la distinción en términos operativos. Modelar para explicar y modelar para predecir difieren en la elección de variables, en el tratamiento de la colinealidad (variables que se parecen tanto entre sí que no se puede separar su efecto), en la manera de seleccionar el modelo y en el criterio de éxito; un modelo con poder explicativo puede predecir mal y un modelo que predice bien puede usar como insumos síntomas sin ningún valor causal (Shmueli, 2010).
 
 Para la historia cuantitativa la tensión es aguda. La cliodinámica quiere teorías de mecanismo, como la estructural-demográfica, y quiere someterlas a prueba. La predicción fuera de muestra es una de las pocas pruebas severas disponibles. Pero un éxito predictivo obtenido con quinientas variables y un algoritmo opaco no confirma ninguna teoría en particular. La posición de trabajo de este programa es usar modelos flexibles para acotar cuánta regularidad hay en los datos, y modelos de mecanismo para proponer de dónde viene.
 
@@ -95,7 +95,7 @@ La mitad de los errores se cometen antes de escribir código. Una tarea predicti
 
 ### Separar: entrenamiento, validación y prueba con tiempo de por medio
 
-El esquema básico divide los datos en tres. Con el conjunto de entrenamiento se ajustan parámetros. Con el de validación se eligen el algoritmo, los hiperparámetros y el umbral. El de prueba se usa una vez, al final, para estimar el desempeño. El texto de referencia para el detalle técnico de estos procedimientos es el de Hastie, Tibshirani y Friedman (Hastie, Tibshirani y Friedman, 2009).
+El esquema básico divide los datos en tres. Con el conjunto de entrenamiento se ajustan parámetros. Con el de validación se eligen el algoritmo, los hiperparámetros (las perillas que el modelo no aprende solo, como la profundidad de un árbol) y el umbral. El de prueba se usa una vez, al final, para estimar el desempeño. El texto de referencia para el detalle técnico de estos procedimientos es el de Hastie, Tibshirani y Friedman (Hastie, Tibshirani y Friedman, 2009).
 
 En datos históricos, la partición aleatoria de filas suele ser incorrecta. Las observaciones vecinas en el tiempo y en el espacio se parecen, de modo que repartirlas al azar coloca casi duplicados a ambos lados. La regla por defecto es separar por tiempo: entrenar con el pasado y probar con el futuro. Cuando la pregunta es de transferencia geográfica, se separa por región: entrenar sin un valle y probar en él.
 
@@ -129,7 +129,7 @@ $$
 \text{precisión}=\frac{VP}{VP+FP},\qquad \text{exhaustividad}=\frac{VP}{VP+FN}.
 $$
 
-La precisión responde qué fracción de las alarmas era verdadera. La exhaustividad responde qué fracción de los eventos fue avisada. Ambas dependen del umbral de decisión, y por eso suele reportarse la curva completa. Para clases muy desbalanceadas, la curva de precisión contra exhaustividad es más informativa que la curva ROC, que puede lucir excelente mientras la mayoría de las alarmas es falsa (Saito y Rehmsmeier, 2015).
+La precisión responde qué fracción de las alarmas era verdadera. La exhaustividad responde qué fracción de los eventos fue avisada. Ambas dependen del umbral de decisión, y por eso suele reportarse la curva completa. Para clases muy desbalanceadas, la curva de precisión contra exhaustividad es más informativa que la curva ROC, que enfrenta aciertos y falsas alarmas sobre todos los casos y puede lucir excelente mientras la mayoría de las alarmas es falsa (Saito y Rehmsmeier, 2015).
 
 Cuando el modelo emite probabilidades, conviene añadir el puntaje de Brier, que es el error cuadrático medio entre la probabilidad $p_i$ y el resultado $y_i\in\{0,1\}$:
 
@@ -251,15 +251,13 @@ Para seguir trabajando, haz tres cambios por separado. Sustituye `gasto` por su 
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que la evaluación sobre los mismos datos de ajuste sobrestima el desempeño, que la fuga de información infla métricas de manera sistemática y que la exactitud es engañosa con eventos raros. Son resultados estándar, demostrables y reproducibles con simulaciones como la de la práctica.
+Hay tres cosas de las que estamos bastante seguros, porque son resultados estándar que cualquiera puede reproducir con simulaciones como la de la práctica: evaluar sobre los mismos datos con que se ajustó el modelo sobrestima su desempeño, la fuga de información infla las métricas de manera sistemática, y la exactitud engaña cuando el evento es raro. En tareas específicas, además, los modelos de aprendizaje profundo han asistido de forma útil a especialistas que trabajan con grandes corpus históricos, como en la restauración y atribución de textos, siempre que se evalúen sobre material reservado.
 
-**Sostiene con firmeza, en tareas específicas,** que modelos de aprendizaje profundo pueden asistir de manera útil a especialistas en trabajos sobre grandes corpus históricos, como la restauración y atribución de textos, con evaluación sobre material reservado.
+Con más cautela puede decirse que, para muchos desenlaces sociales con datos en forma de tabla, la ventaja de los algoritmos complejos sobre modelos simples bien especificados es pequeña. Hay evidencia fuerte en algunos dominios, pero que valga para todos los problemas históricos no está establecido.
 
-**Sostiene moderadamente** que para muchos desenlaces sociales con datos tabulares la ventaja de algoritmos complejos sobre modelos simples bien especificados es pequeña. Hay evidencia fuerte en algunos dominios y la generalización a todos los problemas históricos no está establecida.
+Lo que se discute es qué valor científico tiene el éxito predictivo para la teoría histórica. Para unos es la prueba más severa disponible y debería ser condición para publicar modelos de mecanismo. Para otros, los eventos que interesan son pocos, heterogéneos y reflexivos (la gente reacciona a las predicciones), de modo que la predicción es un criterio mal adaptado y conviene dar prioridad a la explicación contrafactual o a la comparación estructurada.
 
-**Es materia de debate** qué valor científico tiene el éxito predictivo para la teoría histórica. Para unos es la prueba más severa disponible y debería ser condición de publicación de modelos de mecanismo. Para otros, los eventos de interés son pocos, heterogéneos y reflexivos, de modo que la predicción es un criterio mal adaptado y la explicación contrafactual o la comparación estructurada merecen prioridad.
-
-**No sostiene** que un modelo con buen desempeño haya descubierto causas; que la importancia de una variable mida su efecto; que un clasificador entrenado en un archivo sea neutral respecto de quienes produjeron el archivo; ni que un desempeño obtenido en un siglo se traslade a otro. Tampoco sostiene la conclusión escéptica de que, porque existen fugas, los métodos sean inútiles: la fuga se audita, y la auditoría se enseña.
+Lo que esa evidencia no permite concluir es que un modelo con buen desempeño haya descubierto causas, que la importancia de una variable mida su efecto, que un clasificador entrenado en un archivo sea neutral respecto de quienes produjeron el archivo, o que un desempeño obtenido en un siglo se traslade a otro. Y tampoco justifica el escepticismo contrario, el de pensar que porque existen fugas los métodos son inútiles: la fuga se audita, y esa auditoría se puede enseñar.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -326,17 +324,17 @@ Por eso la tasa base es la referencia natural. Nótese que usar la tasa *del con
 
 ## ⚠️ Errores frecuentes
 
-**Partir al azar datos con tiempo.** Mezclar años entre entrenamiento y prueba permite interpolar el pasado y llamarlo predicción. Si la pregunta es prospectiva, la partición lo es también.
+**Partir al azar datos con tiempo.** Si mezclas años entre entrenamiento y prueba, el modelo puede interpolar el pasado (rellenar un hueco entre dos años que ya conoce) y tú llamarlo predicción. Si la pregunta es prospectiva, la partición también tiene que serlo.
 
-**Preprocesar antes de separar.** Imputar, estandarizar o seleccionar variables con el conjunto completo filtra información de la prueba. Toda transformación que aprende algo se ajusta dentro del entrenamiento.
+**Preprocesar antes de separar.** Imputar valores faltantes, estandarizar o seleccionar variables con el conjunto completo filtra información de la prueba hacia el entrenamiento. Toda transformación que aprende algo de los datos debe ajustarse dentro del entrenamiento y aplicarse después a lo demás.
 
-**Usar la prueba muchas veces.** Cada vez que se cambia el modelo después de ver el resultado de prueba, ese conjunto se gasta un poco. Conviene registrar cuántas evaluaciones se hicieron.
+**Usar la prueba muchas veces.** Cada vez que cambias el modelo después de ver su resultado de prueba, ese conjunto se gasta un poco, porque tus decisiones ya lo incorporan. Conviene registrar cuántas evaluaciones se hicieron.
 
-**Omitir la línea base.** Un número de desempeño sin comparación no informa. La tasa histórica y la persistencia deben aparecer en la misma tabla.
+**Omitir la línea base.** Un 80 % de acierto no informa si no sabes cuánto acierta la regla tonta. La tasa histórica y la persistencia deben aparecer en la misma tabla que el modelo.
 
-**Interpretar importancias como efectos.** Las medidas de importancia describen de qué se sirve el modelo para predecir. La pregunta por qué pasaría si se interviniera la variable requiere otro diseño ([C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md)).
+**Interpretar importancias como efectos.** Las medidas de importancia describen de qué se sirve el modelo para predecir. La pregunta de qué pasaría si se interviniera la variable requiere otro diseño ([C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md)).
 
-**Reportar solo el promedio.** Si el desempeño se concentra en los casos bien documentados, el promedio oculta el hallazgo principal.
+**Reportar solo el promedio.** Si el buen desempeño se concentra en los casos bien documentados, el promedio esconde justamente el hallazgo principal: el modelo funciona donde hay archivo.
 
 ## ✅ Autoevaluación y rúbrica
 

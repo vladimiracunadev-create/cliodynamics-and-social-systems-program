@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Reproducibilidad computacional.** Es la obtención de los mismos resultados usando los mismos datos de entrada, el mismo código y las mismas condiciones de análisis. *Definición operacional:* una persona distinta, en otra máquina, ejecuta el comando documentado y obtiene las cifras publicadas dentro de una tolerancia declarada. *Contraejemplo:* llegar a una conclusión parecida con datos nuevos recolectados en otro archivo es replicación, un logro diferente.
+**Reproducibilidad computacional.** Significa que otra persona, con tus mismos datos y tu mismo código, obtiene tus mismas cifras. La prueba práctica es simple: alguien distinto, en otra máquina, ejecuta el comando que documentaste y obtiene los números publicados dentro de una tolerancia que declaraste de antemano. No hay que confundirla con la replicación. Llegar a una conclusión parecida con datos nuevos, recolectados en otro archivo, es replicar, y es un logro diferente y más exigente.
 
-**Robustez.** Es la estabilidad de la conclusión ante cambios razonables en decisiones de análisis. *Definición operacional:* se enumera un conjunto de especificaciones defendibles y se reporta la distribución del resultado sobre ellas. *Contraejemplo:* un resultado perfectamente reproducible que desaparece al cambiar la ponderación por país es reproducible y no es robusto.
+**Robustez.** Pregunta si la conclusión sobrevive cuando cambias, de manera razonable, alguna de las decisiones de análisis: cómo se pondera, qué años se excluyen, cómo se define el evento. Se evalúa enumerando las especificaciones defendibles y mirando cómo se distribuye el resultado entre ellas. Un resultado puede ser perfectamente reproducible y no ser robusto: si desaparece al cambiar la ponderación por país, cualquiera puede obtenerlo con tu código, pero depende de una elección que nadie justificó.
 
-**Procedencia.** Es el registro del origen y de las transformaciones de cada dato. *Definición operacional:* para cualquier valor de la tabla de análisis se puede indicar la fuente, la regla de extracción o codificación y los pasos que lo modificaron. *Contraejemplo:* la nota «fuente: archivo nacional» en el pie de una tabla no constituye procedencia, porque no permite llegar a ningún documento.
+**Procedencia.** Es la historia de cada dato: de dónde viene y qué le pasó en el camino. Se reconoce cuando, ante cualquier valor de la tabla de análisis, puedes indicar la fuente, la regla de extracción o codificación y los pasos que lo modificaron. La nota «fuente: archivo nacional» al pie de una tabla no es procedencia, porque no permite llegar a ningún documento.
 
-**Prueba automática.** Es un fragmento de código que comprueba una propiedad esperada y falla de manera visible si no se cumple. *Definición operacional:* corre sin intervención humana y devuelve éxito o error. *Contraejemplo:* mirar la gráfica y constatar que «se ve bien» es inspección; no se repite sola cuando alguien cambia una línea seis meses después.
+**Prueba automática.** Es un pequeño programa que verifica algo que debe cumplirse y avisa con claridad si no se cumple, sin que nadie tenga que mirarlo. Corre sola y devuelve éxito o error. Mirar la gráfica y constatar que «se ve bien» es inspección, que sirve el día en que la haces pero no se repite sola cuando alguien cambia una línea seis meses después.
 
-**Semilla.** Es el valor que fija el estado inicial de un generador de números pseudoaleatorios. *Definición operacional:* se declara en el código, se pasa explícitamente a cada componente estocástico y se guarda con los resultados. *Contraejemplo:* encontrar la semilla que produce la figura más favorable y fijar esa es reproducible y es deshonesto.
+**Semilla.** Los números «al azar» de un computador salen de una fórmula, y la semilla es el valor inicial que decide toda la secuencia: con la misma semilla, el mismo azar. Para que sirva se declara en el código, se pasa explícitamente a cada componente que usa azar y se guarda con los resultados. Y cuidado con la trampa: probar semillas hasta encontrar la que produce la figura más favorable y fijar esa es reproducible, pero es deshonesto.
 
-**Entorno.** Es el conjunto de versiones de lenguaje, bibliotecas y parámetros del sistema de los que depende la ejecución. *Definición operacional:* existe un archivo que permite reconstruirlo o, como mínimo, un registro de las versiones con que se obtuvieron los resultados. *Contraejemplo:* «corre en mi computador» describe un hecho sobre un computador.
+**Entorno.** Es todo lo que rodea al código y de lo que depende que funcione: la versión del lenguaje, de cada biblioteca y algunos parámetros del sistema. Se documenta con un archivo que permita reconstruirlo o, como mínimo, con un registro de las versiones usadas cuando se obtuvieron los resultados. «Corre en mi computador» describe un hecho sobre un computador y nada más.
 
 ## 📖 Desarrollo
 
@@ -83,7 +83,7 @@ En el plano de los datos, los principios FAIR fijaron un vocabulario compartido:
 
 Un proyecto pequeño no necesita infraestructura sofisticada. Necesita una estructura que un extraño entienda en cinco minutos. La que recomendamos para el laboratorio del bloque tiene seis piezas.
 
-Un archivo `LEEME` con la pregunta, el comando para ejecutar todo, el tiempo esperado de ejecución y la lista de resultados que se obtendrán. Una carpeta de **datos crudos** que nunca se modifica, acompañada de un manifiesto con la suma criptográfica de cada archivo. Una carpeta de **código** con los pasos numerados o encadenados. Una carpeta de **resultados** que puede borrarse entera y regenerarse. Un archivo de **decisiones**, del que hablaremos más abajo. Y una carpeta de **pruebas**.
+Un archivo `LEEME` con la pregunta, el comando para ejecutar todo, el tiempo esperado de ejecución y la lista de resultados que se obtendrán. Una carpeta de **datos crudos** que nunca se modifica, acompañada de un manifiesto con la suma criptográfica de cada archivo (una huella corta, calculada a partir del contenido, que cambia si se altera un solo carácter). Una carpeta de **código** con los pasos numerados o encadenados. Una carpeta de **resultados** que puede borrarse entera y regenerarse. Un archivo de **decisiones**, del que hablaremos más abajo. Y una carpeta de **pruebas**.
 
 La regla estructural más valiosa es la dirección única: los datos crudos alimentan al código, el código produce los resultados y nada fluye en sentido contrario. En cuanto alguien corrige a mano un valor en la tabla de resultados, o «limpia» el archivo crudo en una planilla, la cadena se rompe. Las correcciones a los datos se escriben como código o como un archivo de parches con su justificación.
 
@@ -244,15 +244,13 @@ Para el taller, separa este guion en tres archivos, mueve el CSV y el manifiesto
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que los errores de procesamiento en trabajos publicados existen, pueden afectar conclusiones influyentes y se detectan con mucha mayor facilidad cuando datos y código están disponibles. El caso de la deuda y el crecimiento y el de los dioses moralizantes estudiado en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) son ejemplos documentados.
+Hay dos cosas firmes. La primera es que los errores de procesamiento existen en trabajos publicados, pueden afectar conclusiones influyentes y se detectan mucho más fácilmente cuando datos y código están disponibles; el caso de la deuda y el crecimiento, y el de los dioses moralizantes que se estudia en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md), están documentados. La segunda es que las herramientas concretas hacen lo que prometen: una suma criptográfica detecta alteraciones de un archivo, una prueba de regresión detecta cambios en una cifra, y una semilla fija vuelve repetible una simulación en el mismo entorno.
 
-**Sostiene con firmeza** la eficacia técnica de herramientas concretas para fines concretos: una suma criptográfica detecta alteraciones de un archivo, una prueba de regresión detecta cambios en una cifra, una semilla fija vuelve repetible una simulación en el mismo entorno.
+Menos claro es el efecto de las políticas editoriales. Las exigencias de disponibilidad de datos y código han aumentado con claridad la disponibilidad de materiales; que esos materiales reproduzcan de verdad los resultados ocurre con frecuencia desigual, y depende de que alguien se tome el trabajo de verificarlo.
 
-**Sostiene moderadamente** que las políticas editoriales de disponibilidad de datos y código mejoran la reproducibilidad en la práctica. Han aumentado con claridad la disponibilidad de materiales; que esos materiales efectivamente reproduzcan los resultados ocurre con frecuencia desigual, y depende de que alguien lo verifique.
+Se discute cuánto exigir en disciplinas interpretativas y con datos sensibles. Algunos historiadores sostienen que trasladar estándares computacionales a la historia privilegia lo codificable y encarece la investigación de quienes trabajan sin equipos ni financiamiento. Otros responden que la nota al pie verificable es una tecnología de reproducibilidad inventada por los propios historiadores. Ambos argumentos tienen peso, y un estándar escalonado intenta atender al primero sin renunciar al segundo.
 
-**Es materia de debate** cuánto exigir en disciplinas interpretativas y con datos sensibles. Algunos historiadores sostienen que trasladar estándares computacionales a la historia privilegia lo codificable y encarece la investigación de quienes trabajan sin equipos ni financiamiento. Otros responden que la nota al pie verificable es una tecnología de reproducibilidad inventada por los propios historiadores. Ambos argumentos tienen peso, y un estándar escalonado intenta atender al primero sin renunciar al segundo.
-
-**No sostiene** que un resultado reproducible sea correcto, que un resultado robusto sea causal ni que un paquete impecable compense una codificación deficiente de las fuentes. Tampoco sostiene la inferencia de mala fe a partir de un error: en el caso de apertura no hay base para atribuir fraude, y los incentivos para compartir materiales dependen de que encontrar errores no se trate como encontrar delitos.
+Lo que nada de esto garantiza es que un resultado reproducible sea correcto, que uno robusto sea causal, ni que un paquete impecable compense una codificación deficiente de las fuentes. Tampoco autoriza a inferir mala fe a partir de un error: en el caso de apertura no hay base para atribuir fraude, y los incentivos para compartir materiales dependen de que encontrar errores no se trate como encontrar delitos.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -313,17 +311,17 @@ El multiverso tiene $2^6=64$ especificaciones. Fijar D3 = 1 y D5 = 1 deja libres
 
 ## ⚠️ Errores frecuentes
 
-**Editar datos crudos.** La corrección hecha a mano en una planilla desaparece de la historia del proyecto. Toda modificación va en código o en un archivo de parches.
+**Editar datos crudos.** La corrección hecha a mano en una planilla desaparece de la historia del proyecto: nadie sabrá después qué cambió ni por qué. Toda modificación va en código o en un archivo de parches con su justificación.
 
 **Dejar la reproducibilidad para el final.** Ordenar un proyecto de dos años la semana antes de enviarlo es caro y suele fracasar. La estructura se crea el primer día, cuando cuesta diez minutos.
 
-**Confundir semilla fija con resultado estable.** Fijar la semilla vuelve repetible una corrida. Si la conclusión cambia con otra semilla, el hallazgo es la varianza, y hay que reportarla.
+**Confundir semilla fija con resultado estable.** Fijar la semilla vuelve repetible una corrida, pero no la vuelve representativa. Si la conclusión cambia con otra semilla, el hallazgo es la varianza, y hay que reportarla.
 
-**Probar solo que corre.** Un código que termina sin errores puede calcular otra cosa. Se necesitan pruebas sobre valores, con casos cuya respuesta se conozca.
+**Probar solo que corre.** Un código que termina sin errores puede estar calculando otra cosa. Se necesitan pruebas sobre valores, con casos cuya respuesta se conozca de antemano.
 
-**Borrar valores atípicos por regla silenciosa.** Un filtro que elimina lo inverosímil puede eliminar la epidemia, la amnistía o el año del motín. Toda exclusión se cuenta y se lista.
+**Borrar valores atípicos por regla silenciosa.** Un filtro que elimina lo inverosímil puede eliminar la epidemia, la amnistía o el año del motín, que es justo lo que se quería estudiar. Toda exclusión se cuenta y se lista.
 
-**Entregar sin comando.** Once scripts que deben correrse en un orden que solo conoce su autora no constituyen un paquete. El `LEEME` debe contener una línea que haga todo.
+**Entregar sin comando.** Once scripts que deben correrse en un orden que solo conoce su autora no son un paquete. El `LEEME` debe contener una línea que lo haga todo.
 
 ## ✅ Autoevaluación y rúbrica
 

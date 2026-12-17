@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Patrón de referencia.** Es la codificación contra la cual se evalúa el modelo. *Definición operacional:* etiquetas producidas por personas competentes, de manera independiente de la salida del modelo, sobre una muestra con probabilidades de selección conocidas, con acuerdo entre codificadores reportado. *Contraejemplo:* pedir a una asistente que revise las etiquetas del modelo y marque las que le parezcan mal produce anclaje hacia la respuesta propuesta y no constituye un patrón independiente.
+**Patrón de referencia.** Es la respuesta correcta contra la cual comparas al modelo, y la produces tú, no él. Se obtiene con etiquetas puestas por personas competentes, de manera independiente de lo que el modelo dijo, sobre una muestra cuyas probabilidades de selección se conocen, y con el acuerdo entre codificadores reportado. Pedir a una asistente que revise las etiquetas del modelo y marque las que le parezcan mal no sirve: la respuesta propuesta la ancla, y lo que sale no es un patrón independiente.
 
-**Confabulación.** Es la generación de contenido fluido que no está respaldado por la fuente o por los hechos, habitualmente llamada alucinación en la literatura técnica. *Definición operacional:* un fragmento citado que no aparece en el documento, un dato ausente de la entrada o una referencia bibliográfica inexistente. *Contraejemplo:* una etiqueta discutible asignada a partir de un fragmento real es un error de clasificación; puede ser grave sin ser confabulación.
+**Confabulación.** Es cuando el modelo escribe con aplomo algo que la fuente no dice o que no es cierto: un fragmento «citado» que no aparece en el documento, un dato que no estaba en lo que se le dio, una referencia bibliográfica que no existe. La literatura técnica suele llamarla alucinación. Hay que distinguirla del simple error de clasificación: una etiqueta discutible asignada a partir de un fragmento real puede ser grave, pero no es confabulación, porque el modelo leyó algo que sí estaba.
 
-**Error diferencial.** Es un error de clasificación cuya tasa depende de una variable que interviene en el análisis. *Definición operacional:* sensibilidad o especificidad estimadas difieren entre estratos definidos por periodo, región, lengua o grupo social. *Contraejemplo:* un modelo que se equivoca en el 15 % de los casos con igual frecuencia en todos los estratos atenúa diferencias, pero no las fabrica por sí solo.
+**Error diferencial.** Es el error que no se reparte parejo, sino que depende de una variable que importa en tu análisis: el periodo, la región, la lengua, el grupo social. Se detecta cuando la sensibilidad o la especificidad estimadas difieren entre esos estratos. Es el peligroso, porque puede fabricar tendencias. Un modelo que se equivoca el 15 % de las veces con igual frecuencia en todos los estratos atenúa las diferencias, pero no las inventa por sí solo.
 
-**Abstención.** Es la posibilidad de que el sistema declare que el documento no permite decidir. *Definición operacional:* el esquema de salida incluye un valor «no determinable» con reglas de uso, y esos casos se derivan a revisión humana y se cuentan. *Contraejemplo:* convertir después todas las abstenciones en «ausente» reproduce el error de recodificación a cero estudiado en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md).
+**Abstención.** Es el derecho del sistema a decir «este documento no permite decidir». Para que funcione, el esquema de salida incluye un valor «no determinable» con reglas claras de uso, y esos casos se derivan a revisión humana y se cuentan. Convertirlos después en «ausente» reproduce el error de recodificación a cero estudiado en [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md): lo que el documento no permite saber pasa a contarse como un dato.
 
-**Contaminación.** Es la presencia, en los datos con que se entrenó el modelo, de la respuesta a la tarea de evaluación. *Definición operacional:* el documento, su codificación publicada o la historiografía que la contiene eran públicos antes del corte de entrenamiento. *Contraejemplo:* una transcripción inédita hecha este año por el propio equipo, de un expediente no descrito en línea, es un caso de prueba razonablemente limpio.
+**Contaminación.** Ocurre cuando el modelo ya vio la respuesta durante su entrenamiento: el documento, su codificación publicada o la historiografía que la contiene eran públicos antes del corte de sus datos de entrenamiento. Entonces un buen resultado puede ser memoria y no lectura. Una transcripción inédita hecha este año por el propio equipo, de un expediente no descrito en línea, es un caso de prueba razonablemente limpio.
 
-**Muestra de auditoría.** Es un subconjunto seleccionado aleatoriamente para codificación humana después o en paralelo a la del modelo, con el fin de corregir estimaciones. *Definición operacional:* su regla de muestreo se fija antes de ver dónde acierta el modelo y sus probabilidades de inclusión se conocen. *Contraejemplo:* revisar solo los casos en que el modelo declaró poca confianza no permite estimar el error de los casos en que se equivocó con aplomo.
+**Muestra de auditoría.** Es un subconjunto de documentos elegido al azar que una persona codifica, para medir cuánto se equivocó el modelo y corregir las estimaciones. Su regla de muestreo se fija antes de ver dónde acierta el modelo y sus probabilidades de inclusión se conocen. Revisar solo los casos en que el modelo declaró poca confianza no sirve, porque deja sin medir el error de los casos en que se equivocó con aplomo.
 
 ## 📖 Desarrollo
 
@@ -149,7 +149,7 @@ El **error diferencial** es el más peligroso. Si el modelo reconoce conflictos 
 
 La **contaminación** invalida evaluaciones que parecen excelentes. Si se prueba al modelo pidiéndole que codifique variables de polidades famosas cuya codificación está publicada, puede acertar por haber leído la respuesta o la enciclopedia. El desempeño relevante es sobre material que no pudo ver.
 
-La **deriva** es el cambio del instrumento. Los servicios comerciales actualizan y retiran modelos. Una serie codificada mitad con una versión y mitad con otra puede tener un quiebre artificial en la frontera. La práctica mínima es codificar todo el corpus con una misma versión, o recodificar una muestra puente con ambas y estimar la diferencia. Cuando es posible, los modelos con pesos descargables y versión fija simplifican la auditoría.
+La **deriva** es el cambio del instrumento sin que tú lo decidas. Los servicios comerciales actualizan y retiran modelos. Una serie codificada mitad con una versión y mitad con otra puede tener un quiebre artificial en la frontera. La práctica mínima es codificar todo el corpus con una misma versión, o recodificar una muestra puente con ambas y estimar la diferencia. Cuando es posible, los modelos con pesos descargables y versión fija simplifican la auditoría.
 
 ### Frontera y límites éticos
 
@@ -251,15 +251,15 @@ Prueba tres variantes. Reduce la auditoría a 60 documentos y observa el ancho y
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que los modelos de lenguaje pueden producir citas, fragmentos y referencias inexistentes con apariencia correcta, y que la verificación externa es obligatoria. Sostiene igualmente, como resultado estadístico, que ignorar el error de clasificación sesga prevalencias y comparaciones, y que una muestra de auditoría aleatoria permite corregirlas.
+Hay dos cosas firmes. Los modelos de lenguaje pueden producir citas, fragmentos y referencias inexistentes con apariencia perfectamente correcta, y por eso la verificación externa es obligatoria. Y es un resultado estadístico que ignorar el error de clasificación sesga prevalencias y comparaciones, mientras que una muestra de auditoría aleatoria permite corregirlas.
 
-**Sostiene moderadamente** que en tareas de clasificación de texto contemporáneo con categorías bien definidas, especialmente en inglés, estos modelos alcanzan desempeños útiles y a veces superiores a los de anotadores no especializados. Hay varios estudios independientes en esa dirección, con heterogeneidad considerable entre tareas.
+Con apoyo algo menor, en clasificación de texto contemporáneo con categorías bien definidas, sobre todo en inglés, estos modelos alcanzan desempeños útiles y a veces superiores a los de anotadores no especializados. Varios estudios independientes apuntan en esa dirección, con heterogeneidad considerable entre tareas.
 
-**Es exploratorio** su desempeño en codificación histórica propiamente tal: manuscritos transcritos con ortografía antigua, lenguas indígenas, categorías institucionales de larga duración y juicios que requieren conocer el género documental. Existen experiencias prometedoras y faltan evaluaciones amplias, con material no contaminado y error reportado por estrato.
+Sobre la codificación histórica propiamente tal, en cambio, la evidencia es exploratoria. Hay experiencias prometedoras con manuscritos transcritos de ortografía antigua, con lenguas indígenas, con categorías institucionales de larga duración y con juicios que exigen conocer el género documental, pero faltan evaluaciones amplias con material no contaminado y con error reportado por estrato.
 
-**Es materia de debate** cuánto sustituir y cuánto asistir. Una posición sostiene que, con corrección estadística, la sustitución masiva es legítima y democratiza investigaciones antes reservadas a equipos ricos. Otra responde que la codificación es también descubrimiento, que quien lee encuentra la categoría que faltaba en el manual y que esa función se pierde. También se discute la dependencia de proveedores privados para infraestructura científica.
+Lo que se discute es cuánto sustituir y cuánto asistir. Una posición sostiene que, con corrección estadística, la sustitución masiva es legítima y democratiza investigaciones antes reservadas a equipos ricos. Otra responde que codificar es también descubrir: quien lee encuentra la categoría que faltaba en el manual, y esa función se pierde cuando solo se revisan salidas. También se discute la dependencia de proveedores privados para infraestructura científica.
 
-**No sostiene** que la confianza expresada por un modelo sea una probabilidad calibrada; que la coherencia de sus explicaciones pruebe que leyó correctamente; que un buen resultado con una versión valga para la siguiente; ni que una síntesis generada sobre una sociedad del pasado pueda ocupar el lugar de una fuente o de un especialista en una base de datos.
+Y hay cosas que nada de esto respalda: que la confianza que expresa un modelo sea una probabilidad calibrada, que la coherencia de sus explicaciones pruebe que leyó correctamente, que un buen resultado con una versión valga para la siguiente, o que una síntesis generada sobre una sociedad del pasado pueda ocupar el lugar de una fuente o de un especialista en una base de datos.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -328,17 +328,17 @@ Como $\bar f$ es constante respecto del muestreo, $E[\hat\pi_{corr}]=\bar f+\bar
 
 ## ⚠️ Errores frecuentes
 
-**Evaluar mirando ejemplos.** Leer treinta salidas que parecen razonables no estima nada. Se necesita muestra probabilística, codificación humana independiente y matriz de confusión.
+**Evaluar mirando ejemplos.** Leer treinta salidas que parecen razonables no estima nada, porque es fácil que sean justo las más vistosas. Se necesita una muestra probabilística, codificación humana independiente y una matriz de confusión.
 
-**Ajustar la instrucción sobre la muestra de evaluación.** Cada reformulación hecha después de ver errores en la muestra sellada la convierte en muestra de desarrollo.
+**Ajustar la instrucción sobre la muestra de evaluación.** Cada reformulación que haces después de ver errores en la muestra sellada la convierte, sin que lo anotes, en muestra de desarrollo, y ya no sirve para evaluar.
 
-**Usar la tasa de error global.** Para comparar periodos o grupos hace falta el error dentro de cada uno. Una exactitud promedio alta es compatible con una tendencia enteramente fabricada.
+**Usar la tasa de error global.** Para comparar periodos o grupos hace falta el error dentro de cada uno. Una exactitud promedio alta es compatible con una tendencia enteramente fabricada por el instrumento.
 
 **Aceptar fragmentos sin comprobarlos.** La comprobación de subcadena es trivial y detiene las confabulaciones más dañinas. No hay razón para omitirla.
 
-**Convertir abstenciones en ceros.** «No determinable» es información sobre el documento y sobre el instrumento. Se reporta su frecuencia por estrato.
+**Convertir abstenciones en ceros.** «No determinable» es información sobre el documento y sobre el instrumento. Se reporta su frecuencia por estrato en lugar de esconderla en una categoría.
 
-**No registrar la versión.** Un resultado obtenido con «un modelo de lenguaje» no puede auditarse. Nombre, versión, fecha, instrucción y salidas forman parte de los datos.
+**No registrar la versión.** Un resultado obtenido con «un modelo de lenguaje» no puede auditarse ni repetirse. Nombre, versión, fecha, instrucción y salidas forman parte de los datos.
 
 ## ✅ Autoevaluación y rúbrica
 

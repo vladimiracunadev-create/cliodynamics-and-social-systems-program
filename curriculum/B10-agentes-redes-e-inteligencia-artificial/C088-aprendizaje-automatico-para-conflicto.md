@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Inicio de conflicto.** Es la transición desde un estado de no conflicto a uno de conflicto, según una definición declarada. *Definición operacional:* la variable vale 1 en la unidad-periodo en que se supera el umbral de violencia habiendo estado por debajo durante un número fijado de periodos previos; los periodos de conflicto en curso se excluyen del conjunto en riesgo. *Contraejemplo:* el quinto año de una guerra civil no es un inicio, y contarlo como caso positivo convierte la tarea de anticipar en la de constatar.
+**Inicio de conflicto.** Es el momento en que un país o región pasa de la paz a la guerra, y solo ese momento. Para construir la variable se declara una definición (por ejemplo, cierto número de muertes en combate) y se marca con 1 la unidad-periodo en que la violencia supera ese umbral después de haber estado por debajo durante un número fijado de periodos. Los periodos con el conflicto ya en curso salen del conjunto en riesgo, es decir, del grupo de casos donde un inicio todavía era posible. El quinto año de una guerra civil no es un inicio, y contarlo como caso positivo convierte la tarea de anticipar en la de constatar.
 
-**Incidencia.** Es la presencia de conflicto en una unidad-periodo, sea nuevo o continuado. *Definición operacional:* la variable vale 1 siempre que la violencia supere el umbral en ese periodo. *Contraejemplo:* un modelo de incidencia con excelente desempeño puede no identificar ningún inicio; presentar su área bajo la curva como capacidad de alerta temprana es un cambio de pregunta.
+**Incidencia.** En cambio, la incidencia pregunta solo si hay conflicto en un periodo, sea nuevo o continuado: vale 1 siempre que la violencia supere el umbral. Parece una variación menor y es una pregunta distinta, mucho más fácil, porque casi todos los unos son continuaciones. Un modelo de incidencia con excelente desempeño puede no identificar ningún inicio, y presentar su área bajo la curva como capacidad de alerta temprana es cambiar de pregunta sin avisar.
 
-**Línea base de persistencia.** Es el pronóstico que asigna a cada unidad el estado que tuvo en el periodo anterior, o una función simple de su historia de conflicto. *Definición operacional:* usa exclusivamente valores pasados de la variable de resultado. *Contraejemplo:* la tasa global de conflicto, igual para todos los países, es una línea base válida pero demasiado débil para juzgar un modelo de incidencia.
+**Línea base de persistencia.** Es el pronóstico del perezoso: asignar a cada unidad el estado que tuvo en el periodo anterior, o una función simple de su historia de conflicto. Lo característico es que usa exclusivamente valores pasados de la propia variable de resultado. Es el rival que cualquier modelo debe superar. La tasa global de conflicto, igual para todos los países, también es una línea base válida, pero tan débil que superarla no demuestra casi nada en un modelo de incidencia.
 
-**Validación de origen móvil.** Es un esquema en que el modelo se entrena con datos hasta el año $t$, predice $t+h$, y luego el origen $t$ avanza. *Definición operacional:* para cada predicción evaluada, ningún dato usado en entrenamiento o preprocesamiento es posterior a $t$, incluido el periodo de maduración del resultado. *Contraejemplo:* una validación cruzada de diez pliegues sobre país-años barajados entrena con 2005 para predecir 1998.
+**Validación de origen móvil.** Es la forma de probar un modelo como se usaría de verdad, parado en una fecha sin conocer el futuro. Se entrena con datos hasta el año $t$, se predice $t+h$ y luego el origen $t$ avanza un paso, y se repite. Lo esencial es que, para cada predicción evaluada, ningún dato de entrenamiento o preprocesamiento sea posterior a $t$, incluido el periodo de maduración del resultado (el tiempo que pasa hasta que se sabe si un episodio fue grave). Una validación cruzada de diez pliegues sobre país-años barajados hace lo contrario: entrena con 2005 para predecir 1998.
 
-**Fuga por imputación.** Es la transferencia de información de la prueba hacia el entrenamiento a través del relleno de valores faltantes. *Definición operacional:* el modelo de imputación se ajustó con filas que después se usan para evaluar, o usó la variable de resultado de esas filas. *Contraejemplo:* imputar con la mediana calculada solo sobre el entrenamiento de cada origen no produce esta fuga, aunque pueda ser una imputación mediocre.
+**Fuga por imputación.** Imputar es rellenar los valores que faltan, y ahí se puede colar el futuro. Ocurre cuando el modelo de imputación se ajustó con filas que después se usan para evaluar, o usó la variable de resultado de esas filas: la información de la prueba viaja hacia el entrenamiento a través de los huecos rellenados. Imputar con la mediana calculada solo sobre el entrenamiento de cada origen no produce esta fuga, aunque pueda ser una imputación mediocre; mediocre y honesta es preferible a precisa y contaminada.
 
-**Utilidad operativa.** Es el valor de las predicciones para una decisión concreta con costos concretos. *Definición operacional:* se especifica una regla de acción, una capacidad de respuesta y los costos relativos de falsa alarma y de omisión, y se evalúa el modelo bajo esa regla. *Contraejemplo:* un área bajo la curva alta no implica utilidad si quien decide solo puede actuar en cinco países y entre los cinco primeros del ranking no hay ningún inicio.
+**Utilidad operativa.** Es la pregunta de para qué sirve una predicción en manos de quien debe decidir algo. Se evalúa fijando una regla de acción, la capacidad de respuesta de quien decide y los costos relativos de una falsa alarma y de una omisión, y midiendo el modelo bajo esa regla. Un área bajo la curva alta no implica utilidad: si quien decide solo puede actuar en cinco países y entre los cinco primeros del ranking no hay ningún inicio, el modelo no le sirvió de nada.
 
 ## 📖 Desarrollo
 
@@ -77,7 +77,7 @@ Durante la primera década de este siglo, la literatura cuantitativa sobre guerr
 
 Michael Ward, Brian Greenhill y Kristin Bakke formularon la objeción que cambió la conversación. Tomaron modelos influyentes y preguntaron cómo predecían fuera de muestra: variables estadísticamente muy significativas aportaban poco o nada a la capacidad de anticipar qué países entrarían en guerra (Ward, Greenhill y Bakke, 2010). Su conclusión era que guiar políticas por valores p es peligroso, y que la predicción fuera de muestra debía ser un criterio rutinario de evaluación.
 
-Por esas mismas fechas se publicó el modelo desarrollado en torno a la *Political Instability Task Force*. Jack Goldstone y coautores reportaron que un modelo con muy pocas variables, en el que el tipo de régimen ocupaba el lugar central, distinguía con alrededor de 80 % de acierto los países que sufrirían un episodio de inestabilidad grave dos años después de los que no, en un diseño de casos y controles (Goldstone et al., 2010). El resultado dio credibilidad al pronóstico y contiene una lección doble: la parsimonia puede rendir mucho, y un porcentaje de acierto obtenido sobre casos emparejados no es la precisión que tendría una lista de alarmas sobre todos los países.
+Por esas mismas fechas se publicó el modelo desarrollado en torno a la *Political Instability Task Force*. Jack Goldstone y coautores reportaron que un modelo con muy pocas variables, en el que el tipo de régimen ocupaba el lugar central, distinguía con alrededor de 80 % de acierto los países que sufrirían un episodio de inestabilidad grave dos años después de los que no, en un diseño de casos y controles, que compara cada caso con países parecidos que no lo fueron (Goldstone et al., 2010). El resultado dio credibilidad al pronóstico y contiene una lección doble: la parsimonia puede rendir mucho, y un porcentaje de acierto obtenido sobre casos emparejados no es la precisión que tendría una lista de alarmas sobre todos los países.
 
 ### Construir la variable de resultado
 
@@ -118,7 +118,7 @@ La última flecha punteada merece comentario. Si se prueban cuarenta configuraci
 
 ### Medir: discriminación, calibración y decisión
 
-El área bajo la curva ROC (AUC) responde a esta pregunta: tomando un caso positivo y uno negativo al azar, ¿con qué probabilidad el modelo asigna mayor riesgo al positivo? Es una medida de ordenamiento, insensible a la prevalencia y a la escala de las probabilidades. Esas dos insensibilidades explican por qué puede ser muy alta en problemas donde el sistema es inútil: ordenar a Noruega por debajo de un país en guerra desde hace una década aporta muchos pares correctos y ninguna información nueva.
+El área bajo la curva ROC (AUC, por su sigla en inglés) responde a esta pregunta: tomando un caso positivo y uno negativo al azar, ¿con qué probabilidad el modelo asigna mayor riesgo al positivo? Es una medida de ordenamiento, insensible a la prevalencia y a la escala de las probabilidades. Esas dos insensibilidades explican por qué puede ser muy alta en problemas donde el sistema es inútil: ordenar a Noruega por debajo de un país en guerra desde hace una década aporta muchos pares correctos y ninguna información nueva.
 
 Por eso conviene reportar tres familias de medidas. Para **discriminación**, la curva de precisión contra exhaustividad sobre inicios, además de la ROC. Para **calibración**, el puntaje de Brier, propuesto originalmente para evaluar pronósticos meteorológicos (Brier, 1950), acompañado de un gráfico de frecuencias observadas por tramos de probabilidad. Para **decisión**, la precisión en los $k$ primeros puestos, con $k$ igual a la capacidad de respuesta del usuario previsto.
 
@@ -265,15 +265,15 @@ Para el taller conviene modificar el programa de tres maneras: rezagar `desplaza
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que la historia reciente de conflicto es un predictor muy potente del conflicto futuro y que, por ello, el desempeño en tareas de incidencia debe juzgarse contra la persistencia. Sostiene igualmente que la fuga de información ha inflado resultados publicados en este dominio.
+Hay dos cosas bien establecidas. La historia reciente de conflicto es un predictor muy potente del conflicto futuro, de modo que el desempeño en tareas de incidencia debe juzgarse siempre contra la persistencia. Y la fuga de información ha inflado resultados publicados en este dominio, con ejemplos documentados.
 
-**Sostiene moderadamente** que variables estructurales, como tipo de régimen, ingreso, mortalidad infantil o conflicto en países vecinos, permiten ordenar el riesgo de inestabilidad mejor que el azar fuera de muestra. El apoyo proviene de varios equipos, bases y periodos, con magnitudes que dependen de la definición del resultado y del diseño de evaluación.
+Con apoyo algo menor, variables estructurales como el tipo de régimen, el ingreso, la mortalidad infantil o el conflicto en países vecinos permiten ordenar el riesgo de inestabilidad mejor que el azar fuera de muestra. Eso lo han encontrado varios equipos, con bases y periodos distintos, aunque la magnitud depende de cómo se definió el resultado y de cómo se evaluó.
 
-**Es materia de debate** cuánto añaden los algoritmos flexibles sobre modelos simples bien construidos para estos datos. Hay resultados favorables a conjuntos de modelos y a métodos no lineales en sistemas con evaluación prospectiva, y resultados en que la ventaja desaparece al corregir la validación. La respuesta puede diferir entre paneles anuales de países, con pocos eventos, y datos subnacionales mensuales, con muchos más.
+Lo que se discute es cuánto añaden los algoritmos flexibles sobre modelos simples bien construidos. Hay resultados favorables a conjuntos de modelos y a métodos no lineales en sistemas con evaluación prospectiva, y resultados en que la ventaja desaparece al corregir la validación. La respuesta puede diferir entre paneles anuales de países, con pocos eventos, y datos subnacionales mensuales, con muchos más.
 
-**Permanece abierta** la predictibilidad de inicios en lugares sin historia reciente de violencia. Es la tarea de mayor valor preventivo y aquella con peor evidencia de éxito. No está establecido si el límite es de datos, de métodos o del fenómeno.
+Lo que no sabemos es si pueden predecirse los inicios en lugares sin historia reciente de violencia. Es la tarea de mayor valor preventivo y la de peor evidencia de éxito, y no está establecido si el límite es de datos, de métodos o del fenómeno mismo.
 
-**No sostiene** que un modelo predictivo identifique causas de la guerra; que un AUC elevado autorice decisiones coercitivas sobre poblaciones; que un sistema validado en la posguerra fría funcione en el siglo XIX; ni que el fracaso de un estudio concreto invalide el pronóstico de conflicto como programa. Tampoco sostiene que los pronósticos puedan evaluarse sin más después de que han influido en decisiones.
+Fuera de lo que la evidencia respalda quedan varias inferencias tentadoras: que un modelo predictivo identifique las causas de la guerra, que un AUC elevado autorice decisiones coercitivas sobre poblaciones, que un sistema validado en la posguerra fría funcione en el siglo XIX, o que los pronósticos puedan evaluarse sin más después de haber influido en decisiones. Tampoco se sigue que el fracaso de un estudio concreto invalide el pronóstico de conflicto como programa.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -334,17 +334,17 @@ Por definición, todas las unidades en riesgo tienen el mismo estado en $t$, a s
 
 ## ⚠️ Errores frecuentes
 
-**Reportar incidencia y hablar de alerta temprana.** Es el desplazamiento más común. Si el título promete anticipar guerras, la evaluación principal debe hacerse sobre inicios.
+**Reportar incidencia y hablar de alerta temprana.** Es el desplazamiento más común, y el que más favorece al modelo. Si el título promete anticipar guerras, la evaluación principal debe hacerse sobre inicios.
 
-**Validar con pliegues aleatorios.** Barajar país-años permite entrenar con el futuro de cada país. El diseño por defecto es el origen móvil.
+**Validar con pliegues aleatorios.** Barajar país-años permite que el modelo entrene con el futuro de cada país. El diseño por defecto es el origen móvil.
 
-**Imputar antes de partir.** Todo relleno de faltantes, índice latente o normalización que aprenda de los datos se reestima dentro de cada ventana de entrenamiento.
+**Imputar antes de partir.** Todo relleno de faltantes, índice latente o normalización que aprenda de los datos se reestima dentro de cada ventana de entrenamiento, no una vez para todo el panel.
 
-**Olvidar el periodo de maduración.** Si el resultado se define mirando los dos años posteriores (por ejemplo, «episodio que alcanzó mil muertes»), las filas de entrenamiento más recientes aún no tenían etiqueta conocida en el origen.
+**Olvidar el periodo de maduración.** Si el resultado se define mirando los dos años posteriores (por ejemplo, «episodio que alcanzó mil muertes»), las filas de entrenamiento más recientes todavía no tenían etiqueta conocida en el origen. Usarlas es entrenar con una respuesta que en esa fecha nadie sabía.
 
-**Interpretar la variable más importante como causa.** Refugiados, desplazados, gasto militar y declaraciones de emergencia suelen ser síntomas o consecuencias. Su poder predictivo puede ser precisamente la señal de una fuga.
+**Interpretar la variable más importante como causa.** Refugiados, desplazados, gasto militar y declaraciones de emergencia suelen ser síntomas o consecuencias de la violencia. Su poder predictivo puede ser precisamente la señal de una fuga.
 
-**Ignorar la incertidumbre con pocos eventos.** Diferencias de AUC calculadas sobre quince inicios pueden invertirse con otra década. Se reportan intervalos por remuestreo en bloques.
+**Ignorar la incertidumbre con pocos eventos.** Diferencias de AUC calculadas sobre quince inicios pueden invertirse con otra década. Se reportan intervalos construidos remuestreando por bloques de años, para respetar la dependencia en el tiempo.
 
 ## ✅ Autoevaluación y rúbrica
 

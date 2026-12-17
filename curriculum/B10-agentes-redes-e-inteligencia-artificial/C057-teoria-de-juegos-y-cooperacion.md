@@ -59,23 +59,23 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Equilibrio de Nash.** Es un perfil de estrategias en el que ningún jugador mejora su pago cambiando solo la suya. *Definición operacional:* para cada jugador se comprueba que, manteniendo fijas las estrategias ajenas, ninguna desviación unilateral aumenta su pago. *Contraejemplo:* un arreglo que todos consideran justo y del que a cada uno le convendría apartarse en secreto no es un equilibrio, por más estable que suene en el discurso de sus defensores.
+**Equilibrio de Nash.** Es una situación en la que cada jugador hace lo mejor que puede dado lo que están haciendo los demás, de modo que nadie tiene motivo para cambiar por su cuenta. Para comprobarlo se toma a cada jugador por separado, se dejan fijas las estrategias de los otros y se mira si alguna desviación suya le conviene; si ninguna lo hace, hay equilibrio. Ojo con la palabra: no significa que el resultado sea bueno ni justo, solo que es estable. Un arreglo que todos consideran justo, pero del que a cada uno le convendría apartarse en secreto, no es un equilibrio, por más estable que suene en el discurso de sus defensores.
 
-**Dilema del prisionero.** Es un juego en el que cada jugador tiene una estrategia dominante de no cooperar y el resultado de que ambos la usen es peor para ambos que la cooperación mutua. *Definición operacional:* con pagos $T$ (tentación), $R$ (recompensa), $P$ (castigo) y $S$ (pago del incauto) se cumple $T>R>P>S$. *Contraejemplo:* si cooperar es lo mejor siempre que el otro coopere ($R>T$), el problema es de coordinación y confianza, y llamarlo dilema del prisionero conduce a recetar castigos donde bastaban garantías.
+**Dilema del prisionero.** Dos personas pueden cooperar o traicionar, y traicionar le conviene a cada una pase lo que pase con la otra; sin embargo, si ambas traicionan, les va peor que si ambas hubieran cooperado. En números, con pagos $T$ (tentación de traicionar), $R$ (recompensa por cooperar ambos), $P$ (castigo por traicionar ambos) y $S$ (pago del incauto que coopera frente a un traidor), el dilema exige $T>R>P>S$. Si en cambio cooperar es lo mejor siempre que el otro coopere ($R>T$), el problema es de coordinación y de confianza, y llamarlo dilema del prisionero lleva a recetar castigos donde bastaban garantías.
 
-**Sombra del futuro.** Es el peso que tienen los pagos posteriores en la decisión presente. *Definición operacional:* se representa con la probabilidad $\delta$ de que la relación continúe un periodo más, o con un factor de descuento equivalente. *Contraejemplo:* un corregidor con nombramiento de duración fija, en su último año, enfrenta una sombra del futuro corta con las comunidades aunque la institución del corregimiento sea de larga duración.
+**Sombra del futuro.** Es cuánto pesa en mi decisión de hoy lo que vendrá mañana con la misma persona. Si sé que volveré a tratar con ella, traicionarla hoy me puede salir caro; si sé que no la veré más, no tengo nada que perder. Se representa con $\delta$, la probabilidad de que la relación continúe un periodo más, o con un factor de descuento equivalente. Un corregidor con nombramiento de duración fija, en su último año, enfrenta una sombra del futuro corta con las comunidades, aunque la institución del corregimiento sea de larga duración: lo que cuenta es el horizonte de quien decide, no el de la institución.
 
-**Reputación.** Es la información sobre la conducta pasada de un jugador que otros usan para decidir cómo tratarlo. *Definición operacional:* existe un canal por el que la conducta con A llega a B antes de que B decida, y B condiciona su acción a ese dato. *Contraejemplo:* la mala fama de un comerciante registrada en una crónica escrita después de su muerte no operó como reputación en ninguna de sus transacciones.
+**Reputación.** Es lo que los demás saben de cómo te portaste antes y usan para decidir cómo tratarte. Para que exista de verdad se necesitan dos cosas: un canal por el que la conducta con A llegue a B antes de que B decida, y que B condicione su acción a ese dato. La mala fama de un comerciante registrada en una crónica escrita después de su muerte no operó como reputación en ninguna de sus transacciones, porque nadie pudo usarla a tiempo.
 
-**Recurso de uso común.** Es un recurso del que es costoso excluir a los usuarios y cuyo uso por uno reduce lo disponible para otros. *Definición operacional:* se verifican ambas propiedades, dificultad de exclusión y rivalidad en el consumo. *Contraejemplo:* un faro es difícil de restringir, pero su luz no se gasta porque la mire otro barco; es un bien público, y su problema es de financiamiento y no de sobreexplotación.
+**Recurso de uso común.** Es algo que muchos pueden usar, que es difícil de cerrar a quien no paga, y que se gasta cuando lo usa otro: un pastizal, una pesquería, el agua de un canal. Hacen falta ambas propiedades, la dificultad de exclusión y la rivalidad en el consumo. Un faro, en cambio, es difícil de restringir, pero su luz no se agota porque la mire otro barco; es un bien público, y su problema es el financiamiento, no la sobreexplotación.
 
-**Equilibrio múltiple.** Es la existencia de más de un perfil autosostenido para el mismo juego. *Definición operacional:* el análisis de desviaciones unilaterales se satisface en dos o más perfiles con resultados distintos. *Contraejemplo:* que dos sociedades terminen con arreglos diferentes no prueba multiplicidad de equilibrios; pueden haber enfrentado juegos con pagos distintos, cada uno con equilibrio único.
+**Equilibrio múltiple.** A veces un mismo juego admite más de un resultado estable, y la sociedad puede quedar atrapada en cualquiera de ellos: por ejemplo, que todos se levanten juntos o que todos se queden quietos. Se reconoce cuando la prueba de desviaciones unilaterales se cumple en dos o más perfiles con resultados distintos. Pero cuidado: que dos sociedades terminen con arreglos diferentes no prueba que haya multiplicidad de equilibrios, porque pueden haber enfrentado juegos con pagos distintos, cada uno con un equilibrio único.
 
 ## 📖 Desarrollo
 
 ### Origen intelectual: del conflicto como negociación a la acción colectiva
 
-La teoría de juegos nació como matemática de la interacción estratégica a mediados del siglo XX y entró en las ciencias sociales por varias puertas. Una de ellas fue el estudio del conflicto. Thomas Schelling insistió en que casi ningún conflicto es de suma cero: los adversarios comparten el interés en evitar ciertos desenlaces, y por eso las amenazas, las promesas, los compromisos irrevocables y los puntos focales importan tanto como la fuerza (Schelling, 1960). Un general que quema sus naves está haciendo teoría de juegos: elimina una opción propia para cambiar lo que el enemigo puede creer.
+La teoría de juegos nació como matemática de la interacción estratégica a mediados del siglo XX y entró en las ciencias sociales por varias puertas. Una de ellas fue el estudio del conflicto. Thomas Schelling insistió en que casi ningún conflicto es de suma cero (lo que gana uno no es exactamente lo que pierde el otro): los adversarios comparten el interés en evitar ciertos desenlaces, y por eso las amenazas, las promesas, los compromisos irrevocables y los puntos focales (soluciones que ambos esperan que el otro elija porque destacan) importan tanto como la fuerza (Schelling, 1960). Un general que quema sus naves está haciendo teoría de juegos: elimina una opción propia para cambiar lo que el enemigo puede creer.
 
 La segunda puerta fue la acción colectiva. Mancur Olson planteó que un interés compartido no basta para que un grupo actúe en su favor: si el beneficio es público y el costo privado, cada miembro prefiere que paguen los demás, de modo que los grupos grandes tienden a no organizarse salvo que medien incentivos selectivos o coerción (Olson, 1965). La tesis incomoda a toda explicación histórica que pasa directamente de «los campesinos estaban agraviados» a «los campesinos se levantaron».
 
@@ -109,7 +109,7 @@ flowchart TD
 
 ### La repetición y su aritmética
 
-El resultado más útil para la historia institucional es elemental. Supongamos un dilema del prisionero que se repite, con probabilidad $\delta$ de que haya una ronda más, y una estrategia de gatillo: cooperar mientras el otro coopere y, tras la primera traición, no cooperar nunca más. Cooperar siempre rinde
+El resultado más útil para la historia institucional es elemental. Supongamos un dilema del prisionero que se repite, con probabilidad $\delta$ de que haya una ronda más, y una estrategia de gatillo, que castiga para siempre: cooperar mientras el otro coopere y, tras la primera traición, no cooperar nunca más. Cooperar siempre rinde
 
 $$
 R+\delta R+\delta^2R+\dots=\frac{R}{1-\delta}.
@@ -135,7 +135,7 @@ Conviene no canonizar a *tit for tat*. Su éxito depende de la población de riv
 
 ### Medición: cómo se contrasta un juego con fuentes
 
-Los pagos no se observan. Lo que se puede hacer es derivar predicciones de estática comparada y buscar variación. Si la honestidad de los agentes depende de la sombra del futuro, debería deteriorarse cerca del retiro, de la muerte anunciada del principal o del cierre de una ruta. Si depende de una coalición informativa, debería haber cartas que denuncien a un agente ante terceros y, sobre todo, terceros que dejen de contratarlo. Si depende de un juez, debería haber pleitos, y la conducta debería cambiar cuando cambia el acceso al tribunal.
+Los pagos no se observan. Lo que se puede hacer es derivar predicciones de estática comparada, esto es, qué debería cambiar si cambia un parámetro y los demás se mantienen, y buscar esa variación en las fuentes. Si la honestidad de los agentes depende de la sombra del futuro, debería deteriorarse cerca del retiro, de la muerte anunciada del principal o del cierre de una ruta. Si depende de una coalición informativa, debería haber cartas que denuncien a un agente ante terceros y, sobre todo, terceros que dejen de contratarlo. Si depende de un juez, debería haber pleitos, y la conducta debería cambiar cuando cambia el acceso al tribunal.
 
 Hay una asimetría probatoria incómoda. En un equilibrio de castigo que funciona bien, los castigos casi no se observan, porque nadie se desvía. La ausencia de sanciones es compatible con una amenaza eficacísima y con una amenaza inexistente. Para salir de ese empate se necesitan los momentos de desequilibrio: shocks que vuelvan rentable desviarse, errores, recién llegados. Los archivos judiciales, que registran precisamente lo que salió mal, introducen a su vez un sesgo de selección en la dirección opuesta.
 
@@ -264,15 +264,15 @@ Mira después la columna de pago medio y resiste la tentación de coronar a un g
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** los resultados condicionales de la teoría: que la repetición con probabilidad suficiente de continuación puede sostener cooperación en equilibrio, que la detección imperfecta eleva esa exigencia y que hay multiplicidad de equilibrios en juegos repetidos. Son teoremas o cálculos directos.
+Lo más sólido son los resultados condicionales de la teoría, que son teoremas o cálculos directos: la repetición con probabilidad suficiente de continuación puede sostener la cooperación en equilibrio, la detección imperfecta eleva esa exigencia, y los juegos repetidos admiten muchos equilibrios. Nada de eso depende de la historia; dice qué tendría que ser cierto para que una explicación funcione.
 
-**Sostiene moderadamente** que comunidades de usuarios han gobernado recursos comunes durante periodos largos con reglas propias de monitoreo y sanción. La documentación comparativa reunida por Ostrom y por una literatura posterior amplia es convincente respecto de la existencia del fenómeno. Es más débil respecto de su frecuencia, porque los casos fracasados dejan menos estudios, y respecto de cuáles de los principios son causales y cuáles acompañan al éxito.
+Para el mundo real hay un segundo piso con apoyo razonable. Comunidades de usuarios han gobernado recursos comunes durante periodos largos con reglas propias de monitoreo y sanción, y la documentación comparativa reunida por Ostrom y por una literatura posterior amplia convence respecto de que el fenómeno existe. Sabemos menos de cuán frecuente es, porque los casos fracasados dejan menos estudios detrás, y de cuáles de los principios de diseño causan el éxito y cuáles solo lo acompañan.
 
-**Es materia de debate** la importancia histórica del orden privado basado en reputación como sustituto de instituciones públicas. El caso magrebí, su ejemplo emblemático, está disputado en sus fuentes. También se discute cuánto de la guerra se entiende como fracaso de negociación entre actores estratégicos y cuánto requiere explicar la constitución misma de los actores y de sus preferencias.
+Donde la discusión sigue abierta es en la importancia histórica del orden privado basado en reputación como sustituto de instituciones públicas; el caso magrebí, su ejemplo emblemático, está disputado en sus propias fuentes. También se debate cuánto de la guerra se entiende como fracaso de negociación entre actores estratégicos y cuánto exige explicar primero cómo se constituyeron esos actores y sus preferencias.
 
-**Permanece abierto** cómo estimar pagos y horizontes con fuentes históricas de manera que el modelo pueda rechazarse. En muchos trabajos los parámetros se eligen para que la institución observada resulte ser un equilibrio, lo cual es siempre posible con suficiente libertad.
+Lo que no sabemos resolver todavía es cómo estimar pagos y horizontes con fuentes históricas de manera que el modelo pueda ser rechazado. En muchos trabajos los parámetros se eligen para que la institución observada resulte ser un equilibrio, algo que siempre se logra con suficiente libertad.
 
-**No sostiene** que una institución exista porque sea eficiente; que la cooperación observada fuera voluntaria, ya que un equilibrio puede incluir amenazas brutales; que los participantes calcularan conscientemente; ni que un torneo computacional identifique la estrategia que usaron personas reales. Tampoco sostiene la tragedia de los comunes como diagnóstico general de la propiedad colectiva, una extrapolación que ha servido para justificar despojos.
+Y hay conclusiones que nada de esto respalda: que una institución exista porque sea eficiente; que la cooperación observada fuera voluntaria, puesto que un equilibrio puede incluir amenazas brutales; que los participantes calcularan conscientemente; o que un torneo computacional identifique la estrategia que usaron personas reales. Tampoco respalda la tragedia de los comunes como diagnóstico general de la propiedad colectiva, una extrapolación que ha servido para justificar despojos.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -339,17 +339,17 @@ Mientras ambos pretenden cooperar, en cada ronda no ocurre ningún error con pro
 
 ## ⚠️ Errores frecuentes
 
-**Llamar dilema del prisionero a todo.** El diagnóstico equivocado conduce a buscar castigos donde había un problema de confianza o de información.
+**Llamar dilema del prisionero a todo.** Si el problema real era de confianza o de información, buscar castigos es buscar en el lugar equivocado. Antes de nombrar el juego conviene recorrer las preguntas del diagrama de los tres juegos.
 
-**Elegir los pagos al final.** Si los parámetros se escogen para que lo observado sea equilibrio, el modelo no ha arriesgado nada. Los órdenes de pagos deben defenderse con evidencia independiente del desenlace.
+**Elegir los pagos al final.** Si los parámetros se escogen para que lo observado resulte ser equilibrio, el modelo no ha arriesgado nada: con suficiente libertad cualquier institución cuadra. Los pagos deben defenderse con evidencia independiente del desenlace.
 
-**Inferir existencia desde posibilidad.** Que una coalición reputacional pudiera sostener el comercio no prueba que hubiera coalición. Cada pieza del mecanismo requiere su propia evidencia.
+**Inferir existencia desde posibilidad.** Que una coalición reputacional pudiera sostener el comercio no prueba que hubiera coalición. Cada pieza del mecanismo, desde el canal de información hasta la disposición a castigar, necesita su propia evidencia.
 
-**Olvidar la opción exterior.** El valor de $P$ (qué le espera a quien rompe o es expulsado) suele ser más informativo históricamente que la tentación. Fronteras abiertas, puertos nuevos o minas vecinas lo cambian.
+**Olvidar la opción exterior.** Lo que le espera a quien rompe el acuerdo o es expulsado, el valor de $P$, suele decir más que la tentación. Fronteras abiertas, puertos nuevos o minas vecinas lo cambian y, con él, la cooperación.
 
-**Tratar cooperación como sinónimo de bienestar.** Los cárteles cooperan, y también los propietarios que se coordinan para no contratar a un peón huido.
+**Tratar cooperación como sinónimo de bienestar.** Los cárteles cooperan, y también los propietarios que se coordinan para no contratar a un peón huido. Que haya cooperación no dice a quién beneficia.
 
-**Ignorar el error.** Modelos sin ruido favorecen estrategias implacables que en un mundo con naufragios y cartas perdidas se autodestruyen.
+**Ignorar el error.** Un modelo sin ruido favorece estrategias implacables, que en un mundo con naufragios y cartas perdidas se autodestruyen: una traición aparente, que en realidad fue una carta extraviada, dispara represalias que nadie quería.
 
 ## ✅ Autoevaluación y rúbrica
 

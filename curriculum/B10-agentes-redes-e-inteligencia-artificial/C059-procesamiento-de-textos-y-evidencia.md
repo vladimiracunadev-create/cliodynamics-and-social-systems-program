@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Corpus.** Es el conjunto delimitado de documentos sobre el que se mide. *Definición operacional:* existe una lista de documentos con fecha, procedencia y regla de inclusión, de modo que otra persona pueda reconstruir el mismo conjunto o saber por qué no puede. *Contraejemplo:* «lo que devolvió el buscador de la hemeroteca el martes» no es un corpus, porque cambia con el índice y con el algoritmo de búsqueda.
+**Corpus.** Es el conjunto de documentos sobre el que vas a medir, y tiene que estar delimitado: una lista con fecha, procedencia y la regla que decidió qué entra y qué no, de modo que otra persona pueda reconstruir el mismo conjunto o saber por qué no puede. «Lo que devolvió el buscador de la hemeroteca el martes» no es un corpus, porque cambia con el índice y con el algoritmo de búsqueda: mañana sería otro.
 
-**Operacionalización textual.** Es la regla que convierte un concepto en una propiedad computable de los documentos. *Definición operacional:* hay un procedimiento que, dado un documento, devuelve el valor de la variable sin decisiones adicionales del investigador. *Contraejemplo:* «cartas que expresan descontento» no está operacionalizado hasta que se diga qué cuenta como expresión, cómo se trata la ironía y qué se hace con el descontento atribuido a terceros.
+**Operacionalización textual.** Es convertir una idea en una regla que el computador pueda aplicar a cada documento. Funciona si, dado un documento, el procedimiento devuelve un valor sin que el investigador tenga que decidir nada más. «Cartas que expresan descontento» todavía no está operacionalizado: falta decir qué cuenta como expresión, cómo se trata la ironía y qué se hace con el descontento que el autor atribuye a terceros.
 
-**Validación contra lectura.** Es la comparación de la salida automática con la clasificación hecha por personas competentes sobre una muestra. *Definición operacional:* se extrae una muestra probabilística de documentos, se la codifica a ciegas respecto de la salida del sistema y se reportan precisión y exhaustividad. *Contraejemplo:* revisar veinte aciertos vistosos del sistema no es validar, porque no dice nada de lo que el sistema omitió.
+**Validación contra lectura.** Antes de confiar en una salida automática, la comparas con lo que concluirían personas competentes leyendo los mismos textos. Se saca una muestra probabilística de documentos, se la codifica a ciegas, sin ver lo que dijo el sistema, y se reportan precisión y exhaustividad. Revisar veinte aciertos vistosos no es validar, porque no dice nada de lo que el sistema omitió.
 
-**Acuerdo entre codificadores.** Es el grado en que personas distintas asignan el mismo valor a los mismos documentos. *Definición operacional:* dos o más codificadores trabajan de manera independiente con el mismo manual y se calcula un coeficiente que descuente el acuerdo esperable por azar, como la kappa de Cohen (Cohen, 1960). *Contraejemplo:* dos codificadoras que discuten cada caso antes de anotarlo alcanzan un acuerdo perfecto que no informa sobre la claridad de la categoría.
+**Acuerdo entre codificadores.** Mide si dos personas, aplicando el mismo manual, llegan a las mismas conclusiones sobre los mismos documentos. Trabajan de manera independiente y se calcula un coeficiente que descuenta el acuerdo que habría por puro azar, como la kappa de Cohen (Cohen, 1960). Si dos codificadoras discuten cada caso antes de anotarlo, alcanzarán un acuerdo perfecto que no informa sobre qué tan clara es la categoría.
 
-**Sesgo de composición.** Es el cambio en una serie producido por un cambio en qué documentos forman el corpus. *Definición operacional:* la serie cambia cuando se reponderan los estratos (géneros, lugares, emisores) a una composición fija. *Contraejemplo:* si todos los periódicos de una muestra estable aumentan a la vez sus menciones de carestía en el mismo mes, el salto no se explica por composición.
+**Sesgo de composición.** Es el fenómeno por el cual una serie cambia solo porque cambió qué documentos hay en el corpus, y no porque cambiara el mundo. Se detecta reponderando los estratos (géneros, lugares, emisores) a una composición fija: si el salto desaparece, era composición. Si en cambio todos los periódicos de una muestra estable aumentan a la vez sus menciones de carestía en el mismo mes, el salto no se explica por composición.
 
-**Trazabilidad.** Es la posibilidad de ir desde una cifra agregada hasta los fragmentos que la producen. *Definición operacional:* cada observación conserva identificador de documento, ubicación dentro de él y versión del texto procesado. *Contraejemplo:* una tabla con «menciones por año» de la que se han borrado los identificadores no puede auditarse aunque el código esté publicado.
+**Trazabilidad.** Es poder recorrer el camino de vuelta, desde una cifra de la serie hasta los fragmentos de texto que la produjeron. Para eso cada observación conserva el identificador del documento, su ubicación dentro de él y la versión del texto procesado. Una tabla de «menciones por año» a la que se le han borrado los identificadores no se puede auditar, aunque el código esté publicado.
 
 ## 📖 Desarrollo
 
@@ -83,7 +83,7 @@ En paralelo, la ciencia política y la economía sistematizaron el enfoque. Just
 
 Sigamos un caso concreto. Se quiere una serie anual de escasez de granos en una provincia a partir de correspondencia oficial.
 
-La primera transformación es la **producción**: alguien decidió escribir sobre la escasez. Un gobernador que pide rebaja de tributos tiene razones para exagerarla y uno que teme ser destituido, para callarla. La segunda es la **conservación**: parte de la correspondencia se perdió, y no al azar. La tercera es la **selección para digitalizar**: los archivos priorizan series, fondos y periodos. La cuarta es la **conversión a texto**, por transcripción humana o por reconocimiento óptico o de escritura manuscrita, con tasas de error que dependen de la letra, el papel y la lengua. La quinta es la **extracción**: un diccionario o un clasificador decide que el documento habla de escasez. La sexta es la **agregación**: se suman documentos por año y se divide, o no, por algún denominador.
+La primera transformación es la **producción**: alguien decidió escribir sobre la escasez. Un gobernador que pide rebaja de tributos tiene razones para exagerarla y uno que teme ser destituido, para callarla. La segunda es la **conservación**: parte de la correspondencia se perdió, y no al azar. La tercera es la **selección para digitalizar**: los archivos priorizan series, fondos y periodos. La cuarta es la **conversión a texto**, por transcripción humana o por reconocimiento óptico o de escritura manuscrita, con tasas de error que dependen de la letra, el papel y la lengua. (OCR, o reconocimiento óptico de caracteres, es el programa que convierte la imagen de una página en texto.) La quinta es la **extracción**: un diccionario o un clasificador decide que el documento habla de escasez. La sexta es la **agregación**: se suman documentos por año y se divide, o no, por algún denominador.
 
 El diagrama muestra la cadena con el control correspondiente a cada eslabón.
 
@@ -113,7 +113,7 @@ Los **diccionarios** son listas de términos o patrones asociados a una categor�
 
 Los **clasificadores supervisados** aprenden la categoría a partir de documentos ya etiquetados por personas. Capturan combinaciones que ningún diccionario anticipa. Exigen un conjunto etiquetado de buen tamaño, heredan los sesgos de quien etiquetó y están sujetos a todo lo visto en [C058](../B10-agentes-redes-e-inteligencia-artificial/C058-ciencia-de-datos-e-ia.md): separación temporal, fuga, líneas base. Un clasificador entrenado con cartas de 1860 puede degradarse gravemente en cartas de 1780.
 
-Los **modelos de tópicos**, cuyo exponente más conocido es la asignación latente de Dirichlet de David Blei, Andrew Ng y Michael Jordan, representan cada documento como una mezcla de distribuciones de palabras estimadas sin etiquetas (Blei, Ng y Jordan, 2003). Sirven para explorar qué hay en un corpus desconocido y para construir representaciones como las del caso de apertura. Su peligro es el acto de nombrar: el modelo devuelve listas de palabras y el investigador les pone títulos. «Tópico 7: amenaza popular» es una interpretación que debe validarse leyendo documentos con alta carga en ese tópico, incluidos los elegidos al azar.
+Los **modelos de tópicos**, cuyo exponente más conocido es la asignación latente de Dirichlet de David Blei, Andrew Ng y Michael Jordan, representan cada documento como una mezcla de distribuciones de palabras estimadas sin que nadie haya etiquetado los documentos de antemano (Blei, Ng y Jordan, 2003). Sirven para explorar qué hay en un corpus desconocido y para construir representaciones como las del caso de apertura. Su peligro es el acto de nombrar: el modelo devuelve listas de palabras y el investigador les pone títulos. «Tópico 7: amenaza popular» es una interpretación que debe validarse leyendo documentos con alta carga en ese tópico, incluidos los elegidos al azar.
 
 La regla de elección es sencilla. Si la categoría está bien definida de antemano y el vocabulario es estable, se comienza con un diccionario. Si está bien definida y el vocabulario es variable, con un clasificador. Si todavía no se sabe cuáles son las categorías, con tópicos, sabiendo que lo obtenido es material para formular hipótesis y que medirlas exigirá otro paso.
 
@@ -258,15 +258,13 @@ Para continuar, sustituye el corpus por cincuenta oraciones que transcribas tú 
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que los métodos automáticos pueden medir de manera reproducible propiedades bien definidas de corpus grandes, y que su error puede estimarse por comparación con lectura humana sobre muestras probabilísticas. También sostiene con firmeza que la composición del corpus puede producir tendencias espurias de gran magnitud.
+Lo más firme es doble. Por un lado, los métodos automáticos pueden medir de manera reproducible propiedades bien definidas de corpus grandes, y su error puede estimarse comparando con la lectura humana sobre muestras probabilísticas. Por otro, la composición del corpus puede producir tendencias espurias de gran magnitud, como mostró la crítica a los libros digitalizados.
 
-**Sostiene moderadamente** que series textuales validadas informan sobre procesos históricos externos al corpus, cuando se combinan con crítica de fuentes y con indicadores independientes. Una serie de menciones de carestía que coincide con precios notariales del trigo gana credibilidad por esa coincidencia. La fuerza del apoyo depende caso por caso de la estabilidad de la producción documental.
+Algo menos seguro, aunque razonable, es que series textuales validadas informen sobre procesos históricos externos al corpus, cuando se las combina con crítica de fuentes y con indicadores independientes. Una serie de menciones de carestía que coincide con precios notariales del trigo gana credibilidad justamente por esa coincidencia. Cuánto apoyo da en cada caso depende de la estabilidad con que se producía el documento.
 
-**Es materia de debate** el valor de los modelos de tópicos como instrumento de medición. Para exploración hay amplio acuerdo. Para construir variables que entren en un modelo causal, la dependencia respecto del preprocesamiento, del número de tópicos y de la interpretación de sus etiquetas genera desconfianza fundada, y distintos autores trazan la línea en lugares distintos.
+Hay dos discusiones abiertas. La primera es el valor de los modelos de tópicos como instrumento de medición: para explorar hay amplio acuerdo, pero para construir variables que entren en un modelo causal, la dependencia respecto del preprocesamiento, del número de tópicos y de la interpretación de sus etiquetas genera desconfianza fundada, y distintos autores trazan la línea en lugares distintos. La segunda es hasta dónde la crítica poscolonial y archivística es compatible con la cuantificación. Una posición sostiene que contar categorías producidas por el poder las naturaliza; otra responde que contar es una de las mejores maneras de mostrar cómo operaban. La clase toma partido solo en un punto procedimental: el nombre de la variable debe decir qué se contó.
 
-**También se discute** hasta dónde la crítica poscolonial y archivística es compatible con la cuantificación. Una posición sostiene que contar categorías producidas por el poder las naturaliza. Otra responde que contar es una de las mejores maneras de mostrar cómo operaban. La clase toma partido solo en un punto procedimental: el nombre de la variable debe decir qué se contó.
-
-**No sostiene** que la frecuencia de una palabra mida la frecuencia de un hecho; que un corpus grande sea representativo por ser grande; que la ausencia de menciones equivalga a ausencia del fenómeno, problema ya conocido de [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md) y [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md); ni que una salida fluida de un sistema de extracción corresponda a lo que el documento dice.
+Y hay cosas que el método no autoriza: que la frecuencia de una palabra mida la frecuencia de un hecho; que un corpus grande sea representativo por ser grande; que la ausencia de menciones equivalga a ausencia del fenómeno, problema ya conocido de [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md) y [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md); o que una salida fluida de un sistema de extracción corresponda a lo que el documento dice.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -327,17 +325,17 @@ De $q_t=f+(r-f)\pi_t$ se sigue $q_t-q_s=(r-f)(\pi_t-\pi_s)$. Como $r-f>0$, los s
 
 ## ⚠️ Errores frecuentes
 
-**Contar sin denominador.** El número de menciones crece cuando crece el número de documentos. Toda serie debe acompañarse de su base.
+**Contar sin denominador.** El número de menciones crece cuando crece el número de documentos, aunque nada cambie en lo que dicen. Toda serie debe acompañarse de su base: cuántos documentos hubo cada año.
 
-**Validar solo los aciertos.** Revisar lo que el sistema encontró permite estimar precisión y deja la exhaustividad en la oscuridad. Hay que leer también una muestra de lo que no marcó.
+**Validar solo los aciertos.** Revisar lo que el sistema encontró permite estimar la precisión, pero deja la exhaustividad en la oscuridad, porque no ves lo que se le escapó. Hay que leer también una muestra de lo que no marcó.
 
-**Ajustar y evaluar sobre la misma muestra.** Un diccionario pulido mirando doscientas cartas funcionará de maravilla en esas doscientas cartas.
+**Ajustar y evaluar sobre la misma muestra.** Un diccionario pulido mirando doscientas cartas funcionará de maravilla en esas doscientas cartas, y eso no dice nada sobre las demás.
 
-**Poner nombres ambiciosos.** «Índice de malestar social» para una frecuencia de cinco palabras en dos periódicos capitalinos promete lo que la medida no tiene.
+**Poner nombres ambiciosos.** Llamar «índice de malestar social» a la frecuencia de cinco palabras en dos periódicos capitalinos promete lo que la medida no tiene. El nombre debe decir lo que se contó.
 
-**Aplicar herramientas modernas sin adaptar.** Lematizadores, reconocedores de entidades y análisis de sentimiento entrenados en texto reciente fallan de manera sistemática con ortografía y vocabulario históricos.
+**Aplicar herramientas modernas sin adaptar.** Lematizadores (que reducen cada palabra a su forma base), reconocedores de entidades y análisis de sentimiento entrenados en texto reciente fallan de manera sistemática con la ortografía y el vocabulario históricos.
 
-**Perder el camino de vuelta.** Si al final del proyecto no se puede abrir el documento que produjo un valor atípico, la anomalía más interesante de la serie se vuelve indiscutible en el peor sentido.
+**Perder el camino de vuelta.** Si al final del proyecto no puedes abrir el documento que produjo un valor atípico, no puedes saber si la anomalía más interesante de la serie es un hallazgo histórico o un error de lectura, y nadie más podrá comprobarlo.
 
 ## ✅ Autoevaluación y rúbrica
 
