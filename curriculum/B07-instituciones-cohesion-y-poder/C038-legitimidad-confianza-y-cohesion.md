@@ -11,7 +11,7 @@
 > **Bloque:** [B07 · Instituciones, cohesión y poder](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — hay evidencia sólida de que la percepción de trato justo se asocia con el cumplimiento en sociedades contemporáneas, pero medir legitimidad en el pasado y atribuirle estabilidad política es materia abierta.
 
-![Mapa de la clase C038](../../assets/diagramas/clases/C038.svg)
+![Cuatro personas que pagan el mismo tributo por motivos distintos y la crisis que hace dejar de pagar a cada una.](../../assets/diagramas/clases/C038.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Antes de seguir, escribe para cada uno de esos cuatro actores qué habría que o
 
 ## 🎯 Propósito
 
-Tres campesinos pagan el mismo tributo. La primera lo paga porque considera que la autoridad tiene derecho a cobrarlo. El segundo, porque calcula que sus vecinos también pagan y que a cambio habrá un camino. El tercero, porque hay un destacamento a media jornada de su casa. En el registro fiscal los tres son idénticos. Si el destacamento se marcha, dejan de serlo. Toda la dificultad de esta clase está en esa diferencia invisible en tiempos normales y decisiva en una crisis.
+Si al pensar en los cuatro actores de la elección te encontraste buscando situaciones en que alguien podía no obedecer, ya tienes la idea central. Imagina a tres campesinos que pagan el mismo tributo. La primera paga porque considera que la autoridad tiene derecho a cobrarlo; el segundo, porque calcula que sus vecinos también pagan y que a cambio habrá un camino; el tercero, porque hay un destacamento a media jornada de su casa. En el registro fiscal los tres son idénticos. Si el destacamento se marcha, dejan de serlo. Toda la dificultad de la clase está en esa diferencia, invisible en tiempos normales y decisiva en una crisis.
 
-La decisión de investigación que habilita es **distinguir, con evidencia histórica, entre legitimidad, confianza, cohesión y simple acatamiento, y diseñar observaciones capaces de discriminar entre ellos**. Importa porque la palabra «legitimidad» tiene una capacidad peligrosa para explicar cualquier cosa: un régimen estable era legítimo, uno que cayó la había perdido. Si no se mide con independencia de la estabilidad, es la misma circularidad que se desmontó para la capacidad estatal en [C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md).
+El problema que vas a resolver es cómo distinguir, con evidencia histórica, entre legitimidad, confianza, cohesión y simple acatamiento, y cómo diseñar observaciones que de verdad los separen. Importa porque la palabra «legitimidad» tiene una capacidad peligrosa para explicar cualquier cosa: un régimen estable era legítimo, y uno que cayó la había perdido. Si no se mide con independencia de la estabilidad, es la misma circularidad que desmontaste para la capacidad estatal en [C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md).
 
-El caso del bloque ofrece un terreno difícil y por eso útil. La república chilena del siglo XIX fue notablemente continua en sus instituciones formales y, a la vez, restringió el sufragio, intervino elecciones desde el gobierno, enfrentó guerras civiles e incorporó territorios por la fuerza. ¿De quién obtenía obediencia, por qué razones y con qué reservas? Al terminar la clase deberías poder formular esa pregunta por grupos, con indicadores, y decir qué fuentes podrían contestarla y cuáles solo parecen hacerlo.
+El caso del bloque ofrece un terreno difícil, y por eso útil. La república chilena del siglo XIX fue notablemente continua en sus instituciones formales y, a la vez, restringió el sufragio, intervino elecciones desde el gobierno, enfrentó guerras civiles e incorporó territorios por la fuerza. ¿De quién obtenía obediencia, por qué razones y con qué reservas? Al terminar deberías poder plantear esa pregunta grupo por grupo, con indicadores, y decir qué fuentes podrían contestarla y cuáles solo lo parecen.
 
 ## 📋 Resultados de aprendizaje
 
@@ -56,23 +56,23 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Legitimidad.** Es la creencia, o la validez socialmente reconocida, de que una autoridad tiene derecho a mandar y que hay deber de obedecerla. *Definición operacional:* disposición a cumplir o a defender decisiones de la autoridad que no se explica por sanción ni por beneficio inmediato, observada en un grupo identificado y en un momento en que existía alternativa. *Contraejemplo:* el pago puntual de tributos en una ciudad ocupada militarmente no es evidencia de legitimidad del ocupante.
+**Legitimidad.** Es la creencia de que quien manda tiene derecho a hacerlo y de que hay un deber de obedecerle, no solo un motivo para hacerlo. Se distingue de otras razones para cumplir por lo que ocurre cuando obedecer deja de ser cómodo: la gente que considera legítima a una autoridad sigue cumpliendo o la defiende aun cuando no hay sanción ni beneficio inmediato y existe la posibilidad de no hacerlo. Por eso hay que observarla en un grupo concreto y en un momento en que existía alternativa. El pago puntual de tributos en una ciudad ocupada militarmente, por ejemplo, no demuestra que los vecinos consideraran legítimo al ocupante.
 
-**Acatamiento.** Es la conformidad conductual con una orden, con independencia de su motivo. *Definición operacional:* proporción de destinatarios que hace lo prescrito. *Contraejemplo:* interpretar una tasa alta de acatamiento como apoyo confunde la conducta con una de sus varias causas posibles.
+**Acatamiento.** Es lo que se ve: que la gente haga lo que se le ordena, sea cual sea su motivo. Se mide como la proporción de destinatarios que cumple lo prescrito. Su peligro es que una tasa alta invita a pensar «apoyan al gobierno», cuando la conducta es solo una de las consecuencias posibles de causas muy distintas, desde el miedo hasta la costumbre.
 
-**Apoyo difuso y apoyo específico.** El específico responde a lo que las autoridades hacen; el difuso es adhesión al régimen o a la comunidad política que sobrevive a decisiones desfavorables. *Definición operacional:* el primero covaría con desempeño reciente; el segundo se observa en quienes perdieron con una decisión y aun así rechazan vías extrainstitucionales. *Contraejemplo:* la popularidad alta de un gobernante en un año de bonanza no permite distinguir entre ambos.
+**Apoyo difuso y apoyo específico.** Piensa en un hincha que se enoja con el técnico pero no deja de ser hincha del club. El apoyo específico es el enojo o la satisfacción con lo que las autoridades hacen, y sube y baja con el desempeño reciente. El apoyo difuso es la adhesión al régimen o a la comunidad política en sí, que sobrevive a decisiones desfavorables. Se reconoce en quienes perdieron con una decisión y aun así rechazan los caminos fuera de las instituciones. No se debe deducir de la popularidad de un gobernante en un año de bonanza, que no permite saber de cuál de los dos apoyos se trata.
 
-**Confianza.** Es la expectativa de que otro actuará de modo que no perjudique a quien confía, en condiciones de vulnerabilidad. *Definición operacional:* interpersonal, hacia personas, con un radio especificado; institucional, hacia organizaciones concretas. *Contraejemplo:* comerciantes que solo se fían de parientes pueden exhibir confianza altísima y un radio tan corto que impide la cooperación con desconocidos.
+**Confianza.** Es la expectativa de que otro no se aprovechará de nosotros cuando somos vulnerables a él. Puede ser interpersonal, hacia personas, o institucional, hacia organizaciones concretas como los tribunales o la policía, y en cada caso conviene especificar hacia quién se extiende, es decir, su radio. Comerciantes que solo se fían de sus parientes pueden mostrar una confianza altísima con un radio tan corto que impide cooperar con desconocidos.
 
-**Cohesión social.** Es la capacidad de un grupo para sostener acción conjunta y contener conflictos internos. *Definición operacional:* densidad de vínculos que cruzan divisiones relevantes, participación en organizaciones comunes y resolución no violenta de disputas, medidas por separado. *Contraejemplo:* una comunidad homogénea cohesionada contra una minoría puntúa alto en vínculos internos y puede ser una fuente de violencia.
+**Cohesión social.** Es la capacidad de un grupo para actuar en conjunto y contener sus conflictos internos. Para medirla no basta contar vínculos: importan los que cruzan las divisiones relevantes (entre antiguos y nuevos vecinos, entre ricos y pobres), la participación en organizaciones comunes y la forma en que se resuelven las disputas, cada cosa por separado. Cuidado con confundirla con homogeneidad: una comunidad muy unida contra una minoría puntúa alto en vínculos internos y puede ser una fuente de violencia.
 
-**Falsificación de preferencias.** Es la expresión pública de una preferencia distinta de la privada por presión social o política. *Definición operacional:* discrepancia sistemática entre lo dicho en contextos con y sin costo, o cambio abrupto de lo expresado cuando cae el costo sin cambio proporcional en las condiciones. *Contraejemplo:* alguien que cambia de opinión tras recibir información nueva no falsificaba su preferencia anterior.
+**Falsificación de preferencias.** Es decir en público algo distinto de lo que se piensa en privado, porque decirlo cuesta. Un ejemplo cotidiano: aplaudir un discurso que te parece malo cuando todos aplauden y alguien está mirando. Se sospecha cuando lo dicho difiere sistemáticamente entre contextos con y sin costo, o cuando lo expresado cambia de golpe al caer el costo sin que cambien proporcionalmente las condiciones. No es falsificación que alguien cambie de opinión tras recibir información nueva.
 
 ## 📖 Desarrollo
 
 ### Origen intelectual: por qué se obedece
 
-El punto de partida obligado es Max Weber. En *Wirtschaft und Gesellschaft* distingue tres tipos puros de dominación legítima según el fundamento invocado: la creencia en la santidad de la tradición, la entrega a las cualidades extraordinarias de una persona y la creencia en la legalidad de normas establecidas y en el derecho de mando de quienes las ejercen (Weber, 1922). Son tipos ideales, construidos para comparar; los órdenes reales los mezclan, y la república chilena decimonónica combinaba legalidad constitucional con deferencia de corte tradicional.
+El punto de partida obligado es Max Weber. En *Wirtschaft und Gesellschaft* distingue tres tipos puros de dominación legítima según el fundamento invocado: la creencia en la santidad de la tradición, la entrega a las cualidades extraordinarias de una persona y la creencia en la legalidad de normas establecidas y en el derecho de mando de quienes las ejercen (Weber, 1922). Son tipos ideales, es decir, modelos simplificados que exageran ciertos rasgos para poder comparar; los órdenes reales los mezclan, y la república chilena decimonónica combinaba legalidad constitucional con deferencia de corte tradicional.
 
 La formulación weberiana fue criticada por acercar la legitimidad a la creencia en la legitimidad, lo que amenaza con volver legítimo a cualquier régimen con buena propaganda. David Beetham propuso una reconstrucción en tres dimensiones: conformidad con reglas establecidas, justificabilidad de esas reglas en términos de creencias compartidas y evidencia de consentimiento expresado en actos por los subordinados (Beetham, 1991). Para un historiador, la ventaja es que cada dimensión apunta a fuentes distintas: disputas sobre legalidad, argumentos de justificación y conductas de adhesión o retiro.
 
@@ -80,7 +80,7 @@ David Easton aportó la distinción entre apoyo específico y apoyo difuso, pens
 
 ### Mecanismo: cumplimiento casi voluntario y justicia procedimental
 
-¿De dónde sale la disposición a cumplir? Margaret Levi propuso, para la tributación, el concepto de cumplimiento casi voluntario. Los contribuyentes cumplen si creen que el gobernante cumplirá su parte del trato y que los demás contribuyentes también pagarán; la coerción sigue existiendo, pero su función principal es asegurar a cada uno que no será el único en pagar (Levi, 1988). El mecanismo genera predicciones históricas: exenciones visibles a privilegiados deberían erosionar el cumplimiento de terceros, y los gobernantes deberían invertir en instituciones que hagan creíbles sus promesas.
+Volvamos a los tres campesinos. ¿De dónde sale la disposición a cumplir de cada uno? Margaret Levi propuso, para la tributación, el concepto de cumplimiento casi voluntario. Los contribuyentes cumplen si creen que el gobernante cumplirá su parte del trato y que los demás contribuyentes también pagarán; la coerción sigue existiendo, pero su función principal es asegurar a cada uno que no será el único en pagar (Levi, 1988). El mecanismo genera predicciones históricas: exenciones visibles a privilegiados deberían erosionar el cumplimiento de terceros, y los gobernantes deberían invertir en instituciones que hagan creíbles sus promesas.
 
 Tom Tyler, con encuestas sobre relación con policía y tribunales en Estados Unidos, encontró que la evaluación de la justicia del procedimiento, haber sido escuchado, tratado con respeto y con imparcialidad, se asocia con la legitimidad atribuida a la autoridad y con el cumplimiento de la ley, en buena medida con independencia de si el resultado fue favorable (Tyler, 1990). Es la base empírica más citada del argumento, con la limitación de provenir de un contexto institucional contemporáneo específico.
 
@@ -88,26 +88,26 @@ Robert Putnam desplazó la pregunta hacia la sociedad. Comparando los gobiernos 
 
 ```mermaid
 flowchart TD
-    A[Orden de la autoridad] --> B{Por que cumplir}
-    B -->|Temor a sancion| C[Acatamiento coactivo]
-    B -->|Beneficio esperado| D[Acatamiento instrumental]
-    B -->|Los demas cumplen y el trato es creible| E[Cumplimiento casi voluntario]
-    B -->|Derecho reconocido a mandar| F[Legitimidad]
-    C --> G[Misma conducta observada]
+    A["Orden de la autoridad"] --> B{"¿Por qué cumplir?"}
+    B -->|"Temor a la sanción"| C["Acatamiento coactivo"]
+    B -->|"Beneficio esperado"| D["Acatamiento instrumental"]
+    B -->|"Los demás cumplen y el trato es creíble"| E["Cumplimiento casi voluntario"]
+    B -->|"Derecho reconocido a mandar"| F["Legitimidad"]
+    C --> G["Misma conducta observada"]
     D --> G
     E --> G
     F --> G
-    G --> H{Shock: se retira la fuerza}
-    H --> I[Cae el coactivo]
-    G --> J{Shock: cae el beneficio}
-    J --> K[Cae el instrumental]
-    G --> L{Shock: exenciones visibles}
-    L --> M[Cae el casi voluntario]
-    G --> N{Shock: violacion de reglas por la autoridad}
-    N --> O[Se erosiona la legitimidad]
+    G --> H{"Choque: se retira la fuerza"}
+    H --> I["Cae el coactivo"]
+    G --> J{"Choque: cae el beneficio"}
+    J --> K["Cae el instrumental"]
+    G --> L{"Choque: exenciones visibles"}
+    L --> M["Cae el casi voluntario"]
+    G --> N{"Choque: la autoridad viola las reglas"}
+    N --> O["Se erosiona la legitimidad"]
 ```
 
-La parte inferior del diagrama contiene la estrategia de identificación: los cuatro motivos son indistinguibles en equilibrio y se separan ante perturbaciones distintas.
+La parte inferior del diagrama contiene la estrategia para separar los motivos: mientras todo marcha, los cuatro son indistinguibles, y solo se distinguen cuando una perturbación distinta golpea a cada uno. Cada flecha de abajo es una predicción que puedes buscar en un archivo.
 
 ### Medición I: el pasado sin encuestas
 
@@ -133,13 +133,13 @@ También obliga a una cautela. El mecanismo puede invocarse *ex post* para cualq
 
 ### Frontera: legitimidad en modelos dinámicos
 
-Incorporar legitimidad a un modelo de inestabilidad plantea decisiones de especificación. Puede tratarse como un **stock** que se acumula con desempeño y trato justo y se gasta con represión y exenciones. Puede tratarse como un **umbral** que modula la respuesta a otras variables: el mismo shock fiscal produce reforma con legitimidad alta y rebelión con legitimidad baja. O puede tratarse como un **equilibrio de expectativas**, al modo de Kuran, sin stock alguno. Las tres especificaciones implican trayectorias distintas tras una represión exitosa: en la primera la estabilidad futura empeora, en la segunda depende de la interacción y en la tercera puede mejorar si la represión eleva el costo de sumarse.
+Incorporar legitimidad a un modelo de inestabilidad plantea decisiones de especificación. Puede tratarse como un **stock**, una reserva que se llena y se vacía como un estanque, que se acumula con desempeño y trato justo y se gasta con represión y exenciones. Puede tratarse como un **umbral** que modula la respuesta a otras variables: el mismo shock fiscal produce reforma con legitimidad alta y rebelión con legitimidad baja. O puede tratarse como un **equilibrio de expectativas**, al modo de Kuran, sin stock alguno. Las tres especificaciones implican trayectorias distintas tras una represión exitosa: en la primera la estabilidad futura empeora, en la segunda depende de la interacción y en la tercera puede mejorar si la represión eleva el costo de sumarse.
 
 Decidir entre ellas con datos históricos es difícil y constituye un programa abierto. Lo que sí puede exigirse desde ya es que la serie de legitimidad usada en el modelo no se haya reconstruido hacia atrás a partir de la propia inestabilidad. Cuando eso ocurre, el modelo «explica» la crisis con una copia de la crisis.
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C038](../../assets/diagramas/clases/C038-ejemplo.svg)
+![Cumplimiento tributario antes y durante una guerra en cuatro grupos de distritos ficticios.](../../assets/diagramas/clases/C038-ejemplo.svg)
 
 Un historiador quiere saber si la contribución rural en una república **ficticia** se pagaba por legitimidad o por coerción. Dispone de tasas de cumplimiento en cuatro grupos de distritos, antes y después de una guerra externa que obligó a retirar guarniciones de algunos de ellos. Los datos son inventados.
 
@@ -152,7 +152,7 @@ Un historiador quiere saber si la contribución rural en una república **fictic
 
 **Paso 1. La lectura ingenua.** Antes de la guerra, los distritos guarnecidos pagaban alrededor de 90 % y los no guarnecidos, 62 %. Alguien podría atribuir toda la diferencia, 28 puntos, a la coerción. Pero las guarniciones no se asignaron al azar: pudieron instalarse en distritos más ricos, más accesibles o más leales.
 
-**Paso 2. Usar el retiro.** La guerra aporta variación. En los distritos que conservaron guarnición, el cumplimiento cayó 3 puntos; esa es una estimación del efecto general de la guerra sobre distritos guarnecidos. En la región A cayó 36 puntos. La diferencia en diferencias es $-36-(-3) = -33$ puntos.
+**Paso 2. Usar el retiro.** La guerra aporta variación. En los distritos que conservaron guarnición, el cumplimiento cayó 3 puntos; esa es una estimación del efecto general de la guerra sobre distritos guarnecidos. En la región A cayó 36 puntos. La técnica se llama diferencia en diferencias: compara cuánto cambió un grupo con cuánto cambió otro que no recibió el tratamiento (aquí, el retiro de la guarnición), y la resta aísla lo que cambió por ese motivo. En este caso es $-36-(-3) = -33$ puntos.
 
 **Paso 3. Comparar las dos regiones.** En la región B, la caída fue de 8 puntos, de modo que la diferencia en diferencias es $-8-(-3) = -5$. El mismo retiro produjo un derrumbe en A y casi nada en B.
 
@@ -206,15 +206,13 @@ La segunda parte fija la sociedad y varía el detonante. Observa si la respuesta
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que el acatamiento observado es compatible con motivos muy distintos y que, por tanto, la ausencia de protesta o el cumplimiento de órdenes no miden por sí solos la legitimidad. Es un punto lógico respaldado por numerosos episodios históricos.
+Lo más firme es un punto lógico, respaldado por numerosos episodios históricos: el acatamiento observado es compatible con motivos muy distintos, de modo que la ausencia de protesta o el cumplimiento de las órdenes no miden por sí solos la legitimidad.
 
-**Sostiene moderadamente** que la percepción de trato justo por parte de las autoridades se asocia con mayor legitimidad atribuida y mayor cumplimiento en sociedades contemporáneas donde se ha estudiado, en la línea de Tyler (1990), y que las expectativas sobre la conducta de otros contribuyentes afectan la disposición a pagar, en la línea de Levi (1988). El traslado a otros siglos y regímenes debe argumentarse caso por caso.
+Con menos seguridad, pero con apoyo razonable, la evidencia contemporánea indica que percibir un trato justo por parte de las autoridades se asocia con mayor legitimidad atribuida y mayor cumplimiento, en la línea de Tyler (1990), y que las expectativas sobre la conducta de los demás contribuyentes afectan la disposición a pagar, en la línea de Levi (1988). Son resultados de sociedades contemporáneas donde se ha estudiado, y trasladarlos a otros siglos y regímenes hay que argumentarlo caso por caso.
 
-**Es materia de debate** la tesis de que tradiciones de capital social de muy larga duración expliquen el desempeño institucional, asociada a Putnam (1993), por problemas de causalidad y de reconstrucción histórica. También se discute en qué medida las elecciones manipuladas del siglo XIX latinoamericano produjeron legitimidad o solo ordenaron la competencia entre élites.
+Se discute, en cambio, si tradiciones de capital social de muy larga duración explican el desempeño institucional, la tesis asociada a Putnam (1993), por problemas de causalidad y de reconstrucción histórica. También se discute en qué medida las elecciones manipuladas del siglo XIX latinoamericano produjeron legitimidad o solo ordenaron la competencia entre élites. El mecanismo de cascadas por falsificación de preferencias, por su parte, tiene sobre todo apoyo teórico e ilustrativo: es coherente con derrumbes rápidos conocidos, pero las preferencias privadas anteriores rara vez se observan, y eso dificulta contrastarlo sin caer en la explicación retrospectiva.
 
-**Tiene apoyo principalmente teórico e ilustrativo** el mecanismo de cascadas por falsificación de preferencias. Es coherente con derrumbes rápidos conocidos, pero las preferencias privadas anteriores rara vez se observan, lo que dificulta contrastarlo sin riesgo de explicación retrospectiva.
-
-**No sostiene** que la estabilidad pruebe legitimidad, que la confianza alta sea siempre deseable ni que la cohesión de un grupo sea un bien sin costos para quienes quedan fuera. Tampoco sostiene que encuestas de confianza de distintos países puedan ordenarse sin examinar qué entiende cada población por la pregunta.
+Y hay cosas que no se pueden afirmar. La estabilidad no prueba legitimidad, la confianza alta no es siempre deseable y la cohesión de un grupo no es un bien sin costos para quienes quedan fuera. Tampoco se pueden ordenar encuestas de confianza de distintos países sin examinar qué entiende cada población por la pregunta.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -228,14 +226,14 @@ Para el periodo contemporáneo existen series de opinión pública regionales y 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): el cuadro por grupos.** Elijan un episodio de desafío a la autoridad en Chile o en otro país latinoamericano, anterior a 1950. Identifiquen cuatro grupos sociales relevantes. Para cada uno llenen: qué se le exigía, qué hizo, qué alternativas tenía, qué fuente lo documenta, quién produjo esa fuente y cuál de los cuatro motivos (coacción, interés, cumplimiento casi voluntario, legitimidad) es más compatible con la evidencia. Terminen con la observación adicional que más cambiaría su clasificación. El producto es un cuadro de una página y dos páginas de argumento.
+**Taller: el cuadro por grupos.** Elige un episodio de desafío a la autoridad en Chile o en otro país latinoamericano, anterior a 1950. Identifica cuatro grupos sociales relevantes. Para cada uno completa: qué se le exigía, qué hizo, qué alternativas tenía, qué fuente lo documenta, quién produjo esa fuente y cuál de los cuatro motivos (coacción, interés, cumplimiento casi voluntario, legitimidad) es más compatible con la evidencia. Termina con la observación adicional que más cambiaría tu clasificación. El producto es un cuadro de una página y dos páginas de argumento. Si lo haces con otras personas, clasifiquen primero por separado y comparen dónde discrepan.
 
 **Ejercicio 1 (básico).** Indica qué concepto describe mejor cada situación: (a) comerciantes acatan un arancel que consideran injusto porque la multa es alta; (b) opositores derrotados en una elección reñida aceptan el resultado y preparan la siguiente; (c) vecinos se prestan herramientas entre sí pero no a los recién llegados.
 
 <details>
 <summary>Solución</summary>
 
-(a) Acatamiento coactivo. (b) Apoyo difuso al régimen, compatible con legitimidad del procedimiento; reforzaría la lectura saber que tenían medios para resistirse. (c) Confianza interpersonal de radio corto, con cohesión interna y sin cohesión que cruce la división entre antiguos y nuevos residentes.
+(a) Acatamiento coactivo. (b) Apoyo difuso al régimen, compatible con legitimidad del procedimiento; esa lectura se reforzaría si supiéramos que tenían medios para resistirse. (c) Confianza interpersonal de radio corto, con cohesión interna y sin cohesión que cruce la división entre antiguos y nuevos residentes.
 
 </details>
 
@@ -253,7 +251,7 @@ El error estándar de la diferencia es aproximadamente $\sqrt{0{,}30(0{,}70)/400
 <details>
 <summary>Solución</summary>
 
-Viola el supuesto de tendencias paralelas, sobre el que descansa la diferencia en diferencias. Parte de la caída de 33 puntos habría ocurrido sin retiro de la guarnición. Si la guerra duró dos años y la tendencia hubiera continuado, unos 10 puntos serían atribuibles a ella y el efecto del retiro se reduciría a alrededor de 23. Además habría que preguntar si la guarnición fue retirada de A *porque* A se estaba perdiendo, lo que sería selección en el tratamiento.
+Viola el supuesto de tendencias paralelas (que sin el retiro ambos grupos habrían evolucionado igual), sobre el que descansa la diferencia en diferencias. Parte de la caída de 33 puntos habría ocurrido sin retiro de la guarnición. Si la guerra duró dos años y la tendencia hubiera continuado, unos 10 puntos serían atribuibles a ella y el efecto del retiro se reduciría a alrededor de 23. Además habría que preguntar si la guarnición fue retirada de A *porque* A se estaba perdiendo, lo que sería selección en el tratamiento.
 
 </details>
 
@@ -277,21 +275,21 @@ El indicador es el resultado cambiado de signo: explicaría los levantamientos c
 
 ## ⚠️ Errores frecuentes
 
-**Leer la calma como consentimiento.** La ausencia de protesta es compatible con miedo, falta de organización, falsificación de preferencias o alternativas inexistentes.
+**Leer la calma como consentimiento.** Que nadie proteste es compatible con miedo, falta de organización, falsificación de preferencias o falta de alternativas. Antes de escribir «aceptaban al gobierno», pregunta qué habría pasado si hubieran podido decir que no.
 
-**Leer la protesta como deslegitimación del régimen.** Muchas protestas se dirigen contra autoridades o políticas invocando los principios del propio régimen. Distinguir objeto y lenguaje de la protesta es parte del análisis.
+**Leer la protesta como deslegitimación del régimen.** Muchas protestas se dirigen contra autoridades o políticas invocando los principios del propio régimen, como ocurrió en Chile cuando ambos bandos invocaron la Constitución. Distinguir contra qué se protesta y con qué lenguaje es parte del análisis.
 
-**Hablar de «la» legitimidad.** Se es legítimo ante alguien. Sin grupo de referencia, la afirmación mezcla actores con relaciones opuestas con la misma autoridad.
+**Hablar de «la» legitimidad.** Uno es legítimo ante alguien. Sin grupo de referencia, la afirmación mezcla actores con relaciones opuestas con la misma autoridad, como el hacendado y su inquilino.
 
 **Promediar confianzas.** Tribunales, policía y partidos pueden moverse en direcciones distintas. Un índice conjunto puede permanecer quieto mientras cada componente cambia.
 
-**Creer a la fuente oficial sobre la adhesión.** Actas, aclamaciones y felicitaciones al gobierno se producen en contextos donde la alternativa era costosa. Son evidencia de la exigencia de mostrar adhesión.
+**Creer a la fuente oficial sobre la adhesión.** Actas, aclamaciones y felicitaciones al gobierno se producen en contextos donde la alternativa era costosa. Son evidencia de que se exigía mostrar adhesión, y por sí solas no dicen si la había.
 
-**Invocar la cascada después del hecho.** Que hubiera preferencias ocultas es una hipótesis que requiere alguna evidencia anterior o una predicción sobre la secuencia. De lo contrario, explica todo estallido y ninguna calma.
+**Invocar la cascada después del hecho.** Decir que había preferencias ocultas es una hipótesis que necesita alguna evidencia anterior o una predicción sobre quién se suma primero. Sin eso explica todo estallido y ninguna calma.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que una amiga te pregunta por qué la gente obedece a un gobierno. Intenta responderle por escrito, con lo que recuerdas, y luego revisa tus respuestas a estas preguntas:
 
 1. ¿Por qué cuatro motivos distintos de obediencia pueden producir la misma tasa de cumplimiento?
 2. ¿Qué predice la distinción de Easton sobre la diferencia entre una crisis de gobierno y una crisis de régimen?

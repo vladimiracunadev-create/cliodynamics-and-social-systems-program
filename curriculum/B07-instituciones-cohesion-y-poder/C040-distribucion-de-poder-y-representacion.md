@@ -11,7 +11,7 @@
 > **Bloque:** [B07 · Instituciones, cohesión y poder](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — las propiedades formales de reglas e índices electorales están bien establecidas, mientras que la medición histórica del poder efectivo y de la calidad de la representación depende de juicios discutibles.
 
-![Mapa de la clase C040](../../assets/diagramas/clases/C040.svg)
+![Comparación entre la papeleta de partido entregada por el patrón y la cédula única marcada en secreto.](../../assets/diagramas/clases/C040.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,11 +37,11 @@ Antes de seguir, toma tres fechas, 1860, 1925 y 1965, y ordénalas según cuán 
 
 ## 🎯 Propósito
 
-Saber quién tiene poder en una sociedad parece la pregunta más elemental de la historia política. Es también una de las más difíciles de responder con datos, por una razón de fondo: el poder puede ejercerse ganando una votación, impidiendo que la votación ocurra o consiguiendo que a nadie se le ocurra pedirla. Solo la primera forma deja actas.
+Si al ordenar 1860, 1925 y 1965 mezclaste sin darte cuenta quién podía votar, si el voto era libre y si el gobierno podía perder, estás ante el problema de esta clase. Saber quién tiene poder en una sociedad parece la pregunta más elemental de la historia política, y es de las más difíciles de responder con datos, por una razón de fondo: el poder puede ejercerse ganando una votación, impidiendo que la votación ocurra o logrando que a nadie se le ocurra pedirla. Solo la primera forma deja actas.
 
-La decisión de investigación que esta clase habilita es **elegir y combinar medidas de distribución del poder y de representación para un periodo histórico, sabiendo qué forma de poder ve cada una y cuál deja fuera**. Eso incluye herramientas cuantitativas sencillas (participación electoral con el denominador correcto, desproporcionalidad entre votos y escaños, número efectivo de partidos), el uso crítico de índices construidos con juicio de expertos y la contrastación de instituciones formales con evidencia sobre cómo se votaba realmente.
+Lo que vas a resolver es cómo elegir y combinar medidas de distribución del poder y de representación para un periodo histórico, sabiendo qué forma de poder ve cada una y cuál deja fuera. Aprenderás tres cálculos que cualquier historiador puede hacer con una elección (participación con el denominador correcto, desproporcionalidad entre votos y escaños, y número efectivo de partidos), a leer con ojo crítico los índices comparativos de democracia hechos con juicio de expertos, y a contrastar lo que dicen las leyes con la evidencia de cómo se votaba de verdad.
 
-El caso del bloque pone a prueba todas ellas. Chile tuvo elecciones regulares durante gran parte del siglo XIX con un electorado muy reducido y un Ejecutivo capaz de fabricar mayorías; amplió después el sufragio masculino, introdujo técnicas de representación de minorías, mantuvo excluidas a las mujeres de las elecciones nacionales hasta mediados del siglo XX y convivió por décadas con un voto rural controlado por hacendados hasta la introducción de la cédula única en 1958. ¿Cuándo se volvió representativo ese sistema? Al terminar la clase deberías poder explicar por qué la pregunta tiene al menos cuatro respuestas.
+El caso del bloque pone a prueba todas esas herramientas. Chile tuvo elecciones regulares durante gran parte del siglo XIX con un electorado muy reducido y un Ejecutivo capaz de fabricar mayorías; después amplió el sufragio masculino, introdujo técnicas de representación de minorías, mantuvo a las mujeres fuera de las elecciones nacionales hasta mediados del siglo XX y convivió por décadas con un voto rural controlado por hacendados, hasta la cédula única de 1958. ¿Cuándo se volvió representativo ese sistema? Al terminar deberías poder explicar por qué la pregunta tiene al menos cuatro respuestas.
 
 ## 📋 Resultados de aprendizaje
 
@@ -58,17 +58,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Poder decisional.** Es la capacidad de prevalecer en una disputa abierta. *Definición operacional:* en decisiones documentadas con preferencias opuestas conocidas de antemano, proporción en que el resultado coincide con la preferencia de un actor. *Contraejemplo:* que un grupo gane todas las votaciones a las que se presenta no prueba gran poder si solo se presenta a las que sabe ganadas.
+**Poder decisional.** Es el poder que se ve: ganar cuando hay una disputa abierta. Para medirlo necesitas decisiones documentadas en las que se conocían de antemano las preferencias opuestas, y mirar en qué proporción el resultado coincidió con lo que quería un actor. Cuidado con la trampa del que gana siempre: si un grupo gana todas las votaciones a las que se presenta, eso no prueba gran poder cuando solo se presenta a las que sabe ganadas.
 
-**Poder de agenda.** Es la capacidad de determinar qué asuntos llegan a decidirse. *Definición operacional:* asuntos con demanda organizada documentada que fueron mantenidos fuera de la instancia decisoria, junto con el mecanismo que lo hizo. *Contraejemplo:* que un tema no se haya discutido porque nadie lo había pensado no es poder de agenda de nadie.
+**Poder de agenda.** Es el poder de decidir qué asuntos llegan siquiera a discutirse. Un proyecto que duerme en una comisión durante veinte años es un ejemplo típico. Se reconoce por una demanda organizada y documentada (peticiones, huelgas, prensa obrera) que fue mantenida fuera de la instancia donde se decide, junto con el mecanismo que lo logró. No cuenta como poder de agenda de nadie que un tema no se discutiera porque a nadie se le había ocurrido.
 
-**Contestación e inclusión.** La primera es el grado en que se permite competir por el gobierno y oponerse a él; la segunda, la proporción de la población con derecho a participar. *Definición operacional:* para la primera, posibilidad observada de organización opositora, prensa crítica y derrota del oficialismo; para la segunda, electores habilitados sobre población adulta. *Contraejemplo:* un plebiscito con sufragio universal y sin oposición permitida tiene inclusión máxima y contestación nula.
+**Contestación e inclusión.** Son las dos dimensiones con que Dahl describe un régimen. La contestación es hasta qué punto se puede competir por el gobierno y oponerse a él, y se observa en la existencia de organizaciones opositoras, prensa crítica y derrotas del oficialismo. La inclusión es qué proporción de la población tiene derecho a participar, y se calcula como electores habilitados sobre población adulta. Pueden separarse por completo: un plebiscito con sufragio universal y sin oposición permitida tiene inclusión máxima y contestación nula.
 
-**Desproporcionalidad.** Es la distancia entre la distribución de votos y la de escaños. *Definición operacional:* índice de Gallagher, $\sqrt{\tfrac12\sum_i (v_i-s_i)^2}$, con porcentajes de votos $v_i$ y de escaños $s_i$. *Contraejemplo:* una desproporcionalidad de cero en una elección donde se prohibió concurrir a la principal fuerza opositora no indica representación fiel.
+**Desproporcionalidad.** Mide cuánto se alejan los escaños de los votos que cada partido recibió. El índice de Gallagher resume esa distancia en una cifra: se calcula la diferencia entre el porcentaje de votos $v_i$ y el de escaños $s_i$ de cada partido, se elevan al cuadrado, se suman, se toma la mitad y se saca raíz cuadrada, $\sqrt{\tfrac12\sum_i (v_i-s_i)^2}$. Cero es proporcionalidad perfecta. Pero una desproporcionalidad de cero en una elección donde se prohibió concurrir a la principal fuerza opositora no indica representación fiel: el índice solo compara lo que entró a la cuenta.
 
-**Número efectivo de partidos.** Es una medida de fragmentación que pondera a los partidos por su tamaño. *Definición operacional:* $1/\sum_i p_i^2$, con $p_i$ la proporción de votos o de escaños. *Contraejemplo:* cinco listas que responden al mismo ministro del Interior arrojan un número efectivo alto sin pluralismo alguno.
+**Número efectivo de partidos.** Cuenta cuántos partidos «iguales» producirían la misma concentración que los partidos reales, que son desiguales. La fórmula es $1/\sum_i p_i^2$, con $p_i$ la proporción de votos o de escaños de cada partido: dos partidos de 50 % dan 2, y un partido de 80 % con otro de 20 % dan menos de 1,5. Sirve para comparar fragmentación entre elecciones, pero no mira de qué se trata el pluralismo: cinco listas que responden al mismo ministro del Interior arrojan un número efectivo alto sin pluralismo alguno.
 
-**Representación.** Es la relación por la cual alguien actúa o está presente en nombre de otros. *Definición operacional:* depende de la dimensión: formal (cómo se autoriza), descriptiva (en qué se parecen representantes y representados) y sustantiva (qué hacen por ellos), cada una con indicadores propios. *Contraejemplo:* un diputado obrero que vota sistemáticamente contra la legislación social mejora la representación descriptiva y no necesariamente la sustantiva.
+**Representación.** Es la relación por la cual alguien actúa o está presente en nombre de otros, y tiene al menos tres caras que no se reducen entre sí. La formal pregunta cómo se autorizó al representante; la descriptiva, en qué se parecen representantes y representados; la sustantiva, qué hace de hecho por ellos. Un diputado obrero que vota sistemáticamente contra la legislación social mejora la representación descriptiva y no necesariamente la sustantiva.
 
 ## 📖 Desarrollo
 
@@ -78,7 +78,7 @@ La discusión moderna se ordena alrededor de una polémica del siglo XX. Una pos
 
 Para un historiador, la escalera es útil porque ordena fuentes. La primera cara se estudia con actas, votaciones y expedientes. La segunda, con peticiones no tramitadas, proyectos que nunca salieron de comisión, temas presentes en prensa obrera y ausentes del Congreso. La tercera es la más difícil: exige argumentar qué habrían querido las personas en otras condiciones de información, con el riesgo evidente de que el investigador les atribuya sus propias preferencias. La versión fuerte de Lukes identifica algo real; la objeción fuerte es que se vuelve infalsable si toda ausencia de queja prueba dominación.
 
-Robert Dahl, por su parte, ofreció el esquema descriptivo que sigue siendo el más práctico para comparar regímenes. Distinguió dos dimensiones, contestación pública e inclusión, y situó en ellas las trayectorias posibles hacia lo que llamó poliarquía, observando que el orden importa: abrir primero la competencia entre pocos y ampliar después la participación es una secuencia distinta, y posiblemente más estable, que la inversa (Dahl, 1971). La historia electoral chilena se deja leer, con matices, dentro de la primera secuencia.
+Robert Dahl, por su parte, ofreció el esquema descriptivo que sigue siendo el más práctico para comparar regímenes. Distinguió dos dimensiones, contestación pública e inclusión, y situó en ellas las trayectorias posibles hacia lo que llamó poliarquía (un régimen con participación amplia y competencia abierta), observando que el orden importa: abrir primero la competencia entre pocos y ampliar después la participación es una secuencia distinta, y posiblemente más estable, que la inversa (Dahl, 1971). La historia electoral chilena se deja leer, con matices, dentro de la primera secuencia.
 
 Finalmente, Hanna Pitkin desarmó la palabra «representación» en sentidos que no se reducen entre sí: autorización y rendición de cuentas, semejanza, significado simbólico y actuación sustantiva en interés de los representados (Pitkin, 1967). Cualquier índice de representación elige uno de esos sentidos, lo diga o no.
 
@@ -88,17 +88,17 @@ Entre la preferencia de un habitante y una decisión pública hay una cadena de 
 
 ```mermaid
 flowchart TD
-    A[Poblacion adulta] -->|Requisitos de sexo renta alfabetizacion| B[Habilitados]
-    B -->|Procedimiento de inscripcion| C[Inscritos]
-    C -->|Movilizacion y coaccion| D[Votantes]
-    D -->|Secreto o voto observable| E[Votos emitidos]
-    E -->|Escrutinio y fraude| F[Votos contados]
-    F -->|Formula y distritos| G[Escanos]
-    G -->|Coaliciones y poder del Ejecutivo| H[Gobierno]
-    H -->|Agenda vetos y capacidad estatal| I[Politicas aplicadas]
+    A["Población adulta"] -->|"Requisitos de sexo, renta y alfabetización"| B["Habilitados"]
+    B -->|"Procedimiento de inscripción"| C["Inscritos"]
+    C -->|"Movilización y coacción"| D["Votantes"]
+    D -->|"Secreto o voto observable"| E["Votos emitidos"]
+    E -->|"Escrutinio y fraude"| F["Votos contados"]
+    F -->|"Fórmula y distritos"| G["Escaños"]
+    G -->|"Coaliciones y poder del Ejecutivo"| H["Gobierno"]
+    H -->|"Agenda, vetos y capacidad estatal"| I["Políticas aplicadas"]
 ```
 
-La figura sirve como lista de preguntas. Una reforma que amplía el paso de `A` a `B` puede no alterar `I` si se endurece el paso de `B` a `C`. Un cambio en `E`, como la cédula única, puede tener efectos grandes sin tocar ningún derecho formal. Un cambio en `G` puede transformar el sistema de partidos sin que se mueva el electorado. Y un resultado perfecto hasta `G` puede quedar anulado en `H` o en `I` por un veto militar o por la incapacidad administrativa estudiada en [C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md).
+Piensa en la figura como un embudo con ocho compuertas, donde cada una deja pasar solo a una parte de quienes llegaron a ella. Sirve como lista de preguntas. Una reforma que amplía el paso de `A` a `B` puede no alterar `I` si se endurece el paso de `B` a `C`. Un cambio en `E`, como la cédula única, puede tener efectos grandes sin tocar ningún derecho formal. Un cambio en `G` puede transformar el sistema de partidos sin que se mueva el electorado. Y un resultado perfecto hasta `G` puede quedar anulado en `H` o en `I` por un veto militar o por la incapacidad administrativa estudiada en [C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md).
 
 ### Medición I: tres indicadores que todo historiador puede calcular
 
@@ -120,11 +120,11 @@ Buena parte de la historia latinoamericana ocurre en regímenes electorales sin 
 
 Para la cliodinámica, la variable relevante en esos regímenes suele ser la **perdibilidad**: la probabilidad de que un incumbente o su coalición pierda posiciones por la vía electoral. Una elección intervenida puede cumplir funciones de reparto entre élites, de información sobre fuerzas relativas y de legitimación, sin poner en juego el gobierno. Codificar si hubo alternancia, de qué tipo y con qué consecuencias para los derrotados entrega más que codificar si hubo elecciones.
 
-En Chile, el sistema de partidos se organizó además alrededor de divisiones sucesivas: la cuestión religiosa en el siglo XIX, la cuestión obrera urbana después y la cuestión rural más tarde. Timothy Scully reconstruyó esa secuencia de clivajes y el papel de partidos de centro capaces de articular coaliciones en torno a cada uno (Scully, 1992). El ejemplo recuerda que la fragmentación medida por un índice tiene contenido: importa en torno a qué se divide.
+En Chile, el sistema de partidos se organizó además alrededor de clivajes, es decir, las grandes líneas de división que ordenan a la sociedad y a sus partidos, y que fueron sucesivos: la cuestión religiosa en el siglo XIX, la cuestión obrera urbana después y la cuestión rural más tarde. Timothy Scully reconstruyó esa secuencia de clivajes y el papel de partidos de centro capaces de articular coaliciones en torno a cada uno (Scully, 1992). El ejemplo recuerda que la fragmentación medida por un índice tiene contenido: importa en torno a qué se divide.
 
 ### Frontera: poder como variable en modelos dinámicos
 
-Incorporar distribución del poder a modelos cliodinámicos abre dos problemas. El primero es la **endogeneidad**: las reglas electorales y la extensión del sufragio son elegidas por actores que anticipan sus efectos. Correlacionar ampliación del voto con estabilidad posterior no dice qué habría ocurrido con una ampliación impuesta en otro momento. Las estrategias creíbles buscan reformas cuyo efecto varía entre lugares por condiciones previas, como hacen Baland y Robinson con la proporción de inquilinos, en la lógica de los diseños de [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md).
+Incorporar distribución del poder a modelos cliodinámicos abre dos problemas. El primero es la **endogeneidad**, que significa que la causa que quieres estudiar fue elegida en parte por sus propios efectos: las reglas electorales y la extensión del sufragio las deciden actores que anticipan lo que producirán. Correlacionar ampliación del voto con estabilidad posterior no dice qué habría ocurrido con una ampliación impuesta en otro momento. Las estrategias creíbles buscan reformas cuyo efecto varía entre lugares por condiciones previas, como hacen Baland y Robinson con la proporción de inquilinos, en la lógica de los diseños de [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md).
 
 El segundo es la **agregación temporal**. El poder formal cambia a saltos, con leyes y constituciones; el poder efectivo puede moverse antes, por organización o por cambios económicos, o después, por aprendizaje de los actores. Un panel anual que codifica la fecha de la ley atribuirá a esa fecha efectos que pueden pertenecer a la década anterior o a la siguiente. Cuando sea posible, conviene modelar por separado la fecha de la regla y la de su primera aplicación con consecuencias.
 
@@ -134,7 +134,7 @@ Para un panel cliodinámico, esto sugiere registrar al menos dos niveles cuando 
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C040](../../assets/diagramas/clases/C040-ejemplo.svg)
+![Mil puntos que representan un millón de adultos; solo 27 puntos corresponden a votantes del partido de gobierno.](../../assets/diagramas/clases/C040-ejemplo.svg)
 
 Analizaremos una elección parlamentaria **ficticia** en una república con 1.000.000 de adultos. Los requisitos de sexo, renta y alfabetización habilitan a 120.000 personas; se inscriben 80.000 y votan 60.000. Se eligen 100 escaños.
 
@@ -176,7 +176,7 @@ El sistema eliminó el equivalente de dos tercios de partido.
 
 ## 💻 Práctica en código
 
-El programa toma una misma votación **ficticia** y la convierte en escaños con tres reglas: representación proporcional D'Hondt en un distrito nacional de 100 escaños, D'Hondt en veinticinco distritos de cuatro escaños y mayoría simple en cien distritos uninominales. Para que los distritos difieran, el apoyo de cada partido varía geográficamente alrededor de su media. Se reportan desproporcionalidad y número efectivo de partidos.
+El programa toma una misma votación **ficticia** y la convierte en escaños con tres reglas: representación proporcional D'Hondt (una fórmula que reparte escaños dividiendo los votos de cada lista por 1, 2, 3 y así sucesivamente, y asignando los escaños a los cocientes mayores) en un distrito nacional de 100 escaños, D'Hondt en veinticinco distritos de cuatro escaños y mayoría simple en cien distritos uninominales, es decir, de un solo escaño, donde gana quien tenga más votos. Para que los distritos difieran, el apoyo de cada partido varía geográficamente alrededor de su media. Se reportan desproporcionalidad y número efectivo de partidos.
 
 ```python
 import random
@@ -224,15 +224,13 @@ Nadie cambió de opinión entre una fila y otra. Toda la diferencia es instituci
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que las reglas de inscripción, de secreto, de distritación y de asignación de escaños pueden alterar sustancialmente quién obtiene representación con preferencias dadas. Parte de ello se demuestra formalmente y parte está documentada con reformas históricas.
+Lo más seguro es que las reglas de inscripción, de secreto, de distritación y de asignación de escaños pueden alterar sustancialmente quién obtiene representación con unas preferencias dadas. Parte de esto se demuestra formalmente, como en la simulación de la clase, y parte está documentada con reformas históricas.
 
-**Sostiene moderadamente** que el voto observable permitió a terratenientes chilenos controlar el voto de trabajadores dependientes y que la cédula única redujo ese control. El diseño de Baland y Robinson (2008) es convincente en su estructura; como todo diseño observacional, depende de que no haya otros cambios coincidentes que afectaran de manera diferencial a las comunas con más inquilinos.
+Con algo menos de firmeza se puede decir que el voto observable permitió a los terratenientes chilenos controlar el voto de trabajadores dependientes, y que la cédula única redujo ese control. El diseño de Baland y Robinson (2008) es convincente en su estructura, pero como todo diseño observacional depende de que no haya habido otros cambios coincidentes que afectaran de manera distinta a las comunas con más inquilinos. Algo parecido vale para la lectura de la historia chilena como una secuencia en que la competencia entre élites precedió a la ampliación amplia de la participación: la periodización es razonable, pero la inferencia de que esa secuencia causó mayor estabilidad posterior es mucho más débil, entre otras cosas porque hubo quiebres severos en 1891, 1924-1932 y 1973.
 
-**Sostiene moderadamente** la lectura de la historia chilena como una secuencia en que la competencia entre élites precedió a la ampliación amplia de la participación. La periodización es razonable; la inferencia de que esa secuencia *causó* mayor estabilidad posterior es mucho más débil, entre otras cosas porque hubo quiebres severos en 1891, 1924-1932 y 1973.
+Donde la discusión sigue abierta es en cómo medir el poder en sus caras segunda y tercera, en el uso de índices expertos para periodos con poca documentación y en la agregación de dimensiones de democracia en escalas únicas.
 
-**Es materia de debate** la medición del poder en sus caras segunda y tercera, el uso de índices expertos para periodos con poca documentación y la agregación de dimensiones de democracia en escalas únicas.
-
-**No sostiene** que la celebración de elecciones indique representación, que una participación alta sobre inscritos indique inclusión ni que un sistema más proporcional sea por sí mismo más estable. Tampoco autoriza a atribuir preferencias a grupos excluidos a partir de la conducta de quienes sí podían votar.
+Y hay conclusiones que los datos no sostienen: que celebrar elecciones indique representación, que una participación alta sobre inscritos indique inclusión o que un sistema más proporcional sea por sí mismo más estable. Tampoco se pueden atribuir preferencias a grupos excluidos a partir de la conducta de quienes sí podían votar.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -246,7 +244,7 @@ Queda una dimensión que los índices nacionales capturan mal: la representació
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la ficha de representación.** Elijan una elección latinoamericana anterior a 1960 para la que existan resultados publicados. Preparen una ficha de dos páginas con: la cadena de filtros del diagrama completada hasta donde lo permitan las fuentes; participación sobre al menos dos denominadores; desproporcionalidad y número efectivo de partidos si es calculable; evidencia sobre perdibilidad; y un asunto con demanda social documentada que no formara parte de la competencia. Cada cifra lleva fuente y cada celda vacía, explicación. Cierren con la frase sobre representación que se sienten autorizados a escribir.
+**Taller: la ficha de representación.** Elige una elección latinoamericana anterior a 1960 para la que existan resultados publicados. Prepara una ficha de dos páginas con: la cadena de filtros del diagrama completada hasta donde lo permitan las fuentes; participación sobre al menos dos denominadores; desproporcionalidad y número efectivo de partidos si es calculable; evidencia sobre perdibilidad; y un asunto con demanda social documentada que no formara parte de la competencia. Cada cifra lleva fuente y cada celda vacía, explicación. Cierra con la frase sobre representación que te sientas autorizada o autorizado a escribir. Si lo haces con otra persona, comparen qué denominador eligió cada una para la participación.
 
 **Ejercicio 1 (básico).** En una elección ficticia hay 500.000 adultos, 90.000 habilitados, 60.000 inscritos y 48.000 votantes. Calcula las tres tasas de participación.
 
@@ -295,21 +293,21 @@ Hay que documentar tres cosas. Demanda organizada: peticiones de mutuales, huelg
 
 ## ⚠️ Errores frecuentes
 
-**Citar participación sin denominador.** Sobre inscritos o sobre adultos, la cifra puede variar en un factor de diez o más en sistemas restrictivos.
+**Citar participación sin denominador.** Sobre inscritos o sobre adultos, la cifra puede variar en un factor de diez o más en sistemas restrictivos, como los 75 % y 6 % del ejemplo trabajado.
 
-**Contar elecciones como democracia.** La regularidad electoral es compatible con exclusión de la mayoría, voto controlado y resultados pactados.
+**Contar elecciones como democracia.** Que haya elecciones regulares es compatible con exclusión de la mayoría, voto controlado y resultados pactados de antemano.
 
-**Tratar el índice experto como observación.** Es una estimación con intervalo, construida sobre interpretaciones previas. No confirma la historiografía de la que se alimenta.
+**Tratar el índice experto como observación.** Es una estimación con intervalo, construida sobre interpretaciones previas. No puede confirmar la historiografía de la que se alimenta.
 
 **Codificar la ley como si fuera el hecho.** La fecha en que se promulga un derecho y la fecha en que grupos concretos pueden ejercerlo pueden estar separadas por décadas.
 
-**Inferir poder del resultado.** «Ganaron, luego eran poderosos» es circular. Hace falta conocer preferencias opuestas anteriores y los recursos de cada parte.
+**Inferir poder del resultado.** «Ganaron, luego eran poderosos» es circular. Hace falta conocer las preferencias opuestas anteriores y los recursos de cada parte.
 
 **Usar índices de fragmentación sin preguntar por el contenido.** Un número efectivo de cuatro partidos significa cosas muy distintas si compiten por la cuestión religiosa, la agraria o el reparto de cargos.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que tienes que explicarle a un amigo por qué no basta con que haya elecciones para hablar de representación. Escribe lo que le dirías y después comprueba si puedes contestar esto:
 
 1. Da un ejemplo de cada una de las tres caras del poder en la historia chilena o latinoamericana.
 2. ¿Por qué la cédula única pudo cambiar el poder rural sin otorgar ningún derecho nuevo?

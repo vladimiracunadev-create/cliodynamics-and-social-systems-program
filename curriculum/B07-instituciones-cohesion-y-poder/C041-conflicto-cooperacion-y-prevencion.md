@@ -11,7 +11,7 @@
 > **Bloque:** [B07 · Instituciones, cohesión y poder](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — existen teorías sólidas sobre por qué fracasa la negociación y por qué se sostiene la cooperación, pero la predicción de episodios concretos es débil y los datos de eventos tienen sesgos de cobertura importantes.
 
-![Mapa de la clase C041](../../assets/diagramas/clases/C041.svg)
+![Un iceberg: arriba los conflictos visibles que dejan documentos y bajo el agua la cooperación que no deja rastro.](../../assets/diagramas/clases/C041.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Segunda pregunta: ¿qué contaríamos? Si construyes una base de «eventos viole
 
 ## 🎯 Propósito
 
-El conflicto es visible y la cooperación, no. Una huelga general deja prensa, partes policiales y memoria; diez mil disputas por agua resueltas entre vecinos no dejan casi nada. Si se estudia el orden social solo a partir de sus rupturas, se termina con una teoría de por qué hay conflicto que ignora la pregunta simétrica: por qué la mayor parte de los conflictos posibles no llega a ser violenta.
+Si al escribir tu definición de episodio notaste que de ella dependía casi todo lo que podrías concluir después, vas bien. El conflicto es visible y la cooperación no lo es. Una huelga general deja prensa, partes policiales y memoria; diez mil disputas por agua resueltas entre vecinos no dejan casi nada. Si estudias el orden social solo a partir de sus rupturas, terminas con una teoría de por qué hay conflicto que ignora la pregunta simétrica: por qué la mayoría de los conflictos posibles no llega a ser violenta.
 
-La decisión de investigación que esta clase habilita es **construir y evaluar un registro histórico de episodios de conflicto, contrastar explicaciones de su escalada o de su contención y formular afirmaciones sobre prevención que no confundan ausencia de eventos con éxito**. Se trabaja en tres planos. El de los datos: qué cuenta como episodio, cómo se deduplica, qué hace la cobertura de prensa. El de la teoría: por qué actores que perderán peleando no negocian, y cómo se sostiene la cooperación sin un árbitro omnipresente. Y el de la inferencia: cómo se evalúa algo raro y qué significa haberlo prevenido.
+Esta clase te enseña a construir y a evaluar un registro histórico de episodios de conflicto, a contrastar explicaciones de por qué escalan o se contienen, y a hablar de prevención sin confundir «no pasó nada» con «lo evitamos». Trabajarás en tres planos. El de los datos, donde decides qué cuenta como episodio, cómo evitas contarlo dos veces y qué hace la cobertura de la prensa con tus cifras. El de la teoría, donde te preguntas por qué actores que perderían peleando no negocian y cómo se sostiene la cooperación sin un árbitro presente en todas partes. Y el de la inferencia, donde aprendes a evaluar algo raro y a entender qué significaría haberlo prevenido.
 
-El caso del bloque, la construcción del Estado chileno, incluye conflictos de naturaleza muy distinta: guerras civiles entre élites, huelgas y represión en la era salitrera, una guerra de ocupación contra la sociedad mapuche precedida por siglos en que la frontera alternó guerra, parlamentos y comercio. Esa variedad obliga a no meter todo en una columna llamada «conflicto». Conviene decir desde el comienzo que esta clase trata de episodios colectivos y de instituciones: no enseña a identificar ni a vigilar a personas.
+El caso del bloque incluye conflictos de naturaleza muy distinta: guerras civiles entre élites, huelgas y represión en la era salitrera, y una guerra de ocupación contra la sociedad mapuche precedida por siglos en que la frontera alternó guerra, parlamentos y comercio. Esa variedad te obliga a no meter todo en una columna llamada «conflicto». Una advertencia desde ya: la clase trata de episodios colectivos y de instituciones, y no enseña a identificar ni a vigilar personas.
 
 ## 📋 Resultados de aprendizaje
 
@@ -56,17 +56,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Episodio conflictivo.** Es una secuencia acotada de acciones colectivas contenciosas tratada como unidad de análisis. *Definición operacional:* acciones que comparten actores y reclamo, ocurridas sin interrupción mayor que un número declarado de días, con regla de inclusión por tamaño o por daño. *Contraejemplo:* contar como diez episodios una huelga de diez días porque apareció en diez ediciones del diario.
+**Episodio conflictivo.** Es la unidad con la que contamos: una secuencia acotada de acciones colectivas contenciosas que decides tratar como un solo hecho. Para delimitarla, fijas qué acciones cuentan (mismos actores y mismo reclamo), cuántos días de silencio como máximo pueden separarlas y desde qué tamaño o daño entran al registro. El error típico es contar como diez episodios una huelga de diez días porque apareció en diez ediciones del diario.
 
-**Sesgo de cobertura.** Es la variación en la probabilidad de que un episodio sea registrado, asociada a características del episodio o de su entorno. *Definición operacional:* diferencia en la tasa de inclusión entre lugares, periodos o tipos de evento, estimable comparando fuentes independientes. *Contraejemplo:* perder al azar un 5 % de ejemplares de un periódico por deterioro reduce la muestra sin sesgarla de manera sistemática.
+**Sesgo de cobertura.** Dice que no todos los episodios tienen la misma probabilidad de quedar registrados, y que esa diferencia depende de cómo es el episodio o de dónde ocurrió. Un diario de la capital cubre mejor lo que pasa cerca de la capital y lo que es violento. Se detecta comparando la tasa de inclusión entre lugares, periodos o tipos de evento con fuentes independientes. No toda pérdida de datos es sesgo: si se pierde al azar el 5 % de los ejemplares de un periódico por humedad, la muestra se reduce pero no se inclina hacia ningún lado.
 
-**Problema de compromiso.** Es la imposibilidad de sostener un acuerdo porque alguna de las partes tendrá incentivos para incumplirlo en el futuro. *Definición operacional:* se prevé un cambio en la fuerza relativa o en la posición de las partes que haría rentable revisar por la fuerza lo acordado, sin un tercero que lo impida. *Contraejemplo:* una negociación que fracasa porque ambas partes ignoraban cuántos soldados tenía la otra es un problema de información.
+**Problema de compromiso.** Imagina dos partes que acuerdan algo hoy, pero una de ellas sabe que mañana será mucho más fuerte y podría romper el pacto sin consecuencias. Eso es un problema de compromiso: la imposibilidad de sostener un acuerdo porque alguien tendrá incentivos para incumplirlo, sin un tercero que lo impida. Se identifica cuando se prevé un cambio en la fuerza relativa que haría rentable revisar por la fuerza lo acordado. Se confunde con el problema de información, que es distinto: una negociación que fracasa porque ambas partes ignoraban cuántos soldados tenía la otra no fracasa por falta de compromiso.
 
-**Institución de cooperación.** Es un conjunto de reglas que sostiene conductas mutuamente beneficiosas cuando cada participante tendría ventaja en desviarse. *Definición operacional:* límites de pertenencia, reglas de uso, vigilancia por los propios participantes, sanciones graduadas y mecanismo de resolución de disputas, documentados en operación. *Contraejemplo:* un canal de riego que funciona porque un hacendado amenaza con expulsar a quien saque agua de más es orden coactivo, aunque el agua fluya.
+**Institución de cooperación.** Es el conjunto de reglas que mantiene conductas beneficiosas para todos cuando cada participante saldría ganando si se desviara, como el reparto de agua de un canal. Se reconoce cuando hay límites de pertenencia, reglas de uso, vigilancia por los propios participantes, sanciones graduadas y un mecanismo para resolver disputas, y todo eso se documenta funcionando. Distínguela del orden por simple coacción: un canal que funciona porque un hacendado amenaza con expulsar a quien saque agua de más no es una institución de cooperación, aunque el agua fluya.
 
-**Tasa base.** Es la frecuencia incondicional del evento en la población de unidades estudiada. *Definición operacional:* número de unidades-periodo con evento dividido por el total de unidades-periodo en riesgo. *Contraejemplo:* informar que un modelo acierta 97 % de las veces es vacío si el evento ocurre en 3 % de los casos, porque predecir siempre «nada» acierta lo mismo.
+**Tasa base.** Es la frecuencia con que ocurre el evento en la población que estudias, sin condicionar a nada. Se calcula dividiendo las unidades-periodo con evento por el total de unidades-periodo en riesgo. Importa porque protege de un espejismo: un modelo que acierta el 97 % de las veces no vale nada si el evento ocurre en solo el 3 % de los casos, porque quien prediga siempre «no pasa nada» acierta lo mismo.
 
-**Prevención.** Es la reducción de la probabilidad o la severidad de un episodio atribuible a una acción o institución. *Definición operacional:* diferencia entre el resultado observado y el esperado sin la intervención, con el contrafactual construido por un método declarado. *Contraejemplo:* que no hubiera motines tras crear una guardia municipal no prueba prevención si tampoco los hubo en ciudades similares sin guardia.
+**Prevención.** Es la reducción de la probabilidad o de la gravedad de un episodio que se puede atribuir a una acción o a una institución. Como el éxito produce una ausencia, solo se puede medir contra algo: la diferencia entre lo observado y lo esperado sin la intervención, con el contrafactual construido por un método declarado. Que no hubiera motines tras crear una guardia municipal no prueba prevención si tampoco los hubo en ciudades parecidas sin guardia.
 
 ## 📖 Desarrollo
 
@@ -80,7 +80,7 @@ Charles Tilly aportó una perspectiva complementaria, menos centrada en la decis
 
 ### Mecanismo: cómo se sostiene la cooperación
 
-La pregunta inversa tiene su propia tradición. Robert Axelrod mostró, con torneos computacionales del dilema del prisionero iterado, que estrategias simples de reciprocidad pueden sostener cooperación entre actores interesados cuando la interacción se repite y el futuro pesa lo suficiente (Axelrod, 1984). El resultado es elegante y frágil: depende de poder observar la conducta del otro, de seguir encontrándolo y de que los errores no desencadenen represalias en cadena.
+La pregunta inversa tiene su propia tradición. Robert Axelrod mostró, con torneos computacionales del dilema del prisionero iterado (un juego en que dos personas pueden cooperar o traicionarse y que se repite muchas veces), que estrategias simples de reciprocidad pueden sostener cooperación entre actores interesados cuando la interacción se repite y el futuro pesa lo suficiente (Axelrod, 1984). El resultado es elegante y frágil: depende de poder observar la conducta del otro, de seguir encontrándolo y de que los errores no desencadenen represalias en cadena.
 
 Elinor Ostrom estudió cómo comunidades reales resuelven esos problemas en torno a bosques, pesquerías, pastos y sistemas de riego, algunos durante siglos, sin privatización ni mando estatal directo. De los casos duraderos extrajo principios de diseño: límites claros, correspondencia entre reglas y condiciones locales, participación en la modificación de las reglas, vigilancia responsable ante los usuarios, sanciones graduadas, instancias baratas de resolución de conflictos, reconocimiento externo del derecho a organizarse y anidamiento en sistemas mayores (Ostrom, 1990). Su trabajo convirtió la cooperación en un objeto empírico.
 
@@ -88,20 +88,20 @@ Ambas tradiciones sugieren dónde puede romperse el orden: cuando se acorta el h
 
 ```mermaid
 flowchart TD
-    A[Disputa latente] --> B{Existe institucion de resolucion reconocida}
-    B -->|Si| C[Negociacion o arbitraje]
-    B -->|No| D[Negociacion directa]
-    C --> E{Acuerdo creible}
+    A["Disputa latente"] --> B{"¿Existe una institución de resolución reconocida?"}
+    B -->|"Sí"| C["Negociación o arbitraje"]
+    B -->|"No"| D["Negociación directa"]
+    C --> E{"¿Acuerdo creíble?"}
     D --> E
-    E -->|Si| F[Cooperacion vigilada]
-    F -->|Sanciones graduadas funcionan| F
-    E -->|No por informacion| G[Prueba de fuerza limitada]
-    G --> H[Se revela capacidad]
+    E -->|"Sí"| F["Cooperación vigilada"]
+    F -->|"Las sanciones graduadas funcionan"| F
+    E -->|"No, por información"| G["Prueba de fuerza limitada"]
+    G --> H["Se revela la capacidad"]
     H --> E
-    E -->|No por compromiso| I[Escalada]
-    I --> J{Hay garante externo}
-    J -->|Si| K[Acuerdo garantizado]
-    J -->|No| L[Violencia prolongada o imposicion]
+    E -->|"No, por compromiso"| I["Escalada"]
+    I --> J{"¿Hay garante externo?"}
+    J -->|"Sí"| K["Acuerdo garantizado"]
+    J -->|"No"| L["Violencia prolongada o imposición"]
 ```
 
 ### Medición: datos de eventos
@@ -114,9 +114,9 @@ De ahí sale un protocolo mínimo. Documentar qué fuentes se usaron en cada añ
 
 ### Variantes: predecir lo raro
 
-Los episodios graves son raros, y eso cambia la estadística. Gary King y Langche Zeng mostraron que la regresión logística estándar puede subestimar la probabilidad de eventos raros en muestras finitas y propusieron correcciones, además de discutir diseños que muestrean todos los eventos y una fracción de los no eventos (King y Zeng, 2001).
+Los episodios graves son raros, y eso cambia la estadística. Gary King y Langche Zeng mostraron que la regresión logística estándar (la técnica habitual para estimar la probabilidad de que algo ocurra o no) puede subestimar la probabilidad de eventos raros en muestras finitas y propusieron correcciones, además de discutir diseños que muestrean todos los eventos y una fracción de los no eventos (King y Zeng, 2001).
 
-Más fundamental es la diferencia entre significación y capacidad predictiva. Michael Ward, Brian Greenhill y Kristin Bakke tomaron modelos influyentes de inicio de guerra civil y mostraron que variables estadísticamente significativas aportaban muy poco a la predicción fuera de muestra, con consecuencias serias si esos coeficientes se usaban para orientar políticas (Ward, Greenhill y Bakke, 2010). Para la cliodinámica, que aspira a identificar condiciones de inestabilidad, la lección es directa: toda variable propuesta debe evaluarse por cuánto mejora la anticipación sobre la tasa base y sobre modelos triviales, como «habrá conflicto donde hubo conflicto reciente».
+Más fundamental es la diferencia entre significación y capacidad predictiva. Michael Ward, Brian Greenhill y Kristin Bakke tomaron modelos influyentes de inicio de guerra civil y mostraron que variables estadísticamente significativas aportaban muy poco a la predicción fuera de muestra, es decir, sobre datos que el modelo no había usado para ajustarse, con consecuencias serias si esos coeficientes se usaban para orientar políticas (Ward, Greenhill y Bakke, 2010). Para la cliodinámica, que aspira a identificar condiciones de inestabilidad, la lección es directa: toda variable propuesta debe evaluarse por cuánto mejora la anticipación sobre la tasa base y sobre modelos triviales, como «habrá conflicto donde hubo conflicto reciente».
 
 Las métricas acompañan. Con eventos raros se reportan sensibilidad (qué fracción de los episodios se anticipó), precisión (qué fracción de las alarmas acertó) y calibración (si donde se dijo 10 % ocurrió alrededor de una de cada diez veces). La exactitud global no informa. Estos temas se amplían en [C088](../B10-agentes-redes-e-inteligencia-artificial/C088-aprendizaje-automatico-para-conflicto.md).
 
@@ -130,7 +130,7 @@ Un último límite afecta a la forma misma de las bases. Un registro de episodio
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C041](../../assets/diagramas/clases/C041-ejemplo.svg)
+![Diagrama de Venn de huelgas registradas por un diario y por la policía, con tres estimaciones del total.](../../assets/diagramas/clases/C041-ejemplo.svg)
 
 Queremos contar las huelgas de un año en un puerto **ficticio**. Disponemos de dos fuentes: un diario comercial y los libros de partes de la policía portuaria. Todos los datos son inventados.
 
@@ -140,7 +140,7 @@ Queremos contar las huelgas de un año en un puerto **ficticio**. Disponemos de 
 
 **Paso 3. El solapamiento.** Cotejando fecha, lugar y gremio, 18 episodios aparecen en ambas fuentes. El total de episodios distintos observados es $30+24-18 = 36$.
 
-**Paso 4. Estimar los no observados.** Si la probabilidad de aparecer en una fuente fuera independiente de la de aparecer en la otra y todos los episodios fueran igualmente detectables, el estimador de Lincoln-Petersen daría
+**Paso 4. Estimar los no observados.** La idea viene de la ecología: para saber cuántos peces hay en un estanque se marca una muestra, se vuelve a pescar, y la proporción de peces marcados en la segunda pesca indica cuántos hay en total. Aquí cada fuente hace de «pesca». Si la probabilidad de aparecer en una fuente fuera independiente de la de aparecer en la otra y todos los episodios fueran igualmente detectables, el estimador de Lincoln-Petersen daría
 
 $$
 \hat N = \frac{n_1 n_2}{m} = \frac{30\times 24}{18} = 40.
@@ -193,15 +193,13 @@ El remedio tiene un costo, porque cambia la pregunta: ya no se habla de conflict
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que los conteos de eventos basados en prensa están afectados por selección asociada a tamaño, violencia, cercanía y atención pública, de modo que sus tendencias no pueden leerse sin examinar la cobertura (Earl et al., 2004).
+Hay dos cosas bien establecidas. La primera es que los conteos de eventos basados en prensa están afectados por selección ligada al tamaño, a la violencia, a la cercanía y a la atención pública del momento, de modo que sus tendencias no pueden leerse sin examinar la cobertura (Earl et al., 2004). La segunda es que comunidades humanas han mantenido durante periodos muy largos instituciones de cooperación en torno a recursos comunes, y que ni la privatización ni el mando estatal son condiciones necesarias para ello (Ostrom, 1990).
 
-**Sostiene con firmeza** que comunidades humanas han mantenido durante periodos muy largos instituciones de cooperación en torno a recursos comunes, y que ni la privatización ni el mando estatal son condiciones necesarias para ello (Ostrom, 1990).
+Con menos firmeza se sostienen los principios de diseño institucional asociados a esa persistencia, que se derivaron de casos comparados y arrastran el riesgo de selección: si buscas rasgos comunes en las instituciones que sobrevivieron, no sabes si las que fracasaron también los tenían. Lo mismo vale para el marco de información y compromiso, útil para ordenar explicaciones de guerras concretas pero no una prueba de que fueran esas las causas.
 
-**Sostiene moderadamente** los principios de diseño institucional asociados a esa persistencia, derivados de casos comparados, con la reserva de que identificar rasgos comunes en instituciones supervivientes corre el riesgo de selección. Y sostiene moderadamente la utilidad del marco de información y compromiso para ordenar explicaciones de guerras concretas.
+Se discute sobre todo la capacidad de predecir el inicio de conflictos graves con variables estructurales. El desempeño fuera de muestra ha sido modesto y depende mucho de incluir la historia reciente de conflicto (Ward, Greenhill y Bakke, 2010). También se discute cuánto explican los modelos racionalistas cuando los actores no son unitarios o cuando la violencia misma produce a los bandos.
 
-**Es materia de debate** la capacidad de predecir inicios de conflicto grave con variables estructurales. El desempeño fuera de muestra ha sido modesto y depende mucho de incluir la historia reciente de conflicto (Ward, Greenhill y Bakke, 2010). También se discute cuánto explican los modelos racionalistas cuando los actores no son unitarios o cuando la violencia produce a los propios bandos.
-
-**No sostiene** que un periodo sin episodios registrados haya sido pacífico, que la represión que acorta un episodio haya prevenido el conflicto ni que un modelo de riesgo agregado diga algo sobre la conducta de una persona. Tampoco sostiene que la cooperación sea siempre deseable: también se coopera para excluir y para ejercer violencia contra terceros.
+Lo que la evidencia no permite es afirmar que un periodo sin episodios registrados haya sido pacífico, que la represión que acorta un episodio haya prevenido el conflicto, ni que un modelo de riesgo agregado diga algo sobre la conducta de una persona. Tampoco que la cooperación sea siempre deseable: también se coopera para excluir y para ejercer violencia contra terceros.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -215,7 +213,7 @@ En América Latina, la agenda de prevención tiene además una tradición propia
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): un registro de episodios.** Elijan una ciudad latinoamericana, un año anterior a 1930 y un tipo de episodio. Primero escriban el codebook: regla de inclusión, regla de deduplicación, campos de hecho y campos de atribución. Después codifiquen un mes a partir de una hemeroteca digital o de una fuente secundaria con cronología detallada. Finalmente, contrasten con una segunda fuente y reporten: episodios en cada una, solapamiento y diferencias de descripción en un caso coincidente. El producto es la tabla, el codebook y una página titulada «Lo que este registro no permite decir».
+**Taller: un registro de episodios.** Elige una ciudad latinoamericana, un año anterior a 1930 y un tipo de episodio. Primero escribe el codebook, el manual del registro: regla de inclusión, regla de deduplicación, campos de hecho y campos de atribución. Después codifica un mes a partir de una hemeroteca digital o de una fuente secundaria con cronología detallada. Finalmente, contrasta con una segunda fuente y reporta: episodios en cada una, solapamiento y diferencias de descripción en un caso coincidente. El producto es la tabla, el codebook y una página titulada «Lo que este registro no permite decir». Si lo haces con otras personas, codifiquen el mismo mes por separado y comparen cuántos episodios cuenta cada una.
 
 **Ejercicio 1 (básico).** Con la regla «mismo gremio y mismo reclamo, con menos de siete días sin menciones», agrupa en episodios: estibadores por salario, menciones los días 2, 3, 5 y 20 del mes; panaderos por descanso dominical, días 4 y 9; estibadores por un despido, día 6.
 
@@ -264,21 +262,21 @@ Rivales: reversión a la media, si la oficina se creó tras un máximo de confli
 
 ## ⚠️ Errores frecuentes
 
-**Contar menciones como eventos.** Sin deduplicación, la serie mide atención periodística. Un episodio célebre puede pesar más que un año entero.
+**Contar menciones como eventos.** Sin deduplicación, la serie mide la atención del periodismo y no los hechos. Un episodio célebre puede pesar más que un año entero.
 
-**Leer una ola donde creció la prensa.** La expansión de periódicos, telégrafos o digitalización produce aumentos de eventos registrados. Siempre hay que documentar la cobertura por año.
+**Leer una ola donde creció la prensa.** La expansión de periódicos, telégrafos o digitalización produce aumentos de eventos registrados aunque la conflictividad no cambie. Documenta siempre la cobertura por año.
 
-**Heredar el vocabulario de la fuente.** «Desorden», «malón», «pacificación» o «restablecimiento del orden» asignan responsabilidad. Los campos de hecho deben poder llenarse sin esas palabras.
+**Heredar el vocabulario de la fuente.** Palabras como «desorden», «malón», «pacificación» o «restablecimiento del orden» ya asignan responsabilidad. Los campos de hecho deben poder llenarse sin ellas.
 
-**Elegir una cifra de muertos.** Cuando hay estimaciones incompatibles, se reporta el rango con procedencia. Promediar una cifra oficial y una testimonial no produce una tercera cifra válida.
+**Elegir una cifra de muertos.** Cuando hay estimaciones incompatibles, se reporta el rango con su procedencia. Promediar una cifra oficial y una testimonial no produce una tercera cifra válida.
 
-**Evaluar con exactitud global.** Con eventos raros premia al modelo que nunca avisa. Se reportan sensibilidad, precisión y calibración contra la tasa base.
+**Evaluar con exactitud global.** Con eventos raros premia al modelo que nunca avisa. Lo correcto es reportar sensibilidad, precisión y calibración contra la tasa base.
 
-**Atribuir la calma a la última medida.** Las intervenciones se adoptan con frecuencia en máximos de conflicto, y después de un máximo lo habitual es bajar. Sin comparación, la prevención es una conjetura.
+**Atribuir la calma a la última medida.** Las intervenciones se adoptan con frecuencia en los máximos de conflicto, y después de un máximo lo habitual es bajar. Sin comparación, la prevención es solo una conjetura.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Piensa en un conflicto que conozcas y en cómo lo contarías a alguien que nunca oyó hablar de él. Escribe tus respuestas a estas preguntas, sin mirar la clase, y luego verifica con ella:
 
 1. ¿Por qué, según Fearon, la guerra entre actores racionales requiere una explicación específica?
 2. Distingue sesgo de selección y sesgo de descripción en datos de prensa con un ejemplo de cada uno.

@@ -61,6 +61,8 @@ El nivel técnico es bajo en fórmulas y alto en juicio. Harás pocos cálculos 
 
 ## 🧭 De dónde viene el problema
 
+![Cuatro hilos de ideas, de Weber (1922) a Soifer (2015), que desembocan en la pregunta central del bloque B07.](../../assets/diagramas/bloques/B07-origen.svg)
+
 La definición de la que casi todos parten es la de Max Weber: el Estado es la organización que reclama con éxito el monopolio de la coacción física legítima dentro de un territorio (Weber, 1922). En esa frase ya están los dos polos del bloque, coacción y legitimidad, y también la semilla de la circularidad, porque la palabra «éxito» está dentro de la definición. Weber dejó además la tipología más usada de razones para obedecer: la tradición, el carisma y la legalidad de un orden racional.
 
 Junto a esa línea corre otra, la de la teoría de las élites. Autores de fines del siglo XIX y comienzos del XX, con Gaetano Mosca y Vilfredo Pareto a la cabeza, sostuvieron que en toda sociedad organizada gobierna una minoría, cualquiera sea su constitución, y que la historia política es en buena parte la historia de cómo esas minorías se renuevan. A mediados del siglo XX la pregunta alimentó en Estados Unidos una dura polémica entre quienes veían una élite de poder unificada y quienes veían grupos múltiples en competencia. Robert Dahl participó en ella desde el pluralismo y ofreció algo que resultó más duradero que la polémica: una manera de descomponer la democracia en dos dimensiones observables, la amplitud de la participación y el grado en que se permite disputar el poder (Dahl, 1971). Casi todos los índices contemporáneos de democracia descienden de esa decisión.
@@ -74,6 +76,8 @@ Una tercera familia de preguntas mira desde abajo. James Scott mostró, estudian
 El último hilo es metodológico. Cuando los gobiernos empezaron a justificar programas por sus efectos, apareció la pregunta de cómo saberlo. Donald Campbell propuso tratar las reformas como experimentos, y advirtió que los administradores tienen incentivos para no averiguar si fallaron (Campbell, 1969). Con esa pregunta, la del contrafactual, termina el bloque.
 
 ## 🏛️ El caso del bloque
+
+![Chile en el siglo XIX: el relato de orden y eficacia, y lo que ese relato deja en penumbra, con cuatro preguntas sobre si el Estado era fuerte.](../../assets/diagramas/bloques/B07-caso.svg)
 
 El caso es la construcción del Estado chileno en el siglo XIX, leída en perspectiva comparada. Se ha elegido por una razón incómoda: es un caso sobre el que existe un relato de éxito muy arraigado, y los relatos de éxito son el hábitat natural de la explicación circular.
 
@@ -204,6 +208,8 @@ Lo que cuesta entender es que el contrafactual nunca se observa, de modo que tod
 La clase cierra el bloque porque exige todo lo anterior: capacidad para implementar, legitimidad para obtener cooperación, una coalición que la sostenga, mediciones con incertidumbre y registros cuyo sesgo se conoce. Con eso llegas preparado a B08, donde estas piezas se ensamblan en una teoría.
 
 ## ⚖️ Debates abiertos
+
+![Cinco debates abiertos del bloque B07: quién sostiene cada postura y qué observación las separaría.](../../assets/diagramas/bloques/B07-debate.svg)
 
 El primer debate es si la guerra hace Estados. La tesis de Tilly ordena de manera poderosa la experiencia europea, y América Latina la tensiona: hubo guerras, algunas devastadoras, sin la acumulación de capacidad prevista. Centeno responde que importan el tipo de guerra y la disponibilidad de alternativas a tributar, como la deuda externa o las rentas de exportación (Centeno, 2002). Chile es un caso delicado para ambas posiciones, porque ganó la Guerra del Pacífico y obtuvo con ella precisamente la renta que le permitió postergar la tributación interna. Si la victoria produjo un Estado más capaz o uno más cómodo es una pregunta abierta.
 

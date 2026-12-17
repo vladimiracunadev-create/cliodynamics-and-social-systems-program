@@ -11,7 +11,7 @@
 > **Bloque:** [B07 · Instituciones, cohesión y poder](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — los diseños de evaluación con contrafactual explícito son técnicas establecidas con supuestos conocidos; su aplicación a políticas históricas exige verificar esos supuestos caso por caso.
 
-![Mapa de la clase C042](../../assets/diagramas/clases/C042.svg)
+![Escalera de cuatro peldaños entre una ley escolar y un niño que aprende a leer, con la fuga posible en cada peldaño.](../../assets/diagramas/clases/C042.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Los cinco tienen razón, y cada uno ha nombrado un problema distinto de evaluaci
 
 ## 🎯 Propósito
 
-Las clases anteriores del bloque separaron capacidad, legitimidad, élites, representación y conflicto. Esta los pone a trabajar juntos en la pregunta donde las ideas sobre el Estado se vuelven contrastables: un gobierno hizo algo, después ocurrió algo, ¿lo causó?
+Si tu lista de datos para los cinco asesores te salió larga, es porque evaluar una política es más difícil que mirar una curva que sube. Las clases anteriores del bloque separaron capacidad, legitimidad, élites, representación y conflicto. Esta las pone a trabajar juntas en la pregunta donde las ideas sobre el Estado se vuelven contrastables: un gobierno hizo algo, después ocurrió algo, ¿lo causó?
 
-La decisión de investigación que la clase habilita es **diseñar la evaluación de una intervención pública, histórica o contemporánea, con una cadena causal explícita, un contrafactual defendible y una declaración de lo que el diseño no puede decir**. Eso incluye reconstruir la teoría de cambio de la política, distinguir productos de resultados, elegir entre comparaciones posibles, comprobar los supuestos de cada método y anticipar cómo se corrompe un indicador cuando se lo convierte en meta. Son herramientas que la economía y la ciencia política usan todos los días y que la historia puede aprovechar, con adaptaciones.
+Lo que vas a aprender es a diseñar la evaluación de una intervención pública, histórica o actual, con una cadena causal explícita, un contrafactual defendible (es decir, una idea clara de qué habría pasado sin la política) y una declaración de lo que el diseño no puede decir. Eso significa reconstruir la teoría de cambio de la política, separar lo que el Estado entrega de lo que cambia en la gente, elegir entre las comparaciones posibles, comprobar los supuestos de cada método y anticipar cómo se corrompe un indicador cuando se lo convierte en meta. Son herramientas que la economía y la ciencia política usan todos los días y que la historia puede aprovechar con adaptaciones.
 
-El caso es la expansión de la educación primaria en Chile. Entre la fundación de la Escuela Normal de Preceptores en 1842, la ley de instrucción primaria de 1860 y la ley de instrucción primaria obligatoria de 1920, el Estado multiplicó escuelas, formó maestros y terminó por declarar obligatoria la asistencia. En el mismo lapso aumentó la alfabetización. Parece obvio que lo primero produjo lo segundo. Probablemente lo produjo en parte. La clase enseña a preguntar qué parte, para quiénes, a través de qué eslabón y con qué dato podríamos estar equivocados.
+El caso es la expansión de la educación primaria en Chile. Entre la fundación de la Escuela Normal de Preceptores en 1842, la ley de instrucción primaria de 1860 y la ley de instrucción primaria obligatoria de 1920, el Estado multiplicó escuelas, formó maestros y terminó por declarar obligatoria la asistencia. En el mismo lapso aumentó la alfabetización, y parece obvio que lo primero produjo lo segundo. Probablemente lo produjo en parte. La clase te enseña a preguntar qué parte, para quiénes, a través de qué eslabón y con qué dato podrías estar equivocado.
 
 ## 📋 Resultados de aprendizaje
 
@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Teoría de cambio.** Es la cadena de supuestos por la cual una intervención debería producir un resultado. *Definición operacional:* secuencia escrita de insumos, actividades, productos, resultados intermedios y resultados finales, con un indicador y un supuesto verificable en cada eslabón. *Contraejemplo:* «más presupuesto educativo mejora la educación» no es una teoría de cambio, porque no dice a través de qué acciones ni qué podría fallar.
+**Teoría de cambio.** Es la explicación, paso a paso, de cómo una intervención debería producir un resultado. Se escribe como una cadena de insumos, actividades, productos, resultados intermedios y resultados finales, con un indicador en cada eslabón y un supuesto que se pueda verificar. Para reconocer si lo que tienes es una teoría de cambio o solo un deseo, pregunta qué podría fallar entre un eslabón y el siguiente: «más presupuesto educativo mejora la educación» no es una teoría de cambio, porque no dice a través de qué acciones ni qué podría fallar.
 
-**Producto y resultado.** El producto es lo que la organización entrega; el resultado es el cambio en la población. *Definición operacional:* el primero puede obtenerse por decisión administrativa; el segundo requiere además la conducta o la situación de terceros. *Contraejemplo:* escuelas inauguradas es un producto; niños que leen con comprensión a los diez años es un resultado, y puede no moverse aunque el primero se duplique.
+**Producto y resultado.** Lo que una organización entrega es un producto; lo que cambia en la población es un resultado. La diferencia es de control: el producto puede lograrse por decisión administrativa, y el resultado además exige que otras personas actúen o que cambie su situación. Escuelas inauguradas es un producto; niños que leen con comprensión a los diez años es un resultado, y puede no moverse aunque el primero se duplique.
 
-**Contrafactual.** Es lo que habría ocurrido con las mismas unidades, en el mismo periodo, sin la intervención. *Definición operacional:* nunca se observa; se aproxima con un grupo o periodo de comparación junto con un supuesto explícito que lo haga informativo. *Contraejemplo:* tomar como contrafactual la situación anterior a la política supone que nada más habría cambiado, supuesto casi siempre falso en periodos largos.
+**Contrafactual.** Es lo que habría ocurrido con las mismas personas o unidades, en el mismo periodo, sin la intervención. Nunca se observa, así que se aproxima con un grupo o periodo de comparación acompañado de un supuesto explícito que lo vuelva informativo. El atajo más tentador es tomar como contrafactual la situación anterior a la política, lo que supone que nada más habría cambiado, y eso en periodos largos casi siempre es falso.
 
-**Tendencias paralelas.** Es el supuesto de que, sin intervención, el resultado habría evolucionado igual en el grupo tratado y en el de comparación. *Definición operacional:* no es verificable para el periodo posterior; se evalúa su plausibilidad examinando la evolución conjunta en varios periodos anteriores y argumentando que no hubo otros cambios diferenciales. *Contraejemplo:* comparar provincias mineras en auge con provincias agrícolas estancadas viola el supuesto antes de que exista política alguna.
+**Tendencias paralelas.** Es el supuesto de que, sin la intervención, el resultado habría evolucionado igual en el grupo tratado y en el de comparación. Para el periodo posterior no se puede verificar, de modo que se evalúa su plausibilidad: se mira cómo evolucionaron ambos grupos en varios periodos anteriores y se argumenta que no hubo otros cambios que afectaran de manera distinta a cada uno. Comparar provincias mineras en auge con provincias agrícolas estancadas viola el supuesto antes de que exista política alguna.
 
-**Validez externa.** Es la medida en que un efecto estimado se traslada a otro lugar, momento o población. *Definición operacional:* se argumenta identificando qué condiciones de apoyo necesitaba el mecanismo y verificando si están presentes en el destino. *Contraejemplo:* que la obligatoriedad escolar elevara la asistencia en ciudades con escuelas cercanas no predice que lo hiciera en distritos sin caminos.
+**Validez externa.** Pregunta hasta dónde se puede llevar un efecto estimado a otro lugar, momento o población. Para argumentarla hay que identificar qué condiciones de apoyo necesitaba el mecanismo para funcionar y comprobar si están presentes en el destino. Que la obligatoriedad escolar elevara la asistencia en ciudades con escuelas cercanas no predice que lo hiciera en distritos sin caminos.
 
-**Corrupción del indicador.** Es la pérdida de validez de una medida cuando de ella dependen premios o sanciones. *Definición operacional:* divergencia creciente entre el indicador administrado por los evaluados y una medición independiente del mismo resultado. *Contraejemplo:* un aumento de matrícula acompañado de un aumento similar de lectores en un censo levantado por otra oficina no muestra señales de corrupción.
+**Corrupción del indicador.** Ocurre cuando una medida pierde validez porque de ella dependen premios o sanciones, y quienes son evaluados aprenden a mejorar el número y no la realidad. Se detecta cuando el indicador administrado por los evaluados se separa cada vez más de una medición independiente del mismo resultado. Si la matrícula sube y un censo levantado por otra oficina muestra un aumento similar de lectores, no hay señales de corrupción.
 
 ## 📖 Desarrollo
 
@@ -85,22 +85,22 @@ Para la obligatoriedad escolar, la teoría de cambio puede escribirse así. La l
 
 ```mermaid
 flowchart TD
-    A[Ley de obligatoriedad] --> B{Hay escuelas y vacantes}
-    B -->|No| X[Norma sin efecto]
-    B -->|Si| C[Matricula]
-    D[Capacidad inspectora] --> C
-    C --> E{Familias pueden prescindir del trabajo infantil}
-    E -->|No| Y[Matricula sin asistencia]
-    E -->|Si| F[Asistencia efectiva]
-    F --> G{Hay preceptores y materiales}
-    G -->|No| Z[Asistencia sin aprendizaje]
-    G -->|Si| H[Lectura y escritura]
-    H --> I[Alfabetizacion adulta]
-    J[Urbanizacion y ingresos] --> F
+    A["Ley de obligatoriedad"] --> B{"¿Hay escuelas y vacantes?"}
+    B -->|"No"| X["Norma sin efecto"]
+    B -->|"Sí"| C["Matrícula"]
+    D["Capacidad inspectora"] --> C
+    C --> E{"¿Las familias pueden prescindir del trabajo infantil?"}
+    E -->|"No"| Y["Matrícula sin asistencia"]
+    E -->|"Sí"| F["Asistencia efectiva"]
+    F --> G{"¿Hay preceptores y materiales?"}
+    G -->|"No"| Z["Asistencia sin aprendizaje"]
+    G -->|"Sí"| H["Lectura y escritura"]
+    H --> I["Alfabetización adulta"]
+    J["Urbanización e ingresos"] --> F
     J --> I
 ```
 
-La figura hace tres trabajos. Muestra qué indicadores intermedios hay que buscar. Muestra que capacidad estatal ([C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md)) y condiciones materiales (bloques [B05](../B05-demografia-y-condiciones-materiales/README.md) y [B06](../B06-economia-historica-y-fragilidad-fiscal/README.md)) son moderadores del efecto, de modo que se debería esperar heterogeneidad territorial. Y muestra un confundente, `J`, que mueve el resultado sin pasar por la política.
+La figura hace tres trabajos. Muestra qué indicadores intermedios hay que buscar. Muestra que capacidad estatal ([C037](../B07-instituciones-cohesion-y-poder/C037-estado-instituciones-y-capacidad.md)) y condiciones materiales (bloques [B05](../B05-demografia-y-condiciones-materiales/README.md) y [B06](../B06-economia-historica-y-fragilidad-fiscal/README.md)) son moderadores del efecto (factores que lo hacen mayor o menor según el lugar), de modo que se debería esperar heterogeneidad territorial. Y muestra un confundente, `J`: algo que mueve el resultado sin pasar por la política y que puede hacerse pasar por su efecto.
 
 ### Diseños: cuatro maneras de reemplazar el dato que falta
 
@@ -108,11 +108,11 @@ La comparación **antes-después** reemplaza el contrafactual por el pasado de l
 
 La comparación **transversal** reemplaza el contrafactual por otras unidades en el mismo momento. Supone que tratadas y no tratadas eran equivalentes. Falla cuando la política se dirige a donde hay más necesidad o más facilidad, que es lo habitual.
 
-Las **diferencias en diferencias** combinan ambas: restan al cambio en las tratadas el cambio en las de comparación, eliminando diferencias fijas de nivel y shocks comunes. Su supuesto son las tendencias paralelas. El ejemplo que popularizó el diseño en la economía aplicada es el estudio de David Card y Alan Krueger sobre el salario mínimo en restaurantes de comida rápida de Nueva Jersey, comparados con los de la vecina Pensilvania (Card y Krueger, 1994). Cuando distintas unidades adoptan la política en años diferentes, la extensión ingenua con efectos fijos puede usar unidades ya tratadas como controles y dar resultados engañosos si el efecto cambia con el tiempo; Andrew Goodman-Bacon mostró cómo se descompone ese estimador y por qué (Goodman-Bacon, 2021).
+Las **diferencias en diferencias** combinan ambas: restan al cambio en las tratadas el cambio en las de comparación, eliminando las diferencias de nivel que ya existían y los choques que afectan a todas las unidades por igual. Su supuesto son las tendencias paralelas. El ejemplo que popularizó el diseño en la economía aplicada es el estudio de David Card y Alan Krueger sobre el salario mínimo en restaurantes de comida rápida de Nueva Jersey, comparados con los de la vecina Pensilvania (Card y Krueger, 1994). Cuando distintas unidades adoptan la política en años diferentes, la extensión ingenua con efectos fijos (la regresión de panel de [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md), que controla por separado cada unidad y cada año) puede usar unidades ya tratadas como controles y dar resultados engañosos si el efecto cambia con el tiempo; Andrew Goodman-Bacon mostró cómo se descompone ese estimador y por qué (Goodman-Bacon, 2021).
 
 El **control sintético** sirve cuando hay una sola unidad tratada, un país o una provincia, y una serie previa larga. Construye el contrafactual como una combinación ponderada de unidades no tratadas que reproduce la trayectoria anterior de la tratada. Alberto Abadie, Alexis Diamond y Jens Hainmueller lo desarrollaron y lo aplicaron a un programa de control del tabaco en California, con pruebas placebo que asignan la intervención ficticiamente a otras unidades (Abadie, Diamond y Hainmueller, 2010). Es un diseño atractivo para historia política y exigente en datos.
 
-El **experimento aleatorizado** resuelve la asignación por diseño y por eso ocupa un lugar central en la evaluación contemporánea; manuales como el de Paul Gertler y colaboradores ordenan su uso junto con el de los demás métodos (Gertler et al., 2016). No está disponible para el pasado, y tampoco es infalible en el presente. Angus Deaton y Nancy Cartwright recuerdan que la aleatorización equilibra en expectativa y no en cada muestra, que estima un promedio para una población particular y que no dice por sí sola por qué funcionó algo ni si funcionará en otra parte (Deaton y Cartwright, 2018).
+El **experimento aleatorizado** resuelve la asignación por diseño y por eso ocupa un lugar central en la evaluación contemporánea; manuales como el de Paul Gertler y colaboradores ordenan su uso junto con el de los demás métodos (Gertler et al., 2016). No está disponible para el pasado, y tampoco es infalible en el presente. Angus Deaton y Nancy Cartwright recuerdan que la aleatorización equilibra en expectativa, es decir, en promedio sobre muchas repeticiones y no en cada muestra concreta, que estima un promedio para una población particular y que no dice por sí sola por qué funcionó algo ni si funcionará en otra parte (Deaton y Cartwright, 2018).
 
 ### Medición: indicadores que se defienden
 
@@ -130,7 +130,7 @@ Un instrumento modesto ayuda a sostener esa regla: el cuaderno de decisiones. Co
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C042](../../assets/diagramas/clases/C042-ejemplo.svg)
+![Asistencia escolar en provincias del sur con ley y del centro sin ley, con la trayectoria contrafactual del sur.](../../assets/diagramas/clases/C042-ejemplo.svg)
 
 Una república **ficticia** aplicó en 1910 una ley de obligatoriedad escolar solo en sus provincias del sur, con plan de extenderla después. Medimos la asistencia efectiva de niños de 7 a 12 años, en porcentaje, según inspecciones levantadas por una oficina independiente del ministerio. Los datos son inventados.
 
@@ -143,7 +143,7 @@ Una república **ficticia** aplicó en 1910 una ley de obligatoriedad escolar so
 
 **Paso 2. Comparación transversal.** En 1915, el sur tenía 48 y el centro 52. Un lector apresurado concluiría que la ley se asocia con 4 puntos **menos** de asistencia. El sur partía 12 puntos por debajo; la comparación de niveles confunde la política con esa diferencia previa.
 
-**Paso 3. Diferencias en diferencias.**
+**Paso 3. Diferencias en diferencias.** Restamos al cambio del sur el cambio del centro, que nos dice cuánto subió la asistencia por razones ajenas a la ley.
 
 $$
 \widehat{\tau} = (48-34) - (52-46) = 14 - 6 = 8 \text{ puntos.}
@@ -206,15 +206,13 @@ La enseñanza es que ningún estimador es seguro por sí mismo: cada uno es corr
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** los resultados metodológicos: que la comparación antes-después confunde política y tendencia, que la transversal confunde política y diferencias previas y que diferencias en diferencias identifica un efecto solo bajo tendencias paralelas y ausencia de otros shocks diferenciales. Sostiene también que los indicadores usados como meta tienden a perder validez, algo documentado en ámbitos muy distintos desde la formulación de Campbell (1979).
+Los resultados metodológicos son sólidos: la comparación antes-después confunde política y tendencia, la transversal confunde política y diferencias previas, y las diferencias en diferencias identifican un efecto solo bajo tendencias paralelas y ausencia de otros choques diferenciales. También está bien documentado, en ámbitos muy distintos desde la formulación de Campbell (1979), que los indicadores usados como meta tienden a perder validez.
 
-**Sostiene con firmeza, para Chile,** que hubo una expansión grande de la escolarización primaria y de la alfabetización entre mediados del siglo XIX y mediados del XX, con desigualdades territoriales y sociales persistentes (Serrano, Ponce de León y Rengifo, 2012).
+Para Chile hay un hecho firme: la escolarización primaria y la alfabetización se expandieron mucho entre mediados del siglo XIX y mediados del XX, con desigualdades territoriales y sociales persistentes (Serrano, Ponce de León y Rengifo, 2012). Que la acción estatal fuera un componente importante de esa expansión es muy plausible por la cronología, la composición de la oferta escolar y el mecanismo, pero está menos asegurado. Lo que falta saber es qué proporción se debe a políticas específicas y cuánta a la urbanización, a los cambios de ingreso, a la iniciativa eclesiástica y privada y a la demanda de las propias familias.
 
-**Sostiene moderadamente** que la acción estatal fue un componente importante de esa expansión. La cronología, la composición de la oferta escolar y el mecanismo lo hacen muy plausible; la proporción atribuible a políticas específicas, frente a urbanización, cambios de ingreso, iniciativa eclesiástica y privada y demanda familiar, está mucho menos identificada.
+Se discute hasta dónde sirve la evidencia experimental para orientar política en otros contextos (Deaton y Cartwright, 2018) y, en historia, hasta dónde pueden interpretarse causalmente diseños cuasiexperimentales con datos decimonónicos.
 
-**Es materia de debate** el alcance de la evidencia experimental para orientar política en otros contextos (Deaton y Cartwright, 2018) y, en historia, hasta dónde pueden interpretarse causalmente diseños cuasiexperimentales con datos decimonónicos.
-
-**No sostiene** que una política que funcionó deba replicarse, ni que una que no mostró efecto en el plazo medido carezca de efectos, ni que la ausencia de diseño creíble autorice a concluir que la política fue inútil. Tampoco resuelve qué objetivos debería perseguir un Estado: la evaluación informa sobre consecuencias, y la elección entre fines es una discusión política y normativa.
+Hay cosas que la evaluación no permite decir. Una política que funcionó no debe replicarse sin más; una que no mostró efecto en el plazo medido no carece necesariamente de efectos; y la ausencia de un diseño creíble no autoriza a concluir que la política fue inútil. Tampoco resuelve qué objetivos debería perseguir un Estado: la evaluación informa sobre consecuencias, y elegir entre fines es una discusión política y normativa.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -226,7 +224,7 @@ Para la historia de políticas en la región, tres cautelas. La primera es la di
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): el plan de evaluación.** Elijan una política pública chilena o latinoamericana anterior a 1970: una campaña de vacunación, una ley laboral, la llegada de un ferrocarril fiscal, una reforma escolar. Escriban un plan de tres páginas, antes de mirar resultados, con: teoría de cambio en un diagrama; resultado principal y fuente independiente; unidad tratada y unidades de comparación; supuesto de identificación; dos pruebas que podrían hacerles abandonarlo; heterogeneidad esperada; y el patrón de resultados que contaría como fracaso de la política. Otra pareja actuará como árbitro y deberá encontrar un factor confundente que el plan no haya considerado.
+**Taller: el plan de evaluación.** Elige una política pública chilena o latinoamericana anterior a 1970: una campaña de vacunación, una ley laboral, la llegada de un ferrocarril fiscal, una reforma escolar. Escribe un plan de tres páginas, antes de mirar resultados, con: teoría de cambio en un diagrama; resultado principal y fuente independiente; unidad tratada y unidades de comparación; supuesto de identificación; dos pruebas que podrían hacerte abandonarlo; heterogeneidad esperada; y el patrón de resultados que contaría como fracaso de la política. Después léelo como si fueras otra persona e intenta encontrar un factor confundente que el plan no haya considerado. Si lo haces con alguien más, intercámbienlo y háganse de árbitros.
 
 **Ejercicio 1 (básico).** Clasifica como insumo, actividad, producto o resultado, para una campaña de vacunación contra la viruela: (a) dosis compradas; (b) visitas de vacunadores a conventillos; (c) personas vacunadas; (d) muertes por viruela evitadas.
 
@@ -275,21 +273,21 @@ Primero, adopción escalonada con efectos que pueden crecer en el tiempo: la reg
 
 ## ⚠️ Errores frecuentes
 
-**Confundir producto con resultado.** Informar escuelas inauguradas como evidencia de mejora educativa responde a la pregunta de qué hizo el ministerio y deja intacta la de qué cambió.
+**Confundir producto con resultado.** Informar escuelas inauguradas como evidencia de mejora educativa responde a qué hizo el ministerio y deja intacta la pregunta de qué cambió en los niños.
 
-**Usar el antes-después en variables con tendencia.** Casi todo mejoraba en algunas décadas y empeoraba en otras. Sin comparación, la política se lleva el mérito o la culpa del periodo.
+**Usar el antes-después en variables con tendencia.** Casi todo mejoraba en algunas décadas y empeoraba en otras. Sin comparación, la política se lleva el mérito o la culpa del periodo, como los 14 puntos del sur en el ejemplo.
 
-**Elegir el grupo de control después de ver resultados.** Con suficientes unidades posibles, alguna produce el efecto deseado. La comparación se fija y se justifica antes.
+**Elegir el grupo de control después de ver los resultados.** Con suficientes unidades posibles, alguna produce el efecto deseado. La comparación se fija y se justifica antes de mirar.
 
-**Tratar tendencias previas paralelas como prueba.** Aumentan la credibilidad del supuesto y no lo demuestran. Un shock diferencial posterior es invisible para ellas.
+**Tratar las tendencias previas paralelas como prueba.** Aumentan la credibilidad del supuesto, pero no lo demuestran, y un choque diferencial posterior es invisible para ellas.
 
 **Fechar el tratamiento con la ley.** Si la norma tardó quince años en aplicarse en una provincia, codificarla como tratada desde su promulgación diluye o distorsiona el efecto.
 
-**Evaluar solo el promedio.** Una política puede ayudar a unos y perjudicar a otros con efecto medio cercano a cero. La heterogeneidad prevista por la teoría de cambio forma parte del resultado.
+**Evaluar solo el promedio.** Una política puede ayudar a unos y perjudicar a otros con un efecto medio cercano a cero. La heterogeneidad que anticipa la teoría de cambio forma parte del resultado.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Ponte otra vez en el lugar del diputado de 1930 y piensa qué le dirías hoy, después de la clase. Escribe tus respuestas sin mirar el texto y luego revisa si coinciden con él:
 
 1. Enuncia el problema fundamental de la inferencia causal con el ejemplo de una provincia y una ley.
 2. ¿Qué elimina diferencias en diferencias y qué no puede eliminar?

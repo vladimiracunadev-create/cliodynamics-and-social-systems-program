@@ -11,7 +11,7 @@
 > **Bloque:** [B07 · Instituciones, cohesión y poder](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — el reclutamiento de élites puede estudiarse con buen detalle en muchos casos, pero la tesis de que la competencia entre ellas sea un motor general de inestabilidad sigue en contraste.
 
-![Mapa de la clase C039](../../assets/diagramas/clases/C039.svg)
+![Cuatro sillas ocupadas y catorce aspirantes de pie, con cinco salidas posibles a la presión.](../../assets/diagramas/clases/C039.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,13 +35,11 @@ La última pregunta es la peor. Si la lista de familias de élite se construye m
 
 ## 🎯 Propósito
 
-Todas las sociedades con Estado tienen un grupo relativamente pequeño que ocupa las posiciones desde las que se decide sobre los demás. Cómo se entra en ese grupo, cuántos aspiran a entrar y qué hacen quienes quedan fuera son preguntas que atraviesan la sociología política desde finales del siglo XIX y que la cliodinámica ha puesto en el centro de una teoría de la inestabilidad.
+Definir a la élite chilena de 1860 sin mirar el Congreso es más difícil de lo que parece, y esa dificultad es el tema de la clase. En todas las sociedades con Estado hay un grupo pequeño que ocupa las posiciones desde las que se decide sobre los demás. Cómo se entra en ese grupo, cuántas personas aspiran a entrar y qué hacen las que quedan fuera son preguntas que atraviesan la sociología política desde fines del siglo XIX, y que la cliodinámica puso en el centro de una teoría de la inestabilidad.
 
-La decisión de investigación que esta clase habilita es **definir una élite de manera operacional para un caso histórico, medir su reclutamiento y la competencia por sus posiciones, y distinguir qué predice esa competencia de lo que solo se le atribuye después**. Son tres operaciones. La definición debe fijar criterio, umbral y fecha antes de contar. La medición debe separar tamaño, apertura, rotación y cohesión, que varían de manera independiente. Y la inferencia debe enfrentar rivales: la misma sobreoferta de aspirantes puede producir facciones, reforma, emigración, expansión del Estado o nada.
+Lo que vas a aprender es a tratar «élite» como una herramienta de medición y no como un adjetivo. Eso son tres tareas. Primero, definir quién cuenta fijando criterio, umbral y fecha antes de empezar a contar. Segundo, medir cuatro cosas que no deben mezclarse porque varían por separado: cuántos son, cuán abierta es la entrada, cuánta rotación hay y cuán unidos están. Tercero, enfrentar explicaciones rivales, porque la misma sobreoferta de aspirantes puede terminar en facciones, en reforma, en emigración, en más cargos públicos o en nada.
 
-El caso del bloque aporta una élite muy estudiada. La clase dirigente chilena del siglo XIX ha sido descrita como notablemente compacta, entrelazada por parentesco, tierra, comercio, minería y cargos públicos, y a la vez capaz de incorporar fortunas nuevas y apellidos extranjeros. También se dividió hasta la guerra civil. Al terminar la clase deberías poder decir qué datos hacen falta para sostener cualquiera de esas tres afirmaciones.
-
-Esta clase prepara el terreno para [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md), donde la sobreproducción de élites se estudia como componente de la teoría estructural-demográfica. Aquí nos ocupan los conceptos y la medición; allí, la teoría completa.
+El caso del bloque aporta una élite muy estudiada. La clase dirigente chilena del siglo XIX ha sido descrita como notablemente compacta, entrelazada por parentesco, tierra, comercio, minería y cargos públicos, y a la vez capaz de incorporar fortunas nuevas y apellidos extranjeros. También llegó a dividirse hasta la guerra civil. Al terminar deberías poder decir qué datos harían falta para sostener cada una de esas tres afirmaciones. Esta clase prepara el terreno para [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md), donde la sobreproducción de élites se estudia como pieza de la teoría estructural-demográfica: aquí te ocupas de los conceptos y de la medición, allí de la teoría completa.
 
 ## 📋 Resultados de aprendizaje
 
@@ -58,17 +56,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Élite posicional.** Es el conjunto de personas que ocupa posiciones institucionales definidas de antemano. *Definición operacional:* lista cerrada de cargos con fechas, y sus titulares. *Contraejemplo:* un comerciante que financia campañas y decide candidaturas desde su escritorio no aparece en una definición posicional basada en cargos públicos, aunque su influencia sea grande.
+**Élite posicional.** Es la manera más simple de decir quién manda: quienes ocupan ciertos cargos, que tú dejaste fijados de antemano. Para usarla necesitas una lista cerrada de cargos, con fechas, y sus titulares. La forma de reconocer su límite es pensar en alguien que no figura en ninguna lista: un comerciante que financia campañas y decide candidaturas desde su escritorio no aparece en una definición basada en cargos públicos, aunque su influencia sea enorme.
 
-**Apertura.** Es la medida en que acceden a la élite personas sin vínculo previo con ella. *Definición operacional:* proporción de nuevos titulares sin parientes en la élite dentro de un grado de parentesco y una ventana temporal declarados. *Contraejemplo:* que entren muchas personas nuevas no indica apertura si todas son yernos de titulares anteriores y el criterio de parentesco excluye la afinidad.
+**Apertura.** Mide cuánta gente nueva, sin vínculo previo, logra entrar a la élite. Se calcula como la proporción de nuevos titulares sin parientes en ella, dentro de un grado de parentesco y una ventana de tiempo que tú declaras. Hay que desconfiar de las cifras brutas: que entren muchas personas nuevas no indica apertura si todas son yernos de titulares anteriores y tu criterio de parentesco dejaba fuera a los parientes políticos.
 
-**Rotación.** Es la velocidad con que cambian los ocupantes de las posiciones. *Definición operacional:* proporción de posiciones cuyo titular cambió entre dos fechas. *Contraejemplo:* un gabinete con ministros nuevos cada seis meses tomados de un mismo grupo de veinte personas tiene rotación alta y apertura nula.
+**Rotación.** Es la velocidad con que cambian las personas que ocupan los puestos, sin importar de dónde vienen. Se mide como la proporción de puestos cuyo titular cambió entre dos fechas. Se confunde con la apertura, pero son cosas distintas. Un gabinete con ministros nuevos cada seis meses, sacados siempre del mismo grupo de veinte personas, tiene rotación alta y apertura nula.
 
-**Competencia por posiciones.** Es la presión de aspirantes sobre un número dado de puestos. *Definición operacional:* aspirantes calificados y efectivamente postulantes, o elegibles según criterios explícitos, por vacante y por año. *Contraejemplo:* dividir titulados universitarios por escaños parlamentarios supone que todo titulado quiere ser parlamentario y que solo los titulados pueden serlo.
+**Competencia por posiciones.** Cuenta cuántas personas quieren entrar por cada lugar disponible. El cálculo es una razón: aspirantes por vacante, por año, donde los aspirantes son quienes efectivamente postularon o quienes cumplían criterios explícitos. El atajo peligroso es dividir los titulados universitarios por los escaños parlamentarios, porque supone que todo titulado quiere ser parlamentario y que solo los titulados pueden serlo.
 
-**Cohesión de élite.** Es la capacidad de los miembros de una élite para coordinarse y contener sus disputas dentro de reglas compartidas. *Definición operacional:* densidad de vínculos que cruzan facciones, frecuencia de coaliciones mixtas y resolución institucional de conflictos por la sucesión, medidas por separado. *Contraejemplo:* una élite con parentesco denso puede tener cohesión política baja: las guerras civiles entre primos existen.
+**Cohesión de élite.** Se refiere a si quienes forman la élite logran actuar coordinados y mantener sus disputas dentro de reglas compartidas. No se mide con una sola cifra sino con tres cosas por separado: la densidad de vínculos que cruzan las facciones, la frecuencia de coaliciones mixtas y la manera en que se resuelven los conflictos por la sucesión. Parentesco no es lo mismo que cohesión política: una élite con parentesco denso puede estar muy dividida, y las guerras civiles entre primos existen.
 
-**Prosopografía.** Es el estudio sistemático de las características de un grupo de personas mediante biografías colectivas. *Definición operacional:* universo definido, ficha con campos comunes, fuente por campo y código explícito para dato desconocido. *Contraejemplo:* reunir las vidas de los personajes sobre los que hay buenos libros produce una muestra de personas biografiadas, seleccionada por su éxito.
+**Prosopografía.** Es la técnica de estudiar a un grupo reuniendo sus biografías de manera sistemática, con la misma ficha para todos, en vez de contar solo las vidas famosas. Un diseño sólido define el universo de personas, los campos de la ficha, la fuente de cada campo y un código explícito para el dato desconocido. Su trampa clásica es juntar las vidas de quienes tienen buenos libros escritos sobre ellos: eso produce una muestra seleccionada por el éxito y no el grupo real.
 
 ## 📖 Desarrollo
 
@@ -88,23 +86,23 @@ Ningún sistema real usa una sola. Lo interesante es cómo se combinan y qué oc
 
 ```mermaid
 flowchart TD
-    A[Poblacion elegible] --> B[Aspirantes]
-    C[Expansion educativa o de fortunas] --> B
-    D[Posiciones disponibles] --> E[Razon aspirantes por cargo]
+    A["Población elegible"] --> B["Aspirantes"]
+    C["Expansión educativa o de fortunas"] --> B
+    D["Posiciones disponibles"] --> E["Razón de aspirantes por cargo"]
     B --> E
-    E --> F{Presion sobre el acceso}
-    F --> G[Expansion de cargos]
-    F --> H[Cierre por nuevos requisitos]
-    F --> I[Salida a negocios o emigracion]
-    F --> J[Reforma de reglas de acceso]
-    F --> K[Faccionalismo dentro de la elite]
-    K --> L{Existen arbitros aceptados}
-    L -->|Si| M[Competencia institucionalizada]
-    L -->|No| N[Alianzas con grupos movilizables y riesgo de violencia]
-    G --> O[Presion fiscal]
+    E --> F{"Presión sobre el acceso"}
+    F --> G["Expansión de cargos"]
+    F --> H["Cierre por nuevos requisitos"]
+    F --> I["Salida a negocios o emigración"]
+    F --> J["Reforma de reglas de acceso"]
+    F --> K["Facciones dentro de la élite"]
+    K --> L{"¿Existen árbitros aceptados?"}
+    L -->|"Sí"| M["Competencia institucionalizada"]
+    L -->|"No"| N["Alianzas con grupos movilizables y riesgo de violencia"]
+    G --> O["Presión fiscal"]
 ```
 
-El diagrama tiene una consecuencia importante: el paso de la sobreoferta a la violencia atraviesa al menos dos bifurcaciones. Una teoría que prediga inestabilidad desde la razón de aspirantes por cargo debe decir por qué no operan las otras salidas.
+Léelo así: más aspirantes o menos cargos aumentan la razón, y esa presión tiene cinco salidas posibles, de las cuales solo una (las facciones) puede acabar en violencia, y solo si no hay árbitros aceptados. El diagrama tiene una consecuencia importante: el paso de la sobreoferta a la violencia atraviesa al menos dos bifurcaciones. Una teoría que prediga inestabilidad desde la razón de aspirantes por cargo debe decir por qué no operan las otras salidas.
 
 ### Medición I: prosopografía
 
@@ -118,11 +116,11 @@ El tratamiento correcto de los desconocidos es el de [C010](../B02-fuentes-histo
 
 El parentesco y la copertenencia a directorios, clubes o logias pueden representarse como redes. John Padgett y Christopher Ansell hicieron de esta técnica una demostración célebre con la Florencia de comienzos del siglo XV: mostraron que la ventaja de los Médici estaba asociada a su posición entre grupos que, por lo demás, estaban poco conectados entre sí, con redes matrimoniales y económicas que les permitían actuar de maneras ambiguas ante distintos públicos (Padgett y Ansell, 1993). La lección es que la estructura de los vínculos puede importar más que su número.
 
-La cautela es proporcional al atractivo. Una red construida con fuentes hace aparecer como centrales a las personas mejor documentadas. Las medidas de centralidad son sensibles a nodos faltantes. Y un vínculo matrimonial no informa por sí solo sobre alianza: hay cuñados que se arruinan mutuamente. Antes de interpretar una centralidad conviene borrar al azar un 10 o 20 % de los vínculos y ver si el ordenamiento sobrevive.
+La cautela es proporcional al atractivo. Una red construida con fuentes hace aparecer como centrales a las personas mejor documentadas. Las medidas de centralidad, que cuentan qué tan conectada o bien ubicada está cada persona o familia (cada nodo) dentro de la red, son sensibles a nodos faltantes. Y un vínculo matrimonial no informa por sí solo sobre alianza: hay cuñados que se arruinan mutuamente. Antes de interpretar una centralidad conviene borrar al azar un 10 o 20 % de los vínculos y ver si el ordenamiento sobrevive.
 
 ### Variantes: la competencia y sus consecuencias
 
-La tesis cliodinámica sobre élites, desarrollada por Peter Turchin a partir del trabajo de Jack Goldstone y expuesta para un público amplio en un libro reciente, sostiene que cuando el número de aspirantes crece mucho más rápido que las posiciones, se forman contraélites dispuestas a movilizar el descontento popular contra el orden establecido (Turchin, 2023). En su versión fuerte es una afirmación causal y general, con un mecanismo claro.
+La tesis cliodinámica sobre élites, desarrollada por Peter Turchin a partir del trabajo de Jack Goldstone y expuesta para un público amplio en un libro reciente, sostiene que cuando el número de aspirantes crece mucho más rápido que las posiciones, se forman contraélites, es decir, grupos de aspirantes bloqueados que se organizan para disputarle el poder a la élite establecida y que están dispuestos a movilizar el descontento popular contra el orden vigente (Turchin, 2023). En su versión fuerte es una afirmación causal y general, con un mecanismo claro.
 
 Las rivales son igualmente serias. Una rival **institucional** sostiene que la variable decisiva es la existencia de reglas para perder: donde quien pierde conserva propiedad, seguridad y la posibilidad de competir de nuevo, la sobreoferta produce elecciones reñidas. Una rival **fiscal** sostiene que importa la capacidad de absorber aspirantes con cargos, de modo que el quiebre llega cuando se agota esa capacidad. Una rival **externa** subraya guerras y derrotas, que desacreditan a los incumbentes con independencia de la oferta interna. Y una rival **de medición** advierte que «contraélite» es una etiqueta fácil de aplicar después: se llama así a quienes encabezaron el desafío exitoso.
 
@@ -132,13 +130,13 @@ Discriminar exige casos con sobreoferta y sin crisis, medidos con la misma regla
 
 Una línea prometedora cruza esta clase con el bloque económico. La renta salitrera permitió expandir empleo público y alivió tributos a propietarios, dos formas de comprar paz entre élites y con capas medias. Si esa lectura es correcta, predice que la presión faccional aumente cuando cae la capacidad de distribuir cargos y que la composición del empleo público sea políticamente sensible. La guerra civil de 1891, que estalló en plena bonanza, advierte que la relación no puede ser simple: allí estuvieron en disputa la sucesión presidencial, la intervención electoral y el equilibrio entre Ejecutivo y Congreso, es decir, las reglas mismas de acceso al poder.
 
-Una segunda frontera es temporal. Los indicadores de esta clase suelen calcularse por legislatura o por década, mientras que la experiencia de un aspirante se mide en años de su propia vida. Quien termina sus estudios a los veintidós y sigue sin posición a los treinta y cinco pertenece a una cohorte, y dos sociedades con la misma razón anual de aspirantes por vacante pueden diferir mucho en el tiempo de espera. Si las vacantes se abren en tandas, por un cambio de régimen o por la creación de un ministerio, la cohorte que llega justo después puede encontrar ocupados los puestos durante una generación. Modelar esa cola de espera, con las herramientas de supervivencia de [C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md), convierte la frustración de un supuesto en una cantidad observable: la proporción de cada cohorte que no ha accedido a cierto nivel a cierta edad.
+Una segunda frontera es temporal. Los indicadores de esta clase suelen calcularse por legislatura o por década, mientras que la experiencia de un aspirante se mide en años de su propia vida. Quien termina sus estudios a los veintidós y sigue sin posición a los treinta y cinco pertenece a una cohorte (las personas que salen a buscar cargo por las mismas fechas), y dos sociedades con la misma razón anual de aspirantes por vacante pueden diferir mucho en el tiempo de espera. Si las vacantes se abren en tandas, por un cambio de régimen o por la creación de un ministerio, la cohorte que llega justo después puede encontrar ocupados los puestos durante una generación. Modelar esa cola de espera, con las herramientas de supervivencia de [C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md), convierte la frustración de un supuesto en una cantidad observable: la proporción de cada cohorte que no ha accedido a cierto nivel a cierta edad.
 
 Esa reformulación tiene además una ventaja inferencial. Permite predecir qué cohortes deberían estar sobrerrepresentadas entre los organizadores de oposición, con fechas, y comprobarlo contra nóminas de partidos, clubes o conspiraciones. Si los dirigentes proceden por igual de cohortes holgadas y bloqueadas, la tesis de la frustración pierde apoyo aunque la razón agregada haya subido.
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C039](../../assets/diagramas/clases/C039-ejemplo.svg)
+![Diputados nuevos con pariente, sin pariente y sin datos en dos legislaturas ficticias, con los rangos de apertura.](../../assets/diagramas/clases/C039-ejemplo.svg)
 
 Compararemos dos legislaturas **ficticias** de una misma república, separadas por treinta años. Ambas tienen 120 escaños. Hemos construido una prosopografía con un campo central: si el diputado tenía padre, suegro o hermano en el Congreso en los veinte años anteriores.
 
@@ -196,13 +194,13 @@ Esa columna sugiere una hipótesis: si la capacidad de organizar un desafío dep
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que en muchas sociedades históricas el acceso a posiciones altas estuvo fuertemente asociado al origen familiar, incluso bajo sistemas formalmente abiertos, y que la definición de élite cambia de manera sustancial los resultados de cualquier medición.
+En lo básico hay acuerdo: en muchas sociedades históricas el acceso a las posiciones altas estuvo fuertemente asociado al origen familiar, incluso bajo sistemas formalmente abiertos, y la definición de élite que uses cambia de manera sustancial los resultados de cualquier medición.
 
-**Sostiene moderadamente** que la clase dirigente chilena del siglo XIX y de buena parte del XX estuvo densamente conectada por parentesco y propiedad a través de sectores económicos. La convergencia entre estudios con materiales distintos es considerable (Zeitlin y Ratcliff, 1988; Stabili, 2003). El grado de cierre comparado con otras élites latinoamericanas, medido con una misma regla, está mucho menos establecido.
+Para Chile se puede afirmar con apoyo razonable que la clase dirigente del siglo XIX y de buena parte del XX estuvo densamente conectada por parentesco y propiedad a través de distintos sectores económicos. La convergencia entre estudios con materiales distintos es considerable (Zeitlin y Ratcliff, 1988; Stabili, 2003). Lo que está mucho menos establecido es cuán cerrada era comparada con otras élites latinoamericanas medidas con una misma regla.
 
-**Es materia de debate** la existencia de tendencias generales hacia la apertura o el cierre, con casos clásicos revisados en direcciones opuestas, y sobre todo la tesis de que la sobreproducción de élites sea un motor general de inestabilidad. Tiene mecanismo plausible y episodios a favor; necesita contrastes con no eventos, medición ciega al desenlace y comparación con rivales institucionales y fiscales.
+Donde se discute de verdad es en si existen tendencias generales hacia la apertura o el cierre, porque casos clásicos han sido revisados en direcciones opuestas, y sobre todo en si la sobreproducción de élites es un motor general de inestabilidad. La tesis tiene un mecanismo plausible y episodios a favor, pero necesita contrastes con casos en que no pasó nada, una medición ciega al desenlace y comparación con las rivales institucionales y fiscales.
 
-**No sostiene** que la repetición de apellidos demuestre por sí sola cierre, que la densidad de parentesco implique unidad política ni que la frustración de aspirantes conduzca de manera regular a la violencia. Tampoco sostiene inferencias sobre personas concretas a partir de su pertenencia a una familia o a un grupo: la prosopografía describe distribuciones.
+Hay inferencias que los datos no autorizan. La repetición de apellidos no demuestra por sí sola cierre, la densidad de parentesco no implica unidad política y la frustración de aspirantes no conduce de manera regular a la violencia. Tampoco se pueden sacar conclusiones sobre una persona concreta por pertenecer a una familia o a un grupo: la prosopografía describe distribuciones.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -214,7 +212,7 @@ En perspectiva latinoamericana conviene evitar la figura única de «la oligarqu
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de cuatro): una prosopografía de treinta fichas.** Elijan un universo cerrado de unas treinta personas, por ejemplo los ministros de Hacienda o los intendentes de una provincia en un periodo. Antes de buscar nada, escriban el codebook: regla de inclusión, seis campos, categorías y código de desconocido. Llenen las fichas con fuente por campo. Calculen dos indicadores con cotas y redacten una página con lo que puede afirmarse. Después intercambien cinco fichas con otro grupo, recodifíquenlas de manera independiente y reporten el porcentaje de acuerdo por campo. El campo con peor acuerdo define la primera revisión del codebook.
+**Taller: una prosopografía de treinta fichas.** Elige un universo cerrado de unas treinta personas, por ejemplo los ministros de Hacienda o los intendentes de una provincia en un periodo. Antes de buscar nada, escribe el codebook, que es el manual de la ficha: regla de inclusión, seis campos, categorías y código de desconocido. Llena las fichas con fuente por campo. Calcula dos indicadores con cotas y redacta una página con lo que puede afirmarse. Pasados unos días, recodifica cinco fichas sin mirar tu codificación anterior y reporta el porcentaje de acuerdo por campo contigo misma. El campo con peor acuerdo define la primera revisión del codebook. Si lo haces con otras personas, intercambien las fichas y comparen en lugar de recodificar solas.
 
 **Ejercicio 1 (básico).** Para identificar la élite de una ciudad minera en 1900, un investigador usa: (a) la lista de regidores; (b) entrevistas publicadas donde se menciona quién «manda»; (c) el resultado de tres disputas documentadas por el agua. Nombra el método en cada caso y un tipo de actor que cada uno puede omitir.
 
@@ -263,21 +261,21 @@ Muestra: país-quinquenio, con y sin guerras civiles. Variable de sobreoferta: t
 
 ## ⚠️ Errores frecuentes
 
-**Definir la élite por el resultado.** Si se llama élite a quienes ocuparon cargos, no puede descubrirse que la élite ocupó los cargos. El criterio de identificación debe ser independiente de la variable que se estudia.
+**Definir la élite por el resultado.** Si llamas élite a quienes ocuparon cargos, no puedes después descubrir que la élite ocupó los cargos. El criterio para identificarla tiene que ser independiente de lo que quieres estudiar.
 
-**Confundir rotación con apertura.** Caras nuevas pueden ser sobrinos. Son dos medidas y deben reportarse por separado.
+**Confundir rotación con apertura.** Las caras nuevas pueden ser sobrinos. Son dos medidas distintas y se reportan por separado.
 
-**Contar desconocidos como forasteros.** La ausencia de parientes documentados no es ausencia de parientes. Este error sesga sistemáticamente hacia la apertura.
+**Contar desconocidos como forasteros.** No tener parientes documentados no es no tener parientes. Este error empuja siempre hacia la conclusión de que la élite estaba más abierta de lo que estaba.
 
-**Sobreinterpretar la centralidad.** En una red construida con fuentes incompletas, el nodo más central puede ser simplemente el mejor archivado.
+**Sobreinterpretar la centralidad.** En una red armada con fuentes incompletas, el nodo más central puede ser simplemente el mejor archivado.
 
-**Llamar contraélite a quien ganó.** Si la etiqueta se asigna conociendo el éxito del desafío, la teoría se confirma por construcción. Los aspirantes bloqueados que no hicieron nada deben estar en la muestra.
+**Llamar contraélite a quien ganó.** Si la etiqueta se asigna sabiendo que el desafío triunfó, la teoría se confirma por construcción. Los aspirantes bloqueados que no hicieron nada deben estar en la muestra.
 
 **Escribir sobre personas como si fueran su estructura.** Pertenecer a una familia de élite no determina las posiciones políticas de alguien, y la historia chilena está llena de parientes en bandos opuestos.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Antes de mirar los apuntes, intenta explicar con tus palabras quién cuenta como élite y cómo se sabría si se abre o se cierra. Escribe lo que recuerdes y contrástalo con estas preguntas:
 
 1. Nombra los tres métodos clásicos para identificar una élite y un punto ciego de cada uno.
 2. Construye un ejemplo de rotación alta con apertura nula.

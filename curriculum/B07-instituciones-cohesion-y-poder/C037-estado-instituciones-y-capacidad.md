@@ -11,7 +11,7 @@
 > **Bloque:** [B07 · Instituciones, cohesión y poder](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — que los Estados difieren mucho en su capacidad de ejecutar decisiones está bien establecido, pero no hay acuerdo sobre cómo medirla sin circularidad ni sobre qué la produce.
 
-![Mapa de la clase C037](../../assets/diagramas/clases/C037.svg)
+![Cuatro medidores de capacidad del Estado chileno en 1860, cada uno con una respuesta distinta.](../../assets/diagramas/clases/C037.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Antes de seguir, responde por escrito. ¿Era fuerte el Estado chileno en 1860? L
 
 ## 🎯 Propósito
 
-«El Estado cayó porque era débil». La frase aparece, con variantes, en una parte enorme de la historia política. Su defecto es conocido: si la prueba de la debilidad es la caída, no se ha explicado nada. Y sin embargo la intuición subyacente es correcta. Hay Estados capaces de contar a su población, cobrarle, escolarizarla, vacunarla y movilizarla, y Estados que promulgan leyes que no llegan a diez kilómetros de la capital. Esa diferencia importa para casi todo lo que estudia la cliodinámica.
+Si al leer el caso contestaste las cuatro preguntas con respuestas distintas, ya empezaste a hacer lo que esta clase quiere enseñarte. «El Estado cayó porque era débil» es una frase que se repite en media historia política, y tiene un defecto que se ve rápido: si la única prueba de la debilidad es la caída, no explicaste nada, solo le pusiste otro nombre al final de la historia. Sin embargo, la intuición de fondo es buena. Hay Estados capaces de contar a su población, cobrarle impuestos, escolarizarla, vacunarla y movilizarla, y hay Estados cuyas leyes no llegan a diez kilómetros de la capital. Esa diferencia importa para casi todo lo que estudia la cliodinámica.
 
-La decisión de investigación que esta clase habilita es **construir una medición de capacidad estatal para un Estado y un periodo históricos que no incorpore el desenlace que se quiere explicar**. Eso exige separar dimensiones, elegir indicadores observables de cada una, fecharlos antes del resultado de interés, atender a la variación territorial y declarar qué queda fuera. Exige también distinguir tres cosas que el lenguaje corriente mezcla: las instituciones como reglas, la capacidad como aptitud para ejecutar y los resultados que se obtienen con ambas.
+El problema práctico que vas a resolver es cómo medir la capacidad de un Estado, en un lugar y una época, sin usar como prueba aquello que quieres explicar. Para eso partirás la capacidad en cuatro cosas que un Estado puede o no puede hacer, buscarás en cada una un indicador que exista antes del resultado y mirarás provincia por provincia en lugar de fiarte del promedio. Por el camino aprenderás a separar tres cosas que el lenguaje corriente mezcla: las reglas (lo que la ley manda), la capacidad (lo que el Estado puede hacer cumplir) y los resultados (lo que de verdad ocurre). Una ley de escuelas no es una escuela, y una escuela no es un niño que lee.
 
-El caso del bloque es la construcción del Estado chileno en el siglo XIX, leída junto a otras trayectorias latinoamericanas. Chile ha sido presentado a menudo como el caso temprano de consolidación en una región de Estados inestables. La afirmación merece examen: ¿en qué dimensión, en qué territorio, a partir de qué fecha y comparado con quién? Al terminar la clase deberías poder responder esas cuatro preguntas con un cuadro de indicadores en lugar de con un adjetivo.
+El caso del bloque es Chile en el siglo XIX, que a menudo se presenta como la excepción ordenada en una región de Estados inestables. La afirmación merece examen: ¿en qué dimensión?, ¿en qué territorio?, ¿desde qué fecha?, ¿comparado con quién? Al terminar la clase deberías poder contestar esas cuatro preguntas con una tabla de indicadores en lugar de con un adjetivo.
 
 ## 📋 Resultados de aprendizaje
 
@@ -56,33 +56,33 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Instituciones.** Son las reglas, formales e informales, que estructuran la interacción, junto con sus mecanismos de aplicación. *Definición operacional:* una regla identificable, con destinatarios, conducta prescrita y consecuencia por incumplirla, documentada en textos o en práctica observada. *Contraejemplo:* una ley que nadie conoce ni aplica es un texto; para el análisis institucional, su existencia en el papel es una variable distinta de su vigencia.
+**Instituciones.** Son las reglas del juego: lo que está permitido, prohibido o exigido, y lo que pasa si alguien no cumple. Pueden estar escritas, como una constitución o un reglamento, o ser una costumbre que todos respetan aunque no figure en ninguna parte. Para tratarlas como dato necesitas poder señalar una regla concreta: a quién obliga, qué conducta pide y qué consecuencia trae fallar, y encontrarla en un documento o verla aplicarse. Se confunden con su aplicación. Una ley que nadie conoce ni ejecuta es solo un texto, y que exista en el papel es una cosa distinta de que esté vigente.
 
-**Capacidad estatal.** Es la aptitud de la organización estatal para ejecutar sus decisiones en la población y el territorio que reclama. *Definición operacional:* desempeño en una tarea especificada de antemano, medido con insumos organizativos o productos administrativos, por territorio y fecha. *Contraejemplo:* sobrevivir a una guerra no es por sí solo evidencia de capacidad; puede reflejar la debilidad del adversario o ayuda externa.
+**Capacidad estatal.** Imagina que el gobierno ordena abrir una escuela en cada subdelegación. La capacidad es la aptitud real de la organización estatal para que esa orden se cumpla en la población y el territorio que dice gobernar. No se mide en abstracto sino para una tarea precisa, en un lugar y en una fecha: cuántas escuelas con maestro funcionaban en 1860, cuánto se recaudó por habitante. La confusión más común es tomar como prueba de capacidad el no haber caído. Ganar una guerra puede deberse a que el adversario era aún más débil, o a ayuda externa, y entonces no dice nada sobre lo que el Estado podía hacer por sí solo.
 
-**Poder infraestructural.** Es la capacidad de penetrar la sociedad e implementar decisiones políticas a través de ella, distinta del poder despótico de decidir sin negociar. *Definición operacional:* densidad y alcance de agentes, oficinas, vías y registros estatales, y proporción de la población que interactúa con ellos. *Contraejemplo:* un dictador que puede fusilar a un opositor sin juicio tiene mucho poder despótico aunque sea incapaz de levantar un censo.
+**Poder infraestructural.** Es la capacidad del Estado de meterse en la vida de la sociedad y hacer que sus decisiones lleguen hasta el último pueblo, con funcionarios, caminos, oficinas y registros. Michael Mann lo distingue del poder despótico, que es el de decidir sin negociar con nadie. El caso extremo lo aclara: un dictador que puede ordenar fusilar a un opositor sin juicio tiene mucho poder despótico, y sin embargo puede ser incapaz de levantar un censo, que es justamente lo que mediría el poder infraestructural. Se observa en la densidad de agentes, oficinas y vías, y en qué parte de la población trata alguna vez con ellos. Se lo confunde con la dureza de un régimen, cuando un Estado puede ser durísimo y llegar muy poco.
 
-**Autonomía.** Es el grado en que la organización estatal puede fijar objetivos que no son simple traducción de las preferencias de un grupo social. *Definición operacional:* existencia de políticas sostenidas contra la oposición documentada de grupos dominantes, con personal cuya carrera no depende de ellos. *Contraejemplo:* una política que coincide con el interés del Estado y con el de los terratenientes no permite inferir autonomía ni captura.
+**Autonomía.** Un Estado es autónomo cuando puede fijarse sus propios objetivos en vez de limitarse a traducir lo que pide un grupo social, por ejemplo los grandes propietarios. La pista para reconocerla es una política sostenida a pesar de la oposición documentada de esos grupos, aplicada por funcionarios cuya carrera no depende de ellos. Hay una lectura tentadora que conviene evitar: si el Estado hace algo que además conviene a los terratenientes, no puedes concluir ni que era autónomo ni que estaba capturado, porque los intereses simplemente coincidían.
 
-**Legibilidad.** Es la capacidad de representar personas, tierras y actividades en categorías utilizables por la administración. *Definición operacional:* existencia, cobertura y periodicidad de censos, catastros, registros civiles y estadísticas, con estimación de subregistro. *Contraejemplo:* un catastro levantado una vez y nunca actualizado da legibilidad para el año en que se hizo y una ficción treinta años después.
+**Legibilidad.** Para cobrarle un impuesto a alguien o mandarle un maestro, primero hay que saber que existe, dónde vive y qué tiene. La legibilidad es esa aptitud de traducir personas, tierras y actividades a categorías que la administración puede manejar: censos, catastros, registros civiles, estadísticas. Se mide por la existencia, la cobertura y la periodicidad de esos registros, con una estimación de cuánta gente quedó fuera. Importa la fecha, porque un catastro levantado una vez y nunca actualizado es información valiosa el año en que se hizo y una ficción treinta años después.
 
-**Circularidad.** Es el defecto de inferir la variable explicativa a partir del resultado que debe explicar. *Definición operacional:* algún indicador de capacidad incluye, contiene o fue codificado conociendo el desenlace de interés. *Contraejemplo:* usar la densidad de oficinas postales en 1860 para explicar la respuesta a una epidemia en 1887 no es circular, aunque pueda haber confusores.
+**Circularidad.** Es el error de probar la causa con el mismo efecto que quieres explicar: «cayó porque era débil, y sabemos que era débil porque cayó». Se detecta preguntando si algún indicador de capacidad contiene el desenlace, o si quien lo codificó ya sabía cómo terminó la historia. No hay circularidad, en cambio, en usar la densidad de oficinas postales de 1860 para explicar cómo se respondió a una epidemia en 1887; todavía pueden existir otras causas que controlar, pero la prueba no se alimenta del resultado.
 
 ## 📖 Desarrollo
 
 ### Origen intelectual: de la guerra a la infraestructura
 
-La pregunta moderna por la capacidad estatal tiene una matriz europea y bélica. Charles Tilly argumentó que los Estados nacionales europeos fueron, en gran medida, un subproducto de la competencia militar: para hacer la guerra los gobernantes necesitaron hombres y dinero, para obtenerlos tuvieron que negociar y administrar, y esa administración sobrevivió a las guerras que la originaron. Su versión madura distingue trayectorias intensivas en coerción, intensivas en capital y mixtas, según con qué debían tratar los gobernantes (Tilly, 1990).
+La pregunta moderna por la capacidad estatal tiene una matriz europea y bélica. Charles Tilly argumentó que los Estados nacionales europeos fueron, en gran medida, un subproducto de la competencia militar: para hacer la guerra los gobernantes necesitaron hombres y dinero, para obtenerlos tuvieron que negociar y administrar, y esa administración sobrevivió a las guerras que la originaron. Su versión madura distingue tres caminos según con quién debían tratar los gobernantes para conseguir recursos: con señores y hombres armados (el camino intensivo en coerción), con mercaderes y banqueros (intensivo en capital) o con ambos a la vez (mixto) (Tilly, 1990).
 
 Michael Mann aportó la distinción conceptual que más ha viajado. El poder despótico es lo que una élite estatal puede decidir sin consultar; el poder infraestructural es lo que puede hacer efectivamente a través de la sociedad. Los dos varían de manera independiente: un imperio antiguo podía ser muy despótico y poco infraestructural, y una democracia contemporánea, lo inverso (Mann, 1984).
 
-Douglass North situó la discusión en una teoría general de las instituciones como reglas del juego que reducen incertidumbre y configuran incentivos, con la advertencia de que nada garantiza que las reglas que persisten sean eficientes: pueden persistir porque convienen a quien puede sostenerlas (North, 1990). Y desde la economía política, Timothy Besley y Torsten Persson modelaron capacidad fiscal y capacidad legal como inversiones que un gobierno decide hacer o no según la amenaza externa, la cohesión de intereses y la probabilidad de ser reemplazado (Besley y Persson, 2011). Su punto es incómodo: la debilidad puede ser elegida por gobernantes que temen entregar un aparato fuerte a sus sucesores.
+Douglass North situó la discusión en una teoría general de las instituciones como reglas del juego que reducen incertidumbre y configuran incentivos, con la advertencia de que nada garantiza que las reglas que persisten sean eficientes: pueden persistir porque convienen a quien puede sostenerlas (North, 1990). Y desde la economía política, Timothy Besley y Torsten Persson modelaron la capacidad fiscal (recaudar impuestos) y la capacidad legal (hacer cumplir contratos y derechos de propiedad) como inversiones que un gobierno decide hacer o no según la amenaza externa, la cohesión de intereses y la probabilidad de ser reemplazado (Besley y Persson, 2011). Su punto es incómodo: la debilidad puede ser elegida por gobernantes que temen entregar un aparato fuerte a sus sucesores.
 
 Existe finalmente una tradición crítica. James C. Scott describió cómo la búsqueda estatal de legibilidad simplifica realidades complejas y cómo, combinada con proyectos de ingeniería social, poder autoritario y una sociedad civil débil, ha producido desastres (Scott, 1998). Su aporte para la medición es un recordatorio: más capacidad no es sinónimo de mejor gobierno, y la población puede tener buenas razones para preferir ser ilegible.
 
 ### Dimensiones: cuatro cosas que un Estado puede o no puede hacer
 
-Para trabajar conviene descomponer la capacidad en al menos cuatro dimensiones.
+Piensa en lo que un Estado necesita para que una orden cualquiera se cumpla: saber a quién va dirigida, tener con qué pagarla, contar con personal que la ejecute y con fuerza si alguien se resiste. De ahí salen cuatro dimensiones, y conviene medirlas por separado.
 
 La dimensión **coercitiva** es la aptitud para imponerse por la fuerza a desafiantes internos y externos. Indicadores históricos: efectivos militares y policiales por habitante, cadena de mando, dependencia de milicias privadas, tiempo de desplazamiento de tropas a distintas provincias.
 
@@ -92,29 +92,29 @@ La dimensión **administrativa** es la aptitud para producir servicios y aplicar
 
 La dimensión **informacional** es la aptitud para saber. Indicadores: censos realizados y su cobertura, registro civil, publicación regular de estadísticas, catastros actualizados. Tiene la propiedad de ser en parte insumo de las otras tres.
 
-Jonathan Hanson y Rachel Sigman revisaron y combinaron un número grande de indicadores contemporáneos mediante un modelo de variable latente y discuten tres dimensiones centrales, extractiva, coercitiva y administrativa, junto con los problemas de separarlas empíricamente (Hanson y Sigman, 2021). Para periodos anteriores a la segunda mitad del siglo XX no hay un atajo equivalente: los indicadores deben construirse caso por caso.
+Jonathan Hanson y Rachel Sigman revisaron y combinaron un número grande de indicadores contemporáneos mediante un modelo de variable latente, que estima una cualidad no observable directamente a partir de muchos indicadores que la reflejan, y discuten tres dimensiones centrales, extractiva, coercitiva y administrativa, junto con los problemas de separarlas empíricamente (Hanson y Sigman, 2021). Para periodos anteriores a la segunda mitad del siglo XX no hay un atajo equivalente: los indicadores deben construirse caso por caso.
 
 ```mermaid
 flowchart TD
-    A[Decision estatal] --> B[Informacion sobre personas y territorio]
-    B --> C[Extraccion de recursos]
-    B --> D[Administracion de servicios y reglas]
-    C --> E[Pago de funcionarios y tropas]
+    A["Decisión estatal"] --> B["Información sobre personas y territorio"]
+    B --> C["Extracción de recursos"]
+    B --> D["Administración de servicios y reglas"]
+    C --> E["Pago de funcionarios y tropas"]
     E --> D
-    E --> F[Coercion]
-    D --> G[Cumplimiento cotidiano]
+    E --> F["Coerción"]
+    D --> G["Cumplimiento cotidiano"]
     F --> G
-    G --> H[Resultado de interes]
-    I[Recursos exogenos renta o credito] --> E
-    J[Cooperacion de poderes locales] --> G
-    K[Legitimidad] --> G
+    G --> H["Resultado de interés"]
+    I["Recursos externos: renta o crédito"] --> E
+    J["Cooperación de poderes locales"] --> G
+    K["Legitimidad"] --> G
 ```
 
-El diagrama marca dos atajos, `I` y `J`. Un Estado puede pagar tropas sin desarrollar extracción interna si tiene renta o crédito, y puede obtener cumplimiento sin desarrollar administración propia si lo delega en poderes locales. En ambos casos un resultado observado, orden, por ejemplo, sobrestimaría la capacidad propia. Los dos atajos son relevantes para Chile.
+Léelo de arriba abajo como la cadena normal: para cumplir una decisión hay que saber a quién se dirige, sacarle recursos, pagar a quienes la ejecutan y, si hace falta, forzarla. Sobre esa cadena el diagrama marca dos atajos, `I` y `J`. Un Estado puede pagar tropas sin desarrollar extracción interna si tiene renta o crédito, y puede obtener cumplimiento sin desarrollar administración propia si lo delega en poderes locales. En ambos casos un resultado observado, orden, por ejemplo, sobrestimaría la capacidad propia. Los dos atajos son relevantes para Chile.
 
 ### Medición: cómo no usar el desenlace
 
-Romper la circularidad requiere cuatro disciplinas. La primera es **temporal**: los indicadores se fechan antes del resultado, con un margen declarado. La segunda es de **tarea**: se especifica capacidad *para qué*. Un Estado puede ser formidable reprimiendo huelgas e inepto conteniendo el cólera. La tercera es **territorial**: se mide por provincia o departamento siempre que se pueda, porque los promedios nacionales esconden precisamente la variación que distingue a un Estado que alcanza su territorio de otro que alcanza su capital. La cuarta es de **codificación ciega**: cuando los indicadores requieren juicio experto, quien codifica no debería estar mirando qué casos terminaron en colapso.
+Romper la circularidad requiere cuatro disciplinas. La primera es **temporal**: los indicadores se fechan antes del resultado, con un margen declarado. La segunda es de **tarea**: se especifica capacidad *para qué*. Un Estado puede ser formidable reprimiendo huelgas e inepto conteniendo el cólera. La tercera es **territorial**: se mide por provincia o departamento siempre que se pueda, porque los promedios nacionales esconden precisamente la variación que distingue a un Estado que alcanza su territorio de otro que alcanza su capital. La cuarta es de **codificación ciega**: cuando un indicador exige el juicio de una persona experta, esa persona debería asignar los valores sin saber qué casos terminaron en colapso.
 
 Queda el sesgo de fuente. Los indicadores de capacidad se construyen con documentos producidos por la propia capacidad. Un Estado con buena estadística parecerá tener más escuelas que uno con mala estadística y las mismas escuelas. Y un Estado puede exagerar en sus memorias lo que hace. Contrastar con fuentes no estatales, parroquiales, consulares, de viajeros o de prensa, es parte de la medición.
 
@@ -136,11 +136,11 @@ Estas explicaciones no son excluyentes, lo que no autoriza a sumarlas todas. Una
 
 La mayor parte de los índices trata la capacidad como un stock que se acumula. La historia sugiere que también se destruye, se reasigna y se desacopla. Una guerra civil puede elevar la dimensión coercitiva y degradar la informacional. Una purga de personal puede bajar la capacidad administrativa sin que cambie un solo organigrama. Un desastre puede revelar una capacidad que no se había visto, o su ausencia, asunto que se estudia en [C115](../B15-clima-ecologia-y-energia/C115-desastres-terremotos-y-capacidad-estatal-en-chile.md).
 
-Para modelos dinámicos, esto plantea la pregunta por la tasa de depreciación: cuánto dura una capacidad si se deja de invertir en ella. Y plantea la pregunta por la observabilidad: la capacidad se ve sobre todo cuando se usa, de modo que los periodos tranquilos dan poca información sobre lo que el Estado podría hacer. Un diseño prometedor consiste en medir la respuesta a shocks exógenos comparables, epidemias o terremotos, en provincias con distinta dotación previa.
+Para modelos dinámicos, esto plantea la pregunta por la tasa de depreciación: cuánto dura una capacidad si se deja de invertir en ella, igual que una máquina que se desgasta si nadie la mantiene. Y plantea la pregunta por la observabilidad: la capacidad se ve sobre todo cuando se usa, de modo que los periodos tranquilos dan poca información sobre lo que el Estado podría hacer. Un diseño prometedor consiste en medir la respuesta a shocks exógenos comparables, epidemias o terremotos, en provincias con distinta dotación previa.
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C037](../../assets/diagramas/clases/C037-ejemplo.svg)
+![Índice de capacidad de Austral y Cordillera con tres ponderaciones: empate, gana Cordillera, gana Austral.](../../assets/diagramas/clases/C037-ejemplo.svg)
 
 Compararemos dos repúblicas **ficticias**, Austral y Cordillera, en una misma década. Para cada dimensión tenemos un indicador, reescalado de 0 a 100 respecto de un máximo regional también ficticio.
 
@@ -165,7 +165,7 @@ Compararemos dos repúblicas **ficticias**, Austral y Cordillera, en una misma d
 
 ## 💻 Práctica en código
 
-El programa convierte el paso 3 en un análisis de sensibilidad sistemático. Toma cuatro Estados **ficticios** con cuatro dimensiones, sortea diez mil combinaciones de pesos de manera uniforme sobre todas las ponderaciones posibles y registra con qué frecuencia cada Estado ocupa cada lugar. Después marca qué comparaciones por pares son robustas, es decir, se mantienen para cualquier ponderación porque un Estado iguala o supera al otro en todas las dimensiones.
+El programa convierte el paso 3 en un análisis de sensibilidad sistemático. Toma cuatro Estados **ficticios** con cuatro dimensiones, sortea diez mil combinaciones de pesos (números positivos que suman 1, escogidos de modo que ninguna ponderación posible sea más probable que otra) y registra con qué frecuencia cada Estado ocupa cada lugar. Después marca qué comparaciones por pares son robustas, es decir, se mantienen para cualquier ponderación porque un Estado iguala o supera al otro en todas las dimensiones.
 
 ```python
 import random
@@ -209,13 +209,13 @@ La lección operativa es que un artículo que reporta un ranking de capacidad de
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que la capacidad de los Estados para tributar, administrar y registrar ha variado enormemente entre países, entre regiones de un mismo país y entre épocas, y que esa variación es observable con indicadores independientes de su supervivencia.
+Hay poca discusión sobre lo básico: la capacidad de los Estados para tributar, administrar y registrar ha variado enormemente entre países, entre regiones de un mismo país y entre épocas, y esa variación se puede observar con indicadores que no dependen de si el Estado sobrevivió o no.
 
-**Sostiene moderadamente** que Chile desarrolló durante el siglo XIX niveles de capacidad administrativa e informacional altos para el contexto latinoamericano. La convergencia entre trabajos con enfoques distintos (Kurtz, 2013; Soifer, 2015) es un punto a favor. La afirmación se debilita mucho para la tributación directa interna y para el territorio fuera del núcleo central antes de la década de 1880.
+Para Chile hay una afirmación más delicada, pero razonablemente apoyada: durante el siglo XIX alcanzó niveles de capacidad administrativa e informacional altos para el contexto latinoamericano. Que trabajos con enfoques distintos lleguen a algo parecido (Kurtz, 2013; Soifer, 2015) es un punto a favor. Aun así, la afirmación se debilita mucho en dos lugares, la tributación directa interna y el territorio fuera del núcleo central antes de la década de 1880, que son justo los lugares adonde un lector apresurado la extendería.
 
-**Es materia de debate** qué produjo esas diferencias. La explicación bélica en su forma europea tiene problemas para la región; las explicaciones por coaliciones de élites, por despliegue administrativo y por recursos tienen apoyo parcial y se disputan casos clave. También se discute la tesis fuerte de un Estado chileno temprano e impersonal, a la que la historiografía social y regional opone la mediación de hacendados, la violencia en la frontera y la intervención electoral.
+Donde la discusión es real es en qué produjo esas diferencias. La explicación bélica en su forma europea tiene problemas para la región, y las explicaciones por coaliciones de élites, por despliegue administrativo y por recursos tienen apoyo parcial y se disputan casos clave. También se discute la tesis de un Estado chileno temprano e impersonal, a la que la historiografía social y regional opone la mediación de los hacendados, la violencia en la frontera y la intervención electoral.
 
-**No sostiene** que más capacidad produzca mejores resultados para la población. La misma aptitud que levanta escuelas puede ejecutar una ocupación militar y un despojo de tierras. Tampoco sostiene que un índice agregado de capacidad sea comparable entre siglos, ni que la caída de un régimen pruebe la debilidad del Estado: hay regímenes que caen sobre aparatos estatales que continúan funcionando.
+Hay, por último, cosas que la evidencia no permite decir. No muestra que más capacidad produzca mejores resultados para la población: la misma aptitud que levanta escuelas puede ejecutar una ocupación militar y un despojo de tierras. Tampoco autoriza a comparar un índice agregado entre siglos, ni a pensar que la caída de un régimen prueba la debilidad del Estado, porque hay regímenes que caen sobre aparatos estatales que siguen funcionando.
 
 El umbral mínimo para usar capacidad estatal como variable explicativa es: dimensión nombrada, tarea especificada, indicador anterior al resultado, cobertura territorial declarada y una prueba de sensibilidad a la agregación.
 
@@ -229,7 +229,7 @@ Hay además una agenda empírica accesible. Chile tiene censos decimonónicos, u
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): la matriz de capacidad.** Elijan dos Estados latinoamericanos y una década del siglo XIX. Construyan una matriz con las cuatro dimensiones en filas y los dos Estados en columnas. En cada celda: un indicador, su valor o su mejor descripción disponible, la fuente, el año y el sesgo principal. Añadan una columna de desacuerdos, donde registren dónde dos trabajos académicos discrepan. Cierren con dos frases comparativas que consideren robustas y dos que les gustaría afirmar y no pueden. Esta matriz es el producto de cierre del bloque y se completará con lo aprendido en [C038](../B07-instituciones-cohesion-y-poder/C038-legitimidad-confianza-y-cohesion.md) a [C042](../B07-instituciones-cohesion-y-poder/C042-politicas-publicas-y-evaluacion.md).
+**Taller: la matriz de capacidad.** Elige dos Estados latinoamericanos y una década del siglo XIX. Construye una matriz con las cuatro dimensiones en filas y los dos Estados en columnas. En cada celda anota un indicador, su valor o su mejor descripción disponible, la fuente, el año y el sesgo principal. Añade una columna de desacuerdos, donde registres dónde dos trabajos académicos discrepan. Cierra con dos frases comparativas que consideres robustas y dos que te gustaría afirmar y no puedes. Esta matriz es el producto de cierre del bloque y la irás completando con lo aprendido en [C038](../B07-instituciones-cohesion-y-poder/C038-legitimidad-confianza-y-cohesion.md) a [C042](../B07-instituciones-cohesion-y-poder/C042-politicas-publicas-y-evaluacion.md). Si la haces con otras personas, comparen las celdas donde cada una puso un indicador distinto para la misma dimensión.
 
 **Ejercicio 1 (básico).** Clasifica cada observación como institución, capacidad o resultado: (a) la ley establece educación primaria gratuita; (b) hay 400 escuelas fiscales con preceptor pagado; (c) la mitad de los adultos sabe leer; (d) los visitadores de escuelas pueden remover a un preceptor y lo hacen.
 
@@ -278,21 +278,21 @@ Predicción: cuando la probabilidad percibida de alternancia hacia un grupo con 
 
 ## ⚠️ Errores frecuentes
 
-**Definir la fortaleza por la supervivencia.** Es la circularidad básica. Si el indicador de capacidad es no haber caído, la capacidad explica siempre.
+**Definir la fortaleza por la supervivencia.** Es la circularidad en su forma más simple. Si tu indicador de capacidad es «no haber caído», la capacidad explicará siempre por qué no se cayó, y no habrás averiguado nada.
 
-**Promediar antes de mirar.** Un índice agregado puede igualar a dos Estados con perfiles opuestos. El perfil se reporta primero; el agregado, si hace falta, después y con sensibilidad.
+**Promediar antes de mirar.** Un índice agregado puede igualar a dos Estados con perfiles opuestos, como Austral y Cordillera en el ejemplo. Primero se reporta el perfil dimensión por dimensión; el agregado, si hace falta, va después y con su prueba de sensibilidad.
 
-**Tomar la ley por la práctica.** Los códigos y constituciones decimonónicos son fuentes excelentes sobre lo que se quiso ordenar. Sobre lo que ocurría en una subdelegación rural, hacen falta otras.
+**Tomar la ley por la práctica.** Los códigos y constituciones decimonónicos son excelentes fuentes sobre lo que se quiso ordenar. Para saber qué ocurría en una subdelegación rural hacen falta otras: partes del subdelegado, cuentas de escuelas, expedientes judiciales.
 
-**Medir la capital y concluir sobre el país.** La mayor parte de la documentación se produce donde el Estado es más fuerte. Sin desagregación territorial, la medición hereda ese sesgo.
+**Medir la capital y concluir sobre el país.** La mayor parte de la documentación se produce donde el Estado es más fuerte. Si no desagregas por territorio, tu medición hereda ese sesgo sin que lo notes.
 
-**Confundir capacidad con bondad.** Capacidad es aptitud para ejecutar. Qué se ejecuta, sobre quién y con qué controles es otra variable.
+**Confundir capacidad con bondad.** Capacidad es aptitud para ejecutar. Qué se ejecuta, sobre quién y con qué controles es otra variable, que hay que preguntar aparte.
 
-**Comparar índices entre épocas.** Una puntuación de capacidad administrativa construida con escuelas en 1860 y otra construida con registros digitales en 2010 no están en la misma escala aunque ambas vayan de 0 a 100.
+**Comparar índices entre épocas.** Un puntaje de capacidad administrativa construido con escuelas en 1860 y otro construido con registros digitales en 2010 no están en la misma escala, aunque ambos vayan de 0 a 100.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Cierra la clase y cuéntale a alguien, en voz alta o por escrito, cómo se mide la capacidad de un Estado sin mirar cómo terminó. Después comprueba si pudiste responder esto:
 
 1. Explica la diferencia entre poder despótico y poder infraestructural con un ejemplo chileno o latinoamericano.
 2. Nombra las cuatro dimensiones de capacidad usadas en la clase y un indicador decimonónico para cada una.
