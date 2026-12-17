@@ -57,15 +57,15 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Asabiya.** Solidaridad de grupo que permite la acción colectiva armada y el mando aceptado. *Definición operacional:* se aproxima con indicadores anteriores al desenlace, como la proporción de mandos ligados por parentesco o séquito, la frecuencia de defecciones en combate y la capacidad de sostener campañas sin paga regular. *Contraejemplo:* atribuir asabiya alta a un grupo porque venció es circular; el indicador debe poder medirse antes de la batalla.
+**Asabiya.** Es la solidaridad de un grupo, esa lealtad que hace que sus miembros peleen juntos y acepten que alguien los mande. Ibn Jaldún la veía como el motor de las conquistas. El peligro al usarla es la circularidad: si dices que un grupo tenía mucha asabiya porque ganó, no has explicado nada. Por eso hay que medirla con indicadores anteriores al resultado, como qué proporción de los mandos estaban unidos por parentesco o séquito, con qué frecuencia desertaban en combate y si el grupo podía sostener campañas sin recibir paga regular.
 
-**Umran.** Término con que Ibn Jaldún designa la organización social y la vida en común, con sus dos modos, el rural o pastoril (*badawi*) y el urbano (*hadari*). *Definición operacional:* para una comparación, se operacionaliza el contraste por modo de subsistencia, densidad, especialización y dependencia de mercados. *Contraejemplo:* traducir el par como «bárbaros y civilizados» importa una jerarquía que deforma el argumento, en el que cada modo tiene capacidades que el otro pierde.
+**Umran.** Es el término con que Ibn Jaldún nombra la organización social y la vida en común, que según él tiene dos formas: la rural o pastoril (*badawi*) y la urbana (*hadari*). Para usarlo en una comparación se traduce el contraste en variables concretas: modo de subsistencia, densidad de población, especialización del trabajo y dependencia de los mercados. Cuidado con traducir el par como «bárbaros y civilizados»: eso le mete una jerarquía que deforma su argumento, en el que cada modo tiene capacidades que el otro pierde.
 
-**Condición de alcance.** Restricción declarada sobre los casos a los que una teoría pretende aplicarse. *Definición operacional:* debe poder verificarse sin conocer el resultado que la teoría predice; por ejemplo, existencia de poblaciones armadas y móviles en la periferia de un Estado agrario y ausencia de ventaja decisiva de artillería en manos del centro. *Contraejemplo:* «se aplica a las dinastías que no lograron institucionalizarse» no es condición de alcance si la institucionalización se infiere de la supervivencia.
+**Condición de alcance.** Es la advertencia explícita de a qué casos pretende aplicarse una teoría y a cuáles no. Sirve para no pedirle a la teoría lo que nunca prometió, pero solo vale si se puede verificar sin conocer el resultado: por ejemplo, «hay poblaciones armadas y móviles en la periferia de un Estado agrario y el centro no tiene ventaja decisiva en artillería». Una frase como «se aplica a las dinastías que no lograron institucionalizarse» es una trampa si la institucionalización se deduce de que la dinastía duró.
 
-**Esclavitud militar.** Uso sistemático de personas esclavizadas o de origen servil como núcleo del ejército y, a veces, de la élite gobernante. *Definición operacional:* los contingentes se reclutan por captura, compra o leva forzada fuera de la élite libre local, reciben entrenamiento específico y dependen del gobernante o de su casa. *Contraejemplo:* la contratación de mercenarios libres, que pueden retirar su servicio y conservan vínculos propios, plantea otro problema de lealtad.
+**Esclavitud militar.** Es el uso sistemático de personas esclavizadas o de origen servil como núcleo del ejército y, a veces, de la propia élite que gobierna. Los soldados se reclutan por captura, compra o leva forzada fuera de la élite libre local, reciben un entrenamiento particular y dependen del gobernante o de su casa. Se distingue de contratar mercenarios libres, que pueden retirar su servicio y conservan vínculos propios: ese es otro problema de lealtad.
 
-**Acomodación.** Ajuste de una teoría para que cubra un caso adverso ya conocido. *Definición operacional:* un añadido es acomodación cuando no produce ninguna predicción nueva verificable en casos distintos del que lo motivó. *Contraejemplo:* si para explicar la longevidad mameluca se añade que la renovación externa de la élite retarda la decadencia, y de ahí se deduce que cortes en la ruta de abastecimiento de reclutas deben anticipar crisis, el añadido arriesga algo y no es mera acomodación.
+**Acomodación.** Es el retoque que se le hace a una teoría para que cubra un caso adverso que ya se conoce. Un añadido es una acomodación cuando no produce ninguna predicción nueva y comprobable en casos distintos del que lo motivó. Un ejemplo de lo contrario: si para explicar la longevidad mameluca se agrega que renovar la élite desde fuera retrasa la decadencia, y de ahí se deduce que cortes en la ruta de reclutas deberían anticipar crisis, el añadido arriesga algo y no es mera acomodación.
 
 ## 📖 Desarrollo
 
@@ -90,7 +90,7 @@ flowchart TD
     J --> A
 ```
 
-El lazo entre recaudación y gasto es un circuito de refuerzo del declive. El lazo exterior es el ciclo. Un modelo puede tener el primero sin el segundo.
+El lazo entre recaudación y gasto es un círculo que se alimenta a sí mismo: menos recaudación obliga a más impuestos, y estos recaudan aún menos. El lazo exterior es el ciclo. Un modelo puede tener el primero sin el segundo.
 
 ### Dónde funciona
 
@@ -118,9 +118,9 @@ Conviene recordar, finalmente, la advertencia de escala de Marshall Hodgson: lo 
 
 ### Medición: qué se puede contar
 
-Tres familias de datos hacen contrastable parte de la discusión. Las **listas de gobernantes** permiten estimar duraciones y modos de salida: muerte natural, deposición, asesinato, derrota externa. Distinguir el modo de salida es esencial, porque P6 predice caídas por actores externos periféricos y la tesis de Blaydes y Chaney predice deposiciones por actores internos. Los **registros fiscales**, desiguales y excepcionales en el caso otomano por sus catastros, permiten examinar P5 siempre que se distinga tasa, base y recaudación. Y la **geografía de origen** de fundadores y ejércitos permite examinar P1, a condición de codificar también a los grupos marginales que nunca fundaron nada.
+Tres familias de datos hacen contrastable parte de la discusión. Las **listas de gobernantes** permiten estimar duraciones y modos de salida: muerte natural, deposición, asesinato, derrota externa. Distinguir el modo de salida es esencial, porque P6 predice caídas por actores externos periféricos y la tesis de Blaydes y Chaney predice deposiciones por actores internos. Los **registros fiscales**, desiguales y excepcionales en el caso otomano por sus catastros (listados de tierras y contribuyentes), permiten examinar P5 siempre que se distinga tasa, base y recaudación. Y la **geografía de origen** de fundadores y ejércitos permite examinar P1, a condición de codificar también a los grupos marginales que nunca fundaron nada.
 
-Esta última condición es la más descuidada. Que muchas dinastías tengan origen marginal informa poco si no sabemos cuántos grupos marginales había. P1 es una afirmación sobre $P(\text{fundar}\mid\text{margen})$ frente a $P(\text{fundar}\mid\text{centro})$, y la evidencia habitual es $P(\text{margen}\mid\text{fundar})$.
+Esta última condición es la más descuidada. Que muchas dinastías tengan origen marginal informa poco si no sabemos cuántos grupos marginales había. P1 es una afirmación sobre $P(\text{fundar}\mid\text{margen})$ frente a $P(\text{fundar}\mid\text{centro})$, es decir, qué tan probable es fundar una dinastía viniendo del margen frente a viniendo del centro. La evidencia habitual es la inversa, $P(\text{margen}\mid\text{fundar})$: de las dinastías que fundaron, cuántas venían del margen.
 
 ### Frontera: legítimo añadido o rescate
 
@@ -208,15 +208,13 @@ La enseñanza es doble. Primero, el mismo conjunto de mecanismos genera ciclos o
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que Ibn Jaldún formuló un modelo explícito que vincula cohesión, coerción, fiscalidad y cambio dinástico, y que algunas secuencias magrebíes medievales se ajustan a su esquema general. También está bien establecido que varios Estados islámicos hicieron uso central de soldados de origen servil.
+Hay dos puntos firmes. Ibn Jaldún formuló un modelo explícito que vincula cohesión, coerción, fiscalidad y cambio dinástico, y algunas secuencias magrebíes medievales se ajustan a su esquema general. Y está bien establecido que varios Estados islámicos hicieron un uso central de soldados de origen servil.
 
-**Sostiene moderadamente** que la duración de los gobernantes divergió entre Europa occidental y el mundo islámico en la segunda mitad del periodo medieval, y que la organización de la fuerza militar es un candidato serio para explicar parte de la diferencia. La estimación descansa en listas dinásticas amplias; la atribución causal compite con otras.
+Con menos seguridad se puede decir que la duración de los gobernantes se separó entre Europa occidental y el mundo islámico en la segunda mitad del periodo medieval, y que la manera de organizar la fuerza militar es un candidato serio para explicar parte de esa diferencia. La estimación descansa en listas dinásticas amplias; atribuirle una causa es una tarea en la que compiten otras explicaciones. En cuanto a P1, el origen marginal de dinastías famosas está documentado, pero casi nunca se compara con el conjunto de grupos marginales que no fundaron Estados, así que la probabilidad condicional relevante rara vez se ha estimado.
 
-**Sostiene de manera limitada** P1. El origen marginal de dinastías famosas está documentado, pero casi nunca se compara con el universo de grupos marginales que no fundaron Estados, de modo que la probabilidad condicional relevante rara vez se ha estimado.
+Se discute si instituciones religiosas o jurídicas islámicas explican rezagos económicos o políticos posteriores, y hasta dónde puede extenderse el modelo: a Estados con armas de fuego, a regiones no áridas y a periodos modernos.
 
-**Es materia de debate** la tesis de que instituciones religiosas o jurídicas islámicas expliquen rezagos económicos o políticos posteriores, así como la extensión del modelo a Estados con armas de fuego, a regiones no áridas y a periodos modernos.
-
-**No sostiene** un reloj de 120 años. No sostiene que el modelo sea una descripción «del islam»: sus variables son ecológicas, militares y fiscales, y la región contiene sociedades de regadío, ciudades mercantiles, archipiélagos y sabanas. Y no sostiene usos contemporáneos que expliquen conflictos actuales en Oriente Medio o el norte de África por una supuesta persistencia de solidaridades tribales medievales: ese atajo ignora Estados coloniales, fronteras, petróleo, guerras e intervenciones externas, y ha servido para justificar políticas sobre poblaciones enteras.
+Lo que no se sostiene es un reloj de 120 años. Tampoco que el modelo describa «al islam»: sus variables son ecológicas, militares y fiscales, y la región contiene sociedades de regadío, ciudades mercantiles, archipiélagos y sabanas. Y menos aún usos contemporáneos que expliquen conflictos actuales en Oriente Medio o el norte de África por una supuesta persistencia de solidaridades tribales medievales: ese atajo ignora Estados coloniales, fronteras, petróleo, guerras e intervenciones externas, y ha servido para justificar políticas sobre poblaciones enteras.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -277,13 +275,13 @@ En equilibrio $-e\,a+c(1-a)=0$, de donde $a^*=c/(c+e)$. La condición $a^*>0{,}5
 
 ## ⚠️ Errores frecuentes
 
-**Admirar en lugar de contrastar.** Que un autor antiguo anticipe ideas modernas es interesante para la historia intelectual y no añade evidencia a esas ideas.
+**Admirar en lugar de contrastar.** Que un autor antiguo haya anticipado ideas modernas interesa a la historia intelectual, pero no añade evidencia a esas ideas.
 
 **Tomar el paquete entero.** Las seis proposiciones pueden tener valores de verdad distintos. Confirmar una no confirma las demás.
 
-**Invertir la probabilidad condicional.** El origen marginal de los fundadores no informa sobre la capacidad fundadora de los márgenes sin la tasa de base.
+**Invertir la probabilidad condicional.** Que muchos fundadores vengan del margen no dice cuántos grupos marginales llegan a fundar algo, mientras no se conozca cuántos grupos marginales había.
 
-**Mezclar modos de salida.** Muerte natural, deposición y derrota externa responden a mecanismos diferentes. Una duración media los confunde.
+**Mezclar modos de salida.** Muerte natural, deposición y derrota externa responden a mecanismos diferentes, y una duración media los confunde.
 
 **Usar cronistas jaldunianos para probar a Ibn Jaldún.** Una fuente escrita con la teoría en la mano no es evidencia independiente de la teoría.
 

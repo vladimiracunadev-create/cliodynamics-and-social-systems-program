@@ -57,15 +57,15 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Riqueza en personas.** Configuración en la que el poder y la riqueza se acumulan sobre todo como derechos sobre seres humanos: parientes, clientes, dependientes, cautivos. *Definición operacional:* se observa si el estatus de los notables, la sucesión y la capacidad militar o productiva se expresan principalmente en número y tipo de dependientes, y si la tierra se transa poco en relación con los derechos sobre personas. *Contraejemplo:* valles densamente poblados con tierra escasa, herencia territorial disputada y renta de la tierra significativa, que también existieron en África, no encajan bien en el concepto.
+**Riqueza en personas.** Es una forma de poder en la que lo que se acumula no es tierra ni dinero, sino gente: parientes, clientes, dependientes, cautivos. Si la tierra sobra y las manos faltan, tener más gente a tu cargo es lo que te hace poderoso. Se reconoce cuando el estatus de los notables, la sucesión y la capacidad militar o productiva se expresan sobre todo en cuántos dependientes tiene alguien y de qué tipo, y cuando la tierra casi no se compra ni se vende, a diferencia de los derechos sobre personas. No todo África encaja: los valles muy poblados, con tierra escasa, herencia territorial disputada y renta de la tierra importante, también existieron y funcionaban de otro modo.
 
-**Costo de proyección de poder.** Recursos necesarios para hacer obedecer una decisión a una distancia dada. *Definición operacional:* se aproxima por tiempo de viaje, densidad de población a lo largo de la ruta, disponibilidad de animales de transporte y de vías navegables, y entorno sanitario. *Contraejemplo:* la distancia euclidiana en un mapa no mide este costo; mil kilómetros por el Níger navegable y doscientos por bosque con tripanosomiasis animal son problemas distintos.
+**Costo de proyección de poder.** Es lo que cuesta hacer obedecer una orden a cierta distancia. Mandar a un lugar a diez días de viaje exige mensajeros, tropas, comida para el camino y alguien dispuesto a ir. Se estima con el tiempo de viaje, la densidad de población a lo largo de la ruta, si hay animales de carga y ríos navegables, y el entorno sanitario. La distancia medida con regla en un mapa engaña: mil kilómetros por el Níger navegable y doscientos por un bosque donde la tripanosomiasis mata a los animales de transporte son problemas muy diferentes.
 
-**Estado portero.** Organización que obtiene sus recursos principalmente controlando la articulación entre una economía interior y un circuito externo. *Definición operacional:* la mayor parte del ingreso central proviene de aduanas, peajes, licencias o monopolios sobre bienes de intercambio externo, y la administración se concentra en los nodos. La expresión está asociada al análisis de Frederick Cooper de los Estados coloniales tardíos y poscoloniales (Cooper, 2002). *Contraejemplo:* un reino cuyo ingreso principal proviene de tributo agrario interior.
+**Estado portero.** Es un Estado que vive de vigilar la puerta entre la economía de adentro y el comercio de afuera, más que de cobrarle a cada campesino. Su ingreso viene sobre todo de aduanas, peajes, licencias o monopolios sobre bienes que se intercambian con el exterior, y su administración se concentra en los puntos donde pasan los bienes. La expresión se asocia con el análisis de Frederick Cooper de los Estados coloniales tardíos y poscoloniales (Cooper, 2002). Se distingue de un reino cuyo ingreso principal es el tributo agrario del interior.
 
-**Exposición a la trata.** Intensidad con que una región perdió personas por captura y venta. *Definición operacional:* personas estimadas como extraídas desde una zona, divididas por un denominador declarado (superficie o población de base) y acotadas por un intervalo que refleje la atribución de origen. *Contraejemplo:* contar embarques en un puerto como exposición de su hinterland inmediato ignora que muchas personas fueron capturadas a cientos de kilómetros.
+**Exposición a la trata.** Es cuántas personas perdió una región por captura y venta. Se estima tomando las personas que se calcula salieron de una zona, dividiéndolas por un denominador declarado (la superficie o la población de base) y acompañando la cifra de un intervalo que refleje la incertidumbre sobre su origen. Un error habitual es medirla por los embarques de un puerto: muchas personas fueron capturadas a cientos de kilómetros del lugar desde donde zarparon.
 
-**Compresión de la historia.** Error de diseño que trata siglos heterogéneos como un único tratamiento o un único intervalo. *Definición operacional:* el modelo relaciona una variable remota con un resultado actual sin representar episodios intermedios capaces de revertir o generar la asociación; la formulación es de Gareth Austin (Austin, 2008). *Contraejemplo:* usar la distancia temporal como tal no es compresión si el diseño observa puntos intermedios y contrasta el mecanismo en ellos.
+**Compresión de la historia.** Es un error de diseño que consiste en tratar varios siglos distintos como si fueran una sola cosa. Aparece cuando un estudio conecta una variable remota (la trata, por ejemplo) con un resultado actual sin representar lo que pasó en el medio, que podría haber revertido o producido esa relación. La formulación es de Gareth Austin (2008). No hay compresión si el estudio observa puntos intermedios y contrasta el mecanismo en ellos.
 
 ## 📖 Desarrollo
 
@@ -113,11 +113,11 @@ La flecha de retorno es la parte más conocida del argumento: armas obtenidas ve
 
 ### Persistencia y sus problemas
 
-Nathan Nunn dio a esa discusión una forma econométrica. Combinó estimaciones de exportación de personas por puerto con muestras sobre origen étnico para asignar extracciones a países actuales, normalizó por superficie y encontró una relación negativa robusta entre exposición a las cuatro tratas e ingreso por habitante en 2000, que reforzó usando distancias a los mercados de demanda como instrumento (Nunn, 2008). Es uno de los trabajos más citados de la historia económica reciente.
+Nathan Nunn dio a esa discusión una forma estadística precisa. Combinó estimaciones de exportación de personas por puerto con muestras sobre origen étnico para asignar extracciones a países actuales, dividió por superficie para hacerlas comparables y encontró una relación negativa robusta entre exposición a las cuatro tratas e ingreso por habitante en 2000. Para acercarse a una causa y no solo a una correlación, usó además las distancias a los mercados de demanda como variable de apoyo (un «instrumento»), cuya lógica es que esa distancia influyó en cuánta gente se vendió pero no en el ingreso actual por otras vías (Nunn, 2008). Es uno de los trabajos más citados de la historia económica reciente.
 
-Una auditoría debe preguntar al menos cuatro cosas. Cuánto error introduce la asignación de personas a fronteras actuales. Si el instrumento afecta al ingreso actual solo por la trata o también por otras vías comerciales. Qué hace la normalización elegida con el ordenamiento de países, que es el tema del ejemplo trabajado. Y qué ocurrió entre el final de la trata y 2000: colonización, trabajo forzado, guerras, políticas. Austin formuló esta última objeción con fuerza, mostrando además que parte de la historia económica africana precolonial y colonial no encaja con relatos de estancamiento continuo (Austin, 2008).
+Una auditoría debe preguntar al menos cuatro cosas. Cuánto error introduce la asignación de personas a fronteras actuales. Si esa variable de apoyo afecta al ingreso actual solo por la trata o también por otras vías comerciales. Qué hace la forma de dividir elegida con el ordenamiento de países, que es el tema del ejemplo trabajado. Y qué ocurrió entre el final de la trata y 2000: colonización, trabajo forzado, guerras, políticas. Austin formuló esta última objeción con fuerza, mostrando además que parte de la historia económica africana precolonial y colonial no encaja con relatos de estancamiento continuo (Austin, 2008).
 
-A todo ello se suma la fragilidad del lado derecho de la ecuación. Morten Jerven ha documentado cuán débiles pueden ser las cuentas nacionales de muchos países africanos, con revisiones de base capaces de alterar el PIB de manera drástica (Jerven, 2013). Una regresión sobre ingreso actual hereda ese ruido.
+A todo ello se suma la fragilidad del dato que se quiere explicar, el ingreso actual. Morten Jerven ha documentado cuán débiles pueden ser las cuentas nacionales de muchos países africanos, con revisiones de base capaces de alterar el PIB de manera drástica (Jerven, 2013). Cualquier análisis estadístico sobre ingreso actual hereda ese ruido.
 
 ### Fuentes: quién escribió
 
@@ -189,15 +189,13 @@ Compara ahora, para una misma tasa, las filas con 50 % y con 65 % de hombres. La
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** el orden de magnitud de la trata transatlántica: en torno a 12,5 millones de personas embarcadas y cerca de 10,7 millones desembarcadas, con una mortalidad en la travesía enorme. También sostiene con firmeza la existencia, antes y después del contacto atlántico, de una gran variedad de formaciones políticas africanas, centralizadas y no centralizadas.
+Lo más sólido es el orden de magnitud de la trata transatlántica: en torno a 12,5 millones de personas embarcadas y cerca de 10,7 millones desembarcadas, con una mortalidad enorme en la travesía. Igual de firme es que, antes y después del contacto atlántico, existió una gran variedad de formaciones políticas africanas, centralizadas y no centralizadas.
 
-**Sostiene moderadamente** que la demanda atlántica aumentó la violencia orientada a la captura en muchas regiones, que contribuyó al fortalecimiento de algunos Estados y a la desarticulación de otros y que tuvo efectos demográficos severos en las zonas más expuestas. La dirección está bien apoyada; las magnitudes regionales dependen de poblaciones de base muy inciertas.
+Un escalón más abajo está la idea de que la demanda atlántica aumentó la violencia dirigida a capturar personas en muchas regiones, fortaleció a algunos Estados, desarticuló a otros y tuvo efectos demográficos severos en las zonas más expuestas. La dirección está bien respaldada; las magnitudes por región dependen de poblaciones de base muy inciertas.
 
-**Es materia de debate** el efecto causal de la trata sobre el ingreso actual. La asociación estimada por Nunn es robusta a muchas especificaciones y su interpretación está expuesta a error de asignación, a dudas sobre la restricción de exclusión y a la compresión de siglos intermedios. También se discute cuánta capacidad de decisión tuvieron las élites africanas en distintos momentos y cuál fue el efecto neto de los términos de intercambio.
+Donde hay discusión de fondo es en el efecto causal de la trata sobre el ingreso actual. La asociación que estimó Nunn se mantiene al cambiar muchos detalles del análisis, pero su interpretación está expuesta a tres críticas: que asignar personas a fronteras actuales tiene error, que no está claro que la distancia a los mercados (su variable de apoyo) influya en el ingreso solo a través de la trata, y que comprime los siglos intermedios. También se discute cuánta capacidad de decisión tuvieron las élites africanas en distintos momentos y cuál fue el efecto neto de los términos de intercambio. La tesis de la tierra abundante ilumina muchos casos, explica mal otros y depende de densidades reconstruidas.
 
-**Sostiene de manera desigual** la tesis de la tierra abundante. Ilumina muchos casos, explica mal otros y depende de densidades reconstruidas.
-
-**No sostiene** que la esclavitud interna previa reduzca la responsabilidad de quienes organizaron y financiaron la trata atlántica, ni que la demanda externa anule la de los gobernantes y comerciantes africanos que capturaron y vendieron. No sostiene que África careciera de Estados, de mercados o de historia antes de la colonización. Y no sostiene que los resultados actuales de un país estén fijados por lo ocurrido hace tres siglos: una correlación de persistencia describe una parte de la varianza y deja mucha sin explicar.
+Y hay lecturas que la evidencia no permite. Que la esclavitud interna previa reduzca la responsabilidad de quienes organizaron y financiaron la trata atlántica, o que la demanda externa anule la de los gobernantes y comerciantes africanos que capturaron y vendieron. Que África no tuviera Estados, mercados o historia antes de la colonización. Que los resultados actuales de un país estén fijados por lo ocurrido hace tres siglos: una correlación de persistencia describe una parte de la variación y deja mucha sin explicar.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -258,17 +256,17 @@ Supón dos regiones con la misma extracción verdadera, 100.000 personas, y la m
 
 ## ⚠️ Errores frecuentes
 
-**Hablar de África como un caso.** Sahel, tierras altas etíopes, bosque atlántico y costa suajili plantean problemas fiscales distintos.
+**Hablar de África como un caso.** El Sahel, las tierras altas etíopes, el bosque atlántico y la costa suajili plantean problemas fiscales distintos, y un promedio no describe a ninguno.
 
-**Buscar solo lo que faltó.** Preguntar por qué no hubo un Estado de tipo europeo impide ver qué problemas resolvieron las organizaciones que sí hubo.
+**Buscar solo lo que faltó.** Preguntar por qué no hubo un Estado de tipo europeo impide ver qué problemas resolvieron las organizaciones que sí hubo, y cómo.
 
-**Sumar tratas con calidades documentales distintas.** Una cifra basada en viajes registrados y otra basada en extrapolación no tienen el mismo intervalo.
+**Sumar tratas con calidades documentales distintas.** Una cifra basada en viajes registrados y otra basada en extrapolación no tienen el mismo margen de error y no deberían presentarse con la misma seguridad.
 
-**Elegir el denominador después.** Con tres normalizaciones disponibles, escoger la que da el coeficiente preferido es búsqueda de resultados.
+**Elegir el denominador después.** Con tres maneras de normalizar disponibles, quedarse con la que da el coeficiente preferido es buscar el resultado que se quería.
 
-**Comprimir los siglos.** Entre la trata y el presente hubo colonización, trabajo forzado, independencias y guerras. Un diseño que no los mira no puede atribuirles cero.
+**Comprimir los siglos.** Entre la trata y el presente hubo colonización, trabajo forzado, independencias y guerras. Un diseño que no los mira no puede decir que no importaron.
 
-**Dejar que la fuente ponga el sujeto.** Copiar el vocabulario de los libros de carga convierte personas en mercancía en el texto del analista.
+**Dejar que la fuente ponga el sujeto.** Copiar el vocabulario de los libros de carga convierte personas en mercancía en el texto de quien analiza.
 
 ## ✅ Autoevaluación y rúbrica
 

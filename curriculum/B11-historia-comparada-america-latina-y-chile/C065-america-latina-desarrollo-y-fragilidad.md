@@ -31,7 +31,7 @@ En esas mismas décadas y en las siguientes, Chile combinó ingresos de aduanas 
 
 Ryan Saylor ha argumentado que un auge exportador puede fortalecer o debilitar al Estado según la relación entre los exportadores y la coalición gobernante: cuando quienes se benefician del auge necesitan bienes públicos y están políticamente incluidos, presionan por inversión en capacidad; cuando deben ser neutralizados o comprados, la renta financia clientelismo (Saylor, 2014). Marcus Kurtz sitúa la diferencia entre Chile y el Perú más atrás, en las relaciones laborales agrarias y en el grado de conflicto intraélite en los momentos en que se consolidó el Estado (Kurtz, 2013). Hillel Soifer subraya si hubo un proyecto de construcción estatal con élites urbanas dispuestas a desplegar administradores ajenos a las localidades (Soifer, 2015).
 
-Tres explicaciones serias para el mismo par de casos. Con dos países y tres variables candidatas, cualquiera puede ajustar. Antes de seguir, escribe qué tercer país añadirías para que dos de estas explicaciones hicieran predicciones opuestas, y qué tendrías que observar en él antes de 1850.
+Tres explicaciones serias para el mismo par de casos. Con dos países y tres variables candidatas, cualquiera de las tres puede acomodarse a los datos. Antes de seguir, escribe qué tercer país añadirías para que dos de estas explicaciones hicieran predicciones opuestas, y qué tendrías que observar en él antes de 1850.
 
 ## 🎯 Propósito
 
@@ -57,21 +57,21 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Capacidad estatal.** Aptitud de una organización estatal para ejecutar sus decisiones en el territorio que reclama. *Definición operacional:* se mide por dimensiones separadas —extracción de impuestos internos, provisión de un servicio estandarizado, producción de información sobre la población y control de la violencia— y se reporta cada una antes de cualquier índice. *Contraejemplo:* inferir capacidad del tamaño del gasto, cuando el gasto se financia con una renta minera que requiere apenas un puñado de funcionarios.
+**Capacidad estatal.** Es qué tanto logra un Estado hacer cumplir sus decisiones en el territorio que dice gobernar. Una sola cifra la resume mal, así que se mira por partes: cuánto cobra de impuestos internos, si presta un servicio de manera pareja (por ejemplo, escuela o registro civil), cuánta información tiene sobre su población y cuánto controla la violencia. Se reporta cada dimensión antes de armar un índice. Conviene desconfiar de la tentación de medirla por el tamaño del gasto: un Estado puede gastar muchísimo con una renta minera que apenas necesita un puñado de funcionarios para cobrarse.
 
-**Presencia territorial diferenciada.** Variación subnacional en la vigencia efectiva de la ley y de los servicios estatales. *Definición operacional:* se comparan indicadores locales (cobertura escolar, registro civil, tribunales, inscripción de propiedad) y se reporta su dispersión además de su media; la imagen de zonas «marrones» de baja vigencia legal proviene de Guillermo O'Donnell (O'Donnell, 1993). *Contraejemplo:* un promedio nacional respetable de cobertura judicial que esconde provincias enteras sin juez residente.
+**Presencia territorial diferenciada.** Es la idea de que la ley y los servicios del Estado no llegan por igual a todo el país: en la capital funcionan y en una provincia lejana casi no existen. Guillermo O'Donnell (1993) la ilustró con la imagen de un mapa con zonas «marrones», donde la vigencia de la ley es baja. Para medirla se comparan indicadores locales, como cobertura escolar, registro civil, tribunales o inscripción de propiedades, y se informa su dispersión además de su promedio. Un promedio nacional respetable de cobertura judicial puede esconder provincias enteras sin un solo juez residente.
 
-**Ingreso fiscal estructural.** Parte del ingreso público que se obtendría con el precio del producto exportado y el nivel de actividad en valores de tendencia. *Definición operacional:* ingreso observado menos el componente atribuible a la desviación del precio respecto de una referencia declarada y fijada sin información futura. *Contraejemplo:* calcular la referencia con el promedio de toda la serie, incluidos años posteriores a la decisión evaluada, atribuye al ministro de entonces un conocimiento que no tenía.
+**Ingreso fiscal estructural.** Es lo que recaudaría el Estado si el precio de su producto de exportación y la actividad económica estuvieran en su valor de tendencia, y no en el de un año excepcional. Se calcula restando al ingreso observado la parte debida a que el precio se desvió de una referencia declarada y fijada sin saber el futuro. Esa última condición es la importante: si la referencia se construye con el promedio de toda la serie, incluidos años posteriores a la decisión que evalúas, le atribuyes al ministro de entonces un conocimiento que no podía tener.
 
-**Detención súbita.** Interrupción brusca de los flujos de financiamiento externo hacia un país. *Definición operacional:* caída del ingreso neto de capitales que supera un umbral fijado respecto de su media y su variabilidad históricas, en un intervalo corto. *Contraejemplo:* una reducción gradual del endeudamiento decidida por el propio gobierno en años de superávit no es una detención súbita, aunque el flujo también caiga.
+**Detención súbita.** Es cuando el financiamiento externo que recibía un país se corta de golpe, como cuando un banco que te prestaba cada mes de un día para otro deja de hacerlo. Se identifica por una caída de la entrada neta de capitales que supera un umbral fijado respecto de su media y su variabilidad históricas, en un intervalo corto. Si, en cambio, un gobierno decide reducir su endeudamiento poco a poco en años de superávit, el flujo también cae, pero eso no es una detención súbita.
 
-**Diseño de casos más similares.** Comparación entre unidades que coinciden en muchas variables relevantes y difieren en el resultado. *Definición operacional:* se publica la tabla de emparejamiento, se declara qué variables se consideran controladas y se enumeran al menos dos diferencias no controladas capaces de producir el resultado. *Contraejemplo:* elegir el par después de conocer qué variable explicativa favorita los separa.
+**Diseño de casos más similares.** Es una forma de comparar: tomas países que se parecen en casi todo lo importante y difieren en el resultado que quieres explicar, para buscar la diferencia que lo produce. Para que sea honesto se publica la tabla de emparejamiento, se declara qué variables se consideran controladas y se enumeran al menos dos diferencias no controladas que podrían producir el resultado. El truco que lo arruina es elegir el par después de saber cuál es tu variable favorita y buscar justo los países que ella separa.
 
 ## 📖 Desarrollo
 
 ### La guerra que no construyó
 
-El punto de partida obligado es la confrontación con la tesis bélica europea vista en [C063](../B11-historia-comparada-america-latina-y-chile/C063-sociedades-medievales-y-modernas-tempranas.md). Miguel Ángel Centeno preguntó por qué las guerras latinoamericanas no produjeron los Estados que la fórmula de Tilly haría esperar, y respondió con varias piezas: las guerras interestatales fueron relativamente pocas y limitadas; muchas guerras fueron internas, lo que divide a las élites en lugar de unirlas frente a un enemigo común; y en momentos de necesidad los gobiernos tuvieron acceso a deuda externa o a rentas de exportación, que permitían pagar la guerra sin negociar impuestos internos (Centeno, 2002).
+El punto de partida obligado es la confrontación con la tesis bélica europea vista en [C063](../B11-historia-comparada-america-latina-y-chile/C063-sociedades-medievales-y-modernas-tempranas.md). Miguel Ángel Centeno preguntó por qué las guerras latinoamericanas no produjeron los Estados que la fórmula de Tilly (la guerra construye Estados) haría esperar, y respondió con varias piezas: las guerras interestatales fueron relativamente pocas y limitadas; muchas guerras fueron internas, lo que divide a las élites en lugar de unirlas frente a un enemigo común; y en momentos de necesidad los gobiernos tuvieron acceso a deuda externa o a rentas de exportación, que permitían pagar la guerra sin negociar impuestos internos (Centeno, 2002).
 
 El argumento tiene una estructura condicional muy útil: la guerra construye capacidad solo si no hay una vía más barata de financiarla. Eso convierte al crédito externo en una variable central. Didac Queralt ha contrastado sistemáticamente la idea, argumentando que las guerras financiadas con préstamos externos en la era de finanzas globales dejaron menor capacidad fiscal de largo plazo que las financiadas con impuestos, y que la forma en que se resolvían los impagos importa para ese resultado (Queralt, 2019).
 
@@ -111,9 +111,9 @@ flowchart TD
 
 ### Medición: fragilidad en plural
 
-«Fragilidad» nombra al menos tres cosas. La **fragilidad fiscal** es la probabilidad de no poder cumplir obligaciones ante un shock plausible, y se aproxima con la dependencia de ingresos volátiles, la estructura de la deuda y su historial de impagos; la región ocupa un lugar destacado en el catálogo de cesaciones de pagos compilado por Carmen Reinhart y Kenneth Rogoff (Reinhart y Rogoff, 2009). La **fragilidad de régimen** es la probabilidad de cambio irregular de gobierno, que se estudia en [C106](../B14-guerra-revolucion-y-colapso/C106-golpes-de-estado-y-quiebre-democratico.md). La **fragilidad del orden** es la incapacidad de contener la violencia o de hacer cumplir la ley, medible con dificultad a través de homicidios, control territorial y victimización.
+«Fragilidad» nombra al menos tres cosas. La **fragilidad fiscal** es la probabilidad de no poder cumplir las obligaciones ante un golpe plausible, como una caída de precios, y se aproxima con la dependencia de ingresos volátiles, la estructura de la deuda y su historial de impagos; la región ocupa un lugar destacado en el catálogo de cesaciones de pagos compilado por Carmen Reinhart y Kenneth Rogoff (Reinhart y Rogoff, 2009). La **fragilidad de régimen** es la probabilidad de cambio irregular de gobierno, que se estudia en [C106](../B14-guerra-revolucion-y-colapso/C106-golpes-de-estado-y-quiebre-democratico.md). La **fragilidad del orden** es la incapacidad de contener la violencia o de hacer cumplir la ley, medible con dificultad a través de homicidios, control territorial y victimización.
 
-Las tres se separan empíricamente. Un país puede tener régimen estable y violencia alta, o impagos recurrentes con orden interno considerable. Los índices compuestos de «Estado frágil» suman dimensiones con ponderaciones discutibles y a menudo incluyen como componentes las consecuencias que se quiere explicar. Para investigación, es preferible elegir una.
+Las tres se separan empíricamente. Un país puede tener régimen estable y violencia alta, o impagos recurrentes con orden interno considerable. Los índices compuestos de «Estado frágil» (que reúnen varias medidas en un solo número) suman dimensiones con ponderaciones discutibles y a menudo incluyen como componentes las consecuencias que se quiere explicar. Para investigación, es preferible elegir una.
 
 Un segundo problema es la disponibilidad desigual de series. Para el siglo XIX, los países con mejor capacidad suelen tener mejores estadísticas, de modo que la muestra con datos completos está seleccionada por la variable dependiente. Reportar qué país-décadas faltan, y por qué, no es un formalismo.
 
@@ -127,7 +127,7 @@ La composición conecta, además, con el orden. Los impuestos al consumo básico
 
 ### Frontera: comparar dentro de los países
 
-El desarrollo más productivo de las últimas décadas ha sido bajar la escala. Municipios, distritos fiscales, parroquias y provincias ofrecen variación abundante con instituciones nacionales constantes: distancia a una frontera administrativa colonial, llegada de un ferrocarril, exposición a un producto en auge, presencia de una guarnición. Estos diseños identifican mejor efectos locales y dejan abierta la traducción a lo nacional. Que un distrito con más funcionarios recaude más no implica que un país pueda volverse capaz nombrando más funcionarios, porque las restricciones de coalición operan en el nivel agregado.
+El desarrollo más productivo de las últimas décadas ha sido bajar la escala. Municipios, distritos fiscales, parroquias y provincias ofrecen variación abundante con instituciones nacionales constantes: distancia a una frontera administrativa colonial, llegada de un ferrocarril, exposición a un producto en auge, presencia de una guarnición. Estos diseños permiten aislar mejor efectos locales y dejan abierta la traducción a lo nacional. Que un distrito con más funcionarios recaude más no implica que un país pueda volverse capaz nombrando más funcionarios, porque las restricciones de coalición operan en el nivel agregado.
 
 La agenda razonable combina ambas escalas: diseño subnacional para establecer que un mecanismo existe y comparación histórica entre países para discutir cuándo ese mecanismo se generaliza. Y agrega un deber de archivo, porque buena parte de los datos que harían decidibles estas preguntas está en ministerios, municipalidades y notarías sin catalogar.
 
@@ -211,15 +211,13 @@ Dos modificaciones enseñan la parte política. Primero, introduce una probabili
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que los ingresos públicos de muchos países latinoamericanos han dependido en grado alto de aduanas, productos de exportación y financiamiento externo durante largos periodos, y que esa dependencia se asocia con ciclos fiscales amplios y con episodios recurrentes de impago.
+Hay dos cosas firmes. La primera es que los ingresos públicos de muchos países latinoamericanos han dependido mucho, durante largos periodos, de las aduanas, de los productos de exportación y del financiamiento externo, y que esa dependencia se asocia con ciclos fiscales amplios y con episodios repetidos de impago. La segunda es que la capacidad estatal varía mucho y de forma persistente entre los países de la región y también dentro de cada uno. Por eso cualquier explicación que solo dé cuenta del promedio regional (la herencia ibérica, la cultura legal, la posición periférica en abstracto) se queda corta.
 
-**Sostiene con firmeza** que existe una variación grande y persistente de capacidad estatal entre países de la región y dentro de cada país. Cualquier explicación que solo dé cuenta del promedio regional —herencia ibérica, cultura legal, posición periférica en abstracto— es insuficiente.
+Con menos seguridad se puede sostener que los mecanismos de coalición cuentan: que la relación entre las élites económicas y quienes gobiernan, y el grado en que los administradores dependen de poderes locales, condicionan que se construya capacidad. Esa evidencia viene de comparaciones históricas detalladas con pocos casos, y con el riesgo de que las coaliciones se clasifiquen sabiendo ya el desenlace.
 
-**Sostiene moderadamente** los mecanismos de coalición: que la relación entre élites económicas y gobernantes, y el grado en que los administradores dependen de poderes locales, condicionan la construcción de capacidad. La evidencia proviene de comparaciones históricas detalladas, con pocos casos y con el riesgo de que la clasificación de coaliciones se haga conociendo el desenlace.
+Se discute cuánto efecto tuvieron la guerra y el crédito externo, cuál fue el calendario de la desigualdad latinoamericana y qué papel causal cumplió, y qué herencia colonial concreta importa. En este último punto, la persistencia de ciertas instituciones extractivas se ha estimado con diseños que reciben objeciones de datos y de interpretación (véase [C117](../B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md)).
 
-**Es materia de debate** la magnitud del efecto de la guerra y del crédito externo; el calendario de la desigualdad latinoamericana y su papel causal; y la herencia colonial específica, incluida la de instituciones extractivas concretas, cuya persistencia se ha estimado con diseños que reciben objeciones de datos y de interpretación (véase [C117](../B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md)).
-
-**No sostiene** que la región esté determinada a la fragilidad. Hay reversiones en ambos sentidos: países que construyeron sistemas tributarios internos considerables, países con décadas de estabilidad de régimen y países de ingreso alto para su época que perdieron posiciones. Tampoco sostiene que mayor capacidad haya sido siempre mejor para la población: algunos de los momentos de mayor expansión estatal incluyeron conquista de territorios indígenas, trabajo forzado o terrorismo de Estado. La capacidad de ejecutar decisiones no informa sobre la justicia de esas decisiones.
+Lo que no se sostiene es que la región esté condenada a la fragilidad. Hay reversiones en ambos sentidos: países que armaron sistemas tributarios internos considerables, países con décadas de estabilidad de régimen y países que, siendo ricos para su época, perdieron posiciones. Tampoco se sostiene que mayor capacidad haya sido siempre mejor para la población: algunos de los momentos de mayor expansión estatal incluyeron conquista de territorios indígenas, trabajo forzado o terrorismo de Estado. Poder ejecutar decisiones no dice nada sobre si esas decisiones eran justas.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -282,17 +280,17 @@ Sea un fondo inicial de 4 puntos, gasto objetivo de 20 e ingresos de 18, 18, 14,
 
 ## ⚠️ Errores frecuentes
 
-**Hablar de la región como de un caso.** El promedio latinoamericano es una unidad contable. Las hipótesis deben explicar la variación interna o declarar que no lo intentan.
+**Hablar de la región como de un caso.** «América Latina» como promedio es una cuenta, no un lugar. Las hipótesis deben explicar la variación interna o declarar que no lo intentan.
 
-**Confundir gasto con capacidad.** Una renta externa permite gastar mucho con poca administración. La pregunta relevante es qué podría recaudar el Estado si la renta desapareciera.
+**Confundir gasto con capacidad.** Una renta externa permite gastar mucho con poca administración. La pregunta útil es qué podría recaudar el Estado si esa renta desapareciera.
 
-**Ajustar por el ciclo con información del futuro.** Un precio de referencia calculado con la serie completa hace parecer imprudentes o sabias decisiones que se tomaron sin conocer esos años.
+**Ajustar por el ciclo con información del futuro.** Un precio de referencia calculado con la serie completa hace que decisiones tomadas sin conocer esos años parezcan imprudentes o sabias según convenga.
 
-**Culturalizar el residuo.** Cuando las variables disponibles no explican una diferencia, es tentador atribuirla a una mentalidad. Un residuo es ignorancia del modelo hasta que se muestre otra cosa.
+**Culturalizar el residuo.** Cuando las variables disponibles no explican una diferencia, tienta atribuirla a una mentalidad. Un residuo es solo ignorancia del modelo hasta que se demuestre otra cosa.
 
-**Elegir el par ganador.** Con suficientes países, siempre hay dos que hacen lucir bien a la teoría favorita. La elección debe preceder a la observación del resultado o declararse exploratoria.
+**Elegir el par ganador.** Con suficientes países siempre hay dos que hacen lucir bien a tu teoría favorita. El par debe elegirse antes de ver el resultado, o declararse exploratorio.
 
-**Tratar la capacidad como bien sin más.** El mismo instrumento que censa para vacunar censa para reclutar o para despojar. El informe debe decir para qué se usó.
+**Tratar la capacidad como un bien sin más.** El mismo instrumento que censa para vacunar censa para reclutar o para despojar. El informe debe decir para qué se usó.
 
 ## ✅ Autoevaluación y rúbrica
 

@@ -57,15 +57,15 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Crecimiento económico moderno.** Aumento sostenido del producto por habitante durante generaciones, acompañado de cambio estructural. *Definición operacional:* tasa de crecimiento del producto por persona positiva y persistente a lo largo de varias décadas, que no se revierte con el crecimiento demográfico, junto a la caída de la participación agrícola en el empleo. *Contraejemplo:* un auge de treinta años impulsado por el precio de un mineral, que se deshace cuando el precio cae y deja la estructura productiva como estaba.
+**Crecimiento económico moderno.** Es un aumento del producto por persona que dura generaciones y viene acompañado de un cambio en cómo se organiza la economía: cada vez menos gente trabaja en el campo y más en fábricas, oficinas y servicios. Se reconoce porque la tasa de crecimiento por habitante es positiva y se mantiene durante varias décadas, sin que el aumento de la población se la coma, y porque cae la participación agrícola en el empleo. No es lo mismo un auge de treinta años impulsado por el precio de un mineral: cuando el precio cae, el auge se deshace y la estructura productiva queda como estaba.
 
-**Presión fiscal.** Ingreso público como proporción del producto. *Definición operacional:* recaudación tributaria del nivel de gobierno especificado dividida por el PIB nominal del mismo año, declarando si incluye contribuciones sociales, ingresos de empresas públicas y gobiernos subnacionales. *Contraejemplo:* comparar la recaudación central de un Estado federal con la recaudación general de uno unitario y concluir que el primero es débil.
+**Presión fiscal.** Es la parte de la economía que el Estado recauda: el ingreso público dividido por el producto. Parece simple y se presta a trampas, porque hay que declarar qué se cuenta (¿solo impuestos o también contribuciones sociales?, ¿empresas públicas?, ¿gobiernos regionales?). Se calcula como la recaudación del nivel de gobierno elegido dividida por el PIB nominal del mismo año. Si comparas la recaudación del gobierno central de un Estado federal con la de todo el sector público de uno unitario, concluirás que el primero es débil sin que lo sea.
 
-**Base gravable legible.** Actividad económica que deja registros utilizables por la administración. *Definición operacional:* proporción del ingreso que pasa por nóminas formales, aduanas, sociedades con contabilidad o sistemas de pago trazables. *Contraejemplo:* un país puede tener ingreso por habitante medio y baja base legible si predomina el empleo informal; atribuir su baja recaudación directa a falta de voluntad política omite el problema de información.
+**Base gravable legible.** Es la parte de la actividad económica que deja papeles que una administración puede leer: nóminas formales, aduanas, empresas con contabilidad, pagos que dejan rastro. Un Estado cobra fácil lo que puede ver. Se mide como la proporción del ingreso que pasa por esos canales. Un país puede tener un ingreso medio razonable y una base legible pequeña si la mayor parte del empleo es informal; atribuir entonces su baja recaudación directa a falta de voluntad política es olvidar que el problema es de información.
 
-**Efecto trinquete.** Elevación persistente del nivel de una variable tras un shock transitorio. *Definición operacional:* la media de la variable en una ventana posterior al shock, excluidos los años de transición, supera la extrapolación de la tendencia previa por más de un margen fijado de antemano. *Contraejemplo:* una serie con tendencia ascendente constante será mayor después de cualquier guerra que antes de ella; comparar medias sin descontar tendencia encuentra trinquetes donde no hay nada.
+**Efecto trinquete.** Es la idea de que, después de un golpe pasajero como una guerra, una variable sube y no vuelve a bajar del todo, igual que un trinquete que solo gira en un sentido. Para detectarlo comparas el promedio de la variable en una ventana posterior al golpe, sin los años de transición, con lo que habría dado la tendencia anterior prolongada, y decides de antemano cuánta diferencia contará. Ese descuento de tendencia es crucial: cualquier serie que crece sola será mayor después de una guerra que antes de ella, y si comparas promedios a secas verás trinquetes donde no hay nada.
 
-**Atraso relativo.** Distancia productiva respecto de la frontera tecnológica en el momento de iniciar la industrialización. *Definición operacional:* razón entre el producto por habitante del país y el de las economías líderes en la fecha de arranque, con la fuente declarada. *Contraejemplo:* llamar atrasada a una economía exportadora de alto ingreso por habitante y escasa manufactura confunde nivel de ingreso con estructura productiva.
+**Atraso relativo.** Es qué tan lejos estaba un país de la frontera tecnológica cuando empezó a industrializarse. Se mide con la razón entre su producto por habitante y el de las economías líderes en la fecha de arranque, citando la fuente. Hay que tener cuidado de no confundirlo con otras cosas: una economía exportadora con alto ingreso por persona y poca manufactura no es «atrasada» en ingreso, aunque sí lo sea en estructura productiva, y confundir esas dos cosas lleva a conclusiones erradas.
 
 ## 📖 Desarrollo
 
@@ -73,7 +73,7 @@ Al finalizar la clase podrás:
 
 La industrialización británica es el caso sobre el que se han escrito más explicaciones rivales, y conviene conocerlas en su versión fuerte. Robert Allen sostiene que la combinación de salarios altos y carbón barato hizo rentable inventar y adoptar máquinas que ahorraban trabajo y consumían energía; en lugares con otros precios relativos, las mismas máquinas no se pagaban (Allen, 2009). La tesis predice un patrón de adopción ordenado por precios de factores. Sus críticos discuten si los salarios relevantes eran tan altos una vez considerada la productividad o la composición de la fuerza de trabajo.
 
-E. A. Wrigley pone el énfasis en la energía: una economía orgánica depende del flujo anual de fotosíntesis y choca con la tierra disponible, mientras que el carbón permite usar un stock acumulado durante millones de años y levanta esa restricción (Wrigley, 2010). Esta explicación da cuenta muy bien de por qué el crecimiento pudo sostenerse y peor de por qué el proceso se inició cuando se inició, dado que el carbón se conocía desde antes. El tema se amplía en [C112](../B15-clima-ecologia-y-energia/C112-energia-y-la-escala-de-las-sociedades.md).
+E. A. Wrigley pone el énfasis en la energía: una economía orgánica (que vive de lo que crece cada año: cosechas, leña, animales) depende del flujo anual de fotosíntesis y choca con la tierra disponible, mientras que el carbón permite usar una reserva acumulada durante millones de años y levanta esa restricción (Wrigley, 2010). Esta explicación da cuenta muy bien de por qué el crecimiento pudo sostenerse y peor de por qué el proceso se inició cuando se inició, dado que el carbón se conocía desde antes. El tema se amplía en [C112](../B15-clima-ecologia-y-energia/C112-energia-y-la-escala-de-las-sociedades.md).
 
 Joel Mokyr defiende que lo distintivo fue la producción y circulación de conocimiento útil, ligada a la Ilustración, a una cultura de artesanos competentes y a instituciones que no bloquearon la innovación (Mokyr, 2009). Su fortaleza es explicar la continuidad de las invenciones; su dificultad, operacionalizar «cultura del conocimiento» de manera independiente del resultado.
 
@@ -113,9 +113,9 @@ flowchart TD
 
 ### Medición: denominadores que se mueven
 
-Toda la discusión usa el PIB como denominador, y el PIB histórico es una reconstrucción. El proyecto Maddison compila y armoniza estimaciones de muchos autores, de calidad muy desigual entre países y periodos (Bolt y van Zanden, 2014). Para el siglo XIX latinoamericano, algunas series dependen de supuestos fuertes sobre agricultura y servicios. Un cociente de recaudación sobre PIB puede moverse diez por ciento por una revisión del denominador sin que ningún gobierno haya hecho nada.
+Toda la discusión usa el PIB (el valor de todo lo producido en un año) como denominador, y el PIB histórico es una reconstrucción. El proyecto Maddison compila y armoniza estimaciones de muchos autores, de calidad muy desigual entre países y periodos (Bolt y van Zanden, 2014). Para el siglo XIX latinoamericano, algunas series dependen de supuestos fuertes sobre agricultura y servicios. Un cociente de recaudación sobre PIB puede moverse diez por ciento por una revisión del denominador sin que ningún gobierno haya hecho nada.
 
-Hay además tres trampas de cobertura. La primera es el nivel de gobierno. La segunda, las empresas públicas y los monopolios fiscales, que pueden sustituir a impuestos. La tercera, los instrumentos que extraen sin llamarse impuestos: inflación, conscripción, tipos de cambio múltiples, controles de precios a productores. En economías con inflación alta, el señoreaje puede ser una fracción relevante de los recursos públicos, y una serie tributaria lo omite.
+Hay además tres trampas de cobertura. La primera es el nivel de gobierno. La segunda, las empresas públicas y los monopolios fiscales, que pueden sustituir a impuestos. La tercera, los instrumentos que extraen sin llamarse impuestos: inflación, conscripción, tipos de cambio múltiples, controles de precios a productores. En economías con inflación alta, el señoreaje (el beneficio de emitir moneda) puede ser una fracción relevante de los recursos públicos, y una serie tributaria lo omite.
 
 Finalmente, el PIB no mide bienestar. La primera industrialización convivió en varios lugares con mortalidad urbana alta, trabajo infantil y degradación ambiental. Un análisis que use producto por habitante como resultado debe acompañarlo, cuando existan, de estatura, esperanza de vida, horas trabajadas o distribución.
 
@@ -129,9 +129,9 @@ La combinación es informativa. Un Estado cuya recaudación crece junto con la i
 
 ### Frontera: atribuir con pocos episodios y muchos países
 
-El problema inferencial de esta literatura es que los grandes shocks fueron comunes. Las dos guerras mundiales y la Depresión golpearon a la vez a casi todos los países con buenos datos, de modo que el número de episodios independientes es mucho menor que el número de país-años. Un panel con cuatro mil observaciones puede contener, en lo que respecta a la pregunta, tres experimentos.
+El problema de esta literatura es que los grandes golpes fueron comunes. Las dos guerras mundiales y la Depresión golpearon a la vez a casi todos los países con buenos datos, de modo que el número de episodios independientes es mucho menor que el número de país-años. Un panel con cuatro mil observaciones puede contener, en lo que respecta a la pregunta, tres experimentos.
 
-Las salidas razonables son de diseño: comparar beligerantes con neutrales similares; explotar diferencias subnacionales en movilización o bajas; usar el calendario de entrada a la guerra cuando fue ajeno a la situación fiscal; y complementar con historia administrativa que documente si el instrumento de cobro nuevo existía antes del shock. Ninguna elimina la confusión por completo. Todas obligan a escribir qué se compara con qué, que es lo que una regresión con efectos fijos de año tiende a ocultar.
+Las salidas razonables son de diseño: comparar beligerantes con neutrales similares; explotar diferencias subnacionales en movilización o bajas; usar el calendario de entrada a la guerra cuando fue ajeno a la situación fiscal; y complementar con historia administrativa que documente si el instrumento de cobro nuevo existía antes del shock. Ninguna elimina la confusión por completo. Todas obligan a escribir qué se compara con qué, que es justo lo que oculta una regresión que descuenta de golpe lo que le pasó a todos los países en el mismo año.
 
 ## 🧮 Ejemplo trabajado
 
@@ -218,17 +218,13 @@ El ajuste, sin embargo, compra su resultado con un supuesto: que la tendencia pr
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que entre fines del siglo XVIII y el XX se produjo un aumento sin precedentes del producto por habitante en un conjunto de economías, acompañado de un aumento grande del tamaño del Estado respecto del producto. La magnitud exacta depende de las series; la dirección y el orden de magnitud, no.
+Hay dos hechos que se pueden dar por firmes. El primero es que, entre fines del siglo XVIII y el XX, un grupo de economías vio crecer el producto por habitante como nunca antes y, a la vez, vio crecer mucho el tamaño del Estado respecto del producto: la magnitud exacta depende de las series, pero la dirección y el orden de magnitud no. El segundo es que las dos guerras mundiales coinciden con saltos en las tasas máximas de los impuestos a la renta y a las herencias en muchos beligerantes, y que buena parte de esos aumentos duró décadas.
 
-**Sostiene con firmeza** que las dos guerras mundiales coinciden con saltos en tasas máximas de impuestos a la renta y a las herencias en muchos beligerantes, y que una parte considerable de esos aumentos persistió durante décadas.
+Más allá de esos hechos, la confianza baja. Hay evidencia comparada seria de que la movilización masiva tuvo un efecto causal sobre la progresividad (que paguen más quienes más tienen) y de que ampliar el sufragio ayudó a expandir la educación pública y el gasto social. Pero son pocos episodios independientes, y la guerra, el sufragio y la organización obrera se movieron juntos, así que es difícil asignar a cada uno su parte.
 
-**Sostiene moderadamente** que la movilización masiva tuvo un efecto causal sobre la progresividad y que la ampliación del sufragio contribuyó a expandir la educación pública y el gasto social. Hay evidencia comparada seria para ambas proposiciones, con pocos episodios independientes y covariación entre guerra, sufragio y organización obrera.
+Sobre el origen de la Revolución Industrial se discute cuánto pesaron los precios de los factores, el carbón, el conocimiento, las instituciones y la coerción colonial, y si esas son explicaciones rivales o eslabones de una misma cadena. También se discute en qué fecha se separaron Europa noroccidental y las regiones avanzadas de Asia. La llamada ley de Wagner, leída como ley, se sostiene mal: el gasto y el ingreso crecen juntos a largo plazo en muchos países, pero con escalones, reversiones y diferencias persistentes entre países de ingreso similar que la versión estructural pura no anticipa.
 
-**Es materia de debate** el origen de la Revolución Industrial: cuánto pesan precios de factores, carbón, conocimiento, instituciones y coerción colonial, y en qué medida son explicaciones rivales o eslabones de una misma cadena. También se discute la fecha de la divergencia entre Europa noroccidental y las regiones avanzadas de Asia.
-
-**Sostiene débilmente** la ley de Wagner leída como ley. El gasto y el ingreso crecen juntos en el largo plazo en muchos países, pero con escalones, reversiones y diferencias persistentes entre países de ingreso similar que la versión estructural pura no anticipa.
-
-**No sostiene** que exista una secuencia obligatoria de industrialización que los países posteriores deban recorrer; que mayor presión fiscal equivalga a mejor Estado; ni que una descomposición contable identifique causas. Tampoco autoriza a leer la guerra como instrumento de desarrollo: que un conflicto haya dejado capacidad recaudatoria en algunos vencedores no compensa ni describe lo que destruyó.
+Y hay cosas que nada de esto autoriza a afirmar: que exista una secuencia obligatoria de industrialización por la que deban pasar los países que llegan después, que mayor presión fiscal equivalga a mejor Estado, o que una descomposición contable identifique causas. Tampoco permite ver la guerra como instrumento de desarrollo: que un conflicto haya dejado capacidad de recaudar en algunos vencedores no compensa ni describe lo que destruyó.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -289,17 +285,17 @@ La descomposición mantiene los demás factores en sus valores observados, pero 
 
 ## ⚠️ Errores frecuentes
 
-**Celebrar o lamentar cifras nominales.** En periodos con inflación, casi todos los agregados baten récords. Deflactar es el primer paso.
+**Celebrar o lamentar cifras nominales.** Cuando hay inflación, casi todos los agregados baten récords solo por eso. Deflactar, es decir, descontar el alza de precios, es el primer paso.
 
-**Confundir reparto contable con causa.** Que la presión fiscal explique un 20 % del logaritmo del cambio no dice por qué cambió la presión fiscal.
+**Confundir reparto contable con causa.** Que el cambio en la presión fiscal «explique» un 20 % del cambio total del gasto es una operación de aritmética; no dice por qué cambió la presión fiscal.
 
-**Comparar coberturas distintas.** Gobierno central contra gobierno general, con o sin seguridad social, produce diferencias de muchos puntos de producto.
+**Comparar coberturas distintas.** Gobierno central contra gobierno general, con o sin seguridad social, produce diferencias de muchos puntos del producto que no tienen nada que ver con la realidad que se quiere comparar.
 
-**Ver trinquetes en tendencias.** Cualquier serie creciente es más alta después que antes. Hay que construir el contrafáctico y, si es posible, observarlo en un caso comparable.
+**Ver trinquetes en tendencias.** Cualquier serie que crece es más alta después que antes. Hay que construir qué habría pasado sin el golpe y, si se puede, observarlo en un caso comparable.
 
-**Leer América Latina como Europa con retraso.** La fiscalidad sobre exportaciones produce secuencias propias, en las que gasto y capacidad pueden separarse.
+**Leer América Latina como Europa con retraso.** Cuando el Estado se financia con impuestos a las exportaciones, la secuencia es otra y el gasto puede separarse de la capacidad.
 
-**Tomar el PIB histórico por dato.** Es una estimación con márgenes. Todo cociente que lo use hereda esos márgenes.
+**Tomar el PIB histórico por dato.** Es una estimación con márgenes de error, y todo cociente que lo use hereda esos márgenes.
 
 ## ✅ Autoevaluación y rúbrica
 

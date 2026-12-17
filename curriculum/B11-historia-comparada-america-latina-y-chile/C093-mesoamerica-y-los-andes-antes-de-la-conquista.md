@@ -35,7 +35,7 @@ Ahora haz la pregunta del árbitro. El folio fue hecho dos décadas después de 
 
 ## 🎯 Propósito
 
-Un folio pintado y una ladera llena de depósitos: con esos dos objetos vas a volver a hacer la pregunta del bloque en un mundo sin caballos ni bueyes, sin transporte sobre ruedas, sin moneda acuñada y, en los Andes, sin una escritura glotográfica reconocida con seguridad. Es tentador describir a mexicas e incas por esa lista de ausencias, como imperios euroasiáticos a los que les faltaron piezas. Aquí se hace lo contrario, porque esas ausencias sirven para algo: te obligan a separar lo que un Estado necesita de lo que los Estados más estudiados casualmente tenían.
+Un folio pintado y una ladera llena de depósitos: con esos dos objetos vas a volver a hacer la pregunta del bloque en un mundo sin caballos ni bueyes, sin transporte sobre ruedas, sin moneda acuñada y, en los Andes, sin una escritura que reproduzca la lengua hablada reconocida con seguridad. Es tentador describir a mexicas e incas por esa lista de ausencias, como imperios euroasiáticos a los que les faltaron piezas. Aquí se hace lo contrario, porque esas ausencias sirven para algo: te obligan a separar lo que un Estado necesita de lo que los Estados más estudiados casualmente tenían.
 
 El problema es **cómo comparar la capacidad de extraer y de mantener el orden entre sistemas que cobraban en cosas distintas**. ¿Cómo pones en la misma tabla tres mantas y noventa días de servicio? Una salida es llevar ambas a jornadas de trabajo por hogar, y vas a hacerlo, incluido el límite que impone cargar alimentos a la espalda. Otra parte del problema son las fuentes: cada cifra tiene que poder decirte quién la produjo, cuándo y con qué pleito en mente.
 
@@ -57,15 +57,15 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Dominio hegemónico y dominio territorial.** Dos polos en el modo de controlar poblaciones conquistadas. *Definición operacional:* el dominio es más hegemónico cuanto más se conservan gobernantes locales, se limita la presencia permanente de personal del centro y se exige sobre todo tributo y alineamiento; es más territorial cuanto más se reorganizan unidades, se instalan funcionarios, guarniciones e infraestructura y se interviene en la producción. *Contraejemplo:* clasificar un imperio entero en un polo, cuando el mismo centro puede gobernar de modo territorial un valle cercano y de modo hegemónico una frontera.
+**Dominio hegemónico y dominio territorial.** Son dos polos en la manera de controlar a poblaciones conquistadas. En el hegemónico, el imperio deja a los gobernantes locales en sus cargos, mantiene poco personal propio en el lugar y exige sobre todo tributo y lealtad. En el territorial reorganiza las unidades, instala funcionarios, guarniciones e infraestructura, e interviene en cómo se produce. Entre ambos hay un continuo, y un mismo centro puede gobernar de modo territorial un valle cercano y de modo hegemónico una frontera, por lo que clasificar un imperio entero en un solo polo es un error frecuente.
 
-**Prestación de trabajo por turnos.** Obligación de aportar trabajo de manera rotativa a una autoridad, conocida en los Andes como *mit'a*. *Definición operacional:* se expresa en trabajadores por unidad doméstica o por grupo, duración del turno y frecuencia, y se distingue quién provee alimento e insumos durante la prestación. *Contraejemplo:* el trabajo recíproco entre hogares de un mismo nivel, sin autoridad que lo exija, es una institución distinta aunque use técnicas parecidas.
+**Prestación de trabajo por turnos.** Es la obligación de aportar trabajo de manera rotativa a una autoridad; en los Andes se conoce como *mit'a*. Imagina que cada familia debe enviar a una persona durante unas semanas al año a trabajar en un campo, un camino o el ejército, y luego otra familia toma su lugar. Se describe con cuántos trabajadores por unidad doméstica o por grupo, cuánto dura el turno y con qué frecuencia, y también quién pone la comida y los insumos durante la prestación. No es lo mismo que el trabajo recíproco entre hogares de igual nivel, donde nadie lo exige desde arriba: usa técnicas parecidas, pero es otra institución.
 
-**Fricción de la distancia.** Pérdida de valor extraíble al trasladar bienes. *Definición operacional:* fracción de la carga que se consume en alimentar a quien la transporta, más el costo de su trabajo, en función de los días de marcha. *Contraejemplo:* aplicar la misma fricción al maíz y a plumas preciosas, cuyo valor por kilogramo difiere en órdenes de magnitud, o a una ruta lacustre en canoa y a una de montaña a pie.
+**Fricción de la distancia.** Es lo que se pierde al llevar bienes de un lugar a otro. Sin animales de carga ni ruedas, el que lleva la carga se come parte de ella en el camino. Se mide como la fracción de la carga que se consume en alimentar a quien la transporta, más el costo de su trabajo, según los días de marcha. No sirve aplicar la misma fricción al maíz y a plumas preciosas, cuyo valor por kilo es muy distinto, ni a una ruta de canoa por un lago y a otra de montaña a pie.
 
-**Fuente colonial mediada.** Testimonio sobre sociedades prehispánicas producido o fijado después de la conquista dentro de instituciones coloniales. *Definición operacional:* se registra autor, informantes, lengua, fecha, destinatario e interés en juego, por ejemplo un litigio por tierras o una tasación de tributo. *Contraejemplo:* descartar toda fuente colonial por mediada es tan poco operacional como creerla; una declaración contraria al interés de quien la hace puede ser evidencia fuerte.
+**Fuente colonial mediada.** Es un testimonio sobre sociedades prehispánicas escrito o fijado después de la conquista, dentro de instituciones coloniales. Hay que preguntarle quién lo escribió, a quiénes oyó, en qué lengua, cuándo, para quién y qué se jugaba, por ejemplo un pleito por tierras o una tasación de tributo. Descartar toda fuente colonial por estar mediada es tan poco útil como creerla entera: una declaración contraria al interés de quien la hace puede ser una evidencia muy fuerte.
 
-**Archipiélago de control.** Patrón en que un grupo o un Estado mantiene personas y derechos en enclaves discontinuos situados en ambientes distintos. *Definición operacional:* se documentan asentamientos dependientes separados de su núcleo por territorio ajeno o no controlado y vinculados por obligaciones y flujos. *Contraejemplo:* un mapa imperial con territorio coloreado de manera continua describe mal un dominio de este tipo y sobrestima la superficie efectivamente gobernada.
+**Archipiélago de control.** Es un patrón en que un grupo o un Estado mantiene personas y derechos en enclaves discontinuos, ubicados en ambientes distintos, como pequeñas islas separadas por territorio ajeno. Se reconoce al documentar asentamientos dependientes apartados de su núcleo y unidos a él por obligaciones y flujos. Un mapa imperial con el territorio pintado de color continuo describe mal este tipo de dominio y sobrestima la superficie realmente gobernada.
 
 ## 📖 Desarrollo
 
@@ -79,7 +79,7 @@ El orden dependía de la expectativa de represalia, de alianzas matrimoniales, d
 
 ### Los Andes: trabajo, almacenamiento y reorganización
 
-El Tawantinsuyu se expandió sobre todo durante el siglo XV y el primer tercio del XVI, desde el Cusco hasta el sur de la actual Colombia por el norte y hasta Chile central por el sur; la cronología de esa expansión está siendo revisada con dataciones radiocarbónicas, que en varias regiones sugieren presencias más tempranas que las derivadas de cronistas. Terence D'Altroy ofrece la síntesis general de referencia (D'Altroy, 2002), y María Rostworowski, una historia atenta a las relaciones de reciprocidad, parentesco y negociación con señores étnicos (Rostworowski, 1988).
+El Tawantinsuyu se expandió sobre todo durante el siglo XV y el primer tercio del XVI, desde el Cusco hasta el sur de la actual Colombia por el norte y hasta Chile central por el sur; la cronología de esa expansión está siendo revisada con dataciones por radiocarbono (que fechan restos orgánicos), que en varias regiones sugieren presencias más tempranas que las derivadas de cronistas. Terence D'Altroy ofrece la síntesis general de referencia (D'Altroy, 2002), y María Rostworowski, una historia atenta a las relaciones de reciprocidad, parentesco y negociación con señores étnicos (Rostworowski, 1988).
 
 La forma característica de extracción fue el trabajo. John Murra mostró que la obligación recaía sobre el trabajo campesino aplicado a tierras del Estado y del culto, al tejido y a servicios rotativos, y que el producto se acumulaba en redes de depósitos que alimentaban ejércitos, cuadrillas, personal y actos de hospitalidad estatal (Murra, 1975). La hospitalidad no era un adorno: quien convoca a trabajar debe dar de comer y de beber, y esa contrapartida formaba parte de lo que hacía aceptable la obligación.
 
@@ -119,15 +119,15 @@ Una regla útil: asignar a cada afirmación el número de archivos independiente
 
 ### Medición: hacia una unidad común
 
-Para comparar, la jornada de trabajo por hogar y año es la unidad menos mala. Las obligaciones en trabajo se convierten casi directamente; las obligaciones en bienes, por el tiempo necesario para producirlos, estimable con arqueología experimental y analogía etnográfica; el transporte, por días de marcha. El resultado tendrá intervalos anchos. Su valor está en hacer visible qué supuesto gobierna la comparación.
+Para comparar, la jornada de trabajo por hogar y año es la unidad menos mala. Las obligaciones en trabajo se convierten casi directamente; las obligaciones en bienes, por el tiempo necesario para producirlos, estimable reproduciendo hoy las técnicas antiguas y comparando con pueblos que las usan; el transporte, por días de marcha. El resultado tendrá intervalos anchos. Su valor está en hacer visible qué supuesto gobierna la comparación.
 
 La población es el otro denominador y el más disputado. Para México central, las estimaciones propuestas para 1519 han variado desde unos pocos millones hasta más de veinte millones; para los Andes, también con factores de varias veces entre propuestas. Cualquier tasa por habitante hereda ese abanico. Por eso conviene trabajar, cuando se pueda, con unidades locales donde una visita o una excavación acote la población, y resistir la multiplicación hacia el imperio entero.
 
 ### Frontera: la sucesión como punto débil
 
-Hay una variable de orden que la contabilidad de jornadas no registra y que resultó decisiva en ambos sistemas: cómo se transmitía el mando. Entre los mexicas, el *tlatoani* era elegido por un grupo restringido dentro del linaje gobernante, y un nuevo gobernante debía con frecuencia demostrar su capacidad en campaña; provincias tributarias podían poner a prueba su autoridad dejando de pagar en el interregno. La obligación hegemónica tenía así que renovarse, en parte, con cada persona.
+Hay una variable de orden que la contabilidad de jornadas no registra y que resultó decisiva en ambos sistemas: cómo se transmitía el mando. Entre los mexicas, el *tlatoani* (el gobernante supremo) era elegido por un grupo restringido dentro del linaje gobernante, y un nuevo gobernante debía con frecuencia demostrar su capacidad en campaña; provincias tributarias podían poner a prueba su autoridad dejando de pagar en el interregno. La obligación hegemónica tenía así que renovarse, en parte, con cada persona.
 
-En los Andes no existía una regla de primogenitura, y la disputa armada entre candidatos era un modo recurrente de resolver la sucesión. Además, el patrimonio de un Inca muerto permanecía vinculado a su grupo de descendientes y al culto de su cuerpo, de manera que cada nuevo gobernante necesitaba construir recursos propios, un arreglo que algunos autores han relacionado con la presión expansiva. La guerra entre Huáscar y Atahualpa, abierta tras la muerte de Huayna Cápac en un contexto de epidemia, dejó al Estado dividido en el momento preciso de la llegada de Pizarro.
+En los Andes no existía una regla de primogenitura (que herede el hijo mayor), y la disputa armada entre candidatos era un modo recurrente de resolver la sucesión. Además, el patrimonio de un Inca muerto permanecía vinculado a su grupo de descendientes y al culto de su cuerpo, de manera que cada nuevo gobernante necesitaba construir recursos propios, un arreglo que algunos autores han relacionado con la presión expansiva. La guerra entre Huáscar y Atahualpa, abierta tras la muerte de Huayna Cápac en un contexto de epidemia, dejó al Estado dividido en el momento preciso de la llegada de Pizarro.
 
 Para la comparación, esto sugiere añadir a la ficha de cada sistema tres campos: quién podía aspirar legítimamente, quién decidía y qué ocurría con la coalición fiscal durante la transición. Son observables, al menos en parte, y permiten formular una hipótesis que conecta este caso con la duración de gobernantes de [C092](../B11-historia-comparada-america-latina-y-chile/C092-el-mundo-islamico-e-ibn-jaldun-puesto-a-prueba.md) y con los golpes de [C106](../B14-guerra-revolucion-y-colapso/C106-golpes-de-estado-y-quiebre-democratico.md): cuanto más dependa la extracción de compromisos personales con el gobernante vigente, mayor debería ser la caída de recursos asociada a una sucesión disputada.
 
@@ -191,15 +191,13 @@ Lee el resultado como lo que es: una consecuencia de cuatro supuestos de valor y
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que el dominio mexica obtenía de poblaciones sometidas flujos regulares de bienes, que el Estado inca movilizaba trabajo campesino a gran escala y mantenía redes de caminos y depósitos, y que en ambas regiones existió una larga historia anterior de Estados, ciudades e imperios sobre la que esos dos se construyeron.
+Hay tres cosas sólidas. El dominio mexica obtenía de las poblaciones sometidas flujos regulares de bienes. El Estado inca movilizaba trabajo campesino a gran escala y mantenía redes de caminos y depósitos. Y en ambas regiones hubo, antes, una larga historia de Estados, ciudades e imperios sobre la que esos dos se levantaron.
 
-**Sostiene moderadamente** que el costo de transporte condicionó la composición espacial del tributo en Mesoamérica y que la producción estatal cercana al lugar de consumo fue una respuesta andina a problemas parecidos. Los mecanismos son sólidos; su peso relativo frente a factores políticos es menos preciso.
+Menos seguro es cuánto explican los mecanismos que propusimos. El costo de transporte condicionó, con buenas razones, la composición del tributo en Mesoamérica según la distancia, y la producción estatal cercana al lugar de consumo fue una respuesta andina a problemas parecidos. Pero cuánto pesó esto frente a factores políticos es menos preciso.
 
-**Es materia de debate** la cronología fina de la expansión inca, el contenido no numérico de los khipus, el grado de centralización efectiva en distintas provincias y la relación entre el Códice Mendoza y el tributo realmente cobrado. Las poblaciones de 1500 siguen disputadas con abanicos muy amplios.
+Siguen en discusión la cronología fina de la expansión inca, el contenido no numérico de los khipus, el grado real de centralización en distintas provincias y la relación entre el Códice Mendoza y el tributo efectivamente cobrado. Las poblaciones de 1500 siguen disputadas con abanicos muy amplios, y por eso cualquier tasa de extracción por habitante para un imperio entero es débil: los cálculos locales pueden hacerse con supuestos explícitos, pero al agregarlos se multiplican las incertidumbres.
 
-**Sostiene de manera limitada** cualquier tasa de extracción por habitante para un imperio entero. Los cálculos locales pueden hacerse con supuestos explícitos; su agregación multiplica incertidumbres.
-
-**No sostiene** la imagen de un Estado inca como economía planificada benevolente sin coerción, ni la de un dominio mexica reducible a terror y sacrificio. Ambas tienen largas genealogías políticas. Tampoco sostiene que la conquista se explique por una inferioridad general de estas sociedades: intervinieron epidemias, alianzas indígenas con los invasores, guerras de sucesión en los Andes, contingencias y diferencias militares específicas. Y no autoriza a hablar de estos pueblos solo en pasado: el náhuatl, el quechua, el aymara y las lenguas mayas los hablan hoy millones de personas.
+Lo que no se sostiene es la imagen de un Estado inca como economía planificada y benevolente sin coerción, ni la de un dominio mexica reducible a terror y sacrificio: ambas tienen largas genealogías políticas. Tampoco que la conquista se explique por una inferioridad general de estas sociedades, porque intervinieron epidemias, alianzas indígenas con los invasores, guerras de sucesión en los Andes, contingencias y diferencias militares específicas. Y no autoriza a hablar de estos pueblos solo en pasado: el náhuatl, el quechua, el aymara y las lenguas mayas los hablan hoy millones de personas.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -260,9 +258,9 @@ La carga neta de Papa sin estacionalidad es unas 29,6 jornadas. Si una fracción
 
 ## ⚠️ Errores frecuentes
 
-**Describir por ausencias.** «Sin rueda, sin hierro, sin escritura» es una lista de lo que tenían otros. La pregunta es qué problemas resolvieron y con qué.
+**Describir por ausencias.** «Sin rueda, sin hierro, sin escritura» es una lista de lo que tenían otros. La pregunta útil es qué problemas resolvieron y con qué.
 
-**Leer el códice como libro de caja.** Una lista normativa pintada tras la conquista no equivale a recaudación efectiva de un año prehispánico.
+**Leer el códice como libro de caja.** Una lista normativa pintada después de la conquista no equivale a la recaudación efectiva de un año prehispánico.
 
 **Colorear el mapa.** Los mapas imperiales de superficie continua sobrestiman el control. Caminos, enclaves y alianzas se representan mejor como redes.
 
@@ -270,7 +268,7 @@ La carga neta de Papa sin estacionalidad es unas 29,6 jornadas. Si una fracción
 
 **Fusionar siglos y regiones.** Mayas del Clásico y mexicas de 1500 están separados por más de medio milenio. «Las culturas precolombinas» no es una unidad de análisis.
 
-**Idealizar o demonizar.** La hospitalidad estatal no anula la coerción y la coerción no anula la hospitalidad. Ambas son parte del mecanismo de orden.
+**Idealizar o demonizar.** La hospitalidad estatal no anula la coerción, y la coerción no anula la hospitalidad. Las dos forman parte del mecanismo de orden.
 
 ## ✅ Autoevaluación y rúbrica
 

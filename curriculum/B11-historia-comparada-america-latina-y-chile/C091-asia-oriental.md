@@ -57,15 +57,15 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Ciclo dinástico.** Esquema que describe los regímenes como secuencias de fundación, consolidación, declive y reemplazo. *Definición operacional:* como hipótesis contrastable, afirma que la probabilidad anual de caída de un régimen aumenta con su edad a través de mecanismos observables antes de la caída. *Contraejemplo:* constatar que todas las dinastías terminadas tuvieron un final precedido por problemas no es evidencia de ciclo, porque todos los regímenes tienen problemas en algún momento.
+**Ciclo dinástico.** Es la imagen de que los regímenes chinos siguen un camino parecido: una casa funda, se consolida, declina y es reemplazada. Dicho así es más un relato que una hipótesis. Para convertirla en algo contrastable hay que afirmar algo más duro: que la probabilidad anual de que un régimen caiga aumenta con su edad, a través de mecanismos que se puedan observar antes de la caída. Ver que todas las dinastías que terminaron tuvieron problemas antes de terminar no prueba nada, porque todos los regímenes tienen problemas en algún momento.
 
-**Riesgo dependiente de la duración.** Propiedad de un proceso en el que la probabilidad de que un episodio termine depende de cuánto lleva durando. *Definición operacional:* se estima la función de riesgo, es decir, la probabilidad de terminar en el año $t$ condicional a haber llegado a él, y se contrasta si es constante. *Contraejemplo:* un régimen con probabilidad de caída del 1 % anual puede durar tres siglos o quince años sin que ninguno de los dos casos revele envejecimiento alguno.
+**Riesgo dependiente de la duración.** Es la propiedad de un proceso en el que la probabilidad de que algo termine depende de cuánto lleva durando. Piensa en una ampolleta que se quema más fácil cuanto más lleva encendida, frente a otra que se quema al azar con la misma probabilidad cada hora. Se estima con la función de riesgo, que da la probabilidad de terminar en el año $t$ habiendo llegado a él, y se revisa si es constante o cambia. Un régimen con 1 % de probabilidad de caer cada año puede durar tres siglos o quince años sin que ninguno de los dos casos muestre envejecimiento.
 
-**Problema de agencia territorial.** Situación en la que quien gobierna delega cobro y orden en agentes con información superior e intereses propios. *Definición operacional:* se especifican qué observa el principal, qué puede hacer el agente sin ser visto y qué sanción o recompensa está disponible. *Contraejemplo:* un funcionario que incumple por falta material de recursos, con conocimiento y aprobación de sus superiores, no plantea un problema de información oculta.
+**Problema de agencia territorial.** Es la dificultad de quien manda cuando delega el cobro y el orden en personas que saben más que él y tienen intereses propios. El emperador no ve lo que cobra el magistrado a semanas de viaje. Para analizarlo se especifica qué observa el centro, qué puede hacer el agente sin que lo vean y qué castigo o recompensa existe. Un funcionario que incumple porque no tiene recursos, con conocimiento y aprobación de sus superiores, no es un caso de información oculta: es otro problema.
 
-**Reclutamiento meritocrático por examen.** Selección de funcionarios mediante pruebas escritas anónimas o semianónimas sobre un currículo definido. *Definición operacional:* se mide la proporción de cargos de cierto rango ocupados por titulados, el origen social de los aprobados y la existencia de vías paralelas como la compra o el privilegio. *Contraejemplo:* un examen formalmente abierto cuya preparación exige diez o veinte años de estudio financiado por un linaje acomodado no equivale a igualdad de acceso.
+**Reclutamiento meritocrático por examen.** Es elegir funcionarios por pruebas escritas, anónimas o casi anónimas, sobre un currículo definido, en vez de por herencia o por influencia. Para evaluar cuánto se cumplía, se mira qué proporción de los cargos de cierto rango ocupaban titulados, de qué origen social eran los aprobados y si existían vías paralelas como comprar el cargo o heredar un privilegio. Que el examen sea formalmente abierto no significa igualdad de acceso: si prepararlo exige diez o veinte años de estudio pagado por un linaje acomodado, la puerta está abierta solo para quienes pueden llegar hasta ella.
 
-**Baja tributación deliberada.** Situación en la que un gobierno recauda menos de lo que su aparato le permitiría, por doctrina o por cálculo político. *Definición operacional:* debe poder mostrarse que existía capacidad de elevar la recaudación en otro momento comparable, o que hay decisiones documentadas de condonar o congelar impuestos en ausencia de resistencia que lo forzara. *Contraejemplo:* una recaudación baja acompañada de intentos fallidos y repetidos de elevarla apunta a incapacidad.
+**Baja tributación deliberada.** Es cuando un gobierno recauda menos de lo que su aparato le permitiría, por doctrina o por cálculo político. Se distingue de la incapacidad con una prueba concreta: debe poder mostrarse que en otro momento comparable sí pudo recaudar más, o que hay decisiones documentadas de perdonar o congelar impuestos sin que una resistencia lo forzara. Si hay intentos repetidos y fallidos de elevar la recaudación, lo que se ve es incapacidad.
 
 ## 📖 Desarrollo
 
@@ -114,13 +114,13 @@ flowchart TD
 
 Separemos las hipótesis. **Periodicidad** significa que los quiebres tienden a ocurrir con un intervalo característico. Las duraciones de las dinastías chinas son muy dispersas: la Qin unificada duró unos quince años y varias casas superaron los dos siglos y medio, además de periodos de fragmentación con regímenes numerosos y breves. No hay algo parecido a un reloj.
 
-**Dependencia de la duración** es una hipótesis más débil e interesante: que los regímenes viejos sean más frágiles. Puede contrastarse con herramientas de supervivencia, pero exige decidir qué cuenta como dinastía, qué como caída, cómo tratar regímenes simultáneos y qué hacer con los muy breves, que a menudo se omiten de las listas. Cada decisión cambia la forma de la función de riesgo. En particular, excluir regímenes efímeros crea la apariencia de que caer pronto es raro.
+**Dependencia de la duración** es una hipótesis más débil e interesante: que los regímenes viejos sean más frágiles. Puede contrastarse con herramientas de análisis de supervivencia (las que estudian cuánto tarda en ocurrir algo), pero exige decidir qué cuenta como dinastía, qué como caída, cómo tratar regímenes simultáneos y qué hacer con los muy breves, que a menudo se omiten de las listas. Cada decisión cambia la forma de la función de riesgo. En particular, excluir regímenes efímeros crea la apariencia de que caer pronto es raro.
 
 **Ciclos endógenos de mediana duración** son la tercera versión: oscilaciones de población, élites y conflicto con retroalimentación, como en la teoría estructural-demográfica ([C043](../B08-teoria-estructural-demografica/C043-teoria-estructural-demografica.md)) y en la formulación de ciclos seculares de Turchin y Sergey Nefedov (Turchin y Nefedov, 2009). Esta versión no predice que cada ciclo termine en cambio de dinastía, lo que la hace más plausible y obliga a medir las variables intermedias en lugar de contar casas reinantes.
 
 ### Clima, fronteras y choques
 
-Una literatura cuantitativa reciente usa la riqueza de registros climáticos y de conflicto. Ying Bai y James Kai-sing Kung estudiaron más de dos milenios y hallaron que los años de sequía se asociaron con más ataques de pueblos nómadas sobre China, un resultado coherente con un mecanismo de escasez en la estepa (Bai y Kung, 2011). El diseño es atractivo porque el clima es plausiblemente exógeno al gobierno chino. Sus puntos débiles son los habituales: la codificación de sequías proviene en parte de registros escritos por una administración que tenía razones para anotar desastres en tiempos turbulentos, y el número de episodios independientes es menor que el de años.
+Una literatura cuantitativa reciente usa la riqueza de registros climáticos y de conflicto. Ying Bai y James Kai-sing Kung estudiaron más de dos milenios y hallaron que los años de sequía se asociaron con más ataques de pueblos nómadas sobre China, un resultado coherente con un mecanismo de escasez en la estepa (Bai y Kung, 2011). El diseño es atractivo porque el clima es plausiblemente exógeno al gobierno chino, es decir, no depende de lo que decida o haga. Sus puntos débiles son los habituales: la codificación de sequías proviene en parte de registros escritos por una administración que tenía razones para anotar desastres en tiempos turbulentos, y el número de episodios independientes es menor que el de años.
 
 La frontera septentrional fue, además, el origen de varias dinastías de conquista y un destino mayor del gasto militar. Una comparación que trate el ciclo como proceso puramente interno omite que parte del «envejecimiento» de un régimen puede ser el fortalecimiento de su vecino.
 
@@ -196,15 +196,13 @@ La tercera línea es la advertencia. Los datos provienen del mundo sin memoria, 
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que Estados chinos sucesivos desarrollaron y adaptaron durante muchos siglos un repertorio de gobierno burocrático —registro, impuesto territorial, cargos rotativos, exámenes, graneros, informes— de alcance excepcional para sociedades preindustriales, y que la recaudación formal por habitante de los Qing tardíos era baja en comparación con la de varios Estados europeos contemporáneos.
+Lo más firme es el repertorio: Estados chinos sucesivos desarrollaron y fueron adaptando durante muchos siglos un modo de gobierno burocrático (registro de hogares y tierras, impuesto territorial, cargos rotativos, exámenes, graneros, informes) de alcance excepcional para sociedades preindustriales. También es firme que la recaudación formal por habitante de los Qing tardíos era baja si se la compara con la de varios Estados europeos de la época.
 
-**Sostiene moderadamente** que los problemas de supervisión de agentes contribuyeron a limitar la recaudación central y que el examen tuvo efectos sobre la lealtad de las élites locales. Para ambos puntos hay historia administrativa detallada y estudios cuantitativos con estrategias de identificación razonables, sobre episodios particulares.
+Sobre por qué, la confianza es moderada. Hay historia administrativa detallada y estudios cuantitativos razonables, sobre episodios concretos, que respaldan que los problemas de supervisar a agentes lejanos ayudaron a limitar la recaudación central y que el examen influyó en la lealtad de las élites locales. Algo parecido vale para la asociación entre sequías y conflicto en la frontera norte, aunque con reservas por el origen de los registros y porque los años sucesivos no son observaciones independientes.
 
-**Sostiene moderadamente** una asociación entre anomalías climáticas y conflicto en la frontera septentrional, con reservas por la procedencia de los registros y por la dependencia temporal de los datos.
+Donde hay disputa es en tres preguntas: cuánto de la baja tributación fue una elección y cuánto una incapacidad, si los niveles de vida de las regiones más avanzadas se quedaron atrás de Europa noroccidental antes o después de 1750, y si existen ciclos de población, élites y conflicto con regularidad suficiente para hablar de un mecanismo común a varias dinastías.
 
-**Es materia de debate** cuánto de la baja tributación fue elección y cuánto incapacidad; si los niveles de vida en las regiones más avanzadas se rezagaron respecto de Europa noroccidental antes o después de 1750; y si existen ciclos endógenos de población, élites y conflicto con regularidad suficiente para hablar de un mecanismo común a varias dinastías.
-
-**No sostiene** un ciclo dinástico periódico. Tampoco sostiene que la continuidad imperial muestre una cultura política inmutable: la historia china incluye transformaciones profundas en tributación, aristocracia, moneda y relación con la estepa. Y no autoriza pronósticos sobre el Estado chino actual por analogía con dinastías pasadas: la semejanza de vocabulario entre una crisis Qing y un problema contemporáneo no es evidencia de que operen los mismos mecanismos ni de que vayan a tener el mismo desenlace.
+Lo que no se sostiene es un ciclo dinástico periódico, como si las dinastías cayeran con intervalo regular. Tampoco que la continuidad imperial muestre una cultura política inmutable: la historia china incluye transformaciones profundas en tributación, aristocracia, moneda y relación con la estepa. Y la evidencia no autoriza pronósticos sobre el Estado chino actual por analogía con dinastías pasadas: que una crisis Qing y un problema contemporáneo compartan vocabulario no prueba que operen los mismos mecanismos ni que terminen igual.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -265,15 +263,15 @@ Sin reforma, el centro obtiene $1\,000(0{,}20-0{,}02d)$. Con reforma obtiene $15
 
 ## ⚠️ Errores frecuentes
 
-**Codificar la moral del compilador.** «Corrupción del último emperador» extraída de la historia oficial de la dinastía siguiente no es una variable independiente.
+**Codificar la moral del compilador.** «Corrupción del último emperador», sacada de la historia oficial escrita por la dinastía siguiente, no es una variable independiente: es el resultado ya contado.
 
-**Contar solo las dinastías famosas.** Omitir regímenes breves y simultáneos altera la función de riesgo y puede fabricar envejecimiento.
+**Contar solo las dinastías famosas.** Omitir los regímenes breves y simultáneos altera la función de riesgo y puede fabricar envejecimiento donde no lo hay.
 
-**Confundir recaudación central con carga.** Los recargos informales pueden ser del mismo orden que el impuesto oficial.
+**Confundir recaudación central con carga.** Los recargos informales pueden ser del mismo orden que el impuesto oficial, y el campesino pagaba ambos.
 
-**Leer dispersión como ciclos.** Un proceso sin memoria produce regímenes largos y cortos. La existencia de ambos no requiere auge y decadencia.
+**Leer dispersión como ciclos.** Un proceso sin memoria también produce regímenes largos y cortos. Que existan ambos no exige auge y decadencia.
 
-**Tratar el examen como meritocracia plena.** La preparación era cara y larga, y existían vías paralelas como la compra de títulos.
+**Tratar el examen como meritocracia plena.** La preparación era larga y costosa, y existían vías paralelas como la compra de títulos.
 
 **Usar China como representante de «Asia».** Chosŏn, Tokugawa y los Estados del sudeste asiático resuelven la pregunta fiscal de maneras distintas.
 

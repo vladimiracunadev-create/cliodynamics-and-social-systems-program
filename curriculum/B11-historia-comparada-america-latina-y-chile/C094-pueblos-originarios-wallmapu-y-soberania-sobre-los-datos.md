@@ -57,15 +57,15 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Wallmapu.** Nombre mapuche para el territorio histórico del pueblo mapuche a ambos lados de la cordillera, Ngulumapu al oeste y Puelmapu al este, con un uso contemporáneo que es a la vez geográfico, histórico y político. *Definición operacional:* en un proyecto de datos, se declara qué delimitación espacial se usa, para qué fecha y según qué fuente. *Contraejemplo:* tratar la región administrativa chilena de La Araucanía como sinónimo de Wallmapu excluye Puelmapu, otros territorios y la diáspora urbana, incluida la gran población mapuche de Santiago.
+**Wallmapu.** Es el nombre mapuche del territorio histórico del pueblo mapuche, a ambos lados de la cordillera: Ngulumapu al oeste y Puelmapu al este. Hoy se usa a la vez como término geográfico, histórico y político. En un proyecto de datos hay que declarar qué delimitación espacial se usa, para qué fecha y según qué fuente. No equivale a la región administrativa de La Araucanía: tratarlas como sinónimos deja fuera Puelmapu, otros territorios y la diáspora urbana, incluida la gran población mapuche de Santiago.
 
-**Soberanía de datos indígenas.** Derecho de los pueblos indígenas a gobernar la recolección, propiedad y aplicación de los datos sobre sus comunidades, territorios y conocimientos. *Definición operacional:* existen mecanismos reconocidos por la propia comunidad o pueblo para aprobar, condicionar y revocar usos, y el proyecto los incorpora antes de recolectar o recombinar datos; el volumen editado por Tahu Kukutai y John Taylor es la referencia central (Kukutai y Taylor, 2016). *Contraejemplo:* informar a una comunidad de los resultados de un estudio ya cerrado es devolución, y no constituye gobernanza.
+**Soberanía de datos indígenas.** Es el derecho de los pueblos indígenas a gobernar cómo se recogen los datos sobre sus comunidades, territorios y conocimientos, de quién son y para qué se usan. La señal de que existe en la práctica es que hay mecanismos reconocidos por la propia comunidad o pueblo para aprobar, condicionar y revocar usos, y que el proyecto los incorpora antes de recolectar o combinar datos; el volumen editado por Tahu Kukutai y John Taylor es la referencia central (Kukutai y Taylor, 2016). Informar a una comunidad de los resultados de un estudio ya cerrado es devolución, y no constituye gobernanza.
 
-**Principios FAIR.** Orientaciones para que los datos científicos sean localizables, accesibles, interoperables y reutilizables (Wilkinson et al., 2016). *Definición operacional:* identificadores persistentes, metadatos ricos, protocolos de acceso definidos, formatos estándar y licencia explícita. *Contraejemplo:* FAIR no exige que todo sea abierto; un conjunto con metadatos públicos y acceso sujeto a autorización puede ser plenamente FAIR.
+**Principios FAIR.** Son orientaciones para que los datos científicos se puedan encontrar, acceder, combinar con otros y reutilizar (en inglés, *findable, accessible, interoperable, reusable*; Wilkinson et al., 2016). En la práctica significan identificadores persistentes, metadatos ricos, protocolos de acceso definidos, formatos estándar y licencia explícita. Un malentendido común es creer que exigen abrirlo todo: un conjunto con metadatos públicos y acceso sujeto a autorización puede ser plenamente FAIR.
 
-**Principios CARE.** Orientaciones complementarias de gobernanza: beneficio colectivo, autoridad para controlar, responsabilidad y ética (Carroll et al., 2020). *Definición operacional:* el protocolo nombra qué beneficio recibe la comunidad, quién ejerce la autoridad de control, ante quién responde el equipo y cómo se evalúan daños a lo largo del ciclo de vida de los datos. *Contraejemplo:* añadir un párrafo de agradecimiento a las comunidades no satisface ninguno de los cuatro.
+**Principios CARE.** Son orientaciones complementarias que ponen el foco en la gobernanza: beneficio colectivo, autoridad para controlar, responsabilidad y ética (Carroll et al., 2020). FAIR mira los datos; CARE mira a las personas a quienes pertenecen. Un protocolo que los aplica nombra qué beneficio recibe la comunidad, quién ejerce el control, ante quién responde el equipo y cómo se evalúan los daños durante toda la vida de los datos. Agregar un párrafo de agradecimiento a las comunidades no satisface ninguno de los cuatro.
 
-**Reidentificación.** Recuperación de la identidad de personas o grupos a partir de datos publicados sin nombres. *Definición operacional:* existe una combinación de atributos publicados, sola o unida a información externa, que singulariza a un individuo o a un grupo pequeño; el criterio de k-anonimato exige que cada combinación sea compartida por al menos $k$ personas (Sweeney, 2002). *Contraejemplo:* borrar nombres y RUT de una tabla que conserva comuna, edad exacta y oficio no la vuelve anónima.
+**Reidentificación.** Es recuperar la identidad de personas o grupos a partir de datos publicados sin nombres. Ocurre cuando una combinación de atributos, sola o cruzada con información externa, singulariza a un individuo o a un grupo pequeño: no hace falta el nombre si solo hay una persona de cierta edad, comuna y oficio. El criterio de k-anonimato exige que cada combinación la compartan al menos $k$ personas (Sweeney, 2002). Borrar nombres y RUT de una tabla que conserva comuna, edad exacta y oficio no la vuelve anónima.
 
 ## 📖 Desarrollo
 
@@ -73,7 +73,7 @@ Al finalizar la clase podrás:
 
 La sociedad mapuche organizó su vida política alrededor de unidades de parentesco y residencia, con autoridades —*lonkos* y otras— cuyo poder dependía de prestigio, redistribución, capacidad oratoria y alianzas, y con niveles de agregación mayores que se activaban para la guerra, la diplomacia o la ceremonia. La pregunta por cómo obtenía recursos quien gobernaba tiene aquí una respuesta reveladora: en gran medida no los obtenía mediante tributo regular. La riqueza se construía con ganado, comercio, trabajo familiar y redes, y debía circular para convertirse en autoridad.
 
-Esa forma política no fue estática. Guillaume Boccara ha estudiado cómo, durante el periodo colonial, la guerra, el comercio y la diplomacia con la monarquía hispánica transformaron identidades y estructuras, en un proceso de etnogénesis en que se consolidó una identidad mapuche amplia (Boccara, 2007). Los parlamentos con autoridades hispanas, el comercio de ganado, sal, textiles y plata y la expansión hacia Puelmapu formaron parte de un orden interétnico que duró generaciones.
+Esa forma política no fue estática. Guillaume Boccara ha estudiado cómo, durante el periodo colonial, la guerra, el comercio y la diplomacia con la monarquía hispánica transformaron identidades y estructuras, en un proceso de etnogénesis (la formación de una identidad colectiva nueva) en que se consolidó una identidad mapuche amplia (Boccara, 2007). Los parlamentos con autoridades hispanas, el comercio de ganado, sal, textiles y plata y la expansión hacia Puelmapu formaron parte de un orden interétnico que duró generaciones.
 
 Historiadores mapuches han insistido en leer ese periodo como historia de un pueblo con soberanía propia y categorías propias. El volumen colectivo de Pablo Marimán, Sergio Caniuqueo, José Millalén y Rodrigo Levil es un hito de esa historiografía (Marimán et al., 2006), y la Comunidad de Historia Mapuche ha desarrollado una crítica sostenida al modo en que la academia chilena ha conceptualizado colonialismo, resistencia y agencia (Nahuelpan et al., 2012). Citar estas obras como fuentes de análisis, y no solo como «voces», es parte del método.
 
@@ -95,7 +95,7 @@ Linda Tuhiwai Smith formuló la crítica general a la investigación como práct
 
 ### Gobernanza: del principio al protocolo
 
-Los principios se vuelven operativos cuando cada fase del proyecto tiene un punto de decisión con un responsable.
+Los principios se vuelven prácticos cuando cada fase del proyecto tiene un punto de decisión con un responsable.
 
 ```mermaid
 flowchart TD
@@ -120,7 +120,7 @@ El marco jurídico acompaña y no sustituye. El Convenio 169 de la Organización
 
 El riesgo de un conjunto de datos tiene al menos cuatro componentes. **Reidentificación individual**: celdas pequeñas, combinaciones raras. **Daño grupal**: una estadística perfectamente anónima puede estigmatizar a todos los miembros de una comunidad nombrada. **Exposición territorial**: ubicaciones de sitios, recursos o reivindicaciones. Y **uso dual**: la posibilidad de que el producto sirva para vigilancia, represión o especulación. El k-anonimato atiende parcialmente al primero y no dice nada de los otros tres.
 
-Conviene evaluar cada componente con la pregunta adversarial: suponiendo que el archivo llega mañana a manos del actor que más podría dañar a estas personas, ¿qué puede hacer con él que no podía hacer ayer? Si la respuesta es «ubicar», «singularizar» o «priorizar para intervención policial», el diseño debe cambiar.
+Conviene evaluar cada componente con una pregunta incómoda: suponiendo que el archivo llega mañana a manos del actor que más podría dañar a estas personas, ¿qué puede hacer con él que no podía hacer ayer? Si la respuesta es «ubicar», «singularizar» o «priorizar para intervención policial», el diseño debe cambiar.
 
 ### Frontera: tensiones que no se disuelven
 
@@ -222,15 +222,13 @@ Ahora rompe la quinta: añade a ese escenario la publicación de `{"La Vega"}` y
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que los Estados chileno y argentino incorporaron el territorio mapuche mediante guerra, ocupación y despojo en la segunda mitad del siglo XIX, con pérdida de la mayor parte de la tierra, muertes, desplazamiento y empobrecimiento, y que instrumentos fiscales, catastrales y jurídicos fueron parte central del proceso.
+Hay dos bases firmes. La primera es histórica: los Estados chileno y argentino incorporaron el territorio mapuche mediante guerra, ocupación y despojo en la segunda mitad del siglo XIX, con pérdida de la mayor parte de la tierra, muertes, desplazamiento y empobrecimiento, y los instrumentos fiscales, catastrales y jurídicos fueron parte central del proceso. La segunda es técnica: las cifras de población indígena son muy sensibles a cómo se pregunta y al contexto de autoidentificación, y combinar tablas agregadas puede revelar valores que se habían suprimido, un resultado bien establecido en el control de divulgación estadística.
 
-**Sostiene con firmeza** que las cifras de población indígena son muy sensibles a la forma de preguntar y al contexto de autoidentificación, y que la combinación de tablas agregadas puede revelar valores suprimidos. Lo segundo es un resultado técnico bien establecido en control de divulgación estadística.
+Con menos seguridad se puede decir que los procesos de gobernanza indígena de datos mejoran la pertinencia de las preguntas y reducen ciertos daños. Hay experiencias documentadas en Aotearoa Nueva Zelanda, Canadá, Australia y otros lugares, pero la evaluación sistemática de sus resultados es todavía limitada y los contextos latinoamericanos son distintos.
 
-**Sostiene moderadamente** que los procesos de gobernanza indígena de datos mejoran la pertinencia de las preguntas y reducen ciertos daños. Hay experiencias documentadas en Aotearoa Nueva Zelanda, Canadá, Australia y otros lugares; la evaluación sistemática de sus resultados es todavía limitada y los contextos latinoamericanos difieren.
+Se discute la relación causal entre patrones específicos de despojo histórico y conflictos actuales, hasta dónde llega el control comunitario sobre las conclusiones de una investigación, cómo determinar una representación legítima y cómo aplicar los principios a archivos históricos públicos producidos por el Estado.
 
-**Es materia de debate** la relación causal entre patrones específicos de despojo histórico y conflictos contemporáneos; el alcance del control comunitario sobre conclusiones de investigación; el modo de determinar representación legítima; y la aplicación de los principios a archivos históricos públicos producidos por el Estado.
-
-**No sostiene** que la investigación cuantitativa sobre pueblos indígenas sea ilegítima en sí misma: organizaciones indígenas la producen y la exigen. No sostiene que el anonimato estadístico equivalga a ausencia de daño. No sostiene que un modelo cliodinámico pueda o deba pronosticar movilización o violencia de comunidades concretas. Y no sostiene que la existencia de violencia contemporánea en el territorio se explique por una disposición del pueblo mapuche: esa frase convierte el resultado de una historia política en un atributo de las personas.
+Y hay cosas que la evidencia no permite decir. Que la investigación cuantitativa sobre pueblos indígenas sea ilegítima en sí misma: organizaciones indígenas la producen y la exigen. Que el anonimato estadístico equivalga a ausencia de daño. Que un modelo cliodinámico pueda o deba pronosticar movilización o violencia de comunidades concretas. Y que la violencia actual en el territorio se explique por una disposición del pueblo mapuche: esa frase convierte el resultado de una historia política en un atributo de las personas.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -291,17 +289,17 @@ Con las cuatro primeras, no: la suma de la primera y la tercera es igual a la su
 
 ## ⚠️ Errores frecuentes
 
-**Hablar de un pueblo vivo en pasado.** «Los mapuches eran» aplicado a instituciones, lengua o espiritualidad vigentes reproduce la narrativa de desaparición.
+**Hablar de un pueblo vivo en pasado.** Decir «los mapuches eran» sobre instituciones, lengua o espiritualidad vigentes reproduce la narrativa de la desaparición.
 
-**Tomar la categoría estatal por la realidad.** Reducción, comunidad registrada e indígena censado son productos administrativos. Deben codificarse como tales.
+**Tomar la categoría estatal por la realidad.** Reducción, comunidad registrada o indígena censado son productos administrativos y deben codificarse como tales.
 
-**Confundir público con utilizable.** Que un dato esté en internet o en un archivo estatal no resuelve qué ocurre al recombinarlo y georreferenciarlo.
+**Confundir público con utilizable.** Que un dato esté en internet o en un archivo estatal no responde qué pasa cuando se lo recombina y se lo ubica en un mapa.
 
-**Confundir anónimo con inocuo.** Una estadística sin individuos identificables puede estigmatizar a una comunidad entera o servir para focalizar coerción.
+**Confundir anónimo con inocuo.** Una estadística sin individuos identificables puede estigmatizar a una comunidad entera o servir para dirigir la coerción.
 
-**Consultar al final.** Si la pregunta, las variables y el financiamiento ya están cerrados, lo que se ofrece a la comunidad es elegir el color del informe.
+**Consultar al final.** Si la pregunta, las variables y el financiamiento ya están cerrados, lo que se le ofrece a la comunidad es elegir el color del informe.
 
-**Elegir al interlocutor conveniente.** Obtener la firma de quien estaba dispuesto a darla no establece autoridad colectiva.
+**Elegir al interlocutor conveniente.** Obtener la firma de quien estaba dispuesto a darla no establece una autoridad colectiva.
 
 ## ✅ Autoevaluación y rúbrica
 
