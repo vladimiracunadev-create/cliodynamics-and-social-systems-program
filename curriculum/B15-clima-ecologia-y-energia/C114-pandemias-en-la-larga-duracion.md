@@ -27,7 +27,7 @@
 
 ¿Cuánta gente murió en Chile por la pandemia de influenza de 1918? La pregunta parece de consulta y es de investigación. Los certificados de defunción atribuían causas con criterios inestables, muchas personas morían sin atención médica, la influenza se confundía con neumonías y bronquitis y, en esos mismos años, circulaban otras enfermedades graves, entre ellas el tifus exantemático. Contar muertes «por influenza» según el registro subestimaría de manera desconocida.
 
-La salida metodológica es contar de otro modo: comparar las muertes observadas con las que cabría esperar en ausencia de la pandemia. Gerardo Chowell y coautores hicieron ese ejercicio con estadísticas vitales chilenas, complementadas con certificados individuales de defunción de Concepción y con prensa de la época. Encontraron que la pandemia se desplegó en varias oleadas entre 1918 y 1921, con un máximo de exceso de muertes hacia mediados de 1919, es decir, más tarde que en buena parte de Europa y de Estados Unidos; estimaron un exceso de mortalidad nacional cercano al 0,9 % de la población, con diferencias muy grandes entre provincias, del orden de diez veces (Chowell et al., 2014).
+La salida metodológica es contar de otro modo, y es la que ordena toda la clase: comparar las muertes observadas con las que cabría esperar en ausencia de la pandemia. Gerardo Chowell y coautores hicieron ese ejercicio con estadísticas vitales chilenas, complementadas con certificados individuales de defunción de Concepción y con prensa de la época. Encontraron que la pandemia se desplegó en varias oleadas entre 1918 y 1921, con un máximo de exceso de muertes hacia mediados de 1919, es decir, más tarde que en buena parte de Europa y de Estados Unidos; estimaron un exceso de mortalidad nacional cercano al 0,9 % de la población, con diferencias muy grandes entre provincias, del orden de diez veces (Chowell et al., 2014).
 
 Cada uno de esos resultados plantea preguntas históricas. ¿Por qué el máximo llegó tarde? ¿Qué explica una variación provincial de ese tamaño: densidad, clima, pobreza, conectividad por ferrocarril y cabotaje, calidad del registro? ¿Cuánto del exceso atribuido a la influenza corresponde a otras crisis simultáneas, incluida la que vivía la economía salitrera tras el fin de la Primera Guerra Mundial?
 
@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Exceso de mortalidad.** Es la diferencia entre las muertes observadas en un periodo y las esperadas en ausencia del evento. *Definición operacional:* se especifica un modelo de línea base con años de referencia, tendencia y estacionalidad, y se resta su predicción de lo observado. *Contraejemplo:* comparar las muertes de 1919 con las de 1918, año ya afectado por la pandemia, produce una línea base contaminada.
+**Exceso de mortalidad.** Es la diferencia entre las personas que murieron durante una crisis y las que habrían muerto en esos mismos meses si la crisis no hubiera ocurrido. Se evita así depender de qué causa anotó cada registro: se construye una línea base con los años de referencia, la tendencia y las estaciones del año, y se resta de lo observado. Toda la dificultad está en esa línea base. Comparar las muertes de 1919 con las de 1918, que ya fue un año afectado por la pandemia, produce una línea contaminada y un exceso que se ve más pequeño de lo que fue.
 
-**Letalidad, tasa de ataque y mortalidad poblacional.** Son tres cocientes distintos. *Definición operacional:* la letalidad es muertes sobre infectados; la tasa de ataque, infectados sobre población; la mortalidad poblacional es su producto, muertes sobre población. *Contraejemplo:* afirmar que una enfermedad «mató al 30 %» sin decir si de los enfermos o de los habitantes puede errar la magnitud en un factor de varias veces.
+**Letalidad, tasa de ataque y mortalidad poblacional.** Son tres cocientes distintos que suelen confundirse. La letalidad responde a cuántos de los que se enfermaron murieron: muertes sobre infectados. La tasa de ataque, a cuántos de los habitantes se infectaron: infectados sobre población. Y la mortalidad poblacional, a cuántos de los habitantes murieron, que es el producto de las dos anteriores: muertes sobre población. Si alguien dice que una enfermedad «mató al 30 %» sin aclarar de los enfermos o de los habitantes, la magnitud puede variar varias veces.
 
-**Número reproductivo básico.** Es el número medio de infecciones secundarias que produce un caso en una población enteramente susceptible, denotado $R_0$. *Definición operacional:* en el modelo SIR simple, $R_0=\beta/\gamma$, con $\beta$ la tasa de transmisión y $\gamma$ la de recuperación. *Contraejemplo:* no es una constante del patógeno; depende de contactos, vivienda, movilidad y conducta, de modo que la misma enfermedad tiene $R_0$ distinto en un campamento minero y en estancias dispersas.
+**Número reproductivo básico.** Es el número de personas que, en promedio, contagia un enfermo cuando nadie a su alrededor ha tenido la enfermedad antes. Se escribe $R_0$. Si es mayor que 1, la epidemia crece; si es menor, se apaga sola. En el modelo SIR simple vale $R_0=\beta/\gamma$, el cociente entre la tasa de transmisión y la de recuperación. No es una constante del microbio: depende de los contactos, de la vivienda, de los viajes y de la conducta, así que la misma enfermedad tiene un $R_0$ distinto en un campamento minero y en estancias dispersas.
 
-**Epidemia en suelo virgen.** Es la introducción de un patógeno en una población sin inmunidad adquirida previa. *Definición operacional:* la fracción susceptible inicial es cercana a uno en todos los grupos de edad, lo que se infiere de la ausencia de circulación anterior. *Contraejemplo:* una mortalidad catastrófica en una población sometida a trabajo forzado y desplazamiento no queda explicada por la sola falta de inmunidad, aunque esta exista.
+**Epidemia en suelo virgen.** Se dice así cuando un patógeno llega a una población en que prácticamente nadie, de ninguna edad, lo había enfrentado antes y, por lo tanto, nadie tiene defensas adquiridas. Se infiere de que no hay noticia de circulación anterior. Es una condición inmunológica, y no una explicación completa: una mortalidad catastrófica en gente sometida a trabajo forzado y desplazamiento no queda explicada por la falta de inmunidad, aunque esta exista.
 
-**Sesgo de reporte en crisis.** Es la variación de la probabilidad de registrar una muerte causada por la propia crisis. *Definición operacional:* durante el evento cambian la disponibilidad de registradores, párrocos o funcionarios, o los incentivos para informar. *Contraejemplo:* un descuido administrativo constante en el tiempo subestima el nivel de mortalidad, pero no distorsiona del mismo modo la comparación entre años.
+**Sesgo de reporte en crisis.** Es la alteración, causada por la propia crisis, de la probabilidad de que una muerte quede anotada. Cuando muere el párroco, huyen los funcionarios o se entierra de prisa en fosas comunes, faltan los registros justo donde más se necesitan. No es lo mismo que un descuido administrativo constante en el tiempo: ese subestima el nivel de mortalidad, pero no distorsiona del mismo modo la comparación entre años, y la comparación es lo que importa.
 
-**Efecto de desplazamiento o cosecha.** Es la disminución de la mortalidad después de un pico porque parte de quienes murieron habría fallecido poco más tarde. *Definición operacional:* tras el exceso aparece un periodo con muertes por debajo de la línea base. *Contraejemplo:* si el evento mata sobre todo a adultos jóvenes sanos, el desplazamiento de corto plazo será pequeño.
+**Efecto de desplazamiento o cosecha.** Es la baja de la mortalidad después de un pico, porque parte de quienes murieron habría fallecido poco después de todos modos: personas muy ancianas o muy enfermas. Se reconoce por un periodo con muertes por debajo de la línea base tras el exceso. Si el evento mata sobre todo a adultos jóvenes y sanos, el desplazamiento de corto plazo será pequeño, y por eso la forma del rebote dice algo sobre a quién mató la crisis.
 
 ## 📖 Desarrollo
 
@@ -75,17 +75,17 @@ Al finalizar la clase podrás:
 
 Que las epidemias cambian la historia lo sabían ya los cronistas. Su incorporación como factor explicativo general de la historia mundial debe mucho a William McNeill, quien propuso leer la expansión y contracción de civilizaciones a la luz de dos parasitismos: el de los microorganismos sobre los cuerpos y el de gobernantes y guerreros sobre los productores (McNeill, 1976). El libro abrió un programa fértil y estableció también un riesgo, el de la explicación epidemiológica que crece hasta ocupar el lugar de todas las demás.
 
-En las últimas décadas el campo se ha transformado por dos lados. La paleogenética ha permitido identificar patógenos en restos humanos, confirmando por ejemplo la presencia de *Yersinia pestis* en enterramientos asociados a la primera y la segunda pandemias de peste. Y la historia económica y la demografía han construido series que permiten poner a prueba afirmaciones antes sostenidas con testimonios. El resultado combinado ha reforzado algunas narrativas y debilitado seriamente otras.
+En las últimas décadas el campo se ha transformado por dos lados. La paleogenética, que lee el ADN antiguo, ha permitido identificar patógenos en restos humanos, confirmando por ejemplo la presencia de *Yersinia pestis* en enterramientos asociados a la primera y la segunda pandemias de peste. Y la historia económica y la demografía han construido series que permiten poner a prueba afirmaciones antes sostenidas con testimonios. El resultado combinado ha reforzado algunas narrativas y debilitado seriamente otras.
 
 ### La dinámica mínima: qué se sigue del contagio por sí solo
 
-Antes de buscar causas sociales de la forma de una epidemia conviene saber qué forma tendría sin ellas. El modelo compartimental de William Kermack y Anderson McKendrick divide la población en susceptibles $S$, infectados $I$ y removidos $R$ (Kermack y McKendrick, 1927). En su versión elemental, con fracciones de la población,
+Antes de buscar causas sociales de la forma de una epidemia conviene saber qué forma tendría sin ellas. El modelo compartimental de William Kermack y Anderson McKendrick divide la población en susceptibles $S$, infectados $I$ y removidos $R$ (Kermack y McKendrick, 1927). En su versión elemental, con fracciones de la población (los puntos sobre las letras indican cuánto cambia cada grupo en un instante),
 
 $$
 \dot S=-\beta SI,\qquad \dot I=\beta SI-\gamma I,\qquad \dot R=\gamma I.
 $$
 
-De aquí se siguen tres resultados con valor histórico. Primero, la epidemia crece mientras $\beta S/\gamma>1$ y empieza a declinar cuando los susceptibles caen por debajo de $1/R_0$, **sin que nadie haya hecho nada**. Un cronista que atribuya el fin del brote a la procesión del domingo puede estar fechando bien y explicando mal. Segundo, la epidemia termina antes de infectar a todos: el tamaño final $z$ satisface
+De aquí se siguen tres resultados con valor histórico, y los tres sorprenden a quien cree que una epidemia solo termina por una causa externa. Primero, la epidemia crece mientras $\beta S/\gamma>1$ y empieza a declinar cuando los susceptibles caen por debajo de $1/R_0$, **sin que nadie haya hecho nada**. Un cronista que atribuya el fin del brote a la procesión del domingo puede estar fechando bien y explicando mal. Segundo, la epidemia termina antes de infectar a todos: el tamaño final $z$ satisface
 
 $$
 z=1-e^{-R_0 z},
@@ -93,7 +93,7 @@ $$
 
 de modo que con $R_0=2$ se infecta alrededor del 80 % y queda un 20 % que nunca enfermó, sin necesidad de virtud ni de inmunidad especial. Tercero, la heterogeneidad en contactos tiende a reducir el tamaño final respecto de una población homogénea con el mismo $R_0$ inicial, porque los más conectados se infectan primero y salen de circulación.
 
-El modelo es deliberadamente pobre. No tiene reservorios animales ni vectores, que son esenciales para la peste; no tiene edad, ni espacio, ni conducta. Su función aquí es de modelo nulo en el sentido de [C055](../B10-agentes-redes-e-inteligencia-artificial/C055-modelos-basados-en-agentes.md).
+El modelo es deliberadamente pobre. No tiene reservorios animales ni vectores, que son esenciales para la peste; no tiene edad, ni espacio, ni conducta. Su función aquí es de modelo nulo, es decir, de punto de partida con el que comparar para saber qué hay que explicar de más, en el sentido de [C055](../B10-agentes-redes-e-inteligencia-artificial/C055-modelos-basados-en-agentes.md).
 
 ### Tres casos en tensión
 
@@ -107,7 +107,7 @@ El tercero son las **epidemias americanas** posteriores a 1492: viruela, sarampi
 
 ¿Qué debería ocurrir después de una mortalidad grande? La predicción maltusiana elemental es nítida: menos trabajadores sobre la misma tierra elevan el producto marginal del trabajo, de modo que suben los salarios y caen las rentas, hasta que la población se recupere. La síntesis de Remi Jedwab, Noel Johnson y Mark Koyama sobre la Peste Negra muestra que la historia es más complicada: efectos negativos en el corto plazo, aumentos de ingreso por persona en varias regiones después, y trayectorias de largo plazo que dependieron de instituciones, geografía y capacidad de coordinación de propietarios y trabajadores (Jedwab, Johnson y Koyama, 2022).
 
-El contraste clásico es entre regiones donde la escasez de brazos coincidió con la erosión de la servidumbre y regiones donde los señores respondieron endureciendo las obligaciones. El mismo cambio en la razón tierra-trabajo aumenta el valor de coaccionar a un trabajador y aumenta su poder de negociación; cuál efecto domina depende de si puede irse.
+El contraste clásico es entre regiones donde la escasez de brazos coincidió con la erosión de la servidumbre y regiones donde los señores respondieron endureciendo las obligaciones. El mismo cambio en la razón entre tierra y trabajadores hace más valioso coaccionar a un trabajador y, a la vez, le da más poder para negociar; cuál efecto domina depende de si puede irse.
 
 ```mermaid
 flowchart TD
@@ -223,15 +223,13 @@ Hay dos lecciones para la lectura de fuentes. Una cifra de mortalidad obtenida e
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que la Peste Negra causó una mortalidad enorme en gran parte de Europa occidental y del Mediterráneo, que las epidemias fueron un componente mayor del colapso demográfico indígena en América y que la pandemia de 1918-1921 produjo un exceso de mortalidad considerable en Chile.
+Hay tres afirmaciones de las que se puede estar seguro. La Peste Negra produjo una mortalidad enorme en buena parte de Europa occidental y del Mediterráneo. Las epidemias fueron un componente mayor del colapso demográfico indígena en América. Y la pandemia de 1918-1921 causó en Chile un exceso de mortalidad considerable.
 
-**Sostiene moderadamente** que grandes mortalidades elevaron en varios contextos el valor del trabajo y tuvieron efectos sobre salarios, uso del suelo y relaciones laborales. La dirección y persistencia de esos efectos dependió de condiciones institucionales, y las series salariales antiguas tienen problemas propios.
+Menos firme es lo que vino después. En varios contextos, grandes mortalidades elevaron el valor del trabajo y tuvieron efectos sobre los salarios, el uso del suelo y las relaciones laborales, pero la dirección y la duración de esos efectos dependieron de las instituciones, y las series salariales antiguas tienen problemas propios.
 
-**Es materia de debate** la magnitud y las consecuencias de la peste de Justiniano; la distribución regional de la mortalidad de la Peste Negra; el peso relativo de enfermedad y de dominación colonial en distintas regiones americanas; y las tesis que conectan pandemias con trayectorias de crecimiento o de desigualdad de varios siglos.
+Siguen en disputa la magnitud y las consecuencias de la peste de Justiniano; cómo se repartió la mortalidad de la Peste Negra entre regiones; cuánto pesaron la enfermedad y la dominación colonial en distintas regiones americanas; y las tesis que conectan pandemias con trayectorias de crecimiento o de desigualdad de varios siglos. La base es débil para muchas cifras puntuales de mortalidad anteriores a la estadística, sobre todo cuando se expresan como porcentajes de poblaciones imperiales o continentales cuyo tamaño inicial también se desconoce.
 
-**Es débil** la base para muchas cifras puntuales de mortalidad en pandemias anteriores a la estadística, en particular cuando se expresan como porcentajes de poblaciones imperiales o continentales cuyo tamaño inicial también se desconoce.
-
-**No sostiene** que una pandemia produzca por sí misma igualdad, libertad o crecimiento; que la catástrofe americana fuera un accidente biológico sin responsables; que el fin de un brote pruebe la eficacia de la medida tomada en su máximo; ni que episodios históricos permitan pronosticar las consecuencias políticas de una pandemia actual.
+Hay conclusiones que no se desprenden de nada de esto. Una pandemia no produce por sí misma igualdad, libertad o crecimiento. La catástrofe americana no fue un accidente biológico sin responsables. Que un brote termine no prueba que la medida tomada en su punto máximo haya sido eficaz. Y los episodios históricos no permiten pronosticar las consecuencias políticas de una pandemia actual.
 
 ## 🌎 Desde Chile y América Latina
 

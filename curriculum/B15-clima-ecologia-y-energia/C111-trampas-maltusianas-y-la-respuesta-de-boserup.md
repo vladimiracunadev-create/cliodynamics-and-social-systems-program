@@ -59,23 +59,23 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Rendimientos decrecientes.** Es la propiedad por la cual añadir unidades sucesivas de un factor, manteniendo fijos los demás, aumenta el producto cada vez menos. *Definición operacional:* el producto marginal del trabajo disminuye con el número de trabajadores para una superficie y una técnica dadas. *Contraejemplo:* si el aumento de trabajadores viene acompañado de la apertura de tierra nueva de igual calidad, el producto por persona puede mantenerse y no se ha observado nada sobre rendimientos.
+**Rendimientos decrecientes.** Cada trabajador adicional sobre la misma tierra y con la misma técnica añade menos cosecha que el anterior. Piensa en un huerto de una cuadra: el primer par de manos lo siembra y lo riega, el décimo apenas encuentra qué hacer. En términos técnicos, el producto marginal del trabajo cae a medida que crece el número de trabajadores. Se confunde con la simple falta de tierra, y no es lo mismo: si los trabajadores nuevos vienen con tierra nueva de igual calidad, el producto por persona se mantiene y no hemos observado ningún rendimiento decreciente.
 
-**Trampa maltusiana.** Es la dinámica en que las mejoras del ingreso por persona inducen crecimiento demográfico que las elimina. *Definición operacional:* existen dos relaciones, ingreso decreciente en la población y crecimiento demográfico creciente en el ingreso, cuya combinación produce un ingreso de estado estacionario independiente del nivel técnico. *Contraejemplo:* una sociedad pobre no está por ello en una trampa maltusiana; puede ser pobre por extracción tributaria con fecundidad insensible al ingreso.
+**Trampa maltusiana.** Es la situación en que cada mejora del bienestar se gasta en tener más gente y el bienestar vuelve donde estaba. Necesita dos ingredientes: que el ingreso por persona baje cuando hay más población sobre la misma tierra, y que la población crezca cuando el ingreso sube. Combinados, el ingreso de largo plazo queda fijo, sea cual sea el nivel técnico. Hay que distinguirla de la pobreza a secas. Una sociedad pobre no está por eso en una trampa; puede serlo porque un tributo pesado le quita el excedente, con una fecundidad que ni siquiera reacciona al ingreso.
 
-**Frenos positivos y preventivos.** Son las dos vías por las que la población se ajusta. *Definición operacional:* los positivos actúan elevando la mortalidad (hambre, enfermedad) y los preventivos, reduciendo la natalidad (matrimonio tardío, celibato, control de la fecundidad). *Contraejemplo:* una caída de población por deportación militar no es ninguno de los dos, porque no está inducida por el ingreso per cápita.
+**Frenos positivos y preventivos.** Son las dos maneras en que, según Malthus, la población vuelve a ajustarse a los alimentos. Los frenos positivos suben la mortalidad: hambre, enfermedad, guerra. Los preventivos bajan la natalidad: casarse más tarde, el celibato, el control de la fecundidad. Cuando una población pierde habitantes por una deportación militar no estamos ante ninguno de los dos, porque esa pérdida no la causó un ingreso bajo.
 
-**Intensificación inducida.** Es la adopción de técnicas que aumentan el producto por unidad de superficie en respuesta a la escasez relativa de tierra. *Definición operacional:* disminuye el periodo de barbecho o aumenta la inversión por hectárea tras un aumento de la densidad, controlando por cambios de precios o de disponibilidad técnica. *Contraejemplo:* la adopción de un cultivo nuevo traído por el comercio, que se difunde también en regiones de baja densidad, es cambio técnico sin ser inducido por presión.
+**Intensificación inducida.** Es hacer producir más a cada hectárea porque ya no sobra tierra. Se reconoce porque el barbecho (los años de descanso del suelo) se acorta o porque aumenta la inversión por hectárea, en acequias, abonos o terrazas, después de que la densidad creció. La palabra clave es «inducida»: no basta con que la técnica cambie. Si un cultivo nuevo llega por el comercio y se difunde también donde casi no hay gente, hay cambio técnico, pero ninguna presión lo empujó.
 
-**Productividad de la tierra y del trabajo.** Son dos cocientes distintos. *Definición operacional:* la primera es producto por hectárea y año, incluidos en el denominador los años de barbecho; la segunda es producto por hora trabajada. *Contraejemplo:* informar que el rendimiento por hectárea se duplicó no dice que los campesinos vivieran mejor, porque las horas pudieron triplicarse.
+**Productividad de la tierra y del trabajo.** Son dos cocientes distintos y la clase depende de no mezclarlos. La productividad de la tierra es el producto por hectárea y año (contando en el denominador los años de barbecho). La del trabajo es el producto por hora trabajada. Si alguien informa que el rendimiento por hectárea se duplicó, todavía no sabemos si los campesinos vivían mejor: las horas pudieron triplicarse.
 
-**Capacidad de carga.** Es la población que un territorio puede sostener de manera persistente con una técnica, un régimen de consumo y un acceso al exterior dados. *Definición operacional:* se calcula dividiendo el producto sostenible por el consumo por persona, declarando los tres condicionantes. *Contraejemplo:* atribuir a un valle «una capacidad de 20.000 habitantes» sin decir técnica ni comercio convierte una variable en una constante natural.
+**Capacidad de carga.** Es cuánta gente puede sostener un territorio de manera duradera, dados una técnica, un nivel de consumo y un acceso al exterior. Se estima dividiendo el producto sostenible por lo que consume una persona, y hay que decir en voz alta los tres condicionantes. Decir que un valle «tiene capacidad para 20.000 habitantes», sin técnica ni comercio, convierte una variable en una constante de la naturaleza.
 
 ## 📖 Desarrollo
 
 ### Origen intelectual: el argumento de 1798
 
-Malthus publicó la primera versión de su *Ensayo* en 1798, de manera anónima, en polémica con autores que confiaban en una mejora ilimitada de la sociedad. El argumento descansa en dos postulados (el alimento es necesario y la pasión entre los sexos es constante) y en una asimetría: la población puede crecer de manera geométrica, mientras que la producción de alimentos sobre una tierra limitada crecería, en el mejor de los casos, de manera aritmética (Malthus, 1798). En ediciones posteriores amplió la evidencia y dio más espacio a los frenos preventivos, en particular al retraso del matrimonio.
+Malthus publicó la primera versión de su *Ensayo* en 1798, de manera anónima, en polémica con autores que confiaban en una mejora ilimitada de la sociedad. El argumento descansa en dos postulados (el alimento es necesario y la pasión entre los sexos es constante) y en una asimetría: la población puede crecer de manera geométrica, mientras que la producción de alimentos sobre una tierra limitada crecería, en el mejor de los casos, de manera aritmética (geométrica quiere decir que se multiplica por un factor cada periodo, 2, 4, 8, 16; aritmética, que se suma una cantidad fija, 2, 4, 6, 8) (Malthus, 1798). En ediciones posteriores amplió la evidencia y dio más espacio a los frenos preventivos, en particular al retraso del matrimonio.
 
 Conviene leer el argumento en su versión fuerte, que es dinámica y no una profecía de hambre permanente. Malthus no niega que la producción aumente. Sostiene que, si la fecundidad o la supervivencia responden al bienestar, cualquier aumento de la producción será absorbido por más personas, de modo que el nivel de vida de la mayoría tiende a volver a un nivel modesto. La predicción característica es, entonces, extraña: en una economía maltusiana, una mejora técnica se ve en la *densidad de población* y no se ve, a largo plazo, en el *salario*.
 
@@ -89,7 +89,7 @@ $$
 
 con $0<\alpha<1$, $\gamma>0$ e $\bar y$ el ingreso al cual la población se reproduce exactamente. Es un modelo didáctico: no pretende ser la formulación de Malthus, que no escribió estas ecuaciones.
 
-El estado estacionario se obtiene imponiendo $\dot N=0$, lo que exige $y^*=\bar y$, y por tanto
+El estado estacionario es el punto de equilibrio donde la población deja de cambiar; se obtiene imponiendo $\dot N=0$, lo que exige $y^*=\bar y$, y por tanto
 
 $$
 N^*=T\left(\frac{A}{\bar y}\right)^{1/\alpha}.
@@ -131,9 +131,9 @@ La síntesis más conocida en economía es la teoría unificada del crecimiento,
 
 ### Medición: cómo se contrasta
 
-El contraste enfrenta un problema de simultaneidad: población, técnica e ingreso se determinan juntos. Correlacionar densidad y rendimiento no dice en qué dirección corre la flecha. Hay tres estrategias principales.
+El contraste enfrenta un problema de simultaneidad, que quiere decir que población, técnica e ingreso se determinan unos a otros al mismo tiempo. Correlacionar densidad y rendimiento no dice en qué dirección corre la flecha. Hay tres estrategias principales.
 
-La primera explota **shocks a la capacidad productiva** que no fueron inducidos por la población local. El ejemplo más citado es la llegada de la papa al Viejo Mundo. Nathan Nunn y Nancy Qian compararon regiones con distinta aptitud del suelo para el cultivo antes y después de su adopción y estimaron que la papa explica alrededor de una cuarta parte del crecimiento de población y de urbanización del Viejo Mundo entre 1700 y 1900 (Nunn y Qian, 2011). El diseño identifica el efecto de técnica a población, la flecha maltusiana, sin decir nada en contra de la otra.
+La primera explota **shocks a la capacidad productiva**, es decir, golpes de suerte o de desgracia que cambian cuánto puede producir la tierra y que la población local no provocó. El ejemplo más citado es la llegada de la papa al Viejo Mundo. Nathan Nunn y Nancy Qian compararon regiones con distinta aptitud del suelo para el cultivo antes y después de su adopción y estimaron que la papa explica alrededor de una cuarta parte del crecimiento de población y de urbanización del Viejo Mundo entre 1700 y 1900 (Nunn y Qian, 2011). El diseño identifica el efecto de técnica a población, la flecha maltusiana, sin decir nada en contra de la otra.
 
 La segunda explota **shocks a la población** no inducidos por la técnica local, como epidemias o guerras, y pregunta si después de una despoblación se *desintensifica*: se alargan barbechos, se abandonan terrazas, se sustituye cultivo por pastoreo. Si la intensificación es inducida por presión, debería ser en parte reversible. La evidencia arqueológica de sistemas intensivos abandonados en América tras el colapso demográfico posterior a la conquista es relevante aquí; William Denevan ha documentado la extensión y variedad de campos elevados, terrazas y sistemas de riego prehispánicos, así como su historia posterior (Denevan, 2001).
 
@@ -143,7 +143,7 @@ La tercera compara **series largas de salarios y población**. Gregory Clark ha 
 
 Para el caso del bloque importa qué hace la variabilidad. Con cosechas que fluctúan, la población relevante no es la que alimenta el año medio, porque los años malos matan y los buenos no resucitan. Aparecen tres consecuencias.
 
-Primera, el nivel de población sostenible es menor cuanto mayor es la varianza del rendimiento, a igual media, si la mortalidad responde de manera no lineal al déficit. Segunda, la **autocorrelación** importa más que la intensidad de un año aislado: los graneros, el ganado y el crédito amortiguan una mala cosecha y se agotan en la tercera consecutiva. Una megasequía es peligrosa por su duración. Tercera, la intensificación puede aumentar o disminuir la vulnerabilidad: un tranque protege contra un año seco y puede concentrar población que queda expuesta a una sequía de ocho años que vacía el tranque.
+Primera, el nivel de población sostenible es menor cuanto mayor es la varianza del rendimiento, a igual media, si la mortalidad responde de manera no lineal al déficit. Segunda, la **autocorrelación**, que es la tendencia de los años malos a venir en tandas, importa más que la intensidad de un año aislado: los graneros, el ganado y el crédito amortiguan una mala cosecha y se agotan en la tercera consecutiva. Una megasequía es peligrosa por su duración. Tercera, la intensificación puede aumentar o disminuir la vulnerabilidad: un tranque protege contra un año seco y puede concentrar población que queda expuesta a una sequía de ocho años que vacía el tranque.
 
 Esta última posibilidad, que la respuesta boserupiana prepare una crisis maltusiana mayor, es una hipótesis interesante y fácil de abusar. Para sostenerla en un caso hay que mostrar que la población creció *a causa* de la infraestructura, que la sequía excedió su capacidad de amortiguación y que valles comparables sin esa infraestructura sufrieron menos en proporción.
 
@@ -153,7 +153,7 @@ Tres preguntas siguen activas. La primera es la **fuerza del freno**: en varias 
 
 La segunda es el **origen de la innovación**. La presión puede inducir intensificación con técnicas ya conocidas; que induzca técnicas nuevas es una afirmación más fuerte. Los casos de sociedades densas y estancadas y de innovaciones surgidas en contextos de salarios altos hablan contra una relación simple.
 
-La tercera es la **salida**. Por qué el vínculo maltusiano se rompió, primero en algunas economías y luego en la mayoría, admite respuestas que combinan energía fósil (materia de [C112](../B15-clima-ecologia-y-energia/C112-energia-y-la-escala-de-las-sociedades.md)), transición de la fecundidad, instituciones y ciencia, con pesos muy discutidos. Ninguno de los dos modelos de esta clase, por sí solo, predice la salida.
+La tercera es la **salida**: cómo se escapó de la trampa. Por qué el vínculo maltusiano se rompió, primero en algunas economías y luego en la mayoría, admite respuestas que combinan energía fósil (materia de [C112](../B15-clima-ecologia-y-energia/C112-energia-y-la-escala-de-las-sociedades.md)), transición de la fecundidad, instituciones y ciencia, con pesos muy discutidos. Ninguno de los dos modelos de esta clase, por sí solo, predice la salida.
 
 ## 🧮 Ejemplo trabajado
 
@@ -243,15 +243,13 @@ Los parámetros son didácticos y varios resultados dependen de ellos. Tres ejer
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que en sociedades agrarias preindustriales la capacidad productiva de la tierra condicionó la densidad de población, y que mejoras exógenas de esa capacidad, como la difusión de cultivos de alto rendimiento calórico, fueron seguidas de crecimiento demográfico considerable.
+Lo más sólido es lo más general. En sociedades agrarias preindustriales, la capacidad productiva de la tierra condicionó cuánta gente vivió en ella, y cuando esa capacidad aumentó por causas ajenas a la población local, como la llegada de cultivos de alto rendimiento calórico, la población creció de forma considerable. También está bien documentado que existió intensificación con costos crecientes en trabajo e inversión: campos elevados, terrazas, riego y barbechos más cortos aparecen en muchas regiones del mundo.
 
-**Sostiene con firmeza** que existe intensificación agraria con costos crecientes en trabajo e inversión, documentada en campos elevados, terrazas, sistemas de riego y acortamiento del barbecho en muchas regiones.
+Lo que se sostiene con menos seguridad es la dirección de la flecha. Hay casos convincentes en que la presión demográfica indujo intensificación, pero separarla de otras razones es difícil, porque los mercados, los tributos y el poder político también empujan a producir más por hectárea.
 
-**Sostiene moderadamente** que la presión demográfica indujo parte de esa intensificación. Hay casos convincentes y la identificación causal es difícil, porque mercados, tributos y poder político también empujan a producir más por hectárea.
+Se discute, en cambio, si el nivel de vida estuvo realmente estancado durante milenios o si hubo etapas largas de mejora antes de la industrialización; la respuesta depende de series de salarios y de producto cuya construcción es disputada. Se discute también cuán fuertes y rápidos fueron los frenos, y si una población mayor produce más innovación.
 
-**Es materia de debate** si el nivel de vida estuvo efectivamente estancado durante milenios o si hubo fases largas de crecimiento del ingreso por persona antes de la industrialización; la respuesta depende de series salariales y de producto cuya construcción se disputa. Se discute igualmente la fuerza y la velocidad de los frenos, y si la escala de población causa innovación.
-
-**No sostiene** que la pobreza de una sociedad sea prueba de sobrepoblación; que una hambruna demuestre que se había excedido la capacidad de carga, ya que muchas hambrunas ocurren con alimento disponible y fallas de acceso; que la presión siempre encuentre una respuesta técnica; ni que el marco maltusiano justifique políticas coercitivas sobre la fecundidad, una extrapolación con una historia grave. Tampoco sostiene que una sequía reconstruida permita inferir por sí sola una crisis demográfica.
+Hay cosas que estos datos no autorizan a decir. La pobreza de una sociedad no prueba que tuviera demasiada gente. Una hambruna no demuestra que se hubiera superado la capacidad de carga, porque muchas ocurrieron con alimento disponible y fallas de acceso. La presión no siempre encuentra una respuesta técnica. El marco maltusiano no justifica políticas coercitivas sobre la fecundidad, una extrapolación con una historia grave. Y una sequía reconstruida no permite, por sí sola, inferir una crisis demográfica.
 
 ## 🌎 Desde Chile y América Latina
 

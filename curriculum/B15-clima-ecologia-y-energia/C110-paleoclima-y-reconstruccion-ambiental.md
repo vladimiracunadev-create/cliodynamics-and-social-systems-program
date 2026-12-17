@@ -57,23 +57,23 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Indicador indirecto o proxy.** Es una magnitud observable en un archivo natural o documental que covaría con una variable climática. *Definición operacional:* existe una relación estadística, con fundamento físico o biológico, entre el indicador y una variable instrumental en un periodo de superposición. *Contraejemplo:* una serie de precios del trigo sube con la sequía y también con la guerra, la devaluación y la demanda exportadora; usarla como proxy climático y después «descubrir» que el clima movió los precios es circular.
+**Indicador indirecto o proxy.** Es una huella que dejó el clima en algo que sí se conservó, y que podemos leer hoy aunque nadie midiera la lluvia. El ancho de un anillo de árbol, una capa de barro en el fondo de un lago o el número de rogativas anotadas en un acta son ejemplos. Para que una huella valga como proxy tiene que haber una relación comprobable, con sentido físico o biológico, entre ella y una variable medida con instrumentos en los años en que ambas existen. Se confunde con cualquier serie que «parece moverse con el clima». Los precios del trigo suben con la sequía, pero también con la guerra, la devaluación y la demanda de exportación; usarlos como proxy y luego «descubrir» que el clima movió los precios es dar vueltas en círculo.
 
-**Calibración.** Es la estimación de la relación entre proxy y variable climática en el periodo en que ambos se observan. *Definición operacional:* se ajusta un modelo, típicamente lineal, con años instrumentales y se reportan coeficientes y varianza explicada. *Contraejemplo:* elegir la estación del año, la estación meteorológica y el rezago que maximizan la correlación, probando decenas de combinaciones, produce una calibración optimista.
+**Calibración.** Es el paso en que se averigua cuánto vale cada señal de la huella en unidades de clima. Se toman los años en que tenemos a la vez el anillo y el pluviómetro, se ajusta una recta entre ambos y se anota cuánto de la variación de la lluvia explica el anillo. Es el equivalente a graduar un termómetro casero contra uno bueno. El riesgo está en la libertad del investigador: si prueba decenas de combinaciones de estación del año, estación meteorológica y rezago, y se queda con la que mejor correlaciona, la calibración saldrá más bonita de lo que merece.
 
-**Verificación.** Es la evaluación de la relación calibrada sobre años instrumentales que no se usaron para estimarla. *Definición operacional:* se reserva un subperiodo, se predice y se calcula un estadístico de habilidad respecto de predecir la media del periodo de calibración. *Contraejemplo:* una correlación alta en el periodo completo no verifica nada, porque incluye los años con que se ajustó.
+**Verificación.** Es el examen sorpresa de la calibración: se aplica la recta a años medidos que no se usaron para construirla y se mira si acierta. Se reserva un tramo del periodo instrumental, se predice y se compara el error con el de una regla tonta, que es predecir siempre el promedio de calibración. Una correlación alta sobre todo el periodo no verifica nada, porque incluye los mismos años con que se ajustó la recta; es como corregir un examen que el alumno ya había visto.
 
-**Compresión de la varianza.** Es la tendencia de una reconstrucción por regresión a oscilar menos que la variable real. *Definición operacional:* la varianza de los valores reconstruidos es, en muestra, una fracción $R^2$ de la varianza observada. *Contraejemplo:* que una reconstrucción se haya reescalado para igualar la varianza instrumental no elimina el problema; lo cambia por un aumento del error cuadrático.
+**Compresión de la varianza.** Es la tendencia de las reconstrucciones a mostrar un clima más tranquilo que el real. Como el anillo solo explica una parte de la lluvia, la recta predice lo esperable dado el anillo y deja fuera los extremos: en muestra, la varianza de lo reconstruido es una fracción $R^2$ de la varianza observada. Si ordenas a un grupo de personas por una estimación poco precisa de su estatura, los más altos y los más bajos aparecerán más cerca del promedio de lo que están. Reescalar la serie para igualar la varianza instrumental no lo arregla; cambia el problema por un error mayor año a año.
 
-**Coherencia espacial.** Es el grado en que una anomalía climática ocurre al mismo tiempo en lugares distintos. *Definición operacional:* se mide la correlación entre series regionales o la fracción de la superficie que comparte signo de anomalía en un periodo dado. *Contraejemplo:* que el siglo XVII haya sido frío en parte de Europa no permite inferir que lo fuera en Chile central.
+**Coherencia espacial.** Es qué tan a menudo una anomalía ocurre a la vez en lugares distintos. Se mide con la correlación entre series regionales o con la fracción de la superficie que comparte signo de anomalía en un periodo. Importa porque cada vez que alguien dice «el siglo XVII fue frío» está suponiendo coherencia espacial. Que lo fuera en parte de Europa no permite inferir que lo fuera en Chile central.
 
-**Ficha de incertidumbre.** Es el conjunto mínimo de metadatos que debe acompañar a una variable climática reconstruida cuando entra en un análisis histórico. *Definición operacional:* declara archivo, variable, estación, región, periodo de calibración, habilidad de verificación, número de muestras en el periodo de interés e intervalo de predicción. *Contraejemplo:* una columna llamada `sequia` con ceros y unos, sin umbral ni fuente, no permite ninguna auditoría.
+**Ficha de incertidumbre.** Es la etiqueta con ingredientes que debe acompañar a cualquier variable climática reconstruida cuando entra en un análisis histórico. Dice de qué archivo viene, qué variable y qué estación representa, para qué región, con qué periodo de calibración, qué habilidad mostró en la verificación, cuántas muestras hay en el siglo de interés y cuál es el intervalo de predicción. Una columna llamada `sequia` con ceros y unos, sin umbral ni fuente, es lo opuesto: nadie puede auditarla ni saber si se la puede usar.
 
 ## 📖 Desarrollo
 
 ### Origen intelectual: cómo se aprendió a leer madera
 
-La idea de que los anillos de crecimiento de los árboles guardan memoria del tiempo atmosférico se volvió ciencia a comienzos del siglo XX en el suroeste de Estados Unidos, con el astrónomo A. E. Douglass, y alcanzó su formulación sistemática en la obra de Harold Fritts, que integró fisiología vegetal, técnicas de datación y estadística en un método de reconstrucción (Fritts, 1976). Dos principios de esa tradición siguen organizando el trabajo. El primero es el de los factores limitantes: un árbol registra bien aquello que le falta, de modo que para reconstruir lluvia se muestrean árboles en sitios secos y para reconstruir temperatura, árboles cerca de su límite térmico. El segundo es el datado cruzado: los patrones de anillos anchos y angostos se comparan entre muchos árboles para asignar cada anillo a su año calendario sin errores de conteo.
+La idea de que los anillos de crecimiento de los árboles guardan memoria del tiempo atmosférico se volvió ciencia a comienzos del siglo XX en el suroeste de Estados Unidos, con el astrónomo A. E. Douglass, y alcanzó su formulación sistemática en la obra de Harold Fritts, que integró fisiología vegetal, técnicas de datación y estadística en un método de reconstrucción (Fritts, 1976). Dos principios de esa tradición siguen organizando el trabajo, y de ellos depende todo lo demás. El primero es el de los factores limitantes: un árbol registra bien aquello que le falta, de modo que para reconstruir lluvia se muestrean árboles en sitios secos y para reconstruir temperatura, árboles cerca de su límite térmico. El segundo es el datado cruzado: los patrones de anillos anchos y angostos se comparan entre muchos árboles para asignar cada anillo a su año calendario sin errores de conteo.
 
 En paralelo se desarrolló la climatología histórica basada en documentos, que extrae información de diarios, actas, rogativas, fechas de vendimia, registros de navegación o de congelamiento de ríos. Y junto a ambas, los demás archivos naturales: testigos de hielo, sedimentos lacustres y marinos, espeleotemas, corales, polen. Desde comienzos de este siglo, consorcios internacionales han reunido esos registros en síntesis de escala continental y global; una de las más influyentes, del consorcio PAGES 2k, reconstruyó la temperatura de siete regiones continentales, Sudamérica entre ellas, durante uno o dos milenios (PAGES 2k Consortium, 2013).
 
@@ -81,7 +81,7 @@ En paralelo se desarrolló la climatología histórica basada en documentos, que
 
 Para un historiador, la primera competencia es no pedirle a un archivo lo que no tiene. La tabla mental útil tiene cuatro columnas: resolución, variable, estación y modo típico de falla.
 
-Los **anillos de árboles** ofrecen resolución anual y datación exacta. Registran la estación en que el crecimiento es sensible, que puede no ser la relevante para una cosecha. Fallan en la baja frecuencia, porque el procedimiento que elimina la tendencia de crecimiento propia de la edad del árbol puede eliminar también variaciones climáticas lentas, y fallan cuando quedan pocos árboles en los siglos tempranos.
+Los **anillos de árboles** ofrecen resolución anual y datación exacta. Registran la estación en que el crecimiento es sensible, que puede no ser la relevante para una cosecha. Fallan en la baja frecuencia, es decir, en los cambios que se desarrollan durante décadas o siglos, porque el procedimiento que elimina la tendencia de crecimiento propia de la edad del árbol puede eliminar también variaciones climáticas lentas, y fallan cuando quedan pocos árboles en los siglos tempranos.
 
 Los **documentos** pueden tener resolución diaria y hablan directamente de impactos. Registran lo que alguien consideró digno de anotar. Fallan por cambios en la producción documental y por umbral de atención: en una ciudad con canales nuevos, el mismo déficit de lluvia puede no generar ninguna rogativa.
 
@@ -99,15 +99,15 @@ $$
 P_t=\alpha+\beta\,A_t+\varepsilon_t,
 $$
 
-donde $P_t$ es la precipitación de la estación elegida en el año $t$ y $A_t$ el índice de anillo. Tercero, la relación se **verifica** en años reservados. Un estadístico habitual es la reducción del error,
+donde $P_t$ es la precipitación de la estación elegida en el año $t$ y $A_t$ el índice de anillo. Tercero, la relación se **verifica** en años reservados. Un estadístico habitual es la reducción del error (RE), que compara el error de la reconstrucción con el de una regla tonta, la de predecir siempre la media:
 
 $$
 RE=1-\frac{\sum_{t\in V}(P_t-\hat P_t)^2}{\sum_{t\in V}(P_t-\bar P_C)^2},
 $$
 
-donde $V$ es el periodo de verificación y $\bar P_C$ la media del periodo de calibración. Un valor positivo indica que la reconstrucción predice mejor que repetir esa media; un valor cercano a cero o negativo indica que no aporta. Cuarto, la relación se **aplica hacia atrás** a toda la cronología y se acompaña de un intervalo.
+donde $V$ es el periodo de verificación y $\bar P_C$ la media del periodo de calibración. Un valor positivo indica que la reconstrucción predice mejor que repetir esa media; un valor cercano a cero o negativo indica que no aporta. Cuarto, la relación se **aplica hacia atrás** a toda la cronología y se acompaña de un intervalo, es decir, de un rango de valores plausibles en vez de un solo número.
 
-El diagrama recorre la cadena y marca dónde se acumula incertidumbre.
+El siguiente diagrama recorre la cadena completa, desde el clima hasta la variable que usará el historiador, y marca los puntos donde se acumula incertidumbre.
 
 ```mermaid
 flowchart TD
@@ -156,7 +156,7 @@ Para la historia cuantitativa la lección es directa. «La Pequeña Edad de Hiel
 
 Tres desarrollos recientes cambian lo que puede pedirse. El primero son los **atlas de sequía**, que reconstruyen año a año un índice de humedad sobre una grilla espacial a partir de redes de cronologías. Para Sudamérica, Mariano Morales y coautores reunieron seis siglos de registros de anillos y documentaron un aumento de eventos hidroclimáticos severos y extendidos desde mediados del siglo XX (Morales et al., 2020). Un atlas permite preguntar por la extensión de una sequía, que puede importar más que su intensidad local cuando la pregunta es si había de dónde traer grano.
 
-El segundo es la **asimilación de datos paleoclimáticos**, que combina proxies con modelos climáticos para estimar campos físicamente consistentes. Aumenta la información disponible y añade dependencia respecto del modelo usado.
+El segundo es la **asimilación de datos paleoclimáticos**, una técnica que combina las huellas con simulaciones del clima para obtener mapas coherentes con las leyes de la física, incluso donde no hay ningún árbol. Aumenta la información disponible y añade dependencia respecto del modelo usado.
 
 El tercero es la **atribución**, es decir, la estimación de qué parte de una anomalía se debe a forzamiento humano. Es indispensable para hablar de la megasequía actual y en general irrelevante para una sequía de 1700. Conviene mantener separadas ambas conversaciones: la paleoclimatología informa sobre la distribución de lo posible sin intervención industrial, y la atribución pregunta cómo se ha desplazado esa distribución.
 
@@ -244,15 +244,15 @@ Para ampliar el ejercicio, introduce una ruptura en la relación entre proxy y c
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que la precipitación de Chile central tiene una variabilidad interanual grande, que ha habido sequías severas antes del periodo instrumental y que la secuencia seca iniciada en 2010 es excepcional por su duración continuada y su extensión en el registro observado.
+Sobre lo básico estamos bastante seguros. La lluvia de Chile central varía mucho de un año a otro, hubo sequías severas antes de que existieran pluviómetros, y la secuencia seca que empezó en 2010 es excepcional por lo larga y por lo extensa dentro del registro observado. Esas tres afirmaciones se apoyan en series instrumentales, en reconstrucciones y en documentos que, con sus defectos, apuntan en la misma dirección.
 
-**Sostiene moderadamente** la cronología de años y episodios secos de los últimos siglos inferida de anillos de árboles, en especial donde coincide con fuentes documentales independientes. Las magnitudes en milímetros tienen incertidumbre amplia, que crece hacia atrás conforme disminuye el número de árboles. También sostiene moderadamente una tendencia a mayor frecuencia o severidad de sequías en la historia reciente, con contribuciones naturales y antrópicas cuya proporción se sigue estimando.
+Un escalón más abajo está la cronología de años y episodios secos de los últimos siglos que sale de los anillos. Es creíble sobre todo donde coincide con fuentes documentales realmente independientes. Las magnitudes en milímetros son mucho menos firmes: el intervalo se ensancha hacia atrás porque cada siglo hacia el pasado hay menos árboles vivos o conservados. Con una cautela parecida se puede decir que las sequías se han hecho más frecuentes o más severas en tiempos recientes, con una mezcla de causas naturales y humanas cuya proporción se sigue estimando.
 
-**Es materia de debate** la variabilidad de baja frecuencia: cuánto más secos o húmedos fueron siglos enteros respecto de otros. Los métodos de estandarización y de reconstrucción pueden atenuar esa señal, y distintos archivos no siempre coinciden.
+Donde de verdad se discute es en la variabilidad lenta: si siglos enteros fueron más secos o más húmedos que otros. Allí el método juega en contra, porque la estandarización puede borrar justamente esas oscilaciones largas, y distintos archivos no siempre coinciden entre sí.
 
-**Es débil o depende del caso** el uso de la etiqueta Pequeña Edad de Hielo para describir condiciones en Chile central como si fueran el reflejo local de un episodio global sincrónico. La evidencia de gran escala contradice la sincronía estricta, y la señal hidroclimática local debe establecerse por sí misma.
+Más frágil aún es presentar la Pequeña Edad de Hielo como el reflejo local, en Chile central, de un enfriamiento global y simultáneo. La evidencia de gran escala contradice la simultaneidad estricta, de modo que la señal de lluvia y nieve en la región tiene que probarse por sí sola.
 
-**No sostiene** que un anillo angosto implique una mala cosecha, puesto que el riego, la nieve acumulada y el calendario de lluvias median la relación; que la ausencia de menciones documentales implique ausencia de sequía; que una sequía reconstruida explique por sí sola un episodio político que ocurrió después; ni que la existencia de sequías pasadas reste importancia al componente humano de la actual.
+Hay, por último, cosas que la evidencia no permite decir. Un anillo angosto no equivale a una mala cosecha, porque el riego, la nieve acumulada y el calendario de las lluvias median entre uno y otra. La ausencia de menciones documentales no prueba que no hubo sequía. Una sequía reconstruida no explica por sí sola un episodio político que ocurrió después. Y que hubiera sequías en el pasado no resta importancia a la parte humana de la actual.
 
 ## 🌎 Desde Chile y América Latina
 

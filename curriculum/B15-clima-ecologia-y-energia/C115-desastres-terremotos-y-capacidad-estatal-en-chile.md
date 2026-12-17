@@ -25,7 +25,7 @@
 
 ## 🏛️ Caso de apertura
 
-En la noche del 24 de enero de 1939, un terremoto destruyó Chillán y causó daños graves en Concepción y en numerosas localidades del centro-sur. Fue la catástrofe más mortífera de la historia republicana chilena. Cuántas personas murieron es, sintomáticamente, materia de discusión: las cifras que circulan van desde algo más de cinco mil hasta alrededor de treinta mil. Un estudiante que escriba un número sin decir de dónde viene habrá tomado partido sin saberlo.
+En la noche del 24 de enero de 1939, un terremoto destruyó Chillán y causó daños graves en Concepción y en numerosas localidades del centro-sur. Fue la catástrofe más mortífera de la historia republicana chilena. Cuántas personas murieron es, sintomáticamente, materia de discusión: las cifras que circulan van desde algo más de cinco mil hasta alrededor de treinta mil. Quien escriba un número sin decir de dónde viene habrá tomado partido sin saberlo.
 
 El gobierno de Pedro Aguirre Cerda, elegido pocas semanas antes de asumir a fines de 1938 con el Frente Popular, envió al Congreso un proyecto que vinculó dos cosas. La ley aprobada en abril de 1939 creó la Corporación de Reconstrucción y Auxilio y, junto con ella, la Corporación de Fomento de la Producción, la CORFO. Esta última se convertiría durante décadas en el instrumento central de la industrialización dirigida por el Estado: electricidad, acero, petróleo y una lista larga de empresas.
 
@@ -35,7 +35,7 @@ El caso es el cierre natural del bloque. Con la sequía aprendimos que el mismo 
 
 ## 🎯 Propósito
 
-Chillán y la CORFO forman una historia tan redonda que da pena desarmarla: se cae una ciudad y de los escombros sale un Estado nuevo. Quizá fue así. Pero «el terremoto fue necesario», «el terremoto apuró algo probable» y «el terremoto sirvió para conseguir votos en el Congreso» son tres tesis distintas, y la misma cronología es compatible con las tres. Aprender a separarlas es el problema de esta última clase del bloque.
+Chillán y la CORFO forman una historia tan redonda que invita a aceptarla sin examen: se cae una ciudad y de los escombros sale un Estado nuevo. Quizá fue así. Pero «el terremoto fue necesario», «el terremoto apuró algo probable» y «el terremoto sirvió para conseguir votos en el Congreso» son tres tesis distintas, y la misma cronología es compatible con las tres. Aprender a separarlas es el problema de esta última clase del bloque.
 
 Chile se presta como pocos países para hacerlo, porque tiene casi cinco siglos de registro escrito de sus sismos y porque nadie decide cuándo se rompe la zona de subducción. Lo que sí se decide, a lo largo de décadas, es cómo se construye, quién vive dónde, qué se inspecciona y qué se hace a la mañana siguiente. Por eso contar muertos no alcanza para juzgar a un gobierno: pocas víctimas pueden deberse a un Estado competente o a un epicentro despoblado, y muchas, a una fiscalización que no existió veinte años antes.
 
@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Amenaza.** Es el proceso físico potencialmente dañino, descrito con independencia de quién esté debajo. *Definición operacional:* magnitud, profundidad, mecanismo y, para un lugar dado, aceleración del suelo o intensidad de la sacudida. *Contraejemplo:* «un terremoto que dejó miles de muertos» no describe la amenaza, porque incorpora el desenlace.
+**Amenaza.** Es el fenómeno físico capaz de hacer daño, descrito sin mirar quién está debajo: en un terremoto, su magnitud, su profundidad, su mecanismo y, para un lugar dado, la aceleración del suelo o la intensidad de la sacudida. Su definición excluye el desenlace. Decir «un terremoto que dejó miles de muertos» no describe la amenaza, porque ya incorporó lo que ocurrió con las personas y con las casas.
 
-**Exposición.** Es la cantidad de personas, edificaciones y actividades situadas donde la amenaza actúa. *Definición operacional:* población y stock construido dentro de una isosista o de un umbral de aceleración, en la fecha y a la hora del evento. *Contraejemplo:* usar la población nacional como denominador para un sismo que afectó a dos provincias diluye la tasa hasta volverla ininterpretable.
+**Exposición.** Es cuánta gente, cuántas construcciones y cuánta actividad había en el lugar donde la amenaza actuó. Se mide con la población y el stock construido dentro de una isosista (la línea que une los puntos donde la sacudida tuvo la misma intensidad) o de un umbral de aceleración, y en la fecha y hora del evento. Un sismo nocturno de enero no expone igual que uno de mediodía en un día de feria. El error habitual es usar la población nacional como denominador para un sismo que afectó a dos provincias, lo que diluye la tasa hasta volverla ininterpretable.
 
-**Vulnerabilidad.** Es la propensión de lo expuesto a sufrir daño. *Definición operacional:* indicadores previos al evento, como proporción de viviendas de adobe sin refuerzo, cumplimiento de normas, pobreza o distancia a un hospital. *Contraejemplo:* inferir la vulnerabilidad a partir del daño observado y después «explicar» el daño por la vulnerabilidad es circular.
+**Vulnerabilidad.** Es qué tan propenso es a dañarse aquello que está expuesto. Se mide con indicadores anteriores al evento: la proporción de viviendas de adobe sin refuerzo, si se cumplían o no las normas, el nivel de pobreza, la distancia al hospital más cercano. Es fácil caer en un círculo: inferir la vulnerabilidad del daño observado y luego «explicar» el daño con la vulnerabilidad.
 
-**Capacidad estatal frente a desastres.** Es la facultad efectiva del Estado para reducir la vulnerabilidad antes, responder durante y reconstruir después. *Definición operacional:* indicadores separados para cada fase, por ejemplo tasa de inspección de obras, tiempo hasta restablecer servicios y proporción de viviendas repuestas en un plazo dado. *Contraejemplo:* el gasto en reconstrucción por sí solo puede ser alto porque la prevención fue inexistente.
+**Capacidad estatal frente a desastres.** Es lo que el Estado efectivamente puede hacer para reducir la vulnerabilidad antes del evento, responder mientras ocurre y reconstruir después. Conviene medirla fase por fase: la tasa de inspección de obras (antes), el tiempo hasta restablecer servicios (durante), la proporción de viviendas repuestas en un plazo dado (después). Un solo número engaña. El gasto en reconstrucción, por ejemplo, puede ser enorme precisamente porque la prevención fue inexistente.
 
-**Coyuntura crítica.** Es un periodo breve en que se amplía el rango de opciones institucionales y en que la elección hecha tiene efectos duraderos. *Definición operacional:* se muestra que existían alternativas viables, que el shock alteró su probabilidad relativa y que el resultado persistió por mecanismos identificables. *Contraejemplo:* una ley aprobada después de un desastre que habría sido aprobada igualmente el mismo año no configura una coyuntura crítica.
+**Coyuntura crítica.** Es un periodo breve en que se abre el abanico de opciones institucionales y en que la elección que se haga deja huella duradera. Para sostener que algo lo fue hay que mostrar tres cosas: que existían alternativas viables, que el shock cambió su probabilidad relativa y que el resultado persistió por mecanismos identificables. Una ley aprobada después de un desastre que habría sido aprobada igualmente ese año no la configura.
 
-**Tendencias paralelas.** Es el supuesto de que, sin el shock, el grupo afectado habría evolucionado igual que el de comparación. *Definición operacional:* se examinan varios periodos previos y se comprueba que la diferencia entre grupos era aproximadamente estable. *Contraejemplo:* si la provincia afectada venía urbanizándose mucho más rápido, su mayor crecimiento posterior del empleo público no puede atribuirse al terremoto.
+**Tendencias paralelas.** Es el supuesto que sostiene toda comparación de «antes y después» entre un grupo afectado y otro que no lo fue: que sin el shock ambos habrían evolucionado de la misma manera. Se examina mirando varios periodos previos, para comprobar que la diferencia entre los grupos era más o menos estable. Si la provincia afectada venía urbanizándose mucho más rápido, su mayor crecimiento posterior del empleo público no puede atribuirse al terremoto.
 
 ## 📖 Desarrollo
 
@@ -81,7 +81,7 @@ Una tercera línea pregunta por las consecuencias. Sobre crecimiento, Eduardo Ca
 
 ### Medir la amenaza: magnitud, intensidad y el registro chileno
 
-Antes de comparar Estados hay que comparar sacudidas. La **magnitud de momento** ($M_w$) mide el tamaño de la ruptura en la fuente y es logarítmica. La energía liberada crece aproximadamente con $10^{1{,}5M_w}$: una unidad más de magnitud equivale a unas 32 veces más energía, y dos unidades, a unas mil. La **intensidad** describe los efectos o la sacudida en un lugar concreto, y depende de distancia, profundidad y suelo. Dos terremotos de igual magnitud pueden producir intensidades muy distintas en la ciudad que interesa.
+Antes de comparar Estados hay que comparar sacudidas. La **magnitud de momento** ($M_w$) mide el tamaño de la ruptura en la fuente y es logarítmica, es decir, cada paso de la escala multiplica el valor anterior en lugar de sumarle una cantidad fija. La energía liberada crece aproximadamente con $10^{1{,}5M_w}$: una unidad más de magnitud equivale a unas 32 veces más energía, y dos unidades, a unas mil. La **intensidad** describe los efectos o la sacudida en un lugar concreto, y depende de distancia, profundidad y suelo. Dos terremotos de igual magnitud pueden producir intensidades muy distintas en la ciudad que interesa.
 
 Chillán 1939 lo ilustra: fue bastante menor en magnitud que el terremoto del Maule de 2010 y muchísimo más mortífero. El de 2010, de magnitud 8,8, rompió varios cientos de kilómetros del contacto entre placas y fue uno de los grandes sismos mejor registrados con geodesia satelital (Vigny et al., 2011). El de Valdivia en 1960, de magnitud alrededor de 9,5, es el mayor medido instrumentalmente en el mundo, con un número de muertes que se estima habitualmente entre uno y algunos miles. Ordenar estos eventos por magnitud no los ordena por muertes.
 
@@ -125,13 +125,13 @@ La última flecha cierra un bucle que interesa a la cliodinámica: la capacidad 
 
 ### Identificación: coyuntura crítica o aceleración
 
-Para evaluar la tesis de Chillán y la CORFO, o cualquier otra de su forma, hay tres diseños complementarios.
+Para evaluar la tesis de Chillán y la CORFO, o cualquier otra de su forma, hay tres diseños complementarios, cada uno con una pregunta distinta.
 
-El primero es el **rastreo de procesos** con fuentes: debates parlamentarios, borradores, correspondencia, prensa. La pregunta es qué estaba propuesto antes del 24 de enero, qué coalición lo apoyaba, qué votos faltaban y qué cambió. Si el vínculo entre reconstrucción y fomento fue lo que reunió la mayoría, el terremoto tiene un papel causal preciso sobre el momento y la forma de la institución, aun cuando algo parecido fuera probable más tarde.
+El primero es el **rastreo de procesos**, que consiste en seguir la secuencia de decisiones con fuentes: debates parlamentarios, borradores, correspondencia, prensa. La pregunta es qué estaba propuesto antes del 24 de enero, qué coalición lo apoyaba, qué votos faltaban y qué cambió. Si el vínculo entre reconstrucción y fomento fue lo que reunió la mayoría, el terremoto tiene un papel causal preciso sobre el momento y la forma de la institución, aun cuando algo parecido fuera probable más tarde.
 
 El segundo es la **comparación entre eventos**: otros terremotos grandes que no fueron seguidos de grandes innovaciones institucionales, y grandes innovaciones que no fueron precedidas por terremotos. Si solo se estudian los desastres seguidos de reformas, se selecciona sobre el desenlace.
 
-El tercero es la **comparación entre lugares** afectados y no afectados dentro del país, con diferencias en diferencias. Sea $Y$ un indicador de capacidad local, por ejemplo funcionarios técnicos por cada diez mil habitantes. El estimador es
+El tercero es la **comparación entre lugares** afectados y no afectados dentro del país, con diferencias en diferencias, una comparación que resta del cambio en los lugares afectados el cambio en los no afectados. Sea $Y$ un indicador de capacidad local, por ejemplo funcionarios técnicos por cada diez mil habitantes. El estimador es
 
 $$
 \widehat{DD}=(\bar Y_{A,\text{después}}-\bar Y_{A,\text{antes}})-(\bar Y_{C,\text{después}}-\bar Y_{C,\text{antes}}),
@@ -242,15 +242,13 @@ Para el taller, prueba tres extensiones. Haz que el efecto decaiga a razón de 1
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que el daño humano de un terremoto no está determinado por su magnitud y depende fuertemente de exposición y vulnerabilidad, incluida la calidad de lo construido. El contraste entre eventos chilenos de distinta época y entre Chile y Haití en 2010 es difícil de entender de otro modo.
+Lo más seguro es que el daño humano de un terremoto no depende solo de su magnitud, sino sobre todo de cuánta gente y cuántas construcciones había en el camino de la sacudida y de qué tan bien estaban construidas. El contraste entre eventos chilenos de distintas épocas, y entre Chile y Haití en 2010, es difícil de entender de otro modo.
 
-**Sostiene moderadamente** que Chile desarrolló capacidades específicas frente a sismos a través de ciclos de evento, revisión normativa y organización, y que varios desastres aceleraron o dieron forma a cambios institucionales. La comparación internacional es consistente con un papel de ingreso e instituciones en la reducción de la mortalidad por desastres.
+Con algo menos de certeza puede decirse que Chile desarrolló capacidades específicas frente a los sismos a través de ciclos de evento, revisión de las normas y organización, y que varios desastres aceleraron o dieron forma a cambios institucionales. La comparación internacional es coherente con un papel del ingreso y de las instituciones en la reducción de la mortalidad por desastres.
 
-**Es materia de debate** cuánto de instituciones mayores, como la CORFO, debe atribuirse a un terremoto y cuánto a procesos en curso. La coincidencia legislativa está documentada. La magnitud del efecto causal depende de un contrafactual que admite discusión razonable. También se discuten los efectos generales de los desastres sobre crecimiento y sobre conflicto, con resultados sensibles a diseño y muestra.
+Donde se discute es en cuánto de una institución mayor como la CORFO debe atribuirse a un terremoto y cuánto a procesos que ya estaban en marcha. La coincidencia legislativa está documentada; lo que no se puede observar es qué habría ocurrido sin el sismo, y sobre ese contrafactual hay discusión razonable. También se discuten los efectos generales de los desastres sobre el crecimiento y el conflicto, con resultados sensibles al diseño y a la muestra. Y es frágil la base de muchas cifras de víctimas anteriores a mediados del siglo XX, más aún las coloniales: deben citarse como rangos y con su origen.
 
-**Es débil** la base de muchas cifras de víctimas anteriores a mediados del siglo XX, y con mayor razón las coloniales. Deben citarse como rangos y con su origen.
-
-**No sostiene** que los desastres fortalezcan en general a los Estados; que un país con pocas muertes haya respondido bien en todas las dimensiones; que el desempeño frente a sismos se traslade a otras amenazas, como tsunamis, incendios o sequías; ni que la reconstrucción medida en viviendas entregadas capture quién recuperó su vida y quién no.
+La evidencia no permite concluir que los desastres fortalezcan en general a los Estados. Tampoco que un país con pocas muertes haya respondido bien en todas las dimensiones, ni que el buen desempeño frente a sismos se traslade a otras amenazas como tsunamis, incendios o sequías, ni que la reconstrucción medida en viviendas entregadas capture quién recuperó su vida y quién no.
 
 ## 🌎 Desde Chile y América Latina
 
