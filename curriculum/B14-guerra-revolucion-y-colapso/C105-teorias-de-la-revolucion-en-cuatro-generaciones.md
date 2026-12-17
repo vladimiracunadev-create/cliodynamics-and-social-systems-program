@@ -57,15 +57,15 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Situación revolucionaria.** Estado en que dos o más bloques formulan reclamos incompatibles de gobernar y una parte significativa de la población respalda al desafiante. *Definición operacional:* existe soberanía múltiple en el sentido de Charles Tilly: coaliciones rivales con pretensión de autoridad, obediencia parcial a la alternativa e incapacidad o falta de voluntad del gobierno para suprimirla (Tilly, 1978). *Contraejemplo:* una huelga general muy extensa que exige cambios de política sin reclamar el gobierno no constituye por sí sola soberanía múltiple.
+**Situación revolucionaria.** Es el momento en que dos o más bloques sostienen a la vez que ellos son quienes deben gobernar, y una parte importante de la población respalda al desafiante. Charles Tilly lo llamó soberanía múltiple: coaliciones rivales que reclaman autoridad, gente que obedece en parte a la alternativa y un gobierno que no puede o no quiere aplastarla (Tilly, 1978). Se reconoce porque el reclamo es por el poder mismo. Una huelga general enorme que exige cambios de política, pero no el gobierno, no alcanza esta definición.
 
-**Resultado revolucionario.** Transferencia del poder estatal desde quienes lo detentaban hacia una nueva coalición por vías no previstas en el orden vigente. *Definición operacional:* se verifica un cambio del grupo gobernante y de las reglas de acceso al poder, con movilización popular como parte del proceso. *Contraejemplo:* un golpe palaciego que reemplaza gobernantes sin movilización transfiere poder sin ser un resultado revolucionario.
+**Resultado revolucionario.** Es lo que ocurre si el desafiante gana: el poder del Estado pasa de quienes lo tenían a una coalición nueva por vías que el orden vigente no preveía. Se verifica con dos señales, que cambie el grupo gobernante y las reglas de acceso al poder, y que la movilización popular haya sido parte del proceso. Se confunde con el golpe palaciego, donde cambian los gobernantes sin movilización y por lo tanto no hay resultado revolucionario.
 
-**Revolución social.** Transformación rápida y básica del Estado y de la estructura de clases, acompañada y en parte llevada a cabo por levantamientos desde abajo. *Definición operacional:* la definición es la de Theda Skocpol y exige coincidencia de cambio político y cambio en las relaciones de clase (Skocpol, 1979). *Contraejemplo:* un cambio de régimen con constitución nueva y propiedad intacta puede ser una revolución política sin ser una revolución social.
+**Revolución social.** Es la categoría más exigente: una transformación rápida y básica del Estado y de la estructura de clases, acompañada y en parte hecha por levantamientos desde abajo. Es la definición de Theda Skocpol y pide que coincidan el cambio político y el cambio en las relaciones entre clases (Skocpol, 1979). Un cambio de régimen con constitución nueva y propiedad intacta puede ser una revolución política y no una social, y por eso la misma pregunta («¿fue una revolución?») recibe respuestas distintas.
 
-**Umbral de participación.** Proporción de otras personas participando a partir de la cual un individuo dado está dispuesto a sumarse. *Definición operacional:* la población se describe por la distribución de esos umbrales, y el resultado agregado se calcula como punto fijo, según el modelo de Mark Granovetter (Granovetter, 1978). *Contraejemplo:* inferir después de un estallido que «la gente estaba lista» no mide umbrales; los reconstruye desde el resultado.
+**Umbral de participación.** Pregúntate cuántas personas tendrían que salir a la calle para que tú también salieras. Esa cifra, expresada como proporción de los demás, es tu umbral. Mark Granovetter propuso describir una población por la distribución de esos umbrales y calcular el resultado agregado como punto fijo, el nivel de participación en el que nadie más cambia de decisión (Granovetter, 1978). Un detalle importante: dos poblaciones casi idénticas pueden producir resultados opuestos. Lo que no se puede hacer es medir umbrales después del estallido diciendo que «la gente estaba lista»: eso no los mide, los reconstruye desde el resultado.
 
-**Caso negativo.** Unidad en la que el resultado era posible y no se produjo. *Definición operacional:* se justifica su inclusión por la presencia de al menos parte de las condiciones que la teoría considera relevantes, con criterios fijados antes de clasificar el desenlace. *Contraejemplo:* comparar Francia en 1789 con una sociedad de cazadores-recolectores proporciona un caso sin revolución y ninguna información útil.
+**Caso negativo.** Es una unidad donde el resultado era posible y no ocurrió. Sin ellos no se puede estimar riesgo, porque solo se ve a quienes ganaron la lotería. Para incluir un caso negativo se justifica que tenía al menos parte de las condiciones que la teoría considera relevantes, con criterios fijados antes de saber el desenlace. Comparar Francia en 1789 con una sociedad de cazadores-recolectores entrega un caso sin revolución y ninguna información útil.
 
 ## 📖 Desarrollo
 
@@ -79,11 +79,11 @@ El aporte fue reconocer regularidades de secuencia, algunas todavía útiles: la
 
 Entre los años cincuenta y setenta, la respuesta se buscó en desequilibrios sociales y psicológicos producidos por el cambio. James Davies formuló la curva en J: la revolución sería probable cuando un periodo prolongado de mejora es seguido por una reversión brusca que abre una brecha entre expectativas y realidad (Davies, 1962). Chalmers Johnson la pensó como respuesta a una desincronización entre valores y entorno en un sistema social (Johnson, 1966). Gurr, visto en [C104](../B14-guerra-revolucion-y-colapso/C104-guerras-civiles.md), generalizó la privación relativa.
 
-Tilly formuló la objeción decisiva desde dentro del periodo: el descontento es mucho más común que la revolución, y lo que distingue a los episodios es la capacidad de grupos organizados para movilizar recursos y disputar el poder, junto con la estructura de oportunidades y de represión (Tilly, 1978). El problema abierto de esta generación fue que sus variables centrales se inferían con facilidad del resultado y no explicaban la organización ni el Estado.
+Tilly formuló la objeción decisiva desde dentro del periodo: el descontento es mucho más común que la revolución, y lo que distingue a los episodios es la capacidad de grupos organizados para movilizar recursos y disputar el poder, junto con la estructura de oportunidades y de represión (Tilly, 1978). El problema abierto de esta generación fue que sus variables centrales (frustración, desajuste de valores) se inferían con facilidad del resultado: si hubo revolución, es que había frustración. Y no explicaban ni la organización ni el Estado.
 
 ### Tercera generación: el Estado en el centro
 
-Theda Skocpol reordenó el campo. Comparó Francia, Rusia y China, con casos de contraste donde no hubo revolución social, y argumentó que las revoluciones sociales no se «hacen»: ocurren cuando un Estado agrario sometido a presión militar internacional no puede extraer recursos adicionales porque clases dominantes con capacidad de veto se lo impiden, el aparato se quiebra y campesinados con autonomía organizativa pueden rebelarse (Skocpol, 1979). La frase del bloque anterior sobre cómo obtiene recursos quien gobierna se vuelve aquí el eje causal.
+Theda Skocpol reordenó el campo. Comparó Francia, Rusia y China, con casos de contraste donde no hubo revolución social, y argumentó que las revoluciones sociales no se «hacen»: ocurren cuando un Estado agrario sometido a presión militar internacional no puede extraer recursos adicionales porque clases dominantes con capacidad de veto se lo impiden, el aparato se quiebra y campesinados con autonomía organizativa pueden rebelarse (Skocpol, 1979). La capacidad del Estado para obtener recursos de quienes tienen el dinero y las armas, es decir, cómo se financia quien gobierna, se vuelve aquí el eje causal.
 
 Jack Goldstone añadió la demografía y la sincronía. En su modelo, el crecimiento sostenido de la población en sociedades agrarias poco flexibles produce a la vez inflación y tensión fiscal, competencia entre élites por posiciones escasas y empobrecimiento popular urbano y rural; la ruptura sobreviene cuando los tres procesos coinciden (Goldstone, 1991). Es la base de la teoría estructural-demográfica estudiada en [B08](../B08-teoria-estructural-demografica/README.md).
 
@@ -195,15 +195,13 @@ El modelo ilustra tres ideas del campo. Condiciones estructurales similares pued
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene moderadamente** que la debilidad o crisis del Estado, la división de élites y la defección o neutralidad de sectores de las fuerzas coercitivas están asociadas con situaciones revolucionarias que alcanzan resultados revolucionarios. Es el núcleo más compartido entre la tercera y la cuarta generación.
+El núcleo más compartido entre las generaciones tercera y cuarta es razonablemente sólido, aunque no definitivo: la debilidad o crisis del Estado, la división de las élites y la defección o neutralidad de sectores de las fuerzas coercitivas están asociadas con que una situación revolucionaria termine en resultado revolucionario. De modo parecido, los procesos de cascada, con preferencias ocultas y umbrales que dependen unos de otros, ayudan a explicar la brusquedad y lo impredecible de muchos estallidos. El mecanismo es teóricamente sólido y difícil de medir de manera directa.
 
-**Sostiene moderadamente** que procesos de cascada, con preferencias ocultas y umbrales interdependientes, contribuyen a explicar la brusquedad y la imprevisibilidad de muchos estallidos. El mecanismo es teóricamente sólido y difícil de medir de manera directa.
+Aquí hay más discusión. Se debate si la ventaja de la resistencia no violenta es un efecto causal, porque los movimientos pueden elegir sus tácticas según sus probabilidades de éxito, y porque su desempeño parece haber variado en años recientes. También se discuten el papel de la demografía, la existencia de una secuencia típica de las revoluciones y si se pueden comparar las revoluciones sociales agrarias con las urbanas contemporáneas.
 
-**Es materia de debate** la ventaja de la resistencia no violenta como efecto causal, porque los movimientos pueden elegir tácticas en función de sus probabilidades de éxito y porque el desempeño parece haber variado en años recientes. También se discuten el papel de la demografía, la existencia de una secuencia típica y la comparabilidad entre revoluciones sociales agrarias y revoluciones urbanas contemporáneas.
+La curva en J, en cambio, tiene poco respaldo como ley general. Describe algunos episodios, falla en muchos otros y es fácil de ajustar a posteriori, eligiendo a conveniencia el periodo de referencia.
 
-**Sostiene de manera débil** la curva en J como ley general. Describe algunos episodios, falla en muchos otros y es fácil de ajustar retrospectivamente eligiendo el periodo de referencia.
-
-**No sostiene** que sea posible pronosticar la fecha de una revolución en un país concreto. No sostiene que condiciones estructurales exculpen o anulen decisiones: la represión de una protesta es elegida por alguien. No sostiene que las revoluciones, como clase, mejoren o empeoren la vida de sus poblaciones: la dispersión de resultados es enorme e incluye emancipaciones y catástrofes. Y no autoriza el uso de estas teorías como manual para vigilar o neutralizar movimientos sociales a partir de indicadores de riesgo.
+Y hay cosas que nada de esto autoriza. No permite pronosticar la fecha de una revolución en un país concreto. No permite pensar que las condiciones estructurales exculpan o anulan las decisiones: la represión de una protesta es elegida por alguien. No dice que las revoluciones, como clase, mejoren o empeoren la vida de sus poblaciones: la dispersión de resultados es enorme e incluye emancipaciones y catástrofes. Y no justifica que estas teorías se usen como manual para vigilar o neutralizar movimientos sociales a partir de indicadores de riesgo.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -264,13 +262,13 @@ Una predicción es que la intensidad y precocidad de la ruptura entre territorio
 
 ## ⚠️ Errores frecuentes
 
-**Seleccionar por el desenlace.** Es el error fundacional. Sin casos negativos, no hay estimación de riesgo.
+**Seleccionar por el desenlace.** Es el error fundacional. Si solo estudias las revoluciones que ocurrieron, todas se parecen en algo, pero no sabes cuántos países con esos mismos rasgos siguieron tranquilos. Sin casos negativos, no hay estimación de riesgo.
 
 **Confundir situación con resultado.** Explicar por qué hubo soberanía múltiple y explicar por qué ganó el desafiante son tareas distintas.
 
 **Reconstruir umbrales o agravios desde el estallido.** Lo que se infiere del resultado no puede usarse para explicarlo.
 
-**Tratar la definición como hallazgo.** Si revolución exige cambio de clases, la afirmación de que las independencias no fueron revoluciones puede ser verdadera por definición.
+**Tratar la definición como hallazgo.** Si revolución exige cambio de clases, la afirmación de que las independencias no fueron revoluciones puede ser verdadera por definición, y no porque los datos lo muestren.
 
 **Acumular variables hasta no poder perder.** Una teoría compatible con cualquier desenlace no ha explicado ninguno.
 

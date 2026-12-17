@@ -57,21 +57,21 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Agravio colectivo.** Percepción compartida de trato injusto hacia un grupo, atribuible a otros actores y susceptible de acción. *Definición operacional:* se mide con desigualdades entre grupos (horizontales), exclusión del poder ejecutivo, pérdida reciente de autonomía o de estatus, registradas antes del conflicto. *Contraejemplo:* el coeficiente de Gini de ingresos entre individuos de un país no mide agravio colectivo, porque puede ser alto sin que la desigualdad siga líneas de grupo.
+**Agravio colectivo.** Es la sensación compartida por un grupo de que se le trata injustamente, con responsables identificables y la disposición a actuar. Para medirlo no sirve preguntar «¿están enojados?» después de la guerra; se recurre a señales registradas antes: desigualdades entre grupos (las llamadas horizontales, como la brecha de ingresos entre una región indígena y el resto), exclusión del poder ejecutivo o pérdida reciente de autonomía o de estatus. No es lo mismo que la desigualdad en general: el coeficiente de Gini, que resume la desigualdad de ingresos entre individuos, puede ser altísimo sin que la brecha siga líneas de grupo, y entonces no dice nada sobre agravio colectivo.
 
-**Codicia o viabilidad económica.** Explicación según la cual la rebelión ocurre donde puede financiarse y donde sus rendimientos privados superan sus costos. *Definición operacional:* se observa la disponibilidad de rentas capturables por un grupo armado y el costo de oportunidad de los reclutas. *Contraejemplo:* un yacimiento submarino operado desde plataformas, difícil de capturar para una guerrilla, aumenta la riqueza exportable del país sin ofrecer botín en el mismo sentido que un aluvión de oro.
+**Codicia o viabilidad económica.** Esta explicación sostiene que la rebelión ocurre donde se puede financiar y donde sus ganancias privadas superan sus costos. Se observa mirando qué rentas puede capturar un grupo armado (un aluvión de oro, una plantación de coca) y cuánto cuesta reclutar, es decir, qué haría un joven si no se uniera, lo que los economistas llaman costo de oportunidad. Importa que la renta sea capturable: un yacimiento submarino operado desde plataformas enriquece al país exportador sin ofrecer botín a una guerrilla de la misma manera que lo hace un río con oro. Y «codicia» es una etiqueta de la teoría, no un diagnóstico de la personalidad de los rebeldes.
 
-**Oportunidad por debilidad estatal.** Explicación según la cual la insurgencia es viable donde el Estado carece de información, caminos y administración para detectarla y contenerla. *Definición operacional:* se aproxima con capacidad administrativa y policial, terreno, distancia, inestabilidad reciente del régimen e independencia reciente. *Contraejemplo:* inferir debilidad estatal de la propia existencia de la guerra es circular.
+**Oportunidad por debilidad estatal.** Aquí la pregunta es qué hace posible una insurgencia, sea cual sea su motivación: un Estado que no tiene información, caminos ni administración para detectarla y contenerla. Se aproxima con capacidad administrativa y policial, terreno, distancia a la capital, inestabilidad reciente del régimen e independencia reciente. Hay una trampa lógica que conviene tener a mano: deducir que el Estado era débil porque estalló una guerra es razonamiento circular, la debilidad tiene que medirse antes y por otra vía.
 
-**Escisión maestra.** Línea de conflicto que da nombre público a la guerra: nación, clase, religión, etnia. *Definición operacional:* se contrasta el discurso de los actores centrales con la distribución local de alineamientos y de violencia. *Contraejemplo:* codificar como «étnica» toda muerte ocurrida en una guerra llamada étnica atribuye a la escisión maestra homicidios que pudieron resolver disputas locales por tierra o venganzas privadas.
+**Escisión maestra.** Es la línea que da nombre público a una guerra: nación, clase, religión, etnia. Para saber si esa línea explica de verdad lo que pasó, se contrasta el discurso de los actores principales con cómo se distribuyen localmente los alineamientos y la violencia. Si no se hace, es fácil leer como «étnica» toda muerte ocurrida en una guerra llamada étnica, cuando muchos homicidios pudieron deberse a disputas de tierras o a venganzas privadas que aprovecharon el desorden.
 
-**Tasa base.** Frecuencia del evento en la población de referencia antes de usar información adicional. *Definición operacional:* número de inicios de guerra civil dividido por país-años en riesgo, que en las bases habituales es del orden de uno o dos por ciento. *Contraejemplo:* reportar que un modelo clasifica correctamente el 98 % de los país-años sin advertir que predecir «nunca hay guerra» logra lo mismo.
+**Tasa base.** Es qué tan frecuente es el evento en la población de referencia, antes de usar cualquier información adicional. Para el inicio de guerras civiles se calcula dividiendo los inicios por los país-años en riesgo (cada país en cada año cuenta una vez), y en las bases habituales ronda el uno o dos por ciento. Es el dato que más se olvida: un modelo que clasifica bien el 98 % de los país-años puede parecer excelente y no serlo, porque predecir «nunca hay guerra» logra lo mismo.
 
 ## 📖 Desarrollo
 
 ### Origen: de la privación relativa a la economía de la rebelión
 
-La explicación por agravio tuvo su formulación clásica en Ted Robert Gurr: la violencia política se vuelve probable cuando crece la brecha entre lo que las personas creen merecer y lo que pueden obtener, mediada por la justificación de la violencia y por el balance coercitivo (Gurr, 1970). La objeción clásica es la del problema de la acción colectiva: los agravios son ubicuos y persistentes, las rebeliones son raras, y participar es peligroso mientras que los beneficios de ganar se reparten también a quien se quedó en casa. Algo más debe explicar la movilización.
+La explicación por agravio tuvo su formulación clásica en Ted Robert Gurr: la violencia política se vuelve probable cuando crece la brecha entre lo que las personas creen merecer y lo que pueden obtener, mediada por la justificación de la violencia y por el balance coercitivo (Gurr, 1970). La objeción clásica es la del problema de la acción colectiva: los agravios están en todas partes y duran décadas, las rebeliones son raras, y participar es peligroso mientras que los beneficios de ganar se reparten también a quien se quedó en casa. Quien razona con frialdad prefiere dejar que otros arriesguen la vida. Algo más debe explicar la movilización.
 
 Paul Collier y Anke Hoeffler llevaron esa objeción hasta el final. Contrastaron indicadores de motivos —desigualdad, falta de derechos políticos, fraccionamiento étnico y religioso— contra indicadores de viabilidad —dependencia de exportaciones primarias, ingreso, escolaridad masculina secundaria, financiamiento de diásporas, población, geografía— y concluyeron que los segundos explicaban mucho mejor los inicios de guerra civil en la segunda mitad del siglo XX (Collier y Hoeffler, 2004). La etiqueta «codicia versus agravio» convirtió el artículo en el eje de la discusión.
 
@@ -85,7 +85,7 @@ El resultado cambió el estado del debate y tiene sus propias dificultades. Los 
 
 ### Diseños con shocks
 
-Una salida al problema de la endogeneidad ha sido buscar variación ajena al conflicto. Edward Miguel, Shanker Satyanath y Ernest Sergenti usaron la variación en lluvias como fuente de variación del crecimiento económico en África subsahariana y encontraron que caídas del crecimiento aumentaban la probabilidad de conflicto civil (Miguel et al., 2004). El diseño es elegante y su supuesto de exclusión es atacable: la lluvia puede afectar a la violencia por vías distintas del ingreso, como la transitabilidad de los caminos.
+Una salida al problema de la endogeneidad (que la causa y el efecto se influyan entre sí y no se pueda saber quién empuja a quién) ha sido buscar variación ajena al conflicto, algo que cambie por razones externas, como la lluvia o el precio de un producto. Edward Miguel, Shanker Satyanath y Ernest Sergenti usaron la variación en lluvias como fuente de variación del crecimiento económico en África subsahariana y encontraron que caídas del crecimiento aumentaban la probabilidad de conflicto civil (Miguel et al., 2004). El diseño es elegante y su supuesto de exclusión es atacable (el diseño exige que la lluvia influya en la violencia solo a través del ingreso): la lluvia puede afectar a la violencia por vías distintas, como la transitabilidad de los caminos.
 
 Oeindrila Dube y Juan Vargas llevaron la idea a municipios colombianos y obtuvieron un resultado que ilumina la ambigüedad de la palabra codicia. Cuando cayó el precio del café, un producto intensivo en trabajo, la violencia aumentó más en los municipios cafetaleros, compatible con un efecto de costo de oportunidad sobre los salarios. Cuando subió el precio del petróleo, intensivo en capital, la violencia aumentó más en los municipios petroleros, compatible con un efecto de botín (Dube y Vargas, 2013). El signo del efecto de un auge depende de a quién enriquece y de qué se puede capturar.
 
@@ -198,15 +198,13 @@ Nada cambió en los mecanismos entre las tres líneas: cambió la composición d
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que las guerras civiles son más frecuentes en países de ingreso bajo, con población grande, con inestabilidad política reciente y con conflictos anteriores. Estas asociaciones aparecen en bases y especificaciones diversas.
+Lo más sólido es el perfil de los países donde estallan guerras civiles: ingreso bajo, población grande, inestabilidad política reciente y conflictos anteriores. Esas asociaciones aparecen en bases de datos y especificaciones muy diversas, y sobre ellas hay poca discusión.
 
-**Sostiene moderadamente** que la exclusión política de grupos y las desigualdades horizontales aumentan el riesgo de rebelión de los grupos afectados, y que shocks de ingreso afectan a la violencia con signos que dependen del tipo de actividad. Hay evidencia seria para ambas, con amenazas de codificación endógena en la primera y de validez externa en la segunda.
+Con menos firmeza se sostiene que la exclusión política de grupos y las desigualdades horizontales aumentan el riesgo de rebelión de los grupos afectados, y que los shocks de ingreso afectan a la violencia con un signo que depende del tipo de actividad económica. Hay evidencia seria en ambos casos, pero cada una arrastra su amenaza: en la primera, una codificación que puede ser endógena, esto es, influida por el propio conflicto; en la segunda, la duda de si lo hallado en un país vale para otros. Parecido es el caso de la violencia contra civiles, que parece condicionada por el control territorial y por la forma de financiamiento; allí la evidencia combina estudios de caso profundos con trabajos cuantitativos posteriores de resultados mixtos.
 
-**Sostiene moderadamente** que el control territorial y la forma de financiamiento condicionan la violencia contra civiles. La evidencia combina estudios de caso profundos con trabajos cuantitativos posteriores de resultados mixtos.
+Sigue discutiéndose cuánto pesan los motivos frente a la viabilidad en el inicio, qué papel juega la diversidad étnica, si existe una «maldición de los recursos» general para la guerra y si los modelos de alerta temprana sirven para algo más que una regla simple basada en la historia de conflicto.
 
-**Es materia de debate** el peso relativo de motivos y viabilidad en el inicio, el papel de la diversidad étnica, la existencia de una «maldición de los recursos» general para la guerra y la utilidad de los modelos de alerta temprana más allá de reglas simples basadas en historia de conflicto.
-
-**No sostiene** que los rebeldes en general sean delincuentes motivados por lucro, lectura que circuló a partir de la etiqueta «codicia» y que sirve a gobiernos interesados en negar causas políticas. No sostiene tampoco que toda rebelión responda a una injusticia o que la justicia de una causa informe sobre la conducta de quien la invoca. Y no sostiene que un puntaje de riesgo por país o por región autorice intervenciones preventivas sobre poblaciones: con las tasas base y el desempeño disponibles, la mayoría de los señalados serían falsos positivos.
+Hay lecturas que los datos no permiten. Que los rebeldes sean, en general, delincuentes motivados por lucro es una conclusión que circuló a partir de la etiqueta «codicia» y que conviene a gobiernos interesados en negar causas políticas. Tampoco puede afirmarse que toda rebelión responda a una injusticia, ni que la justicia de una causa informe sobre la conducta de quien la invoca. Y un puntaje de riesgo por país o por región no autoriza intervenciones preventivas sobre poblaciones: con las tasas base y el desempeño disponibles, la mayoría de los señalados serían falsos positivos.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -267,15 +265,15 @@ Para trabajo, la pendiente es $-1{,}5\times0{,}8+1{,}2\times0{,}1=-1{,}08$. Para
 
 ## ⚠️ Errores frecuentes
 
-**Leer una etiqueta como un motivo.** Que la dependencia de exportaciones primarias prediga guerras no muestra que los rebeldes sean codiciosos.
+**Leer una etiqueta como un motivo.** Que la dependencia de exportaciones primarias prediga guerras no muestra que los rebeldes sean codiciosos; muestra que esos países tienen algo que se puede capturar o un Estado que vive de eso.
 
-**Medir agravios de grupo con variables individuales.** La desigualdad entre personas y la desigualdad entre grupos son objetos distintos.
+**Medir agravios de grupo con variables individuales.** La desigualdad entre personas y la desigualdad entre grupos son objetos distintos, y la teoría del agravio habla de la segunda.
 
-**Confundir inicio y violencia.** Una teoría del comienzo de la guerra no explica la geografía de las masacres.
+**Confundir inicio y violencia.** Una teoría del comienzo de la guerra no explica la geografía de las masacres, que depende de otras cosas, como quién controla cada zona.
 
 **Evaluar con exactitud.** Con eventos raros, no predecir nada produce exactitudes altísimas. Hay que reportar sensibilidad, valor predictivo y comparación con reglas simples.
 
-**Agregar mecanismos de signo opuesto.** Un coeficiente nulo puede ser el promedio de dos efectos grandes.
+**Agregar mecanismos de signo opuesto.** Un coeficiente nulo puede ser el promedio de dos efectos grandes: el café y el petróleo de la práctica en código lo muestran.
 
 **Heredar la categoría de un bando.** «Bandidos», «terroristas», «guerra interna» son con frecuencia afirmaciones de parte. La codificación debe justificarse con hechos observables.
 

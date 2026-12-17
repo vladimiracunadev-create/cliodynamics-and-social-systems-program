@@ -57,15 +57,15 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Contagio o difusión.** Proceso por el cual la ocurrencia de un evento en una unidad altera la probabilidad de eventos en otras por vía de alguna conexión. *Definición operacional:* se especifica de antemano la red de conexión y el canal, y se muestra que la exposición predice adopción después de dar cuenta de shocks comunes y características propias. *Contraejemplo:* dos puertos que protestan la misma semana tras un alza mundial del precio del trigo pueden no haberse influido en absoluto.
+**Contagio o difusión.** Decimos que hay contagio cuando lo que ocurre en un lugar cambia la probabilidad de que ocurra algo parecido en otro, a través de alguna conexión: un periódico, una ruta, un parentesco, un ejército. Para afirmarlo no basta mirar el mapa. Hay que especificar de antemano la red y el canal, y mostrar que estar expuesto predice la adopción después de descontar los shocks comunes y los rasgos propios de cada lugar. Dos puertos que protestan la misma semana tras un alza mundial del precio del trigo pueden no haberse influido en absoluto.
 
-**Shock común.** Cambio externo que afecta a varias unidades y produce respuestas correlacionadas sin interdependencia entre ellas. *Definición operacional:* se identifica un evento de origen independiente de las unidades estudiadas y se predice un patrón de respuesta según exposición y tiempo de llegada. *Contraejemplo:* una protesta en un país que luego inspira otras en sus vecinos no es un shock común para ellos, porque se originó dentro del sistema.
+**Shock común.** Es un cambio externo que afecta a varias unidades a la vez y las hace responder de modo parecido sin que se influyan entre sí, como cuando varias ciudades reaccionan a la misma noticia de Europa. Se identifica porque el evento de origen es independiente de las unidades estudiadas, y entonces se predice un patrón según la exposición y el momento de llegada. No hay que confundirlo con una protesta que inspira otras en sus vecinos: esa se originó dentro del sistema y, para ellos, no es un shock común.
 
-**Contagio complejo.** Difusión en la que adoptar requiere exposición a varias fuentes, porque la conducta es arriesgada, costosa o necesita legitimación. *Definición operacional:* la probabilidad de adopción aumenta de manera no lineal con el número de contactos distintos que ya adoptaron, según el argumento de Damon Centola y Michael Macy (Centola y Macy, 2007). *Contraejemplo:* enterarse de una noticia es un contagio simple: basta una fuente.
+**Contagio complejo.** Hay conductas que se adoptan con una sola señal, como enterarse de una noticia, y otras que piden varias: las arriesgadas, las costosas o las que necesitan legitimación. Nadie se suma a una protesta peligrosa porque un conocido lo hizo; se suma cuando ve a varios. Es el contagio complejo, y su huella es que la probabilidad de adoptar crece de manera no lineal con el número de contactos distintos que ya adoptaron, según el argumento de Damon Centola y Michael Macy (Centola y Macy, 2007). Enterarse de una noticia, en cambio, es contagio simple.
 
-**Ciclo de protesta.** Fase de intensificación del conflicto a través del sistema social, con difusión rápida desde sectores más movilizados a menos movilizados, innovación en formas de acción y eventual declive. *Definición operacional:* se delimita con series de eventos por sector y repertorio, siguiendo la conceptualización de Sidney Tarrow (Tarrow, 1998). *Contraejemplo:* un aumento de huelgas en un solo sindicato durante una negociación colectiva es un episodio y no un ciclo.
+**Ciclo de protesta.** Es una fase en que el conflicto se intensifica en todo el sistema social, con difusión rápida desde los sectores más movilizados a los menos movilizados, innovación en las formas de acción y un declive final. Sidney Tarrow lo conceptualizó y se delimita con series de eventos por sector y por repertorio, es decir, por el conjunto de formas de acción conocidas, como marchas, huelgas o tomas (Tarrow, 1998). Un aumento de huelgas en un solo sindicato durante una negociación colectiva es un episodio, no un ciclo.
 
-**Aprendizaje.** Actualización de creencias sobre factibilidad, costos o técnicas a partir de la experiencia ajena. *Definición operacional:* predice que lo que se difunde depende del **resultado** observado y puede producir imitación tras un éxito y contención tras un fracaso, en desafiantes y en gobiernos. *Contraejemplo:* si la tasa de adopción es la misma después de éxitos resonantes que después de fracasos sangrientos, el aprendizaje sobre resultados no es un buen candidato.
+**Aprendizaje.** Es actualizar lo que uno cree sobre qué se puede lograr, cuánto cuesta o con qué técnicas, a partir de lo que le ocurrió a otro. Su huella distintiva es que importa el resultado: imitación tras un éxito y contención tras un fracaso, tanto entre desafiantes como entre gobiernos. Si la tasa de adopción fuera la misma después de éxitos resonantes que después de fracasos sangrientos, el aprendizaje sobre resultados no sería un buen candidato a explicarla.
 
 ## 📖 Desarrollo
 
@@ -77,7 +77,7 @@ Del nivel individual al internacional hay un salto. Que una persona en Leipzig a
 
 ### Cuatro mecanismos con huellas distintas
 
-La literatura sobre difusión de políticas y de regímenes distingue mecanismos que conviene importar. **Emulación**: se copia un modelo por su prestigio. **Aprendizaje**: se infiere de resultados observados. **Coerción**: un actor externo empuja. **Flujos**: personas, armas, dinero o combatientes cruzan la frontera y cambian las condiciones materiales.
+La literatura sobre difusión de políticas y de regímenes distingue cuatro mecanismos que conviene importar a este caso. Las palabras son técnicas y sus significados, sencillos. **Emulación**: se copia un modelo por su prestigio. **Aprendizaje**: se infiere de resultados observados. **Coerción**: un actor externo empuja. **Flujos**: personas, armas, dinero o combatientes cruzan la frontera y cambian las condiciones materiales.
 
 Cada uno deja una huella diferente. La emulación predice similitud en formas —consignas, documentos, repertorios— incluso donde las condiciones difieren. El aprendizaje predice dependencia del resultado ajeno. La coerción predice correlación con la posición respecto de la potencia que presiona. Los flujos predicen dependencia de fronteras porosas, refugiados o rutas concretas. Para las juntas de 1810, la circulación de fórmulas jurídicas es evidencia de emulación o de tradición común; la marcha de expediciones porteñas hacia el Alto Perú y, años después, del Ejército de los Andes a Chile es difusión por flujo armado, un mecanismo sobre cuya eficacia hay poca duda.
 
@@ -231,13 +231,11 @@ La prueba de permutación responde exactamente a la hipótesis nula que se le pr
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que protestas, guerras civiles y cambios de régimen se agrupan en el espacio y en el tiempo, y que la información sobre eventos ajenos circula y es citada por participantes y por gobiernos.
+Que las protestas, las guerras civiles y los cambios de régimen se agrupan en el espacio y en el tiempo está bien establecido, y también que la información sobre eventos ajenos circula y es citada por participantes y por gobiernos. La pregunta difícil es cuánto de ese agrupamiento es interdependencia real.
 
-**Sostiene moderadamente** que parte de ese agrupamiento corresponde a interdependencia real, con buen apoyo para mecanismos de flujo armado a través de fronteras, vínculos étnicos transfronterizos en conflictos separatistas y aprendizaje en episodios documentados de cerca.
+Una parte sí lo es, con apoyo razonable para tres mecanismos: el flujo armado a través de fronteras, los vínculos étnicos transfronterizos en conflictos separatistas y el aprendizaje en episodios documentados de cerca. Lo que sigue en discusión es la magnitud del contagio una vez descontados los shocks comunes y la semejanza previa, el papel específico de los medios digitales, si existen efectos causales de vecindad democrática y si las variables de difusión predicen algo más allá de la historia del propio país.
 
-**Es materia de debate** la magnitud del contagio una vez descontados shocks comunes y semejanza previa, el papel específico de medios digitales, la existencia de efectos de vecindad democrática causales y la utilidad predictiva de variables de difusión más allá de la historia del propio país.
-
-**No sostiene** que un mapa animado de eventos demuestre propagación. No sostiene que la ausencia de eventos en un país vecino demuestre ausencia de influencia. No sostiene que la existencia de inspiración extranjera implique que una protesta fue organizada desde fuera: esa inferencia ha sido una coartada recurrente de gobiernos para desestimar demandas y para reprimir. Y no autoriza a tratar a refugiados, migrantes o manifestantes como vectores de una enfermedad, que es donde la metáfora epidemiológica se vuelve políticamente peligrosa.
+De los datos no se desprenden cuatro cosas. Un mapa animado de eventos no demuestra propagación. La ausencia de eventos en un país vecino no demuestra ausencia de influencia, porque su gobierno pudo haberse anticipado. La existencia de inspiración extranjera no implica que una protesta fuera organizada desde fuera: esa inferencia ha sido una coartada recurrente de gobiernos para desestimar demandas y para reprimir. Y no permite tratar a refugiados, migrantes o manifestantes como vectores de una enfermedad, que es donde la metáfora epidemiológica se vuelve políticamente peligrosa.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -302,9 +300,9 @@ Unidad: país-episodio expuesto a un éxito resonante en otro país. Medida prev
 
 **Usar la fecha del evento en lugar de la fecha de la noticia.** En sociedades con comunicaciones lentas la diferencia puede invertir la conclusión, y en sociedades rápidas la simultaneidad puede ocultar el canal.
 
-**Permutar contra un azar sin geografía.** Rechazar que los eventos estén repartidos al azar por el mapa no es evidencia de interdependencia.
+**Permutar contra un azar sin geografía.** Rechazar que los eventos estén repartidos al azar por el mapa no es evidencia de interdependencia: ciudades parecidas, vecinas o con las mismas causas se agrupan igual.
 
-**Tomar la prensa por el fenómeno.** La cobertura de protestas es ella misma contagiosa.
+**Tomar la prensa por el fenómeno.** La cobertura de protestas es ella misma contagiosa, de modo que la serie de eventos puede subir solo porque los periódicos empezaron a mirar.
 
 **Omitir a los gobiernos.** La represión o la concesión preventivas pueden borrar la huella de un contagio potente.
 

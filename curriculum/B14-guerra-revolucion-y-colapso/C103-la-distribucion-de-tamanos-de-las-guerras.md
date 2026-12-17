@@ -57,15 +57,15 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Cola pesada.** Propiedad de una distribución en la que los valores muy grandes son lo bastante probables como para dominar sumas y promedios. *Definición operacional:* en la versión de ley de potencia, $P(X>x)$ decrece aproximadamente como $x^{-\alpha}$ por encima de un umbral; diagnósticos útiles son la fracción del total aportada por el 1 % superior y la inestabilidad de la media al añadir observaciones. *Contraejemplo:* la estatura adulta tiene valores extremos, pero ninguna persona altera de modo apreciable la estatura media de un país.
+**Cola pesada.** Es la propiedad de una distribución en la que los valores gigantescos no son rarezas despreciables: son lo bastante probables como para dominar las sumas y los promedios. Contrasta con la estatura adulta, que tiene valores extremos y aun así ninguna persona, por alta que sea, mueve de modo apreciable la estatura media de un país. En las guerras ocurre lo contrario, y una sola puede ser la mayor parte del total. En la versión llamada ley de potencia, la probabilidad $P(X>x)$ de superar un tamaño $x$ decrece aproximadamente como $x^{-\alpha}$ por encima de cierto umbral. Dos pruebas prácticas sirven para reconocerla sin fórmulas: qué fracción del total aporta el 1 % mayor y cuánto se mueve la media al sumar una observación más.
 
-**Exponente de cola.** Parámetro $\alpha$ que gobierna la rapidez con que decae la probabilidad de valores grandes. *Definición operacional:* se estima sobre las observaciones por encima de un umbral declarado, por ejemplo con el estimador de Hill (Hill, 1975), y se reporta con su sensibilidad al umbral. Si $\alpha\le1$ la media teórica no existe, y si $\alpha\le2$ no existe la varianza. *Contraejemplo:* la pendiente de una recta ajustada por mínimos cuadrados a un histograma en ejes logarítmicos no es un estimador fiable de $\alpha$.
+**Exponente de cola.** Es el número $\alpha$ que dice con qué rapidez se vuelven improbables los valores grandes: cuanto menor es, más pesada es la cola y más probable la catástrofe. Se estima sobre las observaciones que superan un umbral declarado de antemano, por ejemplo con el estimador de Hill (Hill, 1975), y se informa con su sensibilidad a ese umbral. Hay dos cifras de referencia: si $\alpha\le1$ la media teórica no existe, y si $\alpha\le2$ no existe la varianza. La tentación habitual es calcularlo ajustando una recta a un histograma en ejes logarítmicos, y esa pendiente no es un estimador fiable de $\alpha$.
 
-**Proceso de inicio.** Mecanismo que determina cuándo comienzan las guerras. *Definición operacional:* se modela la tasa de nuevos conflictos por año, en relación con el número de díadas o de Estados expuestos. *Contraejemplo:* contar guerras en curso en un año mezcla inicios con duración; diez guerras largas no indican una tasa alta de inicio.
+**Proceso de inicio.** Responde a la pregunta de cuándo empiezan las guerras. Se modela con la tasa de nuevos conflictos por año, en relación con cuántos pares de Estados (las llamadas díadas) o cuántos Estados están expuestos a pelear. Se confunde con la cantidad de guerras en curso en un año, que mezcla inicios con duración: diez guerras largas en marcha no indican una tasa alta de inicio, sino que algunas no terminaron.
 
-**Proceso de escalada.** Mecanismo que determina el tamaño que alcanza una guerra una vez iniciada. *Definición operacional:* se modela la distribución de severidad condicional a que haya guerra, y puede cambiar con independencia de la tasa de inicio. *Contraejemplo:* inferir que el mundo es menos propenso a guerras enormes porque empiezan menos guerras confunde ambos procesos.
+**Proceso de escalada.** Responde a otra pregunta: una vez iniciada, ¿hasta qué tamaño llega la guerra? Se modela como la distribución de la severidad condicionada a que haya guerra, y puede cambiar sin que cambie la tasa de inicio. De ahí un error frecuente: concluir que el mundo es menos propenso a guerras enormes solo porque empiezan menos guerras, que es confundir los dos procesos.
 
-**Estacionariedad.** Propiedad de un proceso cuyas reglas probabilísticas no cambian en el tiempo. *Definición operacional:* la hipótesis nula de una prueba de tendencia en guerras suele ser una tasa de inicio y una distribución de severidad constantes; se evalúa con qué frecuencia ese proceso produce series como la observada. *Contraejemplo:* una serie con cincuenta años iniciales terribles y cincuenta finales tranquilos no es por sí sola no estacionaria.
+**Estacionariedad.** Un proceso es estacionario cuando sus reglas probabilísticas no cambian con el tiempo: la tasa de inicio y la distribución de severidad son las mismas en 1850 y en 2000. Es la hipótesis nula, el punto de partida que se intenta refutar, de las pruebas de tendencia en guerras, y se evalúa preguntando con qué frecuencia un proceso así produciría una serie como la observada. Por eso una serie con cincuenta años iniciales terribles y cincuenta finales tranquilos no es, por sí sola, prueba de que algo cambió: puede ser el aspecto normal de un proceso que no cambió.
 
 ## 📖 Desarrollo
 
@@ -73,13 +73,13 @@ Al finalizar la clase podrás:
 
 Lewis Fry Richardson fue matemático, pionero de la predicción numérica del tiempo, cuáquero y conductor de ambulancias en la Primera Guerra Mundial. Dedicó buena parte de su vida posterior a reunir datos sobre «querellas mortales», desde homicidios hasta guerras mundiales, con la convicción de que entender sus regularidades podía ayudar a evitarlas. Clasificó los conflictos por el logaritmo de sus muertos y observó que su frecuencia disminuía de manera regular con la magnitud: por cada paso hacia arriba en orden de magnitud, había un número sistemáticamente menor de guerras, con una relación aproximadamente lineal en escala logarítmica (Richardson, 1948). La obra completa se publicó de manera póstuma (Richardson, 1960).
 
-Richardson observó también algo sobre el calendario: los inicios de guerra se parecían a lo que produciría un proceso aleatorio con tasa aproximadamente constante, del tipo Poisson. Las dos observaciones juntas componen la línea de base de casi toda la discusión posterior: **inicios casi aleatorios y severidades de cola muy pesada**.
+Richardson observó también algo sobre el calendario: los inicios de guerra se parecían a lo que produciría un proceso aleatorio con tasa aproximadamente constante, del tipo Poisson, el que describe, por ejemplo, las llamadas que llegan a una central: impredecibles una a una, regulares en promedio. Las dos observaciones juntas componen la línea de base de casi toda la discusión posterior: **inicios casi aleatorios y severidades de cola muy pesada**.
 
 ### Cómo se ve una cola pesada
 
 El contraste más útil es entre sumas. En una distribución de cola ligera, para que la suma de cien observaciones sea inusualmente grande, muchas tienen que serlo un poco. En una de cola pesada, lo típico es que una sola lo sea muchísimo. De ahí que el total de muertes en guerra de un siglo pueda estar dominado por uno o dos episodios.
 
-Mark Newman ofrece una introducción clara a las leyes de potencia y distribuciones afines, con ejemplos que incluyen la severidad de guerras y con una revisión de mecanismos que pueden generarlas (Newman, 2005). La advertencia central viene de Aaron Clauset, Cosma Shalizi y Newman: ajustar una recta en ejes log-log es un procedimiento sesgado, muchas distribuciones distintas parecen rectas en ese gráfico, y lo correcto es estimar por máxima verosimilitud por encima de un umbral, evaluar la bondad de ajuste y comparar con alternativas como la log-normal (Clauset et al., 2009). Con los tamaños de muestra disponibles para guerras, distinguir entre una ley de potencia y otra cola pesada suele ser difícil.
+Mark Newman ofrece una introducción clara a las leyes de potencia y distribuciones afines, con ejemplos que incluyen la severidad de guerras y con una revisión de mecanismos que pueden generarlas (Newman, 2005). La advertencia central viene de Aaron Clauset, Cosma Shalizi y Newman: ajustar una recta en ejes log-log es un procedimiento sesgado, muchas distribuciones distintas parecen rectas en ese gráfico, y lo correcto es estimar por máxima verosimilitud (buscar el valor del parámetro que hace más probables los datos observados) por encima de un umbral, evaluar la bondad de ajuste y comparar con alternativas como la log-normal, otra familia de colas largas pero menos extrema (Clauset et al., 2009). Con los tamaños de muestra disponibles para guerras, distinguir entre una ley de potencia y otra cola pesada suele ser difícil.
 
 Esa dificultad importa menos de lo que parece para algunas conclusiones y mucho para otras. Que la cola es pesada, y que por tanto los promedios de corto plazo engañan, se sostiene bajo varias familias. La probabilidad de una guerra con cien millones de muertos, en cambio, depende de la extrapolación y puede cambiar en órdenes de magnitud con la forma funcional.
 
@@ -133,7 +133,7 @@ Antes de comparar siglos o regiones hay que decidir qué magnitud se distribuye,
 
 Las tres pueden tener tendencias distintas sobre los mismos datos. Si la población mundial se multiplica y la severidad absoluta de las mayores guerras se mantiene, la exposición global disminuye sin que haya cambiado nada en la capacidad de matar de un conflicto. Quien elige normalizar por población mundial supone, implícitamente, que el tamaño posible de una guerra escala con el número de habitantes del planeta; quien no normaliza supone que no. Ninguno de los dos supuestos es obvio, y un artículo debería defender el suyo y mostrar el otro.
 
-Hay además una distinción entre muertes por unidad de tiempo y muertes por guerra. Una guerra de treinta años con trescientos mil muertos y una de un año con la misma cifra aportan lo mismo a la distribución de severidades y cosas muy distintas a una serie anual. Las pruebas de tendencia sobre series anuales heredan la autocorrelación que producen las guerras largas, con el problema de falsos quiebres visto en [C066](../B11-historia-comparada-america-latina-y-chile/C066-chile-caso-longitudinal.md). Por eso suele ser preferible modelar por separado cuándo empieza cada guerra, cuánto dura y con qué intensidad se libra, y recomponer después el total, en lugar de aplicar una prueba directamente a la suma de muertos de cada año.
+Hay además una distinción entre muertes por unidad de tiempo y muertes por guerra. Una guerra de treinta años con trescientos mil muertos y una de un año con la misma cifra aportan lo mismo a la distribución de severidades y cosas muy distintas a una serie anual. Las pruebas de tendencia sobre series anuales heredan la autocorrelación que producen las guerras largas (el dato de un año se parece al del año anterior porque es la misma guerra), con el problema de falsos quiebres visto en [C066](../B11-historia-comparada-america-latina-y-chile/C066-chile-caso-longitudinal.md). Por eso suele ser preferible modelar por separado cuándo empieza cada guerra, cuánto dura y con qué intensidad se libra, y recomponer después el total, en lugar de aplicar una prueba directamente a la suma de muertos de cada año.
 
 ### Frontera: riesgo sin frecuencia
 
@@ -147,7 +147,7 @@ Estimaremos a mano el exponente de cola de un conjunto **ficticio** de guerras. 
 
 **Paso 1. Mirar antes de estimar.** El total es $473{,}2$ mil muertes. La guerra mayor aporta $420/473{,}2\approx89\,\%$. La media es 59,2 mil y la mediana, $(3{,}0+4{,}8)/2=3{,}9$ mil. La media es quince veces la mediana y ninguna de las ocho guerras se parece a ella.
 
-**Paso 2. El estimador de Hill.** Con umbral $x_{\min}=1$ (mil muertes) y $n=8$ observaciones por encima, el estimador de máxima verosimilitud para una Pareto es
+**Paso 2. El estimador de Hill.** Con umbral $x_{\min}=1$ (mil muertes) y $n=8$ observaciones por encima, el estimador de máxima verosimilitud para una distribución de Pareto, la ley de potencia por encima de un mínimo, es
 
 $$
 \hat\alpha=\frac{n}{\sum_{i=1}^{n}\ln(x_i/x_{\min})}.
@@ -216,15 +216,13 @@ Para continuar, introduce un cambio verdadero: reduce `p_inicio` a la mitad en l
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que la distribución de severidades de las guerras registradas es de cola muy pesada: una pequeña minoría de guerras concentra la mayor parte de las muertes. El resultado aparece desde Richardson con bases y métodos distintos.
+Lo más firme de la clase es la forma de la distribución: la severidad de las guerras registradas es de cola muy pesada, de modo que una minoría pequeña de guerras concentra la mayor parte de las muertes. El resultado reaparece desde Richardson con bases de datos y métodos distintos, y por eso nadie serio lo discute.
 
-**Sostiene moderadamente** que una ley de potencia es una descripción razonable de la parte superior de la distribución por encima de cierto umbral. Con las muestras disponibles, alternativas de cola pesada no siempre pueden descartarse, y el exponente es sensible a umbral, unidad y fuente.
+Con menos seguridad puede decirse que una ley de potencia describe razonablemente la parte alta de la distribución por encima de cierto umbral. Con las muestras disponibles no siempre se pueden descartar otras colas pesadas, y el exponente depende del umbral, de la unidad escogida y de la fuente. Algo parecido pasa con las tendencias: la serie de muertes en guerras interestatales desde el siglo XIX no permite, por sí sola, rechazar con fuerza un proceso estacionario. Esa conclusión depende de la potencia de las pruebas, es decir, de su capacidad para detectar un cambio cuando existe, y no equivale a haber demostrado que nada cambió.
 
-**Sostiene moderadamente** que la serie de muertes en guerras interestatales desde el siglo XIX no permite, por sí sola, rechazar con fuerza un proceso estacionario de severidades. Esta conclusión depende de la potencia de las pruebas y no equivale a haber demostrado que nada cambió.
+Lo que sigue en disputa es si desde 1945 han cambiado la tasa de inicio o la propensión a escalar, cuánto pesa la evidencia sobre mecanismos frente a la evidencia sobre resultados, y qué proceso genera la cola. También es discutible la calidad de las cifras premodernas que alimentan las series muy largas.
 
-**Es materia de debate** si la propensión a escalar o la tasa de inicio han cambiado desde 1945, qué peso dar a evidencia sobre mecanismos frente a evidencia sobre resultados y qué proceso genera la cola. También lo es la calidad de las cifras premodernas usadas en series muy largas.
-
-**No sostiene** que las guerras sean inevitables ni que su tamaño sea ajeno a decisiones humanas: una distribución describe resultados agregados y es compatible con que cada escalada haya tenido responsables. No sostiene pronósticos de la fecha de la próxima gran guerra. No sostiene la frase «el riesgo es bajo porque hace mucho que no ocurre». Y no autoriza a tratar ochenta millones de muertos como la cola de una curva sin más: la utilidad del modelo es dimensionar un riesgo que se quiere evitar.
+Hay cosas que de estos datos no se desprenden. Que las guerras sean inevitables, por ejemplo: una distribución describe resultados agregados y es compatible con que cada escalada haya tenido responsables concretos. Tampoco se desprende un pronóstico de la fecha de la próxima gran guerra, ni la frase «el riesgo es bajo porque hace mucho que no ocurre». Y no autoriza a tratar ochenta millones de muertos como la cola de una curva sin más: la utilidad del modelo es dimensionar un riesgo que se quiere evitar.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -291,17 +289,17 @@ que es la función de supervivencia de una exponencial de tasa $\alpha$. La medi
 
 ## ⚠️ Errores frecuentes
 
-**Resumir con la media.** En una cola pesada, la media muestral describe sobre todo a la observación mayor.
+**Resumir con la media.** En una cola pesada, la media muestral describe sobre todo a la observación mayor. Decir que «la guerra promedio causó 40 mil muertes» cuando cuatro de cinco causaron menos de siete mil es una descripción que no se parece a ninguna guerra real.
 
-**Declarar ley de potencia por un gráfico.** La rectitud visual en ejes logarítmicos es compatible con varias distribuciones.
+**Declarar ley de potencia por un gráfico.** La rectitud visual en ejes logarítmicos es compatible con varias distribuciones distintas, y el ojo se deja engañar con facilidad.
 
-**Leer calma como cambio.** Décadas sin eventos extremos son esperables bajo procesos estacionarios.
+**Leer calma como cambio.** Décadas sin eventos extremos son esperables bajo procesos estacionarios; es lo que muestra la práctica en código.
 
-**Mezclar inicio y severidad.** Menos guerras y guerras menos letales son proposiciones distintas, con pruebas distintas.
+**Mezclar inicio y severidad.** Menos guerras y guerras menos letales son proposiciones distintas, con pruebas distintas, y una puede ser cierta sin la otra.
 
 **Ignorar la unidad.** Batallas, campañas, guerras y conjuntos de guerras tienen distribuciones diferentes. Cambiar de unidad a mitad del argumento invalida la comparación.
 
-**Naturalizar.** Decir que la guerra «obedece» a una ley de potencia sugiere fatalidad. La distribución resume resultados de decisiones y puede cambiar si cambian ellas.
+**Naturalizar.** Decir que la guerra «obedece» a una ley de potencia sugiere fatalidad, como si fuera un fenómeno de la naturaleza. La distribución resume resultados de decisiones y puede cambiar si cambian ellas.
 
 ## ✅ Autoevaluación y rúbrica
 

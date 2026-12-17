@@ -57,15 +57,15 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Colapso político.** Pérdida rápida y sustantiva de un nivel establecido de organización sociopolítica. *Definición operacional:* se documenta, en un lapso corto en relación con la duración previa del sistema, la desaparición o contracción severa de instituciones centrales identificadas, con su cronología; la idea de pérdida rápida de complejidad sigue a Joseph Tainter (Tainter, 1988). *Contraejemplo:* el traslado de la capital a otra ciudad con continuidad de dinastía, administración y tributación no es colapso, aunque la ciudad antigua quede vacía.
+**Colapso político.** Es la pérdida rápida y sustantiva de un nivel de organización política que se había alcanzado: la desaparición o contracción severa de las instituciones centrales de un sistema, en un lapso corto en comparación con lo que el sistema había durado. La idea de pérdida rápida de complejidad sigue a Joseph Tainter (Tainter, 1988). Para afirmarlo hay que nombrar qué instituciones se perdieron y fecharlo. Por eso no cuenta como colapso el traslado de una capital con continuidad de dinastía, administración y tributación, aunque la ciudad antigua quede vacía.
 
-**Complejidad como inversión.** Entendimiento de jerarquías, especialistas, registros e infraestructura como soluciones a problemas, que cuestan energía y recursos. *Definición operacional:* se aproxima por costos por habitante de administración, coerción y construcción pública, en relación con indicadores de lo que esos gastos obtienen. *Contraejemplo:* el tamaño de un monumento no mide por sí solo la carga de mantener un sistema, porque pudo erigirse a lo largo de siglos.
+**Complejidad como inversión.** Tainter propone mirar las jerarquías, los especialistas, los registros y la infraestructura como soluciones a problemas, que cuestan energía y recursos. Mantener una burocracia es como mantener una casa grande: se justifica mientras da más de lo que cuesta. Se aproxima con los costos por habitante de administración, coerción y construcción pública, comparados con lo que esos gastos obtienen. El tamaño de un monumento no basta como medida: pudo erigirse a lo largo de siglos y no pesar nunca mucho sobre una generación.
 
-**Sincronía.** Ocurrencia de eventos en lugares distintos dentro de una ventana lo bastante estrecha como para sugerir causa o conexión común. *Definición operacional:* la ventana se fija en relación con el mecanismo propuesto y se evalúa frente a la incertidumbre de datación y frente a la frecuencia de coincidencias esperables por azar. *Contraejemplo:* cinco destrucciones asignadas «a alrededor de 1200» por fases cerámicas de ochenta años pueden estar separadas por varias generaciones.
+**Sincronía.** Es que varios eventos en lugares distintos ocurran dentro de una ventana de tiempo tan estrecha que sugiera una causa o conexión común. La ventana se fija según el mecanismo propuesto y se compara con la incertidumbre de las fechas y con las coincidencias que el azar produciría de todos modos. Es fácil engañarse: cinco destrucciones asignadas «a alrededor de 1200» por fases de cerámica de ochenta años pueden estar separadas por varias generaciones.
 
-**Abandono.** Cese o reducción drástica de la ocupación de un lugar. *Definición operacional:* se establece con evidencia positiva de desocupación en sectores excavados y prospectados, con estimación de fecha y de destino posible de la población. *Contraejemplo:* la ausencia de cerámica fina en un periodo puede reflejar el fin de su producción y no la ausencia de habitantes.
+**Abandono.** Es el cese o la reducción drástica de la ocupación de un lugar. Se establece con evidencia positiva de que los sectores excavados y prospectados quedaron desocupados, con una estimación de la fecha y del posible destino de la población. Hay un atajo peligroso: la ausencia de cerámica fina en un periodo puede reflejar el fin de su producción, no la ausencia de habitantes.
 
-**Persistencia.** Continuidad de poblaciones, prácticas, asentamientos o instituciones a través de una ruptura. *Definición operacional:* se enumeran explícitamente las dimensiones que continúan con la evidencia de cada una, en la misma ficha que documenta lo que se pierde. *Contraejemplo:* invocar la persistencia de la población para negar que hubiera colapso político confunde los sujetos en sentido opuesto.
+**Persistencia.** Es la continuidad de poblaciones, prácticas, asentamientos o instituciones a través de una ruptura. En una buena ficha se enumeran las dimensiones que continúan y la evidencia de cada una, junto a las que se pierden. Es el complemento obligado del colapso, y también se puede usar mal: invocar la persistencia de la población para negar que hubiera colapso político confunde los sujetos en sentido opuesto.
 
 ## 📖 Desarrollo
 
@@ -73,7 +73,7 @@ Al finalizar la clase podrás:
 
 El libro de Tainter sigue siendo el punto de partida porque ofrece un mecanismo general. Las sociedades resuelven problemas añadiendo complejidad: más funcionarios, más control, más infraestructura, más ejército. Al principio, cada unidad de inversión rinde mucho. Con el tiempo se agotan las soluciones baratas y los rendimientos marginales decrecen. Llega un punto en que sostener o aumentar la complejidad cuesta más de lo que aporta a buena parte de la población, el sistema queda sin reservas ante un shock y la simplificación se vuelve, para muchos actores, una opción económicamente atractiva. Tainter desarrolló el argumento con el Imperio romano occidental, las tierras bajas mayas y el Chaco norteamericano (Tainter, 1988).
 
-La teoría tiene virtudes. Explica por qué shocks que antes se absorbían se vuelven fatales. Da agencia a quienes dejan de colaborar. Y desplaza la pregunta desde «qué golpeó» hacia «por qué esta vez no hubo respuesta». Tiene también tres problemas serios. El primero es de medición: el rendimiento marginal rara vez se observa de manera independiente y corre el riesgo de inferirse del colapso. El segundo es de alcance: en un sistema de Estados en competencia, simplificarse significa ser absorbido por un vecino, de modo que el propio Tainter restringe el colapso a situaciones de vacío de poder o de colapso simultáneo de pares. El tercero es de tiempo: la teoría dice poco sobre cuándo.
+La teoría tiene virtudes. Explica por qué shocks (golpes externos, como una sequía o una invasión) que antes se absorbían se vuelven fatales. Da agencia a quienes dejan de colaborar. Y desplaza la pregunta desde «qué golpeó» hacia «por qué esta vez no hubo respuesta». Tiene también tres problemas serios. El primero es de medición: el rendimiento marginal, es decir, cuánto se gana por cada unidad adicional de inversión, rara vez se observa de manera independiente y corre el riesgo de inferirse del colapso. El segundo es de alcance: en un sistema de Estados en competencia, simplificarse significa ser absorbido por un vecino, de modo que el propio Tainter restringe el colapso a situaciones de vacío de poder o de colapso simultáneo de pares. El tercero es de tiempo: la teoría dice poco sobre cuándo.
 
 Una predicción que puede fallar es la siguiente: en los siglos previos a un colapso atribuido a este mecanismo, el gasto por habitante en administración y coerción debe crecer mientras los indicadores de lo que ese gasto produce se estancan. Si el gasto caía antes de la ruptura, el mecanismo no es el adecuado para ese caso.
 
@@ -203,15 +203,15 @@ La conclusión práctica es que la misma técnica de datación puede borrar una 
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que los sistemas palaciales del Egeo y el Estado hitita se desintegraron hacia el final del Bronce Final y que la mayoría de las dinastías y capitales clásicas de las tierras bajas mayas meridionales dejó de funcionar entre los siglos VIII y X, con pérdidas grandes de población urbana.
+Hay dos hechos firmes: los sistemas palaciales del Egeo y el Estado hitita se desintegraron hacia el final del Bronce Final, y la mayoría de las dinastías y capitales clásicas de las tierras bajas mayas meridionales dejó de funcionar entre los siglos VIII y X, con grandes pérdidas de población urbana.
 
-**Sostiene moderadamente** que hubo episodios secos relevantes en ambas regiones en intervalos que se solapan con esas crisis. Los registros paleoclimáticos han mejorado mucho, con incertidumbres de datación y de traducción a condiciones agrícolas locales.
+Con algo menos de seguridad se sabe que hubo episodios secos relevantes en ambas regiones en intervalos que se solapan con esas crisis. Los registros paleoclimáticos han mejorado mucho, aunque todavía arrastran incertidumbres de datación y de traducción a condiciones agrícolas locales: no es lo mismo un descenso de lluvia en un gráfico que lo que esa sequía significó para una aldea.
 
-**Es materia de debate** la contribución causal de la sequía frente a guerra, dinámicas políticas, reorientación comercial y otros factores; el grado de sincronía real en el Mediterráneo oriental; la magnitud de la caída demográfica total frente a redistribución; y la validez general de la teoría de rendimientos marginales decrecientes.
+Lo discutido es cuánto contribuyó la sequía frente a la guerra, las dinámicas políticas, la reorientación comercial y otros factores; cuán sincrónicas fueron realmente las destrucciones en el Mediterráneo oriental; si la caída demográfica total fue tan grande o si hubo sobre todo redistribución; y si vale en general la teoría de los rendimientos marginales decrecientes.
 
-**Sostiene de manera débil** explicaciones monocausales, ya sean los Pueblos del Mar, la sequía, los terremotos o la deforestación. También sostiene débilmente lecturas de proxies demográficos basados en sumas de radiocarbono cuando no van acompañadas de pruebas contra modelos nulos.
+Los datos respaldan poco las explicaciones monocausales, sean los Pueblos del Mar, la sequía, los terremotos o la deforestación. Respaldan poco, además, las lecturas de proxies demográficos basados en sumas de radiocarbono cuando no se prueban contra modelos nulos.
 
-**No sostiene** que «civilizaciones» enteras, entendidas como poblaciones y tradiciones, desaparecieran en estos episodios; los pueblos mayas son hoy millones de personas. No sostiene que de estos casos pueda derivarse un pronóstico de colapso para sociedades industriales contemporáneas, cuya base energética, escala e interdependencia son de otro orden. Y no sostiene que colapso político haya sido siempre peor para la mayoría: para quienes pagaban tributo y trabajaban para un palacio, su desaparición pudo significar cosas muy distintas que para la corte.
+Y hay cosas que no dicen. No dicen que «civilizaciones» enteras, entendidas como poblaciones y tradiciones, desaparecieran en estos episodios; los pueblos mayas son hoy millones de personas. No permiten derivar un pronóstico de colapso para sociedades industriales contemporáneas, cuya base energética, escala e interdependencia son de otro orden. Tampoco dicen que el colapso político haya sido siempre peor para la mayoría: para quienes pagaban tributo y trabajaban para un palacio, su desaparición pudo significar cosas muy distintas que para la corte.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -272,15 +272,15 @@ Se requiere $\Phi(30/\sigma_D)\ge0{,}95$, es decir $30/\sigma_D\ge1{,}645$ y $\s
 
 ## ⚠️ Errores frecuentes
 
-**Colapso sin sujeto.** «Colapsó la civilización» mezcla instituciones, población y cultura, que pueden seguir trayectorias opuestas.
+**Colapso sin sujeto.** «Colapsó la civilización» mezcla instituciones, población y cultura, que pueden seguir trayectorias opuestas. La pregunta útil es qué colapsó, y de quién.
 
-**Coincidencia sin resolución.** Dos eventos «alrededor de la misma fecha» pueden estar separados por tres generaciones. Hay que reportar el error.
+**Coincidencia sin resolución.** Dos eventos «alrededor de la misma fecha» pueden estar separados por tres generaciones. Hay que reportar el error de la datación.
 
-**Sequía sin contrafáctico.** Encontrar un periodo seco antes de una crisis informa poco si no se examinan los periodos secos sin crisis.
+**Sequía sin contrafáctico.** Encontrar un periodo seco antes de una crisis informa poco si no se examinan los periodos secos que no vinieron seguidos de crisis.
 
-**Inferir rendimientos decrecientes del final.** Si la única evidencia de que la complejidad ya no rendía es que el sistema cayó, la teoría se ha usado para describir.
+**Inferir rendimientos decrecientes del final.** Si la única evidencia de que la complejidad ya no rendía es que el sistema cayó, la teoría se ha usado para describir, no para explicar.
 
-**Leer silencio monumental como vacío humano.** El fin de inscripciones reales documenta el fin de reyes que las encargaban.
+**Leer silencio monumental como vacío humano.** El fin de las inscripciones reales documenta el fin de los reyes que las encargaban, no el de la gente.
 
 **Moralizar el pasado.** Narrar un colapso como castigo por imprudencia ambiental suele decir más sobre preocupaciones del presente que sobre el caso.
 

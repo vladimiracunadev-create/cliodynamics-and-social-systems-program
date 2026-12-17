@@ -57,15 +57,15 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Golpe de Estado.** Intento ilegal y manifiesto, por parte de militares u otras élites dentro del aparato estatal, de deponer al ejecutivo en ejercicio. *Definición operacional:* la formulación es de Jonathan Powell y Clayton Thyne, que consideran exitoso el intento cuando los perpetradores retienen el poder al menos siete días (Powell y Thyne, 2011). *Contraejemplo:* una insurrección popular sin participación de actores estatales, o una invasión extranjera, pueden derribar gobiernos y no son golpes bajo esta definición.
+**Golpe de Estado.** Es el intento ilegal y a la vista de todos, hecho por militares u otras élites que forman parte del aparato estatal, de deponer al ejecutivo en ejercicio. Jonathan Powell y Clayton Thyne lo formularon así y dan por exitoso el intento cuando los autores retienen el poder al menos siete días (Powell y Thyne, 2011). La definición deja fuera casos que a veces se mencionan en la prensa como golpes: una insurrección popular sin participación de actores estatales o una invasión extranjera pueden derribar gobiernos y no lo son.
 
-**Problema de coordinación militar.** Situación en la que cada unidad prefiere estar del lado que va a ganar y el ganador depende de lo que hagan las demás. *Definición operacional:* se observa en la importancia de los anuncios, el control de comunicaciones y las señales de inevitabilidad en las primeras horas. *Contraejemplo:* una campaña militar prolongada entre dos ejércitos que ya eligieron bando se decide por fuerza relativa y es mejor descrita como guerra civil.
+**Problema de coordinación militar.** Imagina a cada comandante de unidad pensando «quiero estar del lado que gane», sabiendo que quién gana depende de lo que hagan los demás comandantes. Eso es un problema de coordinación, y explica por qué en las primeras horas de un golpe importan tanto los anuncios, el control de las comunicaciones y las señales de que el desenlace ya es inevitable. No es lo mismo que una campaña militar prolongada entre dos ejércitos que ya eligieron bando, que se decide por fuerza relativa y se describe mejor como guerra civil.
 
-**Autogolpe.** Ruptura del orden constitucional realizada por el propio jefe de gobierno para anular otros poderes o extender su mandato. *Definición operacional:* el ejecutivo en ejercicio disuelve o neutraliza por vías ilegales al legislativo o a la judicatura, o suspende la constitución. *Contraejemplo:* la disolución del parlamento prevista por la constitución y seguida de elecciones en plazo no es autogolpe.
+**Autogolpe.** Es la ruptura del orden constitucional realizada por el propio jefe de gobierno para anular otros poderes o extender su mandato. Se reconoce porque el ejecutivo en ejercicio disuelve o neutraliza por vías ilegales al legislativo o a la judicatura, o suspende la constitución. Se confunde con la disolución del parlamento que la constitución prevé y que va seguida de elecciones en plazo, que es un mecanismo normal y no autogolpe.
 
-**Erosión democrática ejecutiva.** Debilitamiento gradual de elecciones competitivas, derechos y controles por un gobierno elegido. *Definición operacional:* se documenta una secuencia de cambios atribuibles al ejecutivo en al menos dos dimensiones, por ejemplo independencia judicial y administración electoral, con efecto acumulado sobre la posibilidad de alternancia; Nancy Bermeo distingue esta vía de los golpes clásicos (Bermeo, 2016). *Contraejemplo:* una reforma impopular aprobada por mayorías, revisable y sin efecto sobre la competencia futura, no es erosión por sí sola.
+**Erosión democrática ejecutiva.** Es el debilitamiento gradual de las elecciones competitivas, los derechos y los controles por obra de un gobierno que llegó al poder con votos. Su dificultad es que no tiene una fecha. Se documenta mostrando una secuencia de cambios atribuibles al ejecutivo en al menos dos dimensiones, por ejemplo independencia judicial y administración electoral, con un efecto acumulado sobre la posibilidad de alternancia. Nancy Bermeo distingue esta vía de los golpes clásicos (Bermeo, 2016). Una reforma impopular, aprobada por mayorías, que se puede revisar y que no afecta la competencia futura, no es erosión por sí sola.
 
-**Trampa del golpe.** Hipótesis de que un golpe aumenta la probabilidad de golpes posteriores. *Definición operacional:* como afirmación causal exige que, para un mismo país con las mismas condiciones de fondo, haber sufrido un golpe eleve el riesgo futuro. *Contraejemplo:* que los países con golpes pasados tengan más golpes futuros es compatible con que ciertos países sean siempre más propensos, sin efecto alguno del golpe anterior.
+**Trampa del golpe.** Es la hipótesis de que sufrir un golpe aumenta la probabilidad de sufrir otros. Como afirmación causal exige que, para el mismo país y con las mismas condiciones de fondo, haber vivido un golpe eleve el riesgo futuro. Es distinta de la observación de que los países con golpes pasados tienen más golpes futuros, que es compatible con que ciertos países sean siempre más propensos y el golpe anterior no haya hecho nada.
 
 ## 📖 Desarrollo
 
@@ -77,7 +77,7 @@ Este último punto merece atención. Un golpe fracasado en secreto puede no exis
 
 ### Por qué triunfa o fracasa un golpe
 
-Edward Luttwak escribió un libro provocadoramente redactado como manual que contiene una idea analítica central: la burocracia y las fuerzas armadas de un Estado moderno obedecen a quien parece mandar, de modo que capturar los símbolos y nodos del mando puede bastar para capturar la obediencia (Luttwak, 1968).
+Edward Luttwak escribió un libro provocadoramente redactado como manual de instrucciones, que contiene una idea analítica central: la burocracia y las fuerzas armadas de un Estado moderno obedecen a quien parece mandar, de modo que capturar los símbolos y nodos del mando puede bastar para capturar la obediencia (Luttwak, 1968).
 
 Naunihal Singh convirtió esa intuición en teoría y la contrastó con entrevistas y datos, con especial atención a Ghana. El golpe es un juego de coordinación: la mayoría de los oficiales no quiere pelear contra sus compañeros ni quedar en el bando perdedor, de modo que el resultado depende de qué expectativas logra fijar cada parte. De ahí predicciones específicas: controlar la radio o su equivalente importa por lo que permite anunciar; los golpes lanzados desde la cúpula parten con ventaja para generar hechos consumados, y los lanzados desde rangos bajos tienen menor probabilidad de éxito (Singh, 2014).
 
@@ -126,7 +126,7 @@ De aquí salen predicciones contrastables. Los gobiernos que acaban de sobrevivi
 
 ### Medición: la trampa y la heterogeneidad
 
-John Londregan y Keith Poole documentaron temprano que la pobreza se asocia fuertemente con los golpes y que un golpe pasado predice golpes futuros, lo que dio forma a la idea de la trampa del golpe (Londregan y Poole, 1990). El problema de inferencia es de manual y muy persistente: la dependencia observada puede ser **dependencia de estado**, en la que el golpe mismo cambia al país, o **heterogeneidad no observada**, en la que ciertos países son siempre más propensos y los golpes solo lo revelan. Las implicaciones de política son opuestas. La práctica en código muestra cómo la segunda fabrica la apariencia de la primera.
+John Londregan y Keith Poole documentaron temprano que la pobreza se asocia fuertemente con los golpes y que un golpe pasado predice golpes futuros, lo que dio forma a la idea de la trampa del golpe (Londregan y Poole, 1990). El problema de inferencia es de manual y muy persistente: la dependencia observada puede ser **dependencia de estado**, en la que el golpe mismo cambia al país (lo deja más frágil, con militares más politizados), o **heterogeneidad no observada**, en la que ciertos países son siempre más propensos por rasgos que no medimos y los golpes solo lo revelan. Las implicaciones de política son opuestas: en el primer caso evitar el primer golpe protege de los siguientes; en el segundo, hay que atender a las condiciones de fondo. La práctica en código muestra cómo la segunda fabrica la apariencia de la primera.
 
 ## 🧮 Ejemplo trabajado
 
@@ -200,13 +200,13 @@ Con datos reales no conocemos quién es propenso, de modo que la separación deb
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que los golpes han sido mucho más frecuentes en países de ingreso bajo y medio, que se concentran en el tiempo y en ciertos países, que aproximadamente la mitad de los intentos registrados desde 1950 tuvo éxito y que las democracias de ingreso alto quiebran muy rara vez.
+Hay hechos bien establecidos. Los golpes han sido mucho más frecuentes en países de ingreso bajo y medio, se concentran en el tiempo y en ciertos países, aproximadamente la mitad de los intentos registrados desde 1950 tuvo éxito, y las democracias de ingreso alto quiebran muy rara vez.
 
-**Sostiene moderadamente** que la coordinación de expectativas es central para el desenlace de un intento, que los compromisos normativos de actores políticos con la democracia contribuyen a su supervivencia y que la erosión ejecutiva gradual ha ganado peso relativo como vía de quiebre.
+Con menos certeza, pero con buen respaldo, la coordinación de expectativas aparece como central para el desenlace de un intento; los compromisos normativos de los actores políticos con la democracia contribuyen a que sobreviva; y la erosión ejecutiva gradual ha ganado peso, frente a los golpes clásicos, como vía de quiebre.
 
-**Es materia de debate** la magnitud de una trampa causal del golpe, la existencia de golpes con efectos democratizadores atribuibles al golpe mismo, la validez de índices de expertos para medir erosión reciente y el peso relativo de factores internos y de intervención externa en casos concretos.
+Se sigue discutiendo la magnitud de una trampa causal del golpe, si existen golpes con efectos democratizadores atribuibles al golpe mismo, qué tan válidos son los índices de expertos para medir erosión reciente y cuánto pesan los factores internos frente a la intervención externa en casos concretos.
 
-**No sostiene** que exista un umbral de polarización o de crisis económica a partir del cual un golpe se vuelva inevitable: en cada caso hubo personas que decidieron darlo y otras que se negaron. No sostiene que la crisis de un gobierno haga responsable a ese gobierno de los crímenes cometidos por quienes lo derrocan. No sostiene que una destitución controvertida y un bombardeo del palacio de gobierno sean variantes de lo mismo, aunque ambas terminen un mandato. Y no autoriza a tratar un modelo de riesgo de golpe como herramienta neutral: en manos de un gobierno, puede ser un instrumento para purgar preventivamente a oficiales, funcionarios u opositores.
+Hay conclusiones que estos estudios no permiten. No existe un umbral de polarización o de crisis económica a partir del cual un golpe sea inevitable: en cada caso hubo personas que decidieron darlo y otras que se negaron. Que un gobierno esté en crisis no lo hace responsable de los crímenes cometidos por quienes lo derrocan. Una destitución controvertida y un bombardeo del palacio de gobierno no son variantes de lo mismo, aunque ambas terminen un mandato. Y un modelo de riesgo de golpe no es una herramienta neutral: en manos de un gobierno puede servir para purgar preventivamente a oficiales, funcionarios u opositores.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -267,13 +267,13 @@ Político-institucional: la disposición de los mandos a actuar debió aumentar 
 
 ## ⚠️ Errores frecuentes
 
-**Definir por el desenlace político preferido.** Una regla de codificación que cambia con el signo de los protagonistas no es una regla.
+**Definir por el desenlace político preferido.** Una regla de codificación que cambia con el signo de los protagonistas no es una regla; por eso se pide aplicarla igual a un episodio que simpatiza y a uno que no.
 
 **Mezclar golpes contra democracias y contra dictaduras.** Sus causas y sus consecuencias difieren. El promedio de ambos no describe a ninguno.
 
 **Leer persistencia como trampa.** Que los golpes se agrupen en ciertos países no demuestra que un golpe cause otro.
 
-**Contar tropas y olvidar expectativas.** Un intento con pocas unidades puede triunfar y uno con muchas fracasar.
+**Contar tropas y olvidar expectativas.** Un intento con pocas unidades puede triunfar y uno con muchas fracasar, porque lo que decide es lo que cada unidad espera que hagan las demás.
 
 **Buscar solo el día dramático.** La erosión gradual puede completar un quiebre sin ningún episodio que entre en una base de golpes.
 

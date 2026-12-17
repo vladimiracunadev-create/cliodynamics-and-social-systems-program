@@ -59,15 +59,15 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Muertes en batalla.** Muertes causadas por operaciones de combate entre partes en conflicto. *Definición operacional:* incluye combatientes y civiles muertos en el curso de enfrentamientos, bombardeos u operaciones militares, y excluye enfermedad, hambre y, según la base, la violencia unilateral contra civiles. *Contraejemplo:* la ejecución de doscientos prisioneros una semana después de la batalla no es, bajo definiciones habituales, muerte en batalla.
+**Muertes en batalla.** Son las personas que mueren a causa de las operaciones de combate entre las partes de un conflicto: un asalto, un bombardeo, una emboscada. Entran combatientes y también civiles que quedaron en medio del combate. Se reconocen porque hay un enfrentamiento con fecha y lugar al que se las puede atribuir. Se confunden con cualquier muerte violenta, y no lo son: los doscientos prisioneros fusilados una semana después de la batalla quedan, bajo las definiciones habituales, fuera de esta categoría.
 
-**Muertes violentas.** Muertes causadas directamente por violencia asociada al conflicto, con independencia de que haya combate. *Definición operacional:* suma a las anteriores masacres, ejecuciones, desapariciones con resultado de muerte y otras formas de violencia letal atribuibles a actores del conflicto, con una regla explícita para la violencia criminal. *Contraejemplo:* un niño que muere de diarrea en un campamento de desplazados es una muerte atribuible a la guerra en un sentido razonable, pero no es una muerte violenta.
+**Muertes violentas.** Esta categoría es más ancha, porque cuenta también lo que ocurre lejos del frente: masacres, ejecuciones, desapariciones que terminaron en muerte y otras formas de violencia letal que se atribuyen a los actores del conflicto, haya habido combate o no. Cada base de datos debe decidir además qué hace con la violencia criminal que se mezcla con la política, y esa regla tiene que estar escrita. Lo que sigue quedando fuera es la muerte que la guerra causa sin que nadie dispare: un niño que muere de diarrea en un campamento de desplazados es, en un sentido razonable, una víctima de la guerra y, sin embargo, no una muerte violenta.
 
-**Exceso de mortalidad.** Diferencia entre las muertes ocurridas y las que habrían ocurrido sin la guerra. *Definición operacional:* se estima contra una mortalidad de referencia declarada y se reporta junto con el periodo, la población expuesta y la sensibilidad a esa referencia. *Contraejemplo:* restar la población de dos censos no estima exceso de mortalidad, porque mezcla migración, natalidad y cambios de cobertura.
+**Exceso de mortalidad.** Piensa en cuántas personas habrían muerto en ese lugar y ese periodo si la guerra no hubiera ocurrido; el exceso es la diferencia entre eso y lo que realmente pasó. Recoge, por tanto, los muertos por hambre, enfermedad y desplazamiento que las categorías anteriores no ven. Se estima contra una mortalidad de referencia que el autor tiene que declarar, y se informa junto con el periodo, la población expuesta y cuánto cambia el resultado si se cambia esa referencia. Es fácil confundirlo con la pérdida de población, y no es lo mismo: restar los resultados de dos censos mezcla muertes con emigración, nacimientos que no ocurrieron y cambios en la cobertura del recuento.
 
-**Umbral de inclusión.** Criterio mínimo para que un episodio entre en una base de datos. *Definición operacional:* se expresa en muertes por año o por conflicto y en requisitos sobre los actores; por ejemplo, el conflicto armado estatal de UCDP exige al menos 25 muertes en batalla en un año calendario. *Contraejemplo:* concluir que un país estuvo en paz porque no figura en una base con umbral de mil muertes.
+**Umbral de inclusión.** Antes de que un episodio aparezca en una base de datos tiene que alcanzar un mínimo, y ese mínimo decide qué vemos. Se formula en muertes por año o por conflicto y con requisitos sobre quiénes combaten. El conflicto armado estatal de UCDP, por ejemplo, exige al menos 25 muertes en batalla en un año calendario, mientras que la base de Correlates of War pide mil para hablar de guerra. El error clásico es leer la ausencia como paz: un país que no figura en una base con umbral de mil muertes puede haber vivido un conflicto muy duro, solo que más pequeño que el mínimo.
 
-**Estimación por sistemas múltiples.** Familia de métodos que estima el tamaño de una población de víctimas, incluidas las no registradas, a partir del solapamiento entre varias listas incompletas. *Definición operacional:* se enlazan registros de la misma persona entre fuentes y se modela la probabilidad de aparecer en cada combinación de listas. *Contraejemplo:* sumar los tamaños de tres listas sin enlazar registros cuenta varias veces a las personas más visibles y no estima a las invisibles.
+**Estimación por sistemas múltiples.** Imagina varias listas de víctimas, hechas por la prensa, por una organización de derechos humanos y por un registro del Estado, cada una incompleta. Si se enlaza cada nombre entre listas, el grado en que se solapan dice algo sobre cuántas personas no aparecen en ninguna, igual que el reencuentro de peces marcados informa sobre el tamaño de un lago. De ahí sale una estimación del total, incluidas las víctimas no registradas, con un modelo para la probabilidad de aparecer en cada combinación de listas. No es lo mismo que sumar los tamaños de las listas: sin enlazar los registros, esa suma cuenta varias veces a las personas más visibles y nada dice de las invisibles.
 
 ## 📖 Desarrollo
 
@@ -113,7 +113,7 @@ La disputa es pedagógica porque ambas partes señalan problemas reales. Los rec
 
 La idea básica viene de la ecología. Si capturo y marco 200 peces, vuelvo otro día, capturo 150 y 30 de ellos están marcados, infiero que los 200 eran la quinta parte del lago y que hay unos 1.000 peces. Con listas de víctimas: si una comisión documentó 200 personas, una organización de familiares 150 y 30 figuran en ambas, el total estimado es del orden de 1.000.
 
-Con dos listas, el estimador requiere cuatro supuestos fuertes: población cerrada, enlace correcto de registros, igual probabilidad de captura para todas las víctimas en cada lista e **independencia entre listas**. Los dos últimos fallan de manera típica. Las víctimas urbanas y conocidas tienden a figurar en todas partes y las rurales en ninguna, lo que induce dependencia positiva y sesga la estimación **hacia abajo**. Con tres o más listas, los modelos log-lineales permiten estimar algunas dependencias. Kristian Lum, Megan Price y David Banks presentan estas aplicaciones en derechos humanos junto con sus límites, incluida la sensibilidad a la elección del modelo (Lum et al., 2013).
+Con dos listas, el estimador requiere cuatro supuestos fuertes: población cerrada (nadie entra ni sale del universo que se cuenta), enlace correcto de registros (el «Juan Pérez» de una lista es el mismo de la otra), igual probabilidad de captura para todas las víctimas en cada lista e **independencia entre listas** (aparecer en una no cambia la probabilidad de aparecer en la otra). Los dos últimos fallan de manera típica. Las víctimas urbanas y conocidas tienden a figurar en todas partes y las rurales en ninguna, lo que induce dependencia positiva: las listas se solapan más de lo que el azar explicaría, parece que cubren casi todo y la estimación queda **por debajo** del total verdadero. Con tres o más listas, los modelos log-lineales, que describen con ecuaciones qué combinaciones de listas son más frecuentes de lo esperado, permiten estimar algunas dependencias. Kristian Lum, Megan Price y David Banks presentan estas aplicaciones en derechos humanos junto con sus límites, incluida la sensibilidad a la elección del modelo (Lum et al., 2013).
 
 ### Una controversia que conviene conocer
 
@@ -121,7 +121,7 @@ El caso latinoamericano central es el Perú. Para la Comisión de la Verdad y Re
 
 Años después, Silvio Rendón publicó un reanálisis que cuestionó ese método indirecto y obtuvo un total menor, [del orden de 48.000 muertes](https://en.wikipedia.org/wiki/Internal_conflict_in_Peru), y concluyó que la proporción atribuible al Estado peruano era considerablemente mayor que la de Sendero Luminoso (Rendón, 2019). Daniel Manrique-Vallier y Ball replicaron defendiendo la estimación original y argumentando que el reanálisis descansaba en supuestos insostenibles (Manrique-Vallier y Ball, 2019).
 
-Para un estudiante, lo importante es localizar el desacuerdo. Nadie en esa discusión sostiene que no hubiera decenas de miles de víctimas. Se disputa cómo estimar la parte no documentada cuando la información sobre perpetrador falta de forma no aleatoria. Esa precisión impide dos usos abusivos: presentar la cifra original como un conteo y presentar la controversia como prueba de que la violencia fue inventada o exagerada.
+Lo que conviene aprender de esta disputa es a localizar el desacuerdo. Nadie en esa discusión sostiene que no hubiera decenas de miles de víctimas. Se disputa cómo estimar la parte no documentada cuando la información sobre perpetrador falta de forma no aleatoria. Esa precisión impide dos usos abusivos: presentar la cifra original como un conteo y presentar la controversia como prueba de que la violencia fue inventada o exagerada.
 
 ### Frontera: comparar en el tiempo
 
@@ -214,15 +214,15 @@ Prueba dos variaciones. Haz que la brecha tenga signos opuestos en las dos lista
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que las cifras de muertes en un mismo conflicto pueden diferir en órdenes de magnitud según se cuenten muertes en batalla, muertes violentas o exceso de mortalidad, y que los recuentos basados en registros pasivos suelen dejar fuera una parte considerable de las muertes violentas.
+Hay una conclusión sólida y casi mecánica: las cifras de muertes de un mismo conflicto pueden diferir en órdenes de magnitud según se cuenten muertes en batalla, muertes violentas o exceso de mortalidad. Además, los recuentos que se arman con registros pasivos, es decir, con lo que alguien anotó sin que nadie lo buscara, suelen dejar fuera una parte considerable de las muertes violentas. Sobre ambos puntos hay acuerdo amplio.
 
-**Sostiene con firmeza** que los estimadores de captura y recaptura con dos listas son sensibles a la dependencia entre fuentes y a la heterogeneidad en la probabilidad de registro, con sesgos que sus intervalos convencionales no reflejan. Es un resultado matemático, reproducible en la práctica de esta clase.
+También es firme algo que el lector puede comprobar por sí mismo con la práctica en código: la captura y recaptura con dos listas es sensible a que las fuentes dependan una de otra y a que unas víctimas sean más fáciles de registrar que otras, y esos sesgos no aparecen en los intervalos convencionales. No es una opinión, es un resultado matemático.
 
-**Sostiene moderadamente** las estimaciones por sistemas múltiples realizadas con varias listas, enlace cuidadoso y análisis de sensibilidad. Pueden ser la mejor información disponible sobre el orden de magnitud y siguen dependiendo de decisiones de modelización.
+Con más cautela puede confiarse en las estimaciones por sistemas múltiples hechas con varias listas, enlace cuidadoso y análisis de sensibilidad. Muchas veces son la mejor información disponible sobre el orden de magnitud, aunque siguen dependiendo de decisiones de modelización que otro equipo podría tomar de otra manera.
 
-**Es materia de debate** el nivel relativo de sesgo de recuentos y encuestas en distintos contextos, la estimación de totales por perpetrador cuando esa información falta de manera no aleatoria y la comparabilidad de series de muertes a lo largo de siglos.
+Donde sí hay discusión abierta es en tres puntos: cuánto sesgo tienen, en cada contexto, los recuentos frente a las encuestas; cómo estimar los totales por perpetrador cuando la información sobre quién mató falta de forma no aleatoria; y hasta dónde son comparables las series de muertes a lo largo de siglos.
 
-**No sostiene** que la ausencia de un conflicto en una base implique paz; que una cifra documentada sea el total; que un intervalo estadístico estrecho implique conocimiento preciso; ni que la existencia de controversia sobre una estimación ponga en duda que las atrocidades ocurrieron. Esta última inferencia es un recurso habitual del negacionismo y un análisis responsable la anticipa en su propia redacción. Tampoco sostiene que todo pueda estimarse: para muchos conflictos anteriores al siglo XX, la respuesta correcta a ciertas preguntas es un rango muy amplio o ninguna cifra.
+Hay inferencias que la evidencia no autoriza. Que un conflicto no figure en una base no significa que hubiera paz. Una cifra documentada no es el total, y un intervalo estrecho no equivale a conocimiento preciso. Tampoco se sigue de que una estimación sea controvertida que las atrocidades no ocurrieron: esa inferencia es un recurso habitual del negacionismo y un análisis responsable la anticipa en su propia redacción. Y no todo puede estimarse: para muchos conflictos anteriores al siglo XX, la respuesta honesta a ciertas preguntas es un rango muy amplio o ninguna cifra.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -289,17 +289,17 @@ que es menor que $N$ si la covarianza es positiva y mayor si es negativa. Con br
 
 ## ⚠️ Errores frecuentes
 
-**Comparar cifras con definiciones distintas.** Es el riesgo principal del bloque. Antes de poner dos números en la misma frase, pon sus definiciones.
+**Comparar cifras con definiciones distintas.** Es el riesgo principal del bloque. Si un manual dice 20.000 y otro 200.000, lo primero que corresponde preguntar es qué cuenta cada uno. Antes de poner dos números en la misma frase, pon sus definiciones.
 
 **Leer el umbral como ausencia.** Un conflicto de 900 muertes no existe para una base con umbral de mil y sí existió para quienes lo vivieron.
 
-**Presentar estimaciones como conteos.** «Murieron 69.000 personas» y «se estiman unas 69.000 muertes, con un intervalo aproximado de 61.000 a 78.000 bajo tal método» son afirmaciones diferentes.
+**Presentar estimaciones como conteos.** «Murieron 69.000 personas» y «se estiman unas 69.000 muertes, con un intervalo aproximado de 61.000 a 78.000 bajo tal método» son afirmaciones diferentes: la primera finge una certeza que nadie tiene.
 
-**Confiar en el intervalo.** Los intervalos convencionales no incluyen dependencia entre fuentes, errores de enlace ni errores de atribución.
+**Confiar en el intervalo.** Los intervalos convencionales miden solo el ruido del muestreo. No incluyen la dependencia entre fuentes, los errores de enlace ni los errores de atribución, que suelen pesar más.
 
-**Restar censos.** La pérdida de población no es un número de muertos.
+**Restar censos.** La pérdida de población no es un número de muertos, porque también cuenta a quienes emigraron y a quienes nunca nacieron.
 
-**Escribir como si nadie lo hubiera vivido.** Expresiones como «evento de alta letalidad» pueden ser correctas en una tabla y no deberían ser la única forma en que el texto nombre una masacre.
+**Escribir como si nadie lo hubiera vivido.** Expresiones como «evento de alta letalidad» pueden ser correctas en una tabla y no deberían ser la única forma en que el texto nombre una masacre. Detrás de cada fila hubo una persona y, probablemente, alguien que hoy la recuerda.
 
 ## ✅ Autoevaluación y rúbrica
 

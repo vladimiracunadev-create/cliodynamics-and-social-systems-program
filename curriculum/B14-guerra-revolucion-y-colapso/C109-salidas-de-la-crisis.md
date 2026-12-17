@@ -57,15 +57,15 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Problema de compromiso.** Imposibilidad de alcanzar o sostener un acuerdo mutuamente preferible porque alguna parte no puede prometer de manera creíble que no explotará su posición futura. *Definición operacional:* se identifica qué cambia en el poder relativo tras firmar, típicamente por desarme, y qué podría hacer la otra parte después; Barbara Walter lo situó en el centro de la terminación de guerras civiles (Walter, 2002). *Contraejemplo:* partes que siguen peleando porque valoran la victoria por sobre cualquier reparto tienen un problema de preferencias, que ninguna garantía resuelve.
+**Problema de compromiso.** Dos partes pueden preferir un acuerdo a seguir peleando y, aun así, no firmarlo, porque una de ellas no puede prometer de manera creíble que no aprovechará después su posición. El caso típico es el desarme: quien entrega las armas queda a merced del otro, y prever esa traición puede bastar para no firmar. Se identifica preguntando qué cambia en el poder relativo después de firmar y qué podría hacer la otra parte con eso. Barbara Walter lo puso en el centro de la terminación de las guerras civiles (Walter, 2002). Es distinto de un problema de preferencias: si las partes siguen peleando porque valoran la victoria por encima de cualquier reparto, ninguna garantía lo resuelve.
 
-**Reparto de poder.** Disposiciones que distribuyen acceso a recursos de poder entre antiguos adversarios. *Definición operacional:* se codifican por separado sus dimensiones política, militar, territorial y económica, como proponen Caroline Hartzell y Matthew Hoddie, y se distingue lo pactado de lo implementado (Hartzell y Hoddie, 2007). *Contraejemplo:* un ministerio ofrecido a un jefe rebelde individual para cooptarlo no constituye reparto de poder entre partes.
+**Reparto de poder.** Son las disposiciones que distribuyen el acceso a recursos de poder entre antiguos adversarios: cargos, mandos, territorio, economía. Caroline Hartzell y Matthew Hoddie proponen codificar por separado cada una de esas cuatro dimensiones, la política, la militar, la territorial y la económica, y distinguir lo pactado de lo implementado (Hartzell y Hoddie, 2007). Se reparte poder entre partes, no entre personas: un ministerio ofrecido a un jefe rebelde para cooptarlo no lo es.
 
-**Transición pactada.** Paso desde un régimen autoritario mediante acuerdos entre sectores del régimen y de la oposición que acotan qué se disputará y qué no. *Definición operacional:* se documentan garantías recíprocas, explícitas o tácitas, y los actores excluidos de ellas, en la línea de Guillermo O'Donnell y Philippe Schmitter (O'Donnell y Schmitter, 1986). *Contraejemplo:* un régimen que se derrumba tras una derrota militar externa y es reemplazado sin negociar no hace una transición pactada.
+**Transición pactada.** Es el paso desde un régimen autoritario mediante acuerdos entre sectores del régimen y de la oposición, que acotan qué se disputará y qué no. Se documenta con las garantías recíprocas, explícitas o tácitas, y con la lista de actores que quedaron fuera de ellas, en la línea de Guillermo O'Donnell y Philippe Schmitter (O'Donnell y Schmitter, 1986). Si un régimen cae tras una derrota militar externa y es reemplazado sin negociar, no hubo transición pactada.
 
-**Censura por la derecha.** Situación en que, al cerrar la observación, el evento de interés todavía no ha ocurrido. *Definición operacional:* una paz que lleva ocho años al momento de codificar aporta la información de que duró **al menos** ocho años, y debe tratarse con métodos de supervivencia. *Contraejemplo:* codificar esa paz como «exitosa» o promediar su duración como si hubiera terminado a los ocho años son dos errores opuestos.
+**Censura por la derecha.** Ocurre cuando, al cerrar la observación, el evento que interesa todavía no ha ocurrido. Una paz que lleva ocho años al momento de codificar nos informa que duró **al menos** ocho años, nada más, y debe tratarse con métodos de supervivencia, la rama de la estadística hecha para este tipo de datos. Hay dos errores opuestos que conviene evitar: codificar esa paz como «exitosa» y promediar su duración como si hubiera terminado a los ocho años.
 
-**Calidad de la paz.** Grado en que la ausencia de guerra se acompaña de seguridad para la población, participación, derechos y atención de los daños. *Definición operacional:* se mide con indicadores separados de la duración, por ejemplo homicidio de civiles y líderes sociales, desplazamiento, represión y cumplimiento de disposiciones para víctimas. *Contraejemplo:* treinta años sin guerra civil bajo una dictadura que tortura puntúan alto en duración y no en calidad.
+**Calidad de la paz.** La ausencia de guerra no basta para decir que hay paz. La calidad es el grado en que esa ausencia va acompañada de seguridad para la población, participación, derechos y atención de los daños. Se mide con indicadores separados de la duración: homicidio de civiles y de líderes sociales, desplazamiento, represión y cumplimiento de las disposiciones para las víctimas. Treinta años sin guerra civil bajo una dictadura que tortura puntúan alto en duración y no en calidad.
 
 ## 📖 Desarrollo
 
@@ -77,7 +77,7 @@ De ahí una advertencia metodológica. Si la categoría «terminado» incluye co
 
 ### Hacer creíble lo prometido
 
-El argumento de Walter parte del desarme. Para que termine una guerra civil, al menos una parte debe entregar su capacidad de defenderse dentro de un Estado que controlará la otra. Ese es el momento de máxima vulnerabilidad, y prever la traición puede bastar para no firmar. De allí dos predicciones: las negociaciones tienen mayor probabilidad de desembocar en acuerdos cumplidos cuando un tercero está dispuesto a garantizar la seguridad durante la transición y cuando el acuerdo incluye reparto de poder.
+El argumento de Walter parte del desarme. Para que termine una guerra civil, al menos una parte debe entregar su capacidad de defenderse y quedar dentro de un Estado que controlará la otra. Ese es el momento de máxima vulnerabilidad, y prever la traición puede bastar para no firmar. De allí dos predicciones: las negociaciones tienen mayor probabilidad de desembocar en acuerdos cumplidos cuando un tercero está dispuesto a garantizar la seguridad durante la transición y cuando el acuerdo incluye reparto de poder.
 
 Virginia Page Fortna estudió las operaciones de paz de Naciones Unidas enfrentando de manera directa el problema de selección: mostró que tienden a enviarse a casos difíciles, de modo que la comparación bruta subestima su contribución, y encontró que, una vez considerada esa asignación, se asocian con paces sustancialmente más duraderas (Fortna, 2008). Su trabajo anterior sobre ceses al fuego entre Estados había mostrado que el contenido de los acuerdos —zonas desmilitarizadas, comisiones conjuntas, especificidad— también se relaciona con su duración (Fortna, 2004).
 
@@ -101,7 +101,7 @@ flowchart TD
 
 ### Cuándo se puede negociar
 
-Queda una pregunta anterior a todas las garantías: por qué un acuerdo que fue imposible durante años se vuelve posible en cierto momento. I. William Zartman propuso la idea de madurez: las partes negocian en serio cuando perciben un estancamiento doloroso, en el que ninguna espera ganar escalando y continuar resulta costoso para ambas, y cuando perciben además que existe una salida negociada (Zartman, 1989). La formulación ha sido muy influyente entre mediadores y ha recibido una objeción conocida: corre el riesgo de ser circular, porque la madurez suele diagnosticarse después de que la negociación prosperó.
+Queda una pregunta anterior a todas las garantías: por qué un acuerdo que fue imposible durante años se vuelve posible en cierto momento. I. William Zartman propuso la idea de madurez (la ocasión en que un conflicto está «maduro» para resolverse): las partes negocian en serio cuando perciben un estancamiento doloroso, en el que ninguna espera ganar escalando y continuar resulta costoso para ambas, y cuando perciben además que existe una salida negociada (Zartman, 1989). La formulación ha sido muy influyente entre mediadores y ha recibido una objeción conocida: corre el riesgo de ser circular, porque la madurez suele diagnosticarse después de que la negociación prosperó.
 
 La manera de salvarla es medir sus componentes con independencia del resultado. El estancamiento puede aproximarse con la estabilidad del control territorial durante un periodo fijado de antemano. El dolor, con bajas, pérdida de financiamiento y deserciones. La percepción de salida, con contactos exploratorios documentados o con cambios en las demandas públicas. Con esas tres series se puede preguntar si la probabilidad de abrir conversaciones sube cuando coinciden, incluyendo todos los periodos en que coincidieron y no se abrió nada.
 
@@ -220,13 +220,13 @@ El ajuste funciona aquí porque la dificultad es observable. Esa es la parte que
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que la recaída en conflicto armado es frecuente, que el riesgo es mayor en los primeros años tras la terminación y que las terminaciones por simple caída de intensidad son frágiles.
+Hay hechos firmes sobre la fragilidad de los finales: la recaída en conflicto armado es frecuente, el riesgo es mayor en los primeros años tras la terminación y las terminaciones por simple caída de intensidad son frágiles.
 
-**Sostiene moderadamente** que las operaciones de paz, las garantías de terceros y el reparto de poder en varias dimensiones se asocian con paces más duraderas. La asociación ha resistido esfuerzos serios por considerar la selección, con incertidumbre sobre magnitudes y sobre qué componentes importan.
+Con menos certidumbre, pero con apoyo, se sostiene que las operaciones de paz, las garantías de terceros y el reparto de poder en varias dimensiones se asocian con paces más duraderas. La asociación ha resistido esfuerzos serios por considerar la selección, es decir, que esos instrumentos se aplican a casos distintos de los demás, aunque quedan dudas sobre las magnitudes y sobre qué componentes importan.
 
-**Es materia de debate** si las victorias producen paces más estables que los acuerdos una vez descontado qué guerras se ganan, los efectos de juicios y amnistías sobre estabilidad y derechos, la validez general de la democratización como respuesta a amenaza revolucionaria y la transferibilidad de diseños entre regiones.
+Se discute si las victorias producen paces más estables que los acuerdos una vez descontado qué guerras se ganan; los efectos de juicios y amnistías sobre la estabilidad y los derechos; la validez general de la democratización como respuesta a una amenaza revolucionaria; y si los diseños se pueden transferir de una región a otra.
 
-**No sostiene** que exista una fórmula de acuerdo. No sostiene que paz duradera equivalga a paz justa, ni que la estabilidad de un orden legitime la violencia con que se fundó. No sostiene que pedir a las víctimas que renuncien a verdad o justicia sea un precio técnicamente necesario. Y no sostiene que la victoria sea recomendable porque algunas victorias fueron seguidas de ausencia de guerra: esa serie incluye paces obtenidas mediante masacres y persecución, que la variable de duración no registra.
+Hay afirmaciones que de esta evidencia no se siguen. No existe una fórmula de acuerdo. Paz duradera no equivale a paz justa, y la estabilidad de un orden no legitima la violencia con que se fundó. Pedir a las víctimas que renuncien a verdad o justicia no es un precio técnicamente necesario. Y la victoria no resulta recomendable solo porque algunas fueron seguidas de ausencia de guerra: esa serie incluye paces obtenidas mediante masacres y persecución, que la variable de duración no registra.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -287,9 +287,9 @@ En el modelo de Acemoglu y Robinson, la democratización es más probable con de
 
 ## ⚠️ Errores frecuentes
 
-**Evaluar arreglos sin modelar su asignación.** Comparar recaídas con y sin misión, o con y sin acuerdo, mezcla el efecto con la razón por la que se eligió.
+**Evaluar arreglos sin modelar su asignación.** Comparar recaídas con y sin misión, o con y sin acuerdo, mezcla el efecto con la razón por la que se eligió: las misiones van a los casos difíciles.
 
-**Ignorar la censura.** Una paz vigente no es un éxito definitivo ni un caso descartable.
+**Ignorar la censura.** Una paz vigente no es un éxito definitivo ni un caso descartable; es un caso que todavía no se resolvió.
 
 **Confundir firma con implementación.** Lo que puede sostener la paz son disposiciones cumplidas, y la codificación debe separar ambas cosas.
 
