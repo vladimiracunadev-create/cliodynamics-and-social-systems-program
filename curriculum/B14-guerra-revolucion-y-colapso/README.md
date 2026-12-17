@@ -63,6 +63,8 @@ Hay además una exigencia de tono. Vas a manejar tablas en las que cada fila es 
 
 ## 🧭 De dónde viene el problema
 
+![Cinco tradiciones de investigación, del conteo de Richardson al colapso de Tainter, que confluyen en la pregunta cliodinámica por la inestabilidad](../../assets/diagramas/bloques/B14-origen.svg)
+
 La reflexión sobre por qué caen los regímenes es tan antigua como la historiografía, pero el problema en la forma en que lo vas a estudiar se compone de tradiciones que tardaron mucho en hablarse.
 
 La primera es la del **conteo**. Lewis Fry Richardson, físico y meteorólogo, dedicó buena parte de la primera mitad del siglo XX a reunir un catálogo de conflictos letales, desde homicidios hasta guerras mundiales, con la esperanza de que entender su regularidad ayudara a evitarlos. Encontró que los tamaños eran extraordinariamente desiguales. Después vinieron los grandes proyectos de datos de la ciencia política, y con ellos una discusión permanente sobre definiciones: qué es una muerte en batalla, desde cuántas víctimas hay guerra, cómo se tratan el hambre y la enfermedad que la guerra provoca (Lacina y Gleditsch, 2005). Cuando la física estadística volvió sobre Richardson, aportó métodos más exigentes para decidir cuándo una cola es realmente una ley de potencia y cuándo solo lo parece (Clauset, Shalizi y Newman, 2009).
@@ -79,6 +81,8 @@ La cliodinámica hereda estas cinco tradiciones y les agrega una ambición: escr
 
 ## 🏛️ El caso del bloque
 
+![Las independencias hispanoamericanas, de 1808 a 1824, y la pregunta distinta que cada clase del bloque le hace a esos mismos hechos](../../assets/diagramas/bloques/B14-caso.svg)
+
 El caso es **las independencias hispanoamericanas como guerra, revolución y colapso imperial**. Lo acompaña porque obliga a decidir con qué categoría se mira y porque ninguna categoría sola alcanza.
 
 Los hechos gruesos son conocidos. En 1808 la intervención napoleónica, las abdicaciones de Bayona y la guerra en la península dejaron a la monarquía sin una autoridad de legitimidad indiscutida. En 1809 y 1810 se formaron juntas en numerosas ciudades americanas, muchas de ellas proclamando lealtad a Fernando VII; la de Santiago se instaló el 18 de septiembre de 1810. Siguieron guerras de intensidad y cronología muy distintas según la región, una restauración absolutista en 1814, el mismo año de la derrota patriota en Rancagua, campañas continentales como la que pasó por Chacabuco en 1817 y Maipú en 1818, el giro liberal en España en 1820 y la batalla de Ayacucho en diciembre de 1824.
@@ -93,6 +97,10 @@ Trabaja el caso siempre con una región de control. Si tienes una hipótesis sob
 
 ### C102 · Medir la guerra: bases de datos y conteo de muertes
 
+![Medir la guerra: bases de datos y conteo de muertes, en un dibujo](../../assets/diagramas/clases/C102.svg)
+
+*[Abrir la clase C102 completa →](C102-medir-la-guerra.md)*
+
 La pregunta parece elemental: ¿cuánta gente murió en esta guerra? La clase empieza por mostrar que antes hay que responder otras tres. Quién cuenta como muerto de la guerra, desde cuándo y hasta cuándo se cuenta, y con qué fuente.
 
 La idea central es la distinción entre poblaciones de muertes anidadas. Están las **muertes en batalla**, de combatientes y civiles alcanzados por operaciones militares; están las **muertes violentas** en sentido más amplio, que incluyen masacres, ejecuciones y violencia contra civiles fuera del combate, y está el **exceso de mortalidad**, que compara lo ocurrido con lo que se habría esperado sin guerra y por tanto incorpora hambre, epidemias y colapso sanitario. Cada definición responde a una pregunta legítima. El error consiste en comparar una guerra medida con la primera contra otra medida con la tercera y extraer una tendencia. La construcción de series comparables de muertes en batalla obligó a documentar estas decisiones caso por caso y a publicar estimaciones bajas, altas y preferidas (Lacina y Gleditsch, 2005).
@@ -105,6 +113,10 @@ La herramienta propia de la clase es la estimación de sistemas múltiples, o ca
 
 ### C103 · La distribución de tamaños de las guerras
 
+![La distribución de tamaños de las guerras, en un dibujo](../../assets/diagramas/clases/C103.svg)
+
+*[Abrir la clase C103 completa →](C103-la-distribucion-de-tamanos-de-las-guerras.md)*
+
 Si ordenas todas las guerras de un catálogo por número de muertos, ¿qué aspecto tiene la lista? La pregunta de la clase es esa, y la respuesta cambia la manera de razonar sobre el riesgo. La enorme mayoría de las guerras es comparativamente pequeña y un puñado concentra la mayor parte de las muertes.
 
 La idea central es la **cola pesada**. En una distribución normal, como la de las estaturas, una observación diez veces mayor que la típica es imposible a efectos prácticos. En una ley de potencia, la probabilidad de superar un tamaño $x$ decae como $x^{-a}$, y los eventos descomunales forman parte del comportamiento ordinario del sistema. Richardson observó esa forma en su catálogo, y desde entonces se ha reexaminado con métodos que estiman a partir de qué umbral vale el ajuste y lo comparan con alternativas como la lognormal, porque una recta en un gráfico log-log no prueba nada (Clauset, Shalizi y Newman, 2009).
@@ -116,6 +128,10 @@ Cuesta aceptar dos consecuencias. La primera es que periodos largos sin una guer
 La clase toma de C102 los conteos y de B03 y B04 las herramientas. Describe cuán grandes pueden llegar a ser las guerras sin decir por qué empiezan. Esa pregunta abre C104, con el tipo de guerra más frecuente en el mundo contemporáneo.
 
 ### C104 · Guerras civiles: codicia, agravio y oportunidad
+
+![Guerras civiles: codicia, agravio y oportunidad, en un dibujo](../../assets/diagramas/clases/C104.svg)
+
+*[Abrir la clase C104 completa →](C104-guerras-civiles.md)*
 
 ¿Por qué en algunos países un grupo toma las armas contra su propio Estado, si agravios hay en casi todas partes? La clase organiza la respuesta en tres familias y te enseña a hacerlas competir.
 
@@ -131,6 +147,10 @@ Respecto de C103, la clase pasa de la forma del resultado a sus causas. C105 sub
 
 ### C105 · Teorías de la revolución en cuatro generaciones
 
+![Teorías de la revolución en cuatro generaciones, en un dibujo](../../assets/diagramas/clases/C105.svg)
+
+*[Abrir la clase C105 completa →](C105-teorias-de-la-revolucion-en-cuatro-generaciones.md)*
+
 ¿Qué tiene que ocurrir para que un orden político entero sea reemplazado por otro, con otra idea de quién puede mandar? La clase responde recorriendo un siglo de intentos, y su valor está tanto en las teorías como en la manera en que cada una fue corregida por la siguiente.
 
 La **primera generación** describió historias naturales: comparó unos pocos casos célebres y encontró secuencias comunes, desde la deserción de los intelectuales hasta la radicalización y la reacción. Describía bien y explicaba poco. La **segunda** buscó causas generales en la modernización, la privación relativa y el desequilibrio del sistema social, con el problema de que esas condiciones abundan mucho más que las revoluciones. La **tercera**, estructural, desplazó la atención hacia el Estado: presión internacional, crisis fiscal, división de las élites y capacidad campesina de rebelión, con Francia, Rusia y China como casos fundantes (Skocpol, 1979). La **cuarta** reintegra ideología, liderazgo, coaliciones, redes y contingencia, y trata la estabilidad del régimen como la cosa a explicar tanto como su caída (Goldstone, 2001).
@@ -144,6 +164,10 @@ Lo que cuesta entender es el problema de selección. Si construyes una teoría c
 C104 te enseñó a contrastar explicaciones de la rebelión armada; C105 añade la dimensión de la legitimidad. C106 examina una forma de cambiar quién manda que puede prescindir casi por entero de la movilización: el golpe.
 
 ### C106 · Golpes de Estado y quiebre democrático
+
+![Golpes de Estado y quiebre democrático, en un dibujo](../../assets/diagramas/clases/C106.svg)
+
+*[Abrir la clase C106 completa →](C106-golpes-de-estado-y-quiebre-democratico.md)*
 
 Un grupo de oficiales ocupa la sede del gobierno al amanecer. Un presidente electo disuelve el Congreso y sigue en su cargo. Una mayoría parlamentaria reescribe las reglas hasta que la alternancia se vuelve imposible. ¿Cuáles de esos tres episodios son golpes? ¿Cuáles son quiebres de la democracia? La clase se organiza alrededor de no dar la misma respuesta a las dos preguntas.
 
@@ -159,6 +183,10 @@ Después de C105, esta clase muestra un cambio de mando sin revolución. C107 pr
 
 ### C107 · Colapso: Tainter, el Bronce Final y los mayas
 
+![Colapso: Tainter, el Bronce Final y los mayas, en un dibujo](../../assets/diagramas/clases/C107.svg)
+
+*[Abrir la clase C107 completa →](C107-colapso.md)*
+
 ¿Qué significa que una sociedad colapse, y cómo lo sabrías mirando ruinas? La clase toma en serio las dos mitades de la pregunta.
 
 La idea central parte de una definición exigente: colapso es la pérdida rápida y sustancial de un nivel establecido de complejidad sociopolítica, es decir, menos estratificación, menos especialización, menos coordinación central. La explicación asociada es económica: resolver problemas agregando administración, ejércitos o infraestructura tiene rendimientos marginales decrecientes, hasta que para una parte de la población simplificar resulta más barato que seguir sosteniendo el aparato (Tainter, 1988). Fíjate en lo que la definición excluye. No exige que la población muera, que la cultura desaparezca ni que el periodo posterior sea peor para todos.
@@ -173,6 +201,10 @@ Tras C106, donde alguien toma el Estado, aquí nadie logra conservarlo. Y la pro
 
 ### C108 · Contagio regional y olas de protesta
 
+![Contagio regional y olas de protesta, en un dibujo](../../assets/diagramas/clases/C108.svg)
+
+*[Abrir la clase C108 completa →](C108-contagio-regional-y-olas-de-protesta.md)*
+
 1810, 1848, 1989, 2011. ¿Por qué las rupturas políticas llegan en racimos? La pregunta de la clase tiene tres respuestas posibles y el trabajo consiste en separarlas: **contagio**, cuando lo ocurrido en un lugar causa lo que ocurre en otro; **choque común**, cuando varios lugares responden en paralelo a una misma causa externa, y **semejanza previa**, cuando unidades parecidas maduran hacia la misma crisis por razones propias.
 
 La idea central es que el contagio tiene mecanismos, y que cada uno deja huellas. La clase distingue cuatro: **emulación** (se copia una forma por su prestigio), **aprendizaje** (se infiere de resultados ajenos), **coerción** (un actor externo empuja) y **flujos** (personas, armas o dinero cruzan la frontera). El fundamento micro es informacional y viene de C105: Kuran mostró que, si la gente oculta su oposición mientras cree estar sola, un régimen puede parecer sólido hasta poco antes de caer, y que una revelación pequeña puede desencadenar una cascada que sorprende a todos, incluidos los participantes (Kuran, 1991). Dentro de una ola, además, los movimientos tardíos pueden apoyarse en el ejemplo de los tempranos y movilizarse con condiciones propias menos favorables, de modo que las variables que explican quién empezó no tienen por qué explicar quién siguió.
@@ -185,6 +217,10 @@ La clase conecta con los modelos de umbral y la falsificación de preferencias d
 
 ### C109 · Salidas de la crisis: reforma, pactos y paz duradera
 
+![Salidas de la crisis: reforma, pactos y paz duradera, en un dibujo](../../assets/diagramas/clases/C109.svg)
+
+*[Abrir la clase C109 completa →](C109-salidas-de-la-crisis.md)*
+
 La última pregunta es la que más debería importarte: ¿cómo termina esto sin que termine peor? La clase contrasta la reforma, la transición pactada, el acuerdo de paz y la victoria militar como salidas alternativas; tres de ellas organizan lo que sigue. La **reforma** desactiva la crisis antes de la guerra cambiando reglas o repartos. El **pacto** divide poder entre actores que podrían destruirse. El **acuerdo de paz** pone fin a una guerra en curso y debe sobrevivir a ella.
 
 La idea central es el **problema del compromiso creíble**. En una guerra civil, firmar la paz exige por lo general que un bando entregue las armas y que ambos se integren en un solo Estado. Desde ese momento, la parte desarmada no tiene cómo castigar un incumplimiento, y sabiéndolo de antemano puede preferir seguir peleando aunque el acuerdo le convenga en el papel. Barbara Walter argumentó que por eso fracasan tantas negociaciones y que dos cosas mejoran mucho las probabilidades: un tercero dispuesto a garantizar la seguridad durante la transición y garantías de reparto de poder político, militar o territorial (Walter, 2002).
@@ -196,6 +232,8 @@ Lo que cuesta es definir el éxito. Una paz puede durar porque fue justa, porque
 Esta clase cierra el bloque recorriéndolo hacia atrás. Necesita las cifras de C102 para decir qué terminó, los agravios y oportunidades de C104 para decir qué quedó pendiente, la secuencia de C106 para localizar dónde aún se podía reequilibrar y la lógica de expectativas de C108 para entender por qué una paz creída se vuelve más probable.
 
 ## ⚖️ Debates abiertos
+
+![Cinco debates abiertos del bloque, cada uno con las dos posiciones enfrentadas y la pregunta que las separa](../../assets/diagramas/bloques/B14-debate.svg)
 
 El primero es **si la guerra se ha vuelto menos frecuente o menos letal**. Depende de qué muertes se cuenten, de qué denominador se use y de cómo se razone con colas pesadas. Hay quienes leen en la segunda mitad del siglo XX un cambio de régimen y quienes sostienen que la serie es compatible con un proceso sin cambio. A la disputa estadística se suma una de medición: la medicina militar ha convertido en heridos a muchas personas que antes habrían sido muertos, de modo que una serie de muertes en batalla puede bajar sin que baje la violencia ejercida. C119, en B16, está dedicada a arbitrar esta polémica.
 

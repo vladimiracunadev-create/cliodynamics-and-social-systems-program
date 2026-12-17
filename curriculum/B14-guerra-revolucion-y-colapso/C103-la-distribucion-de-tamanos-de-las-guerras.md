@@ -11,7 +11,7 @@
 > **Bloque:** [B14 · Guerra, revolución y colapso](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — que los tamaños de las guerras tienen una cola muy pesada está ampliamente respaldado; la forma funcional exacta, su mecanismo y lo que permite decir sobre tendencias siguen en discusión.
 
-![Mapa de la clase C103](../../assets/diagramas/clases/C103.svg)
+![Perfil esquemático de guerras por número de muertos: decenas de barras bajas y una sola que las supera a todas](../../assets/diagramas/clases/C103.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Hay un tercer giro. Imagina a un observador en 1805 que dispusiera de datos sobr
 
 ## 🎯 Propósito
 
-Si ordenas las guerras por número de muertos, la mayoría son pequeñas en relación con unas pocas que concentran una parte enorme del total. Las dos guerras mundiales pesan, por sí solas, más que la gran mayoría de las guerras interestatales de los últimos dos siglos sumadas. Esta propiedad tiene consecuencias que contradicen intuiciones entrenadas con variables como la estatura: el promedio muestral es inestable, el máximo observado es una mala guía del máximo posible y décadas de calma pueden no decir casi nada sobre el riesgo.
+Ponte otra vez en el lugar del observador de 1805. Tenía medio siglo de datos, una rebelión andina muy letal y largos tramos sin guerras generales, y nada de eso le anunciaba con claridad lo que vendría. Se puede pensar que le faltaba información. Esta clase explora una posibilidad más inquietante: que con muchos más datos del mismo tipo hubiera seguido casi igual de ciego.
 
-La decisión de investigación que la clase habilita es **qué puede afirmarse sobre el riesgo de guerras grandes y sobre tendencias en la violencia bélica cuando la variable tiene cola pesada**. Es una decisión con consecuencias públicas, porque de ella dependen frases como «vivimos en la era más pacífica» o «una guerra catastrófica es improbable». Ambas pueden ser más o menos defendibles, y ninguna se establece mirando un gráfico descendente.
+La razón está en la forma de la distribución. Si ordenas guerras por número de muertos, la mayoría son pequeñas y unas pocas concentran una parte enorme del total; las dos guerras mundiales pesan, por sí solas, más que la gran mayoría de las guerras interestatales de los últimos dos siglos sumadas. Con una variable así, intuiciones que funcionan para la estatura fallan: el promedio salta con una observación, el máximo visto dice poco sobre el máximo posible y varias décadas de calma son compatibles con un riesgo intacto.
 
-Al terminar, deberías poder reconocer una cola pesada con herramientas simples, estimar un exponente de cola y reportar su incertidumbre, explicar por qué un ajuste lineal en escala log-log no demuestra una ley de potencia, simular cuánto tarda en aparecer un evento extremo bajo un proceso estacionario y separar dos preguntas que suelen confundirse: si cambió la frecuencia con que empiezan guerras y si cambió la distribución de cuán grandes se vuelven.
+Vas a aprender a reconocer esa cola, a estimar su exponente con su incertidumbre, a desconfiar de una recta en un gráfico log-log y a simular cuánto puede tardar en llegar un evento extremo aunque nada cambie. El premio es práctico. Frases como «vivimos en la era más pacífica» o «una guerra catastrófica es improbable» circulan en prensa y en informes de política, y al terminar podrás decir qué parte de cada una está sostenida por los datos, separando cuántas guerras empiezan de cuán grandes se vuelven.
 
 ## 📋 Resultados de aprendizaje
 
@@ -99,17 +99,17 @@ El diagrama separa dónde interviene cada una.
 
 ```mermaid
 flowchart TD
-    A[Tensiones entre actores] --> B{Falla la negociacion}
+    A[Tensiones entre actores] --> B{¿Falla la negociación?}
     B -->|No| C[No hay guerra]
-    B -->|Si: proceso de inicio| D[Guerra pequena]
-    D --> E{Entran terceros}
+    B -->|"Sí: proceso de inicio"| D[Guerra pequeña]
+    D --> E{¿Entran terceros?}
     E -->|Alianzas o cascada| F[Guerra regional]
-    E -->|No| G{Termina pronto}
+    E -->|No| G{¿Termina pronto?}
     F --> G
-    G -->|Si: se revela informacion| H[Severidad baja o media]
-    G -->|No: problema de compromiso| I[Escalada multiplicativa]
-    I --> J{Sigue sin terminar}
-    J -->|Si| I
+    G -->|"Sí: se revela información"| H[Severidad baja o media]
+    G -->|"No: problema de compromiso"| I[Escalada multiplicativa]
+    I --> J{¿Sigue sin terminar?}
+    J -->|Sí| I
     J -->|No| K[Severidad en la cola]
 ```
 
@@ -141,7 +141,7 @@ Queda una pregunta que la estadística de series no responde bien: cómo razonar
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C103](../../assets/diagramas/clases/C103-ejemplo.svg)
+![Ocho guerras ficticias en escala logarítmica: la mediana es 3.900 muertes, la media 59.200 y la mayor concentra el 89 % del total](../../assets/diagramas/clases/C103-ejemplo.svg)
 
 Estimaremos a mano el exponente de cola de un conjunto **ficticio** de guerras. Por encima de un umbral de 1.000 muertes hay ocho guerras, con los siguientes totales en miles: 1,2; 1,6; 2,1; 3,0; 4,8; 9,5; 31; 420.
 
@@ -236,7 +236,7 @@ Hay además una advertencia de composición. Si la violencia política latinoame
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de tres): del titular a la afirmación.** Cada grupo recibe o redacta cinco titulares sobre guerra y tendencia, por ejemplo «nunca hubo tan pocas muertes en combate» o «el mundo vive su periodo más violento desde 1945». Para cada uno debe: identificar variable, unidad, periodo y normalización implícitos; decir si es una afirmación sobre inicio, escalada, duración o total; indicar qué base y qué prueba harían falta; y reescribirlo en no más de cuarenta palabras de modo que sea defendible. Después elige uno y lo somete a dos manipulaciones legítimas —cambiar el año inicial y excluir la observación mayor— con una serie publicada o con la salida del programa. Se entrega la tabla de cinco filas y una página sobre el titular elegido.
+**Taller: del titular a la afirmación.** Junta o redacta cinco titulares sobre guerra y tendencia, por ejemplo «nunca hubo tan pocas muertes en combate» o «el mundo vive su periodo más violento desde 1945». Para cada uno identifica la variable, la unidad, el periodo y la normalización que da por supuestos; di si habla de inicio, escalada, duración o total; indica qué base y qué prueba harían falta, y reescríbelo en no más de cuarenta palabras de modo que sea defendible. Después elige uno y somételo a dos manipulaciones legítimas, cambiar el año inicial y excluir la observación mayor, con una serie publicada o con la salida del programa. Quédate con la tabla de cinco filas y una página sobre el titular elegido. Si lo haces con otras personas, comparen quién logró la reescritura más corta sin perder ninguna reserva.
 
 **Ejercicio 1 (básico).** Cinco guerras ficticias tuvieron 2, 3, 4, 6 y 185 mil muertos. Calcula media, mediana y peso de la mayor en el total.
 
@@ -305,7 +305,7 @@ que es la función de supervivencia de una exponencial de tasa $\alpha$. La medi
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Piensa en el último gráfico descendente sobre violencia que hayas visto. Antes de volver a la clase, comprueba por escrito si tienes con qué discutirlo:
 
 1. ¿Qué dos regularidades encontró Richardson y cuál se refiere a cada proceso?
 2. ¿Por qué la media muestral es inestable cuando $\alpha$ es menor que 1?

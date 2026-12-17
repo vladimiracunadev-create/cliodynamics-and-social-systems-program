@@ -11,7 +11,7 @@
 > **Bloque:** [B14 · Guerra, revolución y colapso](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — la desintegración de sistemas políticos palaciales y dinásticos está bien documentada; sus causas, su sincronía, el papel del clima y la pertinencia misma de la palabra «colapso» se disputan.
 
-![Mapa de la clase C107](../../assets/diagramas/clases/C107.svg)
+![Un valle antes y después de un colapso: el palacio y el archivo quedan en ruinas, mientras aldeas, cultivos y lengua continúan](../../assets/diagramas/clases/C107.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Antes de seguir, escribe qué tres evidencias querría tener ese arqueólogo par
 
 ## 🎯 Propósito
 
-De todas las formas en que se rompe un orden político, el colapso es la que más fácilmente se cuenta mal. Ciudades abandonadas, palacios quemados y archivos que se interrumpen invitan a un relato total: una civilización llegó a su fin. Después, al mirar de cerca, aparecen personas que siguieron cultivando, aldeas que crecieron, lenguas que se siguieron hablando, ciudades vecinas que prosperaron y descendientes que hoy objetan haber sido declarados extintos. Algo se derrumbó. La tarea es decir qué.
+Tu arqueólogo del año 4800 tiene un problema que también es tuyo cuando lees sobre el Bronce Final o sobre los mayas. Ve edificios interrumpidos y tiene a mano una sequía, y de ahí al relato de una civilización destruida por el clima hay muy poca distancia. Luego resulta que la gente seguía cultivando, que la ciudad vecina prosperó, que la lengua se habla todavía y que los descendientes objetan haber sido declarados extintos. Algo se derrumbó, sin duda. Lo difícil es decir qué.
 
-La decisión de investigación que esta clase habilita es **cómo afirmar y explicar un colapso especificando la unidad que se desintegra, la velocidad, la evidencia cronológica y lo que persiste**. Eso incluye una destreza técnica poco intuitiva: razonar sobre sincronía cuando cada fecha tiene un error del orden de décadas, porque casi todos los argumentos causales sobre colapsos antiguos son argumentos sobre qué ocurrió antes y qué ocurrió a la vez.
+Por eso la primera disciplina de la clase es gramatical: ninguna frase con «colapsó» sin un sujeto preciso. Puede caer una dinastía, una red de intercambio o la población de una ciudad, y cada caída pide una explicación distinta. Con eso en la mano vas a leer a Tainter, su idea de que sostener complejidad rinde cada vez menos, y a ver dónde es difícil ponerla a prueba.
 
-Al terminar, deberías poder reconstruir la teoría de Tainter y sus puntos débiles, comparar el fin del Bronce Final en el Mediterráneo oriental con la desintegración del Clásico en las tierras bajas mayas, evaluar una afirmación de causalidad climática, calcular qué permite decir sobre el orden de dos eventos una pareja de dataciones inciertas y usar la palabra «colapso» con un sujeto gramatical preciso.
+La segunda disciplina es cronológica. Casi todo argumento causal sobre colapsos antiguos depende de qué ocurrió antes y qué ocurrió a la vez, y las fechas disponibles pueden tener errores de décadas. Aprenderás a calcular qué permiten afirmar dos dataciones inciertas, que suele ser bastante menos de lo que sugiere un párrafo de divulgación, y a decidir qué fecha valdría la pena mejorar. Es una destreza pequeña y te protege de una familia entera de explicaciones convincentes y sin respaldo.
 
 ## 📋 Resultados de aprendizaje
 
@@ -97,21 +97,21 @@ Que hubiera sequías está bien apoyado. Que expliquen la desintegración dinás
 
 ```mermaid
 flowchart TD
-    A[Evidencia de ruptura] --> B{Que se desintegro}
-    B -->|Dinastia y palacio| C[Colapso politico]
-    B -->|Poblacion urbana| D[Abandono]
-    B -->|Redes de intercambio| E[Fragmentacion economica]
-    C --> F{Que se propone como causa}
+    A[Evidencia de ruptura] --> B{¿Qué se desintegró?}
+    B -->|Dinastía y palacio| C[Colapso político]
+    B -->|Población urbana| D[Abandono]
+    B -->|Redes de intercambio| E[Fragmentación económica]
+    C --> F{¿Qué se propone como causa?}
     D --> F
     E --> F
     F -->|Rendimientos decrecientes| G[Predice gasto creciente antes de la ruptura]
-    F -->|Forzamiento climatico| H[Predice orden segun exposicion]
-    F -->|Contagio en red| I[Predice orden segun conexion]
-    G --> J{La cronologia distingue}
+    F -->|Forzamiento climático| H[Predice orden según exposición]
+    F -->|Contagio en red| I[Predice orden según conexión]
+    G --> J{¿La cronología distingue?}
     H --> J
     I --> J
-    J -->|Si| K[Contraste posible]
-    J -->|No| L[Declarar indecidible con la datacion actual]
+    J -->|Sí| K[Contraste posible]
+    J -->|No| L[Declarar indecidible con la datación actual]
 ```
 
 ### Críticas al concepto
@@ -132,7 +132,7 @@ Un buen caso negativo se construye con la misma exigencia que el positivo. Requi
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C107](../../assets/diagramas/clases/C107-ejemplo.svg)
+![Dos fechas inciertas dibujadas como campanas que se solapan: 73 % de probabilidad de que la sequía fuera anterior y 35 % de que ocurriera en la ventana que exige el mecanismo](../../assets/diagramas/clases/C107-ejemplo.svg)
 
 En un valle **ficticio** se ha datado el comienzo de una sequía en $S=850\pm40$ años (media y desviación estándar, años de nuestra era) y el abandono del palacio en $P=880\pm30$. Alguien escribe: «la sequía precedió al abandono en treinta años y lo causó». Evaluemos la primera mitad de la frase.
 
@@ -223,7 +223,7 @@ Y está el caso conductor de este bloque. Tulio Halperin Donghi mostró para el 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de tres): la ficha de colapso.** Cada grupo elige un episodio descrito como colapso en la literatura y completa una ficha de tres páginas con: sujeto institucional de cada afirmación; cronología de al menos cuatro eventos con su método de datación y su incertidumbre; lista de persistencias con evidencia; dos explicaciones rivales con una predicción discriminante cada una; un caso de comparación expuesto a estrés parecido que no colapsó; y una reescritura de la oración de apertura de un texto de divulgación sobre el episodio, de no más de sesenta palabras. Se evalúa en particular que ninguna frase use «colapsó» sin sujeto institucional y que ninguna afirmación de precedencia carezca de fechas con error.
+**Taller: la ficha de colapso.** Elige un episodio que la literatura describa como colapso y llena una ficha de unas tres páginas: el sujeto institucional de cada afirmación; una cronología de al menos cuatro eventos con su método de datación y su incertidumbre; las persistencias, con evidencia; dos explicaciones rivales con una predicción discriminante cada una; un caso expuesto a un estrés parecido que no colapsó, y una reescritura, en no más de sesenta palabras, de la frase con que algún texto de divulgación abre el episodio. Al revisar, subraya cada «colapsó» y comprueba que tenga sujeto, y cada «antes de» y comprueba que tenga fechas con error. Si lo haces con otras personas, que alguien haga esa revisión sobre tu ficha.
 
 **Ejercicio 1 (básico).** Reescribe con sujeto preciso: (a) «los micénicos colapsaron»; (b) «la civilización maya desapareció por la sequía»; (c) «en 1810 colapsó Sudamérica».
 
@@ -286,7 +286,7 @@ Se requiere $\Phi(30/\sigma_D)\ge0{,}95$, es decir $30/\sigma_D\ge1{,}645$ y $\s
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Alguien te muestra la foto de una pirámide cubierta de selva y te dice: «los mató la sequía». Antes de asentir o de negar, fíjate si puedes responder por escrito:
 
 1. ¿Qué tres problemas tiene la teoría de Tainter?
 2. ¿Qué predicción distinta hacen el contagio en red y el forzamiento climático sobre el orden de caída de ciudades?

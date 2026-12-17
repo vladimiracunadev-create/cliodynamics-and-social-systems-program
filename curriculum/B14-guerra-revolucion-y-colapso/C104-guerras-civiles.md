@@ -11,7 +11,7 @@
 > **Bloque:** [B14 · Guerra, revolución y colapso](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — la asociación entre pobreza, debilidad estatal y guerra civil es robusta; su interpretación causal, el papel de los agravios colectivos y la capacidad predictiva de los modelos se disputan.
 
-![Mapa de la clase C104](../../assets/diagramas/clases/C104.svg)
+![Una misma mina de oro leída por tres teorías: botín para comprar fusiles, despojo de tierras o un lugar adonde no llega el Estado](../../assets/diagramas/clases/C104.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Las tres encuentran algo. Ese es precisamente el problema: si un caso bien docum
 
 ## 🎯 Propósito
 
-¿Por qué personas que comparten un Estado terminan matándose de manera organizada? Durante tres décadas, la respuesta cuantitativa se ha ordenado alrededor de tres palabras. **Agravio**: se rebelan porque se les ha tratado injustamente. **Codicia**: se rebelan porque la rebelión es rentable. **Oportunidad**: se rebelan cuando el Estado no puede impedírselo. Las tres tienen teoría, datos y defensores, y la manera en que se formulan decide en buena medida qué políticas parecen razonables después: reformar, cerrar el grifo de financiamiento o fortalecer la coerción.
+Lo desconcertante de Pasto es que ninguna de las tres teorías se quedó sin qué decir. Las comunidades defendían tierras y autoridades propias, y ahí está el **agravio**. Hubo salarios, exenciones y promesas de libertad, y ahí están la **codicia** y los incentivos. Había montañas y un centro que se había derrumbado, y ahí está la **oportunidad**. Si las tres pueden narrar el mismo caso después de conocido, haberlo narrado no prueba ninguna.
 
-La decisión de investigación que esta clase habilita es **cómo diseñar un contraste entre esas explicaciones que no pueda ganarse por la elección de los indicadores**. El problema central es que una misma variable admite lecturas opuestas. El ingreso por habitante bajo puede medir el costo de oportunidad de tomar un arma, la magnitud de la privación o la debilidad de la policía. Una mina puede ser botín, fuente de agravio por despojo o razón para que el Estado despliegue tropas.
+Esta clase trata de cómo salir de ese empate. La herramienta es obligar a cada explicación a arriesgar algo que las otras no predicen: quién debería tomar las armas, en qué lugar, en qué momento y contra quién. El obstáculo es que una misma variable admite lecturas opuestas. Un ingreso por habitante bajo puede significar que reclutar es barato, que la privación es grande o que no hay policía; una mina puede ser botín, motivo de despojo o razón para que lleguen tropas. Por eso verás diseños que aprovechan cambios de precios o de lluvias, y por qué separan mejor los mecanismos que una regresión entre países.
 
-Al terminar, deberías poder derivar predicciones discriminantes de cada teoría, leer críticamente un diseño con variación en precios o en lluvias, distinguir causas del inicio de una guerra civil de causas de la violencia dentro de ella, evaluar un modelo de riesgo por su desempeño fuera de muestra y aplicar el repertorio a las guerras de independencia, que fueron en gran medida guerras entre americanos.
+Importa porque la explicación elegida suele decidir la política que viene después: reformar, cortar el financiamiento o reforzar la coerción. Y porque de estas teorías salen modelos de alerta que señalan países y poblaciones como riesgosos. Vas a aprender a leer uno y a calcular cuántas de sus alarmas son falsas antes de que alguien actúe sobre ellas.
 
 ## 📋 Resultados de aprendizaje
 
@@ -91,18 +91,18 @@ Oeindrila Dube y Juan Vargas llevaron la idea a municipios colombianos y obtuvie
 
 ```mermaid
 flowchart TD
-    A[Shock de precio en un producto] --> B{Intensivo en trabajo o en capital}
+    A[Shock de precio en un producto] --> B{¿Intensivo en trabajo o en capital?}
     B -->|Trabajo| C[Cambian los salarios locales]
     B -->|Capital| D[Cambia la renta capturable]
     C -->|Sube el precio| E[Sube el costo de oportunidad de reclutarse]
     E --> F[Menos violencia]
     C -->|Baja el precio| G[Reclutar se abarata]
-    G --> H[Mas violencia]
-    D -->|Sube el precio| I[Mas botin y mas extorsion posible]
+    G --> H[Más violencia]
+    D -->|Sube el precio| I[Más botín y más extorsión posible]
     I --> H
-    J[Capacidad estatal local] --> K{Puede el Estado proteger la renta}
+    J[Capacidad estatal local] --> K{¿Puede el Estado proteger la renta?}
     D --> K
-    K -->|Si| F
+    K -->|Sí| F
     K -->|No| I
 ```
 
@@ -134,7 +134,7 @@ La posición de trabajo más razonable hoy es secuencial. Los agravios ayudan a 
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C104](../../assets/diagramas/clases/C104-ejemplo.svg)
+![De 1.090 alarmas emitidas por un modelo ficticio de guerra civil, solo 105 aciertan; una regla simple rinde casi lo mismo](../../assets/diagramas/clases/C104-ejemplo.svg)
 
 Una organización internacional quiere usar un modelo **ficticio** de alerta de inicio de guerra civil. El equipo que lo construyó informa que detecta el 70 % de los inicios (sensibilidad) y que clasifica correctamente el 90 % de los país-años sin inicio (especificidad). La tasa base es de 1,5 % de país-años. ¿Qué significa que suene la alarma?
 
@@ -218,7 +218,7 @@ Chile ofrece sobre todo guerras civiles decimonónicas breves entre élites con 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de cuatro): la matriz de predicciones.** Cada grupo toma un conflicto de las independencias hispanoamericanas o uno latinoamericano del siglo XX documentado por al menos dos monografías. Primero construye una matriz con las tres teorías en filas y cuatro columnas: quién debería movilizarse, dónde, cuándo y qué clase de violencia debería producirse. En cada celda escribe una predicción y el hecho que la contradiría. Solo después abre las monografías y marca cada celda como apoyada, contradicha o indecidible, con página. Cierra con una página que responda qué teoría arriesgó más, cuál acomodó más y qué fuente de archivo convertiría una celda indecidible en decidible.
+**Taller: la matriz de predicciones.** Toma un conflicto de las independencias hispanoamericanas o uno latinoamericano del siglo XX documentado por al menos dos monografías. Antes de abrirlas, arma una matriz con las tres teorías en filas y cuatro columnas: quién debería movilizarse, dónde, cuándo y qué clase de violencia debería producirse. En cada celda escribe una predicción y el hecho que la contradiría. Solo entonces lee y marca cada celda como apoyada, contradicha o indecidible, con página. Cierra con una página sobre qué teoría arriesgó más, cuál acomodó más y qué fuente de archivo volvería decidible una celda que no lo es. Si lo haces con otras personas, que cada una defienda una teoría y llene la fila de una rival.
 
 **Ejercicio 1 (básico).** Indica qué teoría privilegiaría cada observación y da una lectura alternativa: (a) la rebelión se concentra en zonas montañosas; (b) empieza dos años después de que se aboliera la autonomía de una provincia; (c) se financia con extorsión a una mina.
 
@@ -281,7 +281,7 @@ Para trabajo, la pendiente es $-1{,}5\times0{,}8+1{,}2\times0{,}1=-1{,}08$. Para
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Vuelve un momento a Pasto y supón que tienes que explicarle el caso a alguien convencido de que «la gente se rebela por plata». Estas preguntas te dirán si ya puedes:
 
 1. ¿Por qué Collier y Hoeffler y Fearon y Laitin pudieron obtener resultados parecidos con teorías distintas?
 2. ¿Qué cambió Cederman y sus coautores en la medición del agravio?

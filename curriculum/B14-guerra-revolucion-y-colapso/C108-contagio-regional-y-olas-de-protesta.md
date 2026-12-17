@@ -11,7 +11,7 @@
 > **Bloque:** [B14 · Guerra, revolución y colapso](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — que los conflictos y las protestas se agrupan en espacio y tiempo está bien establecido; separar el contagio de los shocks comunes y de la semejanza entre vecinos es difícil y en muchos casos no se ha logrado.
 
-![Mapa de la clase C108](../../assets/diagramas/clases/C108.svg)
+![Tres explicaciones para cinco ciudades que se sublevan a la vez: contagio de una a otra, una misma noticia que llega a todas o maduración paralela](../../assets/diagramas/clases/C108.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Antes de seguir, escribe qué dato necesitarías para cada uno de los cuatro rel
 
 ## 🎯 Propósito
 
-1810, 1830, 1848, 1968, 1989, 2011, 2019. Hay años en los que la protesta o la ruptura parecen saltar de ciudad en ciudad y de país en país, y el vocabulario disponible para describirlo viene de la epidemiología: contagio, foco, propagación, ola. La metáfora es poderosa y contiene una afirmación causal fuerte, a saber, que lo que ocurrió en un lugar **cambió la probabilidad** de que ocurriera en otro. Esa afirmación puede ser falsa aunque el mapa sea impecable.
+Caracas en abril, Buenos Aires en mayo, Bogotá en julio, Santiago en septiembre: puestas en fila, las fechas cuentan solas una historia de dominó. Esa es la trampa. La palabra «contagio» afirma algo fuerte, que lo ocurrido en una ciudad **cambió la probabilidad** de que ocurriera en la otra, y esa afirmación puede ser falsa aunque el mapa sea impecable. Bastaría con que todas estuvieran leyendo, con retrasos distintos, la misma mala noticia de España.
 
-La decisión de investigación que esta clase habilita es **cómo distinguir difusión, shock común y semejanza previa entre unidades que se parecen y están cerca**. Es una de las formas del problema de Galton visto en [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md), con una complicación adicional: en la protesta, los actores saben que existe la idea de contagio, miran lo que ocurre en otros lugares y los gobiernos también, de modo que la propia expectativa puede propagar o frenar el fenómeno.
+Vas a aprender a separar tres historias que dejan el mismo mapa: influencia entre unidades, respuesta paralela a un choque común y maduración de sociedades que ya se parecían. Es el problema de Galton que viste en [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md), con una vuelta de tuerca: aquí los actores también han oído hablar del contagio. Miran a sus vecinos, copian, escarmientan, y los gobiernos reprimen o reforman por adelantado, de modo que un contagio potente puede incluso borrar sus propias huellas.
 
-Al terminar, deberías poder formular mecanismos de difusión con predicciones distintas, construir un diseño que ponga a prueba la interdependencia frente a sus alternativas, programar una prueba de permutación espacial, reconocer los sesgos de los datos de eventos de protesta y analizar tanto las juntas de 1810 como el ciclo chileno de 2019 sin convertir una secuencia en una causa.
+Para eso distinguirás mecanismos con predicciones propias, programarás una prueba de permutación espacial y revisarás los sesgos de los datos de protesta, que dependen de qué le pareció noticia a quién. Al final tendrás con qué volver sobre 1810 y con qué discutir un caso mucho más cercano, el ciclo chileno de 2019, donde la tentación de leer una secuencia como una causa es la misma y el costo político de equivocarse, bastante mayor.
 
 ## 📋 Resultados de aprendizaje
 
@@ -83,16 +83,16 @@ Cada uno deja una huella diferente. La emulación predice similitud en formas �
 
 ```mermaid
 flowchart TD
-    A[Eventos agrupados en espacio y tiempo] --> B{Hay un shock externo comun}
-    B -->|Si| C[Predice orden por exposicion y llegada de noticias]
-    B -->|No o no basta| D{Las unidades se parecian antes}
-    D -->|Si| E[Predice agrupamiento por covariables]
-    D -->|Residuo| F{Hay interdependencia}
-    F --> G[Emulacion: se copian formas]
-    F --> H[Aprendizaje: importa el resultado ajeno]
-    F --> I[Coercion: importa la potencia externa]
-    F --> J[Flujos: importan fronteras y rutas]
-    G --> K[Contrastar huellas especificas]
+    A[Eventos agrupados en espacio y tiempo] --> B{¿Hay un shock externo común?}
+    B -->|Sí| C[Predice orden por exposición y llegada de noticias]
+    B -->|No o no basta| D{¿Las unidades se parecían antes?}
+    D -->|Sí| E[Predice agrupamiento por covariables]
+    D -->|Residuo| F{¿Hay interdependencia?}
+    F --> G["Emulación: se copian formas"]
+    F --> H["Aprendizaje: importa el resultado ajeno"]
+    F --> I["Coerción: importa la potencia externa"]
+    F --> J["Flujos: importan fronteras y rutas"]
+    G --> K[Contrastar huellas específicas]
     H --> K
     I --> K
     J --> K
@@ -138,7 +138,7 @@ Hay una segunda pregunta abierta, sobre la memoria. Una ola derrotada deja organ
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C108](../../assets/diagramas/clases/C108-ejemplo.svg)
+![Seis ciudades ficticias en un eje de días: cuatro forman junta poco después de la noticia europea y antes de saber de sus vecinas, y solo dos admiten contagio](../../assets/diagramas/clases/C108-ejemplo.svg)
 
 Seis ciudades **ficticias**, de A a F, forman juntas tras una crisis. La noticia de la crisis llega a cada puerto en una fecha distinta. Queremos saber si la secuencia se explica mejor por contagio desde la ciudad anterior o por la llegada del shock común. Los tiempos se miden en días desde el primer aviso.
 
@@ -249,7 +249,7 @@ Un estudio responsable de ese ciclo debe además decidir qué hace con la violen
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de cuatro): protocolo para afirmar contagio.** Cada grupo elige una ola y un par de unidades dentro de ella, y redacta un protocolo de tres páginas con: la afirmación de difusión en una oración con canal especificado; la fecha de evento y la fecha estimada de llegada de la información, con fuente; el shock común candidato y su patrón predicho; dos características previas compartidas que podrían producir la coincidencia; una huella específica del mecanismo propuesto y dónde se buscaría; una unidad expuesta que no tuvo evento; y la regla, escrita antes de buscar, por la cual el grupo abandonaría la hipótesis de contagio. Los protocolos se intercambian y cada grupo intenta explicar el par ajeno sin interdependencia.
+**Taller: protocolo para afirmar contagio.** Elige una ola y, dentro de ella, un par de unidades. Escribe un protocolo de unas tres páginas con: la afirmación de difusión en una oración, con el canal especificado; la fecha del evento y la fecha estimada en que llegó la información, con fuente; el shock común candidato y el patrón que predice; dos características previas compartidas que podrían producir la coincidencia; una huella propia del mecanismo propuesto y dónde la buscarías; una unidad expuesta que no tuvo evento, y la regla por la que abandonarías la hipótesis de contagio, escrita antes de empezar a buscar. Termina intentando explicar tu propio par sin ninguna interdependencia, con la mejor versión que puedas. Si lo haces con otras personas, intercambien protocolos y ataquen el ajeno.
 
 **Ejercicio 1 (básico).** Clasifica como contagio, shock común o semejanza previa: (a) huelgas portuarias en tres países tras un aumento mundial de fletes; (b) estudiantes de un país copian el formato de asamblea y las consignas de estudiantes vecinos; (c) dos regiones mineras con historia sindical parecida tienen huelgas frecuentes.
 
@@ -312,7 +312,7 @@ Unidad: país-episodio expuesto a un éxito resonante en otro país. Medida prev
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Vuelve a la fila de fechas de 1810, esa que parecía un dominó. Comprueba cuánto ha cambiado tu manera de leerla contestando por escrito:
 
 1. ¿Qué cuatro explicaciones compiten para la secuencia de juntas de 1810?
 2. ¿Por qué el contagio complejo hace predicciones distintas sobre la estructura de la red?

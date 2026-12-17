@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 550" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>Cinco tradiciones de investigación, del conteo de Richardson al colapso de Tainter, que confluyen en la pregunta cliodinámica por la inestabilidad</title>
+<rect x="0.5" y="0.5" width="879" height="549" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42.0" font-size="22" fill="#3b2670" text-anchor="middle" font-weight="700" >Cinco conversaciones que tardaron mucho en encontrarse</text>
+<text x="440" y="66.0" font-size="12.5" fill="#5b6775" text-anchor="middle" font-weight="400" >De dónde viene el problema del bloque.</text>
+<rect x="35" y="100" width="550" height="70" rx="12" fill="#f1f4f8" stroke="none" />
+<rect x="35" y="100" width="8" height="70" rx="4" fill="#1f6e8c" stroke="none" />
+<text x="60" y="125.0" font-size="14.5" fill="#1f6e8c" text-anchor="start" font-weight="700" >El conteo</text>
+<text x="60" y="144.0" font-size="11.5" fill="#1f2a37" text-anchor="start" font-weight="400" >Richardson, primera mitad del siglo XX</text>
+<text x="60" y="160.0" font-size="11.5" fill="#5b6775" text-anchor="start" font-weight="400" >Lacina y Gleditsch 2005 · Clauset et al. 2009</text>
+<path d="M585 135 C640 135 620 303 682 303" fill="none" stroke="#1f6e8c" stroke-width="3" />
+<rect x="35" y="184" width="550" height="70" rx="12" fill="#f1f4f8" stroke="none" />
+<rect x="35" y="184" width="8" height="70" rx="4" fill="#c0612b" stroke="none" />
+<text x="60" y="209.0" font-size="14.5" fill="#c0612b" text-anchor="start" font-weight="700" >La revolución</text>
+<text x="60" y="228.0" font-size="11.5" fill="#1f2a37" text-anchor="start" font-weight="400" >Skocpol 1979</text>
+<text x="60" y="244.0" font-size="11.5" fill="#5b6775" text-anchor="start" font-weight="400" >Goldstone 2001</text>
+<path d="M585 219 C640 219 620 303 682 303" fill="none" stroke="#c0612b" stroke-width="3" />
+<rect x="35" y="268" width="550" height="70" rx="12" fill="#f1f4f8" stroke="none" />
+<rect x="35" y="268" width="8" height="70" rx="4" fill="#3b2670" stroke="none" />
+<text x="60" y="293.0" font-size="14.5" fill="#3b2670" text-anchor="start" font-weight="700" >La guerra civil</text>
+<text x="60" y="312.0" font-size="11.5" fill="#1f2a37" text-anchor="start" font-weight="400" >Fearon y Laitin 2003 · Collier y Hoeffler 2004</text>
+<text x="60" y="328.0" font-size="11.5" fill="#5b6775" text-anchor="start" font-weight="400" >Cederman, Gleditsch y Buhaug 2013</text>
+<path d="M585 303 C640 303 620 303 682 303" fill="none" stroke="#3b2670" stroke-width="3" />
+<rect x="35" y="352" width="550" height="70" rx="12" fill="#f1f4f8" stroke="none" />
+<rect x="35" y="352" width="8" height="70" rx="4" fill="#8a5a10" stroke="none" />
+<text x="60" y="377.0" font-size="14.5" fill="#8a5a10" text-anchor="start" font-weight="700" >El quiebre de regímenes</text>
+<text x="60" y="396.0" font-size="11.5" fill="#1f2a37" text-anchor="start" font-weight="400" >Linz 1978</text>
+<text x="60" y="412.0" font-size="11.5" fill="#5b6775" text-anchor="start" font-weight="400" >Europa de entreguerras, América Latina, Chile 1973</text>
+<path d="M585 387 C640 387 620 303 682 303" fill="none" stroke="#8a5a10" stroke-width="3" />
+<rect x="35" y="436" width="550" height="70" rx="12" fill="#f1f4f8" stroke="none" />
+<rect x="35" y="436" width="8" height="70" rx="4" fill="#2e7d5b" stroke="none" />
+<text x="60" y="461.0" font-size="14.5" fill="#2e7d5b" text-anchor="start" font-weight="700" >El colapso</text>
+<text x="60" y="480.0" font-size="11.5" fill="#1f2a37" text-anchor="start" font-weight="400" >Tainter 1988</text>
+<text x="60" y="496.0" font-size="11.5" fill="#5b6775" text-anchor="start" font-weight="400" >desde la arqueología</text>
+<path d="M585 471 C640 471 620 303 682 303" fill="none" stroke="#2e7d5b" stroke-width="3" />
+<circle cx="770" cy="303" r="92" fill="#3b2670" stroke="none" />
+<text x="770" y="272.0" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" >¿Se puede seguir</text>
+<text x="770" y="288.9" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" >la inestabilidad</text>
+<text x="770" y="305.8" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" >mientras se acumula,</text>
+<text x="770" y="322.6" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="600" >antes del desenlace?</text>
+<text x="770" y="365.0" font-size="11.5" fill="#c9bde8" text-anchor="middle" font-weight="400" >cliodinámica</text>
+</svg>

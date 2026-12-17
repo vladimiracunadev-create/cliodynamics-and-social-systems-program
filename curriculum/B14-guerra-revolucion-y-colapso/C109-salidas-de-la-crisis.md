@@ -11,7 +11,7 @@
 > **Bloque:** [B14 · Guerra, revolución y colapso](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — hay asociaciones replicadas entre garantías, reparto de poder, operaciones de paz y duración de la paz; la selección de qué conflictos reciben cada arreglo impide leerlas como efectos con la misma seguridad.
 
-![Mapa de la clase C109](../../assets/diagramas/clases/C109.svg)
+![Sin garante, romper el acuerdo sale gratis en cuanto la guerrilla se desarma; con un tercero y reparto de poder, incumplir sigue siendo caro](../../assets/diagramas/clases/C109.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Antes de seguir, escribe cómo codificarías «éxito» en cada uno de esos fina
 
 ## 🎯 Propósito
 
-El bloque ha estudiado cómo se rompe un orden: guerra, revolución, golpe, colapso, contagio. Falta la pregunta que más importa a quien vive dentro: **cómo se sale**. Hay crisis que terminan con la victoria de una parte, otras con un acuerdo entre enemigos, otras con una reforma que se adelanta a la ruptura y muchas que no terminan, sino que bajan de intensidad hasta que vuelven. Entre esas salidas hay diferencias de vidas, de derechos y de lo que le queda a la generación siguiente.
+Iguala prometió algo a casi todos y se deshizo en muy poco tiempo; Lircay dejó un orden estable y lo pagaron otros. Con esos dos finales ya tienes la dificultad de la clase, porque «salió bien» puede querer decir que la paz duró, que fue justa o que fue buena para quien escribió el balance. Después de estudiar cómo se rompe un orden —guerra, revolución, golpe, colapso, contagio—, toca la pregunta que más le importa a quien vive dentro: **cómo se sale**.
 
-La decisión de investigación que esta clase habilita es **cómo evaluar qué hace duradera una salida cuando los arreglos no se asignan al azar**. Un acuerdo con garantías internacionales puede durar porque las garantías funcionan, o porque los garantes solo se comprometen donde ya esperaban éxito, o puede fracasar porque se envían misiones justo a los casos más difíciles. Las tres historias producen correlaciones distintas con los mismos mecanismos en el terreno.
+El centro teórico es un problema simple de enunciar. Firmar la paz suele exigir que una parte entregue las armas, y desde ese día no tiene cómo castigar a la otra si incumple. Como lo sabe de antemano, puede preferir seguir peleando aunque el acuerdo le convenga. De ahí se entienden los garantes, el reparto de poder y buena parte de lo que se negocia en una mesa.
 
-Al terminar, deberías poder explicar el problema de compromiso y las respuestas institucionales conocidas, distinguir duración de la paz y calidad de la paz, estimar curvas de supervivencia con casos censurados, demostrar el sesgo de selección en la evaluación de operaciones de paz y cerrar el bloque con la anatomía completa de un conflicto, incluida la forma en que terminó.
+Luego vendrá el problema empírico. Quieres saber qué hace durar una salida, pero los arreglos no se asignan al azar: una misión internacional puede parecer inútil porque la mandaron a los casos peores, o milagrosa porque solo fue adonde ya se esperaba éxito. Y muchas paces siguen vigentes cuando se cierra la base, así que hay que aprender a contar años de algo que no ha terminado. Con curvas de supervivencia, una simulación del sesgo de selección y la anatomía completa de un conflicto, esta clase cierra el bloque.
 
 ## 📋 Resultados de aprendizaje
 
@@ -85,17 +85,17 @@ La implementación es la otra mitad. Aila Matanock ha estudiado disposiciones qu
 
 ```mermaid
 flowchart TD
-    A[Crisis o guerra en curso] --> B{Una parte puede imponerse}
-    B -->|Si| C[Victoria, con o sin terminos]
-    B -->|No| D{Es creible lo que se prometeria}
+    A[Crisis o guerra en curso] --> B{¿Una parte puede imponerse?}
+    B -->|Sí| C[Victoria, con o sin términos]
+    B -->|No| D{¿Es creíble lo que se prometería?}
     D -->|No| E[Sigue o baja de intensidad]
-    D -->|Si: garantias y reparto| F[Acuerdo negociado]
-    F --> G{Se implementa}
-    G -->|Si| H[Paz duradera, de calidad variable]
-    G -->|No| I[Recaida o violencia por otros actores]
-    C --> J{Trato a los vencidos}
-    J -->|Terminos cumplidos| H
-    J -->|Persecucion| K[Orden represivo]
+    D -->|"Sí: garantías y reparto"| F[Acuerdo negociado]
+    F --> G{¿Se implementa?}
+    G -->|Sí| H[Paz duradera, de calidad variable]
+    G -->|No| I[Recaída o violencia por otros actores]
+    C --> J{¿Cómo se trata a los vencidos?}
+    J -->|Términos cumplidos| H
+    J -->|Persecución| K[Orden represivo]
     E --> I
 ```
 
@@ -135,7 +135,7 @@ La agenda más activa desagrega. La guerra puede terminar mientras sube el asesi
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C109](../../assets/diagramas/clases/C109-ejemplo.svg)
+![Curva de supervivencia de diez paces ficticias: el 48 % supera los diez años, frente al 30 % que daría contar solo tres de diez](../../assets/diagramas/clases/C109-ejemplo.svg)
 
 Tenemos diez paces **ficticias** posteriores a acuerdos negociados. Duración en años; un signo + indica que seguía vigente al cerrar la base:
 
@@ -238,7 +238,7 @@ Chile aporta una transición pactada en sentido amplio. El plebiscito del 5 de o
 
 ## 🛠️ Taller y ejercicios
 
-**Taller final del bloque (120 minutos más trabajo personal, individual): la anatomía de un conflicto.** Elige un conflicto armado o una crisis de régimen, idealmente de América Latina, y entrega un informe de seis páginas con: cronología de no más de una página con fuentes; cifras de muertes u otros daños con sus rangos, la definición detrás de cada una y ninguna comparación entre cifras de definiciones distintas; la clasificación del episodio como guerra, revolución, golpe, colapso o combinación, con sujeto preciso; dos teorías del bloque aplicadas, cada una con una predicción que podría fallar en el caso; la salida, con fecha de inicio del reloj, definición de recaída y evaluación separada de duración y calidad; y un párrafo final sobre qué dirían del informe dos personas que vivieron el conflicto en lados distintos, y qué parte de esa objeción aceptas.
+**Taller final del bloque: la anatomía de un conflicto.** Elige un conflicto armado o una crisis de régimen, idealmente de América Latina, y escribe un informe de unas seis páginas con: una cronología de no más de una página, con fuentes; cifras de muertes u otros daños con sus rangos, la definición detrás de cada una y ninguna comparación entre definiciones distintas; la clasificación del episodio como guerra, revolución, golpe, colapso o combinación, con sujeto preciso; dos teorías del bloque aplicadas, cada una con una predicción que podría fallar en el caso; la salida, con la fecha en que echas a andar el reloj, tu definición de recaída y duración y calidad evaluadas por separado, y un párrafo final sobre qué dirían del informe dos personas que vivieron el conflicto en lados distintos, y qué parte de esa objeción aceptas. Tómate las sesiones que necesites. Si lo haces con otras personas, pide que lo lea alguien que simpatice con el bando que a ti menos te simpatiza.
 
 **Ejercicio 1 (básico).** Clasifica como victoria, acuerdo, transición pactada o caída de intensidad: (a) un ejército rebelde toma la capital; (b) los combates entre un grupo y el Estado bajan de 25 muertes anuales sin firmarse nada; (c) partidos de oposición y sectores de una dictadura acuerdan elecciones y garantías.
 
@@ -301,7 +301,7 @@ En el modelo de Acemoglu y Robinson, la democratización es más probable con de
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Ponte en la silla de quien tiene que decidir mañana si entrega su fusil. Desde ahí, y con lo que aprendiste, escribe:
 
 1. ¿Por qué el desarme crea un problema de compromiso?
 2. ¿Qué encontró Fortna sobre la asignación de operaciones de paz y por qué importa?

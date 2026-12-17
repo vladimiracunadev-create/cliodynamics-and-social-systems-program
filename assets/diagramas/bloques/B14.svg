@@ -1,1 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 504" width="880" height="504" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"><title>Mapa del bloque B14</title><defs><marker id="p" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8a9bb0"/></marker></defs><rect x="0.5" y="0.5" width="879" height="503" rx="14" fill="#ffffff" stroke="#d7e0ea"/><rect x="20" y="18" width="840" height="66" rx="10" fill="#9c3030" stroke="#9c3030" stroke-width="1.5"/><text x="440" y="42" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">B14 · Guerra, revolución y colapso</text><text x="440" y="67" text-anchor="middle" font-size="11" font-weight="400" fill="#ffffff">Las independencias hispanoamericanas como guerra, revolución y colapso imperial</text><path d="M58 106 L58 466" stroke="#9c3030" stroke-width="2" opacity=".35"/><rect x="30" y="102" width="56" height="36" rx="10" fill="#ffffff" stroke="#9c3030" stroke-width="1.5"/><text x="58" y="125" text-anchor="middle" font-size="12" font-weight="700" fill="#9c3030">C102</text><rect x="104" y="102" width="756" height="36" rx="10" fill="#f7f8fb" stroke="#d7e0ea" stroke-width="1.5"/><text x="122" y="125" text-anchor="start" font-size="13" font-weight="500" fill="#12233a">Medir la guerra: bases de datos y conteo de muertes</text><rect x="30" y="150" width="56" height="36" rx="10" fill="#ffffff" stroke="#9c3030" stroke-width="1.5"/><text x="58" y="173" text-anchor="middle" font-size="12" font-weight="700" fill="#9c3030">C103</text><rect x="104" y="150" width="756" height="36" rx="10" fill="#f7f8fb" stroke="#d7e0ea" stroke-width="1.5"/><text x="122" y="173" text-anchor="start" font-size="13" font-weight="500" fill="#12233a">La distribución de tamaños de las guerras</text><rect x="30" y="198" width="56" height="36" rx="10" fill="#ffffff" stroke="#9c3030" stroke-width="1.5"/><text x="58" y="221" text-anchor="middle" font-size="12" font-weight="700" fill="#9c3030">C104</text><rect x="104" y="198" width="756" height="36" rx="10" fill="#f7f8fb" stroke="#d7e0ea" stroke-width="1.5"/><text x="122" y="221" text-anchor="start" font-size="13" font-weight="500" fill="#12233a">Guerras civiles: codicia, agravio y oportunidad</text><rect x="30" y="246" width="56" height="36" rx="10" fill="#ffffff" stroke="#9c3030" stroke-width="1.5"/><text x="58" y="269" text-anchor="middle" font-size="12" font-weight="700" fill="#9c3030">C105</text><rect x="104" y="246" width="756" height="36" rx="10" fill="#f7f8fb" stroke="#d7e0ea" stroke-width="1.5"/><text x="122" y="269" text-anchor="start" font-size="13" font-weight="500" fill="#12233a">Teorías de la revolución en cuatro generaciones</text><rect x="30" y="294" width="56" height="36" rx="10" fill="#ffffff" stroke="#9c3030" stroke-width="1.5"/><text x="58" y="317" text-anchor="middle" font-size="12" font-weight="700" fill="#9c3030">C106</text><rect x="104" y="294" width="756" height="36" rx="10" fill="#f7f8fb" stroke="#d7e0ea" stroke-width="1.5"/><text x="122" y="317" text-anchor="start" font-size="13" font-weight="500" fill="#12233a">Golpes de Estado y quiebre democrático</text><rect x="30" y="342" width="56" height="36" rx="10" fill="#ffffff" stroke="#9c3030" stroke-width="1.5"/><text x="58" y="365" text-anchor="middle" font-size="12" font-weight="700" fill="#9c3030">C107</text><rect x="104" y="342" width="756" height="36" rx="10" fill="#f7f8fb" stroke="#d7e0ea" stroke-width="1.5"/><text x="122" y="365" text-anchor="start" font-size="13" font-weight="500" fill="#12233a">Colapso: Tainter, el Bronce Final y los mayas</text><rect x="30" y="390" width="56" height="36" rx="10" fill="#ffffff" stroke="#9c3030" stroke-width="1.5"/><text x="58" y="413" text-anchor="middle" font-size="12" font-weight="700" fill="#9c3030">C108</text><rect x="104" y="390" width="756" height="36" rx="10" fill="#f7f8fb" stroke="#d7e0ea" stroke-width="1.5"/><text x="122" y="413" text-anchor="start" font-size="13" font-weight="500" fill="#12233a">Contagio regional y olas de protesta</text><rect x="30" y="438" width="56" height="36" rx="10" fill="#ffffff" stroke="#9c3030" stroke-width="1.5"/><text x="58" y="461" text-anchor="middle" font-size="12" font-weight="700" fill="#9c3030">C109</text><rect x="104" y="438" width="756" height="36" rx="10" fill="#f7f8fb" stroke="#d7e0ea" stroke-width="1.5"/><text x="122" y="461" text-anchor="start" font-size="13" font-weight="500" fill="#12233a">Salidas de la crisis: reforma, pactos y paz duradera</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 580" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>Recorrido del bloque 14: primero se mide la guerra, luego se explican cuatro formas de ruptura, después su propagación y al final las salidas</title>
+<rect x="0.5" y="0.5" width="879" height="579" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42.0" font-size="22" fill="#3b2670" text-anchor="middle" font-weight="700" >Cómo se rompe un orden político y cómo se vuelve a armar</text>
+<text x="440" y="66.0" font-size="12.5" fill="#5b6775" text-anchor="middle" font-weight="400" >El recorrido del bloque B14: contar, explicar, seguir la onda, salir.</text>
+<rect x="30" y="95" width="190" height="450" rx="16" fill="#f1f4f8" stroke="none" />
+<text x="125.0" y="126.0" font-size="12.5" fill="#1f6e8c" text-anchor="middle" font-weight="700" >1. ¿Qué pasó?</text>
+<rect x="245" y="95" width="235" height="450" rx="16" fill="#f1f4f8" stroke="none" />
+<text x="362.5" y="126.0" font-size="12.5" fill="#c0612b" text-anchor="middle" font-weight="700" >2. ¿Por qué se rompió?</text>
+<rect x="505" y="95" width="160" height="450" rx="16" fill="#f1f4f8" stroke="none" />
+<text x="585.0" y="126.0" font-size="12.5" fill="#3b2670" text-anchor="middle" font-weight="700" >3. ¿Por qué en racimo?</text>
+<rect x="690" y="95" width="160" height="450" rx="16" fill="#f1f4f8" stroke="none" />
+<text x="770.0" y="126.0" font-size="12.5" fill="#2e7d5b" text-anchor="middle" font-weight="700" >4. ¿Cómo se sale?</text>
+<line x1="125" y1="273" x2="125" y2="366" stroke="#1f6e8c" stroke-width="2" stroke-linecap="round"/>
+<polygon points="125.0,366.0 121.1,357.9 128.9,357.9" fill="#1f6e8c"/>
+<rect x="254.5" y="159" width="215" height="72" rx="14" fill="#fff" stroke="#c0612b" stroke-width="2.2"/>
+<text x="362" y="184.0" font-size="13" fill="#c0612b" text-anchor="middle" font-weight="700" >C104</text>
+<text x="362" y="203.0" font-size="11.8" fill="#1f2a37" text-anchor="middle" font-weight="400" >Guerras civiles:</text>
+<text x="362" y="218.9" font-size="11.8" fill="#1f2a37" text-anchor="middle" font-weight="400" >codicia, agravio, oportunidad</text>
+<line x1="213" y1="405" x2="252" y2="195" stroke="#c5a392" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="252.0,195.0 254.4,203.7 246.7,202.3" fill="#c5a392"/>
+<line x1="472" y1="195" x2="512" y2="330" stroke="#a99bc9" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="512.0,330.0 505.9,323.3 513.5,321.1" fill="#a99bc9"/>
+<rect x="254.5" y="259" width="215" height="72" rx="14" fill="#fff" stroke="#c0612b" stroke-width="2.2"/>
+<text x="362" y="284.0" font-size="13" fill="#c0612b" text-anchor="middle" font-weight="700" >C105</text>
+<text x="362" y="303.0" font-size="11.8" fill="#1f2a37" text-anchor="middle" font-weight="400" >Revolución: cambia</text>
+<text x="362" y="318.9" font-size="11.8" fill="#1f2a37" text-anchor="middle" font-weight="400" >quién puede mandar</text>
+<line x1="213" y1="405" x2="252" y2="295" stroke="#c5a392" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="252.0,295.0 253.0,303.9 245.6,301.3" fill="#c5a392"/>
+<line x1="472" y1="295" x2="512" y2="330" stroke="#a99bc9" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="512.0,330.0 503.3,327.6 508.5,321.7" fill="#a99bc9"/>
+<rect x="254.5" y="359" width="215" height="72" rx="14" fill="#fff" stroke="#c0612b" stroke-width="2.2"/>
+<text x="362" y="384.0" font-size="13" fill="#c0612b" text-anchor="middle" font-weight="700" >C106</text>
+<text x="362" y="403.0" font-size="11.8" fill="#1f2a37" text-anchor="middle" font-weight="400" >Golpe: alguien</text>
+<text x="362" y="418.9" font-size="11.8" fill="#1f2a37" text-anchor="middle" font-weight="400" >toma el Estado</text>
+<line x1="213" y1="405" x2="252" y2="395" stroke="#c5a392" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="252.0,395.0 245.1,400.8 243.2,393.2" fill="#c5a392"/>
+<line x1="472" y1="395" x2="512" y2="330" stroke="#a99bc9" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="512.0,330.0 511.1,339.0 504.4,334.9" fill="#a99bc9"/>
+<rect x="254.5" y="459" width="215" height="72" rx="14" fill="#fff" stroke="#c0612b" stroke-width="2.2"/>
+<text x="362" y="484.0" font-size="13" fill="#c0612b" text-anchor="middle" font-weight="700" >C107</text>
+<text x="362" y="503.0" font-size="11.8" fill="#1f2a37" text-anchor="middle" font-weight="400" >Colapso: nadie</text>
+<text x="362" y="518.9" font-size="11.8" fill="#1f2a37" text-anchor="middle" font-weight="400" >logra conservarlo</text>
+<line x1="213" y1="405" x2="252" y2="495" stroke="#c5a392" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="252.0,495.0 245.2,489.1 252.4,486.0" fill="#c5a392"/>
+<line x1="472" y1="495" x2="512" y2="330" stroke="#a99bc9" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="512.0,330.0 513.9,338.8 506.3,337.0" fill="#a99bc9"/>
+<rect x="40.0" y="199" width="170" height="72" rx="14" fill="#fff" stroke="#1f6e8c" stroke-width="2.2"/>
+<text x="125" y="224.0" font-size="13" fill="#1f6e8c" text-anchor="middle" font-weight="700" >C102</text>
+<text x="125" y="243.0" font-size="11.8" fill="#1f2a37" text-anchor="middle" font-weight="400" >Contar</text>
+<text x="125" y="258.9" font-size="11.8" fill="#1f2a37" text-anchor="middle" font-weight="400" >a los muertos</text>
+<rect x="40.0" y="369" width="170" height="72" rx="14" fill="#fff" stroke="#1f6e8c" stroke-width="2.2"/>
+<text x="125" y="394.0" font-size="13" fill="#1f6e8c" text-anchor="middle" font-weight="700" >C103</text>
+<text x="125" y="413.0" font-size="11.8" fill="#1f2a37" text-anchor="middle" font-weight="400" >La forma</text>
+<text x="125" y="428.9" font-size="11.8" fill="#1f2a37" text-anchor="middle" font-weight="400" >de esas cifras</text>
+<rect x="514.0" y="299" width="142" height="72" rx="14" fill="#fff" stroke="#3b2670" stroke-width="2.2"/>
+<text x="585" y="324.0" font-size="13" fill="#3b2670" text-anchor="middle" font-weight="700" >C108</text>
+<text x="585" y="343.0" font-size="11.8" fill="#1f2a37" text-anchor="middle" font-weight="400" >Contagio y</text>
+<text x="585" y="358.9" font-size="11.8" fill="#1f2a37" text-anchor="middle" font-weight="400" >olas de protesta</text>
+<rect x="514" y="371" width="142" height="1" rx="0" fill="none" stroke="none" />
+<line x1="658" y1="335" x2="696" y2="335" stroke="#2e7d5b" stroke-width="2.5" stroke-linecap="round"/>
+<polygon points="696.0,335.0 687.9,338.9 687.9,331.1" fill="#2e7d5b"/>
+<rect x="698.0" y="299" width="144" height="72" rx="14" fill="#fff" stroke="#2e7d5b" stroke-width="2.2"/>
+<text x="770" y="324.0" font-size="13" fill="#2e7d5b" text-anchor="middle" font-weight="700" >C109</text>
+<text x="770" y="343.0" font-size="11.8" fill="#1f2a37" text-anchor="middle" font-weight="400" >Reforma, pactos</text>
+<text x="770" y="358.9" font-size="11.8" fill="#1f2a37" text-anchor="middle" font-weight="400" >y paz duradera</text>
+<text x="125" y="480.0" font-size="11" fill="#5b6775" text-anchor="middle" font-weight="400" >sin definición</text>
+<text x="125" y="494.9" font-size="11" fill="#5b6775" text-anchor="middle" font-weight="400" >no hay comparación</text>
+<text x="585" y="430.0" font-size="11" fill="#5b6775" text-anchor="middle" font-weight="400" >lo que se contagia</text>
+<text x="585" y="444.9" font-size="11" fill="#5b6775" text-anchor="middle" font-weight="400" >también puede</text>
+<text x="585" y="459.7" font-size="11" fill="#5b6775" text-anchor="middle" font-weight="400" >ser una salida</text>
+<text x="770" y="420.0" font-size="11" fill="#5b6775" text-anchor="middle" font-weight="400" >quién hace creíble</text>
+<text x="770" y="434.9" font-size="11" fill="#5b6775" text-anchor="middle" font-weight="400" >la promesa</text>
+<text x="440" y="568.0" font-size="13" fill="#1f2a37" text-anchor="middle" font-weight="600" >Explicar la violencia con rigor no es justificarla.</text>
+</svg>

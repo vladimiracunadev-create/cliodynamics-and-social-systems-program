@@ -11,7 +11,7 @@
 > **Bloque:** [B14 · Guerra, revolución y colapso](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — hay acuerdo amplio en que crisis estatal, división de élites y movilización importan; no lo hay sobre una teoría general ni sobre la capacidad de anticipar estallidos concretos.
 
-![Mapa de la clase C105](../../assets/diagramas/clases/C105.svg)
+![Escalera de cuatro generaciones de teorías de la revolución, cada peldaño con su pregunta y la grieta que motivó al siguiente](../../assets/diagramas/clases/C105.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Antes de seguir, escribe qué variable o combinación de variables propondrías 
 
 ## 🎯 Propósito
 
-Pocas preguntas han producido tanta teoría con tan pocos casos. Inglaterra en la década de 1640, Francia en 1789, Haití en 1791, México en 1910, Rusia en 1917, China hasta 1949, Cuba en 1959, Irán en 1979: la lista canónica cabe en una página, y sobre ella se han levantado cuatro generaciones de explicaciones. Esta clase recorre esas generaciones como una secuencia de problemas. Cada una nació porque la anterior no podía responder algo, y cada una dejó sin resolver lo que motivó a la siguiente.
+Caracas y Lima recibieron la misma crisis de la monarquía y no hicieron lo mismo. Esa asimetría es un buen antídoto contra la forma más cómoda de teorizar sobre revoluciones, que consiste en mirar Francia, Rusia o China, anotar lo que tenían en común —deudas, élites peleadas, gente en la calle— y llamar causa a la coincidencia. Mientras no sepas cuántas veces esas mismas cosas estuvieron presentes y no pasó nada, no sabes si explican algo.
 
-La decisión de investigación que la clase habilita es **cómo contrastar una teoría de la revolución sin elegir los casos por su desenlace**. Es la trampa constitutiva del campo. Si estudiamos revoluciones que ocurrieron y encontramos en todas crisis fiscal, élites divididas y movilización, todavía no sabemos nada hasta averiguar cuántas veces esas tres cosas estuvieron presentes y no pasó nada.
+Vas a recorrer un siglo de intentos de responder qué hace caer un orden político entero. Conviene leerlos como una conversación: la primera generación describió bien cómo se desarrolla una revolución y no supo decir por qué empieza; la segunda propuso tensiones sociales y descubrió que el malestar abunda; la tercera miró el quiebre del Estado y dejó fuera ideas y decisiones; la cuarta las reintrodujo y carga ahora con el riesgo de explicarlo todo. Saber qué problema resolvía cada una te permite reconocer de qué generación es un argumento que leas hoy, y cuál es su punto débil.
 
-Al terminar, deberías poder ubicar un argumento en su generación, reconocer qué tipo de causalidad supone, construir un diseño con casos negativos, explicar con un modelo de umbrales por qué estallidos muy parecidos en sus condiciones pueden tener resultados opuestos y aplicar el repertorio a las independencias hispanoamericanas sin decidir de antemano si fueron o no una revolución.
+El trabajo concreto será diseñar una comparación que incluya casos negativos, calcular cuánto eleva el riesgo una combinación de condiciones y entender, con un modelo de umbrales, cómo dos sociedades casi idénticas pueden terminar en desenlaces opuestos. Al final podrás volver a 1810 y preguntar en qué sentido hubo revolución sin haber decidido la respuesta antes de mirar.
 
 ## 📋 Resultados de aprendizaje
 
@@ -99,13 +99,13 @@ El diagrama organiza las cuatro generaciones por la pregunta que cada una intent
 
 ```mermaid
 flowchart TD
-    A[Primera: como se desarrolla una revolucion] -->|Problema: por que empieza| B[Segunda: que tension la produce]
-    B -->|Problema: el descontento es ubicuo| C[Tercera: cuando se quiebra el Estado]
-    C -->|Problema: agencia, ideas y casos elegidos| D[Cuarta: que interacciones la producen]
-    D -->|Problema abierto| E[Demasiadas variables y poca refutacion]
+    A["Primera: cómo se desarrolla una revolución"] -->|"Problema: por qué empieza"| B["Segunda: qué tensión la produce"]
+    B -->|"Problema: el descontento es ubicuo"| C["Tercera: cuándo se quiebra el Estado"]
+    C -->|"Problema: agencia, ideas y casos elegidos"| D["Cuarta: qué interacciones la producen"]
+    D -->|Problema abierto| E[Demasiadas variables y poca refutación]
     E --> F[Universos amplios con casos negativos]
-    E --> G[Modelos explicitos de interaccion]
-    E --> H[Evaluacion predictiva fuera de muestra]
+    E --> G[Modelos explícitos de interacción]
+    E --> H[Evaluación predictiva fuera de muestra]
 ```
 
 ### Medición y pronóstico
@@ -128,7 +128,7 @@ Con cuatro generaciones acumuladas, el riesgo actual es la teoría que lo incluy
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C105](../../assets/diagramas/clases/C105-ejemplo.svg)
+![Cuadrícula ficticia de 400 países-década: crisis fiscal y élites divididas coinciden en 110, pero solo 11 terminan en situación revolucionaria](../../assets/diagramas/clases/C105-ejemplo.svg)
 
 Una investigadora propone que la conjunción de **crisis fiscal (F)** y **división de élites (E)** causa situaciones revolucionarias. Los datos que siguen son **ficticios**.
 
@@ -215,7 +215,7 @@ Cada uno de esos episodios se clasifica de manera distinta según se use la defi
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): arbitrar una teoría.** Cada pareja recibe la afirmación «las revoluciones de independencia hispanoamericanas fueron causadas por la crisis fiscal de la monarquía borbónica». Debe producir un dictamen de tres páginas que: desagregue la afirmación según los tres conceptos de resultado; defina un universo de unidades territoriales en 1808 que incluya casos negativos, con criterios fijados antes de clasificar; proponga indicadores de crisis fiscal local con fuentes existentes; complete, con bibliografía, al menos seis celdas de la tabla de cuatro casillas; y recomiende aceptar, revisar o rechazar la afirmación en su forma original, con una reformulación. Las parejas intercambian dictámenes y cada una busca en el ajeno una clasificación que haya dependido del desenlace.
+**Taller: arbitrar una teoría.** Parte de esta afirmación: «las revoluciones de independencia hispanoamericanas fueron causadas por la crisis fiscal de la monarquía borbónica». Escribe un dictamen de unas tres páginas que la desagregue según los tres conceptos de resultado; defina un universo de unidades territoriales en 1808 que incluya casos negativos, con criterios fijados antes de clasificar; proponga indicadores de crisis fiscal local con fuentes existentes; complete, con bibliografía, al menos seis celdas de la tabla de cuatro casillas, y recomiende aceptar, revisar o rechazar la afirmación, con una reformulación. Antes de darlo por terminado, relee tus clasificaciones buscando alguna que haya dependido de saber cómo acabó. Si lo haces con otras personas, intercambien dictámenes y busquen esa clasificación en el ajeno.
 
 **Ejercicio 1 (básico).** Asigna cada argumento a su generación: (a) las revoluciones pasan por una fase moderada y otra radical; (b) estallan cuando una depresión sigue a años de prosperidad; (c) ocurren cuando la presión militar quiebra un Estado que no puede gravar a su clase dominante; (d) sorprenden porque la oposición estaba oculta.
 
@@ -278,7 +278,7 @@ Una predicción es que la intensidad y precocidad de la ruptura entre territorio
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Toma una hoja e intenta contar esta historia de cuatro generaciones como se la contarías a alguien que nunca la oyó. Que tu relato alcance a contestar esto:
 
 1. ¿Qué problema de cada generación motivó a la siguiente?
 2. ¿Por qué la frecuencia de una condición entre las revoluciones no informa sobre su efecto?

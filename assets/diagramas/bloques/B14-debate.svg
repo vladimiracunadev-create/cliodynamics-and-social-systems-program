@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 580" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>Cinco debates abiertos del bloque, cada uno con las dos posiciones enfrentadas y la pregunta que las separa</title>
+<rect x="0.5" y="0.5" width="879" height="579" rx="16" fill="#ffffff" stroke="#dde3ea"/>
+<text x="440" y="42.0" font-size="22" fill="#3b2670" text-anchor="middle" font-weight="700" >Cinco discusiones que siguen abiertas</text>
+<text x="440" y="66.0" font-size="12.5" fill="#5b6775" text-anchor="middle" font-weight="400" >A cada lado, lo que sostiene una parte. Al centro, lo que habría que resolver para decidir.</text>
+<rect x="30" y="95" width="300" height="82" rx="12" fill="#e8f1f5" stroke="none" />
+<text x="180" y="132.4" font-size="11.5" fill="#1f6e8c" text-anchor="middle" font-weight="400" >«La guerra ha cambiado</text>
+<text x="180" y="147.9" font-size="11.5" fill="#1f6e8c" text-anchor="middle" font-weight="400" >desde 1945»</text>
+<rect x="550" y="95" width="300" height="82" rx="12" fill="#f9e9df" stroke="none" />
+<text x="700" y="132.4" font-size="11.5" fill="#8c3f16" text-anchor="middle" font-weight="400" >«La serie es compatible</text>
+<text x="700" y="147.9" font-size="11.5" fill="#8c3f16" text-anchor="middle" font-weight="400" >con que nada cambiara»</text>
+<line x1="336" y1="163" x2="544" y2="163" stroke="#c5ccd5" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="440" y1="163" x2="336" y2="163" stroke="#1f6e8c" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="336.0,163.0 344.1,159.1 344.1,166.9" fill="#1f6e8c"/>
+<line x1="440" y1="163" x2="544" y2="163" stroke="#c0612b" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="544.0,163.0 535.9,166.9 535.9,159.1" fill="#c0612b"/>
+<text x="440" y="123.0" font-size="12.5" fill="#3b2670" text-anchor="middle" font-weight="700" >qué se cuenta</text>
+<text x="440" y="139.9" font-size="12.5" fill="#3b2670" text-anchor="middle" font-weight="700" >y con qué cola</text>
+<rect x="30" y="189" width="300" height="82" rx="12" fill="#e8f1f5" stroke="none" />
+<text x="180" y="226.4" font-size="11.5" fill="#1f6e8c" text-anchor="middle" font-weight="400" >«La exclusión</text>
+<text x="180" y="241.9" font-size="11.5" fill="#1f6e8c" text-anchor="middle" font-weight="400" >causa la rebelión»</text>
+<rect x="550" y="189" width="300" height="82" rx="12" fill="#f9e9df" stroke="none" />
+<text x="700" y="226.4" font-size="11.5" fill="#8c3f16" text-anchor="middle" font-weight="400" >«Quien ya preparaba la rebelión</text>
+<text x="700" y="241.9" font-size="11.5" fill="#8c3f16" text-anchor="middle" font-weight="400" >provocó la exclusión»</text>
+<line x1="336" y1="257" x2="544" y2="257" stroke="#c5ccd5" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="440" y1="257" x2="336" y2="257" stroke="#1f6e8c" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="336.0,257.0 344.1,253.1 344.1,260.9" fill="#1f6e8c"/>
+<line x1="440" y1="257" x2="544" y2="257" stroke="#c0612b" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="544.0,257.0 535.9,260.9 535.9,253.1" fill="#c0612b"/>
+<text x="440" y="217.0" font-size="12.5" fill="#3b2670" text-anchor="middle" font-weight="700" >qué vino</text>
+<text x="440" y="233.9" font-size="12.5" fill="#3b2670" text-anchor="middle" font-weight="700" >primero</text>
+<rect x="30" y="283" width="300" height="82" rx="12" fill="#e8f1f5" stroke="none" />
+<text x="180" y="320.4" font-size="11.5" fill="#1f6e8c" text-anchor="middle" font-weight="400" >«Las condiciones</text>
+<text x="180" y="335.9" font-size="11.5" fill="#1f6e8c" text-anchor="middle" font-weight="400" >se acumulan y se ven»</text>
+<rect x="550" y="283" width="300" height="82" rx="12" fill="#f9e9df" stroke="none" />
+<text x="700" y="320.4" font-size="11.5" fill="#8c3f16" text-anchor="middle" font-weight="400" >Kuran: «la información</text>
+<text x="700" y="335.9" font-size="11.5" fill="#8c3f16" text-anchor="middle" font-weight="400" >decisiva está oculta»</text>
+<line x1="336" y1="351" x2="544" y2="351" stroke="#c5ccd5" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="440" y1="351" x2="336" y2="351" stroke="#1f6e8c" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="336.0,351.0 344.1,347.1 344.1,354.9" fill="#1f6e8c"/>
+<line x1="440" y1="351" x2="544" y2="351" stroke="#c0612b" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="544.0,351.0 535.9,354.9 535.9,347.1" fill="#c0612b"/>
+<text x="440" y="311.0" font-size="12.5" fill="#3b2670" text-anchor="middle" font-weight="700" >¿vulnerabilidad</text>
+<text x="440" y="327.9" font-size="12.5" fill="#3b2670" text-anchor="middle" font-weight="700" >o estallido?</text>
+<rect x="30" y="377" width="300" height="82" rx="12" fill="#e8f1f5" stroke="none" />
+<text x="180" y="414.4" font-size="11.5" fill="#1f6e8c" text-anchor="middle" font-weight="400" >«El colapso nombra</text>
+<text x="180" y="429.9" font-size="11.5" fill="#1f6e8c" text-anchor="middle" font-weight="400" >pérdidas reales»</text>
+<rect x="550" y="377" width="300" height="82" rx="12" fill="#f9e9df" stroke="none" />
+<text x="700" y="414.4" font-size="11.5" fill="#8c3f16" text-anchor="middle" font-weight="400" >«Es la mirada de las élites;</text>
+<text x="700" y="429.9" font-size="11.5" fill="#8c3f16" text-anchor="middle" font-weight="400" >para otros fue reorganización»</text>
+<line x1="336" y1="445" x2="544" y2="445" stroke="#c5ccd5" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="440" y1="445" x2="336" y2="445" stroke="#1f6e8c" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="336.0,445.0 344.1,441.1 344.1,448.9" fill="#1f6e8c"/>
+<line x1="440" y1="445" x2="544" y2="445" stroke="#c0612b" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="544.0,445.0 535.9,448.9 535.9,441.1" fill="#c0612b"/>
+<text x="440" y="405.0" font-size="12.5" fill="#3b2670" text-anchor="middle" font-weight="700" >¿final</text>
+<text x="440" y="421.9" font-size="12.5" fill="#3b2670" text-anchor="middle" font-weight="700" >para quién?</text>
+<rect x="30" y="471" width="300" height="82" rx="12" fill="#e8f1f5" stroke="none" />
+<text x="180" y="500.8" font-size="11.5" fill="#1f6e8c" text-anchor="middle" font-weight="400" >Guerra, Adelman:</text>
+<text x="180" y="516.3" font-size="11.5" fill="#1f6e8c" text-anchor="middle" font-weight="400" >«la crisis produjo</text>
+<text x="180" y="531.9" font-size="11.5" fill="#1f6e8c" text-anchor="middle" font-weight="400" >las naciones»</text>
+<rect x="550" y="471" width="300" height="82" rx="12" fill="#f9e9df" stroke="none" />
+<text x="700" y="500.8" font-size="11.5" fill="#8c3f16" text-anchor="middle" font-weight="400" >«Las naciones venían formándose»</text>
+<text x="700" y="516.3" font-size="11.5" fill="#8c3f16" text-anchor="middle" font-weight="400" >Y la historia social: «indígenas,</text>
+<text x="700" y="531.9" font-size="11.5" fill="#8c3f16" text-anchor="middle" font-weight="400" >esclavizados tenían proyectos propios»</text>
+<line x1="336" y1="539" x2="544" y2="539" stroke="#c5ccd5" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="440" y1="539" x2="336" y2="539" stroke="#1f6e8c" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="336.0,539.0 344.1,535.1 344.1,542.9" fill="#1f6e8c"/>
+<line x1="440" y1="539" x2="544" y2="539" stroke="#c0612b" stroke-width="1.5" stroke-linecap="round"/>
+<polygon points="544.0,539.0 535.9,542.9 535.9,535.1" fill="#c0612b"/>
+<text x="440" y="499.0" font-size="12.5" fill="#3b2670" text-anchor="middle" font-weight="700" >quién combatió,</text>
+<text x="440" y="515.9" font-size="12.5" fill="#3b2670" text-anchor="middle" font-weight="700" >por qué y dónde</text>
+</svg>

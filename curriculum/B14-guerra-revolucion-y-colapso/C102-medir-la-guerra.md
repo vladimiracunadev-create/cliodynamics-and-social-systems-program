@@ -11,7 +11,7 @@
 > **Bloque:** [B14 · Guerra, revolución y colapso](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — las definiciones de las grandes bases y las técnicas de estimación por sistemas múltiples están formalizadas; sus resultados en conflictos concretos pueden diferir mucho según definiciones y supuestos.
 
-![Mapa de la clase C102](../../assets/diagramas/clases/C102.svg)
+![Cuatro círculos muestran qué muertes ve cada definición: documentadas con nombre, en batalla, violentas y de más por la guerra](../../assets/diagramas/clases/C102.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,11 +37,11 @@ Antes de seguir, escribe las cuatro cifras que querrías tener para este conflic
 
 ## 🎯 Propósito
 
-Este bloque trata de cómo se rompen los órdenes políticos y cómo se vuelven a armar. Empieza por contar muertos porque casi todo lo que sigue depende de esa operación: si las guerras civiles son más letales en ciertas condiciones, si la violencia disminuye, si un pacto de paz funcionó, si una distribución de tamaños tiene cola pesada. Y porque contar muertos es un problema moral antes que estadístico. Cada unidad de la tabla fue una persona, hay familias que todavía buscan a algunas de ellas y la cifra que se publique puede ser usada para reconocer, para reparar o para negar.
+Si hiciste la lista de las cuatro cifras, probablemente notaste algo incómodo: el manual de la «cuarta parte de la población» y el autor que suma partes de batalla pueden tener razón a la vez, porque no están contando lo mismo. «¿Cuántos murieron?» esconde al menos cuatro preguntas: cuántos en combate, cuántos por violencia directa de cualquier actor, cuántos por el hambre, la enfermedad o la huida que trajo la guerra y cuántos están documentados con nombre. Entre la primera respuesta y la tercera puede haber un orden de magnitud.
 
-La decisión de investigación que la clase habilita es **cómo elegir, comparar y reportar una estimación de muertes en un conflicto sin mezclar definiciones incompatibles y sin presentar como conteo lo que es inferencia**. «¿Cuántos murieron?» contiene al menos cuatro preguntas: cuántos en combate, cuántos por violencia directa de cualquier actor, cuántos por efectos indirectos de la guerra y cuántos están documentados con nombre. Las respuestas pueden diferir en un orden de magnitud siendo todas correctas.
+En esta clase vas a aprender a no mezclarlas. Leerás cómo definen una muerte de guerra Correlates of War y UCDP, calcularás con dos listas incompletas cuántas víctimas podrían faltar en ambas y verás, con una simulación, cómo esa cuenta se equivoca mucho cuando las listas tienden a encontrar a las mismas personas. También leerás una disputa real, la de las cifras peruanas, para localizar en qué supuesto discrepan quienes la sostienen.
 
-Al terminar, deberías poder leer el libro de códigos de una base de conflictos, clasificar una cifra publicada según qué cuenta y cómo, aplicar un estimador de captura y recaptura con dos listas, demostrar cómo falla cuando las listas no son independientes y escribir un párrafo sobre muertes en conflicto que un familiar de una víctima y un estadístico puedan leer sin que ninguno de los dos se sienta engañado.
+Importa por dos razones. Casi todo el bloque usa estas cifras como materia prima, desde la forma de la distribución de tamaños hasta la evaluación de una paz. Y porque cada unidad de la tabla fue una persona: la cifra que publiques puede servir para reconocerla, para repararla o para negarla. Conviene aprender a escribirla de modo que un estadístico y un familiar la lean sin sentirse engañados.
 
 ## 📋 Resultados de aprendizaje
 
@@ -85,19 +85,19 @@ Entre una muerte y una fila hay una cadena. Alguien debe saber de la muerte; alg
 
 ```mermaid
 flowchart TD
-    A[Muerte relacionada con la guerra] --> B{Alguien lo sabe}
+    A[Muerte relacionada con la guerra] --> B{¿Alguien lo sabe?}
     B -->|No| X[Invisible para todas las fuentes]
-    B -->|Si| C{Se registra}
-    C -->|No| Y[Visible solo por encuesta o demografia]
-    C -->|Si| D[Lista 1: prensa]
-    C -->|Si| E[Lista 2: organizacion de derechos]
-    C -->|Si| F[Lista 3: registro estatal]
+    B -->|Sí| C{¿Se registra?}
+    C -->|No| Y[Visible solo por encuesta o demografía]
+    C -->|Sí| D["Lista 1: prensa"]
+    C -->|Sí| E["Lista 2: organización de derechos"]
+    C -->|Sí| F["Lista 3: registro estatal"]
     D --> G[Enlace de registros]
     E --> G
     F --> G
     G --> H[Conteo documentado]
     G --> I[Modelo de solapamiento]
-    I --> J[Estimacion del total con intervalo]
+    I --> J[Estimación del total con intervalo]
     Y --> K[Exceso de mortalidad]
 ```
 
@@ -139,7 +139,7 @@ El caso conductor muestra por qué la frontera importa históricamente. En las g
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C102](../../assets/diagramas/clases/C102-ejemplo.svg)
+![Dos listas de 240 y 180 nombres comparten 72; el total estimado pasa de 600 a 852 y a 1.104 según cuánto dependan una de otra](../../assets/diagramas/clases/C102-ejemplo.svg)
 
 En una provincia **ficticia** hubo una guerra civil breve. Disponemos de dos listas de personas muertas por violencia: la de una parroquia, con 240 nombres, y la de una comisión posterior, con 180. Tras el enlace de registros, 72 personas figuran en ambas.
 
@@ -234,7 +234,7 @@ Volviendo a las independencias, la guerra en Chile ofrece un ejercicio accesible
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): anatomía de una cifra.** Cada pareja elige un conflicto latinoamericano de los siglos XIX o XX y localiza tres cifras de muertes publicadas por fuentes distintas. Para cada una completa: qué cuenta, en qué territorio y fechas, con qué método, con qué fuentes y con qué rango. Después construye un diagrama que muestre qué parte del universo ve cada cifra, identifica si son contradictorias o solo distintas y redacta un párrafo de 120 palabras apto para un manual universitario. El párrafo se intercambia con otra pareja, que debe leerlo dos veces: una como estadístico que busca un supuesto oculto y otra como familiar de una víctima que busca una frase hiriente o negadora.
+**Taller: anatomía de una cifra.** Elige un conflicto latinoamericano de los siglos XIX o XX y localiza tres cifras de muertes publicadas por fuentes distintas. Para cada una anota qué cuenta, en qué territorio y fechas, con qué método, con qué fuentes y con qué rango. Después dibuja qué parte del universo ve cada cifra, decide si se contradicen o solo son distintas y redacta un párrafo de unas 120 palabras apto para un manual universitario. Déjalo reposar y léelo dos veces: una como estadístico que busca un supuesto oculto y otra como familiar de una víctima que busca una frase hiriente o negadora. Corrige lo que cada lectura encuentre. Si lo haces con otras personas, intercambien los párrafos y que cada una haga esas dos lecturas del texto ajeno.
 
 **Ejercicio 1 (básico).** Clasifica cada muerte como muerte en batalla, muerte violenta fuera de batalla o muerte indirecta: (a) un soldado abatido durante el asalto a un fuerte; (b) veinte campesinos fusilados por sospecha de colaborar; (c) una anciana que muere de cólera durante un sitio.
 
@@ -303,7 +303,7 @@ que es menor que $N$ si la covarianza es positiva y mayor si es negativa. Con br
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que alguien te pregunta en la sobremesa cuántos murieron en una guerra y no tienes la clase a mano. Escribe qué le contestarías, pasando por estas preguntas:
 
 1. ¿Qué cuatro preguntas distintas esconde «cuántos murieron»?
 2. ¿Por qué Correlates of War y UCDP pueden discrepar sobre si un país estuvo en guerra en un año dado?

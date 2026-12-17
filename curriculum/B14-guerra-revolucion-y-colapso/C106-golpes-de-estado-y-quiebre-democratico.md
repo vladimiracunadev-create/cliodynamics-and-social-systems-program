@@ -11,7 +11,7 @@
 > **Bloque:** [B14 · Guerra, revolución y colapso](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — hay bases de golpes consistentes y regularidades robustas sobre su distribución; los mecanismos, la «trampa del golpe» como efecto causal y la medición de la erosión gradual siguen en discusión.
 
-![Mapa de la clase C106](../../assets/diagramas/clases/C106.svg)
+![Dos caminos al quiebre democrático: un golpe que se ejecuta en una mañana y una erosión por escalones que tarda años](../../assets/diagramas/clases/C106.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Antes de seguir, escribe dos cosas: cómo codificarías los movimientos de Carre
 
 ## 🎯 Propósito
 
-Una revolución intenta cambiar quién gobierna con la multitud en la calle. Una guerra civil, con ejércitos enfrentados. Un golpe de Estado intenta hacerlo con personas que ya están dentro del Estado, normalmente armadas, y aspira a que todo termine antes de que haya que combatir. Y hay, además, democracias que dejan de serlo sin que ningún día concreto merezca la portada: un gobierno elegido desmantela por partes los controles que podrían sacarlo. Esta clase estudia los dos caminos hacia el quiebre y la relación entre ellos.
+Intentar codificar a Carrera en 1811 produce una incomodidad útil, porque cada palabra de la definición —ejecutivo, ilegal, aparato estatal— se vuelve discutible. Y la incomodidad no desaparece con casos más cercanos. Llamar golpe a una destitución parlamentaria, o negarle el nombre a una intervención militar porque después hubo elecciones, son decisiones de codificación que la política disputa y que tú no puedes tomar según a quién le tengas simpatía.
 
-La decisión de investigación que habilita es **cómo codificar y explicar una ruptura del orden político sin confundir sus formas y sin que la definición elegida absuelva o condene de antemano**. La pregunta tiene carga pública evidente. Llamar golpe a una destitución parlamentaria, o negarse a llamar golpe a una intervención militar porque después hubo elecciones, son decisiones de codificación que la política disputa y que la investigación no puede tomar por simpatía.
+De ahí la primera distinción de la clase. Un golpe es un evento: tiene fecha, autores y puede fracasar. Un quiebre democrático es la pérdida de lo que hacía democrático a un régimen, puede tardar años y a veces lo conduce el propio gobierno elegido, desmontando por partes los controles que podrían sacarlo, sin que ningún día merezca la portada. Si cuentas solo golpes, esas democracias te seguirán pareciendo vivas.
 
-Al terminar, deberías poder aplicar una definición operacional a casos dudosos, explicar por qué el éxito de un golpe depende de expectativas, distinguir una trampa causal del golpe de la mera heterogeneidad entre países, describir la erosión democrática con indicadores observables y analizar el golpe chileno de 1973 con dos explicaciones rivales, nombrando con precisión lo que ocurrió después.
+Después vendrán tres problemas. Por qué un grupo pequeño de oficiales puede derribar a un gobierno, algo que se entiende pensando en lo que cada comandante espera que hagan los demás. Si un golpe hace más probable el siguiente o si ciertos países simplemente tienen más de todo. Y cómo analizar Chile en 1973 con dos explicaciones rivales, poniéndolas a predecir cosas distintas, sin que la tarea de explicar cómo se llegó a la crisis diluya la responsabilidad por lo que hicieron quienes tomaron el poder.
 
 ## 📋 Resultados de aprendizaje
 
@@ -91,17 +91,17 @@ El trabajo comparado posterior estableció una regularidad fuerte: las democraci
 
 ```mermaid
 flowchart TD
-    A[Polarizacion y crisis de eficacia] --> B{Los actores relevantes prefieren la democracia}
-    B -->|Si| C[Negociacion, alternancia o reforma]
-    B -->|No: oposicion armada o estatal| D[Se prepara un golpe]
-    B -->|No: el propio gobierno| E[Autogolpe o erosion gradual]
-    D --> F{Las unidades esperan que triunfe}
-    F -->|Si| G[Golpe exitoso]
+    A[Polarización y crisis de eficacia] --> B{¿Los actores relevantes prefieren la democracia?}
+    B -->|Sí| C[Negociación, alternancia o reforma]
+    B -->|"No: oposición armada o estatal"| D[Se prepara un golpe]
+    B -->|"No: el propio gobierno"| E[Autogolpe o erosión gradual]
+    D --> F{¿Las unidades esperan que triunfe?}
+    F -->|Sí| G[Golpe exitoso]
     F -->|No| H[Golpe fallido o guerra civil]
-    E --> I{Controles resisten}
-    I -->|Si| C
+    E --> I{¿Resisten los controles?}
+    I -->|Sí| C
     I -->|No| J[Autoritarismo electoral]
-    G --> K[Dictadura, transicion pactada o nuevo golpe]
+    G --> K[Dictadura, transición pactada o nuevo golpe]
 ```
 
 ### La erosión sin fecha
@@ -130,7 +130,7 @@ John Londregan y Keith Poole documentaron temprano que la pobreza se asocia fuer
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C106](../../assets/diagramas/clases/C106-ejemplo.svg)
+![Valor de sumarse a un golpe según lo que un comandante espera de sus colegas: se mantiene leal por debajo de 0,5 y se suma por encima](../../assets/diagramas/clases/C106-ejemplo.svg)
 
 Analizaremos con un **modelo didáctico**, inspirado en la lógica de coordinación de Singh, el dilema de los comandantes de tres guarniciones en un país **ficticio**. Un general inicia un golpe en la capital. Cada comandante decide sumarse o mantenerse leal. El golpe triunfa si se suman al menos dos.
 
@@ -218,7 +218,7 @@ La comparación regional ayuda a calibrar. Brasil en 1964, Uruguay en 1973 y Arg
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, grupos de cuatro): codificación a ciegas.** El docente prepara ocho fichas de episodios latinoamericanos con nombres, países y fechas borrados, descritos solo por hechos: quién actuó, contra quién, con qué medios, qué decía la constitución, qué ocurrió en los siete días siguientes. Cada integrante codifica por separado cada ficha como golpe, autogolpe, insurrección, procedimiento constitucional o indeterminado, con la regla escrita que aplicó. El grupo calcula su porcentaje de acuerdo, discute los desacuerdos y revisa las reglas. Solo al final se revelan los casos. El informe de dos páginas incluye el acuerdo inicial, la regla final y un párrafo sobre si algún código habría cambiado de conocerse la orientación política de los protagonistas.
+**Taller: codificación a ciegas.** Reúne ocho episodios latinoamericanos y escribe de cada uno una ficha sin nombres, país ni fechas, solo con hechos: quién actuó, contra quién, con qué medios, qué decía la constitución y qué ocurrió en los siete días siguientes. Redacta tu regla de codificación y aplícala a cada ficha: golpe, autogolpe, insurrección, procedimiento constitucional o indeterminado. Guarda las respuestas y, unos días después, baraja las fichas y codifícalas de nuevo sin mirarlas. Calcula en cuántas coincidiste contigo, revisa la regla donde dudaste y escribe un informe de dos páginas con el acuerdo inicial, la regla final y un párrafo sobre si algún código habría cambiado de recordar la orientación política de los protagonistas. Si lo haces con otras personas, codifiquen por separado y midan el acuerdo entre ustedes.
 
 **Ejercicio 1 (básico).** Codifica con la definición de Powell y Thyne: (a) coroneles ocupan la capital y gobiernan cuatro días antes de huir; (b) un presidente disuelve el Congreso con tropas y gobierna por decreto; (c) una multitud toma el palacio y el presidente renuncia, sin intervención de actores estatales.
 
@@ -281,7 +281,7 @@ Político-institucional: la disposición de los mandos a actuar debió aumentar 
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Abre el diario de mañana en tu cabeza: un titular dice «¿Fue golpe?». Prepárate para contestar esa llamada de la radio escribiendo tus respuestas a lo siguiente:
 
 1. ¿Qué tres elementos exige la definición de Powell y Thyne?
 2. ¿Por qué el control de la radio puede importar más que un batallón adicional?
