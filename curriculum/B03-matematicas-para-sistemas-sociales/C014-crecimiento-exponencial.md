@@ -11,7 +11,7 @@
 > **Bloque:** [B03 · Matemáticas para sistemas sociales](README.md) · **Nivel:** Inicial · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — la matemática del crecimiento a tasa constante está cerrada; que un proceso social concreto tenga tasa constante es siempre una hipótesis empírica, y por lo general válida solo por tramos.
 
-![Mapa de la clase C014](../../assets/diagramas/clases/C014.svg)
+![Cinco cuadrados que se duplican en superficie cada 25,8 años: a una tasa constante de 2,68 %, un siglo equivale a casi cuatro duplicaciones, un factor 16.](../../assets/diagramas/clases/C014.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -31,7 +31,7 @@ En 1925 el municipio de Puerto Ejemplo celebra cien años de registros y encarga
 |---|---|---|---|---|---|
 | Habitantes (ficticio) | 8.000 | 13.100 | 24.500 | 52.000 | 98.000 |
 
-Observa que entre 1850 y 1875 la población se multiplicó por 1,87; entre 1875 y 1900, por 2,12; entre 1900 y 1925, por 1,88. Tres cuartos de siglo en los que, cada veinticinco años, la ciudad aproximadamente se duplicó. Calcula la tasa media del periodo 1850-1925 y obtiene un 2,7 % anual. La dibuja en papel semilogarítmico y los puntos caen casi sobre una recta. Difícilmente podría pedirse un ajuste mejor.
+Observa que entre 1850 y 1875 la población se multiplicó por 1,87; entre 1875 y 1900, por 2,12; entre 1900 y 1925, por 1,88. Tres cuartos de siglo en los que, cada veinticinco años, la ciudad aproximadamente se duplicó. Calcula la tasa media del periodo 1850-1925 y obtiene un 2,7 % anual. La dibuja en papel semilogarítmico (aquel donde la cantidad se mide por factores y no por sumas, de modo que el crecimiento parejo sale como recta) y los puntos caen casi sobre una recta. Difícilmente podría pedirse un ajuste mejor.
 
 Con esa evidencia redacta la frase central del plan: la ciudad debe prepararse para superar el millón de habitantes antes de su segundo centenario. Dimensiona un embalse, reserva terrenos para un cementerio de tamaño metropolitano y propone un empréstito cuyo servicio supone que la base de contribuyentes se duplicará cada generación.
 
@@ -41,11 +41,11 @@ Lo interesante es que **el ingeniero no cometió ningún error de cálculo**, ni
 
 ## 🎯 Propósito
 
-En [C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md) aprendimos a comparar dos cifras. Esta clase pregunta cómo se resume **el movimiento** de una cifra a lo largo del tiempo. El modelo más simple disponible supone que la cantidad cambia en proporción a sí misma: cada año se añade un mismo porcentaje de lo que ya había. De ese único supuesto salen el interés compuesto, el tiempo de duplicación, la gráfica semilogarítmica y buena parte de las intuiciones —correctas e incorrectas— con que se habla de población, deuda, precios y ciudades.
+Mira de nuevo la frase del ingeniero: «la ciudad superará el millón de habitantes». Es una frase sobre el futuro, y salió de una operación muy simple, la de suponer que una cantidad crece cada año en proporción a lo que ya tiene. De ese único supuesto nacen cosas que ya conoces sin saberlo: el interés compuesto, el «se duplica cada tantos años», la gráfica que se ve como una recta cuando el crecimiento es parejo, y buena parte de lo que se dice, con razón y sin ella, sobre población, deuda, precios y ciudades.
 
-La decisión de investigación que la clase habilita tiene dos partes. La primera es **descriptiva**: dados dos o más puntos de una serie histórica, calcular una tasa media de crecimiento que sea comparable entre periodos de distinta duración, y decidir si describir esa serie con una sola tasa es razonable. La segunda es **inferencial y más peligrosa**: decidir qué se puede decir sobre fechas fuera del intervalo observado. La respuesta corta es que muy poco, y la clase dedica bastante esfuerzo a cuantificar cuán poco.
+Con esta clase vas a resolver dos problemas, uno inocente y otro peligroso. El inocente es descriptivo: dados dos o más puntos de una serie histórica, ¿cómo calculas una tasa de crecimiento que se pueda comparar entre periodos de distinta duración, y cuándo es razonable resumir una serie con un solo número? El peligroso es el que hundió el plan de 1925: ¿qué se puede decir de fechas fuera del intervalo observado? La respuesta corta es que muy poco, y gran parte de la clase se dedica a medir cuán poco.
 
-Al terminar deberías poder leer la frase «la población creció a un ritmo del 2,7 % anual» y saber qué operación se hizo, qué versión de la tasa se usó, qué oculta y qué predeciría si alguien la tomara en serio durante un siglo. Esa última habilidad es la que protege contra uno de los tres riesgos característicos de este bloque: extrapolar una exponencial.
+Cuando termines, la frase «la población creció a un ritmo del 2,7 % anual» ya no será una cifra más. Sabrás qué cuenta se hizo para obtenerla, qué versión de la tasa se usó, qué esconde y qué predeciría si alguien la tomara en serio durante un siglo. Esa última habilidad te protege de uno de los tres riesgos característicos de este bloque: extrapolar una exponencial.
 
 ## 📋 Resultados de aprendizaje
 
@@ -63,17 +63,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Tasa de crecimiento discreta.** La fracción en que aumenta una cantidad entre un periodo y el siguiente. *Definición operacional:* $g = N_{t+1}/N_t - 1$, siempre acompañada de la longitud del periodo (anual, decenal). *Contraejemplo:* que una ciudad gane 2.000 habitantes por año no define una tasa discreta constante; 2.000 personas son el 20 % de una ciudad de 10.000 y el 1 % de una de 200.000.
+**Tasa de crecimiento discreta.** Es el porcentaje en que sube una cantidad de un periodo al siguiente, sobre lo que ya había. Se calcula como $g = N_{t+1}/N_t - 1$ y hay que decir siempre a qué periodo se refiere: un 3 % anual no es lo mismo que un 3 % por década. Es fácil confundirla con ganar una cantidad fija: que una ciudad sume 2.000 habitantes por año no define una tasa constante, porque 2.000 personas son el 20 % de una ciudad de 10.000 y apenas el 1 % de una de 200.000.
 
-**Tasa continua o instantánea.** La tasa a la que crece la cantidad si la capitalización ocurre en todo momento. *Definición operacional:* $r = \frac{1}{t}\ln(N_t/N_0)$, con unidades de 1/tiempo; se relaciona con la discreta anual por $r = \ln(1+g)$. *Contraejemplo:* informar «crecimiento continuo del 100 % anual» para una población que se duplicó en un año es falso: duplicarse en un año corresponde a $g = 100\%$ y a $r = \ln 2 \approx 69{,}3\%$.
+**Tasa continua o instantánea.** Imagina que el interés no se paga al final del año sino que se va sumando a cada instante. Esa es la tasa continua $r$, y se calcula como $r = \frac{1}{t}\ln(N_t/N_0)$, con unidades de 1/tiempo. Se relaciona con la discreta anual mediante $r = \ln(1+g)$, así que no son el mismo número. Un caso para no olvidar: si una población se duplicó en un año, su tasa discreta es 100 %, pero su tasa continua es $\ln 2 \approx 69{,}3\%$. Decir «crecimiento continuo del 100 % anual» sería falso.
 
-**Tiempo de duplicación.** El intervalo que tarda la cantidad en multiplicarse por dos a tasa constante. *Definición operacional:* $T_2 = \ln 2 / r$, independiente del nivel inicial. *Contraejemplo:* en una serie que crece en una cantidad fija por año, el tiempo de duplicación no existe como constante: pasar de 10.000 a 20.000 toma la mitad que pasar de 20.000 a 40.000.
+**Tiempo de duplicación.** ¿Cuánto tarda algo en valer el doble? Si la tasa es constante, la respuesta no depende de cuánto había al comienzo: $T_2 = \ln 2 / r$. Esa independencia es lo que lo distingue del crecimiento por suma fija, donde no existe un tiempo de duplicación constante: pasar de 10.000 a 20.000 toma la mitad que pasar de 20.000 a 40.000.
 
-**Escala semilogarítmica.** Representación con el tiempo en escala ordinaria y la cantidad en escala logarítmica. *Definición operacional:* en ella, una serie con tasa constante es una recta cuya pendiente es $r$, y un cambio de pendiente es un cambio de tasa. *Contraejemplo:* que cinco o seis puntos parezcan alineados en esa escala no prueba tasa constante; la compresión logarítmica disimula desviaciones del 20 % o del 30 % en el nivel.
+**Escala semilogarítmica.** Es un gráfico donde el tiempo va en un eje normal y la cantidad en uno que sube por factores (10, 100, 1.000) en lugar de por sumas. Su gracia es que una serie con tasa constante se dibuja como una recta, de pendiente $r$, y cualquier cambio de pendiente delata un cambio de tasa. Cuidado con fiarte de ella a ojo: al comprimir, esconde desviaciones del 20 % o del 30 % en el nivel, de modo que cinco o seis puntos aparentemente alineados no demuestran que la tasa haya sido constante.
 
-**Extrapolación.** El uso de una función ajustada para asignar valores fuera del intervalo de los datos. *Definición operacional:* toda afirmación sobre $N_t$ con $t$ anterior al primer dato o posterior al último. *Contraejemplo:* estimar la población de 1887 a partir de los censos de 1875 y 1900 es interpolación; también tiene riesgos —puede haber habido una epidemia en medio— pero el error está acotado por dos extremos observados.
+**Extrapolación.** Consiste en usar una curva ajustada a unos datos para dar valores fuera del tramo que cubren esos datos, antes del primero o después del último. Tiene un hermano más manso, la interpolación: estimar la población de 1887 a partir de los censos de 1875 y 1900 es interpolar, y aunque también puede fallar (una epidemia pudo ocurrir en medio) el error al menos queda acotado por dos puntos observados. Al extrapolar no hay nada que acote.
 
-**Régimen.** Un tramo temporal durante el cual una misma regla de cambio describe razonablemente la serie. *Definición operacional:* un intervalo cuyos residuos respecto del modelo no muestran tendencia sistemática, delimitado por fechas en las que sí cambia la pendiente. *Contraejemplo:* un año aislado de cólera que hunde la población y es seguido por un retorno a la trayectoria anterior es un shock, y no inaugura necesariamente un régimen nuevo.
+**Régimen.** Es un tramo de tiempo en el que una misma regla de cambio describe razonablemente bien la serie. Se reconoce porque, al restar el modelo a los datos, lo que sobra (los *residuos*) no muestra ninguna tendencia, y se delimita con las fechas en que la pendiente cambia. No hay que confundirlo con un shock: un año de cólera que hunde la población y es seguido por el regreso a la trayectoria anterior no inaugura un régimen nuevo.
 
 ## 📖 Desarrollo
 
@@ -83,11 +83,11 @@ La distinción entre crecer sumando y crecer multiplicando es muy antigua, pero 
 
 Esa es la fuerza y la debilidad del argumento exponencial. Su fuerza es que extrae consecuencias enormes de premisas mínimas. Su debilidad es que la palabra «termina» no dice cuándo, y que en el intervalo pueden cambiar las premisas. Malthus lo sabía en parte: buena parte de su obra trata de los frenos que impiden que la progresión se realice.
 
-En la ecología de poblaciones del siglo XX, el crecimiento exponencial adquirió el estatus de línea de base. Peter Turchin ha defendido que cumple allí un papel análogo al de la primera ley de Newton: describe qué hace una población cuando nada cambia en sus condiciones, y por eso lo que hay que explicar son las desviaciones (Turchin, 2001). La analogía es discutible, pero la consecuencia metodológica es útil y la adoptaremos: **la exponencial es un modelo nulo de dinámica**. Se la ajusta para ver dónde falla.
+En la ecología de poblaciones del siglo XX, el crecimiento exponencial adquirió el estatus de línea de base. Peter Turchin ha defendido que cumple allí un papel análogo al de la primera ley de Newton: describe qué hace una población cuando nada cambia en sus condiciones, y por eso lo que hay que explicar son las desviaciones (Turchin, 2001). La analogía es discutible, pero la consecuencia metodológica es útil y la adoptaremos: **la exponencial es un modelo nulo de dinámica**. Se la ajusta para ver dónde falla, no porque se crea que siempre acierta.
 
 ### Mecanismo: proporcionalidad y composición
 
-Partamos de la regla discreta. Si cada año la población es la del año anterior más una fracción $g$ de ella,
+Partamos de la regla discreta, que es la que usarías con lápiz y papel. Si cada año la población es la del año anterior más una fracción $g$ de ella,
 
 $$
 N_{t+1} = (1+g)\,N_t,
@@ -99,28 +99,28 @@ $$
 N_t = N_0\,(1+g)^t.
 $$
 
-No hay más contenido que ese: aplicar $t$ veces el mismo factor. La versión continua se obtiene preguntando qué ocurre si el año se divide en $m$ subperiodos, en cada uno de los cuales la cantidad crece una fracción $r/m$. El factor anual es $(1+r/m)^m$, que al hacer $m$ cada vez más grande se acerca a $e^r$. De ahí
+No hay más contenido que ese: aplicar $t$ veces el mismo factor. La versión continua se obtiene preguntando qué ocurre si el año se divide en $m$ subperiodos (meses, días, segundos), en cada uno de los cuales la cantidad crece una fracción $r/m$. El factor anual es $(1+r/m)^m$ y, al hacer $m$ cada vez más grande, se acerca a $e^r$, donde $e \approx 2{,}718$ es una constante que aparece siempre que algo crece sobre sí mismo. Su inversa es el *logaritmo natural* $\ln$: $\ln x$ responde a la pregunta «¿a qué potencia hay que elevar $e$ para obtener $x$?», de modo que $\ln(e^r)=r$ y $\ln 2 \approx 0{,}693$. Con eso basta para seguir. De ahí
 
 $$
 N(t) = N_0\, e^{rt}, \qquad \frac{dN}{dt} = rN.
 $$
 
-La segunda expresión es la que contiene el mecanismo: la velocidad de cambio es proporcional a la cantidad presente. Para una población, eso equivale a decir que la diferencia entre natalidad y mortalidad por persona, más la migración neta por persona, se mantiene constante. Ahora el supuesto se ve en toda su crudeza. No basta con que la gente siga teniendo hijos: hace falta que la suma de tres tasas, cada una con sus propias causas, no se mueva.
+La segunda expresión, $dN/dt = rN$, se lee «la velocidad a la que cambia $N$ es $r$ veces $N$», y es la que contiene el mecanismo: la velocidad de cambio es proporcional a la cantidad presente. Para una población, eso equivale a decir que la diferencia entre natalidad y mortalidad por persona, más la migración neta por persona, se mantiene constante. Ahora el supuesto se ve en toda su crudeza. No basta con que la gente siga teniendo hijos: hace falta que la suma de tres tasas, cada una con sus propias causas, no se mueva.
 
 ```mermaid
 flowchart TD
-    A[Serie historica observada] --> B[Tomar logaritmos]
-    B --> C{Puntos alineados}
-    C -->|No| D[Buscar cambios de regimen o otra forma funcional]
-    C -->|Si| E[Estimar tasa media r]
-    E --> F[Examinar residuos por fecha]
-    F --> G{Hay tendencia en los residuos}
-    G -->|Si| D
-    G -->|No| H[Describir el tramo con r]
-    H --> I{Se quiere proyectar}
-    I -->|No| J[Reportar r, periodo y fuente]
-    I -->|Si| K[Probar fuera de muestra]
-    K --> L[Declarar horizonte y mecanismo que sostiene r]
+    A["Serie histórica observada"] --> B["Tomar logaritmos"]
+    B --> C{"¿Puntos alineados?"}
+    C -->|"No"| D["Buscar cambios de régimen u otra forma funcional"]
+    C -->|"Sí"| E["Estimar la tasa media r"]
+    E --> F["Examinar residuos por fecha"]
+    F --> G{"¿Hay tendencia en los residuos?"}
+    G -->|"Sí"| D
+    G -->|"No"| H["Describir el tramo con r"]
+    H --> I{"¿Se quiere proyectar?"}
+    I -->|"No"| J["Reportar r, periodo y fuente"]
+    I -->|"Sí"| K["Probar fuera de muestra"]
+    K --> L["Declarar horizonte y mecanismo que sostiene r"]
 ```
 
 El diagrama separa dos usos que la práctica confunde. Llegar a J es describir. Llegar a L es hacer una afirmación sobre el mundo futuro, y esa afirmación necesita algo que el ajuste no proporciona: una razón para creer que el mecanismo que mantenía $r$ seguirá operando.
@@ -143,7 +143,7 @@ Para Puerto Ejemplo entre 1850 y 1925, $r \approx 0{,}0268$ por año y $g \appro
 
 Hay tres errores de medición frecuentes. El primero es dividir la variación total por el número de años. Entre 1850 y 1925 la población aumentó un 648 %; dividido por 75 da 8,6 % anual, más del triple de la tasa correcta. El segundo es promediar aritméticamente variaciones sucesivas: la media aritmética de $+50\%$ y $-50\%$ es cero, mientras que la cantidad cayó un 25 %. Los factores de crecimiento se promedian geométricamente, o, lo que es igual, las tasas logarítmicas se promedian aritméticamente. El tercero es usar solo los extremos cuando uno de ellos es anómalo. Si 1850 fue el año siguiente a un incendio que vació la ciudad, toda tasa calculada desde esa fecha estará inflada por la recuperación.
 
-Contra el tercer error hay un remedio sencillo: ajustar una recta a los logaritmos de todos los puntos disponibles, no solo de los extremos, y comparar. Si la pendiente por mínimos cuadrados y la tasa de extremos difieren mucho, la serie no está bien descrita por una sola tasa o alguno de los extremos es atípico.
+Contra el tercer error hay un remedio sencillo: tomar los logaritmos de todos los puntos disponibles, no solo de los extremos, y trazar la recta que pasa más cerca de todos ellos (eso es lo que hace el método de *mínimos cuadrados*: elige la recta que minimiza la suma de los cuadrados de las distancias a los puntos). Si la pendiente de esa recta y la tasa de extremos difieren mucho, la serie no está bien descrita por una sola tasa o alguno de los extremos es atípico.
 
 El tiempo de duplicación se obtiene haciendo $e^{rT_2} = 2$:
 
@@ -163,7 +163,7 @@ $$
 
 El error multiplicativo es $e^{\varepsilon h}$: **crece exponencialmente con el horizonte**. Con un error de medio punto porcentual en la tasa ($\varepsilon = 0{,}005$), la proyección a 10 años se desvía un 5 %, la de 50 años un 28 % y la de 100 años un 65 %. Y medio punto es un error modesto para tasas calculadas a partir de censos históricos, cuya cobertura puede variar varios puntos porcentuales de un levantamiento a otro.
 
-Obsérvese que esto es independiente de la pregunta de si la tasa seguirá constante. Hay dos fuentes de error superpuestas: error en el parámetro dentro de un modelo correcto y error en el modelo. El caso del ingeniero contiene sobre todo la segunda. Pero incluso un mundo que hubiera cooperado con su supuesto le habría devuelto intervalos muy anchos.
+Fíjate en que esto es independiente de la pregunta de si la tasa seguirá constante. Hay dos fuentes de error superpuestas: error en el parámetro dentro de un modelo correcto y error en el modelo. El caso del ingeniero contiene sobre todo la segunda. Pero incluso un mundo que hubiera cooperado con su supuesto le habría devuelto intervalos muy anchos.
 
 La misma propiedad opera hacia atrás. Retroproyectar la población de una ciudad en 1700 a partir de su tasa entre 1850 y 1925 multiplica el error por un factor igual de grande, con el agravante de que la retroproyección suele presentarse como reconstrucción y recibir menos escrutinio que un pronóstico.
 
@@ -191,7 +191,7 @@ Joel Cohen, al revisar siglos de intentos de calcular cuántas personas puede so
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C014](../../assets/diagramas/clases/C014-ejemplo.svg)
+![Gráfico de líneas 1825-2025: la proyección exponencial hecha en 1925 llega a 1.433.700 habitantes en 2025, mientras la ciudad ficticia llegó a 272.000.](../../assets/diagramas/clases/C014-ejemplo.svg)
 
 Vamos a rehacer el plan del ingeniero y después a someterlo a prueba. Todos los datos de Puerto Ejemplo son **ficticios**.
 
@@ -273,17 +273,13 @@ Prueba tres modificaciones. Cambia el ajuste para que use solo los tres últimos
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene sin reservas** la parte matemática: que una tasa proporcional constante genera una trayectoria exponencial, que esa trayectoria es una recta en escala semilogarítmica y que los errores en la tasa se amplifican con el horizonte según $e^{\varepsilon h}$. Nada de esto es empírico.
+Lo matemático no admite discusión: una tasa proporcional constante genera una trayectoria exponencial, esa trayectoria es una recta en escala semilogarítmica y los errores en la tasa se amplifican con el horizonte según $e^{\varepsilon h}$. Nada de esto es empírico.
 
-**Sostiene con firmeza** que muchas poblaciones, economías y ciudades han atravesado tramos largos de crecimiento aproximadamente geométrico, y también que esos tramos terminan o cambian de tasa. La secuencia de la transición demográfica es uno de los hechos mejor documentados de la historia social de los dos últimos siglos, con gran variación en fechas y ritmos entre países (Lee, 2003).
+Con bastante firmeza se puede decir también que muchas poblaciones, economías y ciudades han atravesado tramos largos de crecimiento aproximadamente geométrico, y que esos tramos terminan o cambian de tasa. La secuencia de la transición demográfica es uno de los hechos mejor documentados de la historia social de los dos últimos siglos, aunque con gran variación de fechas y ritmos entre países (Lee, 2003).
 
-**Sostiene moderadamente** explicaciones específicas de *por qué* la tasa fue la que fue en un periodo dado. El vínculo entre tamaño de población y ritmo de innovación que propone Kremer es coherente con varias regularidades de larga duración (Kremer, 1993), pero descansa en estimaciones de población remotas con incertidumbre muy grande, y hay explicaciones institucionales, climáticas y epidemiológicas que compiten por los mismos datos.
+Cuando se pasa de *que* la tasa fue una a *por qué* fue esa, el terreno se vuelve menos firme. El vínculo entre tamaño de población y ritmo de innovación que propone Kremer es coherente con varias regularidades de larga duración (Kremer, 1993), pero descansa en estimaciones de población remotas con muchísima incertidumbre, y hay explicaciones institucionales, climáticas y epidemiológicas que compiten por los mismos datos. Y una discusión más de fondo sigue abierta: hasta qué punto puede hablarse de leyes en la dinámica de poblaciones. Turchin ha defendido con argumentos serios que la exponencial es una ley básica sobre la cual se añaden mecanismos (Turchin, 2001). Quien discrepa responde que un enunciado condicional del tipo «si nada cambia, nada cambia en la tasa» es demasiado vacío para llamarse ley, y que en la historia humana la cláusula «si nada cambia» casi nunca se cumple durante un periodo interesante. Las dos posiciones pueden aceptar, sin embargo, el uso de la exponencial como modelo nulo.
 
-**Es materia de debate** hasta qué punto puede hablarse de leyes en la dinámica de poblaciones. La posición que ve en la exponencial una ley básica sobre la que se añaden mecanismos tiene una defensa articulada (Turchin, 2001). La posición contraria sostiene que un enunciado condicional del tipo «si nada cambia, nada cambia en la tasa» es demasiado vacío para llamarse ley, y que en historia humana la cláusula «si nada cambia» casi nunca se cumple durante un periodo interesante. Ambas pueden aceptar el uso de la exponencial como modelo nulo.
-
-**No sostiene** ninguna inferencia del tipo «el ajuste fue bueno, luego la proyección será buena». Puerto Ejemplo es un contraejemplo construido y la singularidad de von Foerster uno real. Un modelo puede describir siglos de datos y fallar por completo en el siglo siguiente, porque la calidad del ajuste no contiene información sobre la persistencia del mecanismo.
-
-**No sostiene** tampoco la inferencia inversa, según la cual el fracaso de una proyección exponencial refuta la preocupación que la motivaba. Que la población de una ciudad no llegara al millón no dice si su agua potable era suficiente. Entre quienes discutieron límites al crecimiento, varias advertencias erradas en la fecha apuntaban a restricciones reales, y varias acertadas en la forma estaban equivocadas en el mecanismo. Separar la pregunta por la trayectoria de la pregunta por la restricción es parte del oficio (Cohen, 1995).
+Lo que los datos no permiten es el razonamiento «el ajuste fue bueno, luego la proyección será buena». Puerto Ejemplo es un contraejemplo construido y la singularidad de von Foerster uno real: un modelo puede describir siglos de datos y fallar por completo en el siglo siguiente, porque la calidad del ajuste no contiene información sobre si el mecanismo persistirá. Tampoco permiten el razonamiento inverso, según el cual el fracaso de una proyección exponencial refuta la preocupación que la motivaba. Que la ciudad no llegara al millón no dice si su agua potable era suficiente. Entre quienes discutieron límites al crecimiento, varias advertencias erradas en la fecha apuntaban a restricciones reales, y varias acertadas en la forma estaban equivocadas en el mecanismo. Separar la pregunta por la trayectoria de la pregunta por la restricción es parte del oficio (Cohen, 1995).
 
 ## 🌎 Desde Chile y América Latina
 
@@ -295,7 +291,7 @@ La tercera es monetaria. La historia latinoamericana incluye inflaciones en las 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): el horizonte defendible.** Cada pareja recibe o elige una serie histórica real con al menos ocho observaciones (población de una ciudad, tonelaje de un puerto, matrícula escolar) procedente de una fuente citable. Deben: (1) graficarla en escala ordinaria y semilogarítmica; (2) calcular tasas por tramo; (3) cortar la serie a la mitad, ajustar una exponencial a la primera parte y proyectar la segunda; (4) determinar a qué horizonte el error superó por primera vez el 25 %; (5) redactar una página titulada «Hasta dónde habría servido esta tasa», que identifique el cambio de régimen y proponga, con fuentes, un mecanismo candidato. La página debe distinguir de forma explícita lo que era cognoscible en la fecha de corte de lo que solo se sabe después.
+**Taller: el horizonte defendible.** Elige una serie histórica real con al menos ocho observaciones (población de una ciudad, tonelaje de un puerto, matrícula escolar) procedente de una fuente citable. Haz lo siguiente: (1) grafícala en escala ordinaria y semilogarítmica; (2) calcula las tasas por tramo; (3) corta la serie por la mitad, ajusta una exponencial a la primera parte y proyecta la segunda; (4) determina a qué horizonte el error superó por primera vez el 25 %; (5) escribe una página titulada «Hasta dónde habría servido esta tasa», que identifique el cambio de régimen y proponga, con fuentes, un mecanismo candidato. La página debe separar con claridad lo que se podía saber en la fecha de corte de lo que solo se sabe después. Si lo haces con otra persona, comparen dónde puso cada una el cambio de régimen.
 
 **Ejercicio 1 (básico).** Una deuda municipal ficticia de Puerto Ejemplo crece al 6 % anual compuesto sin que se pague nada. ¿Cuántos años tarda en duplicarse según la fórmula exacta y según la regla del 70?
 
@@ -344,21 +340,21 @@ Derivando, $dN/dt = N_0 \cdot aN_0/(1-aN_0t)^2 = a\,[N_0/(1-aN_0t)]^2 = aN^2$. E
 
 ## ⚠️ Errores frecuentes
 
-**Dividir la variación total por el número de años.** Produce tasas infladas, tanto más cuanto más largo el periodo. La operación correcta es la raíz $T$-ésima del factor, o el logaritmo dividido por $T$.
+**Dividir la variación total por el número de años.** Infla las tasas, y más cuanto más largo es el periodo. La operación correcta es sacar la raíz $T$-ésima del factor de crecimiento (es decir, la raíz de índice igual al número de años) o dividir su logaritmo por $T$.
 
-**Mezclar tasas continuas y discretas en una misma tabla.** Con tasas de 2 % la diferencia es invisible; con tasas de 30 % no lo es. Cada columna debe declarar su definición.
+**Mezclar tasas continuas y discretas en una misma tabla.** Con tasas de 2 % la diferencia casi no se ve; con tasas de 30 % salta a la vista. Cada columna debería decir cuál de las dos usa.
 
-**Creer en la recta semilogarítmica.** La escala logarítmica comprime. Conviene acompañarla siempre de la tabla de tasas por tramo o de un gráfico de residuos.
+**Creer en la recta semilogarítmica.** Como la escala comprime, una recta bonita puede esconder desviaciones grandes. Acompáñala siempre de la tabla de tasas por tramo o de un gráfico de residuos.
 
-**Proyectar sin horizonte declarado.** Una proyección sin fecha límite de validez invita a usarla donde su error es de varios cientos por ciento. Todo pronóstico debe decir hasta cuándo se ofrece y qué observación obligaría a retirarlo.
+**Proyectar sin horizonte declarado.** Una proyección sin fecha límite de validez termina usándose donde su error es de varios cientos por ciento. Todo pronóstico debería decir hasta cuándo se ofrece y qué observación obligaría a retirarlo.
 
-**Confundir desaceleración con caída.** Una tasa que baja de 3 % a 1 % describe una población que sigue creciendo. Titulares del tipo «se hunde el crecimiento» y «se hunde la población» se refieren a derivadas distintas.
+**Confundir desaceleración con caída.** Una tasa que baja de 3 % a 1 % describe una población que sigue creciendo. Los titulares «se hunde el crecimiento» y «se hunde la población» hablan de cosas distintas: el primero, de la velocidad con que se suman personas; el segundo, de que se restan.
 
 **Llamar exponencial a cualquier cosa rápida.** En el habla corriente, «exponencial» significa «mucho». En un texto de investigación significa tasa proporcional constante, y es una afirmación que puede ser falsa para una serie que sube deprisa.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Cierra los apuntes y escribe, como si se lo contaras a alguien que acaba de leer el titular «la ciudad llegará al millón»:
 
 1. ¿Qué supone exactamente, en términos de natalidad, mortalidad y migración, decir que una población crece a tasa continua constante?
 2. ¿Por qué un error de medio punto en la tasa es irrelevante a cinco años y grave a cien?
@@ -367,7 +363,7 @@ Responde por escrito, sin consultar la clase:
 5. Explica por qué el valor a mitad de intervalo distingue crecimiento lineal de exponencial.
 6. ¿Qué le habrías exigido al ingeniero de 1925? Compara con lo que escribiste durante el caso de apertura.
 
-El informe del taller se evalúa así:
+Puedes revisar el informe del taller con esta rúbrica:
 
 | Criterio | Peso | Insuficiente | Logrado | Destacado |
 |---|---|---|---|---|

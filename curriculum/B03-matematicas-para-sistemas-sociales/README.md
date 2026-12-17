@@ -63,6 +63,8 @@ Si vienes de humanidades y la palabra «matemáticas» en el título te inquieta
 
 ## 🧭 De dónde viene el problema
 
+![Línea de tiempo del bloque: de Malthus en 1798 a los métodos para ajustar leyes de potencia en 2009, con cada herramienta nacida de una disputa.](../../assets/diagramas/bloques/B03-origen.svg)
+
 La idea de contar sociedades y operar con lo contado tiene una historia en la que casi cada herramienta de este bloque nació para resolver una disputa concreta.
 
 Una de las primeras es la del crecimiento. En 1798, Thomas Robert Malthus publicó un ensayo cuyo argumento central descansa sobre el contraste entre dos leyes de crecimiento: la población, sin freno, se multiplica en proporción geométrica, mientras que la producción de alimentos aumentaría en proporción aritmética (Malthus, 1798). Se puede discutir casi todo en ese libro, incluidas sus conclusiones políticas, que sirvieron para justificar la dureza con los pobres. Pero el gesto matemático es de enorme alcance: comparar dos procesos por la forma de su crecimiento y deducir que, sea cual sea la ventaja inicial de uno, el otro lo alcanza.
@@ -80,6 +82,8 @@ Por último, la idea de un proceso gobernado por probabilidades de transición e
 Visto en conjunto, el bloque recorre dos siglos de gente intentando escribir con símbolos una intuición sobre la sociedad, descubriendo que funcionaba y descubriendo después que funcionaba demasiado bien, porque permitía creer cosas que los datos no decían. Aprender ambas mitades a la vez es más eficiente que aprenderlas en orden.
 
 ## 🏛️ El caso del bloque
+
+![Puerto Ejemplo, la ciudad inventada de 8.000 a 272.000 habitantes, y las ocho preguntas que se le hacen, una por clase.](../../assets/diagramas/bloques/B03-caso.svg)
 
 Puerto Ejemplo es una ciudad que no existe. Tiene un puerto, un interior agrícola, un cabildo que después será municipalidad y doscientos años de registros que hemos decidido que tiene: recuentos de población, ingresos fiscales, precios, salarios, padrones de propiedad, contratos entre comerciantes, incendios, motines y cambios de gobierno. Todas sus cifras son inventadas y se declaran como tales.
 
@@ -234,6 +238,8 @@ Lo que cuesta entender es la propiedad de Markov: la probabilidad de lo que vien
 Esta clase cierra el bloque integrando las anteriores: tasas, tiempo, matrices y azar de cola. Y abre B04, que hace la pregunta inversa: aquí conocíamos la regla y generábamos datos; allí tendrás los datos y querrás inferir la regla.
 
 ## ⚖️ Debates abiertos
+
+![Cuatro debates abiertos del bloque: leyes o regularidades locales, índices o componentes, forma de la distribución o mecanismo, azar como ignorancia o como indeterminación.](../../assets/diagramas/bloques/B03-debate.svg)
 
 Puede parecer que un bloque de matemática elemental no debería tener debates. Tiene al menos cuatro, y ninguno se resuelve calculando mejor.
 

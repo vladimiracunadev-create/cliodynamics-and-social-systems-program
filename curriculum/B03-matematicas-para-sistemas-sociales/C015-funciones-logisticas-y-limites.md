@@ -11,7 +11,7 @@
 > **Bloque:** [B03 · Matemáticas para sistemas sociales](README.md) · **Nivel:** Inicial-intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — la función logística y su análisis de equilibrios son matemática establecida; la existencia de un techo fijo y estimable en una sociedad concreta es una hipótesis mucho más débil.
 
-![Mapa de la clase C015](../../assets/diagramas/clases/C015.svg)
+![Arriba, una curva logística esquemática que se aplana bajo un techo K; abajo, la velocidad de crecimiento en forma de colina, máxima cuando la población llega a la mitad del techo.](../../assets/diagramas/clases/C015.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -43,11 +43,11 @@ Antes de seguir, decide cuál de las dos lecturas te parece más plausible y esc
 
 ## 🎯 Propósito
 
-La clase anterior terminó con un problema: la tasa de crecimiento de Puerto Ejemplo subió, alcanzó un máximo y después cayó hasta casi cero. Ninguna exponencial describe eso. La manera más económica de modificarla para que sí pueda hacerlo es suponer que existe un techo y que la tasa proporcional disminuye a medida que la cantidad se acerca a él. El resultado es la función logística, la curva en S, probablemente la segunda forma funcional más usada en las ciencias sociales después de la recta.
+Los cinco ingenieros del caso no se equivocaron al hacer las cuentas. Lo que hicieron, sin decirlo, fue tomar una historia que ya conocemos de la clase anterior (la tasa de crecimiento de Puerto Ejemplo subió, alcanzó un máximo y cayó casi a cero, algo que ninguna exponencial puede describir) y taparla con la hipótesis más barata que existe: que hay un techo, y que el crecimiento se frena a medida que se le acerca. Escrita con símbolos, esa hipótesis es la función logística, la curva en S, probablemente la segunda forma funcional más usada en las ciencias sociales después de la recta.
 
-Esta clase habilita tres decisiones de investigación. La primera es **reconocer cuándo una hipótesis verbal de saturación puede escribirse como modelo**, y qué compromete quien la escribe. La segunda es **estimar el techo y evaluar si los datos realmente lo determinan**, porque es perfectamente posible ajustar una logística con un valor de $K$ impreso con cuatro cifras y completamente arbitrario. La tercera es **distinguir entre rivales**: varias historias distintas producen curvas en S casi idénticas, de modo que la forma de la curva no autoriza por sí sola a inferir el mecanismo.
+Esa curva te va a servir para tres cosas. La primera es reconocer cuándo una idea dicha con palabras («esto se va a saturar») puede escribirse como modelo, y qué compromete a quien la escribe. La segunda es estimar el techo y averiguar si los datos realmente lo determinan: es perfectamente posible ajustar una logística y publicar un valor de $K$ con cuatro cifras que es, en el fondo, arbitrario. La tercera es distinguir entre rivales, porque varias historias muy distintas producen curvas en S casi idénticas, y la forma de la curva, por sí sola, no te dice qué la causó.
 
-Al terminar deberías poder leer una frase como «la urbanización siguió una trayectoria logística con capacidad de carga de 300.000 habitantes» y hacerle tres preguntas que suelen quedar sin respuesta: con datos hasta qué fecha se estimó ese techo, cuánto se mueve si se perturba una observación y qué proceso concreto se supone que frena el crecimiento.
+Al terminar, una frase como «la urbanización siguió una trayectoria logística con capacidad de carga de 300.000 habitantes» te va a provocar tres preguntas que casi siempre quedan sin respuesta: ¿con datos hasta qué fecha se estimó ese techo?, ¿cuánto se mueve si cambias una sola observación?, ¿qué proceso concreto se supone que frena el crecimiento?
 
 ## 📋 Resultados de aprendizaje
 
@@ -65,17 +65,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Techo o capacidad de carga.** El nivel $K$ en el que el crecimiento neto del modelo se anula. *Definición operacional:* un valor positivo, en las mismas unidades que la variable, tal que la velocidad de cambio es positiva por debajo y negativa por encima. *Contraejemplo:* el máximo histórico observado de una serie no es su capacidad de carga; una ciudad puede alcanzar su máximo el año anterior a un terremoto.
+**Techo o capacidad de carga.** Es el nivel $K$ al que el modelo deja de crecer. Dicho con precisión, es un valor positivo, medido en las mismas unidades que la variable, por debajo del cual la cantidad sube y por encima del cual baja. Conviene no confundirlo con el máximo histórico: una ciudad puede alcanzar su récord de habitantes justo el año anterior a un terremoto sin que ese número tenga nada que ver con su capacidad de carga.
 
-**Tasa intrínseca.** La tasa proporcional de crecimiento cuando la cantidad es muy pequeña en relación con el techo. *Definición operacional:* el parámetro $r$, con unidades de 1/tiempo, igual al límite de $(1/N)(dN/dt)$ cuando $N/K$ tiende a cero. *Contraejemplo:* la tasa media de crecimiento entre dos censos cualesquiera no es $r$; si la población ya ocupa la mitad del techo, la tasa proporcional observada ronda $r/2$.
+**Tasa intrínseca.** Piensa en la tasa $r$ como la velocidad a la que crecería la población si estuviera sola en un continente vacío, sin nada que la frene. Se mide en 1/tiempo y es el valor al que se acerca la tasa proporcional cuando $N$ es pequeño frente a $K$. No es la tasa media entre dos censos cualesquiera: si la población ya ocupa la mitad del techo, la tasa proporcional que observas ronda $r/2$.
 
-**Equilibrio estable e inestable.** Un equilibrio es un valor en el que la velocidad de cambio es cero; es estable si una desviación pequeña genera un movimiento de regreso e inestable si genera un movimiento de alejamiento. *Definición operacional:* se evalúa el signo de $dN/dt$ inmediatamente a ambos lados. *Contraejemplo:* una serie que se mantiene plana porque dejó de medirse, o porque dos shocks opuestos se compensaron, no ha mostrado tener un equilibrio estable.
+**Equilibrio estable e inestable.** Un equilibrio es un valor en el que la cantidad deja de cambiar. La diferencia entre estable e inestable es la de una bolita en el fondo de un valle y una bolita en la cima de un cerro: si la empujas un poco, la primera vuelve y la segunda se aleja. Para saber cuál es cuál basta mirar el signo de $dN/dt$ justo a ambos lados. Una serie que se queda plana porque dejó de medirse, o porque dos shocks opuestos se compensaron, no ha demostrado tener un equilibrio estable.
 
-**Punto de inflexión.** El momento en que la curva pasa de acelerarse a desacelerarse. *Definición operacional:* en la logística simétrica, el instante en que $N = K/2$, donde la velocidad absoluta alcanza su máximo, $rK/4$. *Contraejemplo:* el año de mayor crecimiento porcentual no es la inflexión; en la logística, la tasa porcentual es máxima al principio.
+**Punto de inflexión.** Es el instante en que la curva deja de acelerarse y empieza a frenarse, el codo de la S. En la logística simétrica ocurre cuando $N = K/2$, y ahí la cantidad crece a su velocidad absoluta máxima, $rK/4$. Que no se te mezcle con el año de mayor crecimiento *porcentual*: en la logística, el porcentaje es más alto al comienzo, cuando todavía hay mucho espacio libre.
 
-**Identificabilidad.** La propiedad de que los datos disponibles permitan distinguir entre valores distintos de un parámetro. *Definición operacional:* si conjuntos de parámetros muy diferentes producen trayectorias que difieren de los datos menos que el error de medición, el parámetro no está identificado en la práctica. *Contraejemplo:* obtener una solución numérica única de un optimizador no demuestra identificabilidad; puede ser un punto cualquiera de un valle casi plano.
+**Identificabilidad.** Un parámetro está identificado cuando los datos permiten distinguir entre valores distintos de él. Si dos conjuntos de parámetros muy diferentes producen trayectorias que se alejan de los datos menos de lo que mide el error de medición, no hay manera de elegir entre ellos, y el parámetro no está identificado en la práctica. Ojo: que un programa te devuelva un único número no demuestra lo contrario, porque ese número puede ser un punto cualquiera dentro de un valle casi plano de soluciones igual de buenas.
 
-**Dependencia de densidad.** La hipótesis de que la tasa proporcional de cambio depende del tamaño de la población o de su relación con algún recurso. *Definición operacional:* existe un canal especificable —salarios, alquileres, enfermedad, edad al matrimonio— por el cual un aumento de $N$ modifica natalidad, mortalidad o migración. *Contraejemplo:* que la tasa baje con el tiempo mientras la población crece no prueba dependencia de densidad, porque el tiempo arrastra muchas otras cosas, como la escolarización.
+**Dependencia de densidad.** Es la hipótesis de que la tasa de cambio de una población depende de cuántos son o de cuántos recursos hay por cabeza: a mayor tamaño, más difícil encontrar tierra, empleo o alimento, y por tanto menos natalidad o más mortalidad o más emigración. Para sostenerla hay que poder señalar el canal concreto (salarios, alquileres, enfermedad, edad al matrimonio). Que la tasa baje con el tiempo mientras la población crece no es suficiente, porque el tiempo arrastra muchas otras cosas, como la escolarización.
 
 ## 📖 Desarrollo
 
@@ -95,7 +95,7 @@ $$
 \frac{dN}{dt} = rN\left(1 - \frac{N}{K}\right).
 $$
 
-Revisemos las unidades, como manda [C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md). $N$ y $K$ se miden en personas, de modo que $N/K$ es adimensional y el paréntesis también. $r$ se mide en 1/año. El lado derecho tiene unidades de personas/año, igual que el izquierdo.
+Revisemos las unidades, como se aprendió en [C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md). $N$ y $K$ se miden en personas, de modo que $N/K$ es adimensional y el paréntesis también. $r$ se mide en 1/año. El lado derecho tiene unidades de personas/año, igual que el izquierdo.
 
 El comportamiento se lee sin resolver nada. Si $N$ es pequeño frente a $K$, el paréntesis vale casi 1 y el crecimiento es casi exponencial. Si $N = K/2$, la tasa proporcional se ha reducido a $r/2$. Si $N = K$, el cambio es cero. Si $N > K$, el paréntesis es negativo y la cantidad disminuye. Hay dos equilibrios: $N = 0$, inestable, porque cualquier población positiva pequeña crece y se aleja, y $N = K$, estable, porque se regresa a él desde ambos lados.
 
@@ -109,31 +109,33 @@ La velocidad absoluta $dN/dt$, vista como función de $N$, es una parábola que 
 
 ```mermaid
 flowchart TD
-    A[Poblacion N] --> B[Crecimiento proporcional r por N]
-    A --> C[Ocupacion N sobre K]
-    D[Techo K] --> C
-    C --> E[Freno 1 menos N sobre K]
-    B --> F[Cambio neto dN dt]
+    A["Población N"] --> B["Crecimiento proporcional: r por N"]
+    A --> C["Ocupación: N sobre K"]
+    D["Techo K"] --> C
+    C --> E["Freno: 1 menos N sobre K"]
+    B --> F["Cambio neto dN/dt"]
     E --> F
     F --> A
-    G[Tecnologia y comercio] -.-> D
-    H[Instituciones y distribucion] -.-> D
-    I[Clima y degradacion] -.-> D
+    G["Tecnología y comercio"] -.-> D
+    H["Instituciones y distribución"] -.-> D
+    I["Clima y degradación"] -.-> D
 ```
 
 El diagrama contiene dos bucles. Uno de refuerzo: más población produce más crecimiento. Otro de compensación: más población produce más ocupación, y más ocupación produce más freno. Al comienzo domina el primero; después de la inflexión, el segundo. Las flechas punteadas señalan lo que el modelo básico deja fuera: todo aquello que puede mover $K$.
 
 ### Medición: estimar un techo que no se ve
 
-Hay varias maneras de ajustar una logística. La más transparente para trabajar a mano usa tres observaciones $N_0$, $N_1$, $N_2$ separadas por intervalos iguales. En una logística, los recíprocos $1/N$ se acercan a $1/K$ en progresión geométrica, y de esa propiedad se despeja
+Hay varias maneras de ajustar una logística. La más transparente para trabajar a mano usa tres observaciones $N_0$, $N_1$, $N_2$ separadas por intervalos iguales. No hace falta que la deduzcas; lo que hay que saber es de dónde sale la idea: en una logística, la distancia entre $1/N$ y $1/K$ se reduce por un mismo factor en cada intervalo igual de tiempo, y de esa regularidad se despeja el techo,
 
 $$
 \hat K = \frac{2N_0N_1N_2 - N_1^2(N_0+N_2)}{N_0N_2 - N_1^2}.
 $$
 
+(El sombrerito sobre la $K$ indica que es una estimación calculada con datos, no el valor verdadero.)
+
 El método tiene una virtud pedagógica: falla a la vista. Para que exista un techo positivo mayor que los datos es necesario que la tasa proporcional de crecimiento haya sido menor en el segundo intervalo que en el primero, es decir, que $N_1^2 > N_0N_2$. Si los datos todavía se están acelerando en escala logarítmica, el denominador cambia de signo y la fórmula devuelve un número negativo. No es un fallo de cálculo: es la forma en que el método dice que **esos datos no contienen evidencia alguna de un techo**. Es exactamente lo que le ocurrió al primer ingeniero.
 
-El segundo problema es más insidioso porque no avisa. Cuando los tres puntos están antes o cerca de la inflexión, el denominador $N_0N_2 - N_1^2$ es una diferencia pequeña entre dos números grandes, y un error menor en cualquiera de ellos lo altera mucho. El segundo ingeniero obtuvo 411.000 con un censo de 1900 de 52.000 habitantes. Si ese censo hubiera contado un 5 % menos, el techo estimado sería de unos 625.000; con un 5 % más, de unos 324.000. **Un error censal ordinario mueve la respuesta en un factor cercano a dos.**
+El segundo problema es más insidioso porque no avisa. Cuando los tres puntos están antes o cerca de la inflexión, el denominador $N_0N_2 - N_1^2$ es una resta entre dos números grandes y parecidos, cuyo resultado es pequeño; en esas restas un error mínimo en cualquiera de los dos números se vuelve enorme en relación con lo que queda. Los matemáticos dicen que el problema está «mal condicionado». El segundo ingeniero obtuvo 411.000 con un censo de 1900 de 52.000 habitantes. Si ese censo hubiera contado un 5 % menos, el techo estimado sería de unos 625.000; con un 5 % más, de unos 324.000. **Un error censal ordinario mueve la respuesta en un factor cercano a dos.**
 
 La recomendación práctica es no publicar nunca un $\hat K$ sin una prueba de este tipo. Hay dos versiones baratas: perturbar cada observación dentro de su error plausible y reportar el rango resultante, o reestimar con la serie cortada en fechas sucesivas y graficar el techo estimado contra la fecha de corte. Si el techo sigue moviéndose con cada dato nuevo, el techo no está estimado todavía.
 
@@ -167,7 +169,7 @@ En cliodinámica la idea reaparece con un desplazamiento interesante. En los mod
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C015](../../assets/diagramas/clases/C015-ejemplo.svg)
+![Cinco techos logísticos estimados para la misma ciudad ficticia según los tres censos usados: menos 137.000, 411.000, 309.000, 299.000 y 283.000 habitantes.](../../assets/diagramas/clases/C015-ejemplo.svg)
 
 Vamos a reproducir a mano el informe del tercer ingeniero y a someterlo a las pruebas que no hizo. Los datos son **ficticios**, en miles de habitantes.
 
@@ -185,7 +187,7 @@ $$
 
 Unos 309.000 habitantes.
 
-**Paso 3. Estimar la tasa intrínseca y la inflexión.** En una logística, la cantidad $(K-N)/N$ decae como $e^{-rt}$. En 1875 vale $(309{,}5-24{,}5)/24{,}5 = 11{,}63$ y en 1925 vale $(309{,}5-98)/98 = 2{,}158$. Por tanto
+**Paso 3. Estimar la tasa intrínseca y la inflexión.** La cantidad $(K-N)/N$ compara el espacio que queda libre con lo que ya está ocupado, y en una logística decae como $e^{-rt}$, es decir, se achica por el mismo factor cada año. En 1875 vale $(309{,}5-24{,}5)/24{,}5 = 11{,}63$ y en 1925 vale $(309{,}5-98)/98 = 2{,}158$. Por tanto
 
 $$
 \hat r = \frac{\ln(11{,}63/2{,}158)}{50} = \frac{1{,}684}{50} \approx 0{,}0337 \text{ por año}.
@@ -193,7 +195,7 @@ $$
 
 La inflexión ocurre cuando $(K-N)/N = 1$, es decir, $\ln(2{,}158)/0{,}0337 \approx 23$ años después de 1925: hacia 1948, con unos 155.000 habitantes y una ganancia máxima de $rK/4 \approx 2.600$ personas por año.
 
-**Paso 4. Predecir lo que no se usó.** Los censos de 1900 y 2000 no intervinieron en el cálculo. Para 1900, a mitad de camino entre los dos primeros puntos, $(K-N)/N$ es la media geométrica de 11,63 y 2,158, unos 5,01, lo que da $N = 309{,}5/6{,}01 \approx 51{,}5$ mil, contra 52 observados. Excelente. Para 2000, $(K-N)/N$ es $2{,}158\,e^{-0{,}0337 \times 75} \approx 0{,}172$, lo que da $N \approx 264$ mil contra 258 observados: un error de 2 %. Para 2025 la predicción es de unos 288 mil contra 272: un 6 % por encima.
+**Paso 4. Predecir lo que no se usó.** Los censos de 1900 y 2000 no intervinieron en el cálculo. Para 1900, a mitad de camino entre los dos primeros puntos, $(K-N)/N$ es la media geométrica de 11,63 y 2,158 (la raíz cuadrada de su producto, el punto medio cuando se avanza por factores y no por sumas), unos 5,01, lo que da $N = 309{,}5/6{,}01 \approx 51{,}5$ mil, contra 52 observados. Excelente. Para 2000, $(K-N)/N$ es $2{,}158\,e^{-0{,}0337 \times 75} \approx 0{,}172$, lo que da $N \approx 264$ mil contra 258 observados: un error de 2 %. Para 2025 la predicción es de unos 288 mil contra 272: un 6 % por encima.
 
 **Paso 5. Preguntar de qué depende.** Se repite el cálculo con cada una de las cinco ternas disponibles separadas por cincuenta años.
 
@@ -251,17 +253,13 @@ Como extensión, sustituye la serie por una logística exacta generada por ti y 
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene sin reservas** el análisis matemático: equilibrios, estabilidad, inflexión en $K/2$ y velocidad máxima $rK/4$ para la ecuación escrita. Son propiedades del modelo.
+Lo que no se discute es el análisis matemático: los equilibrios, su estabilidad, la inflexión en $K/2$ y la velocidad máxima $rK/4$ son propiedades de la ecuación tal como está escrita.
 
-**Sostiene con firmeza** que muchas series sociales tienen perfiles aproximadamente sigmoides, sobre todo proporciones acotadas por construcción: adopción de una técnica, alfabetización, urbanización. La literatura de difusión desde Griliches ha documentado el patrón en contextos muy variados (Griliches, 1957; Rogers, 1962).
+También hay bastante acuerdo en que muchas series sociales tienen perfiles aproximadamente sigmoides (con forma de S), sobre todo cuando se trata de proporciones que no pueden pasar de 100 %: adopción de una técnica, alfabetización, urbanización. La literatura sobre difusión de innovaciones, desde Griliches, ha documentado el patrón en contextos muy variados (Griliches, 1957; Rogers, 1962). Y hay otro punto igual de firme, que va en contra del uso ingenuo: los techos estimados con datos anteriores o cercanos a la inflexión son poco fiables. El caso de Pearl y Reed es el ejemplo histórico clásico de un techo publicado y después ampliamente superado (Pearl y Reed, 1920), y la razón es algebraica, no mala suerte: el estimador depende de una resta mal condicionada.
 
-**Sostiene con firmeza, y en contra del uso ingenuo**, que los techos estimados con datos anteriores o cercanos a la inflexión son poco fiables. El caso de Pearl y Reed es el ejemplo histórico clásico de un techo publicado y después ampliamente superado (Pearl y Reed, 1920), y la razón es algebraica: el estimador depende de una diferencia mal condicionada.
+Donde sí hay controversia es en qué significa $K$ para poblaciones humanas. Una posición, cercana a la ecología de poblaciones, sostiene que la dependencia de densidad es real en sociedades agrarias y que un techo lento pero finito es una buena aproximación durante siglos. La posición boserupiana (por Ester Boserup) responde que la presión sobre el techo es una de las causas de que el techo suba (Boserup, 1965). Una tercera, institucionalista, plantea que lo que satura depende de cómo se reparten los recursos, y que hablar de un techo agregado oculta quién lo encuentra primero. Se han propuesto síntesis, con techos que dependen de tecnología y organización, pero cuánto pesa cada factor sigue abierto.
 
-**Es materia de debate** la interpretación de $K$ en poblaciones humanas. Una posición, afín a la ecología de poblaciones, sostiene que la dependencia de densidad es real en sociedades agrarias y que un techo lento pero finito es una buena aproximación durante siglos. La posición boserupiana responde que la presión sobre el techo es una de las causas de que el techo suba (Boserup, 1965). Y la posición institucionalista sostiene que lo que satura depende de cómo se distribuyen los recursos, de modo que hablar de un techo agregado oculta quién lo encuentra primero. Se han propuesto síntesis, con techos que dependen de tecnología y de organización, pero la disputa empírica sobre pesos relativos sigue abierta.
-
-**No sostiene** que un buen ajuste logístico revele un mecanismo de contagio, de competencia por recursos ni ningún otro. Procesos de reemplazo generacional, distribuciones de umbrales y cambios en la medición producen la misma forma.
-
-**No sostiene** que la saturación observada sea permanente. El modelo básico hace de $K$ un atractor, de manera que incorpora por supuesto la conclusión de que, alcanzado el techo, la cantidad se queda allí. Una ciudad minera cuya veta se agota o un puerto desplazado por un canal interoceánico pueden pasar de la meseta al declive sin que ninguna logística ajustada lo anuncie.
+Lo que el ajuste no demuestra es el mecanismo: que una curva logística calce bien no revela contagio, competencia por recursos ni ninguna otra causa, porque el reemplazo generacional, las distribuciones de umbrales y los cambios en la medición producen la misma forma. Tampoco demuestra que la saturación sea permanente. El modelo básico trata a $K$ como un punto al que la cantidad siempre regresa, de modo que lleva incorporada la conclusión de que, una vez alcanzado el techo, la población se queda ahí. Una ciudad minera cuya veta se agota o un puerto desplazado por un canal interoceánico pueden pasar de la meseta al declive sin que ninguna logística ajustada lo anuncie.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -273,7 +271,7 @@ Hay una advertencia política que la región conoce bien. El lenguaje de la capa
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de cuatro): tres curvas para una serie.** Cada grupo toma una serie histórica citable con forma aproximada de S —matrícula, kilómetros de ferrocarril, proporción de viviendas con electricidad— y produce: (1) el gráfico de niveles y el gráfico de tasa proporcional contra nivel; (2) una estimación del techo con tres puntos y su rango al perturbar el punto central; (3) la misma estimación con la serie cortada antes de la inflexión; (4) tres mecanismos rivales que producirían la curva, cada uno con un dato adicional que lo favorecería. El producto es un informe de dos páginas cuya primera frase debe declarar si el techo está identificado.
+**Taller: tres curvas para una serie.** Elige una serie histórica citable con forma aproximada de S —matrícula, kilómetros de ferrocarril, proporción de viviendas con electricidad— y produce: (1) el gráfico de niveles y el gráfico de tasa proporcional contra nivel; (2) una estimación del techo con tres puntos y su rango al perturbar el punto central; (3) la misma estimación con la serie cortada antes de la inflexión; (4) tres mecanismos rivales que producirían la curva, cada uno con un dato adicional que lo favorecería. El producto es un informe de dos páginas cuya primera frase debe declarar si el techo está identificado. Si lo haces con otras personas, comparen qué mecanismo rival defendió cada una y qué dato las haría cambiar de idea.
 
 **Ejercicio 1 (básico).** Una proporción de hogares con alumbrado de gas sigue una logística con $K = 0{,}80$ y $r = 0{,}10$ por año (modelo didáctico). Calcula la velocidad de cambio, en puntos porcentuales por año, cuando la proporción es 0,10, 0,40 y 0,70.
 
@@ -289,7 +287,7 @@ En 0,10: $0{,}10 \times 0{,}10 \times (1 - 0{,}125) = 0{,}00875$, unos 0,9 punto
 <details>
 <summary>Solución</summary>
 
-La condición es $N_1^2 > N_0N_2$: $16.000.000 > 12.000.000$, se cumple. Trabajando en miles, $\hat K = [2(2)(4)(6) - 16(8)]/(12 - 16) = (96 - 128)/(-4) = 8$. El techo sería de 8.000 habitantes. Obsérvese que la serie es perfectamente lineal: ganó 2.000 en cada intervalo. El método encontró un techo porque el crecimiento lineal implica tasa proporcional decreciente. Que exista $\hat K$ no demuestra que haya saturación.
+La condición es $N_1^2 > N_0N_2$: $16.000.000 > 12.000.000$, se cumple. Trabajando en miles, $\hat K = [2(2)(4)(6) - 16(8)]/(12 - 16) = (96 - 128)/(-4) = 8$. El techo sería de 8.000 habitantes. Fíjate en que la serie es perfectamente lineal: ganó 2.000 en cada intervalo. El método encontró un techo porque el crecimiento lineal implica tasa proporcional decreciente. Que exista $\hat K$ no demuestra que haya saturación.
 
 </details>
 
@@ -322,21 +320,21 @@ La cantidad $u = (K-N)/N$ decae como $e^{-rt}$. Vale 9 en el 10 %, 1 en el 50 % 
 
 ## ⚠️ Errores frecuentes
 
-**Publicar $K$ sin rango.** Es el error más común y el más costoso. Un techo es el parámetro peor determinado del modelo durante la mayor parte de la trayectoria.
+**Publicar $K$ sin rango.** Es el error más común y el más caro. Durante la mayor parte de la trayectoria, el techo es el parámetro peor determinado de todo el modelo.
 
-**Juzgar el ajuste en el gráfico de niveles.** Casi cualquier serie monótona que se aplana parece logística en niveles. El diagnóstico relevante es la tasa proporcional contra $N$.
+**Juzgar el ajuste en el gráfico de niveles.** Casi cualquier serie que sube y se aplana parece logística cuando se la dibuja en niveles. El diagnóstico que de verdad informa es el de la tasa proporcional contra $N$.
 
-**Confundir el parámetro con una cosa.** $K$ es el nivel en que la ecuación se detiene. Decir después que la población dejó de crecer «porque alcanzó su capacidad de carga» es circular si $K$ se estimó a partir de que dejó de crecer.
+**Tratar $K$ como una cosa y no como un parámetro.** $K$ es el nivel en que la ecuación se detiene. Decir después que la población dejó de crecer «porque alcanzó su capacidad de carga» es un argumento circular si $K$ se estimó justamente a partir de que dejó de crecer.
 
-**Suponer retorno desde arriba.** El modelo dice que una población por encima de $K$ baja suavemente hacia $K$. En una sociedad real, el exceso puede resolverse por emigración, guerra, innovación o hambre, con consecuencias muy distintas, y puede degradar el recurso y reducir el propio techo.
+**Suponer que desde arriba se regresa suavemente.** El modelo dice que una población por encima de $K$ baja con calma hacia $K$. En una sociedad real el exceso puede resolverse por emigración, guerra, innovación o hambre, con consecuencias muy distintas, y puede además degradar el recurso y bajar el propio techo.
 
-**Extrapolar la meseta.** Quien aprendió a no extrapolar la exponencial suele sentirse seguro extrapolando la logística. La constancia futura de $K$ es un supuesto tan fuerte como la constancia futura de $r$.
+**Extrapolar la meseta.** Quien aprendió a no extrapolar la exponencial suele sentirse a salvo extrapolando la logística. Pero que $K$ siga igual en el futuro es un supuesto tan fuerte como que $r$ siga igual.
 
-**Elegir la terna conveniente.** Cuando hay muchas combinaciones posibles de puntos, escoger la que da el techo esperado es una forma de ajustar el resultado a la hipótesis. Se reportan todas o se fija la regla de selección antes de calcular.
+**Elegir la terna conveniente.** Cuando hay muchas combinaciones posibles de tres censos, quedarse con la que da el techo que uno esperaba es ajustar el resultado a la hipótesis. O se reportan todas, o se fija la regla de selección antes de calcular.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que el quinto ingeniero te muestra su informe y te pregunta si puede confiar en su techo. Sin mirar la clase, escribe lo que le dirías y apóyate en estas preguntas:
 
 1. ¿Por qué la velocidad máxima de crecimiento logístico ocurre en $K/2$?
 2. ¿Qué significa que el estimador de tres puntos devuelva un techo negativo?
@@ -345,7 +343,7 @@ Responde por escrito, sin consultar la clase:
 5. Explica la objeción boserupiana en términos de qué variable depende de cuál.
 6. Vuelve a las dos lecturas del caso de apertura. ¿Qué observación posterior a 2025 te haría preferir una?
 
-El informe del taller se evalúa con esta rúbrica:
+Para valorar tu informe del taller puedes usar esta rúbrica:
 
 | Criterio | Peso | Insuficiente | Logrado | Destacado |
 |---|---|---|---|---|

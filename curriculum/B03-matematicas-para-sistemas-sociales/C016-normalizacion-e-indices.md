@@ -11,7 +11,7 @@
 > **Bloque:** [B03 · Matemáticas para sistemas sociales](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — las operaciones de normalización, ponderación y agregación son técnicas establecidas y sus propiedades se conocen; la validez de cualquier índice compuesto como medida de un concepto social es un asunto aparte y a menudo discutido.
 
-![Mapa de la clase C016](../../assets/diagramas/clases/C016.svg)
+![Dos consolas de mezcla con tres perillas deslizantes para hacinamiento, mortalidad infantil y escolarización; con pesos iguales gana el Barrio Alto como peor barrio y con mortalidad al 60 % gana el Puerto.](../../assets/diagramas/clases/C016.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -44,11 +44,11 @@ Antes de seguir, haz dos cosas. Elige tú los pesos y escribe en una línea por 
 
 ## 🎯 Propósito
 
-Casi ningún concepto que interesa a la cliodinámica viene medido en una sola variable. «Estrés social», «capacidad estatal», «complejidad», «bienestar»: para volverlos cantidades hay que juntar indicadores que están en unidades distintas, decidir en qué dirección apunta cada uno, ponerlos en una escala común, asignarles pesos y combinarlos con alguna regla. El resultado es un índice compuesto, y tiene una propiedad peligrosa: **parece un dato cuando es una construcción**.
+El diario se equivocó al hablar de manipulación, pero tenía razón en una cosa: el número que sale de un índice se parece mucho a un dato y, en cambio, es una construcción. Casi nada de lo que le interesa a la cliodinámica se mide con una sola variable. «Estrés social», «capacidad estatal», «complejidad», «bienestar»: para volverlos cantidades hay que juntar indicadores que están en unidades distintas, decidir hacia dónde apunta cada uno, ponerlos en una escala común, asignarles pesos y combinarlos con alguna regla. Cada una de esas decisiones se puede defender, y ninguna viene dada por los datos.
 
-La decisión de investigación que esta clase habilita es doble. Por un lado, construir un índice de manera que cada elección quede escrita, justificada y reversible. Por otro, recibir un índice ajeno —un ranking de países, un indicador de inestabilidad, una serie de «presión política»— y determinar cuánto de su resultado se debe a los datos y cuánto a las decisiones de su autor. La herramienta para lo segundo es el análisis de sensibilidad, que aquí se introduce en su forma más simple y que reaparecerá, aplicada a un modelo teórico completo, en [C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md).
+En esta clase vas a hacer las dos cosas que hace falta saber hacer con un índice. Una es construirlo de modo que cada elección quede escrita, justificada y reversible. La otra es recibir un índice ajeno (un ranking de países, un indicador de inestabilidad, una serie de «presión política») y averiguar cuánto de su resultado viene de los datos y cuánto de las decisiones de su autor. Para eso se usa el análisis de sensibilidad, que aquí aparece en su forma más simple y que volverá, aplicado a un modelo teórico completo, en [C047](../B08-teoria-estructural-demografica/C047-indices-compuestos-y-sensibilidad.md).
 
-Al terminar deberías poder tomar una frase como «el Barrio Alto era el más vulnerable de la ciudad en 1925» y contestar: bajo qué normalización, con qué pesos, respecto de qué conjunto de barrios, y cuánto habría que cambiar cada una de esas cosas para que la frase fuese falsa. Si la respuesta es «muy poco», el hallazgo publicable es la fragilidad.
+Al terminar, una frase como «el Barrio Alto era el más vulnerable de la ciudad en 1925» te hará preguntar: ¿bajo qué normalización?, ¿con qué pesos?, ¿respecto de qué conjunto de barrios?, ¿y cuánto habría que cambiar cada una de esas cosas para que la frase fuera falsa? Si la respuesta es «muy poco», lo que vale la pena publicar es justamente esa fragilidad.
 
 ## 📋 Resultados de aprendizaje
 
@@ -66,17 +66,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Índice compuesto.** Una función que asigna a cada unidad un número a partir de varios indicadores. *Definición operacional:* queda definido por cinco decisiones explícitas: indicadores incluidos, orientación, normalización, pesos y regla de agregación. *Contraejemplo:* la tasa de mortalidad infantil por sí sola puede ser un excelente indicador de condiciones de vida, pero no es un índice compuesto, porque no combina dimensiones.
+**Índice compuesto.** Es un número por unidad (barrio, país, año) calculado a partir de varios indicadores a la vez, como la nota final de un ramo que mezcla pruebas, trabajos y asistencia. Lo que lo define son cinco decisiones que siempre existen, estén o no escritas: qué indicadores entran, hacia dónde apunta cada uno, cómo se normalizan, cuánto pesa cada uno y con qué regla se combinan. La tasa de mortalidad infantil sola puede ser un excelente termómetro de las condiciones de vida y, sin embargo, no es un índice compuesto, porque no junta dimensiones distintas.
 
-**Orientación.** La convención que fija qué significa un valor alto. *Definición operacional:* tras orientar, un aumento de cualquier indicador, con los demás fijos, mueve el índice en la misma dirección conceptual. *Contraejemplo:* promediar hacinamiento y escolarización sin invertir esta última produce un número en el que un barrio mejora su puntuación de «estrés» escolarizando más niños.
+**Orientación.** Antes de combinar, hay que ponerse de acuerdo en qué significa «alto». Si en un índice de estrés cuentas hacinamiento y escolarización sin invertir esta última, un barrio podría *mejorar* su puntuación de estrés escolarizando más niños, lo que es un absurdo. Se comprueba preguntando si, subiendo cualquier indicador con los demás fijos, el índice se mueve siempre en el mismo sentido conceptual.
 
-**Normalización.** Una transformación que lleva indicadores con unidades distintas a una escala común. *Definición operacional:* la de mínimo y máximo asigna $(x - \min)/(\max - \min)$; la puntuación típica asigna $(x - \bar x)/s$; la de rangos asigna la posición ordinal. *Contraejemplo:* cambiar la mortalidad de «por mil» a «por cien» es una conversión de unidades, no una normalización, porque el resultado sigue teniendo unidades de la variable original.
+**Normalización.** Es lo que haces para poder sumar peras con manzanas: llevar indicadores con unidades distintas a una escala común. Hay varias maneras. La de mínimo y máximo calcula $(x - \min)/(\max - \min)$ y deja todo entre 0 y 1; la puntuación típica calcula $(x - \bar x)/s$ y mide cuántas «desviaciones» se aleja cada dato del promedio; la de rangos reemplaza cada valor por su posición en la fila. No la confundas con cambiar la mortalidad de «por mil» a «por cien», que es una simple conversión de unidades: el resultado sigue teniendo las unidades de la variable original.
 
-**Peso y tasa de sustitución.** El peso multiplica a un indicador normalizado en la agregación. *Definición operacional:* en un índice aditivo, el cociente entre dos pesos fija cuántas unidades normalizadas de un indicador compensan una unidad del otro. *Contraejemplo:* un peso no mide «importancia» en abstracto; con normalización por mínimo y máximo, ampliar el rango de una variable reduce su influencia efectiva aunque su peso nominal no cambie.
+**Peso y tasa de sustitución.** El peso es el número por el que se multiplica cada indicador normalizado antes de sumarlos. Lo importante es lo que implica: en un índice aditivo, el cociente entre dos pesos dice cuántas unidades de un indicador compensan una unidad del otro, es decir, a qué precio estás dispuesto a canjear uno por otro. Por eso un peso no mide «importancia» en abstracto. Con normalización por mínimo y máximo, por ejemplo, si el rango de una variable se ensancha, su influencia efectiva baja aunque su peso nominal siga igual.
 
-**Compensación.** El grado en que un mal valor en una dimensión puede neutralizarse con un buen valor en otra. *Definición operacional:* la media aritmética permite compensación total a tasa constante; la geométrica la penaliza, y un cero en cualquier componente anula el índice; el máximo o el mínimo no permiten ninguna. *Contraejemplo:* afirmar que un índice «incluye la salud» no garantiza que un colapso sanitario se vea en él: con compensación total puede quedar oculto por una mejora educativa.
+**Compensación.** Es cuánto puede un mal resultado en una dimensión taparse con uno bueno en otra. La media aritmética permite compensación total a una tasa constante; la geométrica la penaliza, y un cero en cualquier componente anula todo el índice; el mínimo no permite ninguna, porque solo cuenta la peor dimensión. Que un índice diga «incluye salud» no garantiza que un colapso sanitario se vea en él: con compensación total, una mejora educativa puede esconderlo.
 
-**Análisis de sensibilidad.** El examen sistemático de cómo cambian los resultados al variar las decisiones de construcción dentro de rangos defendibles. *Definición operacional:* se declara un conjunto de alternativas, se recalcula el índice en cada una y se reporta la distribución del resultado de interés, por ejemplo la posición de cada unidad. *Contraejemplo:* mostrar que el índice apenas cambia al mover un peso de 0,33 a 0,34 no es un análisis de sensibilidad, porque la alternativa fue elegida para no poder cambiar nada.
+**Análisis de sensibilidad.** Es preguntarle al índice: «si hubiera construido todo esto de otra manera igualmente defendible, ¿el resultado sería el mismo?». Se declara un conjunto de alternativas, se recalcula el índice con cada una y se muestra cómo se distribuye lo que importa, por ejemplo la posición de cada barrio. Ojo con la versión de pega: mostrar que el ranking apenas cambia al mover un peso de 0,33 a 0,34 no es un análisis de sensibilidad, porque la alternativa se eligió para que nada pudiera cambiar.
 
 ## 📖 Desarrollo
 
@@ -96,20 +96,20 @@ Un índice se produce en cinco pasos, y en cada uno alguien elige. El diagrama l
 
 ```mermaid
 flowchart TD
-    A[Concepto teorico] --> B[1 Seleccion de indicadores]
-    B --> C[2 Orientacion del signo]
-    C --> D[3 Normalizacion y conjunto de referencia]
-    D --> E[4 Pesos]
-    E --> F[5 Regla de agregacion]
-    F --> G[Puntaje y ranking]
-    G --> H{Resiste alternativas defendibles}
-    H -->|Si| I[Informar ranking con intervalos]
-    H -->|No| J[Informar la fragilidad y sus causas]
-    J --> K[Volver al concepto]
+    A["Concepto teórico"] --> B["1 · Selección de indicadores"]
+    B --> C["2 · Orientación del signo"]
+    C --> D["3 · Normalización y conjunto de referencia"]
+    D --> E["4 · Pesos"]
+    E --> F["5 · Regla de agregación"]
+    F --> G["Puntaje y ranking"]
+    G --> H{"¿Resiste alternativas defendibles?"}
+    H -->|"Sí"| I["Informar el ranking con intervalos"]
+    H -->|"No"| J["Informar la fragilidad y sus causas"]
+    J --> K["Volver al concepto"]
     K --> B
 ```
 
-Lo que el diagrama quiere subrayar es la flecha de retorno. Cuando el resultado depende críticamente de los pesos, el problema rara vez se resuelve afinando los pesos. Suele indicar que el concepto reúne cosas que no covarían, y que la pregunta debería partirse en dos: un índice de condiciones sanitarias y otro de condiciones habitacionales, por ejemplo.
+Lo que el diagrama quiere subrayar es la flecha de retorno. Cuando el resultado depende críticamente de los pesos, el problema rara vez se resuelve afinando los pesos. Suele indicar que el concepto reúne cosas que no suben y bajan juntas (que no covarían), y que la pregunta debería partirse en dos: un índice de condiciones sanitarias y otro de condiciones habitacionales, por ejemplo.
 
 La selección de indicadores es la decisión menos visible porque ocurre antes de la primera fórmula. Incluir dos variables casi redundantes duplica de hecho el peso de la dimensión que ambas miden. Si al índice de Puerto Ejemplo añadiéramos «personas por cama» junto a «personas por pieza», el hacinamiento pasaría de un tercio a la mitad del índice con pesos nominalmente iguales. Nadie habría decidido eso.
 
@@ -129,7 +129,7 @@ $$
 z_i = \frac{x_i - \bar x}{s}, \qquad s = \sqrt{\frac{1}{n}\sum_j (x_j - \bar x)^2}.
 $$
 
-Usa todos los valores y no solo los extremos, y expresa cada dato en desviaciones respecto del promedio del conjunto. No está acotada, produce valores negativos —lo que la hace incompatible con una media geométrica sin transformación adicional— y sigue dependiendo del conjunto de unidades.
+Aquí $\bar x$ es el promedio del conjunto y $s$ la desviación estándar, una medida de cuánto se dispersan los datos alrededor de ese promedio. Esta normalización usa todos los valores y no solo los extremos, y expresa cada dato en desviaciones respecto del promedio del conjunto. No está acotada, produce valores negativos —lo que la hace incompatible con una media geométrica sin transformación adicional— y sigue dependiendo del conjunto de unidades.
 
 La **normalización por rangos** sustituye cada valor por su posición: 1 para el menor, 2 para el siguiente. Es resistente a atípicos y a errores de medición que no alteren el orden. A cambio destruye toda la información sobre distancias: una mortalidad de 260 contra 240 pesa lo mismo que una de 240 contra 120. En la terminología de Stevens vista en [C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md), degrada una escala de razón a una ordinal y después, al promediar rangos, la trata como si fuera de intervalo.
 
@@ -143,17 +143,17 @@ $$
 I_i = \sum_k w_k z_{ik}
 $$
 
-y la geométrica, para componentes positivos,
+y la geométrica, para componentes positivos (el símbolo $\prod$ significa «multiplicar todos»; es la versión multiplicativa de la suma, parecida a la raíz cuadrada del producto cuando hay dos componentes),
 
 $$
 G_i = \prod_k z_{ik}^{\,w_k}.
 $$
 
-La diferencia sustantiva es la compensación. Considera dos barrios hipotéticos, puntuados en bienestar de 0 a 1 en salud y en educación. El primero tiene 0,5 y 0,5; el segundo, 0,9 y 0,1. Con pesos iguales, la media aritmética les asigna 0,5 a ambos. La geométrica asigna 0,5 al primero y 0,3 al segundo. Elegir entre ellas es decidir si un desequilibrio grave es, en sí mismo, peor.
+La diferencia sustantiva es la compensación. Considera dos barrios hipotéticos, puntuados de 0 a 1 en bienestar en salud y en educación. El primero tiene 0,5 y 0,5; el segundo, 0,9 y 0,1. Con pesos iguales, la media aritmética les asigna 0,5 a ambos. La geométrica asigna 0,5 al primero y 0,3 al segundo. Elegir entre ellas es decidir si un desequilibrio grave es, en sí mismo, peor.
 
-¿De dónde salen los pesos? Hay tres familias de respuestas. Los pesos **normativos** se fijan por deliberación, con expertos o con personas afectadas, y tienen la virtud de poner la decisión donde corresponde. Los pesos **estadísticos** se derivan de los datos, por ejemplo con componentes principales, que dan más peso a lo que más covaría; evitan una elección abierta a costa de identificar «importante» con «correlacionado», que son cosas distintas. El caso extremo de ese enfoque se audita en [C120](../B16-replicaciones-y-controversias/C120-complejidad-social-en-una-dimension.md). Los pesos **iguales** se presentan a veces como ausencia de decisión, cuando son una decisión tan fuerte como cualquier otra y además dependen de cómo se hayan agrupado los indicadores. Greco y colaboradores ofrecen una revisión amplia de ponderación, agregación y robustez, con las propiedades de cada familia (Greco et al., 2019).
+¿De dónde salen los pesos? Hay tres familias de respuestas. Los pesos **normativos** se fijan por deliberación, con expertos o con personas afectadas, y tienen la virtud de poner la decisión donde corresponde. Los pesos **estadísticos** se derivan de los datos, por ejemplo con componentes principales (una técnica que resume muchos indicadores en pocas combinaciones y da más peso a lo que más se mueve en conjunto); evitan una elección abierta a costa de identificar «importante» con «correlacionado», que son cosas distintas. El caso extremo de ese enfoque se audita en [C120](../B16-replicaciones-y-controversias/C120-complejidad-social-en-una-dimension.md). Los pesos **iguales** se presentan a veces como ausencia de decisión, cuando son una decisión tan fuerte como cualquier otra y además dependen de cómo se hayan agrupado los indicadores. Greco y colaboradores ofrecen una revisión amplia de ponderación, agregación y robustez, con las propiedades de cada familia (Greco et al., 2019).
 
-Hay un resultado de fondo que conviene conocer. Kenneth Arrow demostró que no existe una regla general para convertir varios ordenamientos en un ordenamiento colectivo que satisfaga simultáneamente un conjunto corto de condiciones de apariencia inocua, entre ellas la independencia respecto de alternativas irrelevantes (Arrow, 1951). Si tratamos cada indicador como un «votante» que ordena barrios, la construcción de un ranking compuesto hereda una versión del problema. No implica que los índices sean inútiles. Implica que ciertas patologías, como que el orden entre dos barrios cambie al añadir un tercero, no son errores de programación que se puedan arreglar de una vez.
+Hay un resultado de fondo que conviene conocer. Kenneth Arrow demostró que, cuando varios votantes ordenan unas alternativas, no existe una regla para fabricar el orden colectivo que cumpla a la vez un puñado de condiciones de apariencia inocua, entre ellas que el orden entre dos candidatos no cambie porque aparezca un tercero (Arrow, 1951). Si tratamos cada indicador como un «votante» que ordena barrios, un ranking compuesto hereda una versión del mismo problema. No implica que los índices sean inútiles. Implica que ciertas patologías, como que el orden entre dos barrios cambie al añadir un tercero, no son errores de programación que se puedan arreglar de una vez.
 
 ### Variantes: sensibilidad, de la pregunta puntual a la distribución
 
@@ -175,7 +175,7 @@ Existe por último un problema que pertenece a la sociología de los números. D
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C016](../../assets/diagramas/clases/C016-ejemplo.svg)
+![Índice de estrés de tres barrios según el peso de la mortalidad infantil: el Puerto supera al Alto desde un peso de 48 % y la Estación supera al Alto desde 57,6 %.](../../assets/diagramas/clases/C016-ejemplo.svg)
 
 Construyamos a mano el índice de estrés urbano del caso de apertura, con los datos **ficticios** de 1925, y averigüemos de qué depende la respuesta.
 
@@ -298,17 +298,13 @@ La tercera parte es la más contraintuitiva. Al entrar el lazareto, con 14 perso
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene sin reservas** las propiedades formales: que la normalización por mínimo y máximo depende de los extremos, que la media aritmética admite compensación total, que existe un peso de inversión cuando ninguna de dos unidades domina a la otra en todos los indicadores y que, cuando una sí domina, ningún vector de pesos positivos puede invertir su orden en un índice aditivo.
+Lo formal no se discute. La normalización por mínimo y máximo depende de los extremos, la media aritmética admite compensación total, y existe un peso de inversión cuando ninguna de las dos unidades domina a la otra en todos los indicadores. Y cuando una sí la domina, ningún vector de pesos positivos puede invertir su orden en un índice aditivo.
 
-**Sostiene con firmeza** que los rankings compuestos de uso público pueden ser muy sensibles a decisiones de construcción, en particular en la zona media de la tabla. El resultado está documentado con análisis de incertidumbre sobre índices reales (Saisana et al., 2005) y es parte de la justificación de los protocolos del manual de la OCDE (OECD, 2008).
+También hay buena evidencia de que los rankings compuestos de uso público pueden ser muy sensibles a decisiones de construcción, sobre todo en la parte media de la tabla. Está documentado con análisis de incertidumbre sobre índices reales (Saisana et al., 2005) y es parte de la justificación de los protocolos del manual de la OCDE (OECD, 2008). Un poco más tibia es la afirmación de que índices simples pueden capturar diferencias históricas gruesas en condiciones de vida que el producto por habitante deja escapar: las reconstrucciones de desarrollo humano de larga duración muestran trayectorias que se separan de las del ingreso en periodos importantes (Prados de la Escosura, 2015), aunque la magnitud depende de decisiones funcionales que sus propios autores discuten.
 
-**Sostiene moderadamente** que índices simples pueden capturar diferencias históricas gruesas en condiciones de vida que el producto por habitante deja escapar. Las reconstrucciones de desarrollo humano de larga duración muestran trayectorias que divergen de las del ingreso en periodos importantes (Prados de la Escosura, 2015), aunque la magnitud depende de decisiones funcionales que sus propios autores discuten.
+Donde hay una discusión abierta es en si vale la pena agregar. Una posición sostiene que un índice comunica, moviliza atención y obliga a explicitar prioridades que de otro modo operarían sin examen. La crítica responde que la agregación destruye justo la información que importaba para decidir, que sus compensaciones implícitas pueden ser moralmente inaceptables (por ejemplo, valorar de manera distinta un año de vida según el ingreso del país) y que un tablero de indicadores sin agregar sirve mejor (Ravallion, 2012). Hay posiciones intermedias, como los enfoques de conteo, que identifican privaciones por dimensión antes de agregar (Alkire y Foster, 2011).
 
-**Es materia de debate** si vale la pena agregar. Una posición sostiene que un índice comunica, moviliza atención y obliga a explicitar prioridades que de otro modo operarían sin examen. La posición crítica responde que la agregación destruye la información que importaba para decidir, que sus compensaciones implícitas pueden ser moralmente inaceptables —por ejemplo, valorar de manera distinta un año de vida según el ingreso del país— y que un tablero de indicadores sin agregar sirve mejor (Ravallion, 2012). Hay posiciones intermedias, como los enfoques de conteo, que identifican privaciones por dimensión antes de agregar (Alkire y Foster, 2011).
-
-**No sostiene** que un análisis de sensibilidad valide un índice. Robustez y validez son propiedades distintas. Un índice de «virtud cívica» construido con tres indicadores de consumo de cerveza puede ser admirablemente estable ante cambios de pesos.
-
-**No sostiene** la lectura cardinal de los puntajes normalizados. Que el Alto tenga 0,857 y la Estación 0,611 no significa que el primero sufra un 40 % más de estrés. El cero es convencional, la escala es relativa al conjunto y los cocientes entre puntajes carecen de interpretación.
+Hay, finalmente, cosas que ni el mejor análisis permite afirmar. Que un índice resista el análisis de sensibilidad no lo valida: robustez y validez son propiedades distintas, y un índice de «virtud cívica» construido con tres indicadores de consumo de cerveza puede ser admirablemente estable ante cambios de pesos. Y no se puede leer en términos de cantidad los puntajes normalizados: que el Alto tenga 0,857 y la Estación 0,611 no significa que el primero sufra un 40 % más de estrés. El cero es convencional, la escala depende del conjunto y los cocientes entre puntajes no tienen interpretación.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -322,7 +318,7 @@ Hay, finalmente, una cuestión sobre quién fija los pesos. Un índice de bienes
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): auditar un ranking.** Cada grupo elige un índice compuesto publicado que ofrezca sus componentes (un índice internacional, uno regional o uno de una investigación histórica). Debe reconstruir las cinco decisiones, recalcular el puntaje de al menos seis unidades, encontrar el par de unidades vecinas en el ranking cuyo orden sea más fácil de invertir y calcular el peso de inversión. El producto es una ficha técnica de una página más un párrafo titulado «Qué frases autoriza este índice y cuáles no». La ficha se intercambia con otro grupo, que debe poder reproducir los seis puntajes.
+**Taller: auditar un ranking.** Elige un índice compuesto publicado que ofrezca sus componentes (un índice internacional, uno regional o uno de una investigación histórica). Reconstruye las cinco decisiones, recalcular el puntaje de al menos seis unidades, busca el par de unidades vecinas en el ranking cuyo orden sea más fácil de invertir y calcula el peso de inversión. El producto es una ficha técnica de una página más un párrafo titulado «Qué frases autoriza este índice y cuáles no». Una buena prueba es dejar la ficha de lado un par de días y comprobar que tú misma puedes reproducir los seis puntajes solo con lo escrito. Si lo haces con otras personas, intercambien fichas y reprodúzcanlas.
 
 **Ejercicio 1 (básico).** Cinco provincias ficticias tienen 12, 15, 18, 21 y 34 soldados por cada mil habitantes. Normaliza por mínimo y máximo. ¿Qué le ocurre a la separación entre las cuatro primeras si la quinta tuviera 112 en lugar de 34?
 
@@ -371,13 +367,13 @@ El valor asignado a cualquier año depende de extremos que pueden haber ocurrido
 
 ## ⚠️ Errores frecuentes
 
-**Olvidar invertir un indicador.** Parece imposible y ocurre con frecuencia, sobre todo cuando el índice tiene treinta componentes. Un control simple es correlacionar cada componente orientado con el índice final y examinar todo signo inesperado.
+**Olvidar invertir un indicador.** Parece imposible y pasa seguido, sobre todo cuando el índice tiene treinta componentes. Un control simple es correlacionar cada componente orientado con el índice final y mirar con lupa todo signo inesperado.
 
-**Presentar pesos iguales como neutralidad.** Los pesos iguales dependen de cuántos indicadores se hayan asignado a cada dimensión. Con cuatro variables educativas y una sanitaria, la igualdad nominal es un 80 % para educación.
+**Presentar pesos iguales como neutralidad.** Pesos iguales dependen de cuántos indicadores se hayan asignado a cada dimensión: con cuatro variables educativas y una sanitaria, esa igualdad nominal significa un 80 % para educación.
 
-**Leer cocientes entre puntajes normalizados.** «Dos veces más vulnerable» carece de sentido cuando el cero lo fija la mejor unidad de la muestra.
+**Leer cocientes entre puntajes normalizados.** «Dos veces más vulnerable» no tiene sentido cuando el cero lo fija la mejor unidad de la muestra.
 
-**Imputar ceros a los faltantes antes de agregar.** Un componente sin dato convertido en cero puede hacer que la provincia peor documentada parezca la más sana o la más enferma, según la orientación. La política de faltantes es la sexta decisión y debe figurar en la ficha.
+**Poner un cero donde falta el dato.** Un componente sin dato convertido en cero puede hacer que la provincia peor documentada parezca la más sana o la más enferma, según la orientación. La política de faltantes es una sexta decisión y tiene que figurar en la ficha.
 
 **Elegir los pesos mirando el resultado.** Basta probar unas pocas combinaciones para que el caso favorito quede primero. Los pesos se fijan antes, o se reporta la distribución completa.
 
@@ -385,7 +381,7 @@ El valor asignado a cualquier año depende de extremos que pueden haber ocurrido
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que una amiga que trabaja en el municipio te pregunta cómo se decide cuál es «el peor barrio». Sin releer, respóndele por escrito y apóyate en estas preguntas:
 
 1. ¿Cuáles son las cinco decisiones que definen un índice compuesto?
 2. ¿Por qué el puntaje de un barrio puede cambiar sin que cambie ningún dato de ese barrio?
@@ -394,12 +390,12 @@ Responde por escrito, sin consultar la clase:
 5. Da un ejemplo de índice robusto e inválido.
 6. Revisa los pesos que elegiste en el caso de apertura. ¿Qué barrio produce tu elección y la mantendrías?
 
-La ficha técnica del taller se evalúa con esta rúbrica:
+Para revisar la ficha técnica del taller puedes usar esta rúbrica:
 
 | Criterio | Peso | Insuficiente | Logrado | Destacado |
 |---|---|---|---|---|
 | Reconstrucción de decisiones | 25 % | Describe solo los componentes | Las cinco decisiones explícitas | Añade faltantes y conjunto de referencia |
-| Reproducibilidad | 20 % | No se puede recalcular | Seis puntajes reproducidos | Reproducidos a mano por otro grupo |
+| Reproducibilidad | 20 % | No se puede recalcular | Seis puntajes reproducidos | Reproducidos a mano por otra persona |
 | Sensibilidad | 30 % | Ausente | Un peso de inversión correcto | Barrido de normalización y de pesos |
 | Validez conceptual | 15 % | Da por buena la etiqueta | Discute qué queda fuera | Propone una prueba de validez independiente |
 | Redacción | 10 % | Lectura cardinal o ranking sin reservas | Frases autorizadas y no autorizadas | Propone cómo informar grupos en vez de posiciones |

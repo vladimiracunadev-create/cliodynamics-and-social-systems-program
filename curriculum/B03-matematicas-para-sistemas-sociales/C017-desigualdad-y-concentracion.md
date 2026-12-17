@@ -11,7 +11,7 @@
 > **Bloque:** [B03 · Matemáticas para sistemas sociales](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — la curva de Lorenz, el coeficiente de Gini y las familias de Theil y Atkinson tienen propiedades matemáticas conocidas; las series históricas de desigualdad a las que se aplican tienen grados de fiabilidad muy diversos.
 
-![Mapa de la clase C017](../../assets/diagramas/clases/C017.svg)
+![Dos curvas de Lorenz de reparto de tierra entre cinco familias, X e Y, que se cruzan: Y es peor para la familia más pobre y X concentra más en la familia más rica.](../../assets/diagramas/clases/C017.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -40,11 +40,11 @@ Su editora le pide «un solo número por fecha». Él calcula el coeficiente de 
 
 ## 🎯 Propósito
 
-La desigualdad ocupa un lugar central en la cliodinámica. La teoría estructural-demográfica la conecta con salarios, élites y crisis; la historia económica la usa para discutir colonialismo, industrialización y guerras; el debate público la invoca para explicar casi cualquier estallido. Y sin embargo «la desigualdad» no es una cantidad. Es una propiedad de una distribución entera, y para convertirla en un número hay que decidir qué parte de esa distribución importa más.
+Lo que pidió la editora, «un solo número por fecha», es más difícil de conceder de lo que parece, porque la desigualdad no es una cantidad: es una propiedad de un reparto completo. Para convertirla en un número hay que decidir qué parte de ese reparto te importa más, y esa decisión tiene consecuencias. La cliodinámica le da a la desigualdad un lugar central: la teoría estructural-demográfica la conecta con salarios, élites y crisis; la historia económica la usa para discutir colonialismo, industrialización y guerras; el debate público la invoca para explicar casi cualquier estallido.
 
-Esta clase habilita la decisión de **qué medida usar para qué pregunta**. Si la hipótesis es que una élite pequeña acumuló recursos para capturar el Estado, la participación del 1 % superior puede ser la variable correcta y el Gini una mala elección. Si la hipótesis es que la mitad inferior perdió capacidad de subsistir, ambas pueden no moverse mientras ocurre lo relevante. Si la pregunta es cuánto de la desigualdad de una ciudad separa a sus barrios y cuánto divide a los vecinos entre sí, hace falta una medida que se descomponga.
+La pregunta práctica de esta clase es **qué medida usar para qué pregunta**. Si tu hipótesis es que una élite pequeña acumuló recursos hasta capturar el Estado, lo que importa es cuánto se lleva el 1 % de arriba, y el Gini quizá sea una mala elección. Si tu hipótesis es que la mitad más pobre perdió capacidad de subsistir, puede que ni el Gini ni la cima se muevan mientras ocurre lo relevante. Y si lo que quieres saber es cuánto de la desigualdad de una ciudad separa a sus barrios y cuánto divide a los vecinos entre sí, necesitas una medida que se pueda descomponer.
 
-Al terminar deberías poder dibujar una curva de Lorenz y calcular un Gini a mano, leer participaciones por tramos, aplicar un índice de Theil y uno de Atkinson, decir qué axiomas cumple cada uno y, sobre todo, **reconocer los casos en que dos medidas razonables dan respuestas opuestas a la pregunta de si la desigualdad subió**. Esos casos no son rarezas: ocurren cada vez que dos curvas de Lorenz se cruzan.
+Vas a aprender a dibujar una curva de Lorenz y calcular un Gini a mano, a leer participaciones por tramos y a aplicar los índices de Theil y de Atkinson, sabiendo qué reglas cumple cada uno. Pero la habilidad central es otra: reconocer los casos en que dos medidas razonables dan respuestas opuestas a la pregunta de si la desigualdad subió. No son rarezas; ocurren cada vez que dos curvas de Lorenz se cruzan.
 
 ## 📋 Resultados de aprendizaje
 
@@ -62,17 +62,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Curva de Lorenz.** La función que asigna a cada fracción $p$ de la población, ordenada de menor a mayor ingreso, la fracción $L(p)$ del ingreso total que recibe. *Definición operacional:* se ordenan las unidades, se acumulan población e ingreso y se unen los puntos desde $(0,0)$ hasta $(1,1)$. *Contraejemplo:* un gráfico de ingreso medio por decil no es una curva de Lorenz, porque no acumula y conserva unidades monetarias.
+**Curva de Lorenz.** Imagina que formas a toda la población en una fila, del que menos gana al que más gana, y vas preguntando: «los primeros 10 % de la fila, ¿qué fracción del ingreso total reciben?». La curva de Lorenz es la respuesta a esa pregunta para cada tramo de la fila: asigna a cada fracción $p$ de la población (ordenada de menor a mayor ingreso) la fracción $L(p)$ del ingreso total que recibe, y se dibuja uniendo los puntos desde $(0,0)$ hasta $(1,1)$. Si todos ganaran lo mismo, sería la diagonal; cuanto más se curva hacia abajo, más desigual es el reparto. No debes confundirla con un gráfico del ingreso medio por decil: ese no acumula, y conserva las unidades monetarias.
 
-**Coeficiente de Gini.** El doble del área comprendida entre la diagonal de igualdad y la curva de Lorenz. *Definición operacional:* equivale a la diferencia absoluta media entre todos los pares de unidades dividida por el doble de la media; vale 0 con igualdad perfecta y se acerca a 1 cuando una unidad lo recibe todo en una población grande. *Contraejemplo:* un Gini de 0,40 no significa que el 40 % de la población sea pobre ni que el 40 % del ingreso esté mal asignado.
+**Coeficiente de Gini.** Es el doble del área entre la diagonal de la igualdad y la curva de Lorenz: un número que vale 0 con igualdad perfecta y se acerca a 1 cuando una persona se lleva todo en una población grande. Otra manera de entenderlo, equivalente, es como la diferencia promedio entre los ingresos de dos personas elegidas al azar, dividida por el doble del ingreso medio. Un Gini de 0,40 no significa que el 40 % de la población sea pobre ni que el 40 % del ingreso esté mal asignado.
 
-**Participación de cima.** La fracción del total que recibe o posee el grupo superior de tamaño fijado, como el 10 % o el 1 %. *Definición operacional:* $1 - L(1-q)$ para el grupo superior de tamaño $q$. *Contraejemplo:* la fortuna de la persona más rica de la ciudad no es una participación de cima hasta que se divide por la riqueza total y se declara qué fracción de la población representa esa persona.
+**Participación de cima.** Se calcula con una pregunta mucho más directa: ¿qué fracción del total recibe el 10 % o el 1 % de arriba? En la curva de Lorenz es $1 - L(1-q)$ para el grupo superior de tamaño $q$. Ojo con las cifras sueltas: la fortuna de la persona más rica de la ciudad no es una participación de cima mientras no la dividas por la riqueza total y declares qué fracción de la población representa esa persona.
 
-**Principio de transferencias.** El requisito, asociado a Pigou y Dalton, de que una transferencia de una unidad más rica a una más pobre, que no invierta sus posiciones, no aumente la medida de desigualdad. *Definición operacional:* se calcula la medida antes y después de la transferencia manteniendo constantes el total y el tamaño de la población. *Contraejemplo:* la razón entre el percentil 90 y el 10 no lo satisface en sentido estricto, porque permanece igual ante transferencias que ocurren enteramente por encima del percentil 90.
+**Principio de transferencias.** Es una regla de sentido común, asociada a Pigou y Dalton: si pasas plata de alguien más rico a alguien más pobre sin que se inviertan sus posiciones, la desigualdad no puede aumentar. Para comprobarlo en una medida calculas su valor antes y después de la transferencia, dejando fijos el total y el número de personas. No todas las medidas la cumplen: la razón entre el percentil 90 y el percentil 10 no cambia si la transferencia ocurre por completo por encima del percentil 90, de modo que no la satisface en sentido estricto.
 
-**Descomponibilidad.** La propiedad de poder escribir la desigualdad total como suma de un término entre grupos y un promedio ponderado de desigualdades dentro de los grupos. *Definición operacional:* para una partición exhaustiva y excluyente de la población, ambos términos suman exactamente el índice total. *Contraejemplo:* el Gini no se descompone así en general; cuando los rangos de ingreso de los grupos se solapan queda un residuo.
+**Descomponibilidad.** Es la propiedad de poder escribir la desigualdad total como la suma de dos partes: la que hay entre grupos (por ejemplo, entre barrios) y un promedio ponderado de la que hay dentro de cada grupo. Funciona para una partición donde cada persona pertenece a un solo grupo, y en las medidas que la cumplen, ambos términos suman exactamente el total. El Gini no se descompone así en general: cuando los rangos de ingreso de los grupos se solapan, queda un residuo.
 
-**Concentración.** El grado en que un total se reúne en pocas unidades, se trate o no de personas: tierra en pocas haciendas, exportaciones en pocos productos, cargos en pocas familias. *Definición operacional:* puede medirse con participaciones, con Gini o con el índice de Herfindahl, la suma de los cuadrados de las participaciones individuales. *Contraejemplo:* dos propietarios con el 50 % de la tierra cada uno forman una distribución perfectamente igual entre propietarios y extremadamente concentrada respecto de la población; hay que decir siempre entre quiénes se mide.
+**Concentración.** Es el grado en que un total se reúne en pocas unidades, sean personas o no: tierra en pocas haciendas, exportaciones en pocos productos, cargos en pocas familias. Puede medirse con participaciones, con Gini o con el índice de Herfindahl, que suma los cuadrados de las participaciones individuales. Siempre hay que decir *entre quiénes* se mide: dos propietarios con el 50 % de la tierra cada uno forman un reparto perfectamente igual entre propietarios y extremadamente concentrado si lo miras respecto de toda la población.
 
 ## 📖 Desarrollo
 
@@ -92,21 +92,21 @@ Todo índice de desigualdad es una compresión. Se parte de $n$ números y se te
 
 ```mermaid
 flowchart TD
-    A[Recursos en el mundo] --> B[Concepto: ingreso, riqueza o consumo]
-    B --> C[Unidad: persona, hogar o contribuyente]
-    C --> D[Fuente: padron, encuesta o registro fiscal]
-    D --> E{Cubre la cima y la base}
-    E -->|No| F[Acotar o corregir antes de medir]
-    E -->|Si| G[Distribucion ordenada]
+    A["Recursos en el mundo"] --> B["Concepto: ingreso, riqueza o consumo"]
+    B --> C["Unidad: persona, hogar o contribuyente"]
+    C --> D["Fuente: padrón, encuesta o registro fiscal"]
+    D --> E{"¿Cubre la cima y la base?"}
+    E -->|"No"| F["Acotar o corregir antes de medir"]
+    E -->|"Sí"| G["Distribución ordenada"]
     F --> G
-    G --> H[Curva de Lorenz]
-    H --> I{Las curvas a comparar se cruzan}
-    I -->|No| J[Todas las medidas estandar coinciden en el orden]
-    I -->|Si| K[El orden depende de la medida]
-    K --> L[Elegir medida segun la hipotesis y reportar otra]
+    G --> H["Curva de Lorenz"]
+    H --> I{"¿Las curvas a comparar se cruzan?"}
+    I -->|"No"| J["Todas las medidas estándar coinciden en el orden"]
+    I -->|"Sí"| K["El orden depende de la medida"]
+    K --> L["Elegir medida según la hipótesis y reportar otra"]
 ```
 
-El nodo I contiene el resultado teórico más útil de la clase. Si la curva de Lorenz de una distribución está en todos sus puntos por encima de la de otra, la primera es menos desigual según **cualquier** medida que satisfaga invariancia de escala, anonimato, invariancia ante réplicas de la población y el principio de transferencias. No hace falta discutir qué índice usar. Si, en cambio, las curvas se cruzan, existen índices igualmente respetables que ordenan las dos distribuciones de manera opuesta. La recomendación práctica se sigue sola: **dibuja las curvas antes de calcular índices**.
+El nodo I contiene el resultado teórico más útil de la clase. Si la curva de Lorenz de una distribución está en todos sus puntos por encima de la de otra, la primera es menos desigual según **cualquier** medida que cumpla cuatro condiciones razonables: que no cambie al multiplicar todos los ingresos por un mismo número (invariancia de escala), que no importe *quién* es cada persona sino solo cuánto gana (anonimato), que no cambie si se duplica la población con la misma distribución (invariancia ante réplicas) y que respete el principio de transferencias. No hace falta discutir qué índice usar. Si, en cambio, las curvas se cruzan, existen índices igualmente respetables que ordenan las dos distribuciones de manera opuesta. La recomendación práctica se sigue sola: **dibuja las curvas antes de calcular índices**.
 
 ### Medición: Lorenz, Gini y participaciones
 
@@ -138,7 +138,7 @@ Las participaciones por tramos complementan esa ceguera. La del 10 % superior, l
 
 ### Variantes: Theil y Atkinson
 
-El índice de Theil es
+El índice de Theil viene de la teoría de la información y compara, para cada persona, su ingreso con el promedio: quien gana exactamente el promedio aporta cero, y quien gana mucho más o mucho menos aporta algo positivo. La fórmula es
 
 $$
 T = \frac{1}{n}\sum_{i=1}^{n} \frac{x_i}{\mu}\ln\frac{x_i}{\mu},
@@ -150,7 +150,7 @@ $$
 T = \underbrace{\sum_g s_g \ln\frac{\mu_g}{\mu}}_{\text{entre grupos}} + \underbrace{\sum_g s_g T_g}_{\text{dentro de grupos}}.
 $$
 
-Para preguntas cliodinámicas esta identidad es valiosa. Una hipótesis sobre competencia entre élites predice aumento de la desigualdad *dentro* del tramo superior; una hipótesis sobre centralismo predice aumento *entre* la capital y las provincias; una hipótesis étnica, *entre* grupos definidos por origen. Con un Gini nacional, las tres son indistinguibles.
+Para preguntas cliodinámicas esta identidad es valiosa. Una hipótesis sobre competencia entre élites predice aumento de la desigualdad *dentro* del tramo superior; una hipótesis sobre centralismo predice aumento *entre* la capital y las provincias; una hipótesis étnica, *entre* grupos definidos por origen. Con un Gini nacional, las tres son indistinguibles: todas harían subir el mismo número.
 
 El índice de Atkinson hace explícito el juicio normativo. Para un parámetro de aversión $\varepsilon > 0$, $\varepsilon \neq 1$,
 
@@ -158,7 +158,7 @@ $$
 A_\varepsilon = 1 - \frac{1}{\mu}\left(\frac{1}{n}\sum_i x_i^{1-\varepsilon}\right)^{1/(1-\varepsilon)},
 $$
 
-y para $\varepsilon = 1$ es uno menos el cociente entre la media geométrica y la aritmética. Su lectura es elegante: un $A = 0{,}30$ significa que un ingreso total 30 % menor, repartido por igual, produciría el mismo bienestar social que la distribución actual, **dado ese $\varepsilon$**. Con $\varepsilon$ bajo, la medida atiende sobre todo a la parte alta; con $\varepsilon$ alto, se vuelve muy sensible a lo que ocurre en la base. Calcular $A$ con dos o tres valores del parámetro es una forma económica de detectar cruces.
+y para $\varepsilon = 1$ es uno menos el cociente entre la media geométrica y la aritmética. Su lectura es elegante. Un $A = 0{,}30$ significa que un ingreso total 30 % menor, repartido por igual, produciría el mismo bienestar social que la distribución actual, **dado ese $\varepsilon$**. Con $\varepsilon$ bajo, la medida atiende sobre todo a la parte alta; con $\varepsilon$ alto, se vuelve muy sensible a lo que ocurre en la base. Calcular $A$ con dos o tres valores del parámetro es una forma económica de detectar cruces.
 
 Existe además toda una familia de medidas de concentración aplicables a totales que no son ingresos personales. El índice de Herfindahl, $H = \sum_i p_i^2$, tiene una traducción intuitiva: $1/H$ es el «número efectivo» de unidades. Si tres familias controlan el 60 %, el 30 % y el 10 % de los asientos de un cabildo, $H = 0{,}46$ y el cabildo se comporta, en ese sentido, como uno de poco más de dos familias iguales.
 
@@ -176,7 +176,7 @@ El cuarto es **la reconstrucción por tablas sociales**. Cuando no hay microdato
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C017](../../assets/diagramas/clases/C017-ejemplo.svg)
+![Tres franjas con el ingreso de diez hogares: en 1875 el más rico recibe 60 % (Gini 0,611), en 1975 recibe 32 % (Gini 0,378) y, si ese hogar declaró un tercio de lo que ganaba, recibe 59 % (Gini 0,582).](../../assets/diagramas/clases/C017-ejemplo.svg)
 
 Calculemos a mano la desigualdad de Puerto Ejemplo en 1875 y 1975 con los diez hogares **ficticios** del caso de apertura.
 
@@ -270,17 +270,13 @@ El último bloque es el central. El Gini y el Atkinson con aversión baja señal
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene sin reservas** la parte axiomática: la equivalencia entre las fórmulas del Gini, la descomposición del Theil, la dependencia del Atkinson respecto de $\varepsilon$ y el teorema según el cual la dominancia de Lorenz induce el mismo orden en toda medida que cumpla los axiomas estándar (Cowell, 2011).
+La parte axiomática es sólida y no depende de ningún dato: la equivalencia entre las fórmulas del Gini, la descomposición del Theil, la dependencia del Atkinson respecto de $\varepsilon$ y el teorema según el cual la dominancia de Lorenz induce el mismo orden en toda medida que cumpla los axiomas estándar (Cowell, 2011).
 
-**Sostiene con firmeza** que la medición de la cima es decisiva para los niveles y a veces para las tendencias. La comparación entre encuestas y registros tributarios lo muestra para Chile (Flores et al., 2020), y el problema es general.
+En cuanto a los datos, hay bastante certeza de que la medición de la cima es decisiva para los niveles y, a veces, para las tendencias. La comparación entre encuestas y registros tributarios lo muestra para Chile (Flores et al., 2020), y el problema es general. Con un poco más de cautela se acepta un conjunto de tendencias preindustriales, como el aumento secular de la concentración de la riqueza en varias regiones europeas entre finales de la Edad Media y el siglo XIX, interrumpido con fuerza por la Peste Negra. Las fuentes fiscales en que eso descansa son desiguales en cobertura y territorio, y la generalización fuera de Europa es más débil (Alfani, 2021).
 
-**Sostiene moderadamente** un conjunto de tendencias preindustriales, como el aumento secular de la concentración de la riqueza en varias regiones europeas entre finales de la Edad Media y el siglo XIX, interrumpido con fuerza por la Peste Negra. Las fuentes fiscales en que descansa son desiguales en cobertura y territorio, y la generalización fuera de Europa es más débil (Alfani, 2021).
+Donde hay disputa abierta es en qué explica las grandes compresiones de la desigualdad. Scheidel sostiene que, históricamente, las reducciones sustanciales se han asociado sobre todo a guerra de movilización masiva, revolución, colapso estatal y pandemias (Scheidel, 2017). Sus críticos responden que la tesis puede subestimar reformas pacíficas y episodios redistributivos, y que la definición de qué cuenta como reducción «sustancial» ya es parte del argumento. También se discute la comparabilidad de las tablas sociales entre sociedades y cómo interpretar el cociente entre desigualdad observada y máxima posible.
 
-**Es materia de debate** qué explica las grandes compresiones. Scheidel sostiene que, históricamente, las reducciones sustanciales se han asociado sobre todo a guerra de movilización masiva, revolución, colapso estatal y pandemias (Scheidel, 2017). Sus críticos responden que la tesis puede subestimar reformas pacíficas y episodios redistributivos, y que la definición de qué cuenta como reducción «sustancial» hace parte del trabajo. También se discute la comparabilidad de tablas sociales entre sociedades y la interpretación del cociente entre desigualdad observada y máxima posible.
-
-**No sostiene** que un Gini alto prediga por sí mismo conflicto o inestabilidad. La relación empírica entre desigualdad individual y conflicto civil ha resultado esquiva, y hay teorías que ponen el peso en desigualdades entre grupos movilizables, en expectativas frustradas o en la competencia dentro de la élite. Pasar de un coeficiente a una revuelta exige un mecanismo, tema de [C044](../B08-teoria-estructural-demografica/C044-potencial-de-movilizacion-popular.md), [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md) y [C104](../B14-guerra-revolucion-y-colapso/C104-guerras-civiles.md).
-
-**No sostiene** ninguna lectura de bienestar a partir del Gini solo. Una sociedad en la que todos se empobrecen a la mitad conserva su Gini intacto. Una sociedad en la que todos mejoran y los ricos mejoran más lo ve subir. La desigualdad relativa y el nivel de vida son dos variables, y un informe que entregue la primera debe entregar también la segunda.
+Y hay conclusiones que la evidencia no autoriza. Un Gini alto no predice por sí mismo conflicto o inestabilidad: la relación empírica entre desigualdad individual y conflicto civil ha resultado esquiva, y hay teorías que ponen el peso en desigualdades entre grupos movilizables, en expectativas frustradas o en la competencia dentro de la élite. Pasar de un coeficiente a una revuelta exige un mecanismo, tema de [C044](../B08-teoria-estructural-demografica/C044-potencial-de-movilizacion-popular.md), [C045](../B08-teoria-estructural-demografica/C045-sobreproduccion-de-elites.md) y [C104](../B14-guerra-revolucion-y-colapso/C104-guerras-civiles.md). Tampoco se puede leer bienestar a partir del Gini solo: una sociedad en la que todos se empobrecen a la mitad conserva su Gini intacto, y una en la que todos mejoran, pero los ricos más, lo ve subir. La desigualdad relativa y el nivel de vida son dos variables, y un informe que entregue la primera debería entregar también la segunda.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -292,7 +288,7 @@ Para el último medio siglo, la combinación de encuestas, cuentas nacionales y 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la biografía de un Gini.** Cada pareja toma una cifra histórica de desigualdad publicada, para Chile u otro lugar, y reconstruye su procedencia: concepto medido, unidad, fuente primaria, cobertura de base y cima, supuestos de imputación y fórmula. Después calcula dos cotas con supuestos declarados: qué valor tendría si la cima estuviera subregistrada en un factor dos y qué valor tendría si se añadiera un 20 % de población ausente con un ingreso igual al mínimo observado. El producto es una ficha de dos páginas con una frase final del tipo «esta cifra autoriza a decir que…, y no autoriza a decir que…».
+**Taller: la biografía de un Gini.** Toma una cifra histórica de desigualdad publicada, para Chile u otro lugar, y reconstruye su procedencia: concepto medido, unidad, fuente primaria, cobertura de base y cima, supuestos de imputación y fórmula. Después calcula dos cotas con supuestos declarados: qué valor tendría si la cima estuviera subregistrada en un factor dos y qué valor tendría si se añadiera un 20 % de población ausente con un ingreso igual al mínimo observado. El producto es una ficha de dos páginas con una frase final del tipo «esta cifra autoriza a decir que…, y no autoriza a decir que…». Si lo haces con otra persona, comparen qué supuestos eligió cada una para las cotas y cuánto cambió el resultado.
 
 **Ejercicio 1 (básico).** Calcula el Gini de tres aldeas ficticias con ingresos (5, 5, 5), (0, 0, 15) y (10, 10, 30). Explica por qué el de la segunda no es 1.
 
@@ -341,21 +337,21 @@ Cuando a una población con Gini $G_c$ se le añade una fracción $z$ de unidade
 
 ## ⚠️ Errores frecuentes
 
-**Comparar Ginis de conceptos distintos.** Un Gini de riqueza de 0,75 y uno de ingreso de 0,50 no indican que la primera sociedad sea más desigual que la segunda. La riqueza está casi siempre más concentrada.
+**Comparar Ginis de conceptos distintos.** Un Gini de riqueza de 0,75 y uno de ingreso de 0,50 no dicen que la primera sociedad sea más desigual que la segunda: la riqueza casi siempre está más concentrada que el ingreso.
 
-**Promediar Ginis.** El Gini de un país no es el promedio de los Ginis de sus provincias, porque falta la desigualdad entre provincias. Si se quiere sumar componentes, se usa una medida descomponible.
+**Promediar Ginis.** El Gini de un país no es el promedio de los Ginis de sus provincias, porque falta la desigualdad entre provincias. Si lo que quieres es sumar componentes, usa una medida descomponible.
 
-**Ignorar quién falta.** El Gini de un padrón de contribuyentes, rotulado como Gini de la ciudad, es probablemente el error más frecuente en historia cuantitativa de la desigualdad.
+**Ignorar quién falta.** Presentar el Gini de un padrón de contribuyentes como el Gini de la ciudad es probablemente el error más frecuente en la historia cuantitativa de la desigualdad.
 
-**Calcular sobre tramos agrupados sin advertirlo.** Aplicar la fórmula a cinco quintiles medios elimina la desigualdad interna de cada quintil y sesga el resultado hacia abajo.
+**Calcular sobre tramos agrupados sin avisarlo.** Aplicar la fórmula a cinco quintiles medios borra la desigualdad interna de cada quintil y sesga el resultado hacia abajo.
 
-**Leer estabilidad del Gini como estabilidad del reparto.** La cima puede ganar a costa del medio mientras la base mejora, con un Gini casi constante. Conviene acompañarlo siempre de dos o tres participaciones.
+**Leer estabilidad del Gini como estabilidad del reparto.** La cima puede ganar a costa del medio mientras la base mejora, con un Gini casi constante. Acompáñalo siempre de dos o tres participaciones.
 
 **Inferir causalidad política desde la medida.** Que la desigualdad medida subiera antes de una crisis es compatible con que ambas respondieran a un tercer proceso, como una guerra o un auge exportador.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Prueba a explicarle a alguien, con papel y lápiz, cómo se dibuja la curva de Lorenz de diez sueldos inventados, y después responde por escrito:
 
 1. ¿Qué representa el punto $L(0{,}5) = 0{,}135$ de una curva de Lorenz?
 2. ¿Por qué la no existencia de cruce entre dos curvas es más informativa que un índice?
@@ -364,7 +360,7 @@ Responde por escrito, sin consultar la clase:
 5. ¿En qué dirección sesga el Gini la omisión de hogares muy ricos? ¿Y la omisión de hogares muy pobres?
 6. Redacta en tres frases qué puede afirmar y qué no puede afirmar el historiador del caso de apertura.
 
-La ficha del taller se evalúa con esta rúbrica:
+Para valorar la ficha del taller puedes usar esta rúbrica:
 
 | Criterio | Peso | Insuficiente | Logrado | Destacado |
 |---|---|---|---|---|

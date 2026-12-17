@@ -11,7 +11,7 @@
 > **Bloque:** [B03 · Matemáticas para sistemas sociales](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — la representación matricial y las medidas de centralidad son técnicas formales establecidas; interpretar una posición en una red histórica reconstruida como poder, influencia o vulnerabilidad requiere supuestos adicionales.
 
-![Mapa de la clase C018](../../assets/diagramas/clases/C018.svg)
+![Tres escenas en fila: un libro de matrimonios con siete bodas, la matriz de seis por seis con unos donde hubo boda y la red resultante, dos triángulos unidos por un solo lazo.](../../assets/diagramas/clases/C018.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -46,11 +46,11 @@ Antes de seguir, escribe tu respuesta a tres preguntas. ¿Cometió la tesista un
 
 ## 🎯 Propósito
 
-Hasta aquí el bloque ha medido atributos: cuánta gente, a qué ritmo, con qué ingreso. Pero mucho de lo que interesa a la historia social está **entre** las unidades: quién se casa con quién, quién le debe a quién, qué puerto comercia con cuál, qué oficial sirvió bajo qué general. Dos ciudades con la misma población y la misma distribución de la riqueza pueden tener élites radicalmente distintas si en una todas las familias ricas están emparentadas y en la otra forman dos bandos que solo se tocan en un punto.
+Lo que le pasó a la tesista es un caso extremo de algo que ocurre todo el tiempo en el trabajo con fuentes: una frase sobre «quién era el centro» descansa sobre un cálculo, y el cálculo descansa sobre lo que se alcanzó a documentar. Hasta aquí el bloque midió atributos: cuánta gente, a qué ritmo, con qué ingreso. Pero buena parte de lo que importa a la historia social ocurre **entre** las unidades: quién se casa con quién, quién le debe a quién, qué puerto comercia con cuál, qué oficial sirvió bajo qué general. Dos ciudades con la misma población y la misma distribución de la riqueza pueden tener élites radicalmente distintas si en una todas las familias ricas están emparentadas y en la otra forman dos bandos que solo se tocan en un punto.
 
-Esta clase habilita la decisión de **cuándo representar un problema histórico como red y qué se puede leer en ella**. Aprenderás a pasar de una lista de vínculos documentados a una matriz, a calcular sobre esa matriz caminos, grados y tres o cuatro nociones distintas de centralidad, y a traducir cada cálculo de vuelta a una frase sobre personas. Sobre todo aprenderás a preguntar qué ocurre con esa frase cuando falta un vínculo, porque en una red histórica siempre faltan.
+Vas a aprender a pasar de una lista de vínculos documentados a una matriz, a calcular sobre ella caminos, grados y tres o cuatro nociones distintas de centralidad, y a traducir cada cálculo de vuelta a una frase sobre personas. Y, sobre todo, a preguntar qué le pasa a esa frase cuando falta un vínculo, porque en una red histórica siempre faltan.
 
-Al terminar deberías poder leer la afirmación «esta familia era el intermediario central de la élite» y saber qué cálculo la sostiene, qué tipo de vínculo se contó, qué flujo se supone que circulaba por él y cuántos documentos perdidos bastarían para que fuera falsa. La difusión por redes y sus modelos dinámicos quedan para [C056](../B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md); aquí construimos el instrumental estático y el álgebra mínima, que además se reutiliza en [C076](../B03-matematicas-para-sistemas-sociales/C076-procesos-estocasticos-y-cadenas-de-markov.md).
+Al terminar, la afirmación «esta familia era el intermediario central de la élite» te va a mover a averiguar qué cálculo la sostiene, qué tipo de vínculo se contó, qué se supone que circulaba por él y cuántos documentos perdidos bastarían para que fuera falsa. La difusión por redes y sus modelos dinámicos quedan para [C056](../B10-agentes-redes-e-inteligencia-artificial/C056-redes-y-difusion.md); aquí construimos el instrumental estático y el álgebra mínima, que además se reutiliza en [C076](../B03-matematicas-para-sistemas-sociales/C076-procesos-estocasticos-y-cadenas-de-markov.md).
 
 ## 📋 Resultados de aprendizaje
 
@@ -68,23 +68,23 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Matriz de adyacencia.** Una tabla cuadrada $A$ con una fila y una columna por nodo, en la que $a_{ij}$ registra el vínculo de $i$ hacia $j$. *Definición operacional:* en una red simple, $a_{ij} = 1$ si hay vínculo y $0$ si no; si el vínculo no tiene dirección, la matriz es simétrica; si tiene intensidad, las entradas pueden ser pesos. *Contraejemplo:* una tabla de familias por cargos ocupados no es una matriz de adyacencia, porque filas y columnas son cosas distintas; es una matriz de afiliación.
+**Matriz de adyacencia.** Es la libreta de contactos de una red convertida en tabla: una fila y una columna por nodo (familia, puerto, persona), y en el cruce de la fila $i$ con la columna $j$ el valor $a_{ij}$ dice si hay vínculo de $i$ hacia $j$. En una red simple se anota 1 si lo hay y 0 si no; si el vínculo no tiene dirección, la tabla sale simétrica; si tiene intensidad, se pueden usar pesos. Una tabla de familias por cargos ocupados no es una matriz de adyacencia, porque sus filas y columnas son cosas distintas (se llama matriz de afiliación, y la verás más abajo).
 
-**Camino y distancia.** Un camino es una sucesión de vínculos que conduce de un nodo a otro sin repetir nodos; la distancia es el número de vínculos del camino más corto. *Definición operacional:* se calcula por búsqueda en anchura, explorando primero los vecinos, después los vecinos de los vecinos, y así sucesivamente. *Contraejemplo:* la distancia geográfica entre las casas de dos familias no es su distancia en la red; pueden ser vecinas de calle y no tener camino alguno que las una.
+**Camino y distancia.** Un camino es una sucesión de vínculos que lleva de un nodo a otro sin repetir nodos, como ir de una casa a otra pasando por conocidos. La distancia es el número de vínculos del camino más corto, y se encuentra explorando primero los vecinos, después los vecinos de los vecinos, y así sucesivamente (lo que en informática se llama búsqueda en anchura). No hay que confundirla con la distancia geográfica: dos familias pueden ser vecinas de calle y no tener camino alguno que las una en la red.
 
-**Grado.** El número de vínculos de un nodo. *Definición operacional:* la suma de su fila en $A$; en redes dirigidas se distinguen grado de salida (suma de la fila) y de entrada (suma de la columna). *Contraejemplo:* el número de matrimonios celebrados por una familia no es su grado si varios fueron con la misma familia y la red es binaria; para eso se necesita una red con pesos.
+**Grado.** Es simplemente el número de contactos de un nodo: la suma de su fila en la matriz. En redes dirigidas se separan el grado de salida (cuántos vínculos parten de él, suma de la fila) y el de entrada (cuántos llegan, suma de la columna). Ojo con el matrimonio repetido: si una familia celebró varios matrimonios con la misma familia y la red es binaria, el grado cuenta una sola vez a esa familia; para contar los matrimonios hace falta una red con pesos.
 
-**Intermediación.** La frecuencia con que un nodo se encuentra en los caminos más cortos entre otros dos. *Definición operacional:* para cada par de nodos distintos de $v$, se toma la fracción de sus caminos más cortos que pasan por $v$, y se suman esas fracciones. *Contraejemplo:* un notario que redactó contratos para todas las familias puede haber sido un intermediario histórico decisivo y tener intermediación cero en la red de matrimonios, simplemente porque no está en ella.
+**Intermediación.** Mide cuánto está un nodo «en el medio»: la frecuencia con que aparece en los caminos más cortos entre otros dos. Para cada par de nodos distintos de $v$ se toma la fracción de sus caminos más cortos que pasan por $v$, y se suman esas fracciones. Cuidado con lo que la medida no ve: un notario que redactó contratos para todas las familias pudo ser un intermediario histórico decisivo y tener intermediación cero en la red de matrimonios, simplemente porque no está en ella.
 
-**Cercanía.** Una medida de lo corta que es la distancia típica de un nodo a todos los demás. *Definición operacional:* en una red conexa de $n$ nodos, $(n-1)$ dividido por la suma de distancias desde el nodo al resto. *Contraejemplo:* en una red partida en dos componentes la fórmula no está definida, porque algunas distancias son infinitas; calcularla ignorando esos pares premia a quien vive en un componente diminuto.
+**Cercanía.** Dice qué tan corta es, en promedio, la distancia de un nodo a todos los demás, o sea, qué tan rápido le llega lo que circula. En una red conexa de $n$ nodos se calcula como $(n-1)$ dividido por la suma de las distancias desde el nodo al resto. Si la red está partida en dos componentes, algunas distancias son infinitas y la fórmula no está definida: calcularla ignorando esos pares premiaría a quien vive en un componente diminuto.
 
-**Puente.** Un vínculo cuya eliminación aumenta el número de componentes de la red. *Definición operacional:* se borra el vínculo y se comprueba si sus dos extremos siguen conectados por algún otro camino. *Contraejemplo:* un vínculo entre dos familias muy importantes no es un puente si existe cualquier ruta alternativa, por larga que sea.
+**Puente.** Es un vínculo cuya eliminación parte la red en más pedazos: la única pasarela entre dos orillas. Se comprueba borrándolo y mirando si sus dos extremos siguen conectados por algún otro camino. Un vínculo entre dos familias muy importantes no es un puente si existe cualquier ruta alternativa, por larga que sea.
 
 ## 📖 Desarrollo
 
 ### Origen intelectual: de los sociogramas a la historia
 
-La idea de dibujar relaciones y después calcular sobre el dibujo se consolidó en la sociometría de los años treinta, en la antropología social británica y en la sociología matemática de la posguerra. El manual de Stanley Wasserman y Katherine Faust fijó buena parte del vocabulario técnico que todavía se usa (Wasserman y Faust, 1994), y la obra posterior de Mark Newman integra esa tradición con la física y la informática de redes (Newman, 2010).
+La idea de dibujar relaciones y después calcular sobre el dibujo se consolidó en la sociometría de los años treinta (el estudio cuantitativo de las relaciones entre personas dentro de un grupo), en la antropología social británica y en la sociología matemática de la posguerra. El manual de Stanley Wasserman y Katherine Faust fijó buena parte del vocabulario técnico que todavía se usa (Wasserman y Faust, 1994), y la obra posterior de Mark Newman integra esa tradición con la física y la informática de redes (Newman, 2010).
 
 Dos resultados de esa historia son especialmente fértiles para el historiador. El primero es el argumento de Mark Granovetter sobre la fuerza de los vínculos débiles: los lazos poco intensos, con conocidos, tienen más probabilidad de conectar círculos que de otro modo estarían separados y, por tanto, de transportar información nueva (Granovetter, 1973). Es un argumento sobre estructura que invierte una intuición, y explica por qué una fuente que solo registra los vínculos fuertes puede perder precisamente los puentes.
 
@@ -109,33 +109,33 @@ $$
 
 La diagonal es cero porque una familia no se cuenta como aliada de sí misma, y la matriz es simétrica porque el matrimonio, tal como lo hemos codificado, une en ambos sentidos. Esa segunda frase contiene ya una decisión: si nos interesara quién entregaba hijas a quién, con la dote que ello implica, la red sería dirigida.
 
-El producto de matrices tiene aquí un significado concreto. La entrada $(i,j)$ de $A^2$ es
+Multiplicar una matriz por sí misma tiene aquí un significado concreto. Para obtener la entrada $(i,j)$ del producto se recorre la fila $i$ y la columna $j$ a la vez, se multiplican los valores que van quedando frente a frente y se suman. Es decir, la entrada $(i,j)$ de $A^2$ es
 
 $$
 (A^2)_{ij} = \sum_{k} a_{ik}a_{kj},
 $$
 
-y cada sumando vale 1 exactamente cuando $k$ está vinculado con $i$ y con $j$. Por tanto, **$(A^2)_{ij}$ cuenta los recorridos de dos pasos entre $i$ y $j$**, es decir, los aliados comunes. Entre Arce y Brito hay uno, Cano. Entre Arce y Dávila hay uno, también Cano. Entre Arce y Escala no hay ninguno. En la diagonal, $(A^2)_{ii}$ es el grado de $i$: ir a un aliado y volver.
+y cada sumando $a_{ik}a_{kj}$ vale 1 exactamente cuando $k$ está vinculado con $i$ y con $j$ (y 0 en cualquier otro caso). Por tanto, **$(A^2)_{ij}$ cuenta los recorridos de dos pasos entre $i$ y $j$**, es decir, los aliados comunes. Entre Arce y Brito hay uno, Cano. Entre Arce y Dávila hay uno, también Cano. Entre Arce y Escala no hay ninguno. En la diagonal, $(A^2)_{ii}$ es el grado de $i$: ir a un aliado y volver.
 
 La regla se generaliza: $(A^m)_{ij}$ cuenta los recorridos de $m$ pasos, con posibles repeticiones de nodos. Elevar una matriz a potencias es preguntar qué alcanza qué y por cuántas vías. Este mismo mecanismo, con probabilidades en lugar de unos, es el que hará funcionar las cadenas de Markov en [C076](../B03-matematicas-para-sistemas-sociales/C076-procesos-estocasticos-y-cadenas-de-markov.md).
 
 ```mermaid
 flowchart TD
-    A[Documentos: partidas, contratos, actas] --> B[Regla de codificacion del vinculo]
-    B --> C[Lista de aristas con fuente y fecha]
-    C --> D[Matriz de adyacencia]
-    D --> E[Grado y caminos]
-    E --> F[Centralidades]
-    F --> G{Que circula por la red}
-    G -->|Favores directos| H[Grado]
-    G -->|Informacion urgente| I[Cercania]
-    G -->|Acceso controlable| J[Intermediacion]
-    G -->|Prestigio por asociacion| K[Centralidad de vector propio]
-    H --> L[Prueba: anadir o quitar un vinculo]
+    A["Documentos: partidas, contratos, actas"] --> B["Regla de codificación del vínculo"]
+    B --> C["Lista de aristas con fuente y fecha"]
+    C --> D["Matriz de adyacencia"]
+    D --> E["Grado y caminos"]
+    E --> F["Centralidades"]
+    F --> G{"¿Qué circula por la red?"}
+    G -->|"Favores directos"| H["Grado"]
+    G -->|"Información urgente"| I["Cercanía"]
+    G -->|"Acceso controlable"| J["Intermediación"]
+    G -->|"Prestigio por asociación"| K["Centralidad de vector propio"]
+    H --> L["Prueba: añadir o quitar un vínculo"]
     I --> L
     J --> L
     K --> L
-    L --> M[Frase historica con alcance declarado]
+    L --> M["Frase histórica con alcance declarado"]
 ```
 
 El rombo del centro es el paso que más a menudo se salta. No hay una centralidad por defecto. La medida se elige después de decir qué se supone que viaja por los vínculos.
@@ -156,7 +156,7 @@ $$
 
 donde $\sigma_{st}$ es el número de caminos más cortos entre $s$ y $t$ y $\sigma_{st}(v)$ el número de ellos que pasan por $v$. Es adecuada si ocupar el paso permite cobrar, demorar o filtrar lo que circula.
 
-La **centralidad de vector propio** responde a la cuarta: la importancia $c_i$ de un nodo es proporcional a la suma de las importancias de sus vecinos, $\lambda c_i = \sum_j a_{ij}c_j$, o en forma matricial $Ac = \lambda c$. Parece circular y se resuelve por iteración: se parte de valores iguales, se aplica la matriz, se reescala y se repite hasta que los valores se estabilizan. Phillip Bonacich estudió esta familia y mostró un punto de gran interés histórico: en relaciones de negociación, estar conectado con actores **débiles**, que no tienen otras opciones, puede dar más poder que estar conectado con actores fuertes, y la medida puede parametrizarse para reflejar ambos casos (Bonacich, 1987).
+La **centralidad de vector propio** responde a la cuarta, la de estar conectado con quienes están bien conectados: la importancia $c_i$ de un nodo es proporcional a la suma de las importancias de sus vecinos, $\lambda c_i = \sum_j a_{ij}c_j$, o en forma matricial $Ac = \lambda c$ (en álgebra lineal, $c$ se llama vector propio y $\lambda$ valor propio; no necesitas más que esa idea). Parece circular, porque mi importancia depende de la tuya y la tuya de la mía, y se resuelve por iteración: se parte de valores iguales, se aplica la matriz, se reescala y se repite hasta que los valores se estabilizan. Phillip Bonacich estudió esta familia y mostró un punto de gran interés histórico: en relaciones de negociación, estar conectado con actores **débiles**, que no tienen otras opciones, puede dar más poder que estar conectado con actores fuertes, y la medida puede parametrizarse para reflejar ambos casos (Bonacich, 1987).
 
 Stephen Borgatti generalizó la advertencia: cada índice de centralidad contiene supuestos implícitos sobre cómo fluye aquello que fluye, si lo hace solo por caminos mínimos, si se copia o se traslada, si puede pasar dos veces por el mismo sitio. Aplicar intermediación a un rumor, que no viaja por rutas óptimas ni se agota al transmitirse, puede dar resultados sin sentido (Borgatti, 2005). Para el historiador, la regla operativa es escribir una frase del tipo «supongo que por estos vínculos circula X de la manera Y» antes de calcular nada.
 
@@ -164,7 +164,7 @@ Stephen Borgatti generalizó la advertencia: cada índice de centralidad contien
 
 Muchas fuentes históricas no registran vínculos entre personas, sino **pertenencias**: quién integraba el directorio de un banco, quién firmó un acta, quién era socio de un club. Eso produce una matriz rectangular $B$, con personas en las filas y organizaciones en las columnas.
 
-Ronald Breiger mostró que de esa matriz salen dos redes a la vez (Breiger, 1974). El producto $BB^{\top}$, donde $B^{\top}$ es la traspuesta, da una red entre personas en la que la entrada $(i,j)$ cuenta cuántas organizaciones comparten $i$ y $j$. El producto $B^{\top}B$ da una red entre organizaciones en la que cada entrada cuenta cuántos miembros comparten. Personas unidas por grupos y grupos unidos por personas son dos proyecciones del mismo dato.
+Ronald Breiger mostró que de esa matriz salen dos redes a la vez (Breiger, 1974). El producto $BB^{\top}$, donde $B^{\top}$ es la traspuesta (la misma tabla con filas y columnas intercambiadas), da una red entre personas en la que la entrada $(i,j)$ cuenta cuántas organizaciones comparten $i$ y $j$. El producto $B^{\top}B$ da una red entre organizaciones en la que cada entrada cuenta cuántos miembros comparten. Personas unidas por grupos y grupos unidos por personas son dos proyecciones del mismo dato.
 
 La proyección es útil y engañosa. Un club con cuarenta socios genera 780 pares «vinculados», aunque la mayoría de esos señores no se dirigiera la palabra. Un solo registro de una organización grande puede dominar la densidad de toda la red. Las precauciones habituales son ponderar cada copertenencia por el inverso del tamaño de la organización, separar por tipo de organización y conservar siempre la matriz original.
 
@@ -186,7 +186,7 @@ De los tres se sigue una práctica mínima. Cada vínculo lleva fuente y fecha. 
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C018](../../assets/diagramas/clases/C018-ejemplo.svg)
+![Dos versiones de la red de seis familias, con círculos de tamaño proporcional a la intermediación: con siete bodas Cano y Dávila valen 6; con una octava boda entre Arce y Fuentealba, Arce, Cano, Dávila y Fuentealba valen 2.](../../assets/diagramas/clases/C018-ejemplo.svg)
 
 Calculemos a mano la intermediación en la red **ficticia** de Puerto Ejemplo, antes y después del expediente de la capilla. Abreviamos las familias por su inicial.
 
@@ -297,17 +297,13 @@ El vector propio se calcula sumando en cada iteración el valor propio anterior 
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene sin reservas** la parte formal: que las potencias de la matriz de adyacencia cuentan recorridos, que las medidas descritas calculan lo que sus definiciones dicen y que la eliminación de un puente desconecta la red.
+La parte formal no se discute: las potencias de la matriz de adyacencia cuentan recorridos, las medidas descritas calculan lo que sus definiciones dicen y la eliminación de un puente desconecta la red.
 
-**Sostiene con firmeza** que las medidas estructurales son sensibles a datos faltantes y a la definición de la frontera de la red, con distorsiones que dependen del mecanismo de omisión (Kossinets, 2006). Para fuentes históricas, donde la omisión casi nunca es aleatoria, esta es la advertencia principal.
+También hay bastante firmeza en que las medidas estructurales son sensibles a datos faltantes y a cómo se defina la frontera de la red, con distorsiones que dependen del mecanismo de omisión (Kossinets, 2006). Para fuentes históricas, donde la omisión casi nunca es aleatoria, esta es la advertencia principal. Un paso más allá, las explicaciones históricas basadas en posición de red resultan convincentes cuando se apoyan en varios tipos de vínculo, en cronología y en evidencia cualitativa sobre cómo se usaban esos vínculos: el análisis de los Medici es persuasivo porque combina las tres cosas (Padgett y Ansell, 1993). La tesis de los vínculos débiles tiene un apoyo empírico amplio en contextos contemporáneos (Granovetter, 1973), pero trasladarla a sociedades con parentesco corporativo, donde un matrimonio puede ser a la vez un lazo fuerte y el único puente, requiere argumento propio.
 
-**Sostiene moderadamente** explicaciones históricas basadas en posición de red cuando se apoyan en varios tipos de vínculo, en cronología y en evidencia cualitativa sobre el uso de esos vínculos. El análisis de los Medici es persuasivo porque combina esas tres cosas (Padgett y Ansell, 1993). La tesis de los vínculos débiles cuenta con un apoyo empírico amplio en contextos contemporáneos (Granovetter, 1973), pero su traslado a sociedades con parentesco corporativo, donde un matrimonio puede ser a la vez un lazo fuerte y el único puente, requiere argumento propio.
+Hay una discusión abierta sobre la dirección causal entre posición y resultado. Una lectura estructuralista sostiene que ocupar un lugar de intermediación genera poder. La réplica es que los actores que ya eran poderosos por otras razones atraen los vínculos que después los hacen parecer centrales, de modo que la centralidad sería en parte consecuencia. Con una red observada en un solo corte temporal, ambas historias producen el mismo dibujo; separarlas exige redes fechadas o variación externa en la formación de vínculos.
 
-**Es materia de debate** la dirección causal entre posición y resultado. Una lectura estructuralista sostiene que ocupar un lugar de intermediación genera poder. La réplica es que los actores que ya eran poderosos por otras razones atraen los vínculos que después los hacen parecer centrales, de modo que la centralidad sería en parte consecuencia. Con una red observada en un solo corte temporal ambas historias producen el mismo dibujo. Separarlas exige redes fechadas o variación externa en la formación de vínculos.
-
-**No sostiene** la equivalencia entre centralidad y poder. Un nodo muy central puede estar sobrecargado de obligaciones, ser rehén de dos bandos o ser simplemente el mejor documentado. Bonacich muestra que incluso dentro del formalismo la relación entre estar bien conectado y tener poder de negociación puede invertirse (Bonacich, 1987).
-
-**No sostiene** predicciones de colapso por eliminación de nodos. Borrar a Cano de la matriz es una operación algebraica. Cuando muere una matriarca, las familias reaccionan: conciertan otro matrimonio, buscan un socio, litigan o se apoyan en alguien que no figuraba en la red. La pregunta contrafactual sobre qué habría ocurrido sin un actor necesita un modelo de recomposición que la matriz estática no contiene.
+Lo que la evidencia no autoriza es identificar centralidad con poder: un nodo muy central puede estar sobrecargado de obligaciones, ser rehén de dos bandos o ser simplemente el mejor documentado. Bonacich muestra que incluso dentro del formalismo la relación entre estar bien conectado y tener poder de negociación puede invertirse (Bonacich, 1987). Tampoco autoriza a predecir colapsos por eliminación de nodos. Borrar a Cano de la matriz es una operación algebraica; cuando muere una matriarca, las familias reaccionan: conciertan otro matrimonio, buscan un socio, litigan o se apoyan en alguien que no figuraba en la red. La pregunta contrafactual sobre qué habría ocurrido sin un actor necesita un modelo de recomposición que la matriz estática no contiene.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -319,7 +315,7 @@ Hay además dos dificultades técnicas muy locales. La primera es onomástica: c
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): de la fuente a la matriz.** Cada grupo elige una fuente pública con vínculos entre al menos ocho actores: firmantes de actas fundacionales, socios de una compañía, coautores de un periódico, embajadas entre ciudades en una crónica. Debe producir: (1) una regla de codificación de media página que otro grupo pueda aplicar; (2) la lista de aristas con fuente por arista; (3) la matriz y el cálculo de grado e intermediación; (4) la frase sobre qué se supone que circula; (5) la prueba de sensibilidad con los tres vínculos faltantes más plausibles. Después intercambian la regla y la fuente con otro grupo, que codifica de cero. Se comparan ambas matrices y se discute cada celda en desacuerdo.
+**Taller: de la fuente a la matriz.** Elige una fuente pública con vínculos entre al menos ocho actores: firmantes de actas fundacionales, socios de una compañía, coautores de un periódico, embajadas entre ciudades en una crónica. Produce: (1) una regla de codificación de media página que otra persona pueda aplicar; (2) la lista de aristas con fuente por arista; (3) la matriz y el cálculo de grado e intermediación; (4) la frase sobre qué se supone que circula; (5) la prueba de sensibilidad con los tres vínculos faltantes más plausibles. Si lo haces solo, vuelve a codificar la fuente unos días después aplicando únicamente tu regla y compara las dos matrices: cada celda que cambió te indica una ambigüedad de la regla. Si lo haces con otras personas, intercambien regla y fuente y discutan cada celda en desacuerdo.
 
 **Ejercicio 1 (básico).** En una red dirigida ficticia de préstamos, Arce presta a Brito y a Cano, Brito presta a Cano y Cano no presta a nadie. Escribe la matriz con el orden A, B, C y calcula grados de entrada y de salida.
 
@@ -368,21 +364,21 @@ Los pares dentro de un mismo grupo están vinculados directamente y no usan inte
 
 ## ⚠️ Errores frecuentes
 
-**Elegir la centralidad por disponibilidad.** Calcular todas las que ofrece un programa y escribir sobre la que da el resultado más vistoso es ajustar la medida a la conclusión. Primero se dice qué circula.
+**Elegir la centralidad por disponibilidad.** Calcular todas las que ofrece un programa y escribir sobre la que da el resultado más vistoso es ajustar la medida a la conclusión. Primero se dice qué circula, después se calcula.
 
-**Leer el dibujo en lugar de la matriz.** Los algoritmos de disposición gráfica sitúan nodos en el plano por conveniencia visual. Que un nodo aparezca en el centro de la figura no es un resultado.
+**Leer el dibujo en lugar de la matriz.** Los programas que dibujan redes colocan los nodos por comodidad visual. Que un nodo aparezca en el centro de la figura no es un resultado.
 
-**Sumar vínculos heterogéneos.** Una arista que puede significar matrimonio, pleito o mención en una carta no significa nada. Cada tipo va en su capa.
+**Sumar vínculos heterogéneos.** Una arista que puede significar matrimonio, pleito o mención en una carta no significa nada. Cada tipo va en su propia capa.
 
-**Ignorar el tiempo.** Acumular vínculos de varias décadas crea caminos por los que nada pudo viajar, porque el primer tramo se había extinguido antes de que existiera el segundo.
+**Ignorar el tiempo.** Al acumular vínculos de varias décadas aparecen caminos por los que nada pudo viajar, porque el primer tramo se había extinguido antes de que existiera el segundo.
 
-**Tratar la falta de registro como falta de vínculo.** Es el error del caso de apertura. La celda con cero debe poder responder a la pregunta: ¿se buscó?
+**Tratar la falta de registro como falta de vínculo.** Es el error del caso de apertura. Cada celda con cero debería poder responder a la pregunta: ¿se buscó?
 
-**Comparar centralidades brutas entre redes de distinto tamaño.** Una intermediación de 6 es máxima en la red de seis familias e insignificante en una de doscientas. Para comparar hay que normalizar, por ejemplo por el número de pares posibles que no incluyen al nodo, y recordar que ni así se corrigen diferencias de cobertura.
+**Comparar centralidades brutas entre redes de distinto tamaño.** Una intermediación de 6 es la máxima en la red de seis familias e insignificante en una de doscientas. Para comparar hay que normalizar, por ejemplo por el número de pares posibles que no incluyen al nodo, y recordar que ni así se corrigen diferencias de cobertura.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Cuéntale la historia de la tesista a alguien en menos de un minuto y luego responde por escrito, sin releer:
 
 1. ¿Qué cuenta la entrada $(i,j)$ de $A^2$ y por qué?
 2. Da una pregunta histórica para la que el grado sea la medida adecuada y otra para la que lo sea la intermediación.
@@ -391,11 +387,11 @@ Responde por escrito, sin consultar la clase:
 5. ¿Qué señal, calculable antes del hallazgo, indicaba que la conclusión de la tesista era frágil?
 6. Reescribe la frase «la muerte de la matriarca Cano rompió el puente que sostenía la ciudad» de modo que sea defendible con la red de la catedral.
 
-El producto del taller se evalúa con esta rúbrica:
+Para valorar el producto del taller puedes usar esta rúbrica:
 
 | Criterio | Peso | Insuficiente | Logrado | Destacado |
 |---|---|---|---|---|
-| Regla de codificación | 25 % | Vínculo sin definir | Otro grupo puede aplicarla | El desacuerdo entre grupos se mide y se explica |
+| Regla de codificación | 25 % | Vínculo sin definir | Otra persona puede aplicarla | El desacuerdo entre codificaciones se mide y se explica |
 | Trazabilidad | 20 % | Aristas sin fuente | Fuente por arista | Distingue ausencia verificada de no buscada |
 | Cálculo | 20 % | Errores en caminos | Grado e intermediación correctos | Verificados a mano y por programa |
 | Elección de medida | 15 % | Sin justificación | Declara qué circula | Discute por qué otra medida sería inadecuada |

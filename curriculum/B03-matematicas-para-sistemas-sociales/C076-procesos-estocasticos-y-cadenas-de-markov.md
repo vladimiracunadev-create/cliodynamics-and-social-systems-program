@@ -11,7 +11,7 @@
 > **Bloque:** [B03 · Matemáticas para sistemas sociales](README.md) · **Nivel:** Intermedio-avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — la teoría de cadenas de Markov finitas es matemática establecida; que una secuencia histórica concreta cumpla la propiedad de Markov y sea homogénea en el tiempo es un supuesto empírico que suele fallar y debe contrastarse.
 
-![Mapa de la clase C076](../../assets/diagramas/clases/C076.svg)
+![Diagrama de tres estados de una ciudad: calma, tensión e intervención, unidos por flechas con la probabilidad de pasar de uno a otro en un año. No hay flecha directa de calma a intervención.](../../assets/diagramas/clases/C076.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -43,9 +43,9 @@ Antes de seguir, intenta responder la primera pregunta usando solo la tabla y el
 
 ## 🎯 Propósito
 
-Los modelos vistos hasta ahora en el bloque producen, dadas sus condiciones iniciales, una sola trayectoria. Pero muchas preguntas históricas tienen otra forma: si una ciudad está en calma este año, ¿qué probabilidad hay de que esté intervenida por el ejército dentro de cinco? Si un régimen es una dictadura, ¿cuánto suele tardar en dejar de serlo? Si un abuelo fue jornalero, ¿qué posiciones ocupan sus nietos? Son preguntas sobre **secuencias de estados con azar**, y la herramienta mínima para pensarlas es la cadena de Markov.
+El cónsul se equivocó porque leyó la tabla como una fotografía de lo que ocurrió, cuando una tabla de transiciones es, además, una máquina para calcular lo que podría ocurrir. Los modelos vistos hasta aquí en el bloque producen, dadas sus condiciones iniciales, una sola trayectoria. Pero muchas preguntas históricas tienen otra forma: si una ciudad está en calma este año, ¿qué probabilidad hay de que esté intervenida por el ejército dentro de cinco? Si un régimen es una dictadura, ¿cuánto suele tardar en dejar de serlo? Si un abuelo fue jornalero, ¿qué posiciones ocupan sus nietos? Son preguntas sobre **secuencias de estados con azar**, y la herramienta mínima para pensarlas es la cadena de Markov.
 
-Esta clase cierra el bloque reuniendo casi todo lo anterior: las proporciones de [C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md), la composición de tasas de [C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md), los equilibrios de [C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md) y, sobre todo, el producto de matrices de [C018](../B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md), ahora con probabilidades en lugar de unos y ceros. La decisión de investigación que habilita es **cuándo modelar una historia como una sucesión de estados, qué se puede calcular si se hace y cómo saber que no se debió hacer**.
+Esta clase cierra el bloque reuniendo casi todo lo anterior: las proporciones de [C013](../B03-matematicas-para-sistemas-sociales/C013-magnitudes-tasas-y-unidades.md), la composición de tasas de [C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md), los equilibrios de [C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md) y, sobre todo, el producto de matrices de [C018](../B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md), ahora con probabilidades en lugar de unos y ceros. Lo que vas a decidir es **cuándo conviene modelar una historia como una sucesión de estados, qué se puede calcular si lo haces y cómo darte cuenta de que no debiste hacerlo**.
 
 Al terminar deberías poder codificar una serie anual en estados, estimar su matriz de transición contando, calcular probabilidades a varios años, distribuciones de largo plazo y tiempos esperados hasta un evento, y someter el modelo a dos o tres pruebas que pueden hacerlo caer. También deberías poder redactar el producto de cierre del bloque: un informe de dos páginas sobre Puerto Ejemplo en el que cada cifra pueda rehacerse a mano.
 
@@ -65,17 +65,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Proceso estocástico.** Una colección de variables aleatorias indexadas por el tiempo, que describe cómo evoluciona algo con componente de azar. *Definición operacional:* queda especificado cuando se puede asignar probabilidad a cada trayectoria posible o, al menos, simular trayectorias. *Contraejemplo:* la curva logística de [C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md) con parámetros fijos no es un proceso estocástico: repetida mil veces da mil veces la misma serie.
+**Proceso estocástico.** Es cualquier cosa que evoluciona en el tiempo con un componente de azar, como el clima o el humor de una ciudad. En términos formales, una colección de variables aleatorias (cantidades cuyo valor depende del azar) indexadas por el tiempo. Queda definido cuando puedes asignar probabilidad a cada trayectoria posible o, al menos, simular trayectorias. La curva logística de [C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md), con parámetros fijos, no lo es: repetida mil veces da mil veces la misma serie.
 
-**Espacio de estados.** El conjunto de situaciones excluyentes y exhaustivas en que puede encontrarse el sistema en cada momento. *Definición operacional:* cada periodo observado recibe exactamente un estado mediante una regla de codificación escrita. *Contraejemplo:* «crisis», «guerra» y «pobreza» no forman un espacio de estados, porque pueden darse a la vez y porque pueden no darse ninguna.
+**Espacio de estados.** Es la lista de situaciones en las que puede estar el sistema en cada momento, con dos condiciones: que se excluyan entre sí y que cubran todos los casos. Cada periodo observado debe recibir exactamente un estado mediante una regla de codificación escrita. «Crisis», «guerra» y «pobreza» no sirven como espacio de estados, porque pueden darse a la vez y porque puede que no se dé ninguna.
 
-**Propiedad de Markov.** La hipótesis de que la distribución del estado siguiente depende solo del estado actual, y no de cómo se llegó a él ni de cuánto tiempo se lleva en él. *Definición operacional:* $P(X_{t+1} = j \mid X_t = i, X_{t-1}, \dots) = P(X_{t+1} = j \mid X_t = i)$. *Contraejemplo:* si una intervención militar de ocho años tiene más probabilidad de terminar el próximo año que una de ocho meses, la propiedad falla para ese espacio de estados.
+**Propiedad de Markov.** Es la hipótesis de que, para saber qué pasará mañana, basta con saber dónde estás hoy: no importa cómo llegaste ni cuánto llevas ahí. Se escribe $P(X_{t+1} = j \mid X_t = i, X_{t-1}, \dots) = P(X_{t+1} = j \mid X_t = i)$, y en palabras: agregar el pasado a la condición no cambia nada. Es fácil que falle. Si una intervención militar de ocho años tiene más probabilidad de terminar el próximo año que una de ocho meses, la propiedad no se cumple en ese espacio de estados.
 
-**Matriz de transición.** La tabla $P$ cuya entrada $p_{ij}$ es la probabilidad de pasar del estado $i$ al $j$ en un paso. *Definición operacional:* entradas no negativas y filas que suman 1; si además no cambia con la fecha, la cadena es homogénea. *Contraejemplo:* la tabla de conteos del archivero no es la matriz de transición; hay que dividir cada fila por su total.
+**Matriz de transición.** Es la tabla $P$ donde la entrada $p_{ij}$ es la probabilidad de pasar del estado $i$ al $j$ en un paso. Sus entradas no son negativas y cada fila suma 1, porque desde cualquier estado hay que ir a alguna parte; si además no cambia con la fecha, la cadena se llama homogénea. No hay que confundirla con la tabla de conteos del archivero: para obtenerla hay que dividir cada fila por su total.
 
-**Distribución estacionaria.** Un reparto de probabilidad entre estados que no cambia al aplicar la matriz. *Definición operacional:* un vector $\pi$ con componentes no negativas que suman 1 y satisface $\pi P = \pi$. *Contraejemplo:* la proporción de años pasados en cada estado durante un periodo observado corto no es la distribución estacionaria, sobre todo si el periodo comenzó en un estado muy persistente.
+**Distribución estacionaria.** Es un reparto de probabilidad entre estados que, al aplicar la matriz, queda igual: un vector $\pi$ de componentes no negativas que suman 1 y cumplen $\pi P = \pi$. Es el equilibrio del reparto, no del sistema. Tampoco es lo mismo que la proporción de años que se pasó en cada estado durante un periodo observado corto, sobre todo si ese periodo empezó en un estado muy persistente.
 
-**Estado absorbente.** Un estado del que, una vez alcanzado, no se sale. *Definición operacional:* $p_{ii} = 1$. *Contraejemplo:* un estado muy persistente, con $p_{ii} = 0{,}99$, no es absorbente: se sale de él con certeza, aunque tarde en promedio cien periodos, y el comportamiento de largo plazo de ambos casos es por completo distinto.
+**Estado absorbente.** Es un estado del que, una vez que entras, no sales: $p_{ii} = 1$. Se confunde con un estado muy persistente. Con $p_{ii} = 0{,}99$ se sale con certeza, aunque tarde cien periodos en promedio, y el comportamiento de largo plazo es por completo distinto del caso absorbente.
 
 ## 📖 Desarrollo
 
@@ -97,7 +97,7 @@ $$
 P(X_{t+2} = j \mid X_t = i) = \sum_k p_{ik}\,p_{kj} = (P^2)_{ij}.
 $$
 
-Es la misma operación que en [C018](../B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md) contaba recorridos de dos pasos en una red, con probabilidades en lugar de unos. Por inducción, las probabilidades a $m$ pasos son las entradas de $P^m$. Si $\mu_t$ es un vector fila con la probabilidad de estar en cada estado en la fecha $t$, entonces
+Es la misma operación que en [C018](../B03-matematicas-para-sistemas-sociales/C018-matrices-y-redes-sociales.md) contaba recorridos de dos pasos en una red, con probabilidades en lugar de unos. Repitiendo el argumento paso tras paso, las probabilidades a $m$ pasos son las entradas de $P^m$. Si $\mu_t$ es un vector fila con la probabilidad de estar en cada estado en la fecha $t$, entonces
 
 $$
 \mu_{t+m} = \mu_t P^m.
@@ -107,18 +107,18 @@ Todo el cálculo descansa en dos supuestos que entraron sin ruido. Para escribir
 
 ```mermaid
 flowchart TD
-    A[Cronica o serie historica] --> B[Regla de codificacion en estados]
-    B --> C[Contar transiciones]
-    C --> D[Matriz P por filas]
-    D --> E{Depende de la duracion}
-    E -->|Si| F[Ampliar estados o usar modelo semimarkoviano]
-    E -->|No| G{Es estable entre periodos}
-    G -->|No| H[Matrices por periodo o covariables]
-    G -->|Si| I[Calcular potencias de P]
-    I --> J[Probabilidades a m pasos]
-    I --> K[Distribucion estacionaria]
-    I --> L[Tiempos hasta un estado]
-    J --> M[Informar con incertidumbre]
+    A["Crónica o serie histórica"] --> B["Regla de codificación en estados"]
+    B --> C["Contar transiciones"]
+    C --> D["Matriz P por filas"]
+    D --> E{"¿Depende de la duración?"}
+    E -->|"Sí"| F["Ampliar estados o usar modelo semimarkoviano"]
+    E -->|"No"| G{"¿Es estable entre periodos?"}
+    G -->|"No"| H["Matrices por periodo o covariables"]
+    G -->|"Sí"| I["Calcular potencias de P"]
+    I --> J["Probabilidades a m pasos"]
+    I --> K["Distribución estacionaria"]
+    I --> L["Tiempos hasta un estado"]
+    J --> M["Informar con incertidumbre"]
     K --> M
     L --> M
 ```
@@ -127,7 +127,7 @@ Los dos rombos son las pruebas. Están antes de los cálculos en el diagrama y d
 
 ### Medición: estimar contando
 
-El estimador de máxima verosimilitud de $p_{ij}$ es el que cualquiera propondría: la fracción de veces que, estando en $i$, se pasó a $j$,
+El estimador de máxima verosimilitud de $p_{ij}$ (el valor que hace lo más probable posible lo que observaste) es el que cualquiera propondría: la fracción de veces que, estando en $i$, se pasó a $j$,
 
 $$
 \hat p_{ij} = \frac{n_{ij}}{\sum_k n_{ik}},
@@ -143,7 +143,7 @@ La tercera es el **intervalo de observación**. El registro se toma cada 1 de en
 
 ### Largo plazo y primer paso
 
-Dos cálculos concentran la mayor parte de la utilidad práctica. El primero es la **distribución estacionaria**. Para una cadena finita en la que desde cualquier estado se puede llegar a cualquier otro, existe una única $\pi$ con $\pi P = \pi$, y representa la fracción de tiempo que la cadena pasa en cada estado a largo plazo. Si además la cadena es aperiódica, la distribución $\mu_t$ converge a $\pi$ desde cualquier punto de partida (Norris, 1997). Se calcula resolviendo un sistema lineal pequeño, añadiendo la condición de que las componentes sumen 1.
+Dos cálculos concentran la mayor parte de la utilidad práctica. El primero es la **distribución estacionaria**. Para una cadena finita en la que desde cualquier estado se puede llegar a cualquier otro, (lo que se llama una cadena irreducible) existe una única $\pi$ con $\pi P = \pi$, y representa la fracción de tiempo que la cadena pasa en cada estado a largo plazo. Si además la cadena no queda atrapada en ciclos rígidos (es aperiódica), la distribución $\mu_t$ converge a $\pi$ desde cualquier punto de partida (Norris, 1997). Se calcula resolviendo un sistema lineal pequeño, añadiendo la condición de que las componentes sumen 1.
 
 El paralelismo con [C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md) es exacto y conviene verlo: $\pi$ es un equilibrio estable de la dinámica $\mu_{t+1} = \mu_t P$. La diferencia es que lo que se estabiliza es el reparto de probabilidades. La ciudad sigue saltando entre estados para siempre.
 
@@ -155,7 +155,7 @@ $$
 
 La ecuación dice algo casi trivial: se gasta un año con seguridad y después se está en algún estado $k$, desde el cual faltan $m_k$ años en promedio. Se escribe una ecuación por estado y se resuelve el sistema.
 
-Un caso particular merece memorizarse. Si la probabilidad de permanecer en el estado $i$ es $p_{ii}$, la duración de cada visita a $i$ sigue una distribución geométrica con media
+Un caso particular merece memorizarse. Si la probabilidad de permanecer en el estado $i$ es $p_{ii}$, la duración de cada visita a $i$ sigue una distribución geométrica (la de «cuántos intentos hasta el primer éxito», aquí el «éxito» es salir) con media
 
 $$
 E[\text{duración en } i] = \frac{1}{1 - p_{ii}}.
@@ -167,7 +167,7 @@ Con $p_{ii} = 0{,}90$, diez años. Con $p_{ii} = 0{,}70$, poco más de tres. Est
 
 La propiedad de Markov es fuerte, y en historia suele fallar de tres maneras reconocibles.
 
-La primera es la **dependencia de la duración**. Los regímenes se consolidan o se desgastan, de modo que la probabilidad de salida depende de la edad del episodio. Hay dos remedios. Uno es ampliar el espacio de estados —«intervención de 1 a 2 años», «intervención de 3 o más»— con lo que la propiedad puede recuperarse a costa de más parámetros. El otro es pasar a modelos semimarkovianos o de supervivencia, en los que la distribución de duraciones se modela directamente. [C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md) sigue ese camino.
+La primera es la **dependencia de la duración**. Los regímenes se consolidan o se desgastan, de modo que la probabilidad de salida depende de la edad del episodio. Hay dos remedios. Uno es ampliar el espacio de estados —«intervención de 1 a 2 años», «intervención de 3 o más»— con lo que la propiedad puede recuperarse a costa de más parámetros. El otro es pasar a modelos semimarkovianos o de supervivencia, en los que la distribución de las duraciones se modela directamente, sin obligarla a ser geométrica. [C079](../B04-estadistica-y-causalidad/C079-analisis-de-supervivencia.md) sigue ese camino.
 
 La segunda es la **heterogeneidad no observada**, el resultado de Blumen, Kogan y McCarthy. Si unas ciudades son intrínsecamente estables y otras intrínsecamente volátiles, la matriz agregada no describe a ninguna. Lo mismo ocurre con una sola ciudad que alterna entre épocas de distinto carácter. Burton Singer y Seymour Spilerman analizaron con rigor cuándo una matriz observada puede provenir siquiera de un proceso de Markov en tiempo continuo, y cómo la heterogeneidad y el muestreo en fechas discretas pueden producir matrices incompatibles con ese supuesto (Singer y Spilerman, 1976).
 
@@ -185,7 +185,7 @@ La estructura del debate es general. Cuando $P^m$ predice menos memoria de la qu
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C076](../../assets/diagramas/clases/C076-ejemplo.svg)
+![Árbol de probabilidades a dos años desde la calma: 82 % de seguir en calma, 16 % de estar en tensión y 2 % de estar intervenida. Abajo, el reparto de largo plazo 50, 30 y 20 % y la espera media de veinte años.](../../assets/diagramas/clases/C076-ejemplo.svg)
 
 Respondamos a mano las tres preguntas de la naviera con los conteos **ficticios** del archivero.
 
@@ -297,19 +297,11 @@ Como extensiones, separa el estado de intervención en tres estados según la ed
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene sin reservas** los teoremas: que las probabilidades a $m$ pasos son las entradas de $P^m$, que una cadena finita irreducible tiene una única distribución estacionaria y que los tiempos esperados satisfacen las ecuaciones de primer paso (Kemeny y Snell, 1960; Norris, 1997).
+Los teoremas están sobre suelo firme: las probabilidades a $m$ pasos son las entradas de $P^m$, una cadena finita irreducible tiene una única distribución estacionaria y los tiempos esperados satisfacen las ecuaciones de primer paso (Kemeny y Snell, 1960; Norris, 1997). También está muy documentado, aunque en sentido incómodo, que muchos procesos sociales no son cadenas de Markov homogéneas en los estados en que se suelen observar. La sobrepredicción de movilidad a partir de matrices de corto plazo se conoce desde los años cincuenta (Blumen et al., 1955), y el análisis de cuándo una matriz empírica es compatible con un generador markoviano tiene fundamento riguroso (Singer y Spilerman, 1976).
 
-**Sostiene con firmeza** que muchos procesos sociales no son cadenas de Markov homogéneas en los estados en que se suelen observar. La sobrepredicción de movilidad a partir de matrices de corto plazo se documentó desde los años cincuenta (Blumen et al., 1955), y el análisis de cuándo una matriz empírica es compatible con un generador markoviano tiene fundamento riguroso (Singer y Spilerman, 1976).
+Con un poco más de cautela se aceptan ciertas regularidades sobre transiciones de régimen político, como la asociación entre mayor ingreso y menor probabilidad de que una democracia caiga (Przeworski et al., 2000). La asociación es robusta en muchas muestras de posguerra; su interpretación causal y su relación con la probabilidad de democratizar están discutidas. Y hay dos discusiones que siguen abiertas. Una es cómo codificar los estados políticos y cuántos usar: con dos categorías, los casos híbridos se fuerzan hacia uno de los lados; con tres, las democracias parciales aparecen como el estado más volátil y menos comprendido (Epstein et al., 2006); con índices continuos cortados en umbrales, parte de las «transiciones» puede ser ruido alrededor del umbral. Cada opción tiene defensores serios. La otra es la magnitud de la persistencia social a largo plazo: la tesis de Clark, de una movilidad multigeneracional muy baja y parecida entre sociedades, tiene evidencia sugerente (Clark, 2014) y objeciones de peso sobre muestras, medición e interpretación.
 
-**Sostiene moderadamente** regularidades sobre transiciones de régimen político, como la asociación entre mayor ingreso y menor probabilidad de que una democracia caiga (Przeworski et al., 2000). La asociación es robusta en muchas muestras de posguerra; su interpretación causal y su relación con la probabilidad de democratizar están discutidas.
-
-**Es materia de debate** cómo codificar los estados políticos y cuántos usar. Con dos categorías, los casos híbridos se fuerzan hacia uno de los lados. Con tres, las democracias parciales aparecen como el estado más volátil y menos comprendido (Epstein et al., 2006). Con índices continuos cortados en umbrales, parte de las «transiciones» puede ser ruido alrededor del umbral. Cada opción tiene defensores serios.
-
-**Es materia de debate** la magnitud de la persistencia social a largo plazo. La tesis de Clark de una movilidad multigeneracional muy baja y parecida entre sociedades tiene evidencia sugerente (Clark, 2014) y objeciones de peso sobre muestras, medición e interpretación.
-
-**No sostiene** que la distribución estacionaria sea un pronóstico de hacia dónde va un país. Es una propiedad de la matriz bajo el supuesto de que la matriz no cambie nunca. Decir que «a largo plazo, el 20 % del tiempo habrá intervención» es resumir doscientos años pasados en forma de condicional.
-
-**No sostiene** que los eventos con cero casos observados sean imposibles, ni que una probabilidad de transición estimada identifique una causa. Que la tensión preceda a la intervención es compatible con que la provoque, con que ambas respondan a una guerra externa y con que el codificador llamara tensión, retrospectivamente, al año anterior a un golpe.
+Lo que la clase no autoriza es leer la distribución estacionaria como un pronóstico de hacia dónde va un país. Es una propiedad de la matriz bajo el supuesto de que la matriz no cambie nunca; decir que «a largo plazo, el 20 % del tiempo habrá intervención» es resumir doscientos años pasados en forma de condicional. Tampoco autoriza a tratar los eventos con cero casos observados como imposibles, ni a pensar que una probabilidad de transición estimada identifica una causa. Que la tensión preceda a la intervención es compatible con que la provoque, con que ambas respondan a una guerra externa y con que el codificador llamara tensión, retrospectivamente, al año anterior a un golpe.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -321,7 +313,7 @@ En movilidad social, Florencia Torche analizó tablas de origen y destino ocupac
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): una cadena y su acta de defunción.** Cada grupo elige una secuencia histórica anual o decenal de fuente citable con al menos ochenta transiciones: régimen político de un país, situación de guerra o paz de una frontera, cosechas clasificadas en malas, normales y buenas. Debe: (1) escribir la regla de codificación y hacerla aplicar por otro grupo a veinte periodos; (2) estimar la matriz con sus conteos a la vista; (3) calcular una probabilidad a dos pasos, la distribución estacionaria y un tiempo esperado; (4) buscar dependencia de la duración y estimar la matriz en dos subperiodos; (5) redactar un «acta de defunción» de media página que describa la manera más probable en que ese modelo es falso. El acta vale tanto como los cálculos.
+**Taller: una cadena y su acta de defunción.** Elige una secuencia histórica anual o decenal de fuente citable con al menos ochenta transiciones: régimen político de un país, situación de guerra o paz de una frontera, cosechas clasificadas en malas, normales y buenas. Haz lo siguiente: (1) escribe la regla de codificación y aplícala a veinte periodos dos veces, con unos días de diferencia, para ver cuántos años clasificas distinto (si lo haces con otra persona, que ella aplique la regla); (2) estima la matriz con sus conteos a la vista; (3) calcula una probabilidad a dos pasos, la distribución estacionaria y un tiempo esperado; (4) busca dependencia de la duración y estima la matriz en dos subperiodos; (5) redacta un «acta de defunción» de media página que describa la manera más probable en que ese modelo es falso. El acta vale tanto como los cálculos.
 
 **Ejercicio 1 (básico).** Las cosechas de un valle ficticio se clasifican en buena (B) o mala (M). Tras una buena, la siguiente es buena con probabilidad 0,8. Tras una mala, la siguiente es mala con probabilidad 0,4. Si este año fue malo, ¿cuál es la probabilidad de que dentro de dos años la cosecha sea mala?
 
@@ -346,7 +338,7 @@ En el equilibrio, el flujo de buena a mala iguala al de mala a buena: $0{,}2\pi_
 <details>
 <summary>Solución</summary>
 
-El objetivo es la calma, de modo que $m_C = 0$. Las ecuaciones son $m_T = 1 + 0{,}7m_T + 0{,}2m_I$ y $m_I = 1 + 0{,}2m_T + 0{,}7m_I$. Se reescriben como $0{,}3m_T - 0{,}2m_I = 1$ y $-0{,}2m_T + 0{,}3m_I = 1$. Por simetría, $m_T = m_I$, y entonces $0{,}1m = 1$, es decir, $m = 10$ años. Obsérvese el contraste: un episodio de intervención dura en promedio 3,3 años, pero volver a la calma toma diez, porque la salida más probable es hacia la tensión y desde allí se puede recaer.
+El objetivo es la calma, de modo que $m_C = 0$. Las ecuaciones son $m_T = 1 + 0{,}7m_T + 0{,}2m_I$ y $m_I = 1 + 0{,}2m_T + 0{,}7m_I$. Se reescriben como $0{,}3m_T - 0{,}2m_I = 1$ y $-0{,}2m_T + 0{,}3m_I = 1$. Por simetría, $m_T = m_I$, y entonces $0{,}1m = 1$, es decir, $m = 10$ años. Fíjate en el contraste: un episodio de intervención dura en promedio 3,3 años, pero volver a la calma toma diez, porque la salida más probable es hacia la tensión y desde allí se puede recaer.
 
 </details>
 
@@ -370,21 +362,21 @@ El cero es muestral: la ausencia de eventos en 60 ensayos es compatible con prob
 
 ## ⚠️ Errores frecuentes
 
-**Leer un cero de la tabla como imposibilidad.** Es el error del cónsul, en dos versiones: ignorar rutas de más de un paso e ignorar que un evento no observado puede tener probabilidad positiva.
+**Leer un cero de la tabla como imposibilidad.** Es el error del cónsul, en dos versiones: ignorar las rutas de más de un paso e ignorar que un evento no observado puede tener probabilidad positiva.
 
-**Confundir la probabilidad de estar con la de haber pasado.** $(P^5)_{CI}$ es la probabilidad de estar intervenida exactamente dentro de cinco años. La probabilidad de haber tenido alguna intervención durante esos cinco años es mayor, y se calcula haciendo absorbente el estado de intervención.
+**Confundir la probabilidad de estar con la de haber pasado.** $(P^5)_{CI}$ es la probabilidad de estar intervenida exactamente dentro de cinco años. La de haber tenido alguna intervención durante esos cinco años es mayor, y se calcula haciendo absorbente el estado de intervención.
 
-**Ocultar los conteos.** Una matriz con probabilidades de dos decimales parece igual de sólida si proviene de tres transiciones o de tres mil. Se publica siempre el número de observaciones por fila.
+**Ocultar los conteos.** Una matriz con probabilidades de dos decimales parece igual de sólida venga de tres transiciones o de tres mil. Publica siempre el número de observaciones de cada fila.
 
-**Codificar con conocimiento del desenlace.** Si quien clasifica los años sabe que hubo un golpe en el año $t+1$, tenderá a llamar «tensión» al año $t$, y la matriz «descubrirá» que la tensión precede a los golpes.
+**Codificar sabiendo el desenlace.** Si quien clasifica los años sabe que hubo un golpe en el año $t+1$, tenderá a llamar «tensión» al año $t$, y la matriz «descubrirá» que la tensión precede a los golpes.
 
-**Promediar regímenes distintos.** Estimar una sola matriz para dos siglos sin comparar subperiodos es suponer homogeneidad sin mirarla.
+**Promediar regímenes distintos.** Estimar una sola matriz para dos siglos sin comparar subperiodos es suponer homogeneidad sin haberla mirado.
 
 **Tratar países como réplicas independientes.** Juntar transiciones de veinte países vecinos multiplica las filas de la planilla más que la información, porque golpes y aperturas se contagian. El problema se estudia en [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md) y [C108](../B14-guerra-revolucion-y-colapso/C108-contagio-regional-y-olas-de-protesta.md).
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que la naviera te pide que le expliques tu respuesta con palabras sencillas, sin matrices. Prepárala por escrito, sin releer la clase, y apóyate en estas preguntas:
 
 1. ¿Qué afirma exactamente la propiedad de Markov y en qué paso del cálculo de $P^2$ se usa?
 2. ¿Por qué la probabilidad de intervención a dos años desde la calma es positiva si la de un año es cero?
@@ -393,11 +385,11 @@ Responde por escrito, sin consultar la clase:
 5. ¿Por qué una mezcla de dos cadenas de Markov puede no ser una cadena de Markov?
 6. Vuelve a la lista de preguntas que le habrías hecho al archivero. ¿Cuáles cubre la clase y cuál falta?
 
-El trabajo del taller se evalúa con esta rúbrica:
+Para valorar el trabajo del taller puedes usar esta rúbrica:
 
 | Criterio | Peso | Insuficiente | Logrado | Destacado |
 |---|---|---|---|---|
-| Espacio de estados y codificación | 20 % | Categorías solapadas | Regla aplicable por otro grupo | Acuerdo entre codificadores medido |
+| Espacio de estados y codificación | 20 % | Categorías solapadas | Regla aplicable por otra persona | Acuerdo entre codificadores medido |
 | Estimación | 20 % | Matriz sin conteos | Matriz correcta con conteos | Distingue ceros estructurales y muestrales |
 | Cálculos derivados | 25 % | Errores en $P^2$ o en $\pi$ | Los tres cálculos correctos | Verificados por una segunda vía |
 | Pruebas del supuesto | 20 % | Ninguna | Duración o subperiodos | Ambas, con consecuencias para la conclusión |

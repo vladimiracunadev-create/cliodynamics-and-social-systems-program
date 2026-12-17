@@ -11,7 +11,7 @@
 > **Bloque:** [B03 · Matemáticas para sistemas sociales](README.md) · **Nivel:** Intermedio-avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — la matemática es segura y la existencia de colas pesadas en datos sociales está bien documentada; que esas colas sean leyes de potencia, y que las regularidades de escalamiento urbano tengan exponentes universales, está en disputa.
 
-![Mapa de la clase C075](../../assets/diagramas/clases/C075.svg)
+![Ocho patrimonios dibujados como torres, de 100 a 1.600 miles de pesos. Siete quedan bajo 460 y una torre enorme sube la media a 380, mientras la mediana es 180.](../../assets/diagramas/clases/C075.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,11 +37,11 @@ Antes de seguir, escribe qué le pedirías tú. Una pista para orientar la lista
 
 ## 🎯 Propósito
 
-En [C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md) la cantidad crecía en proporción a sí misma a lo largo del tiempo, y en [C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md) ese crecimiento encontraba un techo. Esta clase trata de otra clase de regularidad, que no necesita tiempo: la forma en que se distribuyen los tamaños, y la forma en que una cantidad cambia cuando otra se multiplica. Unas pocas guerras concentran la mayoría de las muertes, unas pocas fortunas la mayoría del patrimonio, unas pocas ciudades la mayoría de la población urbana. Cuando eso ocurre, muchas intuiciones aprendidas con la campana de Gauss dejan de funcionar, empezando por la idea de que el promedio describe el caso típico.
+La investigadora tropezó, sin saberlo, con dos problemas que no tienen nada que ver con el tiempo. A diferencia de lo visto en [C014](../B03-matematicas-para-sistemas-sociales/C014-crecimiento-exponencial.md) y [C015](../B03-matematicas-para-sistemas-sociales/C015-funciones-logisticas-y-limites.md), donde una cantidad crecía a lo largo de los años, aquí lo que importa es cómo se reparten los tamaños y cómo cambia una cantidad cuando otra se multiplica. Unas pocas guerras concentran la mayoría de las muertes, unas pocas fortunas la mayoría del patrimonio, unas pocas ciudades la mayoría de la población urbana. Cuando eso ocurre, muchas intuiciones aprendidas con la campana de Gauss dejan de funcionar, empezando por la idea de que el promedio describe el caso típico.
 
-La decisión de investigación que la clase habilita es doble. Primero, **reconocer que se está ante una cola pesada y adaptar el análisis**: qué estadísticos reportar, cuánto desconfiar de la media y qué hacer con la observación más grande. Segundo, **evaluar una afirmación de ley de potencia**, ya sea sobre una distribución o sobre una relación entre dos variables. La tentación característica es dibujar los datos en escala doble logarítmica, ver algo parecido a una recta y anunciar una ley. Ese es el tercero de los riesgos que el bloque B03 se propone desactivar.
+Esta clase te prepara para dos tareas. La primera es reconocer que estás ante una cola pesada y adaptar el análisis: qué estadísticos reportar, cuánto desconfiar de la media y qué hacer con la observación más grande. La segunda es evaluar una afirmación de «ley de potencia», ya sea sobre una distribución o sobre la relación entre dos variables. La tentación típica es dibujar los datos en escala doble logarítmica, ver algo parecido a una recta y anunciar una ley. Ese es el tercero de los riesgos que el bloque B03 se propone desactivar.
 
-Al terminar deberías poder leer «el tamaño de los disturbios sigue una ley de potencia con exponente 2,1» y hacer las preguntas que corresponden: desde qué umbral, estimado cómo, comparado con qué distribución rival, cuántas observaciones hay en la cola y cuánto cambia el exponente si se elimina la mayor.
+Al terminar, una frase como «el tamaño de los disturbios sigue una ley de potencia con exponente 2,1» te hará preguntar: ¿desde qué umbral?, ¿estimado cómo?, ¿comparado con qué distribución rival?, ¿cuántas observaciones hay en la cola?, ¿cuánto cambia el exponente si se quita la mayor?
 
 ## 📋 Resultados de aprendizaje
 
@@ -59,17 +59,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Cola pesada.** Una distribución tiene cola pesada cuando los valores muy grandes son mucho más probables que en una distribución normal o exponencial de centro comparable. *Definición operacional:* la probabilidad de superar $x$ decae más lentamente que cualquier exponencial al crecer $x$; en la práctica, la observación máxima representa una fracción no despreciable del total. *Contraejemplo:* la estatura de los reclutas de un regimiento tiene valores altos y bajos, pero ningún recluta aporta la cuarta parte de la estatura sumada.
+**Cola pesada.** Piensa en la estatura de un regimiento de reclutas: hay altos y bajos, pero ninguno aporta la cuarta parte de la estatura total. En una distribución de cola pesada, en cambio, los valores gigantescos son mucho más probables de lo que sugeriría una campana normal o una exponencial con un centro parecido. Se nota en que la probabilidad de superar $x$ decae más lentamente que cualquier exponencial al crecer $x$, y en la práctica, en que la observación máxima representa una fracción no despreciable del total, como pasaba con la casa naviera del caso.
 
-**Ley de potencia en la cola.** Una distribución en la que la probabilidad de superar $x$ es proporcional a una potencia negativa de $x$ por encima de cierto umbral. *Definición operacional:* $P(X \geq x) = (x/x_{\min})^{-(\alpha-1)}$ para $x \geq x_{\min}$, donde $\alpha > 1$ es el exponente de la densidad. *Contraejemplo:* una lognormal con dispersión grande tiene cola pesada y no es una ley de potencia; su pendiente en escala doble logarítmica se hace cada vez más empinada.
+**Ley de potencia en la cola.** Es el caso más famoso de cola pesada: la probabilidad de superar un valor $x$ es proporcional a una potencia negativa de $x$, a partir de cierto umbral. Con una fórmula, $P(X \geq x) = (x/x_{\min})^{-(\alpha-1)}$ para $x \geq x_{\min}$, donde $\alpha > 1$ es el exponente de la densidad. No toda cola pesada es una ley de potencia: una lognormal (la distribución de una cantidad cuyo logaritmo sigue una campana) con mucha dispersión tiene cola pesada y no es ley de potencia, y su pendiente en escala doble logarítmica se hace cada vez más empinada.
 
-**Umbral.** El valor $x_{\min}$ a partir del cual se afirma que vale la ley. *Definición operacional:* un parámetro que debe elegirse con una regla declarada y que determina cuántas observaciones entran en la estimación. *Contraejemplo:* el umbral de registro de una fuente —por ejemplo, que solo se inventariaban patrimonios sobre cierta suma— no es el umbral de la ley, aunque ambos puedan coincidir por accidente.
+**Umbral.** Es el valor $x_{\min}$ a partir del cual se afirma que vale la ley: bajo ese valor la distribución puede ser cualquier cosa. Es un parámetro que debe elegirse con una regla declarada, porque determina cuántas observaciones entran en la estimación. No lo confundas con el umbral de registro de la fuente (por ejemplo, que solo se inventariaran patrimonios sobre cierta suma), aunque ambos puedan coincidir por accidente.
 
-**Invariancia de escala.** La propiedad de que la forma de la regularidad no dependa de la unidad ni del tramo en que se la mire. *Definición operacional:* en una ley de potencia, multiplicar $x$ por un factor $c$ multiplica la probabilidad de excedencia por $c^{-(\alpha-1)}$, cualquiera sea $x$. *Contraejemplo:* en una exponencial, pasar de 10 a 20 y pasar de 100 a 200 reducen la probabilidad de excedencia en factores completamente diferentes.
+**Invariancia de escala.** Es la propiedad que da a las leyes de potencia su aire misterioso: la forma de la regularidad no depende de la unidad ni del tramo en que se mire. Si multiplicas $x$ por un factor $c$, la probabilidad de excedencia se multiplica por $c^{-(\alpha-1)}$, sea cual sea $x$. En una exponencial pasa lo contrario: pasar de 10 a 20 y pasar de 100 a 200 reducen la probabilidad de excedencia en factores muy distintos, de modo que ahí sí existe un tamaño característico.
 
-**Relación de escalamiento.** Una relación $Y = cN^{\beta}$ entre un atributo $Y$ de una unidad y su tamaño $N$. *Definición operacional:* $\beta$ es la elasticidad: un aumento de 1 % en $N$ se asocia con un aumento aproximado de $\beta$ % en $Y$; $\beta > 1$ se llama superlineal y $\beta < 1$, sublineal. *Contraejemplo:* esta relación puede cumplirse entre ciudades cuyos tamaños **no** se distribuyen como ley de potencia; son dos afirmaciones independientes.
+**Relación de escalamiento.** Es otra manera de usar potencias, ahora entre dos variables: un atributo $Y$ de una unidad (patentes, calles, delitos) se relaciona con su tamaño $N$ mediante $Y = cN^{\beta}$. El exponente $\beta$ es una elasticidad: un aumento de 1 % en $N$ se asocia con un aumento de aproximadamente $\beta$ % en $Y$. Si $\beta > 1$ se llama superlineal y si $\beta < 1$, sublineal. Es una afirmación independiente de la anterior: puede valer entre ciudades cuyos tamaños no siguen una ley de potencia.
 
-**Regla rango-tamaño.** La regularidad según la cual, ordenadas las ciudades de un sistema de mayor a menor, la población de la ciudad en la posición $k$ es aproximadamente proporcional a $1/k$. *Definición operacional:* la pendiente de logaritmo del rango contra logaritmo de la población es cercana a $-1$. *Contraejemplo:* un sistema con una capital varias veces mayor que la segunda ciudad viola la regla en el punto más visible, aunque el resto de la serie la siga.
+**Regla rango-tamaño.** Ordena las ciudades de un sistema de la mayor a la menor. La regla dice que la población de la ciudad en la posición $k$ es aproximadamente la de la mayor dividida por $k$: la segunda tiene la mitad de la primera, la tercera un tercio, y así. En un gráfico de logaritmo del rango contra logaritmo de la población, eso es una recta de pendiente cercana a $-1$. Un sistema con una capital varias veces mayor que la segunda ciudad viola la regla en el punto más visible, aunque el resto de la serie la siga.
 
 ## 📖 Desarrollo
 
@@ -99,24 +99,24 @@ que es la ecuación de una recta de pendiente $-(\alpha-1)$ en ejes doblemente l
 
 El contenido intuitivo está en la invariancia. Con $\alpha - 1 = 1$, cada vez que se duplica el umbral se reduce a la mitad el número de casos que lo superan, ya se pase de 100 a 200 o de 100.000 a 200.000. No hay un tamaño característico.
 
-La consecuencia estadística más importante se refiere a los momentos. Para la distribución anterior, la media existe solo si $\alpha > 2$ y vale $x_{\min}(\alpha-1)/(\alpha-2)$. La varianza existe solo si $\alpha > 3$. Cuando $\alpha$ está entre 2 y 3, que es un rango frecuente en estimaciones empíricas, la media poblacional es finita pero la varianza es infinita: el promedio muestral converge con extrema lentitud y da saltos cada vez que llega una observación enorme, y los intervalos de confianza habituales no valen. Cuando $\alpha \leq 2$, ni siquiera hay media a la cual converger. Mark Newman ofrece una exposición clara de estas propiedades y de varios mecanismos generadores (Newman, 2005).
+La consecuencia estadística más importante se refiere a los *momentos*, que es como se llama a la media, la varianza y sus parientes: no siempre existen. Para la distribución anterior, la media existe solo si $\alpha > 2$ y vale $x_{\min}(\alpha-1)/(\alpha-2)$. La varianza existe solo si $\alpha > 3$. Cuando $\alpha$ está entre 2 y 3, que es un rango frecuente en estimaciones empíricas, la media poblacional es finita pero la varianza es infinita: el promedio muestral converge con extrema lentitud y da saltos cada vez que llega una observación enorme, y los intervalos de confianza habituales no valen. Cuando $\alpha \leq 2$, ni siquiera hay media a la cual converger. Mark Newman ofrece una exposición clara de estas propiedades y de varios mecanismos generadores (Newman, 2005).
 
 ```mermaid
 flowchart TD
-    A[Muestra de tamanos] --> B[Graficar excedencia en ejes log log]
-    B --> C{La cola decae lentamente}
-    C -->|No| D[Usar distribuciones de cola ligera]
-    C -->|Si| E[Cola pesada: reportar mediana y participaciones]
-    E --> F{Se quiere afirmar ley de potencia}
-    F -->|No| G[Terminar con descripcion]
-    F -->|Si| H[Elegir umbral con regla declarada]
-    H --> I[Estimar alfa por maxima verosimilitud]
-    I --> J[Prueba de bondad de ajuste]
-    J --> K[Comparar con lognormal y exponencial truncada]
-    K --> L{La potencia gana con claridad}
-    L -->|No| M[Declarar compatible y no distinguida]
-    L -->|Si| N[Afirmar ley en el rango observado]
-    N --> O[El mecanismo requiere evidencia aparte]
+    A["Muestra de tamaños"] --> B["Graficar la excedencia en ejes log-log"]
+    B --> C{"¿La cola decae lentamente?"}
+    C -->|"No"| D["Usar distribuciones de cola ligera"]
+    C -->|"Sí"| E["Cola pesada: reportar mediana y participaciones"]
+    E --> F{"¿Se quiere afirmar ley de potencia?"}
+    F -->|"No"| G["Terminar con la descripción"]
+    F -->|"Sí"| H["Elegir umbral con regla declarada"]
+    H --> I["Estimar alfa por máxima verosimilitud"]
+    I --> J["Prueba de bondad de ajuste"]
+    J --> K["Comparar con lognormal y exponencial truncada"]
+    K --> L{"¿La potencia gana con claridad?"}
+    L -->|"No"| M["Declarar compatible y no distinguida"]
+    L -->|"Sí"| N["Afirmar la ley en el rango observado"]
+    N --> O["El mecanismo requiere evidencia aparte"]
 ```
 
 El diagrama tiene una salida respetable en G. En muchísimas investigaciones históricas todo lo que se necesita es saber que la cola es pesada y comportarse en consecuencia: reportar medianas, participaciones de los casos mayores y resultados con y sin el máximo. No hace falta ganar la discusión sobre la forma funcional.
@@ -125,13 +125,13 @@ El diagrama tiene una salida respetable en G. En muchísimas investigaciones his
 
 El procedimiento que parece natural es ajustar por mínimos cuadrados una recta a los puntos en escala doble logarítmica, leer la pendiente como exponente y el $R^2$ como prueba. Aaron Clauset, Cosma Shalizi y Mark Newman mostraron por qué ese procedimiento es malo en los tres aspectos (Clauset et al., 2009). La pendiente así estimada puede estar sustancialmente sesgada. Los puntos de una curva acumulada no son independientes y su varianza no es constante, de modo que los supuestos de la regresión no se cumplen. Y el $R^2$ es alto para muchas distribuciones que no son leyes de potencia, porque toda función de excedencia es monótona decreciente.
 
-La receta que proponen tiene cuatro pasos. Primero, estimar $\alpha$ por máxima verosimilitud. Para datos continuos sobre un umbral dado, el estimador tiene forma cerrada:
+La receta que proponen tiene cuatro pasos. Primero, estimar $\alpha$ por máxima verosimilitud, que consiste en elegir el valor del exponente que hace lo más probable posible haber observado justamente los datos que tienes. Para datos continuos sobre un umbral dado, el estimador tiene forma cerrada:
 
 $$
 \hat\alpha = 1 + n\left[\sum_{i=1}^{n}\ln\frac{x_i}{x_{\min}}\right]^{-1},
 $$
 
-donde la suma recorre las $n$ observaciones con $x_i \geq x_{\min}$, y su error estándar es aproximadamente $(\hat\alpha - 1)/\sqrt n$ para $n$ grande. Segundo, elegir $x_{\min}$ buscando el valor que minimiza la distancia de Kolmogórov-Smirnov entre la cola empírica y la ajustada. Tercero, someter el ajuste a una prueba de bondad por simulación: generar muchas muestras del modelo ajustado, reestimar en cada una y ver con qué frecuencia se alejan tanto como los datos. Cuarto, comparar con alternativas mediante razones de verosimilitud, porque pasar la prueba de bondad no excluye que otra distribución ajuste mejor.
+donde la suma recorre las $n$ observaciones con $x_i \geq x_{\min}$, y su error estándar es aproximadamente $(\hat\alpha - 1)/\sqrt n$ para $n$ grande. Segundo, elegir $x_{\min}$ buscando el valor que minimiza la distancia de Kolmogórov-Smirnov, es decir, la mayor separación vertical entre la cola de los datos y la cola del modelo ajustado. Tercero, someter el ajuste a una prueba de bondad por simulación: generar muchas muestras del modelo ajustado, reestimar en cada una y ver con qué frecuencia se alejan tanto como los datos. Cuarto, comparar con alternativas mediante razones de verosimilitud, porque pasar la prueba de bondad no excluye que otra distribución ajuste mejor.
 
 Aplicada a conjuntos de datos célebres, esa disciplina deja en pie menos leyes de las anunciadas. Algunos son compatibles con una potencia, muchos no se distinguen de una lognormal y otros la rechazan. Un ejercicio posterior a gran escala sobre casi mil redes encontró que las redes estrictamente libres de escala eran raras (Broido y Clauset, 2019), conclusión que a su vez fue discutida por quienes sostienen que la propiedad teórica relevante no exige un ajuste tan estricto.
 
@@ -161,7 +161,7 @@ La crítica principal apunta a la unidad. Elsa Arcaute y colaboradores construye
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C075](../../assets/diagramas/clases/C075-ejemplo.svg)
+![Eje del exponente alfa dividido en tres zonas: sin media, con media pero sin varianza, con media y varianza. La estimación 2,17 con sus dos errores estándar va de 1,34 a 2,99 y cruza zonas; sin el mayor patrimonio salta a 2,71.](../../assets/diagramas/clases/C075-ejemplo.svg)
 
 Estimemos a mano el exponente de cola de los ocho patrimonios **ficticios** del caso de apertura y averigüemos cuánto merece ser creído.
 
@@ -177,7 +177,7 @@ Estimemos a mano el exponente de cola de los ocho patrimonios **ficticios** del 
 |---|---|---|---|---|---|---|---|---|
 | $\ln(x_i/100)$ | 0 | 0,0953 | 0,2624 | 0,4700 | 0,6931 | 1,0647 | 1,5041 | 2,7726 |
 
-La suma es 6,862. Obsérvese que el último término aporta por sí solo el 40 %.
+La suma es 6,862. Fíjate en que el último término aporta por sí solo el 40 %.
 
 **Paso 3. Estimar.** Se aplica el estimador de máxima verosimilitud:
 
@@ -257,19 +257,11 @@ La última línea de cada bloque recuerda por qué el asunto importa incluso sin
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene sin reservas** la matemática: la linealidad en escala doble logarítmica, las condiciones de existencia de media y varianza, la forma del estimador de máxima verosimilitud y la lectura de $\beta$ como elasticidad.
+La matemática es segura: la linealidad en escala doble logarítmica, las condiciones de existencia de media y varianza, la forma del estimador de máxima verosimilitud y la lectura de $\beta$ como elasticidad. Y también lo es, desde el punto de vista empírico, que muchas magnitudes de interés histórico tienen colas pesadas: tamaños de guerras, poblaciones de ciudades, patrimonios. Para la práctica, eso basta para exigir medianas, análisis con y sin casos extremos y desconfianza hacia los promedios. Hay además un consenso metodológico amplio en que la inspección visual y la regresión en escala doble logarítmica no son pruebas válidas de una ley de potencia (Clauset et al., 2009).
 
-**Sostiene con firmeza** que muchas magnitudes de interés histórico tienen colas pesadas: tamaños de guerras, poblaciones de ciudades, patrimonios. Para la práctica, esto basta para exigir medianas, análisis con y sin casos extremos y desconfianza hacia los promedios.
+Donde se discute es en cuántas de las leyes de potencia anunciadas lo son realmente y cuánto importa la diferencia. Una posición sostiene que distinguir la forma funcional es indispensable, porque determina qué extrapolaciones sobre eventos extremos son admisibles. Otra responde que, para buena parte de las preguntas científicas, «cola muy pesada» contiene casi toda la información útil y que las pruebas estrictas rechazan modelos que son buenas idealizaciones. El intercambio alrededor de las redes libres de escala ilustra ambas posturas (Broido y Clauset, 2019). Algo parecido ocurre con la universalidad del escalamiento urbano: a favor está la recurrencia de exponentes parecidos en sistemas distintos, incluidos algunos preindustriales (Bettencourt et al., 2007; Ortman et al., 2014); en contra, la sensibilidad de esos exponentes a la definición de ciudad (Arcaute et al., 2015), a la especificación estadística y a la presencia de ceros en los indicadores. Una síntesis razonable es que existen regularidades de agregación urbana y que atribuir valores universales a sus exponentes está por demostrar.
 
-**Sostiene con firmeza** que la inspección visual y la regresión en escala doble logarítmica no son pruebas válidas de una ley de potencia (Clauset et al., 2009). Sobre este punto el consenso metodológico es amplio.
-
-**Es materia de debate** cuántas de las leyes de potencia anunciadas lo son realmente y cuánto importa la diferencia. Una posición sostiene que distinguir la forma funcional es indispensable, porque determina qué extrapolaciones sobre eventos extremos son admisibles. Otra responde que, para buena parte de las preguntas científicas, «cola muy pesada» contiene casi toda la información útil y que las pruebas estrictas rechazan modelos que son buenas idealizaciones. El intercambio alrededor de las redes libres de escala ilustra ambas posturas (Broido y Clauset, 2019).
-
-**Es materia de debate** la universalidad del escalamiento urbano. A favor está la recurrencia de exponentes parecidos en sistemas distintos, incluidos algunos preindustriales (Bettencourt et al., 2007; Ortman et al., 2014). En contra, la sensibilidad de esos exponentes a la definición de ciudad (Arcaute et al., 2015), a la especificación estadística y a la presencia de ceros en los indicadores. Una síntesis razonable es que existen regularidades de agregación urbana y que la atribución de valores universales a sus exponentes está por demostrar.
-
-**No sostiene** ninguna inferencia directa de la distribución al mecanismo. Ventaja acumulativa, crecimiento aleatorio con piso, mezcla de poblaciones y selección por la fuente pueden producir colas similares (Mitzenmacher, 2004).
-
-**No sostiene** la extrapolación más allá del rango observado. Una potencia ajustada a ciudades de entre diez mil y un millón de habitantes no informa sobre cómo sería una de cien millones, ni una cola ajustada a guerras pasadas fija por sí sola la probabilidad de una guerra diez veces mayor que todas ellas.
+Hay dos cosas que esta clase no autoriza. La primera es pasar de la distribución al mecanismo: ventaja acumulativa, crecimiento aleatorio con piso, mezcla de poblaciones y selección por la fuente pueden producir colas similares (Mitzenmacher, 2004). La segunda es extrapolar más allá del rango observado: una potencia ajustada a ciudades de entre diez mil y un millón de habitantes no informa sobre cómo sería una de cien millones, ni una cola ajustada a guerras pasadas fija por sí sola la probabilidad de una guerra diez veces mayor que todas ellas.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -283,7 +275,7 @@ Por último, los desastres. Los terremotos chilenos tienen magnitudes y daños c
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): juicio a una recta.** Cada pareja elige un conjunto de tamaños de fuente citable con al menos cincuenta casos (poblaciones de localidades de un censo, víctimas por episodio de violencia, tonelaje por nave). Debe: (1) graficar la excedencia en ejes logarítmicos; (2) reportar mediana, media y participación de los tres casos mayores; (3) estimar $\alpha$ por máxima verosimilitud con tres umbrales; (4) repetir sin la observación máxima; (5) proponer dos mecanismos rivales y un dato que los distinga; (6) redactar un veredicto en una de tres categorías: cola ligera, cola pesada de forma indeterminada o compatible con ley de potencia en un rango declarado. El veredicto se defiende ante otra pareja que hace de fiscal.
+**Taller: juicio a una recta.** Elige un conjunto de tamaños de fuente citable con al menos cincuenta casos (poblaciones de localidades de un censo, víctimas por episodio de violencia, tonelaje por nave). Haz lo siguiente: (1) grafica la excedencia en ejes logarítmicos; (2) reporta mediana, media y participación de los tres casos mayores; (3) estima $\alpha$ por máxima verosimilitud con tres umbrales; (4) repite sin la observación máxima; (5) propón dos mecanismos rivales y un dato que los distinga; (6) redacta un veredicto en una de tres categorías: cola ligera, cola pesada de forma indeterminada o compatible con ley de potencia en un rango declarado. Para probarlo, escribe después, como si fueras un fiscal, las tres objeciones más duras contra tu propio veredicto y responde a cada una. Si lo haces con otra persona, que sea ella quien haga de fiscal.
 
 **Ejercicio 1 (básico).** Con $\alpha = 2{,}5$ y $x_{\min} = 1.000$ habitantes (modelo didáctico), ¿qué fracción de las localidades que superan el umbral tiene al menos 10.000 habitantes? ¿Y al menos 100.000?
 
@@ -332,13 +324,13 @@ La densidad observada es el producto de la verdadera por la probabilidad de regi
 
 ## ⚠️ Errores frecuentes
 
-**Probar la ley con el gráfico.** Una recta en ejes logarítmicos es compatible con una ley de potencia y con varias cosas más. Sirve para explorar.
+**Probar la ley con el gráfico.** Una recta en ejes logarítmicos es compatible con una ley de potencia y con varias cosas más. Sirve para explorar, no para demostrar.
 
-**Reportar la media de una cola pesada como valor típico.** Si el máximo aporta la mitad de la suma, la media describe al máximo. Se informa la mediana y se declara la concentración.
+**Reportar la media de una cola pesada como valor típico.** Si el máximo aporta la mitad de la suma, la media describe al máximo. Informa la mediana y declara cuánto concentra el mayor.
 
-**Borrar el caso mayor por atípico.** En una distribución de cola pesada, la observación enorme es parte del fenómeno y con frecuencia la parte principal. Se analiza con y sin ella, y no se elimina.
+**Borrar el caso mayor por atípico.** En una cola pesada, la observación enorme es parte del fenómeno y con frecuencia la parte principal. Se analiza con y sin ella, pero no se elimina.
 
-**Elegir el umbral después de ver el exponente.** El umbral es un grado de libertad considerable. Se fija con una regla declarada y se muestra la estimación en varios.
+**Elegir el umbral después de ver el exponente.** El umbral es un grado de libertad considerable. Fíjalo con una regla declarada y muestra la estimación con varios.
 
 **Confundir distribución con escalamiento.** Que los tamaños de las ciudades sigan a Zipf y que sus patentes escalen superlinealmente con su población son afirmaciones distintas, con datos, pruebas y críticas distintas.
 
@@ -346,7 +338,7 @@ La densidad observada es el producto de la verdadera por la probabilidad de regi
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que te llega un artículo que anuncia una ley de potencia a partir de ocho fortunas. Sin releer la clase, escribe qué le contestarías, apoyándote en estas preguntas:
 
 1. ¿Qué significa que una ley de potencia no tenga un tamaño característico?
 2. ¿Para qué valores de $\alpha$ existe la media y para cuáles la varianza, y qué consecuencia tiene cada límite para un informe?
@@ -355,7 +347,7 @@ Responde por escrito, sin consultar la clase:
 5. Si $\beta = 0{,}85$ para kilómetros de calles, ¿qué ocurre con los kilómetros por habitante al duplicarse la población?
 6. Vuelve al borrador de la investigadora del caso de apertura y reescribe su frase de modo que sea defendible.
 
-El veredicto del taller se evalúa con esta rúbrica:
+Para valorar el veredicto del taller puedes usar esta rúbrica:
 
 | Criterio | Peso | Insuficiente | Logrado | Destacado |
 |---|---|---|---|---|

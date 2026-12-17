@@ -11,7 +11,7 @@
 > **Bloque:** [B03 · Matemáticas para sistemas sociales](README.md) · **Nivel:** Inicial · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — el análisis dimensional, la construcción de tasas y la estandarización demográfica son técnicas formales establecidas; lo discutible es su aplicación a registros históricos concretos.
 
-![Mapa de la clase C013](../../assets/diagramas/clases/C013.svg)
+![Dos barrios dibujados con figuras: el Alto tiene muchos más niños y por eso más muertes por habitante, aunque niños y adultos mueran allí menos.](../../assets/diagramas/clases/C013.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -39,11 +39,11 @@ Antes de seguir, responde por escrito dos preguntas. Si fueras el intendente y t
 
 ## 🎯 Propósito
 
-Esta es la primera clase de matemáticas del programa y trata de una decisión que se toma antes de cualquier modelo: **qué número se puede comparar con qué otro**. Parece una cuestión escolar. No lo es. Una proporción muy grande de los errores cuantitativos en historia y en ciencias sociales ocurre antes de la primera regresión, en el momento en que alguien pone dos cifras una junto a otra: muertes de una ciudad grande contra muertes de una ciudad pequeña, recaudación en pesos de 1850 contra recaudación en pesos de 1920, protestas de un decenio contra protestas de un año, la tasa de un barrio lleno de niños contra la de un barrio lleno de adultos.
+El caso de apertura deja una incomodidad útil: el secretario dividió bien, el médico dividió bien, y aun así sus conclusiones se contradicen. Lo que falló no fue la aritmética. Falló algo anterior, que casi nunca se nombra: la decisión de **qué número se puede poner junto a qué otro**. Parece una cuestión de colegio, pero buena parte de los errores cuantitativos en historia y ciencias sociales ocurre justo ahí, antes de cualquier modelo. Muertes de una ciudad grande contra muertes de una ciudad pequeña. Pesos de 1850 contra pesos de 1920. Protestas de un decenio contra protestas de un año. La tasa de un barrio lleno de niños contra la de un barrio lleno de adultos.
 
-Lo que esta clase habilita es un protocolo de cinco preguntas que puedes aplicar a cualquier cifra antes de interpretarla. ¿Es un stock, un flujo o una tasa? ¿Cuáles son sus unidades? ¿Cuál es su denominador y quién estaba expuesto al riesgo de aparecer en el numerador? ¿Qué orden de magnitud debería tener si todo estuviera bien? ¿Difieren en composición los grupos que se comparan? Con esas cinco preguntas se detecta la mayoría de los disparates, incluidos los propios.
+En esta clase vas a aprender a distinguir tres tipos de cifras que en la conversación diaria se confunden (lo que hay en un momento, lo que ocurre durante un periodo y lo que resulta de dividir una por otra), a cuidar los denominadores como se cuidan las unidades en una receta, y a separar cuánto de una diferencia entre dos tasas viene del riesgo real y cuánto de que los grupos están armados de distinta manera. También vas a ver cómo una identidad contable muy simple permite descubrir, sin salir del escritorio, que una cifra de archivo está mal copiada.
 
-Al terminar deberías poder recibir una tabla de un informe municipal, de un artículo o de un estudiante, y decir en veinte minutos cuáles de sus comparaciones son legítimas, cuáles necesitan un ajuste y cuáles no admiten arreglo con los datos disponibles. También deberías poder escribir tus propias cifras de modo que otra persona las reproduzca a mano, que es el criterio de cierre de todo el bloque B03.
+Al final deberías poder mirar una tabla de un informe municipal, de un artículo o de un compañero y decir cuáles de sus comparaciones son legítimas, cuáles necesitan un ajuste y cuáles no tienen arreglo con los datos disponibles. Y deberías poder escribir tus propias cifras de modo que otra persona las recalcule a mano, que es el criterio de cierre de todo el bloque B03.
 
 ## 📋 Resultados de aprendizaje
 
@@ -61,17 +61,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Stock.** Una cantidad que existe en un instante y se mide con una fotografía: habitantes al 31 de diciembre, pesos en la caja municipal, barcos en la bahía. *Definición operacional:* tiene sentido preguntar «cuánto había en la fecha $t$» sin mencionar ningún intervalo. *Contraejemplo:* «las defunciones de 1875» no son un stock, porque la pregunta «cuántas defunciones había el 3 de marzo» cambia de naturaleza: hay que decir desde cuándo se cuentan.
+**Stock.** Es lo que hay en un instante, como una fotografía: los habitantes al 31 de diciembre, los pesos que hay hoy en la caja municipal, los barcos anclados en la bahía a las seis de la mañana. Se reconoce porque puedes preguntar «cuánto había en tal fecha» sin tener que decir desde cuándo se cuenta. «Las defunciones de 1875» no pasa la prueba: si alguien pregunta cuántas había el 3 de marzo, la pregunta no tiene sentido hasta que se aclare desde qué día se empezó a contar. Por eso se confunde tanto con su vecino, el flujo.
 
-**Flujo.** Una cantidad que se acumula a lo largo de un intervalo: nacimientos en un año, toneladas desembarcadas en un mes, pesos recaudados en un ejercicio fiscal. *Definición operacional:* sus unidades incluyen un tiempo en el denominador (personas/año), y al duplicar la duración del intervalo se espera, a ritmo constante, duplicar la cantidad. *Contraejemplo:* la deuda pública es un stock aunque se hable de ella junto al déficit, que sí es un flujo; sumar deuda de 1870 y deuda de 1871 cuenta dos veces los mismos pesos.
+**Flujo.** Es lo que pasa durante un intervalo, como una película y no como una foto: nacimientos en un año, toneladas desembarcadas en un mes, pesos recaudados en un ejercicio fiscal. Sus unidades llevan un tiempo dentro (personas por año), y si el ritmo es constante, al duplicar la duración se duplica la cantidad. Un buen ejemplo de confusión es la deuda pública, que es un stock, y el déficit, que es un flujo que la va engordando. Si sumas la deuda de 1870 y la de 1871 estás contando dos veces los mismos pesos.
 
-**Tasa de ocurrencia.** El cociente entre un número de eventos y la exposición que pudo producirlos, medida en personas-año u otra unidad de oportunidad. *Definición operacional:* toda persona que contribuye al numerador debe haber contribuido al denominador mientras estaba expuesta. *Contraejemplo:* dividir las muertes en el hospital del puerto por la población del puerto infla la tasa si buena parte de los fallecidos eran marineros de paso que nunca fueron contados como habitantes.
+**Tasa de ocurrencia.** Cuántos eventos ocurrieron por cada unidad de *exposición*, esto es, por cada persona que estuvo en condiciones de que el evento le pasara y durante cuánto tiempo estuvo así. Se mide en personas-año: quien vivió todo 1875 en la ciudad aporta una, quien estuvo tres meses aporta un cuarto. La regla para no equivocarse es que toda persona que cuenta en el numerador tiene que haber contado en el denominador. Si dividieras las muertes del hospital del puerto por los habitantes del puerto, la tasa saldría inflada, porque muchos de los fallecidos eran marineros de paso que nunca figuraron como vecinos.
 
-**Unidad y dimensión.** La unidad es la vara con que se mide (varas, metros, pesos, habitantes); la dimensión es el tipo de cosa medida (longitud, dinero, personas, tiempo). *Definición operacional:* dos términos pueden sumarse o compararse solo si tienen la misma dimensión, y pueden hacerlo sin conversión solo si tienen además la misma unidad. *Contraejemplo:* un «índice de presión» que suma precio del pan en centavos y número de desertores no tiene dimensión definida; para combinarlos hay que normalizar primero, con los problemas que se estudian en [C016](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md).
+**Unidad y dimensión.** La unidad es la vara con que se mide (metros, pesos, habitantes) y la dimensión es el tipo de cosa que se mide (longitud, dinero, personas, tiempo). Piensa en la receta que pide «una taza de harina» y «una cucharada de sal»: puedes sumar cucharadas con cucharadas, pero sumar tazas con minutos no tiene sentido. Dos cantidades solo se suman o se comparan si tienen la misma dimensión, y sin convertir nada solo si además tienen la misma unidad. Un «índice de presión» que suma el precio del pan en centavos con el número de desertores no tiene dimensión alguna; para combinarlos primero hay que normalizar, y ese es el tema de [C016](../B03-matematicas-para-sistemas-sociales/C016-normalizacion-e-indices.md).
 
-**Efecto de composición.** La parte de la diferencia entre dos tasas agregadas que se debe a que los grupos tienen distinta mezcla interna, y no a que las tasas específicas difieran. *Definición operacional:* es la diferencia que persistiría si se asignaran a ambos grupos las mismas tasas por subgrupo y se conservara la mezcla de cada uno. *Contraejemplo:* si dos barrios tienen exactamente la misma estructura de edades, la diferencia entre sus tasas brutas no contiene efecto de composición por edad, aunque puede contenerlo por sexo, oficio o cualquier otra variable.
+**Efecto de composición.** Cuando comparas dos tasas totales, parte de la diferencia puede deberse a que los dos grupos están hechos de proporciones distintas de gente (más niños aquí, más estibadores allá) y no a que el riesgo de cada tipo de persona sea distinto. Esa parte es el efecto de composición. Lo puedes aislar preguntándote qué diferencia quedaría si a los dos grupos se les asignaran las mismas tasas por subgrupo y cada uno conservara su propia mezcla. Ojo con que depende de la variable que mires: dos barrios con exactamente la misma estructura de edades no tienen efecto de composición por edad, aunque sí pueden tenerlo por sexo, por oficio o por cualquier otra característica.
 
-**Orden de magnitud.** La potencia de diez en cuyo entorno cae una cantidad. *Definición operacional:* antes de aceptar una cifra, se calcula por una vía independiente y gruesa qué valor debería tener, y se comprueba que ambos no difieren en un factor de diez o más. *Contraejemplo:* comprobar que 24.500 no es exactamente 24.512 no es un control de orden de magnitud; comprobar que una ciudad de 24.500 habitantes no pudo enterrar a 7.000 personas en un año ordinario sí lo es.
+**Orden de magnitud.** Es la potencia de diez cerca de la cual está una cantidad: decenas, centenas, miles. El control consiste en reconstruir una cifra por una vía independiente y gruesa y comprobar que ambas no difieran en un factor de diez o más. No tiene que ver con verificar que 24.500 no sea en realidad 24.512; tiene que ver con preguntarse si una ciudad de 24.500 habitantes pudo enterrar a 7.000 personas en un año normal. Eso sí es un control de orden de magnitud, y lo hace cualquiera con lápiz y cinco minutos.
 
 ## 📖 Desarrollo
 
@@ -79,7 +79,7 @@ Al finalizar la clase podrás:
 
 Hoy damos por evidente que un kilogramo es un kilogramo. Para la mayor parte del pasado que estudia la cliodinámica eso es falso. Witold Kula mostró que las medidas preindustriales europeas eran objetos sociales y políticos: variaban entre pueblos vecinos, cambiaban según se comprara o se vendiera, incorporaban convenciones sobre si el recipiente se llenaba al ras o colmado, y podían ser manipuladas por señores y comerciantes como forma encubierta de modificar precios y tributos (Kula, 1986). Una serie que registra «fanegas de trigo» durante dos siglos puede estar registrando, en parte, la historia de la fanega.
 
-La reflexión formal sobre qué operaciones admite un número es más reciente. Percy Bridgman sistematizó para la física el análisis dimensional, es decir, el uso de las dimensiones de las cantidades para decidir qué relaciones entre ellas pueden tener sentido (Bridgman, 1922). En psicología, S. S. Stevens propuso la distinción entre escalas nominales, ordinales, de intervalo y de razón, con la tesis de que cada escala autoriza unas operaciones estadísticas y no otras (Stevens, 1946). Su taxonomía ha sido muy discutida, pero deja una pregunta que sigue siendo la correcta: antes de promediar, ¿qué representa la distancia entre dos valores de esta variable?
+La reflexión formal sobre qué operaciones admite un número es más reciente. Percy Bridgman sistematizó para la física el análisis dimensional, es decir, el uso de las dimensiones de las cantidades para decidir qué relaciones entre ellas pueden tener sentido (Bridgman, 1922). En psicología, S. S. Stevens propuso la distinción entre escalas nominales, ordinales, de intervalo y de razón, con la tesis de que cada escala autoriza unas operaciones estadísticas y no otras (Stevens, 1946). Las nominales solo nombran categorías (oficio, barrio); las ordinales además ordenan (poco, medio, mucho), pero sin decir cuánto separa un escalón de otro; las de intervalo tienen distancias comparables, aunque sin un cero natural (como una fecha); y las de razón tienen además un cero con sentido (habitantes, pesos). Su taxonomía ha sido muy discutida, pero deja una pregunta que sigue siendo la correcta: antes de promediar, ¿qué representa la distancia entre dos valores de esta variable?
 
 La tercera raíz es demográfica. Desde que existen registros de defunciones por edad, los estadísticos saben que comparar la mortalidad bruta de dos poblaciones con pirámides distintas es comparar dos cosas a la vez. La estandarización de tasas y su descomposición, formalizada entre otros por Evelyn Kitagawa (Kitagawa, 1955), es la respuesta técnica, y constituye hoy materia de manual (Preston et al., 2001). El caso de apertura es, en esencia, un problema resuelto por esa tradición.
 
@@ -91,25 +91,37 @@ Conviene ver de dónde sale el error, porque no sale de dividir mal. Sale de una
 
 ```mermaid
 flowchart TD
-    A[Eventos ocurridos] --> B[Eventos registrados]
-    B --> C{Que se cuenta}
-    C --> D[Numerador]
-    E[Personas presentes] --> F[Personas censadas]
-    F --> G[Denominador o exposicion]
-    D --> H[Tasa bruta]
+    A["Eventos ocurridos"] --> B["Eventos registrados"]
+    B --> C{"¿Qué se cuenta?"}
+    C --> D["Numerador"]
+    E["Personas presentes"] --> F["Personas censadas"]
+    F --> G["Denominador o exposición"]
+    D --> H["Tasa bruta"]
     G --> H
-    I[Composicion por edad u oficio] --> H
-    H --> J{Misma unidad, periodo y mezcla}
-    J -->|Si| K[Comparacion legitima]
-    J -->|No| L[Convertir, ajustar o estandarizar]
-    L --> M{Hay datos para ajustar}
-    M -->|Si| K
-    M -->|No| N[Declarar que no es comparable]
+    I["Composición por edad u oficio"] --> H
+    H --> J{"¿Misma unidad, periodo y mezcla?"}
+    J -->|"Sí"| K["Comparación legítima"]
+    J -->|"No"| L["Convertir, ajustar o estandarizar"]
+    L --> M{"¿Hay datos para ajustar?"}
+    M -->|"Sí"| K
+    M -->|"No"| N["Declarar que no es comparable"]
 ```
 
 El diagrama tiene una salida que suele olvidarse, la de abajo a la derecha. Hay comparaciones que no se pueden arreglar con los datos disponibles, y decirlo es un resultado. Si de un barrio conocemos las muertes por edad y del otro solo el total, ninguna habilidad aritmética permite separar composición y riesgo.
 
-Cada flecha admite una pregunta de control. Entre A y B: ¿qué muertes no llegaban al libro parroquial? Los párvulos sin bautizar, los disidentes religiosos o quienes morían en el mar son candidatos obvios. Entre E y F: ¿el censo contaba población residente o población presente la noche del empadronamiento? En un puerto la diferencia puede ser de miles. Entre H y J: ¿el numerador cubre un año calendario y el denominador corresponde a una fecha dentro de ese año? El protocolo de cinco preguntas del propósito es simplemente este diagrama recorrido de arriba abajo.
+Cada flecha admite una pregunta de control. Entre A y B: ¿qué muertes no llegaban al libro parroquial? Los párvulos sin bautizar, los disidentes religiosos o quienes morían en el mar son candidatos obvios. Entre E y F: ¿el censo contaba población residente o población presente la noche del empadronamiento? En un puerto la diferencia puede ser de miles. Entre H y J: ¿el numerador cubre un año calendario y el denominador corresponde a una fecha dentro de ese año? Todo ese recorrido se puede resumir en cinco preguntas que conviene hacerle a cualquier cifra, y que se explican en la sección siguiente.
+
+### Cinco preguntas para cualquier cifra
+
+El diagrama anterior se vuelve más práctico si lo conviertes en una lista de control. Antes de interpretar una cifra, pregúntate:
+
+1. **¿Es un stock, un flujo o una tasa?** Si no lo sabes, no sabes qué operaciones admite. Sumar flujos de años distintos tiene sentido; sumar stocks de años distintos casi nunca.
+2. **¿Cuáles son sus unidades?** Escríbelas al lado de la cifra. Si no aparecen en la fuente, es la primera búsqueda que hay que hacer.
+3. **¿Cuál es su denominador, y quién estaba expuesto al riesgo de aparecer en el numerador?** Esta es la pregunta que habría salvado al secretario del caso de apertura de atribuirle algo al aire de los cerros.
+4. **¿Qué orden de magnitud debería tener si todo estuviera bien?** Una estimación gruesa por otra vía, como se verá más abajo, basta para descartar disparates.
+5. **¿Difieren en composición los grupos que se comparan?** Es decir, ¿están hechos de la misma mezcla de edades, oficios o lo que sea relevante? Si no, la comparación directa mezcla riesgo con estructura.
+
+Con estas cinco preguntas se detecta la mayoría de los disparates, incluidos los propios. Después de leer lo que sigue, vuelve a esta lista y comprueba que sabes qué técnica corresponde a cada una.
 
 ### Medición: stocks, flujos y la identidad que los ata
 
@@ -119,9 +131,9 @@ $$
 N_{t+1} = N_t + B_t - D_t + I_t - E_t.
 $$
 
-A esto se le llama ecuación de balance demográfico. No es una teoría y no puede ser falsa: es la definición de lo que significa contar personas sin perder ninguna. Por eso es un instrumento de auditoría tan poderoso. Si un archivo ofrece dos censos y los libros de nacimientos y defunciones entre ambos, la identidad obliga a la migración neta a tomar un valor determinado. Si ese valor resulta absurdo —por ejemplo, la llegada neta de media ciudad en un año sin ferrocarril, puerto nuevo ni guerra— alguno de los otros términos está mal.
+A esto se le llama ecuación de balance demográfico. No es una teoría y no puede ser falsa: es la definición de lo que significa contar personas sin perder ninguna. Por eso es un instrumento de auditoría tan poderoso. Si un archivo ofrece dos censos y los libros de nacimientos y defunciones entre ambos, la identidad obliga a la migración neta (llegados menos salidos) a tomar un valor determinado: despejándola, sale sola. Si ese valor resulta absurdo —por ejemplo, la llegada neta de media ciudad en un año sin ferrocarril, puerto nuevo ni guerra— alguno de los otros términos está mal.
 
-Obsérvense las unidades. $N$ se mide en personas. $B$, $D$, $I$ y $E$ se miden en personas por año, y al escribir la ecuación para un paso de un año se están multiplicando implícitamente por «1 año», lo que los convierte en personas. Si el intervalo entre censos es de diez años, hay que sumar diez flujos anuales; usar el flujo de un solo año es un error de factor diez que la comprobación dimensional habría detectado.
+Fíjate en las unidades. $N$ se mide en personas. $B$, $D$, $I$ y $E$ son flujos, es decir, personas por año; al escribir la ecuación para un paso de exactamente un año los estamos multiplicando en silencio por «1 año», y por eso quedan en personas y la suma cuadra. Si el intervalo entre censos es de diez años, hay que sumar diez flujos anuales; usar el flujo de un solo año es un error de factor diez que la comprobación dimensional habría detectado.
 
 La tasa de ocurrencia requiere un denominador más cuidadoso: la exposición en **personas-año**. Una persona que vivió en la ciudad todo 1875 aporta una persona-año; un marinero que estuvo tres meses aporta 0,25. Cuando la población cambia poco y de forma aproximadamente lineal, la población a mitad de año es una buena aproximación de las personas-año totales. Cuando cambia mucho, deja de serlo. Si una epidemia mata o expulsa a un cuarto de la ciudad en febrero, dividir las muertes del año por la población de enero y dividirlas por la de diciembre dará dos tasas muy distintas, y ninguna será la correcta.
 
@@ -141,37 +153,37 @@ Con el dinero ocurre lo mismo con un nivel adicional. Un salario de dos pesos di
 
 ### Variantes: comparar poblaciones con distinta mezcla
 
-El caso de apertura es una instancia de lo que se conoce como paradoja de Simpson: una asociación que tiene un signo en cada subgrupo puede tener el signo contrario en el agregado. Edward Simpson discutió el problema en el contexto de tablas de contingencia (Simpson, 1951), y el ejemplo empírico que lo hizo célebre es el de las admisiones de posgrado en la Universidad de California en Berkeley, donde una desventaja agregada de las postulantes se explicaba en gran parte porque postulaban con mayor frecuencia a departamentos con tasas de admisión bajas (Bickel et al., 1975).
+El caso de apertura es una instancia de lo que se conoce como paradoja de Simpson: una relación que apunta en un sentido dentro de cada subgrupo (el Alto es mejor entre los niños y mejor entre los adultos) puede apuntar en el sentido contrario en el total (el Alto sale peor). Edward Simpson discutió el problema en tablas que cruzan dos o más características de las mismas personas (Simpson, 1951), y el ejemplo empírico que lo hizo célebre es el de las admisiones de posgrado en la Universidad de California en Berkeley, donde una desventaja agregada de las postulantes se explicaba en gran parte porque postulaban con mayor frecuencia a departamentos con tasas de admisión bajas (Bickel et al., 1975).
 
-Hay dos herramientas estándar para estos casos. La primera es la **estandarización directa**: se elige una población de referencia con una mezcla determinada y se calcula qué tasa bruta tendría cada grupo si tuviera esa mezcla. Si $r_{gi}$ es la tasa del grupo $g$ en la categoría de edad $i$, y $w_i^{*}$ es la proporción de esa categoría en la población de referencia,
+Hay dos herramientas estándar para estos casos. La primera es la **estandarización directa**: se elige una población de referencia con una mezcla determinada y se calcula qué tasa bruta tendría cada grupo si tuviera esa mezcla. Dicho en simple, haces que los dos barrios «jueguen con las mismas fichas» y comparas lo que resulta. Si $r_{gi}$ es la tasa del grupo $g$ en la categoría de edad $i$, y $w_i^{*}$ es la proporción de esa categoría en la población de referencia,
 
 $$
 R_g^{*} = \sum_i w_i^{*}\, r_{gi}.
 $$
 
-La segunda es la **descomposición de Kitagawa**, que reparte la diferencia entre dos tasas brutas en dos sumandos: uno debido a la diferencia de mezclas y otro debido a la diferencia de tasas específicas. Con $w_{gi}$ la proporción de la categoría $i$ en el grupo $g$,
+La segunda es la **descomposición de Kitagawa**, que reparte la diferencia entre dos tasas brutas en dos sumandos: uno debido a la diferencia de mezclas y otro debido a la diferencia de tasas específicas. Es como averiguar, de un aumento de la cuenta del supermercado, cuánto se debe a que compraste más cosas y cuánto a que las cosas subieron de precio. Con $w_{gi}$ la proporción de la categoría $i$ en el grupo $g$,
 
 $$
 R_A - R_B = \underbrace{\sum_i (w_{Ai}-w_{Bi})\,\frac{r_{Ai}+r_{Bi}}{2}}_{\text{composición}} + \underbrace{\sum_i (r_{Ai}-r_{Bi})\,\frac{w_{Ai}+w_{Bi}}{2}}_{\text{tasas}}.
 $$
 
-La identidad es exacta con dos grupos y una variable de clasificación. Cada término usa como ponderador el promedio del otro factor entre los dos grupos, lo que evita que el resultado dependa de cuál de los dos se toma como base.
+La identidad es exacta con dos grupos y una variable de clasificación. En cada sumando, la diferencia de un factor (mezcla o tasa) se multiplica por el promedio del otro factor entre los dos grupos. Ese promedio evita que el resultado cambie según cuál de los dos grupos se tome como base.
 
-Existe también la estandarización indirecta, que aplica tasas específicas de referencia a la mezcla de cada grupo para obtener un número de eventos esperado y lo compara con el observado. Es la opción habitual cuando los subgrupos son tan pequeños que sus tasas propias resultan inestables, algo frecuente en datos parroquiales. Tiene un costo: dos razones indirectas calculadas para dos grupos distintos no son estrictamente comparables entre sí, porque cada una usa la mezcla propia.
+Existe también la estandarización indirecta, que sigue el camino inverso: toma las tasas de una población de referencia, las aplica a la mezcla de cada grupo para calcular cuántas muertes se esperarían, y compara ese número con las muertes realmente observadas. Es la opción habitual cuando los subgrupos son tan pequeños que sus tasas propias bailan de un año a otro, algo frecuente en datos parroquiales. Tiene un costo: los resultados de dos grupos distintos no son del todo comparables entre sí, porque cada uno se calculó con su propia mezcla.
 
 Ninguna de estas técnicas decide por qué variable estandarizar. Ajustar por edad parece obvio en mortalidad. Ajustar por oficio puede borrar precisamente el mecanismo de interés, si la hipótesis es que el trabajo portuario mata. La elección de la variable de ajuste es una decisión causal, y se estudia como tal en [B04](../B04-estadistica-y-causalidad/README.md).
 
 ### Órdenes de magnitud: el control que cuesta un minuto
 
-La última herramienta es la más barata. Antes de usar una cifra, se la reconstruye de manera gruesa por otra vía. El género tiene nombre en física —estimaciones de Fermi— y una literatura didáctica entretenida (Weinstein y Adam, 2008). En historia cuantitativa su uso es inmediato.
+La última herramienta es la más barata. Antes de usar una cifra, la reconstruyes de manera gruesa por otra vía, con números redondos y sin calculadora. En física se llaman estimaciones de Fermi, por el físico que las usaba para calcular cosas como cuántos afinadores de piano hay en una ciudad, y existe una literatura didáctica entretenida al respecto (Weinstein y Adam, 2008). En historia cuantitativa su uso es inmediato.
 
-Supón que un viajero afirma que de Puerto Ejemplo salían, hacia 1860, 400.000 toneladas de trigo al año. ¿Es plausible? Los barcos de vela de la ruta, en nuestro mundo ficticio, cargan unas 500 toneladas. Se necesitarían 800 salidas anuales, más de dos barcos cargados por día, todos los días, desde un muelle que según el plano tiene tres sitios de atraque y en una ciudad de unos 17.000 habitantes. Además, con un rendimiento supuesto de una tonelada por hectárea, harían falta 400.000 hectáreas sembradas de excedente en un interior que se recorre en dos días a caballo. La cifra no queda refutada con certeza, pero queda bajo sospecha fuerte: lo razonable es buscar el manifiesto aduanero y preguntarse si el viajero escribió quintales.
+Supón que un viajero afirma que de Puerto Ejemplo salían, hacia 1860, 400.000 toneladas de trigo al año. ¿Es plausible? Hagamos la cuenta en voz alta. Los barcos de vela de la ruta, en nuestro mundo ficticio, cargan unas 500 toneladas. Se necesitarían 800 salidas anuales, más de dos barcos cargados por día, todos los días, desde un muelle que según el plano tiene tres sitios de atraque y en una ciudad de unos 17.000 habitantes. Además, con un rendimiento supuesto de una tonelada por hectárea, harían falta 400.000 hectáreas sembradas de excedente en un interior que se recorre en dos días a caballo. La cifra no queda refutada con certeza, pero queda bajo sospecha fuerte: lo razonable es buscar el manifiesto aduanero y preguntarse si el viajero escribió quintales.
 
-El método tiene tres pasos: descomponer la cantidad en factores que se puedan acotar, asignar a cada factor un valor con un rango generoso y multiplicar los extremos. Si la cifra bajo examen cae fuera incluso del rango generoso, hay un problema. Si cae dentro, no se ha demostrado nada: el control es asimétrico y sirve para descartar, no para confirmar.
+El método tiene tres pasos: descomponer la cantidad en factores que se puedan acotar (barcos por año, toneladas por barco), asignar a cada factor un valor con un rango generoso y multiplicar los extremos. Si la cifra bajo examen cae fuera incluso del rango generoso, hay un problema. Si cae dentro, no se ha demostrado nada: el control es asimétrico, sirve para descartar y no para confirmar.
 
 ### Frontera: cuándo el denominador es el problema de investigación
 
-Hasta aquí el denominador ha sido algo que existe y que hay que encontrar. En muchas preguntas cliodinámicas, construirlo es la parte difícil y discutible. ¿Cuál es la población expuesta al riesgo de una guerra civil: los países, los años-país, las parejas de grupos étnicos? ¿Cuál es el denominador de la «tasa de golpes de Estado» en un periodo en que se están creando los Estados? ¿Por cuántos habitantes se divide la producción de textos de una sociedad de la que no conocemos la población dentro de un factor tres?
+Hasta aquí el denominador ha sido algo que existe y que hay que encontrar. En muchas preguntas de cliodinámica, que es el estudio matemático de la historia, construirlo es la parte difícil y discutible. ¿Cuál es la población expuesta al riesgo de una guerra civil: los países, los años-país, las parejas de grupos étnicos? ¿Cuál es el denominador de la «tasa de golpes de Estado» en un periodo en que se están creando los Estados? ¿Por cuántos habitantes se divide la producción de textos de una sociedad de la que no conocemos la población dentro de un factor tres?
 
 Pat Hudson insiste, en su introducción a los métodos cuantitativos para historiadores, en que las categorías con que se cuenta son parte del objeto estudiado y no un preliminar neutro (Hudson, 2000). La consecuencia práctica es que conviene reportar el resultado con al menos dos denominadores defendibles. Si la frase «la violencia política aumentó» es verdadera por habitante y falsa por persona urbana adulta, el lector tiene derecho a saberlo. Si es verdadera con ambos, la conclusión gana fuerza a un costo mínimo.
 
@@ -179,7 +191,7 @@ Cuando el denominador se conoce con error grande, el error se propaga al cocient
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C013](../../assets/diagramas/clases/C013-ejemplo.svg)
+![Gráfico de cascada: de 23,75 a 33,20 muertes por mil, la composición por edad suma 11,725 y las tasas específicas restan 2,275.](../../assets/diagramas/clases/C013-ejemplo.svg)
 
 Resolvamos a mano el informe del intendente. Todos los datos son **ficticios** y corresponden a Puerto Ejemplo en 1875.
 
@@ -276,23 +288,21 @@ for anio, n0, b, d, n1 in libro:
 
 Las tres primeras líneas reproducen el cálculo a mano: 9,450 de diferencia, 11,725 de composición y −2,275 de tasas. La instrucción `assert` convierte la comprobación del paso 5 en parte del programa: si alguien modifica la función y la identidad deja de cerrar, la ejecución se detiene.
 
-La tabla inferior es más interesante. En cuatro de los cinco años, la migración neta implícita es de unos pocos cientos de personas, en torno al 1 % o 2 % de la población. En 1878 la identidad exige la llegada neta de más de 6.000 personas, alrededor de la cuarta parte de la ciudad, y que se compense con exactitud con una mortalidad diez veces superior a la habitual. Nada en el programa «sabe» que la cifra correcta era 720. Lo que hace la identidad es localizar la fila que hay que ir a mirar al archivo.
+La tabla que imprime el programa es más interesante. En cuatro de los cinco años, la migración neta implícita es de unos pocos cientos de personas, en torno al 1 % o 2 % de la población. En 1878 la identidad exige la llegada neta de más de 6.000 personas, alrededor de la cuarta parte de la ciudad, y que se compense con exactitud con una mortalidad diez veces superior a la habitual. Nada en el programa «sabe» que la cifra correcta era 720. Lo que hace la identidad es localizar la fila que hay que ir a mirar al archivo.
 
 Prueba tres variaciones. Cambia la población de referencia del ejemplo para estandarizar con la mezcla del Puerto y luego con la del Alto, y observa que los niveles cambian mientras que el orden se mantiene. Sustituye el 7.200 por 720 y comprueba que la alerta desaparece. Y baja el umbral de alerta del 5 % al 1,5 %: aparecerán falsos positivos, lo que te obligará a pensar qué migración anual es plausible en un puerto.
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene sin reservas** la parte formal. La ecuación de balance, la ponderación de tasas por sus denominadores y la descomposición de Kitagawa para dos grupos son identidades algebraicas. No dependen de ninguna teoría sobre la sociedad y no necesitan validación empírica. Si una aplicación no cierra, el error está en la aplicación.
+Lo más sólido de la clase es la parte formal. La ecuación de balance, la ponderación de tasas por sus denominadores y la descomposición de Kitagawa para dos grupos son identidades algebraicas: no dependen de ninguna teoría sobre la sociedad y no necesitan validación empírica. Si una aplicación no cierra, el error está en la aplicación, nunca en la identidad.
 
-**Sostiene con firmeza** que la composición puede invertir el signo de una comparación agregada, y que esto ocurre en datos reales y no solo en ejemplos construidos. El caso de Berkeley es el más citado (Bickel et al., 1975), y en demografía la sensibilidad de las tasas brutas a la estructura por edades es conocimiento de manual (Preston et al., 2001).
+También hay bastante seguridad en que la composición puede dar vuelta el signo de una comparación, y no solo en ejemplos fabricados. El caso de Berkeley es el más citado (Bickel et al., 1975), y que las tasas brutas dependen mucho de la estructura por edades es conocimiento de manual en demografía (Preston et al., 2001). Donde hay que ir con más cuidado es en lo que se hace con el segundo sumando de la descomposición, el de las tasas. Que dos poblaciones tengan tasas distintas después de ajustar por edad no significa que el lugar cause la diferencia: pueden diferir en oficio, ingreso, origen o calidad del registro. Y con tramos de edad gruesos queda composición escondida dentro de cada tramo; si los menores de quince años del Alto tienen en promedio diez años y los del Puerto tres, buena parte de la «ventaja» del Alto podría seguir siendo un efecto de edad.
 
-**Sostiene con condiciones** la interpretación del término «de tasas» como diferencia de riesgo. Que dos poblaciones tengan tasas específicas distintas después de ajustar por edad no significa que el lugar cause la diferencia. Pueden diferir en oficio, ingreso, origen o calidad del registro. Además, con tramos de edad gruesos queda composición residual dentro de cada tramo: si los menores de quince años del Alto tienen en promedio diez años y los del Puerto tres, buena parte de la «ventaja» del Alto podría ser todavía efecto de edad.
+Donde sí hay discusión, y abierta, es en cómo decidir por qué variables ajustar. Una posición sostiene que la paradoja de Simpson no tiene solución puramente estadística, porque la misma tabla pide ajustar o no ajustar según cuál sea la estructura causal que la produjo. Otra, más pragmática, defiende reportar siempre tasas brutas, específicas y estandarizadas, y dejar la elección a la vista del lector. Las dos coinciden en algo importante: ajustar por una variable que es consecuencia de la exposición estudiada puede introducir sesgo en vez de quitarlo.
 
-**Es materia de debate**, en la literatura metodológica, cómo decidir por qué variables ajustar. Una posición sostiene que la paradoja de Simpson no tiene solución puramente estadística, porque la misma tabla exige ajustar o no ajustar según cuál sea la estructura causal que la produjo. Otra, más pragmática, defiende reportar siempre tasas brutas, específicas y estandarizadas, y dejar la elección a la vista del lector. Ambas coinciden en algo importante: ajustar por una variable que es consecuencia de la exposición estudiada puede introducir sesgo en vez de quitarlo.
+Hay además cosas que la clase no puede prometer. Una cifra plausible no es una cifra verdadera: el control de órdenes de magnitud descarta disparates de factor diez y deja pasar errores del 40 %. Y que una serie cumpla la ecuación de balance no la vuelve correcta, porque un copista que calculó la población final a partir de sus propios nacimientos y defunciones, errores incluidos, producirá un libro que cierra a la perfección. En ese caso la consistencia interna no aporta información independiente, así que conviene preguntar siempre si alguno de los términos se obtuvo como residuo de los demás.
 
-**No sostiene** que una cifra plausible sea una cifra verdadera. El control de órdenes de magnitud descarta disparates de factor diez y deja pasar errores del 40 %. Tampoco sostiene que una serie que satisface la ecuación de balance sea correcta: un copista que calculó la población final a partir de sus propios nacimientos y defunciones, errores incluidos, producirá un libro que cierra a la perfección. En ese caso la consistencia interna no aporta información independiente, y conviene preguntar siempre si alguno de los términos fue obtenido como residuo de los demás.
-
-**No sostiene**, por último, ninguna afirmación sobre ciudades reales a partir de Puerto Ejemplo. Los números fueron elegidos para que la paradoja aparezca. Muestran que algo es posible; no dicen con qué frecuencia ocurre.
+Y, por último, nada de lo visto autoriza a decir algo sobre ciudades reales a partir de Puerto Ejemplo. Sus números se eligieron para que la paradoja aparezca; muestran que algo es posible, no con qué frecuencia ocurre.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -306,7 +316,7 @@ Para América Latina en conjunto vale una advertencia adicional sobre la composi
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): auditar una tabla.** Cada grupo elige una tabla con al menos seis cifras de un anuario estadístico, un censo o un artículo de historia económica de acceso abierto. El producto es una ficha de dos páginas con cinco columnas, una por cada pregunta del protocolo: tipo de magnitud, unidades, denominador y exposición, control de orden de magnitud, riesgos de composición. Deben elegir la comparación más importante que la tabla invita a hacer y clasificarla como legítima, ajustable o no comparable. Al final, cada grupo entrega su ficha a otro, que intenta recalcular a mano tres cifras usando solo lo escrito. Toda cifra que no pueda reproducirse se devuelve.
+**Taller: auditar una tabla.** Elige una tabla con al menos seis cifras de un anuario estadístico, un censo o un artículo de historia económica de acceso abierto. Prepara una ficha de dos páginas con cinco columnas, una por cada pregunta de la lista de control: tipo de magnitud, unidades, denominador y exposición, control de orden de magnitud y riesgos de composición. Escoge la comparación más importante que la tabla invita a hacer y clasifícala como legítima, ajustable o no comparable. Después déjala reposar un día y, con la mirada fresca, intenta recalcular a mano tres cifras usando solo lo que escribiste en la ficha: toda cifra que no puedas reproducir, vuelve a documentarla. Si lo haces con otras personas, intercambien fichas y recalculen las del otro.
 
 **Ejercicio 1 (básico).** Clasifica como stock, flujo, proporción, razón o tasa, e indica unidades: (a) 98.000 habitantes en el censo de 1925 de Puerto Ejemplo; (b) 3.400 nacimientos en 1925; (c) 34,7 nacimientos por mil personas-año; (d) 112 hombres por cada 100 mujeres; (e) 41 % de la población menor de quince años.
 
@@ -355,21 +365,21 @@ Con entre 4 y 8 personas por casa, la ciudad tendría entre unas 1.700 y unas 3.
 
 ## ⚠️ Errores frecuentes
 
-**Comparar recuentos entre poblaciones de tamaño distinto.** «Hubo más homicidios en la capital que en la aldea» no informa sobre el riesgo. El recuento sirve para planificar recursos; para comparar peligro hace falta la tasa.
+**Comparar recuentos entre poblaciones de tamaño distinto.** «Hubo más homicidios en la capital que en la aldea» no dice nada sobre el riesgo, porque la capital tiene muchísima más gente. El recuento sirve para repartir recursos; para comparar peligro hace falta la tasa.
 
-**Promediar tasas sin ponderar.** El promedio simple de las tasas de diez comunas no es la tasa del conjunto de las diez. Si se quiere la segunda, hay que volver a numeradores y denominadores.
+**Promediar tasas sin ponderar.** Si tienes la tasa de diez comunas, el promedio simple de esas diez cifras no es la tasa de las diez juntas, porque una comuna de 200 habitantes pesaría lo mismo que una de 200.000. Para la tasa del conjunto hay que volver a sumar numeradores y denominadores.
 
-**Borrar el denominador al copiar.** Una columna titulada «mortalidad» con valores como 28,6 puede ser por mil habitantes, por cien nacidos o por diez mil personas-año. Una vez perdida la unidad en una hoja de cálculo, recuperarla puede exigir volver a la fuente. Los nombres de columna deben contener la unidad.
+**Borrar el denominador al copiar.** Una columna titulada «mortalidad» con valores como 28,6 puede estar por mil habitantes, por cien nacidos o por diez mil personas-año, y una vez que la unidad se pierde en una hoja de cálculo, recuperarla puede obligarte a volver a la fuente. Pon la unidad en el nombre de cada columna.
 
-**Ajustar por todo lo disponible.** Estandarizar por edad, oficio, barrio e ingreso a la vez parece prudente y puede eliminar el fenómeno que se quería estudiar, además de dejar celdas con dos o tres personas.
+**Ajustar por todo lo disponible.** Estandarizar por edad, oficio, barrio e ingreso a la vez parece prudente, pero puede borrar el fenómeno que querías estudiar y deja celdas con dos o tres personas.
 
-**Tratar un residuo como una medición.** Si la migración de una serie fue calculada con la ecuación de balance, esa migración absorbe todos los errores de los otros términos. Interpretar sus fluctuaciones como olas migratorias es interpretar ruido de registro.
+**Tratar un residuo como una medición.** Si la migración de una serie se calculó con la ecuación de balance, esa migración absorbe los errores de todos los otros términos. Leer sus altibajos como olas migratorias es leer ruido de registro.
 
-**Reportar más cifras significativas que las que el dato soporta.** Una tasa de 28,571 por mil calculada sobre un censo con un margen de error del 10 % comunica una precisión inexistente. En un informe, «alrededor de 29 por mil, entre 26 y 32 según el denominador» es más honesto y más útil.
+**Reportar más cifras significativas de las que el dato soporta.** Una tasa de 28,571 por mil calculada sobre un censo con un margen de error del 10 % comunica una precisión que no existe. En un informe, «alrededor de 29 por mil, entre 26 y 32 según el denominador» es más honesto y más útil.
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Antes de mirar los apuntes, intenta explicarle el caso de los dos barrios a alguien que no ha leído nada (aunque sea en voz alta, frente a la pared) y luego contesta por escrito:
 
 1. ¿Por qué la tasa bruta del Barrio Alto es mayor si sus dos tasas por edad son menores?
 2. ¿Qué unidades tiene cada término de la ecuación de balance demográfico, y qué cambia si el intervalo entre censos es de diez años?
@@ -378,7 +388,7 @@ Responde por escrito, sin consultar la clase:
 5. ¿Por qué un libro demográfico que cierra perfectamente puede ser falso?
 6. Tienes una cifra de exportaciones de 1840 en «quintales». Enumera qué necesitas saber antes de sumarla a otra de 1910 en toneladas métricas.
 
-La ficha de auditoría del taller se evalúa con esta rúbrica:
+Para revisar tu ficha de auditoría del taller, o para que otra persona la revise, sirve esta rúbrica:
 
 | Criterio | Peso | Insuficiente | Logrado | Destacado |
 |---|---|---|---|---|
@@ -386,7 +396,7 @@ La ficha de auditoría del taller se evalúa con esta rúbrica:
 | Denominador y exposición | 25 % | Acepta el denominador dado | Identifica la población expuesta | Recalcula con un denominador alternativo defendible |
 | Control de magnitud | 15 % | No lo hace | Un control con supuestos explícitos | Control con rangos y discusión de su asimetría |
 | Composición | 25 % | No la considera | Señala la variable relevante | Estandariza o descompone y verifica que cierra |
-| Reproducibilidad | 15 % | No se puede recalcular | Otro grupo reproduce tres cifras | Otro grupo reproduce todas, incluidas las conversiones |
+| Reproducibilidad | 15 % | No se puede recalcular | Se reproducen tres cifras sin ayuda | Se reproducen todas, incluidas las conversiones |
 
 <!-- resumen -->
 > ### 🎒 En pocas palabras
