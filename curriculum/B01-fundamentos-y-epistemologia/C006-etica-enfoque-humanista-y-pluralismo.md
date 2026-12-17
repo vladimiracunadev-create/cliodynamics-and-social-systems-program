@@ -11,7 +11,7 @@
 > **Bloque:** [B01 · Fundamentos y epistemología](README.md) · **Nivel:** Inicial · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — la falacia ecológica y los sesgos de registro están firmemente establecidos, pero qué papel legítimo tienen los valores en la investigación y qué usos de un modelo de inestabilidad son aceptables son cuestiones normativas en disputa.
 
-![Mapa de la clase C006](../../assets/diagramas/clases/C006.svg)
+![Bucle de retroalimentación: un mapa de riesgo atrae vigilancia, la vigilancia produce registros y los registros confirman el mapa](../../assets/diagramas/clases/C006.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,11 +37,11 @@ El ejercicio es anacrónico a propósito, pero ninguno de sus problemas lo es. C
 
 ## 🎯 Propósito
 
-Un programa que enseña a medir presión social, sobreproducción de élites y riesgo de inestabilidad está enseñando, lo quiera o no, a construir instrumentos que pueden usarse contra personas. Un índice de «propensión a la rebelión» por provincia se parece mucho a una lista de lugares que vigilar. Una variable de «fraccionalización étnica» puede terminar sosteniendo la idea de que ciertos pueblos son un problema de seguridad. Y una serie de muertes por década puede contarse de manera que los muertos desaparezcan dos veces.
+Lo perturbador de esa historia es que en ningún momento hizo falta ser mala persona ni calcular mal. Hiciste bien tu trabajo, y el resultado fue una lista de pueblos que vigilar. Cualquiera que aprenda a medir presión social o riesgo de inestabilidad está aprendiendo, lo quiera o no, a construir instrumentos de ese tipo, y por eso esta clase va en el primer bloque y antes de tus primeros datos.
 
-La decisión de investigación que esta clase habilita es **evaluar, antes de empezar, qué puede salir mal con un diseño cliodinámico en tres planos distintos**: el epistémico (inferir sobre personas lo que solo se sabe sobre agregados, heredar los sesgos de quien produjo el registro), el humano (qué se pierde al convertir experiencias en celdas, quién queda sin voz) y el de uso (quién puede hacer qué con el resultado). Los tres se conectan, pero requieren remedios diferentes, y confundirlos produce a la vez investigación peor y ética de fachada.
+Lo que vas a practicar es **preguntarte qué puede salir mal antes de empezar**, y hacerlo por separado en tres lugares. Puede fallar lo que *sabes*: creer algo sobre las personas cuando tus datos solo hablan de provincias, o tomar por realidad lo que le interesó anotar a quien llevaba el registro. Puede fallar lo que les haces a las personas *descritas*: quién queda fuera de la tabla, quién queda expuesto en ella. Y puede fallar el *uso*: qué hará con tu índice alguien con poder. Separarlos importa porque se arreglan distinto. Borrar los nombres de una base de datos no corrige una inferencia falsa, y corregir la inferencia no impide que un gobierno use el mapa para mandar tropas.
 
-El enfoque de la clase es pluralista en un sentido preciso. Sostiene que la misma crisis admite varias descripciones verdaderas, producidas desde posiciones y métodos distintos, y que un estudio responsable dice cuál ha elegido. Esto es compatible con sostener que hay afirmaciones falsas y modelos malos. El caso conductor, la crisis general del siglo XVII, servirá para verlo: lo que para una hacienda real fue una caída de ingresos pudo ser, para una comunidad andina, un respiro o una catástrofe, según qué se le estuviera cobrando.
+Vas a llevar una idea más, que se malentiende con facilidad: el pluralismo. Una misma crisis admite varias descripciones verdaderas. Que bajara la recaudación pudo ser un desastre para la hacienda real y, para una comunidad andina, un respiro o una catástrofe, según qué se le estuviera cobrando. Admitir eso no te obliga a aceptar cualquier cosa, y en el ejemplo trabajado vas a encontrar una conclusión con aspecto científico que es, sencillamente, falsa.
 
 ## 📋 Resultados de aprendizaje
 
@@ -59,17 +59,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Falacia ecológica.** Es la inferencia de relaciones entre atributos individuales a partir de relaciones entre agregados. William Robinson mostró con datos censales estadounidenses que ambas correlaciones pueden diferir enormemente e incluso tener signo opuesto (Robinson, 1950). *Definición operacional:* la conclusión habla de la conducta de personas y los datos solo contienen proporciones por unidad territorial. *Contraejemplo:* afirmar que las provincias con precios altos tuvieron más motines es una inferencia de provincia a provincia y no incurre en la falacia.
+**Falacia ecológica.** Es atribuirles a las personas algo que solo sabes de los grupos o territorios donde viven. Si las provincias con más inmigrantes tienen más delitos, no se sigue que los inmigrantes delincan más: puede que vivan en provincias donde delinque más todo el mundo. William Robinson mostró con censos estadounidenses que la relación entre lugares y la relación entre personas pueden ser muy distintas e incluso de signo opuesto (Robinson, 1950). La alarma debe sonarte cuando la conclusión habla de gente y la tabla solo tiene porcentajes por provincia. Decir «las provincias con pan caro tuvieron más motines» está bien, porque empieza y termina en provincias.
 
-**Silencio de archivo.** Es la ausencia o marginalidad sistemática de ciertos actores, hechos o perspectivas en las fuentes y en los relatos construidos con ellas. *Definición operacional:* puede nombrarse el momento en que se produjo —al crear la fuente, al archivarla, al recuperarla o al narrarla— y el actor afectado. *Contraejemplo:* la pérdida de un legajo por una inundación que no discriminaba contenidos es una laguna, sin ser un silencio en este sentido.
+**Silencio de archivo.** Es la ausencia *sistemática* de ciertas personas o hechos en las fuentes y en los relatos hechos con ellas. Piensa en una hacienda cuyos libros anotan cada fanega de trigo durante un siglo y ni una vez lo que dijeron quienes la cosecharon. Para reconocer uno, pregúntate en qué momento se produjo (al escribir, al archivar, al buscar o al contar) y a quién le tocó. Eso lo distingue de una simple laguna: si una inundación se llevó un legajo sin importarle qué decía, hay un hueco, pero nadie fue silenciado.
 
-**Riesgo inductivo.** Es el riesgo de aceptar una hipótesis falsa o rechazar una verdadera, cuando cada error tiene consecuencias distintas para personas concretas. *Definición operacional:* puede decirse quién carga con el coste de un falso positivo y quién con el de un falso negativo, y esa asimetría influye en el umbral de evidencia. *Contraejemplo:* preferir un resultado porque agrada al investigador es sesgo motivado, cosa distinta de ponderar consecuencias del error.
+**Riesgo inductivo.** Con evidencia incompleta siempre puedes equivocarte en dos sentidos, dando por cierto lo falso o por falso lo cierto, y los dos errores no le cuestan lo mismo a la misma gente. Si publicas que en un valle viene violencia étnica y te equivocas, lo pagan quienes quedaron marcados; si callas y viene, lo pagan quienes no fueron protegidos. Tomar eso en cuenta para decidir *cuánta evidencia vas a exigir* es razonar sobre riesgo inductivo. Es muy distinto de creer un resultado porque te gusta, que es simple sesgo.
 
-**Retroalimentación de vigilancia.** Es el proceso por el cual la atención dirigida por un modelo aumenta el registro del fenómeno en los lugares atendidos, lo que a su vez refuerza el modelo. *Definición operacional:* la probabilidad de que un suceso entre en los datos depende de la predicción anterior para esa unidad. *Contraejemplo:* un modelo de sequías no la genera, porque mirar más una región no hace que llueva menos en ella.
+**Retroalimentación de vigilancia.** Es un círculo: el modelo dice que un barrio es peligroso, se manda más policía, la policía registra más delitos porque está ahí para verlos y esos registros le dan la razón al modelo. Se reconoce preguntando si la probabilidad de que un hecho *entre en los datos* depende de lo que se predijo antes para ese lugar. Con un modelo de sequías no ocurre: por mucho que mires una región, no va a llover menos en ella.
 
-**Gobernanza de datos.** Es el conjunto de derechos, responsabilidades y procedimientos que determinan quién decide sobre la recolección, el acceso y el uso de un conjunto de datos. *Definición operacional:* existe una respuesta documentada a quién puede autorizar, restringir o retirar un uso. *Contraejemplo:* publicar bajo una licencia abierta resuelve condiciones de reutilización y deja sin contestar si la comunidad descrita tenía algo que decir.
+**Gobernanza de datos.** Es la respuesta a la pregunta «¿quién decide sobre estos datos?»: quién puede autorizar que se recojan, quién puede limitar un uso, quién puede pedir que algo se retire. Imagina los expedientes de tierras de una comunidad mapuche, con nombres de abuelos de gente viva. Ponerles una licencia abierta resuelve si un investigador los puede copiar y deja intacta la otra cuestión, si esa comunidad tenía algo que decir.
 
-**Uso dual.** Es la propiedad de un resultado de poder servir tanto a fines de comprensión y prevención como a fines de control o daño. *Definición operacional:* puede describirse un usuario verosímil, una acción perjudicial y qué parte del producto la habilita. *Contraejemplo:* que cualquier conocimiento pueda en abstracto usarse mal no basta; la pregunta es qué añade este producto, a esta resolución, para ese usuario.
+**Uso dual.** Un mismo resultado puede servir para prevenir y para reprimir, como un mapa de lugares con riesgo de protesta, que le sirve a quien planifica ambulancias y a quien planifica detenciones. De casi cualquier conocimiento se puede imaginar un mal uso, así que la pregunta útil tiene que ser concreta: qué usuario verosímil, haciendo qué, causaría qué daño, y qué parte de tu producto, con ese nivel de detalle, se lo facilita.
 
 ## 📖 Desarrollo
 
@@ -87,17 +87,17 @@ Es útil recorrer la cadena completa de un proyecto y marcar en cada eslabón el
 
 ```mermaid
 flowchart TD
-    A[Vida social] --> B[Fuente producida por algun actor]
-    B -->|Silencio de origen| C[Archivo conservado]
-    C -->|Silencio de archivo| D[Codificacion en variables]
-    D -->|Categorias del codificador| E[Modelo o indice]
-    E -->|Falacia ecologica| F[Publicacion]
-    F -->|Perdida de matices| G[Uso por terceros]
-    G -->|Uso dual| H[Decisiones sobre personas]
-    H -->|Retroalimentacion| B
-    I[Comunidades descritas] -.->|Consulta y gobernanza| D
+    A["Vida social"] --> B["Fuente producida por algún actor"]
+    B -->|Silencio de origen| C["Archivo conservado"]
+    C -->|Silencio de archivo| D["Codificación en variables"]
+    D -->|Categorías del codificador| E["Modelo o índice"]
+    E -->|Falacia ecológica| F["Publicación"]
+    F -->|Pérdida de matices| G["Uso por terceros"]
+    G -->|Uso dual| H["Decisiones sobre personas"]
+    H -->|Retroalimentación| B
+    I["Comunidades descritas"] -.->|Consulta y gobernanza| D
     I -.->|Derecho a objetar| F
-    J[Revision externa] -.->|Auditoria| E
+    J["Revisión externa"] -.->|Auditoría| E
 ```
 
 Dos rasgos del diagrama merecen atención. El primero es que la mayor parte de los daños ocurre lejos del momento de estimar el modelo, que es donde se concentra la formación técnica habitual. El segundo es la flecha que cierra el circuito: cuando el producto se usa para decidir, las decisiones se vuelven parte del proceso generador de las fuentes futuras. Kristian Lum y William Isaac mostraron este mecanismo para la policía predictiva: un algoritmo alimentado con registros policiales de drogas tendía a devolver a la policía a los barrios ya sobrevigilados, aunque estimaciones independientes situaban el consumo de manera mucho más repartida (Lum e Isaac, 2016).
@@ -108,7 +108,7 @@ Michel-Rolph Trouillot distinguió cuatro momentos en que se producen silencios:
 
 Contra el silencio de fuente se puede, a veces, triangular con materiales producidos por otros actores o por ningún actor: peticiones, litigios iniciados desde abajo, arqueología, restos óseos, toponimia. Contra el silencio de archivo se puede documentar qué fondos se consultaron y cuáles existen sin consultar. Contra el silencio de recuperación se puede revisar el vocabulario de búsqueda: quien rastrea «rebelión» no encontrará lo que la autoridad llamó «embriaguez». Y contra el silencio de significado solo cabe explicitar la pregunta desde la que se cuenta.
 
-Lo que no resuelve ninguno de esos problemas es la imputación estadística. Rellenar valores faltantes con un modelo entrenado sobre los valores observados reproduce para los ausentes la experiencia de los presentes. Si las provincias sin registro de violencia carecen de él porque no quedaba nadie que denunciara, asignarles la media de las provincias con escribano es lo contrario de corregir el sesgo. El tratamiento técnico de los faltantes ocupa [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md).
+Lo que no resuelve ninguno de esos problemas es la imputación, que es el nombre estadístico de rellenar los huecos de una tabla con valores estimados. Rellenar valores faltantes con un modelo entrenado sobre los valores observados reproduce para los ausentes la experiencia de los presentes. Si las provincias sin registro de violencia carecen de él porque no quedaba nadie que denunciara, asignarles la media de las provincias con escribano es lo contrario de corregir el sesgo. El tratamiento técnico de los faltantes ocupa [C010](../B02-fuentes-historia-y-datos/C010-valores-faltantes-y-certeza.md).
 
 ### Variantes: qué lugar tienen los valores
 
@@ -132,7 +132,7 @@ El último problema de frontera es el de la prevención. La justificación habit
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C006](../../assets/diagramas/clases/C006-ejemplo.svg)
+![Participación en tumultos por grupo en cuatro provincias ficticias: la tasa indígena es menor en todas aunque el agregado sube con la población indígena](../../assets/diagramas/clases/C006-ejemplo.svg)
 
 Un analista quiere saber si la población indígena tuvo mayor propensión a participar en tumultos en un reino **ficticio**. Dispone primero de agregados provinciales. Todas las cifras son inventadas, y las cuatro provincias tienen 100.000 adultos cada una.
 
@@ -147,7 +147,7 @@ Un analista quiere saber si la población indígena tuvo mayor propensión a par
 
 A más población indígena, más participación, sin excepción.
 
-**Paso 2. La regresión ecológica.** Ajustando una recta por mínimos cuadrados, con $x$ el porcentaje indígena e $y$ el de participación, se obtiene
+**Paso 2. La regresión ecológica.** Lo que haría casi cualquier analista es trazar la recta que mejor pasa por esos cuatro puntos (el método de mínimos cuadrados de [C001](../B01-fundamentos-y-epistemologia/C001-introduccion-a-la-cliodinamica.md)). Se la llama *ecológica* porque sus puntos son territorios. Con $x$ el porcentaje indígena e $y$ el de participación, se obtiene
 
 $$
 \hat y = 2{,}1 + 0{,}21\,x .
@@ -220,17 +220,15 @@ Haz tres variaciones. Cambia la semilla y comprueba si el distrito que termina d
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que las relaciones entre agregados no autorizan por sí solas inferencias sobre individuos. El resultado de Robinson es de 1950 (Robinson, 1950), es matemático además de empírico y afecta de lleno a cualquier panel de provincias o de Estados.
+Podemos estar seguros de que una relación entre provincias no autoriza, por sí sola, a concluir nada sobre personas. El resultado de Robinson tiene más de setenta años (Robinson, 1950) y no depende de su país ni de su época: es aritmética, como comprobaste con las cuatro provincias, y afecta de lleno a cualquier panel de provincias o de Estados.
 
-**Sostiene con firmeza** que los procesos de registro pueden depender de la atención institucional y que, cuando las predicciones dirigen esa atención, pueden formarse bucles que confirman la predicción. El mecanismo es transparente en simulación y hay evidencia empírica para sistemas contemporáneos (Lum e Isaac, 2016). Su magnitud en un archivo histórico concreto es una cuestión que debe investigarse caso por caso.
+También estamos bastante seguros del mecanismo del bucle. Lo que se registra depende de dónde miran las instituciones, y si una predicción decide dónde miran, la predicción puede fabricar su propia confirmación. Se ve con toda claridad en la simulación y hay evidencia empírica para sistemas actuales (Lum e Isaac, 2016). Lo que no sabemos de antemano es cuánto pesó en *tu* archivo del siglo XVII o del XIX; eso hay que investigarlo cada vez.
 
-**Sostiene moderadamente** que la diversidad de perspectivas en un equipo y la participación de conocedores locales mejoran la detección de errores de codificación y de categorías. Hay argumentos filosóficos fuertes (Longino, 1990) y abundantes ejemplos historiográficos de hallazgos que dependieron de cambiar de fuentes y de preguntas. La evidencia sistemática sobre cuánto mejora un conjunto de datos cliodinámico por esta vía es, en cambio, escasa.
+La confianza es más moderada cuando decimos que equipos diversos y conocedores locales detectan mejor los errores de codificación y de categorías. Hay un argumento filosófico fuerte (Longino, 1990) y muchos ejemplos de historiadores que encontraron algo nuevo solo al cambiar de fuentes y de preguntas, pero hay muy poca medición sistemática de cuánto mejora por esa vía una base de datos cliodinámica.
 
-**Es materia de debate** el papel de los valores en la aceptación de hipótesis. El argumento del riesgo inductivo tiene gran aceptación en filosofía de la ciencia reciente (Douglas, 2009) y conserva críticos que temen por la distinción entre establecer hechos y decidir políticas.
+Dos cuestiones siguen abiertas entre gente seria. Una es qué lugar pueden tener los valores al aceptar una hipótesis: el argumento del riesgo inductivo está muy extendido en la filosofía de la ciencia reciente (Douglas, 2009), y sus críticos temen que borre la diferencia entre establecer un hecho y decidir una política. La otra es cómo equilibrar apertura y control. FAIR y CARE se pueden combinar en muchos casos y chocan en otros (Wilkinson et al., 2016; Carroll et al., 2020), y nadie tiene una regla general para cuando una comunidad restringe justo los materiales que harían falta para replicar un resultado publicado.
 
-**Es materia de debate** el equilibrio entre apertura y control de los datos. Los principios FAIR y CARE pueden articularse en muchos casos y chocan en otros (Wilkinson et al., 2016; Carroll et al., 2020). No existe una regla general que resuelva de antemano qué ocurre cuando una comunidad restringe el acceso a materiales necesarios para replicar un resultado publicado.
-
-**No sostiene** que cuantificar sea de por sí deshumanizador: el recuento de muertos, desaparecidos o personas esclavizadas ha sido con frecuencia un instrumento de memoria y de justicia. Tampoco sostiene que una ficha ética corrija un diseño malo, ni que la existencia de sesgos en las fuentes vuelva equivalentes todas las interpretaciones. La conclusión del ejemplo trabajado sobre la regresión ecológica es falsa, y decirlo forma parte del pluralismo responsable.
+Y conviene no llevarse de aquí tres conclusiones que la evidencia no permite. Cuantificar no es de por sí deshumanizador: contar muertos, desaparecidos o personas esclavizadas ha sido muchas veces un acto de memoria y de justicia. Una ficha ética no arregla un diseño malo. Y que las fuentes estén sesgadas no vuelve iguales todas las interpretaciones: la lectura ingenua de la recta, la de «once veces más», es falsa, y decirlo forma parte de un pluralismo responsable.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -242,7 +240,7 @@ Para el caso conductor del bloque, el siglo XVII americano obliga a preguntar de
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de cuatro): la ficha de uso responsable.** Cada grupo recibe o propone un índice ficticio, por ejemplo «índice de tensión comunal por provincia, 1880–1930». Durante la primera hora se asignan roles: autor del índice, representante de una comunidad descrita, funcionario que quiere usarlo y revisor metodológico. Cada uno escribe qué le preocupa y qué pediría. En la segunda hora, el grupo redacta una ficha de dos páginas con siete campos: pregunta y variable objetivo; fuentes y quién las produjo; inferencias autorizadas y prohibidas; sesgos de registro conocidos y su dirección probable; resolución a la que se publicará; usos desaconsejados con un ejemplo concreto de daño; procedimiento de objeción y corrección. La ficha debe incluir al menos una decisión de diseño que el grupo cambió a raíz de la discusión.
+**Taller: la ficha de uso responsable.** Inventa un índice, por ejemplo «índice de tensión comunal por provincia, 1880–1930». Antes de escribir nada sobre él, míralo desde cuatro sillas, una después de otra: la de quien lo construyó, la de una persona de una comunidad descrita, la del funcionario que quiere usarlo y la de un revisor metodológico. Anota desde cada una qué te preocupa y qué pedirías. Con esas notas, redacta una ficha de dos páginas con siete campos: pregunta y variable objetivo; fuentes y quién las produjo; inferencias autorizadas y prohibidas; sesgos de registro conocidos y su dirección probable; resolución a la que se publicará; usos desaconsejados con un ejemplo concreto de daño; procedimiento de objeción y corrección. La ficha debe incluir al menos una decisión de diseño que cambiaste después de sentarte en otra silla. Si lo haces con otras personas, que cada una ocupe una silla distinta.
 
 **Ejercicio 1 (básico).** Clasifica cada problema como epistémico, humano o de uso: (a) se infiere que los mineros eran más violentos porque los distritos mineros tuvieron más homicidios registrados; (b) una base de datos publica los nombres de familias procesadas por idolatría, con descendientes identificables; (c) una policía adopta un índice académico de riesgo de protesta para asignar fuerzas especiales.
 
@@ -305,7 +303,7 @@ Metadatos abiertos con identificadores persistentes, diccionario de variables y 
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Vuelve por un momento a ser el asesor del virrey, ahora sabiendo lo que sabes. Sin releer, escribe qué contestarías si te preguntaran esto:
 
 1. Explica con los números del ejemplo trabajado cómo puede ser positiva la asociación entre provincias y negativa la diferencia dentro de ellas.
 2. ¿Por qué imputar valores faltantes puede agravar un silencio de archivo?

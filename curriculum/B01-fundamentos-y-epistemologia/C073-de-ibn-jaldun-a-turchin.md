@@ -11,7 +11,7 @@
 > **Bloque:** [B01 · Fundamentos y epistemología](README.md) · **Nivel:** Inicial · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — la historia de las ideas está bien documentada, pero si alguna de las regularidades propuestas desde Ibn Jaldún hasta hoy merece llamarse ley, y en qué medida los autores antiguos anticipan la cliodinámica, sigue en discusión.
 
-![Mapa de la clase C073](../../assets/diagramas/clases/C073.svg)
+![Un prisma descompone la frase de Ibn Jaldún sobre los 120 años en cuatro tipos de regularidad histórica](../../assets/diagramas/clases/C073.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Las cuatro lecturas exigen pruebas distintas. Una dinastía que dura trescientos
 
 ## 🎯 Propósito
 
-La idea de que la historia obedece a algún orden descubrible ha sido propuesta, ridiculizada y vuelta a proponer durante más de seis siglos. Un magistrado norteafricano del siglo XIV, un profesor de retórica napolitano, un astrónomo belga, un autodidacta inglés, un economista alemán exiliado, un meteorólogo cuáquero y un ecólogo de poblaciones han escrito, cada uno con sus herramientas, que detrás del desorden de los acontecimientos hay regularidades. Conocer esa secuencia tiene un valor práctico: **casi todos los errores de argumento disponibles hoy para un cliodinamista ya fueron cometidos por alguien, y casi todas las objeciones serias ya fueron formuladas**.
+Fíjate en lo raro de la situación: una frase de hace más de seis siglos se puede defender o refutar según cómo decidas leerla. Y eso no es un problema de Ibn Jaldún. Cada vez que alguien te diga hoy que los imperios duran tanto, que las democracias pasan por tales fases o que después de la desigualdad viene la violencia, te estará entregando una frase igual de escurridiza. Por eso lo que vas a aprender aquí es un gesto muy concreto: **antes de preguntar si una regularidad histórica es cierta, preguntar de qué tipo es**. Las cuatro lecturas que acabas de ver (etapas, ciclo, estadística y mecanismo condicional) te van a servir de herramienta, porque cada una prohíbe cosas distintas y se prueba de otra manera.
 
-La decisión de investigación que esta clase habilita es **clasificar una pretensión de regularidad histórica antes de intentar probarla**. No se pone a prueba de la misma forma una ley de sucesión necesaria de etapas, un ciclo con periodo característico, una regularidad estadística en la frecuencia de ciertos sucesos y un mecanismo condicional. La primera es casi inmune a la evidencia; la última es la forma en que la cliodinámica puede hacer su mejor trabajo. Aprenderás a reconocer las cuatro en textos de épocas muy distintas y a extraer de cada uno qué prohíbe.
+Para afilar la herramienta la usarás con gente muy diversa: un magistrado norteafricano, un profesor de retórica napolitano, un astrónomo belga, un autodidacta inglés, un economista alemán exiliado, un meteorólogo cuáquero y un ecólogo de poblaciones. Todos creyeron ver un orden detrás del desorden, y leerlos ahorra tiempo, porque casi todos los errores que podrías cometer ya los cometió alguno y casi todas las objeciones serias ya están escritas.
 
-El caso conductor del bloque cierra así su primer recorrido. A la pregunta de si puede explicarse cuantitativamente la crisis general del siglo XVII, esta clase añade otra: qué tipo de cosa contaría como explicación. Ibn Jaldún habría reconocido en los Austrias de 1640 una dinastía envejecida, Marx una contradicción entre fuerzas y relaciones de producción y Goldstone una conjunción de presiones medibles. Las tres lecturas difieren en qué les habría podido salir mal.
+Es también la manera de cerrar el caso del bloque. Ibn Jaldún habría visto en los Austrias de 1640 una dinastía envejecida, Marx una contradicción entre lo que la economía podía producir y la forma en que estaba organizada, y Goldstone una conjunción de presiones que se pueden medir. Antes de elegir entre los tres, pregúntale a cada uno qué le habría podido salir mal.
 
 ## 📋 Resultados de aprendizaje
 
@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Ley de etapas.** Es la afirmación de que las sociedades recorren una secuencia determinada de estados. *Definición operacional:* se especifican estados identificables con criterios independientes de su posición en la secuencia y se prohíben ciertas transiciones. *Contraejemplo:* si «fase de decadencia» se diagnostica porque después vino la caída, la ley no prohíbe nada.
+**Ley de etapas.** Es decir que las sociedades pasan, en orden, por una serie de estados: primero esto, después aquello. Para que afirme algo tienes que poder reconocer cada etapa *sin saber qué vino después* y nombrar algún salto que esté prohibido. Ahí suele estar la trampa: si sabes que un reino estaba «en decadencia» solo porque luego cayó, la ley dice que los reinos que caen terminan cayendo.
 
-**Ciclo.** Es la afirmación de que una configuración reaparece porque el propio desarrollo del proceso genera las condiciones de su reinicio. *Definición operacional:* hay un mecanismo de retorno y alguna restricción sobre la duración de cada vuelta. *Contraejemplo:* una sucesión de ascensos y caídas con duraciones arbitrarias y causas sin relación entre sí es alternancia, sin ser un ciclo en sentido explicativo.
+**Ciclo.** Es algo más exigente que subir y bajar. Hay ciclo cuando el propio proceso fabrica las condiciones para volver a empezar, como en los depredadores que se comen a sus presas, pasan hambre, disminuyen y dejan que las presas se recuperen. Así que a quien te hable de un ciclo histórico pregúntale dos cosas: qué lo hace volver y cuánto dura, más o menos, cada vuelta. Si solo hay ascensos y caídas de duración cualquiera y por motivos sin relación, lo que tiene es alternancia.
 
-**Regularidad estadística.** Es un patrón estable en la distribución de muchos sucesos, sin afirmación sobre cada uno. *Definición operacional:* se declara la población de sucesos, la regla de inclusión y la magnitud que permanece estable, con su variabilidad. *Contraejemplo:* tres imperios famosos que duraron un tiempo parecido no constituyen una distribución.
+**Regularidad estadística.** Es un patrón que aparece al contar muchos casos aunque no diga nada seguro de ninguno. Nadie sabe qué conductor chocará este fin de semana largo, y la policía puede anticipar con bastante aproximación cuántos choques habrá. Para afirmar una hay que decir qué sucesos se cuentan, con qué regla entran, qué cifra se mantiene estable y cuánto varía. Tres imperios famosos que duraron parecido son tres anécdotas.
 
-**Mecanismo condicional.** Es la afirmación de que, dadas ciertas condiciones, cierto proceso eleva o reduce la probabilidad de un resultado. *Definición operacional:* puede enunciarse qué debería diferir entre casos con y sin la condición. *Contraejemplo:* «cuando el régimen se debilita es más probable que caiga» no es condicional en el sentido útil si la debilidad se mide por la cercanía de la caída.
+**Mecanismo condicional.** Tiene la forma «si se dan estas condiciones, este proceso hace más probable tal resultado». «Si el número de nobles que quiere un cargo crece más rápido que los cargos, sube el riesgo de guerra civil» es uno, y te dice dónde mirar: entre reinos con y sin ese exceso debería haber diferencia. Vigila una falsificación común, «si un régimen se debilita es más probable que caiga», cuando la única manera de medir la debilidad es lo cerca que estaba de caer.
 
-**Precursor anacrónico.** Es un autor leído como anticipación de una disciplina posterior, extrayendo de su obra lo que se le parece y suprimiendo lo que le daba sentido. *Definición operacional:* la interpretación atribuye al autor preguntas o conceptos que no podía formular con su vocabulario, o calla el marco del que dependía su argumento. *Contraejemplo:* señalar que Ibn Jaldún discute impuestos y actividad económica es una descripción; llamarlo por ello inventor de una curva de la economía del siglo XX es un anacronismo.
+**Precursor anacrónico.** Es un autor antiguo convertido en anticipo de una ciencia de hoy, a fuerza de quedarse con lo que se nos parece y esconder lo que no. Que Ibn Jaldún hable de impuestos que ahogan la actividad económica es un hecho sobre su libro. Presentarlo por eso como inventor de una curva de la economía del siglo XX es anacronismo. La prueba es preguntar si el autor podría haberse hecho esa pregunta con sus palabras, y qué parte de su argumento se cae si le quitas su teología o su teoría de los climas.
 
-**Historicismo, en el sentido de Popper.** Es la doctrina según la cual la tarea de las ciencias sociales es la predicción histórica, alcanzable descubriendo los ritmos, patrones o leyes que subyacen a la evolución de la historia (Popper, 1957). *Definición operacional:* la teoría deriva un curso futuro global de leyes del desarrollo mismo. *Contraejemplo:* sostener que un aumento del precio del grano eleva el riesgo de motines no es historicismo en ese sentido, aunque use material histórico y haga predicciones.
+**Historicismo, en el sentido de Popper.** En boca de Popper, la palabra nombra una creencia muy precisa: que la historia entera tiene leyes de desarrollo y que la tarea de las ciencias sociales es descubrirlas para predecir hacia dónde va (Popper, 1957). «La humanidad marcha necesariamente hacia tal forma de sociedad» es historicismo. «Si sube el precio del grano, sube el riesgo de motines» no lo es, aunque use material histórico y también prediga algo: habla de un proceso bajo condiciones y deja en paz el rumbo del mundo.
 
 ## 📖 Desarrollo
 
@@ -95,7 +95,7 @@ Ambas dejan en pie la tercera y la cuarta forma de regularidad. Se puede estudia
 
 ### Medición y modelos: de Richardson a Seshat
 
-Lewis Fry Richardson, meteorólogo y cuáquero, dedicó años a catalogar conflictos violentos clasificándolos por el logaritmo de sus muertos y a estudiar su frecuencia, su distribución de tamaños y la regularidad con que se inician. El volumen apareció póstumamente (Richardson, 1960). Es un antepasado directo: datos sistemáticos con regla de inclusión, modelos probabilísticos explícitos y disposición a encontrar que el inicio de las guerras se parece mucho a un proceso aleatorio. Su descendencia se estudia en [C103](../B14-guerra-revolucion-y-colapso/C103-la-distribucion-de-tamanos-de-las-guerras.md).
+Lewis Fry Richardson, meteorólogo y cuáquero, dedicó años a catalogar conflictos violentos clasificándolos por el logaritmo de sus muertos (es decir, por su orden de magnitud: mil muertos son un 3, diez mil un 4, un millón un 6) y a estudiar su frecuencia, su distribución de tamaños y la regularidad con que se inician. El volumen apareció póstumamente (Richardson, 1960). Es un antepasado directo: datos sistemáticos con regla de inclusión, modelos probabilísticos explícitos y disposición a encontrar que el inicio de las guerras se parece mucho a un proceso aleatorio. Su descendencia se estudia en [C103](../B14-guerra-revolucion-y-colapso/C103-la-distribucion-de-tamanos-de-las-guerras.md).
 
 La cliometría aportó desde los años cincuenta el contrafactual calculado, visto en [C002](../B01-fundamentos-y-epistemologia/C002-historia-cliometria-y-ciencias-sociales.md), y la sociología histórica el diseño comparado. Jack Goldstone unió ambas cosas con la demografía histórica en una teoría de las crisis estatales modernas tempranas cuya forma es la cuarta: un mecanismo condicional, con variables medibles y con alcance declarado a monarquías agrarias (Goldstone, 1991). Peter Turchin tomó esa teoría, la escribió como sistemas dinámicos (Turchin, 2003), la contrastó con ciclos seculares en varios países (Turchin y Nefedov, 2009) y propuso un nombre para el programa (Turchin, 2008). Con Seshat, el proyecto pasó a construir un banco de datos comparado de escala mundial para poner a competir hipótesis (Turchin et al., 2018).
 
@@ -103,20 +103,20 @@ El recorrido puede resumirse en un diagrama, con la advertencia de que las flech
 
 ```mermaid
 flowchart TD
-    A[Ibn Jaldun 1377: dinastias y solidaridad] -.-> B[Vico 1744: curso de las naciones]
-    B -.-> D[Marx 1859: etapas con mecanismo]
-    C[Quetelet 1835: estabilidad de tasas] --> E[Buckle 1857: historia cientifica]
-    E --> L[Positivismo latinoamericano]
-    D --> F[Historia economica marxista]
-    D --> G[Objecion de Popper 1957]
-    D --> H[Objecion de Berlin 1954]
-    C -.-> I[Richardson 1960: estadistica de guerras]
-    F --> J[Goldstone 1991: crisis estructural-demografica]
-    A --> K[Turchin 2003: asabiya y modelos dinamicos]
+    A["Ibn Jaldún 1377: dinastías y solidaridad"] -.-> B["Vico 1744: curso de las naciones"]
+    B -.-> D["Marx 1859: etapas con mecanismo"]
+    C["Quetelet 1835: estabilidad de tasas"] --> E["Buckle 1857: historia científica"]
+    E --> L["Positivismo latinoamericano"]
+    D --> F["Historia económica marxista"]
+    D --> G["Objeción de Popper 1957"]
+    D --> H["Objeción de Berlin 1954"]
+    C -.-> I["Richardson 1960: estadística de guerras"]
+    F --> J["Goldstone 1991: crisis estructural-demográfica"]
+    A --> K["Turchin 2003: asabiya y modelos dinámicos"]
     J --> K
     I -.-> K
-    K --> M[Ciclos seculares 2009]
-    M --> N[Seshat: bases comparadas]
+    K --> M["Ciclos seculares 2009"]
+    M --> N["Seshat: bases comparadas"]
     G --> K
 ```
 
@@ -130,7 +130,7 @@ Hay además un problema historiográfico sobre esta misma clase. Una línea que 
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C073](../../assets/diagramas/clases/C073-ejemplo.svg)
+![Duraciones de doce dinastías ficticias en dos crónicas con la misma media de 120 años y dispersión muy distinta](../../assets/diagramas/clases/C073-ejemplo.svg)
 
 Pongamos a prueba la lectura estadística de la cifra de Ibn Jaldún con dos listas **ficticias** de duraciones dinásticas, en años. Las he construido para que tengan exactamente la misma media.
 
@@ -143,13 +143,13 @@ Pongamos a prueba la lectura estadística de la cifra de Ibn Jaldún con dos lis
 
 Ambas suman 1.440 años, de modo que ambas tienen media 120. Un autor que citara solo el promedio podría presentar cualquiera de las dos como confirmación de Ibn Jaldún.
 
-**Paso 2. Mirar la dispersión.** La varianza poblacional de A es $1\,836/12=153$, con desviación típica de unos 12,4 años. La de B es $125\,464/12\approx10\,455$, con desviación de unos 102 años. El coeficiente de variación, desviación dividida por media, es
+**Paso 2. Mirar la dispersión.** La media no distingue las listas, así que necesitamos una cifra que diga cuánto se alejan de ella las dinastías. La varianza es el promedio de esas distancias al cuadrado, su raíz es la desviación típica (que vuelve a estar en años) y, si divides la desviación por la media, obtienes el coeficiente de variación: cerca de 0 significa que todas duran casi lo mismo y cerca de 1, que las duraciones están desparramadas. La varianza poblacional de A es $1\,836/12=153$, con desviación típica de unos 12,4 años. La de B es $125\,464/12\approx10\,455$, con desviación de unos 102 años. El coeficiente de variación, desviación dividida por media, es
 
 $$
 CV_A=\frac{12{,}4}{120}\approx0{,}10,\qquad CV_B=\frac{102{,}3}{120}\approx0{,}85 .
 $$
 
-**Paso 3. Comparar con un modelo nulo sin edad.** Si cada año toda dinastía tuviera la misma probabilidad de caer, cualquiera que fuese su antigüedad, las duraciones seguirían aproximadamente una distribución exponencial, cuyo coeficiente de variación es 1. La crónica B, con 0,85, se parece a ese mundo. La crónica A, con 0,10, está muy lejos de él: sus dinastías «envejecen».
+**Paso 3. Comparar con un modelo nulo sin edad.** ¿Cómo se vería un mundo en que la edad no importara nada? Fabriquémoslo, que eso es un modelo nulo. Si cada año toda dinastía tuviera la misma probabilidad de caer, como quien tira cada enero el mismo dado y cae si sale un uno, habría muchas dinastías breves y unas pocas larguísimas. Esa forma se llama distribución exponencial, y su coeficiente de variación es 1. La crónica B, con 0,85, se parece a ese mundo. La crónica A, con 0,10, está muy lejos de él: sus dinastías «envejecen».
 
 **Paso 4. Una predicción localizada.** La tesis de una vida natural predice concentración cerca de 120. Contemos cuántas duran entre 100 y 140 años. En A son 11 de 12. En B es una sola, la de 118. Bajo una exponencial de media 120, la probabilidad de caer en ese intervalo es
 
@@ -209,17 +209,13 @@ La segunda tabla aplica el filtro documental. Las medias suben en los tres mundo
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** la historia textual básica: los autores examinados propusieron regularidades de tipos distintos, con materiales y fines distintos, y la objeción popperiana distingue correctamente entre leyes del desarrollo global y generalizaciones condicionales. También es firme el punto estadístico del ejemplo: una duración media no permite inferir una duración natural, y la selección por duración altera tanto la media como la dispersión.
+De dos cosas podemos estar seguros. Una es textual: estos autores propusieron regularidades de tipos distintos, con materiales y fines distintos, se pueden abrir sus libros y comprobarlo, y Popper tiene razón en separar las leyes del rumbo global de la historia de las generalizaciones con condiciones. La otra es estadística y la verificaste con dos listas: un promedio de ciento veinte años no prueba que haya una vida natural de ciento veinte años, y dejar fuera a las dinastías breves cambia a la vez la media y la dispersión.
 
-**Sostiene moderadamente** que algunos componentes del argumento de Ibn Jaldún tienen contrapartes productivas en la investigación actual. La relación entre cohesión del grupo gobernante, composición de sus fuerzas y capacidad fiscal es un tema vivo, y la teoría estructural-demográfica y la de la frontera metaétnica elaboran versiones de esas ideas (Turchin, 2003). Que una idea sea fértil no acredita la versión original ni establece la posterior.
+Con más prudencia se puede decir que algunas piezas de Ibn Jaldún siguen dando trabajo productivo. La relación entre la cohesión de quienes gobiernan, de qué está hecho su ejército y cuánto pueden recaudar es un tema vivo, y la teoría estructural-demográfica y la de la frontera metaétnica elaboran versiones de esas ideas (Turchin, 2003). Lo que no hay que hacer es cobrar dos veces: que una idea resulte fértil no vuelve correcta la versión original ni prueba la posterior.
 
-**Es materia de debate** la existencia de ciclos históricos de largo plazo con mecanismo común. Los estudios de caso de *Secular Cycles* son la defensa más desarrollada (Turchin y Nefedov, 2009); la flexibilidad en la datación de fases, la selección de casos y los artefactos de suavizado vistos en [C003](../B01-fundamentos-y-epistemologia/C003-periodizacion-y-escalas-temporales.md) son las dificultades principales.
+Hay tres discusiones abiertas. La primera es si existen ciclos de largo plazo con un mecanismo común: *Secular Cycles* es la defensa más desarrollada (Turchin y Nefedov, 2009), y en su contra pesan las fases que se pueden refechar, la selección de casos y los artefactos de suavizado que viste en [C003](../B01-fundamentos-y-epistemologia/C003-periodizacion-y-escalas-temporales.md). La segunda es hasta dónde viajan estas teorías, porque Ibn Jaldún miraba sobre todo el Magreb, Marx sobre todo Europa y Goldstone monarquías agrarias de Eurasia; qué queda de ellas en los Andes, en una república exportadora o en un Estado actual hay que averiguarlo. La tercera es filosófica, la objeción de Berlin en su forma fuerte: muchos filósofos creen que se puede explicar causalmente y seguir haciendo responsable a la gente, y otros piensan que, permita lo que permita la lógica, las grandes explicaciones estructurales terminan achicando en la práctica el lugar de las personas que deciden (Berlin, 1954).
 
-**Es materia de debate** el alcance geográfico y conceptual de la tradición. La teoría de Ibn Jaldún fue construida mirando sobre todo el Magreb, la de Marx mirando sobre todo Europa y la de Goldstone con monarquías agrarias eurasiáticas. Cuánto viajan a sociedades andinas, a repúblicas exportadoras o a Estados contemporáneos es una pregunta empírica abierta.
-
-**Es materia de debate**, por último, la objeción de Berlin en su forma fuerte. Muchos filósofos sostienen que explicaciones causales y atribución de responsabilidad son compatibles; otros consideran que las explicaciones estructurales a gran escala erosionan en la práctica el espacio de la agencia, con independencia de lo que permita la lógica (Berlin, 1954).
-
-**No sostiene** que Ibn Jaldún, Vico o Marx hicieran cliodinámica sin saberlo, ni que la antigüedad de una intuición sea evidencia a su favor. Tampoco sostiene que el fracaso de las grandes leyes de etapas refute la búsqueda de regularidades: refuta una forma de buscarlas. Y ninguna fuente examinada en esta clase autoriza la cifra de ciento veinte años como propiedad general de los Estados.
+Lo que nada de esto permite decir es que Ibn Jaldún, Vico o Marx hicieran cliodinámica sin saberlo, ni que la antigüedad de una intuición cuente a su favor. El fracaso de las grandes leyes de etapas tampoco refuta la búsqueda de regularidades; refuta una manera de buscarlas. Y ninguna fuente de esta clase autoriza a tratar los ciento veinte años como una propiedad general de los Estados.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -231,7 +227,7 @@ A escala latinoamericana, la sucesión de grandes esquemas —positivismo del or
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de cuatro): el tribunal de las regularidades.** Cada integrante recibe un fragmento de no más de cinco páginas de uno de estos autores: Ibn Jaldún, Buckle, Marx o Turchin. En los primeros cincuenta minutos prepara una ficha con cinco campos: tesis en una frase; forma de regularidad (etapas, ciclo, estadística o mecanismo condicional); materiales en que se apoya; una observación que la tesis prohíbe; y una maniobra con la que un defensor podría absorber esa observación. En la segunda hora el grupo aplica las cuatro fichas a un mismo episodio, la crisis de la década de 1640 en la Monarquía Hispánica, y redacta dos páginas que ordenen las cuatro lecturas de la más a la menos expuesta a refutación, con razones.
+**Taller: el tribunal de las regularidades.** Elige un fragmento de no más de cinco páginas de cada uno de estos autores: Ibn Jaldún, Buckle, Marx y Turchin. Léelos de a uno y prepara para cada uno una ficha con cinco campos: tesis en una frase; forma de regularidad (etapas, ciclo, estadística o mecanismo condicional); materiales en que se apoya; una observación que la tesis prohíbe; y una maniobra con la que un defensor podría absorber esa observación. Cuando tengas las cuatro, hazlas hablar del mismo episodio, la crisis de la década de 1640 en la Monarquía Hispánica, y escribe dos páginas que ordenen las cuatro lecturas de la más a la menos expuesta a refutación, con razones. Si lo haces con otras personas, tomen un autor cada una y discutan el orden final.
 
 **Ejercicio 1 (básico).** Clasifica cada tesis: (a) «toda sociedad pasa por una etapa teológica, una metafísica y una positiva»; (b) «la tasa anual de delitos registrados en un país varía poco de un año a otro»; (c) «en monarquías agrarias, el aumento de aspirantes por cargo eleva el riesgo de guerra civil»; (d) «la disciplina de los fundadores se pierde en los nietos, lo que abre la puerta a nuevos fundadores».
 
@@ -300,7 +296,7 @@ Una réplica sólida distingue el objeto. Popper niega leyes del desarrollo de l
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que esta noche, en una sobremesa, alguien afirma muy seguro que «todos los imperios duran unos 250 años». Con lo que sabes ahora podrías darle conversación un buen rato. Compruébalo por escrito y sin releer:
 
 1. Enuncia las cuatro formas de regularidad e indica cuál es la más fácil de blindar contra la evidencia.
 2. ¿Qué aportó Quetelet que no estaba en Ibn Jaldún ni en Vico?

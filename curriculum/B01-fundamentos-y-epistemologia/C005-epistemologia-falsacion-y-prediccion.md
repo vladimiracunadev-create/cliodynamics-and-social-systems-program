@@ -11,7 +11,7 @@
 > **Bloque:** [B01 · Fundamentos y epistemología](README.md) · **Nivel:** Inicial · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — la evaluación de pronósticos probabilísticos y los riesgos de selección posterior a los datos son materia técnica establecida; hasta dónde puede predecirse la inestabilidad histórica es una cuestión abierta.
 
-![Mapa de la clase C005](../../assets/diagramas/clases/C005.svg)
+![Dos tiradores: uno dispara y pinta la diana después, el otro pinta la diana antes de disparar](../../assets/diagramas/clases/C005.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Ninguna de estas preguntas acusa a nadie, y el pronóstico tiene un mérito real
 
 ## 🎯 Propósito
 
-Después de una crisis, casi todo el mundo sabe por qué ocurrió. Antes de ella, casi nadie la había anunciado en términos que pudiesen salir mal. Esa asimetría es el problema epistemológico central de cualquier ciencia que trabaje con el pasado: **la capacidad de explicar lo ocurrido es muy barata y, por tanto, informa poco sobre la calidad de la teoría con la que se explica**.
+Quizá conoces a alguien que, después de cada partido, te explica con toda seguridad por qué tenía que terminar así. Nunca se equivoca, y justamente por eso no sabes si entiende de fútbol. Con las teorías sobre la historia pasa lo mismo: después de una crisis es facilísimo explicar por qué ocurrió, de modo que **poder explicarla dice muy poco sobre lo buena que es la teoría con la que la explicas**. Lo que informa es haber dicho algo antes, en términos que pudieran salir mal.
 
-La decisión de investigación que esta clase habilita es **convertir una afirmación teórica en una apuesta evaluable y puntuarla con honestidad**. Eso incluye decidir qué observación contaría en contra, separar lo que se predijo de lo que se acomodó después, elegir una línea base, puntuar probabilidades con una regla que no premie la exageración y resistir la tentación de buscar, entre muchos predictores, aquel que habría acertado. Incluye también saber qué hacer cuando la predicción falla, porque ninguna teoría se somete sola al tribunal de los datos: va acompañada de indicadores, fuentes y supuestos auxiliares que pueden cargar con la culpa.
+En esta clase vas a aprender a **convertir una idea teórica en una apuesta y a ponerle nota con honestidad**. Parece sencillo y esconde varias trampas. Hay una manera de contar aciertos en la que gana quien anuncia rebeliones en todas partes, y la vas a desarmar con diez provincias y una cuenta que se hace a mano. Hay una manera de buscar en la que cien indicadores hechos de puro ruido te regalan uno que parece profético, y la vas a ver ocurrir en tu computador. Y está el problema de qué hacer cuando la apuesta falla, porque ninguna teoría llega sola ante los datos: llega con indicadores, fuentes y supuestos a los que siempre se les puede echar la culpa.
 
-El caso conductor del bloque pone la cuestión en su forma más aguda. Preguntar si puede explicarse cuantitativamente la crisis general del siglo XVII es preguntar por algo cuyo desenlace conocemos. ¿Puede una teoría ponerse a prueba contra un resultado sabido? Veremos que sí, con condiciones, y que la distinción relevante separa lo que el investigador pudo ajustar de lo que no pudo.
+Queda la objeción que atraviesa todo el bloque. Del siglo XVII ya sabemos cómo terminó. ¿Se puede poner a prueba una teoría contra un final conocido? Se puede, con condiciones, y la clave va a estar en distinguir lo que el investigador tuvo la oportunidad de ajustar de lo que no.
 
 ## 📋 Resultados de aprendizaje
 
@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Falsabilidad.** Una hipótesis es falsable si prohíbe algún estado observable del mundo. *Definición operacional:* puede escribirse, antes de mirar los datos, al menos un resultado factible que obligaría a abandonar o modificar la hipótesis. *Contraejemplo:* «toda sociedad entra en crisis cuando sus tensiones superan su capacidad de absorberlas», sin medida independiente de la capacidad, es compatible con cualquier desenlace.
+**Falsabilidad.** Una hipótesis es falsable cuando prohíbe algo, es decir, cuando puedes nombrar un hallazgo que la dejaría mal. «Si la recaudación por habitante cae veinte años seguidos, habrá más guerras civiles en la década siguiente» lo es: bastaría con que no las hubiera. «Toda sociedad entra en crisis cuando sus tensiones superan su capacidad de absorberlas» suena profundo y no lo es, porque si hubo crisis las tensiones superaron la capacidad y si no la hubo, no la superaron. La prueba es intentar escribir, antes de mirar, el resultado que te haría retroceder.
 
-**Supuesto auxiliar.** Es toda premisa adicional a la teoría que se necesita para derivar una predicción observable. *Definición operacional:* si se niega, la teoría deja de implicar esa observación. *Contraejemplo:* una premisa cuya negación no altera ninguna predicción es decoración del argumento y no puede usarse después para absorber un fallo.
+**Supuesto auxiliar.** Para sacar una predicción de una teoría siempre hay que añadirle cosas: que este indicador mide el salario, que esta fuente registró las revueltas, que la provincia no recibía ayuda de fuera. Cada uno de esos añadidos es un supuesto auxiliar, y son los primeros sospechosos cuando la predicción falla. Se reconocen negándolos: si al quitar la premisa la teoría ya no predice eso, era auxiliar. Si al quitarla todo se predice igual, era decoración, y no vale culparla después.
 
-**Retrodicción.** Es la derivación, desde una teoría, de un hecho pasado que no se usó para construirla. *Definición operacional:* puede documentarse que los datos de prueba no intervinieron en la elección de variables, umbrales ni casos. *Contraejemplo:* «mi teoría retrodice la guerra civil inglesa» no califica si la teoría fue formulada estudiando la guerra civil inglesa.
+**Retrodicción.** Es predecir hacia atrás: deducir de la teoría algo que ocurrió en el pasado y que *no usaste para construirla*. Todo depende de esa segunda mitad. Si armas tu teoría con Inglaterra y Francia y luego aciertas lo que pasó en Suecia sin haber mirado sus datos, retrodijiste. Si armas tu teoría estudiando la guerra civil inglesa y después anuncias que «retrodice» la guerra civil inglesa, solo comprobaste que te acuerdas de ella.
 
-**Pronóstico registrado.** Es una predicción sobre un resultado aún desconocido, fijada públicamente con su regla de evaluación. *Definición operacional:* contiene variable, fuente de resolución, horizonte, probabilidad y fecha de registro verificable. *Contraejemplo:* «se avecinan tiempos turbulentos» no registra nada.
+**Pronóstico registrado.** Es una apuesta sobre algo que aún no se sabe, dejada por escrito, con fecha y con la manera en que se decidirá quién acertó. «Le doy 30 % a que haya un golpe de Estado en este país antes de fines de 2030, según lo cuente esta base de datos» lo tiene todo: variable, fuente, plazo y probabilidad. «Se avecinan tiempos turbulentos» no registra nada, y por eso se cumplirá siempre.
 
-**Regla de puntuación propia.** Es una función que evalúa pronósticos probabilísticos de tal modo que la mejor estrategia en esperanza consiste en declarar la probabilidad que uno realmente cree. *Definición operacional:* el error cuadrático de Glenn Brier entre la probabilidad declarada y el resultado codificado como 0 o 1 es el ejemplo habitual (Brier, 1950). *Contraejemplo:* puntuar solo la proporción de crisis anticipadas premia a quien anuncia crisis todos los años.
+**Regla de puntuación propia.** Es una manera de poner nota a pronósticos con probabilidades en la que te conviene decir lo que de verdad crees. La más usada es la de Glenn Brier (Brier, 1950): se toma la distancia entre lo que dijiste y lo que pasó (1 si ocurrió, 0 si no) y se eleva al cuadrado. Si dijiste 0,9 y ocurrió, pagas 0,01; si dijiste 0,9 y no ocurrió, pagas 0,81. Menos es mejor. Compárala con la regla ingenua de contar cuántas crisis anunciaste: esa premia a quien grita crisis todos los años.
 
-**Grados de libertad del investigador.** Son las decisiones que pueden tomarse después de ver los datos y que cambian el resultado. *Definición operacional:* se enumeran las elecciones de variable, ventana, muestra, transformación y criterio de éxito que no estaban fijadas de antemano. *Contraejemplo:* una decisión impuesta por una regla pública anterior al estudio no es un grado de libertad de ese investigador.
+**Grados de libertad del investigador.** Son todas las decisiones que puedes tomar después de haber visto los datos: qué indicador usar, desde qué año empezar, qué caso dejar fuera, qué contar como acierto. Cada una parece razonable por separado, y juntas dan margen para encontrar casi cualquier cosa, como el tirador que dispara contra una pared y dibuja la diana después. La manera de reconocerlos es hacer la lista y preguntar, de cada decisión, si estaba fijada de antemano.
 
 ## 📖 Desarrollo
 
@@ -87,19 +87,19 @@ Imre Lakatos propuso una salida que no renuncia a evaluar. La unidad de evaluaci
 
 ```mermaid
 flowchart TD
-    A[Teoria mas auxiliares] --> B[Prediccion registrada con horizonte y probabilidad]
-    B --> C[Llega el resultado]
-    C --> D{Coincide con lo apostado}
-    D -->|Si| E[Comparar con linea base y sumar al historial]
-    D -->|No| F{Que se revisa}
-    F --> G[Medicion o fuente, con razon independiente]
-    F --> H[Alcance o auxiliar]
-    F --> I[Nucleo de la teoria]
-    G --> J{La version revisada predice algo nuevo}
+    A["Teoría más auxiliares"] --> B["Predicción registrada con horizonte y probabilidad"]
+    B --> C["Llega el resultado"]
+    C --> D{"¿Coincide con lo apostado?"}
+    D -->|Sí| E["Comparar con línea base y sumar al historial"]
+    D -->|No| F{"¿Qué se revisa?"}
+    F --> G["Medición o fuente, con razón independiente"]
+    F --> H["Alcance o auxiliar"]
+    F --> I["Núcleo de la teoría"]
+    G --> J{"¿La versión revisada predice algo nuevo?"}
     H --> J
-    J -->|Si, y se corrobora| K[Cambio progresivo]
-    J -->|No| L[Cambio degenerativo]
-    I --> M[Nueva teoria, nuevo historial]
+    J -->|"Sí, y se corrobora"| K["Cambio progresivo"]
+    J -->|No| L["Cambio degenerativo"]
+    I --> M["Nueva teoría, nuevo historial"]
     K --> B
 ```
 
@@ -107,7 +107,7 @@ Lo importante del diagrama es la flecha que vuelve arriba: una teoría corregida
 
 ### Medición: cómo se puntúa un pronóstico
 
-Supón que cada año asignas una probabilidad $p_t$ a que un país sufra un golpe de Estado y que después observas $y_t\in\{0,1\}$. El puntaje de Brier es
+Supón que cada año asignas una probabilidad $p_t$ a que un país sufra un golpe de Estado y que después anotas qué pasó, $y_t$, que vale 1 si hubo golpe y 0 si no. El puntaje de Brier es el promedio de lo que pagaste cada año, es decir, del error al cuadrado (la $\sum$ solo dice «suma todos los años» y $N$ es cuántos fueron):
 
 $$
 BS=\frac{1}{N}\sum_{t=1}^{N}(p_t-y_t)^2 ,
@@ -145,7 +145,7 @@ Queda una dificultad específica de las ciencias sociales: la **reflexividad**. 
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C005](../../assets/diagramas/clases/C005-ejemplo.svg)
+![Matriz de probabilidades de tres pronosticadores para diez provincias ficticias y su puntaje de Brier](../../assets/diagramas/clases/C005-ejemplo.svg)
 
 Tres pronosticadores evalúan diez provincias **ficticias** de un imperio imaginario. Antes de conocer lo ocurrido en la década, cada uno declaró la probabilidad de que la provincia sufriera una rebelión mayor. Todos los números son inventados.
 
@@ -229,17 +229,13 @@ Obsérvese que nadie ha falsificado nada y que cada cálculo individual es corre
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que el ajuste retrospectivo sobreestima la capacidad de una teoría cuando hubo libertad para elegir variables, casos o criterios de éxito. Es un resultado matemático, visible en la simulación, y está documentado empíricamente en varias disciplinas. También sostiene con firmeza que los pronósticos probabilísticos deben evaluarse con reglas propias y contra líneas base.
+Hay dos cosas de las que podemos estar muy seguros. La primera es que ajustar mirando hacia atrás hace parecer mejor a una teoría de lo que es, siempre que hubo libertad para elegir variables, casos o qué contar como éxito. Es matemática, la viste en la simulación y está documentada en varias disciplinas. La segunda se desprende de ella: un pronóstico con probabilidades hay que puntuarlo con una regla propia y compararlo con lo que habría dicho alguien sin teoría.
 
-**Sostiene con firmeza relativa** que la significación estadística de un factor en un modelo explicativo es mala guía de su valor predictivo. El caso de los modelos de guerra civil examinado por Ward y coautores es un ejemplo claro en un terreno muy próximo al de esta disciplina (Ward et al., 2010).
+Bastante seguros, aunque con menos generalidad, estamos de que un factor «estadísticamente significativo» en un modelo explicativo puede servir muy poco para predecir. Lo mostraron Ward y coautores con modelos influyentes de guerra civil, que es un terreno casi idéntico al nuestro (Ward et al., 2010). Con más cautela se puede decir que el *riesgo* de inestabilidad política a plazos cortos se anticipa algo mejor que con la tasa base global. Pero conviene mirar de dónde sale esa capacidad: en buena parte, de predictores poco glamorosos como haber tenido conflicto hace poco, el ingreso y el tipo de régimen, que no prueban ninguna teoría general de la historia.
 
-**Sostiene moderadamente** que existe alguna capacidad de anticipar el *riesgo* de inestabilidad política a horizontes cortos a partir de condiciones observables, mejor que la tasa base global. Buena parte de esa capacidad proviene de predictores poco glamorosos, como la historia reciente de conflicto, el ingreso y el tipo de régimen, y no demuestra por sí sola ninguna teoría general de la historia.
+Cuánto apoya el pronóstico para 2020 a la teoría estructural-demográfica es una discusión abierta, y es un buen ejercicio sostener las dos listas en la cabeza. A su favor: fue público, fue anterior, tenía dirección y tenía mecanismo. En contra de leerlo como una confirmación fuerte: es esencialmente un caso, no traía probabilidad ni una regla cerrada para decidir el resultado, lo evaluó uno de sus autores con series elegidas después y competía con gente sin teoría que también esperaba turbulencia. Las dos listas son verdaderas a la vez. Abierta está también la cuestión filosófica de fondo, si basta la falsabilidad para separar ciencia de lo que no lo es: Quine muestra que ninguna refutación es automática (Quine, 1951), y Lakatos traslada el juicio al historial de un programa, con el inconveniente de que un programa puede parecer agotado durante años y después recuperarse (Lakatos, 1978).
 
-**Es materia de debate** cuánto apoya a la teoría estructural-demográfica el pronóstico para 2020. A favor: fue público, previo, direccional y tenía mecanismo. En contra de leerlo como confirmación fuerte: es esencialmente un caso, carecía de una probabilidad explícita y de una regla de resolución cerrada, fue evaluado por uno de sus autores con series elegidas después y compite con líneas base que también anticipaban turbulencia. Ambas listas son verdaderas a la vez.
-
-**Es materia de debate** si la falsabilidad es un criterio suficiente de demarcación. La objeción holista muestra que la refutación nunca es automática (Quine, 1951), y la respuesta lakatosiana desplaza el juicio hacia el historial de un programa, con el inconveniente de que un programa puede parecer degenerativo durante años y recuperarse (Lakatos, 1978).
-
-**No sostiene** que una teoría que no predice fechas sea inútil, ni que un modelo que predice bien haya identificado las causas, ni que el fracaso de un indicador refute por sí solo la teoría que lo inspiró. Tampoco sostiene la versión fuerte del argumento de Popper contra toda ciencia histórica: de la imposibilidad de predecir el curso global de la historia no se sigue la imposibilidad de estimar riesgos condicionales.
+Lo que no se sigue de nada de esto: que una teoría incapaz de predecir fechas sea inútil, que un modelo que predice bien haya encontrado las causas o que el fracaso de un indicador hunda por sí solo a la teoría que lo inspiró. Tampoco se sigue la versión más fuerte de Popper. Que no se pueda predecir el curso entero de la historia no impide estimar un riesgo bajo ciertas condiciones, del mismo modo que no saber cuándo temblará no impide saber qué edificios se van a caer.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -251,7 +247,7 @@ El mismo cuidado vale hacia atrás. Las explicaciones de la guerra civil chilena
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, individual con revisión por pares): un preregistro histórico.** Elige una hipótesis sobre un periodo y lugar para el que exista una fuente que **todavía no hayas examinado**. Redacta en la primera hora un preregistro de dos páginas con: hipótesis y mecanismo; fuente y regla de codificación; definición del evento; probabilidad que asignas al resultado esperado; análisis principal; línea base; resultado que te haría abandonar la hipótesis; resultado que te haría solo restringir su alcance. En la segunda hora, intercambia el documento con otra persona, cuya tarea es encontrar tres maneras en que podrías declarar éxito aunque los datos salieran mal. Cierra cada una con una cláusula nueva, fecha la versión final y entrégala antes de abrir la fuente.
+**Taller: un preregistro histórico.** Elige una hipótesis sobre un periodo y lugar para el que exista una fuente que **todavía no hayas examinado**. Antes de abrirla, redacta un preregistro de dos páginas (el documento donde dejas por escrito qué vas a buscar y qué contará como acierto) con: hipótesis y mecanismo; fuente y regla de codificación; definición del evento; probabilidad que asignas al resultado esperado; análisis principal; línea base; resultado que te haría abandonar la hipótesis; resultado que te haría solo restringir su alcance. Cuando lo tengas, ponte en tu contra: encuentra tres maneras en que podrías declarar éxito aunque los datos salieran mal y cierra cada una con una cláusula nueva. Fecha la versión final, y solo entonces abre la fuente. Si lo haces con otras personas, pídele a alguna que busque esas tres salidas por ti.
 
 **Ejercicio 1 (básico).** Ordena de menos a más falsable: (a) «los imperios caen»; (b) «los imperios agrarios con ingresos fiscales per cápita en descenso durante veinte años tienen mayor frecuencia de guerra civil en la década siguiente que los que no»; (c) «los imperios caen cuando pierden su vitalidad».
 
@@ -320,7 +316,7 @@ Una versión posible: «Para Estados Unidos, la media de 2018–2022 del número
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Acabas de aprender a desconfiar de los aciertos, incluidos los tuyos. Apuesta ahora a que puedes contestar esto sin mirar la clase, escríbelo y después puntúate:
 
 1. ¿Qué problema le plantea al falsacionismo la existencia de supuestos auxiliares, y qué propone Lakatos?
 2. Ordena los cuatro peldaños de la escala de prueba e indica cuál es más accesible para un tesista de historia.

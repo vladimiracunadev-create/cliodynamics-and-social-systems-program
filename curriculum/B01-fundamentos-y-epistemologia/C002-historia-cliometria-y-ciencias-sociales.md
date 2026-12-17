@@ -11,7 +11,7 @@
 > **Bloque:** [B01 · Fundamentos y epistemología](README.md) · **Nivel:** Inicial · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `MODERADA` — la cuantificación y la teoría explícita han corregido afirmaciones históricas importantes, pero varios de sus resultados más célebres dependen de supuestos contrafactuales y de decisiones de medición que siguen discutiéndose.
 
-![Mapa de la clase C002](../../assets/diagramas/clases/C002.svg)
+![El mismo transporte con ferrocarril y con mulas](../../assets/diagramas/clases/C002.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -39,11 +39,9 @@ Ninguno de los cuatro está confundido. Cada exigencia detecta una manera distin
 
 ## 🎯 Propósito
 
-La cliodinámica llegó tarde a una conversación que ya tenía medio siglo. Antes de que alguien escribiera ciclos seculares como sistemas de ecuaciones, la cliometría había llevado la teoría económica y la estadística al archivo, la historia serial francesa había construido series de precios y diezmos, y la sociología histórica había comparado revoluciones con métodos explícitos. Cada una de esas tradiciones resolvió algunos problemas, creó otros y sostuvo polémicas cuyas lecciones son baratas de aprender leyendo y muy caras de aprender cometiéndolas de nuevo.
+Lo incómodo de esa escena es que no puedes resolverla diciendo quién tiene razón. Los cuatro la tienen, porque cada uno contesta una pregunta distinta. Y eso te deja con un problema muy práctico para cuando quieras investigar algo por tu cuenta: **¿cómo sabes qué herramienta pide tu pregunta?** «¿Cuánto importó el ferrocarril?» pide un cálculo. «¿Por qué hubo revolución aquí y no allá?» pide comparar casos. «¿Qué significaba la deuda para un campesino de 1640?» pide leer documentos en su contexto. «¿Se repite un mismo patrón de crisis fiscal en Estados agrarios?» pide un modelo de cómo unas cosas realimentan a otras. Si te equivocas de herramienta puedes trabajar un año con gran cuidado y terminar con cifras que no dicen nada o con páginas que no dicen cuánto.
 
-La decisión de investigación que esta clase habilita es **elegir el diseño adecuado al tipo de pregunta**. Ante «¿cuánto importó el ferrocarril?», «¿por qué hubo revolución aquí y no allá?», «¿qué significaba la deuda para un campesino de 1640?» y «¿existe un patrón recurrente de crisis fiscal en Estados agrarios?», la herramienta correcta es distinta. Las cuatro son preguntas legítimas. Aplicar a la tercera el aparato de la primera produce cifras sin objeto, y aplicar a la primera el aparato de la tercera produce prosa sin magnitud.
-
-El hilo conductor sigue siendo la crisis general del siglo XVII. Veremos cómo la interrogan un historiador interpretativo, un cliómetra, un sociólogo comparativista y un cliodinamista, qué considera cada uno una respuesta y qué le reprocharía a los otros tres. Aprenderás además una técnica central de la cliometría, el cálculo contrafactual de ahorro social, con suficiente detalle para rehacerla y para atacarla.
+Nada de esto lo descubrió la cliodinámica. Llegó tarde a una conversación que ya llevaba medio siglo: la historia serial francesa había reconstruido series de precios y diezmos, la cliometría había llevado la economía y la estadística al archivo y la sociología histórica había comparado revoluciones. Cada tradición se equivocó de maneras instructivas, y esos errores son baratos de aprender leyendo y carísimos de aprender repitiéndolos. Por eso vas a recorrerlas con la crisis del XVII en la mano, y vas a calcular tú mismo la pieza más famosa de la cliometría, el *ahorro social* de un ferrocarril, con el detalle suficiente para poder rehacerla y también para atacarla.
 
 ## 📋 Resultados de aprendizaje
 
@@ -61,17 +59,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Historia serial.** Es la construcción y el análisis de series largas de una magnitud homogénea obtenida de documentos repetitivos. *Definición operacional:* existe una regla explícita que convierte cada documento (un registro de mercado, un libro de diezmos) en una observación fechada y comparable con las anteriores. *Contraejemplo:* veinte cifras de «producción» tomadas de autores distintos, con medidas, territorios e impuestos diferentes, forman una columna y todavía no forman una serie.
+**Historia serial.** Es seguir una misma cosa a lo largo de muchos años usando documentos que se repiten. Si tienes el precio del trigo anotado cada semana en el mercado de una ciudad durante ochenta años, puedes hacer historia serial: cada anotación se vuelve un punto fechado y comparable con el anterior. Lo que la hace serie es que el punto de 1602 y el de 1681 midan lo mismo. Veinte cifras de «producción» sacadas de autores distintos, con otras medidas, otros territorios y otros impuestos, llenan una columna y engañan a la vista, pero no son una serie.
 
-**Cliometría.** Es la historia económica que usa teoría económica explícita, medición sistemática e inferencia cuantitativa, incluida la evaluación de contrafactuales. *Definición operacional:* el argumento puede reescribirse como un modelo cuyos parámetros se estiman o se acotan con datos históricos. *Contraejemplo:* un libro de historia económica con abundantes tablas descriptivas y ninguna relación teórica sometida a cálculo es historia cuantitativa, sin ser cliometría en este sentido.
+**Cliometría.** Es historia económica hecha con teoría económica explícita y con cálculo. La diferencia con un libro lleno de tablas está en lo que se hace con las cifras. Si muestras que las exportaciones de plata bajaron, estás describiendo. Si dices «según este modelo de cómo responde la recaudación a la plata, esa caída explica tal parte del déficit» y lo calculas, estás haciendo cliometría. Una buena prueba es preguntar si el argumento se podría reescribir como una fórmula cuyos números se estiman o se acotan con datos históricos.
 
-**Contrafactual calculado.** Es la estimación de una magnitud en un mundo que difiere del observado en una condición declarada. *Definición operacional:* se especifica qué se cambia, qué se mantiene fijo y con qué relación se calcula la respuesta. *Contraejemplo:* «sin la plata americana no habría habido capitalismo» no es un contrafactual calculado, porque no dice qué permanece constante ni ofrece procedimiento alguno para derivar la consecuencia.
+**Contrafactual calculado.** Un contrafactual es una pregunta de «¿y si no?»: cómo habría sido algo si una condición hubiera sido otra. Se vuelve calculado cuando dices tres cosas: qué cambias, qué dejas igual y con qué relación obtienes la respuesta. «¿Cuánto habría costado llevar este trigo al puerto en mula, con la misma cosecha y los mismos caminos?» se puede calcular. «Sin la plata americana no habría habido capitalismo» suena parecido y no se puede, porque nadie ha dicho qué permanece constante en ese otro mundo.
 
-**Ahorro social.** Es el coste adicional en recursos que una economía habría soportado para obtener el mismo servicio con la mejor tecnología alternativa. *Definición operacional:* cantidad transportada multiplicada por la diferencia de coste unitario entre alternativas, con o sin ajuste por la respuesta de la demanda. *Contraejemplo:* los ingresos totales de una compañía ferroviaria no miden su ahorro social, porque incluyen el pago por recursos que se habrían gastado igualmente.
+**Ahorro social.** Es lo que una sociedad se ahorra por tener una tecnología en vez de la mejor alternativa disponible. Imagina que llevar una tonelada te cuesta 10 pesos en tren y 50 en mula, y que mueves mil toneladas: hacer lo mismo sin tren te habría costado 40.000 pesos más. Esa es la versión más simple, cantidad por diferencia de costes, y después se corrige porque con fletes caros se movería menos carga. No la confundas con lo que factura la compañía ferroviaria: buena parte de esa factura paga carbón, rieles y salarios que también se habrían gastado de otro modo.
 
-**Diseño comparativo.** Es la elección deliberada de casos para que sus semejanzas y diferencias hagan un trabajo inferencial. *Definición operacional:* puede decirse qué explicación quedaría debilitada si el segundo caso mostrara cierto valor. *Contraejemplo:* yuxtaponer capítulos sobre tres países sin una pregunta común ni variables medidas de la misma forma produce un volumen colectivo, sin diseño comparativo.
+**Diseño comparativo.** Es elegir los casos de manera que su parecido y su diferencia trabajen para ti. Si sospechas que la derrota militar provoca revoluciones, te sirve poner junto a un país derrotado que se rebeló otro parecido que fue derrotado y no se rebeló, porque ese segundo caso puede contradecirte. Ahí está la señal para reconocerlo: puedes decir de antemano qué explicación quedaría tocada según lo que encuentres. Tres capítulos sobre tres países, cada uno con sus propias preguntas, hacen un buen libro colectivo y ninguna comparación.
 
-**Dependencia del supuesto.** Es el grado en que la conclusión cambia cuando un supuesto no observado se mueve dentro de su rango plausible. *Definición operacional:* se recalcula el resultado en los extremos del rango y se reporta si cambia el signo o el orden de magnitud. *Contraejemplo:* reportar tres decimales de un resultado que se duplica al cambiar una elasticidad desconocida comunica una precisión que los datos no poseen.
+**Dependencia del supuesto.** Casi todo cálculo sobre el pasado incluye algún número que nadie observó y que hubo que suponer. La dependencia del supuesto es cuánto se mueve tu conclusión cuando mueves ese número dentro de lo razonable. Se mide de la manera más directa posible: recalculas con el valor bajo y con el alto. Si el ahorro del ferrocarril pasa de 15 % a 4 %, el titular depende del supuesto y hay que decirlo. Publicar «9,27 %» con decimales, sin contar eso, aparenta una precisión que los datos no tienen.
 
 ## 📖 Desarrollo
 
@@ -91,15 +89,15 @@ La estructura de ese razonamiento se deja dibujar.
 
 ```mermaid
 flowchart TD
-    A[Afirmacion: X fue indispensable para Y] --> B[Traducir a magnitud: cuanto de Y se pierde sin X]
-    B --> C[Especificar la mejor alternativa a X]
-    C --> D[Estimar coste unitario con X y con la alternativa]
-    D --> E[Fijar la respuesta de la demanda]
-    E --> F[Calcular ahorro social]
-    F --> G{Sensibilidad a supuestos}
-    G -->|Orden de magnitud estable| H[Conclusion sobre indispensabilidad]
-    G -->|Orden de magnitud inestable| I[Reportar rango y supuesto critico]
-    I --> J[Buscar evidencia sobre ese supuesto]
+    A["Afirmación: X fue indispensable para Y"] --> B["Traducir a magnitud: cuánto de Y se pierde sin X"]
+    B --> C["Especificar la mejor alternativa a X"]
+    C --> D["Estimar coste unitario con X y con la alternativa"]
+    D --> E["Fijar la respuesta de la demanda"]
+    E --> F["Calcular ahorro social"]
+    F --> G{"¿Cuánto depende de los supuestos?"}
+    G -->|Orden de magnitud estable| H["Conclusión sobre indispensabilidad"]
+    G -->|Orden de magnitud inestable| I["Reportar rango y supuesto crítico"]
+    I --> J["Buscar evidencia sobre ese supuesto"]
     J --> E
 ```
 
@@ -123,7 +121,7 @@ La distinción tiene consecuencias prácticas para nuestro caso conductor. Si tr
 
 ### Frontera: qué añade la cliodinámica y qué hereda
 
-Frente a la cliometría clásica, la cliodinámica cambia tres acentos. Desplaza el centro desde los mercados hacia la estabilidad política y la escala de los Estados. Prefiere sistemas con retroalimentación, en los que la causa de hoy es en parte consecuencia del resultado de ayer, a cálculos de equilibrio parcial. Y aspira a comparar a través de milenios y continentes, mientras que buena parte de la cliometría se ha concentrado en economías modernas con fuentes densas.
+Frente a la cliometría clásica, la cliodinámica cambia tres acentos. Desplaza el centro desde los mercados hacia la estabilidad política y la escala de los Estados. Prefiere sistemas con retroalimentación, en los que la causa de hoy es en parte consecuencia del resultado de ayer (una guerra sube los impuestos y los impuestos preparan la guerra siguiente), a los cálculos llamados de equilibrio parcial, que estudian un solo mercado, el del transporte por ejemplo, suponiendo que todo lo demás se queda quieto. Y aspira a comparar a través de milenios y continentes, mientras que buena parte de la cliometría se ha concentrado en economías modernas con fuentes densas.
 
 De la tradición anterior hereda casi todos los problemas. Hereda el de la dependencia contrafactual, porque un modelo dinámico que afirma que sin sobreproducción de élites no habría habido guerra civil está haciendo un contrafactual. Hereda el de la medición con pérdida de sentido, agravado cuando conceptos como legitimidad o cohesión se convierten en índices. Y hereda el de la autoridad: un gráfico de un modelo puede persuadir más de lo que su evidencia justifica.
 
@@ -131,7 +129,7 @@ Hay también una oportunidad heredada. La cliometría desarrolló, a golpes de p
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C002](../../assets/diagramas/clases/C002-ejemplo.svg)
+![Ahorro social del ferrocarril según la elasticidad de la demanda](../../assets/diagramas/clases/C002-ejemplo.svg)
 
 Calcularemos el ahorro social de un ferrocarril **ficticio**, el que une el puerto de Santa Inés con la región minera de Cerro Alto. Todas las cifras son inventadas.
 
@@ -145,13 +143,15 @@ $$
 
 que equivale al 15 % del producto regional. Con esta cifra alguien escribiría que el ferrocarril fue indispensable.
 
-**Paso 3. Permitir que la demanda responda.** A 0,50 pesos parte de la carga no se habría movido: minerales de baja ley se habrían quedado en la montaña. Supongamos una demanda de elasticidad constante, $Q(p)=Q_1 (p/p_1)^{-\varepsilon}$. El ahorro pertinente es el área bajo la curva de demanda entre los dos precios:
+**Paso 3. Permitir que la demanda responda.** El cálculo anterior tiene algo sospechoso: supone que, con un flete cinco veces más caro, la gente habría enviado exactamente la misma carga. A 0,50 pesos parte de ella no se habría movido; los minerales de baja ley se habrían quedado en la montaña, porque llevarlos costaría más de lo que valen. Contar esas toneladas como ahorro completo infla el resultado.
+
+Necesitamos entonces saber cuánto baja la cantidad cuando sube el precio. A esa sensibilidad se la llama *elasticidad* y se escribe $\varepsilon$ (épsilon): con $\varepsilon=0$ la gente envía lo mismo cueste lo que cueste (demanda perfectamente inelástica, el paso 2) y con $\varepsilon=1$ un flete 1 % más caro reduce la carga alrededor de un 1 %. La relación entre precio y cantidad es la curva de demanda; supondremos que tiene elasticidad constante, $Q(p)=Q_1 (p/p_1)^{-\varepsilon}$. El ahorro es la suma de lo que se ahorra en cada tramo de precio, contando en cada uno solo la carga que se habría movido a ese precio. Esa suma es un área bajo la curva, y eso es lo que escribe la integral:
 
 $$
 S(\varepsilon)=\int_{p_1}^{p_0} Q_1\left(\frac{p}{p_1}\right)^{-\varepsilon} dp .
 $$
 
-Para $\varepsilon \neq 1$ esto da $\frac{Q_1 p_1}{1-\varepsilon}\left[(p_0/p_1)^{1-\varepsilon}-1\right]$, y para $\varepsilon = 1$ da $Q_1 p_1 \ln(p_0/p_1)$.
+No necesitas saber integrar para seguir, porque el resultado tiene fórmula cerrada. Para $\varepsilon \neq 1$ esto da $\frac{Q_1 p_1}{1-\varepsilon}\left[(p_0/p_1)^{1-\varepsilon}-1\right]$, y para $\varepsilon = 1$ da $Q_1 p_1 \ln(p_0/p_1)$.
 
 **Paso 4. Calcular en el rango plausible.** Con $Q_1p_1 = 1{,}8$ millones y $p_0/p_1=5$:
 
@@ -176,7 +176,7 @@ El episodio es imperfecto —en el corto plazo la gente puede aguantar costes qu
 
 ## 💻 Práctica en código
 
-El programa generaliza el cálculo anterior con un análisis de sensibilidad. En lugar de elegir un valor para cada supuesto, sortea los tres parámetros inciertos —coste de la alternativa, elasticidad y producto regional— dentro de rangos declarados y examina la distribución del resultado. Después mide qué parámetro es responsable de la mayor parte de la dispersión, fijando cada uno en su valor central y observando cuánto se estrecha el intervalo.
+El programa generaliza el cálculo anterior con un análisis de sensibilidad. En lugar de elegir un valor para cada supuesto, sortea los tres parámetros inciertos (coste de la alternativa, elasticidad y producto regional) miles de veces, cada vez con valores distintos dentro de rangos declarados, y examina la distribución del resultado. Después mide qué parámetro es responsable de la mayor parte de la dispersión, fijando cada uno en su valor central y observando cuánto se estrecha el intervalo.
 
 ```python
 import math, random
@@ -219,15 +219,13 @@ Ten presente qué significa la banda. No es un intervalo de confianza: proviene 
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que la cuantificación explícita ha refutado o acotado afirmaciones históricas que se repetían sin magnitud. La idea de que la esclavitud estadounidense fuese un mal negocio para los esclavistas en vísperas de la guerra civil es muy difícil de sostener después de Conrad y Meyer y de la literatura posterior. La tesis de que ninguna alternativa habría permitido un crecimiento comparable al asociado al ferrocarril en Estados Unidos quedó seriamente debilitada por Fogel.
+Podemos estar bastante seguros de que calcular ha servido para tumbar afirmaciones que se repetían sin ninguna magnitud detrás. Después de Conrad y Meyer y de la literatura posterior es muy difícil sostener que la esclavitud estadounidense fuera un mal negocio para los esclavistas en vísperas de la guerra civil. Y después de Fogel es difícil sostener que ninguna alternativa habría permitido en Estados Unidos un crecimiento comparable al que se asocia con el ferrocarril. En ambos casos la confianza viene de lo mismo: la afirmación original implicaba una cifra, alguien la calculó y la cifra no estaba donde debía.
 
-**Sostiene moderadamente** los valores concretos que producen esos ejercicios. Un ahorro social depende de la tecnología alternativa elegida, de la elasticidad y del año de referencia. En economías con malas alternativas de transporte el resultado puede ser muy distinto: para México, John Coatsworth estimó ahorros sociales grandes en relación con el producto durante el Porfiriato (Coatsworth, 1979), y para Brasil William Summerhill encontró también contribuciones sustanciales (Summerhill, 2003). Exportar la conclusión de Fogel a América Latina habría sido un error.
+La confianza baja cuando pasamos del sentido del resultado a su valor exacto, porque un ahorro social depende de la alternativa que elijas, de la elasticidad y del año de referencia. Donde las alternativas de transporte eran malas, la historia es otra: John Coatsworth estimó para el México porfiriano ahorros sociales grandes en relación con el producto (Coatsworth, 1979), y William Summerhill encontró contribuciones sustanciales en Brasil (Summerhill, 2003). Quien hubiera trasladado la conclusión de Fogel a América Latina se habría equivocado.
 
-**Es materia de debate** hasta qué punto los contrafactuales de equilibrio parcial capturan la importancia de una innovación o de una institución. Quienes ponen el acento en economías de aglomeración, capacidad estatal o coaliciones políticas sostienen que los efectos principales pueden estar fuera de lo que el cálculo mide. También se discute cuánto pueden viajar categorías como productividad o eficiencia a sociedades basadas en trabajo coactivo, sea esclavitud, mita o encomienda.
+Se discute, y con buenas razones, si este tipo de cálculo captura lo importante. Un ferrocarril puede concentrar industrias en una ciudad, dar al Estado la capacidad de mover tropas o reordenar coaliciones políticas, y nada de eso aparece en una diferencia de fletes. Se discute además cuánto sirven palabras como productividad o eficiencia en sociedades basadas en trabajo forzado, sea esclavitud, mita o encomienda. Y la comparación de pocos casos tiene su propio punto débil: a diseños como el de Skocpol se les ha objetado que, con tres casos positivos y muchas causas candidatas, caben varias explicaciones distintas y que la elección de los contrastes influye en cuál gana.
 
-**Es materia de debate**, asimismo, la fuerza inferencial de la comparación de pocos casos. Los diseños como el de Skocpol han recibido la objeción de que con tres casos positivos y muchas variables candidatas pueden sostenerse varias configuraciones causales, y de que la elección de los contrastes influye en la respuesta.
-
-**No sostiene** que exista un método soberano. Ninguno de los resultados citados permite concluir que la historia interpretativa sea prescindible: las críticas decisivas a *Time on the Cross* combinaron econometría con crítica de fuentes, y sin la segunda muchos errores habrían pasado inadvertidos. Tampoco sostiene la conclusión opuesta, que toda cuantificación del pasado sea ilegítima. Cualquier historiador que escriba «la mayoría», «aumentó» o «fue excepcional» está haciendo afirmaciones cuantitativas, con o sin tabla.
+Lo que ninguno de estos trabajos autoriza a decir es que exista un método soberano. Las críticas decisivas a *Time on the Cross* combinaron econometría con crítica de fuentes, y sin la segunda muchos errores habrían pasado inadvertidos. Tampoco autoriza el rechazo en bloque de los números: cualquier historiador que escriba «la mayoría», «aumentó» o «fue excepcional» ya está haciendo una afirmación cuantitativa, ponga o no una tabla.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -239,7 +237,7 @@ Chile tiene una infraestructura de datos inusualmente buena para este tipo de ej
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de cuatro): la mesa de los cuatro lectores.** Cada grupo recibe o elige una afirmación causal sobre historia latinoamericana de no más de tres líneas (por ejemplo, sobre la plata, el salitre o las reformas borbónicas). Se asignan los cuatro roles del caso de apertura. Durante cuarenta minutos cada integrante redacta una página con su pregunta principal, la fuente o el dato que pediría y el resultado que le haría abandonar la afirmación. En la segunda hora el grupo debe producir un único diseño de investigación de dos páginas que satisfaga la objeción más fuerte de al menos tres roles, y declarar por escrito qué objeción queda sin contestar y por qué.
+**Taller: la mesa de los cuatro lectores.** Elige una afirmación causal sobre historia latinoamericana de no más de tres líneas (por ejemplo, sobre la plata, el salitre o las reformas borbónicas). Siéntate a leerla cuatro veces, una con cada personaje del caso de apertura, y escribe para cada uno un párrafo o dos: cuál es su pregunta principal, qué fuente o dato pediría y qué resultado le haría abandonar la afirmación. Con esas cuatro lecturas delante, redacta un único diseño de investigación de dos páginas que satisfaga la objeción más fuerte de al menos tres de ellos, y di por escrito qué objeción queda sin contestar y por qué. Si lo haces con otras personas, tomen un personaje cada una y negocien el diseño final.
 
 **Ejercicio 1 (básico).** Asigna a cada pregunta el enfoque más adecuado: (a) ¿qué entendían por «servicio personal» los indígenas que litigaban en la Audiencia?; (b) ¿cuánto redujo un puerto nuevo el coste de exportar trigo?; (c) ¿por qué unas provincias se levantaron en la década de 1850 y otras no?
 
@@ -302,7 +300,7 @@ Se cambia el número de aspirantes a posiciones de élite por cargo disponible, 
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que los cuatro lectores del comienzo te toman examen a ti. Con la clase cerrada, escribe qué les contestarías:
 
 1. ¿Qué pregunta contesta el ahorro social y qué pregunta se le suele atribuir indebidamente?
 2. ¿Por qué el supuesto de demanda inelástica tiende a exagerar el ahorro cuando la diferencia de costes es grande?

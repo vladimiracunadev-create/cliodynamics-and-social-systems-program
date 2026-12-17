@@ -11,7 +11,7 @@
 > **Bloque:** [B01 · Fundamentos y epistemología](README.md) · **Nivel:** Inicial · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — el análisis contrafactual, los grafos causales y el rastreo de procesos son herramientas establecidas; su aplicación a causas históricas concretas depende de supuestos que los datos rara vez certifican por sí solos.
 
-![Mapa de la clase C004](../../assets/diagramas/clases/C004.svg)
+![Un barril de pólvora, una mecha y una chispa: las distintas causas de la revuelta de Nápoles de 1647](../../assets/diagramas/clases/C004.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Los mismos hechos han producido cuatro jerarquías causales distintas sin que ha
 
 ## 🎯 Propósito
 
-«¿Qué causó la revolución inglesa?» es una pregunta que se ha contestado con la religión, los impuestos, la torpeza de Carlos I, la gentry en ascenso, la gentry en descenso, la población y el clima. Una parte del desacuerdo es empírica. Otra parte, mayor de lo que parece, proviene de que los participantes usan la palabra *causa* para cosas distintas: una condición sin la cual no habría ocurrido, un factor que elevó la probabilidad, el detonante que fijó la fecha, el proceso que llevó de una situación a otra.
+Vuelve a leer lo que acaba de pasar con Nápoles: no descubrimos ningún documento nuevo y, sin embargo, la causa principal cambió cuatro veces. Cambió porque cambió la pregunta. Esto explica una parte sorprendente de las peleas entre historiadores. La revolución inglesa se ha atribuido a la religión, a los impuestos, a la torpeza de Carlos I, a una pequeña nobleza rural (la *gentry*) en ascenso, a esa misma gentry en descenso, a la población y al clima, y a menudo dos autores que parecen contradecirse están contestando a interrogadores distintos.
 
-La decisión de investigación que esta clase habilita es **formular una afirmación causal histórica de modo que se sepa qué evidencia la sostendría y cuál la derribaría**. Para ello combinaremos tres herramientas. El razonamiento contrafactual obliga a decir qué habría sido diferente. Los grafos causales obligan a declarar qué variables influyen en cuáles y, por tanto, qué comparaciones están contaminadas. El rastreo de procesos obliga a buscar, dentro de un caso, las huellas que un mecanismo debió dejar y su rival no.
+Lo que vas a aprender hoy es a **hacer una afirmación causal sobre el pasado de modo que se sepa qué evidencia la sostendría y cuál la derribaría**. Te harán falta tres herramientas, y cada una es en el fondo una pregunta incómoda. El contrafactual pregunta: ¿qué habría sido distinto sin esto? El grafo causal, que es un dibujo de flechas, pregunta: ¿qué otra cosa podría estar moviendo a la vez la causa y el resultado? Y el rastreo de procesos pregunta: si ocurrió como dices, ¿qué huella debió quedar en el archivo que tu rival no esperaría?
 
-Seguimos con el caso conductor del bloque. Entre las explicaciones de la crisis general del siglo XVII, dos ofrecen mecanismos bien articulados: la estructural-demográfica y la climática. Ambas predicen precios altos, penuria y desorden. Veremos por qué esa coincidencia hace inútil buena parte de la evidencia que suele citarse a favor de cada una, y qué tipo de observación sí permite elegir.
+Las probarás sobre las dos explicaciones más articuladas de la crisis del siglo XVII, la estructural-demográfica (población, élites, fisco) y la climática. Tienen un problema delicioso: las dos predicen pan caro, penuria y desorden. Al terminar sabrás por qué eso vuelve inútil buena parte de la evidencia que se cita a favor de cada una, y qué tendrías que ir a buscar para elegir.
 
 ## 📋 Resultados de aprendizaje
 
@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Causa contrafactual.** C es causa de E en un caso si, de no haber ocurrido C, manteniéndose fijo lo pertinente, E no habría ocurrido o habría sido menos probable. David Lewis dio la formulación filosófica de referencia en términos de dependencia entre sucesos (Lewis, 1973). *Definición operacional:* se enuncian el cambio hipotético, las condiciones mantenidas y la razón para esperar otro resultado. *Contraejemplo:* «sin seres humanos no habría habido revolución» satisface la forma contrafactual y no informa nada sobre la pregunta.
+**Causa contrafactual.** Algo es causa en este sentido si, de no haber ocurrido, el resultado no se habría dado o habría sido menos probable, dejando igual lo demás que importa. David Lewis le dio su formulación filosófica de referencia (Lewis, 1973). Lo usas cada vez que dices «sin la alcabala nueva no se amotinan». Para que sirva, tienes que decir qué cambias, qué dejas fijo y por qué esperas otro desenlace; de lo contrario cuelas trivialidades como «sin seres humanos no habría habido revolución», que es verdad y no enseña nada.
 
-**Condición INUS.** J. L. Mackie describió lo que solemos llamar causa como una parte insuficiente pero no redundante de una condición que es, a su vez, innecesaria pero suficiente para el resultado (Mackie, 1974). *Definición operacional:* se identifica un conjunto de factores que bastaría conjuntamente y se muestra que quitar el factor en cuestión rompe la suficiencia. *Contraejemplo:* un factor que puede quitarse de todas las combinaciones suficientes conocidas sin alterar ninguna no es condición INUS, por mucho que acompañe al resultado.
+**Condición INUS.** Piensa en un incendio provocado por un cortocircuito. El cortocircuito solo no basta (hacen falta también cortinas cerca y que nadie esté en casa), pero en esa combinación no sobra; y la combinación entera tampoco era imprescindible, porque la casa pudo arder por una vela. A esa clase de factor, que es lo que casi siempre llamamos «la causa», J. L. Mackie la llamó INUS, por las iniciales en inglés de parte *insuficiente pero no redundante* de una condición *innecesaria pero suficiente* (Mackie, 1974). La prueba es quitarlo: si la combinación deja de bastar, lo era; si la puedes quitar de todas sin que cambie nada, solo acompañaba.
 
-**Mecanismo causal.** Es la organización de entidades y actividades por la cual la causa produce el efecto. *Definición operacional:* puede desplegarse en eslabones con actores, acciones y huellas esperables. *Contraejemplo:* un coeficiente de regresión entre impuestos y revueltas, por preciso que sea, no contiene mecanismo alguno.
+**Mecanismo causal.** Es el cómo: quiénes hicieron qué para que la causa terminara produciendo el efecto. «Sube el impuesto a la fruta, el vendedor lo traslada al precio, el comprador discute, los guardias intervienen, el mercado entero toma partido» es un mecanismo, y cada paso podría dejar rastro. Conviene no confundirlo con un coeficiente estadístico: saber que donde hay más impuestos hay más revueltas, incluso con tres decimales, no te dice ni uno solo de esos pasos.
 
-**Confusor.** Es una variable que influye a la vez en la causa propuesta y en el resultado, generando asociación entre ambos. *Definición operacional:* en el grafo causal, abre un camino entre causa y resultado que entra a la causa por detrás. *Contraejemplo:* una variable situada *entre* la causa y el resultado es un mediador, y ajustar por ella elimina parte del efecto que se quería medir.
+**Confusor.** Es una tercera cosa que empuja a la vez a la supuesta causa y al resultado, y que por eso los hace aparecer juntos. El ejemplo de siempre: los días de muchos helados hay muchos ahogados, y el confusor es el calor. En historia, una sequía puede encarecer el pan y también dejar sin trabajo a los jornaleros que después se amotinan. No todo lo que anda cerca es confusor: si la variable está *en medio* (la sequía causa hambre y el hambre causa la revuelta, mirando el hambre) es un mediador, y «controlarla» borraría parte del efecto que querías medir.
 
-**Huella diagnóstica.** Es una observación dentro del caso cuya probabilidad difiere mucho según cuál de los mecanismos rivales haya operado. *Definición operacional:* la razón entre su probabilidad bajo una hipótesis y bajo la otra se aparta claramente de uno. *Contraejemplo:* encontrar pan caro antes de una revuelta no es diagnóstico entre una explicación fiscal y una climática si ambas lo esperan con parecida probabilidad.
+**Huella diagnóstica.** Es el dato que te deja elegir entre dos explicaciones, porque sería esperable con una y raro con la otra. Funciona como en medicina: la fiebre no distingue entre veinte enfermedades y cierta mancha en la piel señala a una. Pan caro antes de la revuelta es la fiebre, porque la explicación fiscal y la climática lo esperan por igual. Que la revuelta empezara donde la cosecha había sido buena es la mancha. Se mide con un cociente: cuántas veces más probable es el dato bajo una hipótesis que bajo la otra; mientras más lejos de uno, más dice.
 
-**Equifinalidad.** Es la posibilidad de que procesos distintos conduzcan al mismo tipo de resultado. *Definición operacional:* existen dos casos con el resultado cuyos mecanismos reconstruidos no comparten eslabones esenciales. *Contraejemplo:* dos revueltas con detonantes diferentes y la misma cadena fiscal previa no ilustran equifinalidad en el nivel del mecanismo, solo variación en la última pieza.
+**Equifinalidad.** Se puede llegar al mismo final por caminos distintos, igual que se puede quebrar un negocio por deudas o por un incendio. Si una monarquía cae tras perder una guerra y otra tras una disputa sucesoria, sin ningún eslabón importante en común, tienes equifinalidad, y buscar «la causa de las caídas» será una pérdida de tiempo. Ojo con darla por sentada demasiado pronto: dos revueltas con detonantes diferentes y la misma cadena fiscal por debajo recorrieron en lo esencial el mismo camino.
 
 ## 📖 Desarrollo
 
@@ -83,24 +83,24 @@ Judea Pearl sistematizó una notación que vuelve visibles los supuestos: variab
 
 ```mermaid
 flowchart TD
-    P[Crecimiento de poblacion] --> S[Salario real bajo]
-    K[Anomalia climatica] --> C[Mala cosecha]
-    C --> B[Precio del pan]
+    P["Crecimiento de población"] --> S["Salario real bajo"]
+    K["Anomalía climática"] --> C["Mala cosecha"]
+    C --> B["Precio del pan"]
     P --> B
-    G[Guerra] --> F[Presion fiscal]
-    P --> E[Competencia entre elites]
+    G["Guerra"] --> F["Presión fiscal"]
+    P --> E["Competencia entre élites"]
     F --> E
-    B --> M[Movilizacion popular]
+    B --> M["Movilización popular"]
     S --> M
     F --> M
-    E --> A[Coalicion de elites disidentes]
-    M --> R[Rebelion mayor]
+    E --> A["Coalición de élites disidentes"]
+    M --> R["Rebelión mayor"]
     A --> R
-    K --> D[Epidemia]
+    K --> D["Epidemia"]
     D --> M
 ```
 
-Tres estructuras elementales bastan para leerlo. Una **cadena** (clima, cosecha, precio) transmite asociación, y condicionar en el eslabón intermedio la corta. Una **bifurcación** (población hacia precio y hacia competencia entre élites) genera asociación entre dos efectos de una causa común: precios altos y élites pendencieras irán juntos aunque ninguno cause lo otro. Un **colisionador** (movilización y coalición de élites apuntando ambas a rebelión) funciona al revés: sus causas pueden ser independientes, pero si se selecciona la muestra por el resultado —si se estudian solo las rebeliones mayores— se crea entre ellas una asociación artificial. Entre las rebeliones que triunfaron con poca movilización popular encontraremos mucha disidencia de élites, porque de otro modo no estarían en la muestra.
+Tres estructuras elementales bastan para leerlo. (Vas a ver el verbo *condicionar*, o *ajustar*: significa comparar solo entre casos que tienen el mismo valor de una variable.) Una **cadena** (clima, cosecha, precio) transmite asociación: los años de clima raro tendrán pan caro. Pero si condicionas en el eslabón intermedio la cortas, porque entre años con la misma cosecha el clima ya no te dice nada nuevo sobre el precio. Una **bifurcación** (población hacia precio y hacia competencia entre élites) genera asociación entre dos efectos de una causa común: precios altos y élites pendencieras irán juntos aunque ninguno cause lo otro. Un **colisionador** (movilización y coalición de élites apuntando ambas a rebelión) funciona al revés: sus causas pueden ser independientes, pero si se selecciona la muestra por el resultado —si se estudian solo las rebeliones mayores— se crea entre ellas una asociación artificial. Entre las rebeliones que triunfaron con poca movilización popular encontraremos mucha disidencia de élites, porque de otro modo no estarían en la muestra.
 
 Esta última estructura debería inquietar a cualquier historiador de revoluciones, ya que la práctica de comparar revoluciones famosas es condicionamiento sobre un colisionador. El grafo no resuelve el problema, pero lo señala antes de que se escriba la conclusión.
 
@@ -130,21 +130,21 @@ Tres problemas siguen abiertos y conviene conocerlos desde el principio.
 
 El primero es **comparar causas de distinto tipo**. ¿Cuánto del desorden del XVII se debe al clima y cuánto a la fiscalidad de guerra? Si el resultado requiere la conjunción de ambas, la pregunta por porcentajes no tiene respuesta única: quitando cualquiera desaparece el efecto, de modo que cada una «explica el cien por cien» en sentido contrafactual. Parker construye su síntesis como interacción entre shocks naturales y decisiones políticas que los agravaron (Parker, 2013), y esa estructura se resiste por principio a un reparto aditivo.
 
-El segundo es la **retroalimentación**. Los grafos anteriores no tienen ciclos, pero los procesos históricos sí: la guerra eleva la presión fiscal, la presión fiscal provoca rebelión y la rebelión es guerra. Puede recuperarse la aciclicidad fechando las variables, de modo que la guerra de 1635 cause el impuesto de 1638, que cause la rebelión de 1640. Eso exige datos con resolución mejor que los retardos, el problema de [C003](../B01-fundamentos-y-epistemologia/C003-periodizacion-y-escalas-temporales.md). La alternativa es modelar el sistema dinámico entero, que es el camino del bloque [B09](../B09-dinamica-de-sistemas-y-simulacion/README.md).
+El segundo es la **retroalimentación**. Los grafos anteriores no tienen ciclos, pero los procesos históricos sí: la guerra eleva la presión fiscal, la presión fiscal provoca rebelión y la rebelión es guerra. Un grafo de Pearl no admite esos círculos, pero se pueden deshacer poniéndoles fecha a las variables, de modo que la guerra de 1635 cause el impuesto de 1638, que cause la rebelión de 1640. Eso exige datos con resolución mejor que los retardos, el problema de [C003](../B01-fundamentos-y-epistemologia/C003-periodizacion-y-escalas-temporales.md). La alternativa es modelar el sistema dinámico entero, que es el camino del bloque [B09](../B09-dinamica-de-sistemas-y-simulacion/README.md).
 
 El tercero es la relación entre **generalización y caso**. Un diseño con muchos casos puede estimar que la presión fiscal eleva en promedio el riesgo de revuelta sin decir nada seguro sobre Nápoles. Un rastreo de procesos puede mostrar que en Nápoles operó la vía fiscal sin decir con qué frecuencia opera. Ninguna de las dos inferencias sustituye a la otra. Los trabajos más convincentes suelen encadenarlas: el patrón agregado sugiere dónde mirar, el caso comprueba si los eslabones existen y los casos desviados obligan a revisar el grafo.
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C004](../../assets/diagramas/clases/C004-ejemplo.svg)
+![Probabilidad del mecanismo fiscal en la rebelión ficticia de Ardesia: 50, 67, 95 y 98,6 por ciento, y 93 o 61 por ciento tras los ataques](../../assets/diagramas/clases/C004-ejemplo.svg)
 
 Evaluaremos dos mecanismos para una rebelión **ficticia** en el reino imaginario de Ardesia. Los documentos y todas las probabilidades son inventados con fines didácticos.
 
-**Paso 1. Las hipótesis.** $H_1$, mecanismo fiscal: un nuevo impuesto de guerra rompió el acuerdo entre la corona y la nobleza provincial, que dio cobertura y armas a la protesta. $H_2$, mecanismo climático: dos cosechas perdidas produjeron hambre y una revuelta de subsistencia que arrastró después a otros actores. Para simplificar las tratamos como excluyentes y exhaustivas, y partimos de la indiferencia: $P(H_1)=P(H_2)=0{,}5$.
+**Paso 1. Las hipótesis.** $H_1$, mecanismo fiscal: un nuevo impuesto de guerra rompió el acuerdo entre la corona y la nobleza provincial, que dio cobertura y armas a la protesta. $H_2$, mecanismo climático: dos cosechas perdidas produjeron hambre y una revuelta de subsistencia que arrastró después a otros actores. Para simplificar suponemos que ocurrió una de las dos y solo una, y partimos sin preferencia: $P(H_1)=P(H_2)=0{,}5$, que se lee «la probabilidad de $H_1$ es la misma que la de $H_2$, un medio».
 
 **Paso 2. Tres observaciones de archivo.** $E_1$: existen peticiones nobiliarias contra el impuesto fechadas antes de la primera mala cosecha. $E_2$: una carta de un magnate promete hombres armados a los amotinados a condición de que exijan la abolición del impuesto. $E_3$: la rebelión *no* comenzó en los distritos donde la cosecha fue peor.
 
-**Paso 3. Asignar verosimilitudes.** Antes de calcular, escribimos cuán esperable es cada observación bajo cada hipótesis y por qué:
+**Paso 3. Asignar verosimilitudes.** Antes de calcular, escribimos cuán esperable es cada observación bajo cada hipótesis y por qué. A eso se le llama verosimilitud, y se escribe $P(E\mid H_1)$: la probabilidad de encontrar $E$ *si* $H_1$ fuera cierta (la barra vertical se lee «si» o «dado»). La columna «Razón» divide una por otra y dice cuántas veces más esperable es el dato con la explicación fiscal que con la climática:
 
 | Observación | $P(E\mid H_1)$ | $P(E\mid H_2)$ | Razón | Lectura |
 |---|---|---|---|---|
@@ -154,14 +154,14 @@ Evaluaremos dos mecanismos para una rebelión **ficticia** en el reino imaginari
 
 Obsérvese que $E_1$, la observación que un relato fiscal citaría con más orgullo, es la menos informativa de las tres.
 
-**Paso 4. Actualizar.** Si las observaciones son independientes condicionalmente a cada hipótesis, las razones se multiplican:
+**Paso 4. Actualizar.** Aquí entra la regla de Bayes, que en esta forma es muy simple: tu apuesta de antes, multiplicada por lo que dice cada dato, da tu apuesta de después. Empezábamos uno a uno; el primer dato la deja en dos a uno, el segundo en veinte a uno y el tercero en setenta a uno. Multiplicar así es legítimo solo si, sabiendo cuál hipótesis es la cierta, encontrar un documento no vuelve más probable encontrar los otros. Escrito con símbolos:
 
 $$
 \frac{P(H_1\mid E_1,E_2,E_3)}{P(H_2\mid E_1,E_2,E_3)}
 =\frac{0{,}5}{0{,}5}\times 2\times 10\times 3{,}5=70 ,
 $$
 
-de donde
+y una apuesta de setenta a uno significa acertar setenta de cada setenta y una veces, de donde
 
 $$
 P(H_1\mid E_1,E_2,E_3)=\frac{70}{71}\approx 0{,}986 .
@@ -231,17 +231,13 @@ Las dos últimas líneas ilustran el colisionador. En el conjunto de todos los a
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** los puntos lógicos y estadísticos de la clase. Una causa común puede producir asociación sin efecto; seleccionar por el resultado puede producir asociación entre causas independientes; y una observación igualmente esperable bajo dos hipótesis no permite elegir entre ellas. Estos resultados no dependen de ninguna tesis sobre la historia.
+De los puntos lógicos de la clase podemos estar seguros. Una causa común puede juntar dos cosas que no se afectan, mirar solo los casos con revuelta puede ligar dos causas que eran independientes y un dato igual de esperable bajo dos hipótesis no sirve para elegir entre ellas. No hace falta creer nada sobre la historia para aceptarlo: la simulación de la práctica te lo muestra en un mundo que programaste tú.
 
-**Sostiene moderadamente** que el rastreo de procesos bien hecho puede establecer que un mecanismo operó en un caso particular. La cualificación importa: la fuerza de la inferencia depende de verosimilitudes que asigna el investigador, del conjunto de rivales considerados y de la supervivencia diferencial de documentos. Dos investigadores competentes pueden asignar razones distintas a la misma carta, y el formalismo bayesiano hace visible ese desacuerdo sin eliminarlo.
+La confianza es menor, aunque real, en que un rastreo de procesos bien hecho pueda establecer que un mecanismo operó en un caso concreto. Menor porque las verosimilitudes las pone el investigador, porque solo compite contra los rivales que se le ocurrieron y porque no todos los documentos sobreviven por igual. Dos personas competentes pueden darle pesos distintos a la misma carta; escribir los números no elimina ese desacuerdo, pero deja a la vista dónde está. Con una reserva parecida podemos decir que la presión fiscal ligada a la guerra, la carestía y el conflicto entre élites estuvieron implicados en varias de las grandes revueltas europeas de la década de 1640, algo en lo que convergen estudios hechos desde posiciones teóricas distintas (Elliott, 1969; Goldstone, 1991; Parker, 2013).
 
-**Sostiene moderadamente** que presión fiscal ligada a la guerra, carestía y conflicto entre élites estuvieron implicados en varias de las grandes revueltas europeas de la década de 1640. La convergencia de estudios de caso es amplia, desde posiciones teóricas distintas (Elliott, 1969; Goldstone, 1991; Parker, 2013).
+Lo que se discute es cuánto pesa cada cosa y hasta dónde se generaliza. Trevor-Roper puso el nudo en lo que costaba un Estado cortesano (Trevor-Roper, 1959); la teoría estructural-demográfica lo pone en una presión de fondo que alimenta a la vez fisco, élites y movilización; la lectura climática da un papel mayor a golpes venidos de fuera de la sociedad. Si dibujas los tres grafos verás que comparten muchas flechas, y ahí está la trampa: buena parte de la evidencia que cada bando cita cae sobre flechas compartidas. Se discute incluso el método de esta clase. Hay quien piensa que ponerle probabilidades a la lectura de fuentes disfraza de rigor un juicio subjetivo, y la objeción tiene fuerza; una respuesta razonable es usar los números para probar qué pasa si cambian y para localizar el desacuerdo, sin presentarlos como mediciones.
 
-**Es materia de debate** el peso relativo de las causas estructurales y su generalidad. Trevor-Roper situó el nudo en el coste del Estado cortesano (Trevor-Roper, 1959); la teoría estructural-demográfica lo sitúa en una presión de fondo que alimenta a la vez fiscalidad, élites y movilización; la lectura climática otorga un papel mayor a shocks exógenos. Los tres relatos pueden dibujarse como grafos parcialmente superpuestos, y buena parte de la evidencia citada corresponde a eslabones compartidos.
-
-**Es materia de debate** la utilidad misma de formalizar la inferencia de caso. Hay quienes consideran que asignar probabilidades numéricas a la lectura de fuentes da apariencia de rigor a juicios que siguen siendo subjetivos. La objeción tiene fuerza, y la respuesta razonable es usar los números para análisis de sensibilidad y para localizar desacuerdos, sin presentarlos como mediciones.
-
-**No sostiene** que sea posible repartir en porcentajes la responsabilidad causal de una crisis producida por conjunción, ni que la imposibilidad de experimentar vuelva ilegítima toda afirmación causal sobre el pasado. Tampoco sostiene que encontrar un mecanismo plausible equivalga a mostrar que operó: la plausibilidad es barata y casi todo resultado histórico admite varias cadenas verosímiles.
+Y hay tres cosas que no se siguen de nada de esto. No se puede repartir en porcentajes la culpa de una crisis que necesitó varias causas a la vez, igual que no tiene sentido preguntar qué porcentaje de un fuego se debe al oxígeno. No es cierto que, por no poder experimentar, toda afirmación causal sobre el pasado sea ilegítima. Y encontrar un mecanismo plausible no muestra que haya operado: casi cualquier resultado histórico admite varias cadenas verosímiles.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -253,7 +249,7 @@ A escala regional, el siglo XVII andino ofrece otro caso de manual. La relación
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): el juicio de mecanismos.** Cada grupo elige una revuelta, motín o crisis política de la que exista una monografía accesible. Un integrante defiende un mecanismo, otro el rival más fuerte y el tercero actúa como juez. En la primera hora, cada parte dibuja su grafo causal con no más de ocho nodos y propone tres observaciones de archivo, clasificadas según Van Evera. El juez exige que cada parte asigne verosimilitudes a las observaciones de la otra. En la segunda hora se redacta una sentencia de dos páginas: qué eslabones son compartidos, qué observación sería más diagnóstica, qué se concluye con la evidencia disponible y qué documento habría que ir a buscar.
+**Taller: el juicio de mecanismos.** Elige una revuelta, un motín o una crisis política de la que puedas leer una monografía. Vas a hacer los tres papeles de un juicio, uno después de otro. Primero eres la defensa de un mecanismo: dibuja su grafo causal con no más de ocho nodos y propone tres observaciones de archivo, clasificadas según Van Evera. Después eres la defensa del rival más fuerte y haces lo mismo, con idéntico cariño. Por último eres quien juzga: asigna verosimilitudes a todas las observaciones, incluidas las que te incomodan, y redacta una sentencia de dos páginas con qué eslabones son compartidos, qué observación sería más diagnóstica, qué se concluye con la evidencia disponible y qué documento habría que ir a buscar. Si lo haces con otras personas, repártanse los tres papeles.
 
 **Ejercicio 1 (básico).** Clasifica como causa necesaria, suficiente, contribuyente o detonante, razonando: (a) la existencia de un impuesto sobre la fruta para un motín *contra ese impuesto*; (b) un altercado en el mercado el día del estallido; (c) veinte años de presión fiscal.
 
@@ -316,7 +312,7 @@ El antecedente está bien especificado, pero el consecuente es enorme y heterog�
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que te toca declarar como perito en el caso de Masaniello y que te pueden preguntar cualquier cosa de lo anterior. Ensaya por escrito tus respuestas, sin la clase delante:
 
 1. ¿Por qué la jerarquía de causas de un mismo suceso cambia con la pregunta? Ilustra con un caso distinto de Nápoles.
 2. Define confusor, mediador y colisionador con un ejemplo histórico de cada uno.

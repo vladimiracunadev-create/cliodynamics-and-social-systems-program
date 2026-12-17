@@ -11,7 +11,7 @@
 > **Bloque:** [B01 · Fundamentos y epistemología](README.md) · **Nivel:** Inicial · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — la detección de quiebres y los artefactos del suavizado y de la agregación temporal son resultados técnicos establecidos; la validez de periodizaciones históricas concretas es otra cuestión y suele estar en disputa.
 
-![Mapa de la clase C003](../../assets/diagramas/clases/C003.svg)
+![Una misma curva de conflictividad leída con tres ventanas temporales distintas](../../assets/diagramas/clases/C003.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Ninguno ha falsificado un dato. La diferencia está en los límites y en la esca
 
 ## 🎯 Propósito
 
-Antes de estimar nada, un investigador ya ha tomado dos decisiones que pueden determinar su resultado: **dónde empieza y termina lo que estudia, y en qué unidad de tiempo lo mira**. Llamar «crisis del siglo XVII» a un conjunto de episodios es una periodización. Trabajar con décadas en lugar de años es una elección de escala. Suavizar una serie de precios con una media móvil de once años es otra. Ninguna de esas operaciones es neutral, y varias tienen la desagradable propiedad de producir por sí mismas los patrones que después se presentan como hallazgos: cortes nítidos, ciclos regulares, simultaneidades.
+Lo inquietante de esos cinco historiadores es que podrían trabajar con la misma caja de documentos y entregarte cinco conclusiones distintas sin que ninguno haya mentido. Cada uno tomó, antes de calcular nada, dos decisiones que parecen de puro trámite: **dónde empieza y termina lo que estudia, y en qué unidad de tiempo lo mira**. A la primera la llamamos periodización y a la segunda, elección de escala.
 
-La decisión de investigación que esta clase habilita es **evaluar si un periodo, un quiebre o un ciclo pertenece a los datos o a la manera de mirarlos**. Para eso aprenderás a distinguir periodización heredada, periodización teórica y periodización estimada; a calcular un punto de quiebre simple y a compararlo con una explicación por tendencia; y a reconocer tres artefactos clásicos: el ciclo fabricado por suavizado, la simultaneidad fabricada por ventanas anchas y el quiebre fabricado por un cambio en el registro.
+El problema que vas a aprender a resolver es cómo saber si un periodo, un quiebre o un ciclo está en la historia o lo pusiste tú con la manera de mirarla. No es una sospecha abstracta. Vas a ver una línea recta en la que un algoritmo encuentra un «cambio de época», números sacados al azar que después de promediarlos parecen cuatro siglos de auges y crisis, y un salto en las revueltas de una provincia que coincide con la llegada de un funcionario obligado a anotarlas. Cada uno se desarma con una prueba concreta, y las tres pruebas las puedes hacer tú.
 
-El caso conductor del bloque vuelve aquí en su forma más incómoda. Preguntar si puede explicarse cuantitativamente la crisis general del siglo XVII presupone que hay un siglo, que hay una crisis y que es general. Cada uno de esos tres supuestos es una afirmación sobre el tiempo —sobre límites, sobre discontinuidad y sobre sincronía— y cada uno puede someterse a prueba por separado.
+Esto pega de lleno en el caso del bloque. Cuando preguntas si puede explicarse la crisis general del siglo XVII ya diste por supuestas tres cosas: que hay un *siglo* (unos límites), que hay una *crisis* (una discontinuidad) y que es *general* (una simultaneidad entre lugares). Al terminar deberías poder separarlas y decir cómo pondrías a prueba cada una.
 
 ## 📋 Resultados de aprendizaje
 
@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Periodo.** Es un intervalo de tiempo tratado como unidad porque se le atribuye alguna homogeneidad relevante para una pregunta. *Definición operacional:* se enuncian la propiedad que se mantiene dentro y la que cambia en los bordes, junto con un indicador de ambas. *Contraejemplo:* «el siglo XVII» definido por el calendario no es un periodo analítico; nada en la producción de trigo sabe que el año termina en dos ceros.
+**Periodo.** Es un tramo de tiempo que tratamos como una unidad porque dentro de él algo importante se mantiene parecido y en sus bordes cambia. «Los años en que el tributo se cobraba por comunidad» es un periodo útil si tu pregunta es fiscal: puedes decir qué se conserva dentro y qué se rompe al final. «El siglo XVII», así sin más, es solo calendario; a la producción de trigo le da lo mismo que el año termine en dos ceros.
 
-**Resolución temporal.** Es la duración mínima que la serie permite distinguir. *Definición operacional:* dos sucesos separados por menos que la resolución no pueden ordenarse con esos datos. *Contraejemplo:* una tabla con una fila por año, obtenida interpolando censos decenales, tiene formato anual y resolución aproximadamente decenal.
+**Resolución temporal.** Es lo más fino que tus datos te dejan ver, igual que los píxeles de una foto. Si tienes censos cada diez años no puedes saber si la peste llegó antes o después de la revuelta de 1643: ambas caen en el mismo píxel. Y ojo con un disfraz frecuente: una tabla con una fila por año, rellenada calculando valores intermedios entre censos (interpolando), parece anual y sigue teniendo resolución de una década.
 
-**Ventana de observación.** Es el intervalo para el que se dispone de datos o que se decide analizar. *Definición operacional:* primera y última fecha incluidas, con la regla que las fijó. *Contraejemplo:* empezar la serie en el año del mínimo y terminarla en el del máximo para estimar una tasa de crecimiento produce una ventana elegida por el resultado.
+**Ventana de observación.** Es desde cuándo hasta cuándo miras. Parece inocente hasta que haces la prueba: toma cualquier serie de precios, empieza en su año más barato, termina en el más caro y habrás «descubierto» una inflación enorme. Por eso una ventana se declara con su primera fecha, su última fecha y, sobre todo, con la razón por la que elegiste esas dos.
 
-**Punto de quiebre.** Es una fecha en la que cambia algún parámetro del proceso que genera la serie, como su media o su pendiente. *Definición operacional:* un modelo con parámetros distintos antes y después describe los datos sustancialmente mejor que los modelos sin cambio razonables, teniendo en cuenta que la fecha fue buscada. *Contraejemplo:* dividir por la mitad una serie con tendencia suave produce dos medias muy distintas sin que haya ocurrido ningún quiebre.
+**Punto de quiebre.** Es la fecha en que el proceso pasa a comportarse de otra manera: cambia su nivel habitual o el ritmo al que crece. Si una provincia tenía unas tres revueltas por década y de pronto tiene ocho, y así se queda, hay un candidato a quiebre. Se confunde fácilmente con una subida pareja: corta por la mitad una escalera regular y la mitad de arriba tendrá un promedio mucho mayor que la de abajo sin que en el medio haya pasado nada.
 
-**Sincronía.** Es la coincidencia temporal de cambios en unidades distintas, mayor de lo que cabría esperar si fuesen independientes. *Definición operacional:* la frecuencia de coincidencias se compara con la obtenida al desplazar o barajar al azar las fechas, con la misma ventana y el mismo error de datación. *Contraejemplo:* que diez reinos hayan tenido una guerra en algún momento de un mismo medio siglo belicoso no establece sincronía.
+**Sincronía.** Decimos que hay sincronía cuando cosas que ocurren en lugares distintos coinciden en el tiempo *más de lo que coincidirían por azar*. Todo el peso está en esa última parte. Que diez reinos hayan tenido una guerra dentro del mismo medio siglo no impresiona si en esa época casi todos guerreaban todo el tiempo. La manera de medirla es barajar al azar las fechas de cada región, muchas veces, y ver con qué frecuencia salen coincidencias como la observada.
 
-**Artefacto temporal.** Es un patrón producido por el procesamiento o por el registro, ausente del proceso histórico. *Definición operacional:* el patrón aparece también al aplicar el mismo procedimiento a datos sintéticos que carecen de él. *Contraejemplo:* una oscilación que persiste en la serie cruda, con varias fuentes independientes y sin suavizado no puede atribuirse sin más a artefacto, aunque todavía requiera explicación.
+**Artefacto temporal.** Es un patrón que fabricó tu procedimiento o la forma en que se llevaban los registros, y que no estaba en lo que pasó. Lo reconoces con un truco de laboratorio: dale a tu método datos inventados que sabes que no tienen el patrón. Si el ciclo aparece igual, era del método. Lo contrario no es automático: que una oscilación resista sin suavizado y en varias fuentes independientes la hace creíble, y todavía falta explicarla.
 
 ## 📖 Desarrollo
 
@@ -83,23 +83,23 @@ Conviene tener un mapa de los lugares donde el tiempo interviene entre el proces
 
 ```mermaid
 flowchart TD
-    A[Proceso historico continuo o discontinuo] --> B[Registro documental con intensidad variable]
-    B --> C[Datacion con error]
-    C --> D[Eleccion de ventana]
-    D --> E[Eleccion de resolucion y agregacion]
-    E --> F[Suavizado o eliminacion de tendencia]
-    F --> G{Patron observado}
-    G --> H[Quiebre]
-    G --> I[Ciclo]
-    G --> J[Sincronia]
-    H --> K{Sobrevive al cambiar ventana, escala y filtro}
+    A["Proceso histórico continuo o discontinuo"] --> B["Registro documental con intensidad variable"]
+    B --> C["Datación con error"]
+    C --> D["Elección de ventana"]
+    D --> E["Elección de resolución y agregación"]
+    E --> F["Suavizado o eliminación de tendencia"]
+    F --> G{"Patrón observado"}
+    G --> H["Quiebre"]
+    G --> I["Ciclo"]
+    G --> J["Sincronía"]
+    H --> K{"¿Sobrevive al cambiar ventana, escala y filtro?"}
     I --> K
     J --> K
-    K -->|Si| L[Candidato a explicacion historica]
-    K -->|No| M[Posible artefacto: reportar]
+    K -->|Sí| L["Candidato a explicación histórica"]
+    K -->|No| M["Posible artefacto: reportar"]
 ```
 
-Cada caja entre el proceso y el patrón puede generar o destruir estructura. Un cambio en la intensidad del registro —un nuevo obispo que exige libros parroquiales, un incendio de archivo— puede producir un quiebre. Un error de datación ensancha los acontecimientos súbitos y los vuelve graduales, y el redondeo de fechas a años terminados en cero puede concentrarlos. La ventana decide qué máximos existen. La agregación promedia fluctuaciones opuestas. El suavizado crea autocorrelación. El rombo final resume la disciplina de trabajo: un patrón se toma en serio cuando sobrevive a variaciones razonables de todas esas decisiones.
+Cada caja entre el proceso y el patrón puede generar o destruir estructura. Un cambio en la intensidad del registro —un nuevo obispo que exige libros parroquiales, un incendio de archivo— puede producir un quiebre. Un error de datación ensancha los acontecimientos súbitos y los vuelve graduales, y el redondeo de fechas a años terminados en cero puede concentrarlos. La ventana decide qué máximos existen. La agregación, que es juntar varios años o varias regiones en una sola cifra, promedia subidas y bajadas hasta borrarlas. El suavizado, que es reemplazar cada valor por el promedio de él y sus vecinos, hace que cada año se parezca al anterior aunque no tuviera por qué (eso se llama *autocorrelación*). El rombo final resume la disciplina de trabajo: un patrón se toma en serio cuando sobrevive a variaciones razonables de todas esas decisiones.
 
 ### Medición: escalas, resolución y retardos
 
@@ -115,21 +115,21 @@ La **periodización heredada** adopta los cortes de la historiografía o de la m
 
 La **periodización teórica** deriva los cortes de un modelo. El ejemplo dominante en este programa es el ciclo secular, con fases de expansión, estanflación, crisis y depresión definidas por configuraciones de indicadores demográficos, económicos y políticos (Turchin y Nefedov, 2009). Su ventaja es que arriesga predicciones sobre qué debe acompañar a qué. Su riesgo es la elasticidad: si las fronteras entre fases pueden moverse unas décadas en cada caso hasta que los indicadores encajen, la prueba pierde dientes. La clase [C082](../B08-teoria-estructural-demografica/C082-ciclos-seculares.md) examina ese esquema en detalle.
 
-La **periodización estimada** deja que un procedimiento estadístico localice los cambios. Gregory Chow propuso una prueba clásica para decidir si los coeficientes de una regresión son iguales antes y después de una fecha dada (Chow, 1960). Cuando la fecha no se conoce de antemano y se busca la que maximiza el contraste, los valores críticos habituales dejan de servir, porque se ha elegido el mejor de muchos cortes posibles; Donald Andrews desarrolló pruebas para ese caso (Andrews, 1993), y Jushan Bai y Pierre Perron, métodos para estimar varios quiebres (Bai y Perron, 2003). La ventaja es la explicitud. El riesgo es olvidar que el algoritmo encontrará *algún* mejor corte en cualquier serie.
+La **periodización estimada** deja que un procedimiento estadístico localice los cambios. Gregory Chow propuso una prueba clásica para decidir si la recta que mejor describe los datos antes de una fecha dada es la misma que los describe después (Chow, 1960; técnicamente, si los coeficientes de una regresión son iguales en los dos tramos). Cuando la fecha no se conoce de antemano y se busca la que maximiza el contraste, los umbrales habituales para decir «esto no es casualidad» dejan de servir, porque se ha elegido el mejor de muchos cortes posibles: es como tirar un dado diez veces y anunciar solo el seis. Donald Andrews desarrolló pruebas para ese caso (Andrews, 1993), y Jushan Bai y Pierre Perron, métodos para estimar varios quiebres (Bai y Perron, 2003). La ventaja es la explicitud. El riesgo es olvidar que el algoritmo encontrará *algún* mejor corte en cualquier serie.
 
 Las tres se pueden combinar de manera productiva: proponer el corte por teoría, estimarlo de manera independiente y comparar con la fecha heredada. La coincidencia de las tres vale más que cualquiera por separado. La discrepancia es, a menudo, el hallazgo.
 
 ### Frontera: ciclos, suavizado y sincronía
 
-El problema más traicionero para una disciplina interesada en ciclos fue señalado hace casi un siglo por Eugen Slutzky: sumar o promediar móvilmente shocks puramente aleatorios produce series con ondulaciones de apariencia regular (Slutzky, 1937). La intuición es simple. Dos valores contiguos de una media móvil comparten casi todos sus términos, de modo que la serie suavizada no puede cambiar de dirección bruscamente; sube durante un rato, baja durante otro, y el ojo ve un ciclo cuyo periodo lo ha puesto, en buena parte, la anchura del filtro. Charles Nelson y Heejoon Kang mostraron un problema emparentado: quitar una tendencia lineal determinista a una serie que en realidad sigue un paseo aleatorio induce periodicidad espuria en los residuos, con periodos ligados a la longitud de la muestra (Nelson y Kang, 1981).
+El problema más traicionero para una disciplina interesada en ciclos fue señalado hace casi un siglo por Eugen Slutzky: sumar o promediar móvilmente shocks puramente aleatorios produce series con ondulaciones de apariencia regular (Slutzky, 1937). La intuición es simple. Dos valores contiguos de una media móvil comparten casi todos sus términos, de modo que la serie suavizada no puede cambiar de dirección bruscamente; sube durante un rato, baja durante otro, y el ojo ve un ciclo cuyo periodo lo ha puesto, en buena parte, la anchura del filtro. Charles Nelson y Heejoon Kang mostraron un problema emparentado. Hay series que se mueven como alguien que da cada paso hacia arriba o hacia abajo tirando una moneda (se llaman *paseos aleatorios*). Si a una serie así le trazas una recta y te quedas con lo que sobra, los residuos, aparecen en ellos ondas falsas cuyo periodo depende de lo larga que sea tu muestra (Nelson y Kang, 1981).
 
 La consecuencia para la investigación cliodinámica es directa. Una curva de inestabilidad construida contando sucesos, suavizada con una ventana ancha y con la tendencia removida mostrará ondas. Para sostener que las ondas son históricas hay que aplicar el mismo tratamiento a series sintéticas sin ciclo y mostrar que la serie real es distinguible de ellas, o hallar la periodicidad antes de suavizar. La clase [C086](../B09-dinamica-de-sistemas-y-simulacion/C086-retardos-oscilaciones-y-ciclos-endogenos.md) estudia el caso contrario, en que sí existen mecanismos capaces de generar ciclos endógenos, y la tensión entre ambas clases es deliberada: que un artefacto pueda producir ondas no demuestra que ninguna onda sea real.
 
-La sincronía plantea un problema paralelo. Cuanto más ancha es la ventana dentro de la cual dos sucesos cuentan como simultáneos, más coincidencias habrá por azar. Cuanto más laxa es la definición de suceso, también. La prueba adecuada compara con un modelo nulo que conserve la frecuencia de sucesos de cada región y destruya solo su alineación. Aplicada a la crisis del XVII, la pregunta deja de ser «¿hubo desórdenes en muchos lugares?», cuya respuesta es obviamente afirmativa, y pasa a ser «¿hubo más desórdenes mayores alineados en 1635–1665 que en otras ventanas de treinta años, dado cuántos desórdenes tenía cada región de todos modos?». Esa segunda pregunta es mucho más difícil, requiere catálogos de sucesos construidos con la misma regla dentro y fuera del periodo famoso, y es la que daría contenido al adjetivo *general*.
+La sincronía plantea un problema paralelo. Cuanto más ancha es la ventana dentro de la cual dos sucesos cuentan como simultáneos, más coincidencias habrá por azar. Cuanto más laxa es la definición de suceso, también. La prueba adecuada compara con un *modelo nulo*, que es un mundo de control fabricado a propósito para que no tenga lo que quieres probar: cada región conserva la misma cantidad de sucesos, pero sus fechas se barajan, de modo que solo se destruye la coincidencia entre regiones. Aplicada a la crisis del XVII, la pregunta deja de ser «¿hubo desórdenes en muchos lugares?», cuya respuesta es obviamente afirmativa, y pasa a ser «¿hubo más desórdenes mayores alineados en 1635–1665 que en otras ventanas de treinta años, dado cuántos desórdenes tenía cada región de todos modos?». Esa segunda pregunta es mucho más difícil, requiere catálogos de sucesos construidos con la misma regla dentro y fuera del periodo famoso, y es la que daría contenido al adjetivo *general*.
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C003](../../assets/diagramas/clases/C003-ejemplo.svg)
+![Doce décadas ficticias de revueltas en Valdemora con un escalón tras la década 6 y una recta rival](../../assets/diagramas/clases/C003-ejemplo.svg)
 
 Trabajaremos con doce décadas **ficticias** de revueltas registradas en una provincia imaginaria, Valdemora, numeradas de 1 a 12:
 
@@ -219,17 +219,15 @@ Debajo, el programa dibuja cuatro siglos de esa misma materia sin estructura, su
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** los resultados técnicos de la clase. El suavizado induce autocorrelación y puede generar ondulaciones en ruido; la eliminación inadecuada de tendencias puede inducir periodicidad; y buscar la fecha de quiebre que maximiza el ajuste invalida los umbrales de significación pensados para una fecha fijada de antemano. Son propiedades de los procedimientos, demostrables y reproducibles, y valen con independencia del tema histórico.
+Lo más firme de esta clase es lo técnico. Que suavizar puede producir ondas en puro ruido, que quitar mal una tendencia puede producir periodicidad y que los umbrales pensados para una fecha fijada de antemano no valen para una fecha buscada son propiedades de los procedimientos. Estamos seguros porque se demuestran matemáticamente y porque tú mismo puedes reproducirlas con veinte líneas de código, hablen tus datos de los Ming o de la venta de helados.
 
-**Sostiene con firmeza**, también, que varias sociedades del siglo XVII atravesaron episodios de desorden político, guerra y penuria de extrema gravedad. Ninguna de las objeciones de periodización niega la Guerra de los Treinta Años ni la caída de los Ming.
+Igual de firme es que varias sociedades del siglo XVII pasaron por desorden político, guerra y penuria de extrema gravedad. Conviene decirlo porque a veces se oye la crítica a la periodización como si negara los hechos: ninguna objeción de esta clase hace desaparecer la Guerra de los Treinta Años ni la caída de los Ming.
 
-**Sostiene moderadamente** que hubo, en partes importantes de Europa, un cambio de tendencias demográficas y de precios entre el siglo XVI y el XVII, con estancamiento o desaceleración tras una fase expansiva. La fecha del giro y su intensidad varían mucho por región, y algunas economías, notablemente la neerlandesa durante buena parte del periodo, se resisten a la etiqueta (de Vries, 2009).
+Con algo más de reserva podemos afirmar que en partes importantes de Europa cambiaron las tendencias de población y de precios entre el siglo XVI y el XVII, con estancamiento o desaceleración después de una fase de crecimiento. La reserva viene de que la fecha del giro y su fuerza varían mucho según la región, y de que algunas economías, sobre todo la neerlandesa durante buena parte del periodo, se resisten a la etiqueta (de Vries, 2009).
 
-**Es materia de debate** que exista *una* crisis general, con límites comunes y una sincronía superior a la de otras ventanas de igual anchura. Los argumentos a favor acumulan casos y mecanismos conectores, sobre todo climáticos y fiscales (Parker, 2013). Los argumentos en contra señalan la selección de fechas por región y la carga teórica de la categoría (Dewald, 2008). Ninguno de los dos lados suele presentar la comparación con un modelo nulo que resolvería la parte estadística de la disputa.
+Lo que sigue en disputa es que haya existido *una* crisis general, con límites comunes y más simultaneidad que otros tramos del mismo largo. A favor se acumulan casos y mecanismos que los conectan, sobre todo climáticos y fiscales (Parker, 2013). En contra se señala que las fechas se eligen región por región y que la categoría trae una teoría dentro (Dewald, 2008). Lo curioso es que ninguno de los dos lados suele presentar la comparación con fechas barajadas, que resolvería la parte estadística de la pelea. Algo parecido ocurre con los ciclos seculares de periodo y fases comunes: hay mecanismos propuestos y estudios de caso compatibles (Turchin y Nefedov, 2009), pero también fronteras que se pueden correr, ventanas cortas para un ciclo tan largo y series suavizadas.
 
-**Es materia de debate** la existencia de ciclos seculares con periodicidad y fases comunes. Hay mecanismos propuestos y estudios de caso compatibles (Turchin y Nefedov, 2009); hay también margen en la colocación de fronteras, ventanas cortas en relación con el periodo postulado y riesgo de artefacto en series suavizadas.
-
-**No sostiene** que toda periodización sea arbitraria ni que todo ciclo sea ilusión. De «este procedimiento puede fabricar el patrón» no se sigue «el patrón es falso». Lo que se sigue es una carga de la prueba: mostrar que el patrón sobrevive a la versión del análisis que no puede fabricarlo.
+Lo que no puedes concluir es que toda periodización sea arbitraria o que todo ciclo sea una ilusión. De «este procedimiento podría fabricar el patrón» no se sigue «el patrón es falso». Lo que se sigue es una tarea: mostrar que el patrón sobrevive a una versión del análisis que no pueda fabricarlo.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -241,7 +239,7 @@ A escala regional hay un problema adicional de importación. Periodos como «Ant
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la prueba de los bordes.** Elijan un artículo o capítulo que sostenga una afirmación cuantitativa o semicuantitativa sobre un periodo («entre X e Y aumentó la conflictividad»). En la primera hora, documenten de dónde salen X e Y, qué resolución tienen las fuentes y qué transformaciones se aplicaron a la serie. En la segunda, escriban una nota de periodización de 600 palabras que incluya: la clasificación de cada corte como heredado, teórico o estimado; dos ventanas alternativas defendibles; la predicción de cómo cambiaría la conclusión con cada una; y un posible quiebre de registro dentro del periodo. Cierren con la frase del resumen que ustedes habrían escrito.
+**Taller: la prueba de los bordes.** Elige un artículo o capítulo que sostenga algo sobre un periodo, con cifras o casi («entre X e Y aumentó la conflictividad»). Empieza haciendo de detective: averigua de dónde salen X e Y, qué resolución tienen las fuentes y qué le hicieron a la serie antes de mostrártela. Con eso, escribe una nota de periodización de 600 palabras que incluya: la clasificación de cada corte como heredado, teórico o estimado; dos ventanas alternativas defendibles; la predicción de cómo cambiaría la conclusión con cada una; y un posible quiebre de registro dentro del periodo. Termina con la frase de resumen que habrías escrito tú en lugar del autor. Si lo haces con otras personas, predigan por separado cómo cambiará la conclusión antes de comparar.
 
 **Ejercicio 1 (básico).** Indica qué duración está en juego en cada caso (resolución, ventana, duración característica o retardo): (a) los censos disponibles son de cada diez años; (b) los salarios responden a una mala cosecha al año siguiente; (c) el estudio cubre de 1590 a 1690; (d) una generación de herederos tarda unos treinta años en alcanzar la edad de disputar cargos.
 
@@ -304,7 +302,7 @@ La fecha de la fase se fijó mirando el resultado político, y la prueba se redu
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+La próxima vez que un libro te diga «a partir de entonces todo cambió», vas a querer preguntarle algunas cosas. Comprueba, con la clase cerrada, que ya sabes cuáles:
 
 1. ¿Por qué una periodización heredada puede volver verdadera por construcción la hipótesis que se quiere probar?
 2. Explica con tus palabras por qué una media móvil de ruido blanco parece cíclica.

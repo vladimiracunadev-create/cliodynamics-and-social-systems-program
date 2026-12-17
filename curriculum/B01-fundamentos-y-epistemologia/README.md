@@ -62,6 +62,8 @@ Al terminar deberías ser capaz de tomar un párrafo de historia cualquiera y su
 
 ## 🧭 De dónde viene el problema
 
+![De Ibn Jaldún a Turchin: siete momentos en la búsqueda de una ciencia de la historia, cada uno con lo que aportó y el problema que dejó abierto.](../../assets/diagramas/bloques/B01-origen.svg)
+
 La pregunta por la posibilidad de una ciencia de la historia es vieja, y su historia se deja ordenar como una serie de entusiasmos seguidos de objeciones que nunca pudieron ignorarse del todo.
 
 El primer entusiasmo que nos interesa es el de Ibn Jaldún. En la *Muqaddima*, escrita hacia 1377, propone que los relatos de los cronistas deben someterse a lo que se sabe sobre el funcionamiento de las sociedades, y construye una teoría de la solidaridad de grupo y de su desgaste en el poder que predice algo sobre la vida de las dinastías (Ibn Jaldún, 1958). Ya están ahí los dos gestos fundamentales: usar un modelo general para criticar un dato particular y explicar la caída con el mismo proceso que produjo el ascenso. Y ya está ahí la ambigüedad que perseguirá a todos sus sucesores, porque no es fácil decidir si enuncia una ley necesaria, un ciclo, una regularidad estadística o un mecanismo condicional.
@@ -77,6 +79,8 @@ La última capa es la que da nombre al programa. A partir de herramientas de la 
 El bloque entero puede leerse como la lista de condiciones que esa historia ha ido imponiendo. Cada clase recoge una objeción que alguien tuvo que formular contra alguien, y la convierte en una operación que puedes hacer sobre tu propio trabajo.
 
 ## 🏛️ El caso del bloque
+
+![La crisis general del siglo XVII: una línea de tiempo con revueltas y caídas entre 1640 y 1649, y debajo cuatro explicaciones rivales más la objeción de que quizá no hubo una sola crisis.](../../assets/diagramas/bloques/B01-caso.svg)
 
 *¿Puede explicarse cuantitativamente la crisis general del siglo XVII?* Esa es la pregunta que acompaña a las siete clases.
 
@@ -213,6 +217,8 @@ Lo que cuesta entender es que leer a los precursores es un ejercicio técnico. L
 La clase reúne todo lo anterior: la exigencia de riesgo de C001, los diseños de C002, el problema de los límites temporales de C003, los mecanismos de C004, la contabilidad de C005 y la sospecha sobre usos de C006. Y entrega el bloque siguiente en su punto exacto: la regla que decide cuándo empieza una dinastía es un problema de fuentes y de codificación, que es de lo que trata B02.
 
 ## ⚖️ Debates abiertos
+
+![Cuatro debates abiertos del bloque, cada uno dibujado como una balanza entre dos posiciones: si las sociedades se pueden comparar, cuánto vale la retrodicción, el lugar de la agencia y si existió la crisis general.](../../assets/diagramas/bloques/B01-debate.svg)
 
 Hay cuatro desacuerdos que este bloque no resuelve y que te conviene llevar abiertos al resto del programa.
 
