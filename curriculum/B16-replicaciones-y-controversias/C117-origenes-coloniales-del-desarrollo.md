@@ -11,7 +11,7 @@
 > **Bloque:** [B16 · Replicaciones y controversias](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — que las instituciones importan para el desarrollo tiene apoyo amplio, pero la estimación causal concreta obtenida con la mortalidad de colonos como instrumento es sensible a los datos y sus supuestos de identificación siguen discutidos.
 
-![Mapa de la clase C117](../../assets/diagramas/clases/C117.svg)
+![Variable instrumental: la mortalidad de colonos mueve las instituciones y solo por ahí debería llegar al ingreso; las críticas atacan el dato de partida y los caminos que lo rodean](../../assets/diagramas/clases/C117.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,11 +37,11 @@ Los autores respondieron que esas conclusiones dependían de descartar datos inf
 
 ## 🎯 Propósito
 
-«The Colonial Origins of Comparative Development», publicado por Daron Acemoglu, Simon Johnson y James Robinson en la *American Economic Review* (Acemoglu et al., 2001), es uno de los artículos más citados de la economía contemporánea y parte del cuerpo de trabajo por el que sus tres autores recibieron en 2024 el Premio de Ciencias Económicas en memoria de Alfred Nobel. Su argumento cabe en una línea: donde los europeos morían mucho no se asentaron, donde no se asentaron construyeron instituciones extractivas, esas instituciones persistieron y por eso esos países son hoy más pobres. Su método también: usar la mortalidad de los colonos como variable instrumental para la calidad institucional.
+Esa celda que acabas de seguir sostiene uno de los artículos más citados de la economía contemporánea: «The Colonial Origins of Comparative Development», de Daron Acemoglu, Simon Johnson y James Robinson (Acemoglu et al., 2001), parte del trabajo por el que sus tres autores recibieron en 2024 el Premio de Ciencias Económicas en memoria de Alfred Nobel. El argumento se cuenta en un respiro: donde los europeos morían mucho no se asentaron, donde no se asentaron levantaron instituciones extractivas, esas instituciones persistieron y por eso esos países son hoy más pobres.
 
-Más tarde la misma revista publicó un comentario de David Albouy (Albouy, 2012) que cuestionaba la construcción de la variable de mortalidad, junto con una respuesta extensa de los autores (Acemoglu et al., 2012). Es, probablemente, la auditoría de datos históricos más instructiva que existe en economía: nadie discute que el código corre; se discute **qué número corresponde a cada país y por qué**.
+Detrás hay un problema que te vas a encontrar siempre. Los países ricos tienen mejores instituciones, pero eso puede ser porque las instituciones enriquecen o porque la riqueza permite pagarlas. ¿Cómo averiguas en qué dirección va la flecha si no puedes hacer un experimento con países? La respuesta del artículo es un método llamado variable instrumental, y lo vas a aprender desde cero: qué truco hace, qué dos o tres cosas tienen que ser verdad para que funcione y por qué se desmorona cuando una pieza es débil.
 
-La decisión de investigación que habilita esta clase es la siguiente: **cómo dictaminar una afirmación causal de larga duración identificada con un instrumento histórico**. Esto incluye saber reconstruir un estimador de variables instrumentales a mano, distinguir un problema de relevancia de uno de exclusión, comprender por qué un instrumento débil infla a la vez la estimación y la falsa sensación de certeza, y auditar el proceso de asignación de valores históricos a unidades modernas. Para la cliodinámica el asunto es de primer orden, porque la mayor parte de nuestras variables explicativas interesantes son endógenas y la tentación de buscar un «experimento de la historia» es permanente.
+Después vas a auditarlo. La misma revista publicó años más tarde un comentario de David Albouy (Albouy, 2012) junto con una respuesta extensa de los autores (Acemoglu et al., 2012), y lo notable es que nadie discute que el código corra. Se discute **qué número le corresponde a cada país y por qué**. Saber entrar en esa discusión te sirve para cualquier trabajo cliodinámico que prometa haber encontrado un «experimento de la historia».
 
 ## 📋 Resultados de aprendizaje
 
@@ -59,17 +59,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Variable instrumental.** Una variable $Z$ sirve como instrumento para estimar el efecto de $X$ sobre $Y$ si mueve $X$, es independiente de los determinantes omitidos de $Y$ y afecta a $Y$ únicamente a través de $X$. *Definición operacional:* se estima el efecto como el cociente entre la asociación de $Z$ con $Y$ y la asociación de $Z$ con $X$. *Contraejemplo:* la latitud se correlaciona con las instituciones, pero tiene demasiadas vías plausibles hacia el ingreso (agricultura, enfermedades, comercio) para servir como instrumento de ellas.
+**Variable instrumental.** Es una variable externa que empuja a la causa que te interesa y que, fuera de eso, no tiene nada que ver con el resultado. Piensa en el ejemplo de la ciclovía: quieres el efecto de andar en bici ($X$) sobre la salud ($Y$), y una ciclovía puesta frente a algunas casas ($Z$) hace que esa gente pedalee más sin ser por eso más sana de antemano. Entonces mides dos cosas, cuánto movió $Z$ a $X$ y cuánto movió $Z$ a $Y$, y divides la segunda por la primera. Pide tres condiciones: que $Z$ mueva a $X$ (relevancia), que $Z$ no comparta causas con $Y$ (independencia) y que llegue a $Y$ solo a través de $X$ (exclusión). La latitud, por ejemplo, se correlaciona con las instituciones y aun así sería un mal instrumento, porque llega al ingreso por la agricultura, por las enfermedades y por el comercio.
 
-**Restricción de exclusión.** Es el supuesto de que no existe ningún camino de $Z$ a $Y$ que no pase por $X$. *Definición operacional:* no es contrastable de forma completa con los mismos datos en un modelo exactamente identificado; se defiende con historia, con controles por canales rivales y con poblaciones placebo. *Contraejemplo:* si los lugares mortíferos para europeos en 1830 siguen teniendo alta carga de malaria y la malaria reduce la productividad actual, hay un camino directo y la exclusión falla.
+**Restricción de exclusión.** Dice que hay una sola puerta entre el instrumento y el resultado. Para reconocer una violación, intenta contar una historia en la que $Z$ cambie $Y$ dejando $X$ quieta. Aquí sale fácil: si los lugares que mataban europeos en 1830 todavía tienen mucha malaria, y la malaria hace menos productiva a la gente hoy, la mortalidad llega al ingreso sin pasar por ninguna institución. Lo incómodo es que, con un solo instrumento, no hay prueba estadística que certifique este supuesto. Se defiende con historia, controlando por las puertas rivales y mirando poblaciones placebo, es decir, casos donde el mecanismo no debería operar.
 
-**Instrumento débil.** Un instrumento es débil cuando su asociación con $X$ es pequeña respecto del ruido. *Definición operacional:* un estadístico $F$ de primera etapa bajo; la regla práctica de 10, asociada a Staiger y Stock (1997), es una guía histórica que la literatura posterior ha refinado. *Contraejemplo:* una correlación de primera etapa «significativa al 5 %» puede corresponder a un $F$ cercano a 4 y ser del todo insuficiente para confiar en intervalos convencionales.
+**Instrumento débil.** Es un instrumento que mueve muy poco a la causa. Como el estimador divide por ese movimiento, pasa lo mismo que al dividir por un número cercano a cero: un error minúsculo abajo produce un salto enorme arriba. La fuerza se mide con el estadístico $F$ de la primera etapa, que compara lo que $Z$ explica de $X$ contra el ruido. La regla práctica asociada a Staiger y Stock (1997) pide un $F$ mayor que 10, y la literatura posterior la ha refinado. Cuidado con confundir «significativo» con «fuerte»: una relación significativa al 5 % puede tener un $F$ cercano a 4 y ser del todo insuficiente.
 
-**Conjunto de Anderson-Rubin.** Es el conjunto de valores del efecto causal que no se rechazan al contrastar si, descontado ese efecto de $Y$, el residuo queda sin relación con $Z$. *Definición operacional:* para cada candidato $\beta_0$ se regresa $Y-\beta_0 X$ sobre $Z$ y se conserva $\beta_0$ si el coeficiente no es significativo. Su cobertura no depende de la fuerza del instrumento. *Contraejemplo:* el intervalo «coeficiente más o menos dos errores estándar» sí depende de ella, y puede ser estrecho justamente cuando no debería.
+**Conjunto de Anderson-Rubin.** Es una manera de construir el intervalo de valores posibles del efecto sin dividir nunca por la primera etapa. La idea se entiende preguntando al revés. Supón que el efecto verdadero es $eta_0$. Entonces, si le restas a $Y$ lo que $X$ aportaría con ese efecto, lo que queda, $Y-eta_0X$, ya no debería tener ninguna relación con $Z$. Pruebas un valor tras otro y te quedas con todos los que superan esa prueba. Con un instrumento fuerte sobreviven pocos valores; con uno débil pueden sobrevivir casi todos, y por eso el conjunto puede ser no acotado. Esa es su virtud: cuando no sabes, lo dice. El intervalo habitual de «coeficiente más o menos dos errores estándar» puede salir estrecho justo cuando no debería.
 
-**Procedencia del dato.** Es la cadena documentada que une un valor en la matriz con una fuente, una población, un periodo y una transformación. *Definición operacional:* un tercero puede reconstruir el valor sin consultar a los autores. *Contraejemplo:* «mortalidad: 280 por mil, Curtin» no es procedencia si no dice qué unidad militar, qué años, qué situación operativa y si el valor es propio o prestado de otro territorio.
+**Procedencia del dato.** Es el recibo de cada número: de qué fuente salió, sobre qué personas, en qué años y qué se le hizo antes de entrar a la planilla. «Mortalidad: 280 por mil, Curtin» todavía no es procedencia, porque no sabes qué unidad militar, qué años, si estaba en paz o en campaña ni si la cifra es de ese territorio o prestada de otro. La prueba es simple: ¿podría otra persona reconstruir el valor sin escribirles a los autores?
 
-**Persistencia.** Es la afirmación de que un estado pasado condiciona un estado presente por mecanismos que se reproducen en el tiempo. *Definición operacional:* se especifican los eslabones intermedios y se observan en fechas intermedias. *Contraejemplo:* una correlación entre 1800 y 1995 sin ningún dato sobre 1900 es compatible con persistencia, con una causa común que actuó dos veces o con reversiones y reencuentros.
+**Persistencia.** Es la afirmación de que algo del pasado sigue pesando hoy porque hay un mecanismo que lo fue reproduciendo. La palabra importante es mecanismo. Si correlacionas 1800 con 1995 y no miras nada de 1900, tus datos son compatibles con persistencia, con una misma causa que actuó dos veces o con un país que se alejó y volvió. Un argumento de persistencia en serio nombra los eslabones intermedios y los observa en fechas intermedias.
 
 ## 📖 Desarrollo
 
@@ -83,23 +83,23 @@ Conviene presentar el argumento en su versión más fuerte. No dice que el colon
 
 ### Mecanismo y modelo
 
-La cadena causal tiene cinco eslabones y el diagrama los separa junto con los puntos de ataque de las distintas críticas.
+Antes de las ecuaciones, recorre la cadena. El diagrama la dibuja de arriba abajo en flechas llenas, del ambiente de enfermedades al ingreso de 1995. Las flechas punteadas son los lugares por donde atacan las críticas: unas ponen en duda un eslabón y otras proponen un atajo que llega al ingreso sin pasar por las instituciones.
 
 ```mermaid
 flowchart TD
-    A[Entorno epidemiologico] --> B[Mortalidad de europeos]
+    A[Entorno epidemiológico] --> B[Mortalidad de europeos]
     B --> C[Volumen de asentamiento]
     C --> D[Instituciones tempranas]
-    D --> E[Instituciones actuales: riesgo de expropiacion]
+    D --> E["Instituciones actuales: riesgo de expropiación"]
     E --> F[Ingreso por habitante en 1995]
-    M[Critica de medicion: Albouy] -.-> B
-    H[Critica de capital humano: Glaeser et al.] -.-> C
-    G[Critica geografica: enfermedades hoy] -.-> A
+    M[Crítica de medición: Albouy] -.-> B
+    H[Crítica de capital humano: Glaeser et al.] -.-> C
+    G[Crítica geográfica: enfermedades hoy] -.-> A
     A -.->|Camino directo posible| F
     C -.->|Camino directo posible| F
 ```
 
-En forma estadística hay dos ecuaciones. La segunda etapa relaciona ingreso e instituciones:
+Para pasar de la cadena a un número se necesitan dos ecuaciones, que se llaman etapas. La que de verdad interesa, la segunda etapa, pregunta cuánto sube el ingreso cuando suben las instituciones:
 
 $$
 \log y_i=\mu+\alpha R_i+\gamma' W_i+\varepsilon_i,
@@ -111,9 +111,9 @@ $$
 R_i=\zeta+\beta \log M_i+\delta' W_i+\nu_i.
 $$
 
-La predicción es $\beta<0$. El efecto de interés es $\alpha$. Sin controles y con un solo instrumento, el estimador es el cociente entre el coeficiente de la forma reducida ($\log y$ sobre $\log M$) y $\beta$. Esta trivialidad algebraica es la clave de toda la controversia: **el denominador es la primera etapa**. Cualquier cosa que acerque $\beta$ a cero vuelve inestable $\hat\alpha$.
+donde $M_i$ es la mortalidad histórica. La predicción es $\beta<0$: a más muertes, peores instituciones. Lo que se quiere conocer es $\alpha$, y no se puede leer regresando ingreso sobre instituciones, por el problema de la flecha en dos direcciones. Pero sí se pueden medir dos cosas: cuánto cae el ingreso cuando sube la mortalidad (eso se llama forma reducida, llamémoslo $\pi$) y cuánto caen las instituciones cuando sube la mortalidad ($\beta$). Si la mortalidad solo llega al ingreso a través de las instituciones, entonces $\pi=\alpha\beta$, y despejando, $\alpha=\pi/\beta$. Con números redondos: si más mortalidad baja las instituciones 2 puntos y baja el ingreso 1 punto logarítmico, cada punto institucional vale medio punto de ingreso. Ese cociente, cuando el instrumento toma solo dos valores, se llama estimador de Wald, y lo vas a calcular a mano en el ejemplo. Esta trivialidad algebraica es la clave de toda la controversia: **el denominador es la primera etapa**. Cualquier cosa que acerque $\beta$ a cero vuelve inestable $\hat\alpha$.
 
-En la muestra base de 2001 la estimación por mínimos cuadrados ordinarios del coeficiente institucional rondaba 0,5 y la estimación por variables instrumentales se situaba alrededor de 0,9 o algo más, con una primera etapa en torno a $-0{,}6$. Que el coeficiente instrumental fuese mayor que el ordinario fue interpretado por los autores como consistente con error de medición en el índice institucional. También es lo que puede producir una violación de la exclusión que empuje en el mismo sentido, de modo que ese contraste por sí solo no arbitra entre lecturas.
+En la muestra base de 2001 la estimación por mínimos cuadrados ordinarios (MCO, la regresión corriente, sin instrumento) del coeficiente institucional rondaba 0,5 y la estimación por variables instrumentales se situaba alrededor de 0,9 o algo más, con una primera etapa en torno a $-0{,}6$. Que el coeficiente instrumental fuese mayor que el ordinario fue interpretado por los autores como consistente con error de medición en el índice institucional. También es lo que puede producir una violación de la exclusión que empuje en el mismo sentido, de modo que ese contraste por sí solo no arbitra entre lecturas.
 
 ### Medición: qué hay dentro de cada variable
 
@@ -121,11 +121,11 @@ El índice de protección contra la expropiación proviene de evaluaciones de ri
 
 El ingreso se mide en un año, 1995. Es razonable como resumen, pero hace invisible la trayectoria. Un país puede haber sido relativamente rico en 1913 y haber divergido después, y la historia del Cono Sur hace que esto no sea un detalle.
 
-La mortalidad es la variable más frágil. Cabe distinguir cuatro fuentes de error. Primera, **la población de referencia**: soldados, trabajadores, eclesiásticos. Segunda, **la situación**: paz o campaña. Tercera, **el periodo**: tasas de décadas distintas, antes o después de mejoras como el uso sistemático de la quinina. Cuarta, **la asignación geográfica**: valores de un territorio atribuidos a otro. El error clásico, aleatorio e independiente, en un instrumento tiende a debilitar la primera etapa sin sesgar necesariamente el estimador en muestras grandes. Pero un error *correlacionado con lo que se sabe del país hoy* —por ejemplo, asignar mortalidades altas con más facilidad a países que el codificador percibe como institucionalmente débiles— puede fabricar primera etapa. No hay evidencia de que los autores hicieran tal cosa deliberadamente; el punto es que el procedimiento de asignación debe poder excluir esa posibilidad.
+La mortalidad es la variable más frágil. Cabe distinguir cuatro fuentes de error. Primera, **la población de referencia**: soldados, trabajadores, eclesiásticos. Segunda, **la situación**: paz o campaña. Tercera, **el periodo**: tasas de décadas distintas, antes o después de mejoras como el uso sistemático de la quinina. Cuarta, **la asignación geográfica**: valores de un territorio atribuidos a otro. No todos los errores hacen el mismo daño. Si las cifras están mal por puro azar, unas hacia arriba y otras hacia abajo sin relación con nada, la primera etapa se debilita, pero en muestras grandes el estimador no tiene por qué desviarse. Pero un error *correlacionado con lo que se sabe del país hoy* —por ejemplo, asignar mortalidades altas con más facilidad a países que el codificador percibe como institucionalmente débiles— puede fabricar primera etapa. No hay evidencia de que los autores hicieran tal cosa deliberadamente; el punto es que el procedimiento de asignación debe poder excluir esa posibilidad.
 
 ### Variantes de la crítica: Albouy, exclusión y capital humano
 
-La **crítica de Albouy** es de medición e inferencia. Tiene tres componentes: el gran número de valores prestados, que además hace que observaciones distintas compartan un mismo valor y por tanto no sean independientes (lo que pide errores estándar agrupados); la heterogeneidad entre tasas de campaña, de cuartel y de otras poblaciones, que propone controlar; y la consiguiente debilidad de la primera etapa, que propone tratar con inferencia robusta del tipo Anderson-Rubin. Bajo varias de sus especificaciones, los conjuntos de confianza para $\alpha$ se vuelven muy anchos o no acotados.
+La **crítica de Albouy** es de medición e inferencia. Tiene tres componentes: el gran número de valores prestados, que además hace que observaciones distintas compartan un mismo valor y por tanto no sean independientes (lo que pide errores estándar agrupados, que cuentan a todos los países con la misma cifra como algo más parecido a una sola observación); la heterogeneidad entre tasas de campaña, de cuartel y de otras poblaciones, que propone controlar; y la consiguiente debilidad de la primera etapa, que propone tratar con inferencia robusta del tipo Anderson-Rubin. Bajo varias de sus especificaciones, los conjuntos de confianza para $\alpha$ se vuelven muy anchos o no acotados.
 
 La **respuesta de Acemoglu, Johnson y Robinson** (2012) sostiene, en lo esencial, que eliminar o neutralizar observaciones de la manera propuesta descarta información valiosa; que la clasificación de qué tasas son «de campaña» es ella misma discutible y, en algunos casos, errónea; que hay fuentes adicionales que corroboran el ordenamiento general de mortalidades; y que sus resultados son robustos cuando se limita la influencia de valores muy altos de mortalidad, que consideran poco representativos de lo que enfrentaban colonos en tiempos normales. El intercambio deja un aprendizaje incómodo: dos conjuntos de decisiones defendibles producen lecturas bastante distintas de la fuerza de la evidencia.
 
@@ -137,17 +137,17 @@ La **crítica del capital humano**, de Glaeser y coautores, dice que los colonos
 
 Sería injusto reducir el programa a una regresión. En «Reversal of Fortune» (Acemoglu et al., 2002) los mismos autores muestran que entre territorios colonizados, los que eran relativamente más urbanizados o densos hacia 1500 tienden a ser relativamente más pobres hoy. El patrón es difícil de reconciliar con un determinismo geográfico simple, porque la geografía no se invirtió. No usa la variable de mortalidad como pieza central, de modo que sobrevive a buena parte del comentario de Albouy, aunque tiene sus propios problemas: estimaciones de población y urbanización de 1500 muy inciertas y la catástrofe demográfica americana en medio.
 
-Otra línea baja la escala. Melissa Dell (Dell, 2010) estudia la mita minera de Potosí con una discontinuidad geográfica en el actual Perú y encuentra efectos negativos persistentes sobre consumo de los hogares y otros resultados, con evidencia sobre canales intermedios como la tenencia de la tierra y la provisión de caminos. Este tipo de diseño tiene supuestos propios y también ha recibido críticas, en particular sobre el uso de polinomios geográficos y la autocorrelación espacial. Morgan Kelly ha argumentado de manera general que muchos resultados de persistencia presentan residuos espacialmente correlacionados en un grado que puede producir significación espuria. La discusión conecta directamente con [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md).
+Otra línea baja la escala. Melissa Dell (Dell, 2010) estudia la mita minera de Potosí comparando pueblos del actual Perú que quedaron apenas dentro y apenas fuera del límite del área obligada a enviar trabajadores (un diseño de discontinuidad geográfica) y encuentra efectos negativos persistentes sobre consumo de los hogares y otros resultados, con evidencia sobre canales intermedios como la tenencia de la tierra y la provisión de caminos. Este tipo de diseño tiene supuestos propios y también ha recibido críticas, en particular sobre el uso de polinomios geográficos y la autocorrelación espacial. Morgan Kelly ha argumentado de manera general que muchos resultados de persistencia presentan residuos espacialmente correlacionados en un grado que puede producir significación espuria. La discusión conecta directamente con [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md).
 
 ### Frontera: cómo se arbitraría hoy
 
-Un manuscrito equivalente enviado hoy encontraría un estándar distinto. Se le pediría reportar un $F$ efectivo robusto, del tipo propuesto por Montiel Olea y Pflueger (Montiel Olea y Pflueger, 2013), y acompañar la estimación puntual con conjuntos robustos a debilidad. Se le pediría un análisis de sensibilidad a violaciones de la exclusión, por ejemplo en la línea de «exogeneidad plausible» (Conley et al., 2012), que pregunta cuán grande tendría que ser el efecto directo de $Z$ sobre $Y$ para anular la conclusión. Se le pediría corregir por correlación espacial. Y, con suerte, se le pediría una tabla de procedencia con una fila por país y un multiverso de reglas de asignación.
+Un manuscrito equivalente enviado hoy encontraría un estándar distinto. Se le pediría reportar un $F$ efectivo robusto (una versión de la medida de fuerza que no se deja engañar cuando los errores están agrupados o son más grandes en unos países que en otros), del tipo propuesto por Montiel Olea y Pflueger (Montiel Olea y Pflueger, 2013), y acompañar la estimación puntual con conjuntos robustos a debilidad. Se le pediría un análisis de sensibilidad a violaciones de la exclusión, por ejemplo en la línea de «exogeneidad plausible» (Conley et al., 2012), que pregunta cuán grande tendría que ser el efecto directo de $Z$ sobre $Y$ para anular la conclusión. Se le pediría corregir por correlación espacial. Y, con suerte, se le pediría una tabla de procedencia con una fila por país y un multiverso de reglas de asignación.
 
 La frontera sustantiva es otra: pasar de «¿importan las instituciones?», pregunta cuya respuesta difícilmente es no, a «¿qué institución, por qué canal, en qué plazo y bajo qué coalición política?». Esas preguntas son menos apropiadas para una regresión entre 64 países y más apropiadas para comparaciones históricas densas, diseños subnacionales y modelos dinámicos en los que las instituciones también responden a la economía, que es el terreno natural de la cliodinámica.
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C117](../../assets/diagramas/clases/C117-ejemplo.svg)
+![Seis países ficticios: el efecto estimado pasa de 0,475 a 0,431 o a 0,473 según cómo se reclasifique un solo valor prestado](../../assets/diagramas/clases/C117-ejemplo.svg)
 
 Trabajemos con seis países **ficticios**. El instrumento es binario: $Z=1$ si la mortalidad histórica fue alta. $R$ es un índice de protección institucional de 0 a 10 y $L$ es el logaritmo natural del ingreso por habitante.
 
@@ -238,21 +238,19 @@ for pi in (1.0, 0.35, 0.12):
 
 El efecto verdadero es 0,50. Con instrumento fuerte (primera fila), MCO queda claramente sesgado hacia arriba por el confusor, la estimación instrumental se concentra cerca de 0,50 y ambas formas de inferencia tienen coberturas razonables. En la segunda fila el $F$ mediano cae a la zona de la regla de 10 y el rango entre los percentiles 10 y 90 se ensancha mucho. En la tercera, con $F$ mediano muy bajo, la mediana del estimador instrumental se desplaza hacia el valor de MCO —es decir, hacia el sesgo que se quería eliminar— y las colas se disparan. La cobertura de Anderson-Rubin se mantiene cercana al nivel nominal en las tres filas, porque la prueba nunca divide por la primera etapa.
 
-Dos ejercicios de extensión. Primero, haz que grupos de cuatro países compartan el mismo valor de $z$ (valores prestados) y observa que la información efectiva se parece a la de 16 países, no a la de 64. Segundo, agrega a la ecuación de $y$ un término `0.2 * z` que viole la exclusión: verás que un instrumento fuerte produce entonces una respuesta precisa y equivocada, y que Anderson-Rubin no ofrece ninguna protección contra ese problema.
+Dos ejercicios de extensión. Primero, haz que cuatro países a la vez compartan el mismo valor de $z$ (valores prestados) y observa que la información efectiva se parece a la de 16 países, no a la de 64. Segundo, agrega a la ecuación de $y$ un término `0.2 * z` que viole la exclusión: verás que un instrumento fuerte produce entonces una respuesta precisa y equivocada, y que Anderson-Rubin no ofrece ninguna protección contra ese problema.
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con solidez** que hay una asociación fuerte entre medidas de calidad institucional e ingreso por habitante entre países, y que la experiencia colonial estuvo lejos de ser homogénea. También sostiene, por una acumulación de trabajos con diseños distintos, que arreglos coercitivos coloniales específicos han dejado huellas detectables a escala subnacional en varios lugares.
+Empecemos por lo que casi nadie en esta disputa niega. Entre países, mejores medidas institucionales y mayor ingreso van juntas con mucha fuerza; la experiencia colonial fue muy distinta de un lugar a otro, y varios trabajos con diseños diferentes encuentran huellas de arreglos coercitivos coloniales concretos a escala subnacional. Que esto lo muestren métodos que fallan por razones distintas es lo que da confianza.
 
-**Sostiene de manera moderada** la proposición de que parte de la relación entre instituciones e ingreso es causal en la dirección instituciones-ingreso. Los argumentos proceden de fuentes diversas: casos de divergencia institucional en territorios geográficamente parecidos, reformas, discontinuidades. La estimación entre países de 2001 es una pieza de esa evidencia y no su fundamento único.
+Un paso más allá, es razonable creer que una parte de la relación va de las instituciones hacia el ingreso. Se cree por acumulación: territorios parecidos en geografía que divergieron institucionalmente, reformas, discontinuidades. La regresión entre países de 2001 es una pieza de esa evidencia, y el argumento no se cae entero si esa pieza se cae.
 
-**Está en disputa** la fuerza de la primera etapa con la variable de mortalidad, y por tanto la precisión y aun la informatividad de la estimación instrumental. Albouy muestra que decisiones plausibles de codificación e inferencia pueden debilitarla mucho; los autores muestran que otras decisiones plausibles la sostienen. Un lector neutral no debería citar el coeficiente cercano a 0,9 como «el efecto de las instituciones».
+Donde la discusión está viva es en esa pieza. Albouy muestra que decisiones plausibles de codificación y de inferencia pueden debilitar mucho la primera etapa; los autores muestran que otras decisiones plausibles la sostienen. Mientras eso siga así, no deberías citar el coeficiente cercano a 0,9 como «el efecto de las instituciones». Y aunque se arreglaran todos los datos quedaría la exclusión: el capital humano de los colonos, la persistencia del ambiente de enfermedades, la integración comercial y la cercanía a potencias posteriores son caminos rivales que ninguna prueba disponible cierra por completo.
 
-**Está en disputa también** la restricción de exclusión. Capital humano de los colonos, persistencia del ambiente de enfermedades, integración comercial y cercanía cultural o política a potencias posteriores son canales rivales que ninguna prueba disponible cierra por completo.
+Hay, por último, cosas sobre las que este diseño simplemente no tiene nada que decir. No permite afirmar que el colonialismo de asentamiento fuese benigno: el ingreso medio actual de una sociedad construida sobre el desplazamiento o la muerte de su población originaria no mide el bienestar de esa población ni el de sus descendientes. Tampoco dice que el destino de un país quedara fijado en el siglo XIX, ni autoriza a trasplantar instituciones, porque estimar el efecto de una historia de siglos es distinto de estimar el efecto de aprobar mañana una ley.
 
-**No sostiene** que el colonialismo de asentamiento fuese benigno. El ingreso medio actual de una sociedad construida sobre el desplazamiento o la muerte de su población originaria no mide el bienestar de esa población ni el de sus descendientes, y el diseño no contiene ninguna variable que permita hablar de ello. Tampoco sostiene que el destino de un país quedara fijado en el siglo XIX, ni autoriza recetas de trasplante institucional: el artículo estima, en el mejor de los casos, el efecto de una variación histórica de larga duración, no el de adoptar mañana una ley.
-
-El dictamen razonable hoy: contribución de primera importancia en la formulación del problema, evidencia instrumental frágil, programa general parcialmente corroborado por diseños independientes. Las tres cláusulas tienen que aparecer juntas.
+Un dictamen razonable hoy tendría tres cláusulas, y necesita las tres juntas: la manera de formular el problema fue una contribución de primera importancia, la evidencia instrumental es frágil y el programa general está parcialmente corroborado por diseños independientes.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -264,7 +262,7 @@ Para quien quiera trabajar empíricamente desde la región, la recomendación es
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos de tres): la tabla de procedencia.** Cada grupo recibe la tarea de construir un instrumento ficticio: «distancia histórica a un puerto habilitado» para doce provincias imaginarias. Antes de inventar ningún número, escriban el protocolo: qué cuenta como puerto habilitado, en qué año se mide, qué se hace cuando el puerto cambió de estatus, qué se hace con una provincia sin dato. Luego rellenen una tabla con valor, fuente hipotética, periodo, transformación y marca de propio o prestado. Intercambien el protocolo (sin la tabla) con otro grupo, que debe codificar las mismas doce provincias a partir de la misma descripción. Calculen la tasa de desacuerdo y escriban media página: qué regla faltaba y cuánto habría cambiado una primera etapa.
+**Taller: la tabla de procedencia.** Tu tarea es construir un instrumento ficticio: «distancia histórica a un puerto habilitado» para doce provincias imaginarias. Antes de inventar ningún número, escribe el protocolo: qué cuenta como puerto habilitado, en qué año se mide, qué se hace cuando el puerto cambió de estatus, qué se hace con una provincia sin dato. Luego rellena una tabla con valor, fuente hipotética, periodo, transformación y marca de propio o prestado. Guárdala, déjala pasar unos días y vuelve a codificar las mismas doce provincias leyendo solo tu protocolo y tu descripción, sin mirar la tabla. Calcula en cuántas provincias no coincides contigo (esa es tu tasa de desacuerdo) y escribe media página: qué regla faltaba y cuánto habría cambiado una primera etapa. Si lo haces con otras personas, pásales el protocolo sin la tabla y mide el desacuerdo entre ustedes.
 
 **Ejercicio 1 (básico).** Un coeficiente de forma reducida es $-0{,}54$ y el de primera etapa es $-0{,}60$. Calcula el estimador instrumental. Luego recalcúlalo si la primera etapa fuese $-0{,}20$ con la misma forma reducida. ¿Qué muestra la comparación?
 
@@ -327,7 +325,7 @@ Respuesta modelo. Primero, procedencia y selección: documentar qué catálogo d
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde sin consultar la clase:
+Haz de cuenta que Albouy y uno de los autores están tomando café contigo y te piden que arbitres. Contéstales estas seis, de memoria:
 
 1. ¿Por qué el estimador instrumental se vuelve inestable cuando la primera etapa se acerca a cero?
 2. ¿Qué parte de la crítica de Albouy es de medición y qué parte es de inferencia?

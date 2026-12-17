@@ -60,6 +60,8 @@ Hay un segundo principio, ético. Los trabajos que vas a auditar pudieron ser au
 
 ## 🧭 De dónde viene el problema
 
+![De dónde viene el problema: desde el catálogo de guerras de Richardson hasta la retractación del artículo sobre dioses moralizantes, pasando por los grandes artículos, libros y críticas](../../assets/diagramas/bloques/B16-origen.svg)
+
 La idea de que la historia admite preguntas cuantitativas, y de que esas preguntas pueden contestarse mal, tiene un antecedente ejemplar en Lewis Fry Richardson. Reunió a mano un catálogo de conflictos letales, lo analizó con modelos probabilísticos y dedicó una parte considerable de su esfuerzo a discutir qué contaba, qué fuentes usaba y cuánto podían fallar. Su obra sobre el tema apareció después de su muerte (Richardson, 1960). La mitad del programa de este bloque está ya ahí: un resultado fuerte sobre la historia es inseparable de las decisiones con que se construyó el catálogo que lo produce.
 
 Durante la segunda mitad del siglo XX, la cliometría llevó la teoría económica y la econometría a la historia, y con ellas una cultura de la disputa empírica. Hacia el cambio de siglo, la pregunta por las causas profundas del desarrollo encontró una respuesta de enorme influencia en el uso de la mortalidad de los colonos europeos como instrumento de la calidad institucional actual (Acemoglu, Johnson y Robinson, 2001). El artículo definió la agenda de una generación. También se convirtió en un caso de escuela sobre lo que ocurre cuando alguien va a mirar, fila por fila, de dónde salió la variable decisiva. El comentario de David Albouy se publicó en la misma revista, once años después del original y junto con la réplica de los autores (Albouy, 2012; Acemoglu, Johnson y Robinson, 2012). El intervalo mismo es instructivo: auditar es lento, poco premiado y políticamente delicado.
@@ -71,6 +73,8 @@ Hay una tercera corriente, la de los grandes libros de tesis. *The Better Angels
 El problema del que trata el bloque es el resultado de cruzar esas corrientes. Tenemos preguntas históricas de primera importancia, herramientas para hacerlas contestables, datos cuya producción está llena de decisiones y un sistema de publicación que premia la frase fuerte. La institución llamada a mediar es el arbitraje por pares, que casi nadie aprende de manera explícita. Se suele aprender recibiendo dictámenes malos. Aquí lo vas a aprender escribiéndolos, sobre casos en los que después puedes comparar tu juicio con lo que dijeron autores y críticos.
 
 ## 🏛️ El caso del bloque
+
+![El caso del bloque: los cinco pasos de un dictamen de árbitro aplicados al artículo sobre orígenes coloniales, desde reconstruir la cadena hasta escribir la frase publicable](../../assets/diagramas/bloques/B16-caso.svg)
 
 El caso es **auditar cinco resultados famosos como si fuésemos árbitros**. A diferencia de otros bloques, no hay un país ni un siglo que acompañe las clases. Lo que las acompaña es un procedimiento, y conviene que lo tengas completo antes de empezar, porque lo aplicarás cinco veces.
 
@@ -90,6 +94,10 @@ Hay una regla de juego que te recomiendo tomar en serio. **Escribe tu dictamen a
 
 ### C116 · Dioses moralizantes: publicación, retractación y debate
 
+![Dioses moralizantes: publicación, retractación y debate, en un dibujo](../../assets/diagramas/clases/C116.svg)
+
+*[Abrir la clase C116 completa →](C116-dioses-moralizantes.md)*
+
 La pregunta sustantiva es antigua: ¿ayudó la creencia en dioses que vigilan y castigan la conducta moral a que existieran sociedades grandes? La hipótesis de que sí, por selección cultural de creencias que sostienen la cooperación entre no parientes, tiene su formulación más influyente en Norenzayan (2013). La pregunta de la clase es otra: ¿qué hace un árbitro cuando un artículo dice haberla contestado?
 
 El artículo en cuestión usó la base Seshat para alinear series regionales alrededor de la primera aparición registrada de castigo sobrenatural moralizante, y encontró que la complejidad social subía con fuerza antes y mucho menos después (Whitehouse et al., 2019). La conclusión parecía salir sola del gráfico: la complejidad precede a los grandes dioses.
@@ -103,6 +111,10 @@ Lo que cuesta entender es la diferencia entre tres procesos: cuándo surge una c
 Esta clase abre el bloque porque su error es el más fácil de entender y uno de los más fáciles de cometer. Retoma la religión de C098 y la escritura de C100, y se reencontrará con Seshat en C120. Frente a ella, C117 presenta un caso en que las celdas sí tienen valores, y la pregunta incómoda es de dónde salieron.
 
 ### C117 · Orígenes coloniales del desarrollo: Acemoglu, Johnson, Robinson y Albouy
+
+![Orígenes coloniales del desarrollo: Acemoglu, Johnson, Robinson y Albouy, en un dibujo](../../assets/diagramas/clases/C117.svg)
+
+*[Abrir la clase C117 completa →](C117-origenes-coloniales-del-desarrollo.md)*
 
 ¿Son las instituciones una causa de que unos países sean ricos y otros pobres? La dificultad es evidente: los países ricos pueden pagarse mejores instituciones, y muchas cosas producen ambas a la vez. El artículo auditado propone una salida con una cadena histórica: donde los europeos morían mucho no se asentaron y levantaron instituciones extractivas, esas instituciones persistieron y hoy pesan sobre el ingreso. La mortalidad de los colonos sirve entonces de instrumento (Acemoglu, Johnson y Robinson, 2001).
 
@@ -118,6 +130,10 @@ C116 mostró qué pasa cuando las celdas están vacías; C117, qué pasa cuando 
 
 ### C118 · El gran nivelador: ¿solo la catástrofe reduce la desigualdad?
 
+![El gran nivelador: ¿solo la catástrofe reduce la desigualdad?, en un dibujo](../../assets/diagramas/clases/C118.svg)
+
+*[Abrir la clase C118 completa →](C118-el-gran-nivelador.md)*
+
 La tesis auditada es poderosa y sombría: a lo largo de milenios, las reducciones sustanciales de la desigualdad material habrían venido asociadas a cuatro jinetes, que son la guerra de movilización masiva, la revolución transformadora, el colapso estatal y la pandemia letal (Scheidel, 2017). La pregunta de la clase es cómo se arbitra una proposición que contiene la palabra «solo».
 
 La idea central es separar tres tesis que el relato tiende a fundir. Una de **magnitud**: las mayores compresiones conocidas tienden a ser catastróficas. Una de **necesidad**: sin catástrofe no hay nivelación sustancial. Y una de **suficiencia**: con catástrofe, la hay. Cada una se contrasta con una probabilidad condicional distinta. Mirar nivelaciones famosas y encontrar detrás una catástrofe informa sobre la probabilidad de catástrofe dada la nivelación, y deja sin tocar qué fracción de las catástrofes no niveló nada.
@@ -131,6 +147,10 @@ Lo que cuesta entender es cómo una tesis se vuelve irrefutable por etapas. Si �
 Después de dos auditorías sobre cómo se construyeron variables, esta se ocupa de cómo se escogieron filas y palabras. C119 conserva el problema de los episodios extremos y le añade una dificultad estadística: casos en los que dos observaciones pesan más que todas las demás.
 
 ### C119 · ¿Ha disminuido la violencia? Pinker, Cirillo y Taleb y sus críticos
+
+![¿Ha disminuido la violencia? Pinker, Cirillo y Taleb y sus críticos, en un dibujo](../../assets/diagramas/clases/C119.svg)
+
+*[Abrir la clase C119 completa →](C119-ha-disminuido-la-violencia-pinker-cirillo-y-taleb-y-sus-criticos.md)*
 
 ¿Se ha vuelto el mundo menos violento? Pinker respondió que sí, en muchas escalas y por varias razones convergentes (Pinker, 2011). La clase pregunta qué parte de esa respuesta puede firmar un árbitro.
 
@@ -146,6 +166,10 @@ Esta clase recoge la medición y las colas pesadas de B14. Respecto de C118, lle
 
 ### C120 · Complejidad social en una dimensión: el componente principal de Seshat
 
+![Complejidad social en una dimensión: el componente principal de Seshat, en un dibujo](../../assets/diagramas/clases/C120.svg)
+
+*[Abrir la clase C120 completa →](C120-complejidad-social-en-una-dimension.md)*
+
 El último resultado es el más sutil. Con decenas de variables de Seshat agregadas en nueve características, de la población y el territorio a la infraestructura, la escritura y el dinero, un solo componente principal explica alrededor de tres cuartas partes de la varianza (Turchin et al., 2018). La pregunta es qué se ha descubierto exactamente cuando se obtiene ese número.
 
 La idea central es que un porcentaje alto de varianza explicada es compatible con la tesis interesante y con varias triviales. Si mides casas por superficie, habitaciones, ventanas y metros de cañería, el primer componente será enorme y habrás descubierto que hay casas grandes y chicas. Si mides cinco cosas que se acumulan con el tiempo, el primer componente se parecerá al calendario. Si rellenas celdas vacías prediciéndolas desde las variables observadas, parte de la coherencia habrá sido introducida por el relleno. Los autores trataron varios de estos problemas, con imputación múltiple y predicción entre regiones. La auditoría pregunta qué análisis adicional discrimina.
@@ -159,6 +183,8 @@ Lo que cuesta entender es que un resultado puede ser correcto como descripción 
 La clase cierra el bloque porque exige el dictamen más maduro: aceptar la descripción con análisis obligatorios y pedir revisión mayor de la interpretación. Recoge los faltantes de C116, la procedencia de C117, los cuantificadores de C118 y la disciplina sobre estadísticos de resumen de C119.
 
 ## ⚖️ Debates abiertos
+
+![Debates abiertos del bloque: cinco preguntas en las que dos posiciones serias tiran en direcciones opuestas, con lo que separa a cada par](../../assets/diagramas/bloques/B16-debate.svg)
 
 El primero es **qué hacer con los silencios del registro**. La polémica sobre los dioses moralizantes dejó planteadas dos posiciones serias. Una sostiene que un especialista puede inferir ausencia cuando existe documentación suficiente como para esperar huellas, y que tratar todo silencio como ignorancia total desecha conocimiento. La otra sostiene que esa inferencia incorpora con facilidad la hipótesis en los datos y que, mientras no se modele explícitamente la probabilidad de detección, deben reportarse cotas. La disputa va mucho más allá de la religión: afecta a cualquier variable histórica cuya observabilidad dependa de la escritura, la preservación o la atención de los investigadores, es decir, a casi todas.
 

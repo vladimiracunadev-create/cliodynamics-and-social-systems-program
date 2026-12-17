@@ -11,7 +11,7 @@
 > **Bloque:** [B16 · Replicaciones y controversias](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — que muchas medidas de escala y organización estatal covarían fuertemente está bien mostrado en Seshat, pero interpretar el primer componente como «la» dimensión de la evolución social es una inferencia discutida por razones de muestreo, imputación y constructo.
 
-![Mapa de la clase C120](../../assets/diagramas/clases/C120.svg)
+![Sociedades dibujadas según su población y su burocracia forman una nube alargada: el primer componente principal es la línea que la atraviesa, y no dice por qué es alargada](../../assets/diagramas/clases/C120.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -39,11 +39,11 @@ En este bloque hemos auditado cinco resultados famosos como si fuésemos árbitr
 
 ## 🎯 Propósito
 
-En 2018 un equipo encabezado por Peter Turchin publicó en *Proceedings of the National Academy of Sciences* un resultado de una ambición poco común. Con datos codificados sobre 414 sociedades de 30 regiones del mundo, a lo largo de unos diez mil años, resumieron 51 variables en nueve características —población, territorio, jerarquía, gobierno, infraestructura, sistemas de información, escritura, textos y dinero, entre los aspectos cubiertos— y encontraron que un solo componente principal capturaba alrededor de tres cuartas partes de la variación ([77,2 % en el texto del artículo](https://pmc.ncbi.nlm.nih.gov/articles/PMC5777031); Turchin et al., 2018). La lectura propuesta: la organización social humana ha variado, en lo fundamental, a lo largo de una dimensión común de complejidad, y sociedades sin contacto entre sí recorrieron esa dimensión de maneras semejantes.
+El manuscrito de la frase sobre el 76 % tiene un original. En 2018, un equipo encabezado por Peter Turchin tomó datos codificados sobre 414 sociedades de 30 regiones del mundo, a lo largo de unos diez mil años, resumió 51 variables en nueve características (población, territorio, jerarquía, gobierno, infraestructura, sistemas de información, escritura, textos y dinero, entre los aspectos cubiertos) y encontró que un solo componente principal capturaba alrededor de tres cuartas partes de la variación ([77,2 % en el texto del artículo](https://pmc.ncbi.nlm.nih.gov/articles/PMC5777031); Turchin et al., 2018). La lectura que propuso es enorme: las sociedades humanas habrían variado, en lo fundamental, a lo largo de una sola dimensión llamada complejidad, y algunas sin contacto entre sí la habrían recorrido de manera parecida.
 
-La decisión de investigación que habilita esta clase es **cómo arbitrar una afirmación de dimensionalidad**. Un análisis de componentes principales siempre devuelve un primer componente, y con variables que crecen juntas en el tiempo ese componente suele ser grande. La pregunta del árbitro es qué parte de ese tamaño informa sobre las sociedades y qué parte viene de la elección de variables, de la escala de los objetos comparados, de la tendencia temporal compartida, de la imputación o del modo de seleccionar y codificar los casos.
+La pregunta de la clase es **qué se ha descubierto exactamente cuando muchas medidas caben en un eje**. Primero vas a entender qué calcula la técnica, con aritmética que se hace a mano. Después vas a ver que la técnica *siempre* entrega un primer eje, y que puede salir grande porque las sociedades difieren en tamaño, porque todo sube con los siglos, por qué variables elegiste, por cómo rellenaste los huecos o por cómo codificó quien codificó. A cada sospecha le corresponde una prueba.
 
-Es la última clase del bloque y sirve de síntesis. El problema de faltantes de [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) reaparece en la imputación; el de procedencia de [C117](../B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md), en la asignación de valores a polidades; el de tasas base de [C118](../B16-replicaciones-y-controversias/C118-el-gran-nivelador.md), en la necesidad de una distribución nula; el de poca información efectiva de [C119](../B16-replicaciones-y-controversias/C119-ha-disminuido-la-violencia-pinker-cirillo-y-taleb-y-sus-criticos.md), en la no independencia de las observaciones. Al terminar deberías poder someter cualquier índice compuesto histórico a una batería de cinco pruebas y redactar un dictamen que distinga compresión, medición y teoría.
+Con esto se cierra el bloque, y se nota: vuelven los faltantes de [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md), la procedencia de [C117](../B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md), las tasas base de [C118](../B16-replicaciones-y-controversias/C118-el-gran-nivelador.md) y la poca información efectiva de [C119](../B16-replicaciones-y-controversias/C119-ha-disminuido-la-violencia-pinker-cirillo-y-taleb-y-sus-criticos.md). Te servirá cada vez que alguien te muestre un índice de desarrollo, de democracia o de capacidad estatal y te diga que ahí está todo.
 
 ## 📋 Resultados de aprendizaje
 
@@ -61,17 +61,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Componente principal.** Es la combinación lineal de variables estandarizadas, con vector de pesos de norma uno, que tiene la mayor varianza posible; los siguientes maximizan la varianza restante con la condición de ser ortogonales a los anteriores. *Definición operacional:* vectores propios de la matriz de correlaciones, ordenados por valor propio (Jolliffe, 2002). *Contraejemplo:* un índice que suma variables con pesos decididos por un comité puede correlacionarse mucho con el primer componente y no es un componente principal.
+**Componente principal.** Es la línea que mejor atraviesa una nube de puntos. Imagina que pones a cada sociedad como un punto, con su población en un eje y su número de funcionarios en el otro. Saldrá una nube alargada, porque ambas cosas crecen juntas, y si trazas la línea por el largo de la nube, saber dónde cae cada sociedad sobre esa línea te dice casi todo sobre sus dos números. Esa línea es el primer componente. Con nueve variables se hace lo mismo en nueve dimensiones. Técnicamente es la combinación de variables, puestas en la misma escala, que tiene la mayor dispersión posible, y se obtiene de los vectores propios de la matriz de correlaciones (Jolliffe, 2002). No es lo mismo que un índice armado por un comité que decide «40 % población, 60 % escritura»: aquí los pesos los saca el cálculo de los propios datos.
 
-**Varianza explicada.** Es el valor propio de un componente dividido por la suma de todos. *Definición operacional:* con $p$ variables estandarizadas, $\lambda_1/p$ para el primero. *Contraejemplo:* un 76 % de varianza explicada no significa que el 76 % de lo que importa de una sociedad esté capturado; se refiere a la varianza de las variables incluidas, con la estandarización elegida, en la muestra elegida.
+**Varianza explicada.** Es qué porcentaje del largo total de la nube queda recogido por esa línea. Si la nube es un fideo, será casi 100 %; si es redonda como una pelota, la línea no te ahorra nada. Se calcula dividiendo el valor propio del componente (el número que mide cuánta dispersión corre por esa dirección) por la suma de todos, que con $p$ variables estandarizadas es $p$: para el primero, $\lambda_1/p$. Ojo con la lectura: «76 % de varianza explicada» no quiere decir que se haya capturado el 76 % de lo que importa de una sociedad. Habla solo de las columnas que alguien decidió incluir, en esa muestra.
 
-**Factor de tamaño.** Es un componente en el que todas las variables cargan con el mismo signo porque todas aumentan con la escala de la unidad. *Definición operacional:* la solución cambia sustancialmente al dividir las variables por población o al regresar sobre ella y analizar los residuos. *Contraejemplo:* si presencia de tribunales y presencia de moneda se correlacionaran igual de fuerte entre polidades de población similar, la asociación no se reduciría a tamaño.
+**Factor de tamaño.** Es un primer componente que en el fondo solo dice «esta unidad es grande». Vuelve a los niños: pie, brazo y estatura suben juntos porque unos niños son más grandes que otros. Para saber si tu eje es eso, compara unidades del mismo tamaño: divide por población, o descuéntale a cada variable lo que la población predice y mira lo que sobra (eso se llama residualizar). Si tribunales y moneda siguen yendo juntos entre polidades de población parecida, hay algo más que tamaño.
 
-**Imputación múltiple.** Es la generación de varios conjuntos completos, cada uno con valores plausibles para los faltantes, de modo que la variación entre ellos refleje la incertidumbre de relleno (Rubin, 1987). *Definición operacional:* se analiza cada conjunto y se combinan estimaciones y varianzas. *Contraejemplo:* rellenar una vez con la media de la columna subestima la incertidumbre y deforma las correlaciones.
+**Imputación múltiple.** Es una manera honesta de rellenar celdas vacías. Si no sabes cuántos habitantes tenía una ciudad, en vez de escribir «20.000» haces varias copias de la planilla, pones en cada una un valor plausible distinto, repites el análisis en todas y miras cuánto cambian los resultados (Rubin, 1987). Esa variación es la incertidumbre del relleno. Lo contrario, rellenar una sola vez con el promedio de la columna, te hace parecer más seguro de lo que estás y deforma las correlaciones.
 
-**Invarianza de medición.** Es la propiedad de que un indicador guarde la misma relación con el constructo en grupos o épocas distintas. *Definición operacional:* las cargas estimadas por separado en subconjuntos (regiones, períodos) son semejantes dentro de la incertidumbre. *Contraejemplo:* la escritura puede ser un buen indicador de capacidad administrativa en Mesopotamia y uno malo en los Andes, donde los quipus cumplían funciones de registro.
+**Invarianza de medición.** Es la pregunta de si un indicador significa lo mismo en todas partes. Tener escritura puede ser una excelente señal de que hay administración en Mesopotamia y una pésima señal en los Andes, donde se llevaban cuentas con quipus, cuerdas anudadas. Se revisa calculando el análisis por separado en cada región o periodo y viendo si las variables pesan parecido. Si no, estás sumando peras con manzanas bajo el mismo encabezado.
 
-**Análisis paralelo.** Es un criterio para decidir cuántos componentes superan lo esperable por azar, comparando los valores propios observados con los de datos aleatorios del mismo tamaño (Horn, 1965). *Definición operacional:* se permuta independientemente cada columna muchas veces y se retienen los componentes cuyo valor propio supera un percentil alto de la distribución permutada. *Contraejemplo:* superar el análisis paralelo refuta la independencia entre variables; no demuestra que la causa de la dependencia sea un proceso evolutivo único.
+**Análisis paralelo.** Es un control contra entusiasmarse con ruido, porque hasta una tabla de números al azar produce un primer componente. El procedimiento es desordenar cada columna por separado, como barajar, con lo que se rompe toda relación entre ellas; se hace muchas veces y se anota qué tan grandes salen los componentes. Solo te quedas con los que superan lo que sale barajando (Horn, 1965). Superar esta prueba muestra que las variables no son independientes. No muestra que la causa de que vayan juntas sea un proceso evolutivo único.
 
 ## 📖 Desarrollo
 
@@ -79,7 +79,7 @@ Al finalizar la clase podrás:
 
 La idea de ordenar sociedades por su complejidad es tan vieja como la antropología, y arrastra un pasado incómodo: los esquemas decimonónicos de salvajismo, barbarie y civilización ponían a Europa en la cima y sirvieron para justificar la dominación colonial. El neoevolucionismo del siglo XX reformuló el asunto con tipologías —bandas, tribus, jefaturas, Estados— y con medidas de energía, integración o diferenciación.
 
-En paralelo se desarrolló una tradición psicométrica. George Peter Murdock y Caterina Provost construyeron una escala de complejidad cultural a partir de diez rasgos codificados en la Standard Cross-Cultural Sample, entre ellos escritura, asentamiento, agricultura, urbanización, tecnología, transporte, dinero, densidad, integración política y estratificación (Murdock y Provost, 1973). Ya entonces aparecía el fenómeno central: los rasgos covarían fuertemente y admiten un resumen en un índice. La novedad de 2018 no es, por tanto, encontrar que la complejidad se deja resumir en una sociedad etnográfica transversal, sino sostenerlo con una muestra histórica, longitudinal y con más variables.
+En paralelo se desarrolló una tradición psicométrica, es decir, inspirada en cómo la psicología construye escalas: se hacen muchas preguntas y se ve si las respuestas se dejan resumir en un puntaje. George Peter Murdock y Caterina Provost construyeron una escala de complejidad cultural a partir de diez rasgos codificados en la Standard Cross-Cultural Sample, entre ellos escritura, asentamiento, agricultura, urbanización, tecnología, transporte, dinero, densidad, integración política y estratificación (Murdock y Provost, 1973). Ya entonces aparecía el fenómeno central: los rasgos covarían fuertemente y admiten un resumen en un índice. La novedad de 2018 no es, por tanto, encontrar que la complejidad se deja resumir en una sociedad etnográfica transversal, sino sostenerlo con una muestra histórica, longitudinal y con más variables.
 
 Esa muestra es la base de datos Seshat, concebida para codificar de manera sistemática variables sobre polidades del pasado con participación de historiadores y arqueólogos y con registro de incertidumbre y desacuerdo (Turchin et al., 2015). Su lógica y sus problemas de codificación se estudian en [C008](../B02-fuentes-historia-y-datos/C008-seshat-y-codificacion-historica.md). Para esta clase importa un punto: la unidad de análisis es una polidad, o una región natural, observada en cortes temporales de un siglo. Las 414 «sociedades» no son 414 extracciones independientes; muchas son la misma sociedad en siglos sucesivos o Estados emparentados.
 
@@ -93,21 +93,21 @@ En su versión más fuerte, la tesis no afirma un destino ni un ranking moral. N
 
 ### Cinco amenazas
 
-El diagrama organiza las explicaciones que compiten por dar cuenta del mismo número.
+Si te muestran un primer componente enorme, hay cinco explicaciones que revisar. Una es la de los autores, que hay un proceso común; las otras pueden fabricar el mismo número sin él. El diagrama las pone lado a lado, cada una con la prueba que la delataría (la quinta, la codificación, se discute con la imputación porque ambas meten mano en las celdas).
 
 ```mermaid
 flowchart TD
-    A[Primer componente dominante] --> B{Que lo produce}
-    B --> C[Proceso funcional comun]
-    B --> D[Tamano de la polidad]
+    A[Primer componente dominante] --> B{"¿Qué lo produce?"}
+    B --> C[Proceso funcional común]
+    B --> D[Tamaño de la polidad]
     B --> E[Tendencia temporal compartida]
-    B --> F[Seleccion de variables y casos]
-    B --> G[Imputacion y codificacion]
-    D --> H[Prueba: residualizar por poblacion]
-    E --> I[Prueba: diferencias o remover el tiempo]
-    F --> J[Prueba: agregar variables no estatales]
-    G --> K[Prueba: solo celdas observadas]
-    C --> L[Prediccion: sobrevive a las cuatro pruebas]
+    B --> F[Selección de variables y casos]
+    B --> G[Imputación y codificación]
+    D --> H["Prueba: residualizar por población"]
+    E --> I["Prueba: diferencias o remover el tiempo"]
+    F --> J["Prueba: agregar variables no estatales"]
+    G --> K["Prueba: solo celdas observadas"]
+    C --> L["Predicción: sobrevive a las cuatro pruebas"]
     H --> L
     I --> L
     J --> L
@@ -120,7 +120,7 @@ La segunda es la **tendencia temporal**. En un panel de milenios, variables acum
 
 La tercera es la **selección de variables y de casos**. Las variables de Seshat privilegian atributos que los Estados tienen y documentan: burocracia, tribunales, moneda, textos. Si se hubieran incluido con igual detalle densidad de redes de intercambio entre iguales, mecanismos asamblearios, complejidad del parentesco, saberes rituales o manejo de paisajes, la matriz tendría otra forma. Norman Yoffee ha argumentado desde la arqueología que los modelos de Estado arcaico tienden a proyectar un paquete de atributos que los casos reales combinan de maneras muy diversas (Yoffee, 2005). Y la selección de casos favorece sociedades que dejaron suficiente registro como para ser codificadas, lo que condiciona sobre una variable correlacionada con la propia complejidad.
 
-La cuarta es la **imputación**. Imputar a partir de las correlaciones observadas y luego medir correlaciones tiene un riesgo de circularidad que depende del porcentaje de faltantes, de su patrón y del modelo. La imputación múltiple bien hecha propaga incertidumbre bajo un supuesto de ausencia al azar condicional. [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) mostró qué puede ocurrir cuando ese supuesto, o uno peor, gobierna la variable decisiva. El análisis mínimo exigible es comparar con los resultados en casos completos y en correlaciones por pares observados, sabiendo que esas alternativas tienen sus propios sesgos.
+La cuarta es la **imputación**. Imputar a partir de las correlaciones observadas y luego medir correlaciones tiene un riesgo de circularidad que depende del porcentaje de faltantes, de su patrón y del modelo. La imputación múltiple bien hecha propaga incertidumbre bajo un supuesto de ausencia al azar condicional, o sea, suponiendo que entre sociedades parecidas en lo que sí se observa, el hueco cayó por azar. [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) mostró qué puede ocurrir cuando ese supuesto, o uno peor, gobierna la variable decisiva. El análisis mínimo exigible es comparar con los resultados en casos completos y en correlaciones por pares observados, sabiendo que esas alternativas tienen sus propios sesgos.
 
 La quinta es la **codificación**. Si quien codifica sabe que está describiendo un gran imperio, puede inclinarse a inferir presencia de tribunales o de caminos donde la evidencia es débil, y ausencia en una sociedad que percibe como simple. Este *efecto halo* genera correlación entre variables a través de la mente del codificador. Se detecta con codificación ciega de una submuestra: variables asignadas por personas que no ven las demás variables del caso.
 
@@ -142,15 +142,17 @@ La información que aporta cada operación es muy distinta. Reproducir detecta e
 
 ### Frontera: modelos generativos del registro
 
-El horizonte metodológico es pasar de resumir la matriz a modelar cómo se produjo. Un modelo así tendría una variable o varias variables latentes por polidad, una dinámica temporal para ellas, dependencia entre polidades por herencia y contacto, y un modelo de observación en el que la probabilidad de que una celda esté codificada dependa de la escritura, la preservación y la intensidad de investigación. Con esa estructura se podría comparar formalmente una latente contra dos o tres, con predicción fuera de muestra por regiones enteras, y propagar la incertidumbre de fechas y de codificación.
+El horizonte metodológico es pasar de resumir la matriz a modelar cómo se produjo. Un modelo así tendría una variable o varias variables latentes (que no se observan directamente y se infieren de las que sí) por polidad, una dinámica temporal para ellas, dependencia entre polidades por herencia y contacto, y un modelo de observación en el que la probabilidad de que una celda esté codificada dependa de la escritura, la preservación y la intensidad de investigación. Con esa estructura se podría comparar formalmente una latente contra dos o tres, con predicción fuera de muestra por regiones enteras, y propagar la incertidumbre de fechas y de codificación.
 
-Ese programa es caro y tiene problemas de identificabilidad del tipo visto en [C054](../B09-dinamica-de-sistemas-y-simulacion/C054-calibracion-e-identificabilidad.md). Pero permite formular la pregunta sustantiva de manera que pueda perderse: ¿cuántas dimensiones dinámicas hacen falta para predecir qué le ocurre a una polidad en el siglo siguiente? Si una basta, la tesis de 2018 saldría muy reforzada. Si hacen falta dos con dinámicas distintas, el 77 % habrá sido un buen resumen de una foto y un mal modelo de una película.
+Ese programa es caro y tiene problemas de identificabilidad (combinaciones distintas de parámetros pueden producir los mismos datos), del tipo visto en [C054](../B09-dinamica-de-sistemas-y-simulacion/C054-calibracion-e-identificabilidad.md). Pero permite formular la pregunta sustantiva de manera que pueda perderse: ¿cuántas dimensiones dinámicas hacen falta para predecir qué le ocurre a una polidad en el siglo siguiente? Si una basta, la tesis de 2018 saldría muy reforzada. Si hacen falta dos con dinámicas distintas, el 77 % habrá sido un buen resumen de una foto y un mal modelo de una película.
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C120](../../assets/diagramas/clases/C120-ejemplo.svg)
+![Dos mundos ficticios que dan el mismo 76 % de varianza explicada: al descontar la población, en uno queda 33 % y en el otro 71 %](../../assets/diagramas/clases/C120-ejemplo.svg)
 
 Hagamos a mano la aritmética que está detrás del titular, con un **modelo didáctico**: nueve características estandarizadas cuya correlación es la misma, $r$, para todos los pares. Los números son ficticios y ninguno se atribuye a Seshat.
+
+Antes de la fórmula, el plan. Queremos saber dos cosas: qué correlación entre variables hace falta para obtener el titular del 76 %, y si ese mismo 76 % puede salir de dos mundos muy distintos. Recuerda que una correlación $r$ va de 0 (dos variables no tienen relación lineal) a 1 (suben juntas a la perfección).
 
 **Paso 1. Los valores propios.** Una matriz de correlaciones $p\times p$ con todas las correlaciones iguales a $r$ tiene un valor propio grande y $p-1$ valores propios idénticos:
 
@@ -174,7 +176,7 @@ $$
 
 Es decir, **una correlación media de 0,73 entre nueve variables basta para que el primer componente explique 76 %**. El titular es otra manera de decir que las características están muy correlacionadas entre sí. La pregunta científica se traslada íntegramente a por qué lo están.
 
-**Paso 3. Cuánto aporta el tamaño.** Supón que cada característica es $x_j=a\,S+\varepsilon_j$, donde $S$ es el logaritmo estandarizado de la población, $a$ es la carga común y los residuos tienen varianza $1-a^2$ y una correlación $\rho$ entre sí. La correlación total entre dos características es
+**Paso 3. Cuánto aporta el tamaño.** Dos características pueden ir juntas por dos razones: porque ambas siguen a la población, o porque algo más las une aunque la población sea la misma. Vamos a repartir el 0,73 entre esas dos razones. Supón que cada característica es $x_j=a\,S+\varepsilon_j$, donde $S$ es el logaritmo estandarizado de la población, $a$ es la carga común y los residuos tienen varianza $1-a^2$ y una correlación $\rho$ entre sí. La correlación total entre dos características es
 
 $$
 r=a^2+(1-a^2)\rho.
@@ -263,17 +265,15 @@ Tres extensiones. Añade ruido a la variable de población antes de residualizar
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con razonable firmeza** la parte descriptiva: entre las polidades codificadas en Seshat, las medidas de escala, jerarquía, infraestructura, información y dinero están fuertemente correlacionadas, y un índice unidimensional las resume de manera eficiente. Esto es coherente con resultados etnográficos anteriores obtenidos con otra muestra y otros codificadores (Murdock y Provost, 1973), lo que reduce la probabilidad de que sea un accidente de un solo proyecto.
+La parte descriptiva está en buena forma. Entre las polidades codificadas en Seshat, escala, jerarquía, infraestructura, información y dinero van muy de la mano, y un solo índice las resume bien. Ayuda a creerlo que algo parecido hubiera salido décadas antes con otra muestra, etnográfica, y otros codificadores (Murdock y Provost, 1973): es más difícil que sea un accidente de un único proyecto.
 
-**Sostiene de modo moderado** que la covariación no se reduce por completo a una tendencia temporal global, dado que la estructura tiene capacidad predictiva entre regiones. La magnitud que sobrevive a controles exigentes por población, por dependencia entre polidades y por efecto halo es una cuestión distinta y menos asentada.
+¿Será solo que todo sube con los siglos? Probablemente no del todo, porque lo estimado en unas regiones permite predecir en otras. Cuánto queda en pie después de descontar la población, la dependencia entre polidades emparentadas y el efecto halo es otra pregunta, y esa está bastante menos resuelta.
 
-**Está en disputa** la interpretación dinámica. Que un eje resuma la varianza acumulada no establece que sea la coordenada a lo largo de la cual operan los procesos. El análisis de umbrales de Shin y colaboradores muestra que sobre material estrechamente emparentado puede contarse una historia de dos regímenes (Shin et al., 2020).
+Donde se discute de frente es en la dinámica. Que un eje resuma bien la varianza acumulada no quiere decir que los procesos históricos avancen a lo largo de él, y Shin y colaboradores muestran que con material muy emparentado se puede contar una historia de dos regímenes (Shin et al., 2020). Se discute también el nombre. Si el cuestionario pregunta sobre todo por cosas que hacen los Estados, llamar «complejidad social» a lo que sale es haber puesto parte de la respuesta en las preguntas. Cuánto cambiaría el resultado con un cuestionario diseñado desde otra teoría es algo que, hasta donde alcanza esta clase, nadie ha resuelto de manera sistemática.
 
-**Está en disputa también** el constructo. Llamar «complejidad social» a un eje construido con atributos predominantemente estatales incorpora una respuesta en la elección de preguntas. Cuánto cambiaría el resultado con un cuestionario diseñado desde otra teoría es algo que, hasta donde alcanza esta clase, no ha sido resuelto de manera sistemática.
+Y hay conclusiones para las que este número no da. No ordena a las sociedades por su valor, no predice que una sociedad dada deba recorrer el eje y un puntaje bajo no indica menos sofisticación intelectual, técnica, jurídica o moral. Tampoco prueba por sí solo nada causal sobre religión, guerra o agricultura: los análisis que usan el índice como insumo heredan sus problemas y les suman los propios.
 
-**No sostiene** ningún ordenamiento de valor entre sociedades, ninguna predicción de que una sociedad dada deba recorrer el eje, ni la inferencia de que un valor bajo indique menor sofisticación intelectual, técnica, jurídica o moral. Tampoco sostiene, por sí solo, ninguna afirmación causal sobre religión, guerra o agricultura: esos análisis usan el índice como insumo y heredan sus problemas, a los que añaden los propios.
-
-El dictamen: aceptar la descripción con análisis adicionales obligatorios (residualización, cambios, casos completos, recodificación ciega de una submuestra) y exigir revisión mayor de toda frase que pase de «un componente resume estas variables» a «la evolución social es unidimensional».
+Un dictamen justo aceptaría la descripción, con análisis adicionales obligatorios (residualización, cambios, casos completos, recodificación ciega de una submuestra), y pediría revisión mayor de toda frase que pase de «un componente resume estas variables» a «la evolución social es unidimensional».
 
 ## 🌎 Desde Chile y América Latina
 
@@ -285,7 +285,7 @@ De ambos casos se desprenden tres prácticas. Reportar siempre los residuos regi
 
 ## 🛠️ Taller y ejercicios
 
-**Taller final del bloque (120 minutos, en grupos de tres): el comité editorial.** Cada grupo actúa como comité de una revista ficticia y recibe un manuscrito de cuatro páginas que construye un «índice de capacidad estatal» para veinte polidades latinoamericanas ficticias en cinco cortes temporales y concluye que la capacidad es unidimensional. Cada integrante asume un informe: datos y procedencia (herramientas de [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) y [C117](../B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md)), inferencia y tasas base ([C118](../B16-replicaciones-y-controversias/C118-el-gran-nivelador.md) y [C119](../B16-replicaciones-y-controversias/C119-ha-disminuido-la-violencia-pinker-cirillo-y-taleb-y-sus-criticos.md)) y constructo (esta clase). Cuarenta minutos para informes individuales de una página, cuarenta para deliberar y cuarenta para redactar la carta de decisión, que debe contener: decisión, tres requerimientos ordenados por importancia, para cada uno el resultado que llevaría al rechazo, y un párrafo sobre qué parte del manuscrito debería publicarse aunque fallen las pruebas.
+**Taller final del bloque: el comité editorial.** Eres el comité entero de una revista ficticia. Te llega un manuscrito que construye un «índice de capacidad estatal» para veinte polidades latinoamericanas ficticias en cinco cortes temporales y concluye que la capacidad es unidimensional. Léelo tres veces, poniéndote cada vez un sombrero distinto, y escribe una página por lectura: datos y procedencia (herramientas de [C116](../B16-replicaciones-y-controversias/C116-dioses-moralizantes.md) y [C117](../B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md)), inferencia y tasas base ([C118](../B16-replicaciones-y-controversias/C118-el-gran-nivelador.md) y [C119](../B16-replicaciones-y-controversias/C119-ha-disminuido-la-violencia-pinker-cirillo-y-taleb-y-sus-criticos.md)) y constructo (esta clase). Con tus tres informes delante, fíjate en qué se contradicen, decide qué pesa más y redacta la carta de decisión, que debe contener: decisión, tres requerimientos ordenados por importancia, para cada uno el resultado que llevaría al rechazo, y un párrafo sobre qué parte del manuscrito debería publicarse aunque fallen las pruebas. Si lo haces con otras personas, cada una puede quedarse con un sombrero y la carta se negocia entre todas.
 
 **Ejercicio 1 (básico).** Con $p=5$ variables equicorreladas y $r=0{,}50$, calcula los valores propios y la proporción de varianza del primer componente.
 
@@ -348,7 +348,7 @@ Respuesta modelo. Seleccionar al azar 60 polidades-siglo, estratificando por reg
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Es la última autoevaluación del programa. Tómala como la conversación que tendrías con alguien que te muestra, muy contento, su índice del 76 %, y contesta por escrito:
 
 1. ¿Qué correlación media entre nueve variables produce un primer componente de 76 %, y qué implica eso para la lectura del titular?
 2. ¿Por qué el análisis paralelo por permutación no protege contra una tendencia temporal compartida?

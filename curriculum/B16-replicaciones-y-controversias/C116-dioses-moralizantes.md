@@ -11,7 +11,7 @@
 > **Bloque:** [B16 · Replicaciones y controversias](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — el artículo de 2019 fue retractado por sus autores en 2021 y la secuencia temporal entre complejidad social y religión moralizante sigue en disputa entre equipos que usan datos parcialmente comunes.
 
-![Mapa de la clase C116](../../assets/diagramas/clases/C116.svg)
+![La creencia puede existir siglos antes de que haya textos que la registren: si el silencio se codifica como cero, los dioses parecen llegar con la escritura](../../assets/diagramas/clases/C116.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,11 +37,11 @@ Con esas dos piezas, el mismo gráfico admite otra lectura: la complejidad (que 
 
 ## 🎯 Propósito
 
-Este bloque propone un oficio: auditar cinco resultados famosos como si fuésemos árbitros de una revista. El primero es también el más didáctico, porque el proceso entero quedó a la vista. En 2019 un equipo grande, apoyado en la base de datos Seshat, publicó en *Nature* (Whitehouse et al., 2019) que los dioses moralizantes aparecen en el registro histórico *después* de los grandes aumentos de complejidad social, y no antes. Si eso fuese cierto, una de las hipótesis más influyentes de la ciencia cognitiva de la religión —la de los «grandes dioses» que hacen posible la cooperación entre desconocidos— quedaría seriamente dañada en su versión causal fuerte. Dos años después, tras críticas centradas sobre todo en cómo se habían tratado los valores faltantes, el artículo fue retractado.
+La sospecha con la que terminó el caso no es hipotética. El manuscrito existió: lo firmó un equipo grande, apoyado en la base de datos Seshat, y apareció en *Nature* (Whitehouse et al., 2019). De ser cierto lo que decía, una de las ideas más influyentes de la ciencia cognitiva de la religión, la de que los «grandes dioses» hicieron posible cooperar entre desconocidos, quedaba muy dañada en su versión causal fuerte. Dos años después, tras críticas centradas sobre todo en cómo se habían tratado los valores faltantes, el artículo fue retractado.
 
-La decisión de investigación que esta clase habilita es muy concreta: **cómo dictaminar un resultado temporal («A precede a B») obtenido con datos históricos codificados, cuando la ausencia de registro y la ausencia del fenómeno pueden confundirse**. Ese problema reaparece en casi cualquier panel cliodinámico: cuándo aparece la burocracia, la moneda, la caballería, la esclavitud o la protesta urbana. En cada caso existe la tentación de leer el silencio de las fuentes como un cero, y en cada caso esa lectura puede fabricar una secuencia causal a partir de la historia de la escritura.
+El problema que vas a aprender a resolver se enuncia en una línea: **¿cómo sabes que A ocurrió antes que B, si tu única noticia de B es que alguien lo dejó por escrito?** Vas a distinguir un «no existía» de un «no sabemos», a calcular qué se puede afirmar todavía cuando la mitad de una serie está en blanco y a descubrir qué dato valdría la pena salir a buscar.
 
-Al terminar, deberías poder recibir un manuscrito que afirma precedencia temporal y escribir un informe de arbitraje de dos páginas que identifique la variable de resultado, reconstruya el proceso que genera sus faltantes, pida tres análisis de sensibilidad específicos y distinga entre un fallo que invalida la conclusión, uno que la debilita y uno que solo exige reescribir el resumen. También deberías poder separar tres preguntas que la polémica pública mezcló: si hubo un error, si el error cambia el resultado y si la hipótesis sustantiva es falsa.
+Importa mucho más allá de la religión. La misma trampa espera a quien quiera fechar la primera burocracia, la primera moneda, la primera caballería o la primera protesta urbana: en todos esos casos el silencio de las fuentes invita a escribir un cero, y ese cero puede fabricar una secuencia causal entera a partir de la historia de la escritura. Este es el primero de los cinco arbitrajes del bloque, y empezamos por él porque el proceso completo, del artículo a la retirada, quedó a la vista.
 
 ## 📋 Resultados de aprendizaje
 
@@ -59,17 +59,19 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Valor faltante informativo.** Una celda vacía es informativa cuando la probabilidad de que esté vacía depende del valor que tendría o de variables relacionadas con él. *Definición operacional:* se puede predecir el indicador de ausencia de dato con covariables del panel (antigüedad, escritura, intensidad de investigación arqueológica) con desempeño claramente mejor que el azar. *Contraejemplo:* si un archivero derramara café sobre un 5 % de fichas escogidas sin relación con su contenido, habría faltantes, pero no serían informativos.
+**Valor faltante informativo.** Es una celda vacía cuyo vacío, por sí mismo, te dice algo. Si de una sociedad sin escritura no sabemos en qué dioses creía, el hueco no cayó ahí por casualidad: cayó ahí *porque* no había escritura. Lo reconoces haciendo una prueba sencilla: intenta adivinar qué celdas están vacías usando otras columnas (antigüedad, presencia de escritura, cuánto se ha excavado). Si aciertas bastante mejor que lanzando una moneda, los faltantes son informativos. Compáralo con un archivero que derrama café sobre un 5 % de fichas al azar: también pierdes datos, pero la pérdida no sabe nada de la historia.
 
-**Recodificación a cero.** Es la operación de sustituir «no sabemos» por «no existía». *Definición operacional:* en el flujo de procesamiento, alguna instrucción convierte `NA` (o su equivalente) en el código reservado para ausencia antes de estimar el modelo. *Contraejemplo:* codificar como ausente la moneda acuñada en una sociedad con excavación extensa, buena preservación de metales y ningún hallazgo monetario puede ser una inferencia razonada de ausencia; lo distintivo es que hay un argumento sobre la capacidad de detección.
+La estadística distingue tres situaciones, y conviene que tengas los tres nombres. Un dato falta **completamente al azar** cuando el hueco no depende de nada (el café). Falta **al azar condicional** cuando depende de algo que sí tienes anotado, y dentro de cada grupo ya es azar (faltan más datos en sociedades sin escritura, pero sabes cuáles tenían escritura). Y falta **no al azar** cuando depende del propio valor que no ves (un cronista calla las rebeliones que triunfaron contra su patrón). La primera situación solo te quita precisión, la segunda puede corregirse con supuestos y la tercera puede darte la respuesta equivocada con toda seguridad.
 
-**Precedencia temporal.** Decir que A precede a B es afirmar que la fecha de aparición de A es anterior a la de B. *Definición operacional:* con fechas observadas con error, la precedencia está establecida solo si se mantiene para todas las fechas compatibles con la evidencia, o con una probabilidad declarada bajo un modelo de observación explícito. *Contraejemplo:* que la primera *mención* conservada de A sea anterior a la primera mención conservada de B no establece precedencia si A se registra en piedra y B en materiales perecederos.
+**Recodificación a cero.** Es cambiar «no sabemos» por «no existía». En la práctica suele ser una línea de código que toma cada `NA` (la marca que usan los programas para un dato ausente) y escribe un 0 antes de estimar nada. No toda ausencia codificada es culpable de esto. Si en una ciudad muy excavada, con metales bien conservados, no aparece una sola moneda, decir «no había moneda acuñada» es razonable, porque habrías encontrado algo de haberlo. La pregunta que separa ambos casos es siempre la misma: ¿hay un argumento de que, si hubiera existido, lo habríamos visto?
 
-**Identificación parcial.** Cuando los datos no alcanzan para fijar un parámetro, pueden aun así acotarlo. *Definición operacional:* se calcula el conjunto de valores del parámetro compatibles con los datos observados bajo todas las maneras admisibles de rellenar los faltantes; el enfoque se desarrolla en Manski (2003). *Contraejemplo:* imputar un único valor «razonable» y reportar un intervalo de confianza convencional produce una precisión que proviene del supuesto y no de los datos.
+**Precedencia temporal.** «A precede a B» quiere decir que A empezó antes que B. Parece trivial hasta que notas que casi nunca conoces la fecha en que algo empezó, solo la fecha de su primera huella conservada. Imagina que A se graba en piedra y B se cuenta alrededor del fuego: encontrarás A primero aunque B tenga mil años más. Por eso una precedencia está establecida solo si se sostiene para todas las fechas compatibles con la evidencia, o con una probabilidad que declaras junto con tu modelo de cómo se dejan las huellas.
 
-**Validez de constructo.** Es el grado en que la variable codificada mide el concepto de la teoría. *Definición operacional:* dos equipos con criterios documentados asignan el mismo valor a los mismos casos, y el valor se comporta como la teoría predice en casos de control. *Contraejemplo:* tratar como equivalentes una deidad omnisciente que vigila la conducta cotidiana entre particulares y una deidad que castiga únicamente el perjurio contra el rey reúne bajo una etiqueta dos mecanismos con predicciones distintas sobre la cooperación.
+**Identificación parcial.** Es la idea de que, cuando no puedes saber un número, a menudo sí puedes saber entre qué valores está. Si la última noche que viste el auto en la calle fue el lunes y la primera mañana que faltó fue el viernes, no sabes cuándo se lo llevaron, pero sabes que fue entre lunes y viernes. Con datos históricos se hace igual: rellenas los huecos de todas las maneras admisibles y anotas el resultado mínimo y el máximo, que son las **cotas** (Manski, 2003). Se confunde con imputar, que es rellenar los huecos con *un* valor razonable. La imputación te entrega un intervalo estrecho, pero esa estrechez la puso el supuesto.
 
-**Retractación.** Es la retirada formal de un artículo del registro científico, por iniciativa editorial o de los autores. *Definición operacional:* existe un aviso publicado que la declara y el artículo original permanece accesible y marcado. *Contraejemplo:* una fe de erratas que corrige una tabla sin alterar las conclusiones no es una retractación; y una retractación por error analítico no es, por sí sola, una imputación de fraude. En este caso nadie ha establecido fraude.
+**Validez de constructo.** Es la pregunta de si la columna mide lo que dice su encabezado. Un «constructo» es el concepto de la teoría, aquí «dios moralizante»; la variable es lo que alguien pudo anotar. Piensa en dos deidades: una vigila si engañas a tu vecino en el mercado y la otra solo castiga a quien jura en falso contra el rey. Si ambas reciben un 1, la columna reúne dos mecanismos que predicen cosas distintas sobre la cooperación. Se pone a prueba viendo si dos equipos, con el mismo manual, codifican igual los mismos casos, y si la variable se comporta como se espera en casos donde ya se sabe la respuesta.
+
+**Retractación.** Es la retirada formal de un artículo, pedida por la revista o por los propios autores. El texto no desaparece: queda accesible, marcado, con un aviso que explica por qué se retira. No es lo mismo que una fe de erratas, que corrige una tabla y deja en pie las conclusiones, ni es lo mismo que una acusación de fraude. Se puede retractar un trabajo honesto por un error de análisis, y en este caso nadie ha establecido fraude.
 
 ## 📖 Desarrollo
 
@@ -81,7 +83,7 @@ Conviene reconstruir la hipótesis en su versión más fuerte, porque admite al 
 
 Un árbitro debe exigir que el manuscrito diga cuál de las tres está contrastando, porque un resultado de precedencia inversa perjudica mucho a la primera, poco a la segunda y casi nada a la tercera. Parte del ruido posterior provino de que el titular público se leyó contra «la hipótesis de los grandes dioses» en bloque.
 
-Antes de 2019 ya había resultados con otro diseño. Joseph Watts y colaboradores (Watts et al., 2015), con métodos filogenéticos sobre sociedades austronesias, reportaron que el castigo sobrenatural en sentido amplio tendía a preceder a la complejidad política, mientras que los dioses altos moralizantes no. Es decir, la distinción entre formas de castigo sobrenatural ya estaba planteada como decisiva.
+Antes de 2019 ya había resultados con otro diseño. Joseph Watts y colaboradores (Watts et al., 2015) trabajaron con sociedades austronesias y con métodos filogenéticos, es decir, usaron el árbol de parentesco entre sus lenguas para inferir qué rasgos tenían los antepasados comunes y en qué orden aparecieron, como un biólogo con un árbol de especies. Con eso reportaron que el castigo sobrenatural en sentido amplio tendía a preceder a la complejidad política, mientras que los dioses altos moralizantes no. Es decir, la distinción entre formas de castigo sobrenatural ya estaba planteada como decisiva.
 
 ### El diseño de 2019
 
@@ -89,7 +91,7 @@ El artículo de Harvey Whitehouse, Pieter François, Patrick Savage y numerosos 
 
 El análisis tenía cuatro pasos. Primero, resumir la complejidad social en una medida sintética (la construcción de esa medida es en sí misma materia de controversia y ocupa [C120](../B16-replicaciones-y-controversias/C120-complejidad-social-en-una-dimension.md)). Segundo, construir la variable de castigo sobrenatural moralizante. Tercero, identificar para cada región la primera unidad temporal con presencia del rasgo y alinear las series en torno a ese momento. Cuarto, comparar el cambio de complejidad antes y después.
 
-El diseño tiene virtudes reales. Es longitudinal, mientras que buena parte de la evidencia anterior era transversal. Formula una predicción que podía salir mal para alguna de las partes. Y publicó datos y código, condición sin la cual esta clase no existiría. Pero cada paso contiene una decisión que un árbitro debe interrogar. ¿Qué ocurre con las regiones donde el rasgo está presente desde la primera unidad codificada, para las que no hay «antes»? ¿Qué ocurre con aquellas donde nunca aparece en la ventana observada, que están censuradas por la derecha? ¿Qué valor recibe la variable de resultado en los siglos sin información? ¿Puede el predictor (complejidad, que contiene escritura) causar mecánicamente la *observación* del resultado?
+El diseño tiene virtudes reales. Es longitudinal: sigue a una misma región a lo largo de los siglos. Buena parte de la evidencia anterior era transversal, una foto de muchas sociedades distintas en un mismo momento, que puede decirte que las grandes suelen tener grandes dioses pero nunca qué llegó primero. Formula una predicción que podía salir mal para alguna de las partes. Y publicó datos y código, condición sin la cual esta clase no existiría. Pero cada paso contiene una decisión que un árbitro debe interrogar. ¿Qué ocurre con las regiones donde el rasgo está presente desde la primera unidad codificada, para las que no hay «antes»? ¿Qué ocurre con aquellas donde nunca aparece en la ventana observada? A esas se las llama censuradas por la derecha: sabemos que hasta la última fecha no se había registrado, y ahí se nos acaba la película. ¿Qué valor recibe la variable de resultado en los siglos sin información? ¿Puede el predictor (complejidad, que contiene escritura) causar mecánicamente la *observación* del resultado?
 
 El siguiente diagrama ordena la cadena y marca dónde puede entrar el sesgo.
 
@@ -98,20 +100,20 @@ flowchart TD
     A[Creencias efectivas en el pasado] --> B[Huellas producidas]
     B --> C[Huellas conservadas]
     D[Escritura y burocracia] --> C
-    C --> E[Codificacion en Seshat]
-    E --> F{Celda con informacion}
-    F -->|Si| G[Presencia o ausencia argumentada]
-    F -->|No| H[Desconocido NA]
+    C --> E[Codificación en Seshat]
+    E --> F{Celda con información}
+    F -->|Sí| G[Presencia o ausencia argumentada]
+    F -->|No| H["Desconocido (NA)"]
     H -->|Recodificado a cero| I[Ausencia aparente]
-    H -->|Mantenido como NA| J[Cotas o modelo de observacion]
-    D --> K[Indice de complejidad]
-    I --> L[Fecha de aparicion sesgada hacia tarde]
+    H -->|Mantenido como NA| J[Cotas o modelo de observación]
+    D --> K[Índice de complejidad]
+    I --> L[Fecha de aparición sesgada hacia tarde]
     K --> M[Precedencia aparente de la complejidad]
     L --> M
-    J --> N[Conclusion condicionada y mas debil]
+    J --> N[Conclusión condicionada y más débil]
 ```
 
-El nodo crítico es `D`: la escritura alimenta a la vez el predictor y la posibilidad de observar el resultado. Esa doble flecha convierte un problema de faltantes, que en otro contexto sería una pérdida de precisión, en un problema de sesgo con dirección conocida.
+Léelo de arriba abajo. Hay un solo camino desde lo que la gente creía hasta lo que dice la base de datos, y pasa por que algo se escribiera, se conservara y alguien lo codificara. El nodo crítico es el de «Escritura y burocracia»: la escritura alimenta a la vez el predictor y la posibilidad de observar el resultado. Esa doble flecha convierte un problema de faltantes, que en otro contexto sería una pérdida de precisión, en un problema de sesgo con dirección conocida.
 
 ### La crítica: el tratamiento de los faltantes determina la conclusión
 
@@ -119,7 +121,9 @@ La crítica más consecuente fue la de Bret Beheim, Quentin Atkinson, Joseph Bul
 
 El argumento tiene tres capas. La primera es descriptiva: la variable de resultado estaba mayoritariamente sin información, y esos desconocidos habían sido convertidos en ausencias, sin que el artículo lo hiciera patente al lector. La segunda es estructural: los desconocidos se concentran de manera sistemática en los periodos anteriores a la primera atestiguación, que suelen ser periodos sin escritura o con escritura escasa. La tercera es inferencial: cuando los faltantes se tratan como faltantes, o se modelan de formas alternativas, el patrón de precedencia deja de sostenerse en la forma reportada y, según la especificación, la evidencia puede volverse compatible con la secuencia opuesta o simplemente no informar sobre el orden.
 
-Obsérvese la economía lógica de la crítica. Beheim y coautores no necesitaban demostrar que los dioses moralizantes precedieron a la complejidad. Les bastaba con mostrar que la conclusión publicada era función de una decisión analítica no justificada. Es una distinción que el árbitro debe conservar: **refutar un argumento no equivale a establecer la tesis contraria**.
+Fíjate en lo poco que necesitaban demostrar Beheim y sus coautores. No tenían que probar que los dioses moralizantes llegaron antes que la complejidad; les bastaba con mostrar que la conclusión publicada cambiaba al cambiar una decisión de procesamiento que nadie había justificado. De ahí sale la regla que te va a ordenar cualquier polémica de este tipo, que es separar tres preguntas que la discusión pública suele mezclar. ¿Hubo un error? ¿Ese error cambia el resultado? ¿Es falsa la hipótesis de fondo? Se puede contestar que sí a la primera, que sí a la segunda y que no lo sabemos a la tercera, porque **refutar un argumento no equivale a establecer la tesis contraria**.
+
+La misma separación gradúa un dictamen. Hay fallos que invalidan la conclusión (el resultado desaparece al corregirlos), fallos que la debilitan (sobrevive, pero con menos fuerza o menos alcance) y fallos que solo obligan a reescribir el resumen (el análisis está bien y la frase promete más de lo que muestra). Un buen árbitro dice de cuál se trata.
 
 Hubo también críticas de constructo desde la historia y los estudios de religión. Edward Slingerland y un grupo de colegas publicaron una respuesta de historiadores que objetaba codificaciones concretas y la forma en que se había incorporado el conocimiento especializado. Este frente es independiente del anterior: incluso con una solución impecable para los faltantes, si la variable mezcla fenómenos distintos o asigna mal casos clave, el resultado seguiría en duda.
 
@@ -135,7 +139,7 @@ El artículo de 2019 fue retractado en 2021; el aviso de retractación deja cons
 
 Un diseño capaz de decidir la cuestión necesita separar tres procesos que en 2019 estaban fundidos. El **proceso histórico** (cuándo surge la creencia), el **proceso de registro** (cuándo una creencia existente deja huellas interpretables) y el **proceso de codificación** (cuándo un equipo moderno convierte esas huellas en un valor). Un modelo de observación explícito escribe la probabilidad de ver una presencia como producto de la probabilidad de que el rasgo exista y la probabilidad de detectarlo dado que existe. La ecología usa esta estructura desde hace décadas en los modelos de ocupación, donde no avistar una especie no implica que esté ausente.
 
-Para identificar la probabilidad de detección se necesitan fuentes de variación adicionales: varias clases independientes de evidencia (textos, iconografía, prácticas funerarias), casos donde la escritura llega por contacto externo y «enciende» la observación sin que cambie la complejidad local, o rasgos de control que se sabe que existían y cuya tasa de atestiguación puede medirse. Este último recurso es poderoso: si aplicamos el mismo procedimiento a un rasgo que sabemos muy anterior a la escritura —por ejemplo, alguna forma de culto a los muertos— y el método lo «hace aparecer» junto con los primeros textos, hemos construido una **prueba placebo** contra nuestro propio método.
+Con números se entiende enseguida. Si hay un 50 % de probabilidad de que la creencia existiera y, de haber existido, solo un 20 % de que dejara rastro, entonces de cada cien regiones esperamos ver el rastro en diez. Quien cuente «ausente» en todo lo que no se vio dirá que la creencia faltaba en noventa, cuando en realidad estaba en cincuenta. La dificultad es que esos dos números no vienen separados en los datos: solo observas su producto, el diez. Para identificar la probabilidad de detección se necesitan fuentes de variación adicionales: varias clases independientes de evidencia (textos, iconografía, prácticas funerarias), casos donde la escritura llega por contacto externo y «enciende» la observación sin que cambie la complejidad local, o rasgos de control que se sabe que existían y cuya tasa de atestiguación puede medirse. Este último recurso es poderoso. Un placebo, en medicina, es la pastilla sin fármaco: si «cura», sospechas del ensayo. Aquí la idea es la misma: si aplicamos el mismo procedimiento a un rasgo que sabemos muy anterior a la escritura —por ejemplo, alguna forma de culto a los muertos— y el método lo «hace aparecer» junto con los primeros textos, hemos construido una **prueba placebo** contra nuestro propio método.
 
 Hace falta, además, un tratamiento de la no independencia. Treinta regiones no son treinta experimentos: el zoroastrismo, el judaísmo, el cristianismo y el islam están genealógica o históricamente conectados, y el budismo difundió nociones kármicas por buena parte de Asia. El número efectivo de invenciones independientes es menor que el de regiones con presencia, y [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md) explica por qué eso estrecha artificialmente los intervalos.
 
@@ -149,7 +153,7 @@ Ninguna de estas prácticas garantiza la verdad. Un multiverso puede excluir la 
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C116](../../assets/diagramas/clases/C116-ejemplo.svg)
+![Valle Sintético: según en qué ventana entre la 2 y la 7 aparecieran los dioses, la diferencia de crecimiento antes y después va de −0,030 a +0,070](../../assets/diagramas/clases/C116-ejemplo.svg)
 
 Vamos a calcular cotas de identificación parcial para una región **ficticia**, a la que llamaremos Valle Sintético. Tenemos diez ventanas de dos siglos, numeradas de 1 a 10, con un índice de complejidad entre 0 y 1 y un código para dioses moralizantes: `1` presencia, `0` ausencia argumentada por un especialista, `?` desconocido.
 
@@ -257,17 +261,17 @@ Tres extensiones valen la pena. Sube la probabilidad de detección sin escritura
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que el artículo de 2019, tal como se publicó, no respalda su conclusión central. La variable de resultado dependía de tratar como ausencia una masa grande de valores desconocidos, esos desconocidos no eran aleatorios respecto del tiempo ni de la escritura, y el propio registro editorial refleja la retractación. Citar hoy la precedencia de la complejidad remitiendo a ese artículo, sin mencionar su estado, es un error profesional.
+De lo que podemos estar bastante seguros es de algo negativo: el artículo de 2019, tal como se publicó, no respalda su conclusión central. Las razones se encadenan. Una masa grande de valores desconocidos entró al análisis como ausencia, esos desconocidos no estaban repartidos al azar respecto del tiempo ni de la escritura, y el propio registro editorial recoge la retractación. Por eso citar hoy la precedencia de la complejidad remitiendo a ese artículo, sin mencionar su estado, es un error profesional.
 
-**Sostiene moderadamente** que existe en el registro comparado una asociación entre sociedades grandes y estatales y la presencia atestiguada de doctrinas de castigo sobrenatural de la conducta moral. La asociación aparece en fuentes y diseños distintos. Su interpretación, sin embargo, está expuesta a confusión por escritura, por difusión desde pocas tradiciones muy expansivas y por sesgos en qué sociedades fueron descritas y por quién.
+Con bastante menos fuerza se puede decir que sociedades grandes y estatales, por un lado, y doctrinas atestiguadas de castigo sobrenatural de la conducta moral, por otro, tienden a aparecer juntas en el registro comparado. La asociación se repite en fuentes y diseños distintos, y eso cuenta. Lo que no sabemos es cómo leerla, porque al menos tres cosas podrían producirla sin que una cause la otra: la escritura, que hace visibles ambas; la difusión desde unas pocas tradiciones muy expansivas; y el sesgo en qué sociedades fueron descritas y por quién.
 
-**Es materia de debate** la secuencia temporal. Los reanálisis del equipo de Seshat la leen como contraria a un papel motor de los grandes dioses; los investigadores próximos a la hipótesis original sostienen que la codificación y el tratamiento de la incertidumbre no permiten cerrar el asunto. También se discute la distinción entre castigo sobrenatural amplio y dioses altos moralizantes, que puede cambiar la respuesta.
+La secuencia temporal, que era el asunto del artículo, se sigue discutiendo. Los reanálisis del equipo de Seshat la leen como contraria a un papel motor de los grandes dioses. Los investigadores próximos a la hipótesis original responden que la codificación y el tratamiento de la incertidumbre no permiten cerrar el asunto. Y por debajo hay una pregunta de definición que puede cambiar la respuesta: si hablamos de castigo sobrenatural en sentido amplio o solo de dioses altos moralizantes.
 
-**Tiene apoyo experimental limitado y heterogéneo** el mecanismo psicológico. Hay estudios transculturales con juegos económicos, como el de Purzycki y colaboradores (Purzycki et al., 2016), que asocian la creencia en deidades vigilantes y punitivas con mayor imparcialidad hacia correligionarios distantes. Por otra parte, la literatura de *priming* religioso ha tenido problemas de replicación y de tamaño de efecto. Y ningún experimento contemporáneo, por bueno que sea, data un proceso de hace tres mil años.
+¿Y los experimentos? Ayudan con el mecanismo psicológico y callan sobre la cronología. Hay estudios transculturales con juegos económicos (situaciones en que la gente reparte dinero real), como el de Purzycki y colaboradores (Purzycki et al., 2016), que asocian la creencia en deidades vigilantes y punitivas con mayor imparcialidad hacia correligionarios lejanos. A la vez, la literatura de *priming* religioso, que consiste en recordarle sutilmente la religión a una persona y medir si se porta distinto, ha tenido problemas de replicación y de tamaño de efecto. Y ningún experimento con personas de hoy, por bueno que sea, pone fecha a algo que ocurrió hace tres mil años.
 
-**No sostiene** ninguna de las siguientes proposiciones, que circularon en la discusión pública: que la religión sea irrelevante para la cooperación a gran escala; que la religión sea necesaria para ella; que la retractación demuestre la hipótesis de Norenzayan; que el episodio invalide Seshat en conjunto; o que hubiese fraude. La última merece énfasis: confundir error analítico con mala conducta desincentiva precisamente la apertura de datos que permitió corregir.
+Por último, en la discusión pública circularon varias frases que esta evidencia no autoriza: que la religión sea irrelevante para cooperar a gran escala, que sea necesaria para ello, que la retractación demuestre la hipótesis de Norenzayan, que el episodio invalide Seshat en conjunto o que hubiese fraude. La última merece cuidado especial, porque si encontrar un error analítico equivale a acusar a alguien, la próxima vez nadie publicará los datos que permitieron encontrarlo.
 
-El dictamen de un árbitro, con la información de hoy, sería: la pregunta es legítima, el diseño longitudinal es valioso, la conclusión fuerte en cualquier dirección es prematura, y el producto publicable es un análisis con modelo de observación explícito, cotas y prueba placebo.
+Si tuvieras que dictaminar hoy, podrías escribir: la pregunta es legítima, el diseño longitudinal es valioso, una conclusión fuerte en cualquier dirección es prematura y lo publicable es un análisis con modelo de observación explícito, cotas y prueba placebo.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -279,7 +283,7 @@ De aquí salen tres reglas de trabajo para un proyecto latinoamericano. Registra
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): el dictamen.** Recibirás el rol de árbitro 2 de un manuscrito ficticio titulado «La burocracia precede a la moneda en doce regiones». El manuscrito codifica presencia de moneda acuñada o de medios de pago estandarizados, trata como ausentes todas las ventanas sin mención y concluye que la burocracia es condición previa de la monetización. Redacta un dictamen de dos páginas con esta estructura: resumen de la afirmación en tres frases; diagrama de la cadena de medición; tres objeciones ordenadas por gravedad; tres análisis solicitados, cada uno con el resultado que te haría cambiar de opinión; recomendación. Intercambia el dictamen con otra pareja, que actuará como editor y marcará toda objeción que no sea verificable por los autores.
+**Taller: el dictamen.** Vas a tomar el rol de árbitro 2 de un manuscrito ficticio titulado «La burocracia precede a la moneda en doce regiones». El manuscrito codifica presencia de moneda acuñada o de medios de pago estandarizados, trata como ausentes todas las ventanas sin mención y concluye que la burocracia es condición previa de la monetización. Redacta un dictamen de dos páginas con esta estructura: resumen de la afirmación en tres frases; diagrama de la cadena de medición; tres objeciones ordenadas por gravedad; tres análisis solicitados, cada uno con el resultado que te haría cambiar de opinión; recomendación. Cuando termines, déjalo reposar un día y léelo como si fueras el editor: tacha toda objeción que los autores no podrían verificar ni contestar con un análisis. Si lo haces con otras personas, intercambien los dictámenes y hagan esa poda cada una sobre el ajeno.
 
 **Ejercicio 1 (básico).** Clasifica cada situación como faltante completamente al azar, al azar condicional a variables observadas o no al azar: (a) se perdió un lote de fichas por una falla de disco; (b) faltan datos de población para sociedades sin escritura, y el panel registra si había escritura; (c) los cronistas omitieron deliberadamente rebeliones exitosas contra su patrón.
 
@@ -348,7 +352,7 @@ Con dos fuentes mudas y detección baja, la probabilidad de existencia apenas ba
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que un amigo te manda el titular de 2019 con el mensaje «listo, la religión llegó después». Estas preguntas son lo que necesitarías tener claro para contestarle; escríbelas con tus palabras antes de volver al texto.
 
 1. ¿Por qué el hecho de que la escritura forme parte del índice de complejidad convierte los faltantes en una fuente de sesgo con dirección?
 2. ¿Cuál de las tres versiones de la hipótesis de los grandes dioses queda más expuesta a un hallazgo de precedencia inversa, y por qué?

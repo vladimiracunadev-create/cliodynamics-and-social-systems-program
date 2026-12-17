@@ -11,7 +11,7 @@
 > **Bloque:** [B16 · Replicaciones y controversias](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — está bien documentado que guerras masivas, revoluciones, colapsos y pandemias han coincidido con nivelaciones importantes, pero la tesis de que sean la única vía de reducción sustancial depende de umbrales, mediciones y contrafactuales disputados.
 
-![Mapa de la clase C118](../../assets/diagramas/clases/C118.svg)
+![Dos preguntas distintas sobre los mismos periodos: de las grandes nivelaciones, cuántas tuvieron catástrofe, y de las catástrofes, cuántas nivelaron](../../assets/diagramas/clases/C118.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,11 +35,11 @@ Cada respuesta tiene algo de razón, y el trabajo de un árbitro es impedir que 
 
 ## 🎯 Propósito
 
-En 2017 el historiador de la Antigüedad Walter Scheidel publicó una de las tesis más sombrías y mejor documentadas de la historia económica reciente: a lo largo de milenios, las reducciones grandes de la desigualdad material habrían sido producto, casi siempre, de cuatro «jinetes» —la guerra con movilización masiva, la revolución transformadora, el colapso estatal y la pandemia letal— y los períodos de paz y estabilidad habrían tendido a concentrar ingreso y riqueza (Scheidel, 2017). Si la tesis es correcta en su versión fuerte, las políticas redistributivas en tiempos normales tienen un techo bajo. Pocas proposiciones históricas tienen implicaciones políticas tan directas.
+El número que acabas de anotar puede decidir una de las tesis más sombrías y mejor documentadas de la historia económica reciente. En 2017 el historiador de la Antigüedad Walter Scheidel sostuvo que, a lo largo de milenios, las reducciones grandes de la desigualdad material han venido casi siempre de la mano de cuatro «jinetes»: la guerra con movilización masiva, la revolución transformadora, el colapso estatal y la pandemia letal, mientras que la paz y la estabilidad habrían tendido a concentrar ingreso y riqueza (Scheidel, 2017). Si eso es cierto en su versión fuerte, lo que puede lograr una política redistributiva en tiempos normales es bastante poco.
 
-La decisión de investigación que esta clase habilita es **cómo arbitrar una afirmación universal de necesidad**: «Y grande solo ocurre si ocurre X». Ese tipo de enunciado tiene una lógica de prueba distinta de la de un efecto promedio. No se contrasta con un coeficiente, sino con la definición de Y «grande», la definición de X, la tasa base de X y la búsqueda sistemática de contraejemplos. Y es especialmente vulnerable a tres problemas: seleccionar casos por la variable dependiente, ajustar los umbrales después de conocer los casos y confundir un indicador que baja con una sociedad que mejora.
+El problema que vas a aprender a resolver es de lógica antes que de historia: **¿cómo se pone a prueba una frase del tipo «Y solo ocurre si ocurre X»?** Parece que bastara con juntar ejemplos, y vas a ver que se pueden reunir decenas de ejemplos verdaderos a favor de una frase falsa. Para evitarlo necesitas cuatro cosas: fijar qué cuenta como «grande», saber con qué frecuencia hay catástrofes de todos modos, salir a buscar los casos que no están en la tabla y no confundir un índice que baja con una sociedad que mejora.
 
-Al terminar deberías poder leer una tabla de episodios de nivelación y preguntar qué episodios no están en ella; distinguir condición necesaria de condición suficiente y calcular ambas; separar la nivelación por destrucción de capital de la nivelación por cambio en el poder de negociación; y escribir un dictamen que diga qué parte del libro resiste, qué parte depende de decisiones de medición y qué evidencia contaría en contra.
+Lo resolverás contando. Con una tabla de cuarenta periodos inventados y aritmética de fracciones vas a ver cómo los mismos datos producen un titular u otro, y al final vas a poder decir qué parte del libro resiste, qué parte depende de decisiones de medición y qué evidencia contaría en contra.
 
 ## 📋 Resultados de aprendizaje
 
@@ -57,17 +57,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Condición necesaria.** X es necesaria para Y si Y no ocurre sin X. *Definición operacional:* en una muestra de períodos, la proporción de episodios Y precedidos o acompañados por X, $P(X\mid Y)$, es igual a uno o, en versión probabilística, supera un umbral declarado de antemano. *Contraejemplo:* que casi todos los grandes incendios forestales ocurran en verano no hace del verano una condición suficiente, y un solo gran incendio invernal refuta la necesidad estricta.
+**Condición necesaria.** X es necesaria para Y si Y nunca ocurre sin X. Tener boleto es necesario para ganar la lotería, y eso no te dice que comprar uno te haga ganar, que sería la condición *suficiente*. Para revisar la necesidad miras solo los casos donde ocurrió Y y cuentas en cuántos estaba X; eso se escribe $P(X\mid Y)$ y se lee «probabilidad de X dado Y». En su versión estricta tiene que dar 1, y un solo contraejemplo la derriba. En su versión probabilística («casi siempre») tiene que superar un umbral que declaras antes de mirar.
 
-**Tasa base.** Es la frecuencia con que ocurre X con independencia de Y. *Definición operacional:* la proporción de todos los períodos de la muestra, haya o no nivelación, en que está presente un choque según la misma regla de codificación. *Contraejemplo:* si en una región hay guerra o epidemia grave en ocho de cada diez generaciones, descubrir que el 80 % de las nivelaciones coincidió con guerra o epidemia no informa de nada.
+**Tasa base.** Es la frecuencia con que ocurre X en general, haya o no haya Y. Suena a detalle y lo cambia todo. Si alguien te cuenta que el 80 % de las grandes nivelaciones coincidió con una guerra o una epidemia, pregúntale cuántas generaciones *cualesquiera* tuvieron guerra o epidemia. Si la respuesta es también 80 %, no te ha contado nada. Para calcularla se cuentan todos los periodos de la muestra, con la misma regla de codificación.
 
-**Selección por la variable dependiente.** Consiste en escoger los casos porque exhiben el resultado. *Definición operacional:* la muestra carece de períodos sin nivelación, o los incluye solo de modo ilustrativo. *Contraejemplo:* estudiar todas las guerras totales y todas las pandemias mayores de un marco geográfico definido, hayan nivelado o no, selecciona por la variable independiente y permite estimar $P(Y\mid X)$.
+**Selección por la variable dependiente.** Es elegir los casos porque en ellos ya pasó lo que quieres explicar. Se parece a estudiar el éxito entrevistando solo a millonarios: descubrirás que todos tomaron riesgos y nunca verás a quienes los tomaron y quebraron. Lo reconoces porque en la muestra no hay periodos sin nivelación, o aparecen solo de adorno. El diseño contrario, tomar *todas* las guerras totales y pandemias mayores de una región, hayan nivelado o no, sí te permite calcular qué fracción niveló, $P(Y\mid X)$.
 
-**Coeficiente de Gini y participaciones superiores.** El Gini resume la distancia media entre pares de ingresos, normalizada por la media; la participación del 1 % superior mide qué fracción del total recibe ese grupo. *Definición operacional:* ambas requieren especificar unidad, concepto (ingreso o riqueza, antes o después de impuestos) y fuente. *Contraejemplo:* una transferencia del percentil 40 al percentil 10 reduce el Gini y deja intacta la participación del 1 % superior.
+**Coeficiente de Gini y participaciones superiores.** Son dos maneras de ponerle número a la desigualdad. El Gini toma todas las parejas posibles de personas, mira cuánto difieren sus ingresos y lo resume entre 0 (todos ganan igual) y 1 (una persona se lo lleva todo); en la prensa se habla de «puntos», y 10 puntos son 0,10. La participación del 1 % superior es más directa: de cada cien pesos, cuántos recibe el centésimo más rico. No se mueven siempre juntos. Si le quitas algo a alguien de clase media baja y se lo das a alguien muy pobre, el Gini baja y el 1 % ni se entera. Y ninguno significa nada hasta que sabes si se midió ingreso o riqueza, antes o después de impuestos y con qué fuente.
 
-**Frontera de posibilidades de desigualdad.** Es el máximo de desigualdad compatible con que el resto de la población sobreviva en la subsistencia; el concepto se asocia a Branko Milanovic y colaboradores (véase Milanovic, 2016). *Definición operacional:* con ingreso medio $\mu$ y subsistencia $s$, y una élite infinitesimal que se apropia de todo el excedente, el Gini máximo es $1-s/\mu$. *Contraejemplo:* un Gini de 0,30 es moderado en un país rico y puede ser extractivo al máximo en una economía cuyo ingreso medio apenas supera en 40 % la subsistencia.
+**Frontera de posibilidades de desigualdad.** Es la desigualdad máxima que puede tener una sociedad sin que la gente común se muera de hambre; el concepto se asocia a Branko Milanovic y colaboradores (véase Milanovic, 2016). Piensa en una aldea donde cada persona necesita 100 para vivir. Si el ingreso medio es 110, la élite solo puede quedarse con ese pequeño excedente, por voraz que sea. Si el ingreso medio es 1.000, puede quedarse con muchísimo. Con ingreso medio $\mu$, subsistencia $s$ y una élite minúscula que se apropia de todo el excedente, el Gini máximo es $1-s/\mu$. Por eso un Gini de 0,30 es moderado en un país rico y puede ser extracción al máximo en una economía cuyo ingreso medio supera en apenas 40 % la subsistencia.
 
-**Contrafactual de persistencia.** Es la trayectoria que habría seguido la desigualdad sin el choque. *Definición operacional:* se aproxima con unidades comparables no expuestas, con la tendencia previa o con un modelo explícito. *Contraejemplo:* atribuir a la Segunda Guerra Mundial toda la diferencia entre la desigualdad de 1938 y la de 1970 asigna a la guerra lo que puedan haber hecho sindicatos, escolarización y partidos en los veinticinco años posteriores.
+**Contrafactual de persistencia.** Es la respuesta a «¿y qué habría pasado sin el choque?». Nunca se observa, así que se aproxima: con lugares parecidos que no lo sufrieron, con la tendencia que ya venía o con un modelo explícito. El error típico es restar dos fotos. Si comparas la desigualdad de 1938 con la de 1970 y le atribuyes toda la diferencia a la Segunda Guerra Mundial, le has regalado a la guerra lo que hayan hecho los sindicatos, la escuela y los partidos en los veinticinco años siguientes.
 
 ## 📖 Desarrollo
 
@@ -85,19 +85,19 @@ Los cuatro jinetes no nivelan de la misma manera, y agruparlos puede ocultar que
 
 ```mermaid
 flowchart TD
-    A[Guerra de movilizacion masiva] --> D[Destruccion de activos]
-    A --> P[Cambio en poder de negociacion]
-    B[Revolucion transformadora] --> P
+    A[Guerra de movilización masiva] --> D[Destrucción de activos]
+    A --> P[Cambio en poder de negociación]
+    B[Revolución transformadora] --> P
     C[Colapso estatal] --> D
     C --> P
     E[Pandemia letal] --> F[Escasez de trabajo]
-    D --> N[Caida de la concentracion]
+    D --> N[Caída de la concentración]
     P --> N
-    F -->|Si no hay coercion laboral eficaz| N
-    F -->|Si la elite reimpone coercion| Q[Sin nivelacion o nivelacion breve]
+    F -->|Si no hay coerción laboral eficaz| N
+    F -->|Si la élite reimpone coerción| Q[Sin nivelación o nivelación breve]
     N --> R{Persisten instituciones nuevas}
-    R -->|Si| S[Nivelacion duradera]
-    R -->|No| T[Reconcentracion]
+    R -->|Sí| S[Nivelación duradera]
+    R -->|No| T[Reconcentración]
 ```
 
 El diagrama incorpora una observación que complica cualquier versión mecánica: la misma pandemia puede nivelar o no según la capacidad de los propietarios para reimponer coerción. Alfani subraya, por ejemplo, que las pestes del siglo XVII no produjeron en Italia una nivelación comparable a la del siglo XIV, en parte por adaptaciones institucionales como las que protegían la integridad de los patrimonios en la herencia (Alfani, 2021). Si el efecto de X depende de instituciones previas, «X causa nivelación» es una frase incompleta, y la variable institucional pasa de ser ruido a ser parte de la explicación.
@@ -122,7 +122,7 @@ Una segunda rival se centra en la reforma agraria. Michael Albertus, con un aná
 
 Una tercera rival es la historia de fuerzas de mercado e instituciones de largo plazo. Peter Lindert y Jeffrey Williamson reconstruyen la desigualdad en Estados Unidos desde la época colonial y atribuyen sus subidas y bajadas a una combinación de guerras, demografía, oferta educativa, cambio técnico, comercio, regulación financiera y política, sin un motor único (Lindert y Williamson, 2016). Su versión es menos elegante y más difícil de refutar, lo que es a la vez su debilidad.
 
-Finalmente, la cliodinámica estructural-demográfica ofrece una lectura endógena: la concentración genera sobreproducción de élites y presión popular, que elevan la probabilidad de crisis violentas, las cuales nivelan. En ese marco los jinetes no caen del cielo; son en parte producto de la desigualdad previa. Ello introduce un problema de identificación: si la desigualdad alta aumenta la probabilidad de revolución o colapso, y los valores extremos tienden además a regresar hacia la media, la asociación entre choque y caída posterior mezcla el efecto del choque con la dinámica previa.
+Finalmente, la cliodinámica estructural-demográfica ofrece una lectura endógena: la concentración genera sobreproducción de élites y presión popular, que elevan la probabilidad de crisis violentas, las cuales nivelan. En ese marco los jinetes no caen del cielo; son en parte producto de la desigualdad previa. Eso complica mucho atribuir la caída al choque. Supón que las revoluciones estallan cuando la desigualdad está en su máximo. Después de un máximo, lo más probable es que venga algo menos extremo, haya revolución o no, igual que después del día más caluroso del año suele venir uno más fresco (se llama regresión a la media). Si mides antes y después, le anotarás a la revolución una caída que en parte ya venía.
 
 ### Frontera: cómo se contrasta una tesis de necesidad
 
@@ -132,7 +132,7 @@ La frontera empírica está en los datos. La expansión de registros tributarios
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C118](../../assets/diagramas/clases/C118-ejemplo.svg)
+![Panel ficticio de 40 periodos: con umbral de 10 puntos de Gini, 7 de 8 nivelaciones tuvieron choque; con umbral de 4 puntos, 12 de 18](../../assets/diagramas/clases/C118-ejemplo.svg)
 
 Supón un panel **ficticio** de 40 períodos de 25 años. Para cada uno se ha codificado si hubo un choque calificado (alguno de los cuatro jinetes) y cuántos puntos cayó el Gini del ingreso. Los conteos son estos:
 
@@ -171,7 +171,7 @@ $$
 P(Y_{10}\mid X)=\frac{7}{18}\approx 0{,}389,
 $$
 
-es decir, la mayoría de los períodos con catástrofe **no** produjo una gran nivelación. Una galería de episodios célebres seleccionados porque nivelaron deja esta cifra invisible. La razón de riesgos respecto de los períodos sin choque es
+es decir, la mayoría de los períodos con catástrofe **no** produjo una gran nivelación. Una galería de episodios célebres seleccionados porque nivelaron deja esta cifra invisible. Y aun así los choques importan. Sin choque, nivelaron mucho 1 de 22 períodos; con choque, 7 de 18. Dividir la segunda frecuencia por la primera da la razón de riesgos, es decir, cuántas veces más probable es la gran nivelación cuando hay choque:
 
 $$
 \frac{7/18}{1/22}\approx 8{,}56.
@@ -183,7 +183,9 @@ $$
 P(K\ge 7)=\frac{\binom{18}{7}\binom{22}{1}+\binom{18}{8}\binom{22}{0}}{\binom{40}{8}}=\frac{700\,128+43\,758}{76\,904\,685}\approx 0{,}0097.
 $$
 
-La asociación es difícil de atribuir al azar bajo intercambiabilidad de los períodos. Ese supuesto es fuerte: los períodos contiguos están correlacionados, y la simulación de la práctica permite aflojarlo.
+La fórmula dice menos de lo que asusta. Imagina 40 bolitas en una bolsa, 18 naranjas (periodos con choque) y 22 grises, y saca 8 a ciegas (las 8 grandes nivelaciones). La distribución hipergeométrica cuenta con qué frecuencia te salen 7 u 8 naranjas por pura suerte: el denominador es la cantidad de maneras de sacar 8 bolitas cualesquiera, el numerador es la cantidad de maneras de sacar 7 u 8 naranjas, y $\binom{40}{8}$ se lee «de cuántas formas puedo elegir 8 entre 40». Sale alrededor de 1 vez en 100, así que la asociación es difícil de atribuir al azar.
+
+Eso vale si los periodos son intercambiables, como bolitas que no saben nada unas de otras. Ese supuesto es fuerte: los períodos contiguos están correlacionados, y la simulación de la práctica permite aflojarlo.
 
 **Paso 6. Dictamen.** Tres frases, todas verdaderas respecto de este panel: los choques se asocian con una probabilidad mucho mayor de gran nivelación; la mayoría de los choques no produce una gran nivelación; la proporción de nivelaciones «no catastróficas» pasa de uno de cada ocho a uno de cada tres según el umbral. Un resumen que incluya solo la primera sería correcto y engañoso.
 
@@ -237,17 +239,15 @@ La segunda parte es la advertencia inferencial. En estas series los choques se g
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que algunas de las mayores compresiones documentadas de la concentración del ingreso o la riqueza están asociadas a catástrofes: el período de las dos guerras mundiales en varios países beligerantes, ciertas revoluciones con expropiación masiva y la Europa posterior a la peste del siglo XIV en las regiones con fuentes. También sostiene que la tendencia de largo plazo en tiempos de estabilidad no ha sido espontáneamente igualadora; la versión optimista de la curva de Kuznets no sobrevive a las series disponibles.
+Hay una parte de la tesis que está bien plantada. Algunas de las mayores caídas documentadas de la concentración del ingreso o de la riqueza vinieron con catástrofes: las dos guerras mundiales en varios países beligerantes, ciertas revoluciones con expropiación masiva, la Europa posterior a la peste del siglo XIV en las regiones que tienen fuentes. Y también parece firme el reverso: en tiempos estables, la desigualdad no ha tendido a corregirse sola. La versión optimista de la curva de Kuznets no sobrevive a las series disponibles.
 
-**Sostiene de modo moderado** los mecanismos. La destrucción y desvalorización de activos en la primera mitad del siglo XX y el vínculo entre movilización bélica e imposición progresiva tienen evidencia razonable. La magnitud atribuible a cada palanca es mucho menos segura, porque operaron a la vez.
+Sobre *por qué* nivelaron sabemos menos. Hay evidencia razonable de que la destrucción y desvalorización de activos pesó en la primera mitad del siglo XX, y de que la movilización bélica facilitó gravar a los ricos. Lo difícil es repartir el mérito entre esas palancas, porque actuaron al mismo tiempo, sobre los mismos países.
 
-**Está en disputa** la cláusula de exclusividad: que sin alguno de los cuatro jinetes, o sin su amenaza, no haya nivelación sustancial. Depende del umbral, de la ventana y de cómo se cuente «la amenaza». Este último término es peligroso: si la sombra de una revolución posible cuenta como revolución, casi ninguna reforma queda fuera de la tesis y la proposición pierde contenido empírico.
+La discusión de verdad está en la palabra «solo». Que sin alguno de los cuatro jinetes, o sin su amenaza, no haya nivelación sustancial depende de dónde pongas el umbral, cuán ancha sea la ventana y qué aceptes como amenaza. Este último término merece vigilancia, porque si la sombra de una revolución posible cuenta como revolución, casi ninguna reforma queda fuera y la tesis deja de prohibir algo. También se discute el contraejemplo más citado: que el Gini de encuestas cayó en América Latina después de 2000 está bien documentado, pero cuánto cayó la parte alta, una vez que se suman registros tributarios y utilidades retenidas en las empresas, se sabe bastante peor.
 
-**Está en disputa también** la medición latinoamericana reciente. La caída del Gini de encuestas después de 2000 es un hecho bien documentado; su magnitud en la parte alta de la distribución, cuando se incorporan registros tributarios y utilidades retenidas, no lo es en igual grado.
+Y hay dos lecturas que conviene no sacar de aquí. Nada de esto convierte a la violencia en una herramienta recomendable de redistribución: muchas guerras, colapsos y epidemias no nivelaron, varias nivelaciones se revirtieron en una o dos generaciones y en muchas la mayoría quedó peor en términos absolutos. Tampoco se sigue que la política ordinaria sea impotente, porque por vías pacíficas ha habido mejoras enormes en pobreza, mortalidad infantil y escolarización, que pueden importarle más a la parte baja que el Gini.
 
-**No sostiene** que la violencia sea un instrumento recomendable de redistribución. Muchas guerras, colapsos y epidemias no nivelaron, varias nivelaciones se revirtieron en una o dos generaciones y en muchas la mayoría quedó peor en términos absolutos. Tampoco sostiene que la política ordinaria sea impotente: la evidencia sobre pobreza, mortalidad infantil o escolarización muestra mejoras enormes en las condiciones de la parte baja por vías pacíficas, y esas mejoras pueden importar más que el Gini.
-
-El dictamen: recomendable la tesis de magnitud («las mayores compresiones conocidas tienden a ser catastróficas»), no demostrada la tesis de necesidad y falsa como está la lectura de suficiencia.
+Puesto en forma de dictamen: la tesis de magnitud («las mayores compresiones conocidas tienden a ser catastróficas») es recomendable, la de necesidad no está demostrada y la lectura de suficiencia («con catástrofe hay nivelación») es falsa tal como está.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -259,7 +259,7 @@ Para un trabajo de investigación desde Chile, tres tareas son productivas: reco
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en grupos): la búsqueda de casos negativos.** El grupo se divide en dos equipos. El equipo A defiende la tesis de necesidad y debe escribir, antes de buscar ningún caso, su definición de nivelación sustancial, su definición de cada jinete y su ventana de atribución. El equipo B recibe esas reglas y tiene una hora para proponer, con fuente, tres candidatos a nivelación sin jinete y tres catástrofes calificadas sin nivelación. El equipo A puede rechazar un candidato solo invocando las reglas que escribió; si necesita una regla nueva, debe registrarla como modificación post hoc. El producto final es un dictamen conjunto de dos páginas con la lista de casos, las modificaciones introducidas y una valoración de cuánto contenido empírico conserva la tesis.
+**Taller: la búsqueda de casos negativos.** Vas a jugar en dos turnos contra ti. En el primero eres quien defiende la tesis de necesidad: antes de buscar ningún caso, escribe tu definición de nivelación sustancial, tu definición de cada jinete y tu ventana de atribución (cuántos años antes o después puede estar la catástrofe). Cierra esa hoja. En el segundo eres quien quiere derribarla: busca, con fuente, tres candidatos a nivelación sin jinete y tres catástrofes calificadas sin nivelación. Puedes descartar un candidato solo invocando las reglas que escribiste; si necesitas una regla nueva, anótala como modificación *post hoc*, es decir, inventada después de ver el caso. Si lo haces con otras personas, un equipo puede defender y el otro atacar. El producto final es un dictamen de dos páginas con la lista de casos, las modificaciones introducidas y una valoración de cuánto contenido empírico conserva la tesis.
 
 **Ejercicio 1 (básico).** En una muestra, 9 de 10 grandes nivelaciones tuvieron choque y 85 % de todos los períodos tuvieron choque. ¿Qué concluyes sobre la asociación?
 
@@ -322,7 +322,7 @@ La amenaza debe medirse con información anterior a la reforma e independiente d
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito:
+Alguien en la sobremesa suelta: «la historia demuestra que solo una guerra baja la desigualdad». Comprueba si ya tienes con qué contestarle, escribiendo tu respuesta a cada una:
 
 1. ¿Qué diferencia lógica hay entre la tesis de magnitud y la tesis de exclusividad, y qué evidencia refuta cada una?
 2. ¿Por qué hace falta la tasa base de choques para interpretar $P(X\mid Y)$?

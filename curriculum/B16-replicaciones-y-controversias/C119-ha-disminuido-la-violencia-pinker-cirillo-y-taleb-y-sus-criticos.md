@@ -11,7 +11,7 @@
 > **Bloque:** [B16 · Replicaciones y controversias](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `DEBATIDA` — el descenso del homicidio en Europa occidental a lo largo de siglos tiene apoyo sólido, mientras que la existencia de una tendencia descendente en el riesgo de guerras muy grandes no puede establecerse con las series disponibles.
 
-![Mapa de la clase C119](../../assets/diagramas/clases/C119.svg)
+![Cuatro afirmaciones distintas se esconden bajo «la violencia ha disminuido», cada una con sus fuentes y con un grado de apoyo diferente](../../assets/diagramas/clases/C119.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -27,7 +27,7 @@
 
 Sitúate en el papel de árbitro de una sola figura. El eje horizontal va de comienzos del siglo XIX a comienzos del XXI. El eje vertical muestra muertes en guerras interestatales. Hay muchas barras pequeñas, algunas medianas, dos colosales en la primera mitad del siglo XX y, después de 1945, un tramo de varias décadas sin nada comparable. El autor del manuscrito escribe bajo la figura: «el sistema internacional se ha vuelto estructuralmente más pacífico».
 
-La figura parece decirlo. Pero considera un experimento mental. Toma las mismas barras y permúta sus fechas al azar. En algunas permutaciones las dos guerras gigantes quedarán en el siglo XIX y la figura sugerirá un siglo XX sorprendentemente tranquilo; en otras quedarán separadas por cien años. **Si la impresión de tendencia depende de dónde caen dos observaciones, el tamaño muestral relevante para la afirmación es mucho más parecido a dos que al número de guerras.**
+La figura parece decirlo. Pero considera un experimento mental. Toma las mismas barras y permuta sus fechas al azar. En algunas permutaciones las dos guerras gigantes quedarán en el siglo XIX y la figura sugerirá un siglo XX sorprendentemente tranquilo; en otras quedarán separadas por cien años. **Si la impresión de tendencia depende de dónde caen dos observaciones, el tamaño muestral relevante para la afirmación es mucho más parecido a dos que al número de guerras.**
 
 Esta es la intuición que Aaron Clauset convirtió en un análisis formal. Con 95 guerras interestatales entre 1823 y 2003, ajustó modelos en los que el inicio y la severidad de las guerras siguen procesos sin cambio de régimen y preguntó con qué frecuencia esos modelos producen largas paces como la posterior a 1945. Su conclusión es que la paz de posguerra no es estadísticamente inusual bajo esos modelos, y que tendría que prolongarse del orden de otros 100 a 140 años para que pudiera considerarse evidencia sólida de un cambio en el proceso generador (Clauset, 2018).
 
@@ -37,11 +37,11 @@ El manuscrito, por tanto, no puede publicarse con esa frase. Tampoco con la fras
 
 ## 🎯 Propósito
 
-En 2011 el psicólogo Steven Pinker publicó *The Better Angels of Our Nature*, un libro de unas ochocientas páginas cuya tesis central es que la violencia, en casi todas sus formas y medida en relación con la población, ha disminuido de manera profunda a escalas de milenios, siglos y décadas (Pinker, 2011). La réplica más dura desde la estadística vino de Pasquale Cirillo y Nassim Nicholas Taleb: con distribuciones de víctimas de colas extremadamente pesadas, unas décadas sin una guerra gigantesca no informan casi nada sobre el riesgo de que ocurra (Cirillo y Taleb, 2016). Alrededor de ambos polos hay historiadores, criminólogos, politólogos, antropólogos y médicos que discuten denominadores, fuentes, mecanismos y hasta la definición de violencia.
+¿Cuál es esa frase? Para encontrarla hay que entender primero por qué dos personas competentes pueden mirar la misma figura y leer cosas opuestas. De un lado está Steven Pinker, que en *The Better Angels of Our Nature*, un libro de unas ochocientas páginas, defendió que la violencia, en casi todas sus formas y medida en relación con la población, ha disminuido de manera profunda a escala de milenios, de siglos y de décadas (Pinker, 2011). Del otro, Pasquale Cirillo y Nassim Nicholas Taleb contestaron que, cuando unas pocas guerras concentran una parte enorme de los muertos, unas décadas sin una guerra gigantesca no informan casi nada sobre el riesgo de que ocurra (Cirillo y Taleb, 2016). Alrededor discuten historiadores, criminólogos, politólogos, antropólogos y médicos, sobre denominadores, fuentes, mecanismos y hasta sobre qué llamar violencia.
 
-La decisión de investigación que habilita esta clase es **cómo arbitrar una afirmación de tendencia cuando el estadístico está dominado por eventos raros**. Es una situación frecuente en cliodinámica: muertes en guerras, tamaño de epidemias, hambrunas, incumplimientos soberanos. En todas ellas la media muestral puede estar determinada por dos o tres observaciones, la ausencia prolongada del evento extremo es compatible con un riesgo constante y la elección del denominador puede invertir el signo del resultado.
+No vas a necesitar elegir un bando. Vas a aprender a partir la frase «la violencia ha disminuido» en afirmaciones que se pueden revisar una por una, a calcular con una calculadora cuán sorprendente es una racha de paz en un mundo donde nada ha cambiado y, después, a hacerle la misma pregunta incómoda al escéptico: ¿habría notado su prueba un cambio de verdad?
 
-Al terminar deberías poder descomponer la frase «la violencia ha disminuido» en proposiciones contrastables por separado, calcular cuán sorprendente es una racha de paz bajo un proceso sin tendencia, explicar qué significa que una media poblacional sea inestable o infinita en un modelo y por qué eso no implica que no se pueda decir nada, y redactar un dictamen que no confunda «no hay evidencia suficiente de tendencia» con «hay evidencia de que no hay tendencia».
+La misma herramienta sirve para epidemias, hambrunas o quiebras de Estados, donde dos o tres episodios pueden decidir el promedio de un siglo. Y te protege de confundir dos frases que suenan casi igual y no lo son: «no hay evidencia suficiente de que haya bajado» y «hay evidencia de que no ha bajado».
 
 ## 📋 Resultados de aprendizaje
 
@@ -59,23 +59,23 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Tasa per cápita.** Es el número de muertes violentas dividido por la población expuesta y por el tiempo. *Definición operacional:* debe declarar numerador (qué muertes), denominador (qué población) y período. *Contraejemplo:* dividir los muertos de una guerra local por la población mundial produce una tasa minúscula para un conflicto que pudo haber matado a una décima parte de una región.
+**Tasa per cápita.** Es contar muertes en proporción a cuánta gente podía morir. Cien homicidios al año son una tragedia enorme en un pueblo de diez mil habitantes y una cifra baja en una ciudad de diez millones, por eso se suele hablar de muertes por 100.000 habitantes y por año. Toda tasa esconde tres decisiones: qué muertes van arriba, qué población va abajo y en qué periodo. Fíjate sobre todo en la de abajo: si divides los muertos de una guerra local por la población mundial, un conflicto que mató a la décima parte de una región aparece minúsculo.
 
-**Distribución de cola pesada.** Es aquella en la que los valores extremos tienen probabilidad no despreciable y aportan gran parte del total. *Definición operacional:* en una ley de potencia con $P(S>s)\propto s^{-\alpha}$ para $s$ grande, la media es finita solo si $\alpha>1$ y la varianza solo si $\alpha>2$. *Contraejemplo:* la estatura humana tiene dispersión, pero ninguna persona puede alterar de modo apreciable la estatura media de un millón.
+**Distribución de cola pesada.** Es una forma de repartirse los tamaños en la que unos pocos casos gigantes se llevan gran parte del total. Contrasta dos experimentos. Mete en un estadio a la persona más alta del mundo: la estatura media ni se mueve. Mete a la persona más rica del mundo: el patrimonio medio se dispara. La estatura tiene cola liviana y la riqueza, pesada, y las guerras se parecen a la riqueza. El modelo típico es la ley de potencia, $P(S>s)\propto s^{-\alpha}$, que dice que la proporción de guerras mayores que un tamaño $s$ cae despacio a medida que $s$ crece. El número $\alpha$ regula cuán despacio: si es 1 o menos, el promedio teórico es infinito, y si es 2 o menos, lo es la varianza (la medida habitual de dispersión).
 
-**Potencia estadística.** Es la probabilidad de que una prueba detecte un efecto de cierto tamaño cuando existe. *Definición operacional:* se calcula simulando datos con el efecto y contando la fracción de rechazos al nivel elegido. *Contraejemplo:* un valor $p$ de 0,40 obtenido con un diseño cuya potencia es 0,10 no es evidencia apreciable de ausencia de efecto.
+**Potencia estadística.** Es la capacidad de una prueba para darse cuenta de algo que sí está ahí. Piensa en un detector de humo que suena en uno de cada diez incendios: que esté callado no te tranquiliza. Se calcula inventando datos en los que el efecto existe y contando cuántas veces la prueba lo encuentra. Por eso un valor $p$ de 0,40 («no significativo») salido de un diseño con potencia 0,10 casi no es evidencia de que no haya efecto.
 
-**Letalidad condicional.** Es la proporción de personas heridas o enfermas en un conflicto que termina muriendo. *Definición operacional:* muertes dividido por bajas totales, o por heridos, con fuente y período declarados. *Contraejemplo:* dos guerras con el mismo número de combatientes heridos pueden diferir mucho en muertes si en una hay antibióticos, transfusiones y evacuación aérea; la diferencia no mide menor disposición a ejercer violencia.
+**Letalidad condicional.** Es la proporción de quienes caen heridos o enfermos en una guerra que termina muriendo. Importa porque puede cambiar sin que cambie la violencia. Imagina dos batallas con la misma cantidad de heridos, una sin antibióticos y otra con antibióticos, transfusiones y evacuación en helicóptero: la segunda tendrá muchos menos muertos, y nadie diría que quienes dispararon eran más pacíficos.
 
-**Violencia directa e indirecta.** La directa comprende muertes causadas por actos violentos; la indirecta, muertes por hambre, enfermedad o colapso de servicios atribuibles al conflicto. *Definición operacional:* la indirecta requiere un contrafactual de mortalidad sin conflicto. *Contraejemplo:* una serie de «muertes en batalla» puede mostrar un valor bajo para una guerra en la que la mayoría de las muertes se produjo lejos de cualquier batalla.
+**Violencia directa e indirecta.** Muerte directa es la que causa el acto violento: la bala, la bomba. Muerte indirecta es la de quien muere de hambre, de disentería o por un hospital que dejó de funcionar a causa del conflicto. La segunda es mucho más difícil de contar, porque exige estimar cuánta gente habría muerto igual sin guerra. Cuando leas «muertes en batalla», recuerda que hay guerras en las que la mayoría murió lejos de cualquier batalla.
 
-**Proceso estacionario.** Es un proceso cuyas propiedades probabilísticas no cambian con el tiempo. *Definición operacional:* la tasa de inicio y la distribución de severidad son las mismas en todas las ventanas, de modo que las diferencias observadas son fluctuación. *Contraejemplo:* la mortalidad por viruela en el siglo XX no es estacionaria: la vacunación y la erradicación cambiaron el proceso, y ninguna apelación a la fluctuación explica su desaparición.
+**Proceso estacionario.** Es uno cuyas reglas no cambian con el tiempo, aunque sus resultados suban y bajen. Un dado honesto es estacionario: puedes pasar veinte tiros sin un seis y el dado sigue siendo el mismo. La pregunta de esta clase es si la paz posterior a 1945 se parece a esos veinte tiros o a haber cambiado de dado. Para ver un caso claro de lo segundo, piensa en la viruela: se vacunó, se erradicó y ninguna racha de suerte explica que haya desaparecido.
 
 ## 📖 Desarrollo
 
 ### Origen intelectual: de Richardson a Pinker
 
-La pregunta cuantitativa por la guerra tiene un fundador claro. Lewis Fry Richardson, físico, meteorólogo y cuáquero, reunió durante años un catálogo de conflictos letales y lo analizó en una obra publicada póstumamente, *Statistics of Deadly Quarrels* (Richardson, 1960). Dos de sus hallazgos estructuran todavía el debate: que los inicios de guerra se parecen bastante a un proceso de Poisson, sin periodicidad evidente, y que los tamaños de las guerras siguen una distribución extraordinariamente asimétrica, aproximable por una ley de potencia.
+La pregunta cuantitativa por la guerra tiene un fundador claro. Lewis Fry Richardson, físico, meteorólogo y cuáquero, reunió durante años un catálogo de conflictos letales y lo analizó en una obra publicada póstumamente, *Statistics of Deadly Quarrels* (Richardson, 1960). Dos de sus hallazgos estructuran todavía el debate: que los inicios de guerra se parecen bastante a un proceso de Poisson (así se llama a lo que ocurre sin calendario ni memoria, como los rayos sobre una ciudad: hay una frecuencia media, pero que acabe de caer uno no adelanta ni atrasa el siguiente), y que los tamaños de las guerras siguen una distribución extraordinariamente asimétrica, aproximable por una ley de potencia.
 
 Por otro camino, la historia del delito había acumulado evidencia de que las tasas de homicidio en varias regiones de Europa occidental cayeron en más de un orden de magnitud entre la baja Edad Media y el siglo XX. La síntesis de Manuel Eisner es la referencia habitual: con estimaciones derivadas de registros judiciales y luego de estadísticas vitales, describe niveles que pasan del orden de decenas por 100.000 habitantes a alrededor de uno o poco más, con cronologías distintas según la región (Eisner, 2003). La interpretación dialoga con la idea de «proceso de civilización» de Norbert Elias.
 
@@ -87,35 +87,37 @@ El primer trabajo de un árbitro es desagregar. Bajo «la violencia ha disminuid
 
 Cada una tiene fuentes, denominadores y modos de fallar distintos. Puede aceptarse B y D y suspender el juicio sobre C. Puede aceptarse A para ciertas muestras y rechazar su generalización. Buena parte de la polémica pública consistió en usar la solidez de B o D para transferir credibilidad a C, o la debilidad de C para sembrar dudas sobre B.
 
-El diagrama siguiente muestra la ruta de decisión para arbitrar una serie concreta.
+Cuando te pongan delante una serie concreta, la ruta es siempre parecida: primero preguntas de qué violencia habla, luego de dónde salen sus datos y, solo si depende de unos pocos eventos enormes, simulas qué se vería en un mundo sin cambios. El diagrama la dibuja.
 
 ```mermaid
 flowchart TD
-    A[Afirmacion: la violencia bajo] --> B{Que violencia}
+    A["Afirmación: la violencia bajó"] --> B{"¿Qué violencia?"}
     B -->|Homicidio| C[Registros judiciales y vitales]
-    B -->|Guerra| D[Catalogos de conflictos]
-    B -->|Sociedades sin Estado| E[Arqueologia y etnografia]
-    C --> F{Cambiaron definicion o cobertura}
-    E --> G{La muestra representa algo}
-    D --> H{El estadistico depende de eventos extremos}
-    H -->|Si| I[Simular proceso estacionario]
-    I --> J{La racha es inusual}
+    B -->|Guerra| D[Catálogos de conflictos]
+    B -->|Sociedades sin Estado| E[Arqueología y etnografía]
+    C --> F{"¿Cambiaron definición o cobertura?"}
+    E --> G{"¿La muestra representa algo?"}
+    D --> H{"¿El estadístico depende de eventos extremos?"}
+    H -->|Sí| I[Simular proceso estacionario]
+    I --> J{"¿La racha es inusual?"}
     J -->|No| K[No se establece tendencia]
-    J -->|Si| L[Evidencia de cambio: buscar mecanismo]
+    J -->|Sí| L["Evidencia de cambio: buscar mecanismo"]
     K --> M[Reportar potencia de la prueba]
-    F --> N[Tendencia condicionada a la medicion]
+    F --> N[Tendencia condicionada a la medición]
     G --> N
 ```
 
 ### La crítica estadística: colas, sombras y rachas
 
-Cirillo y Taleb trabajan con un catálogo de conflictos armados que abarca cerca de dos milenios, ajustado por población y con atención a la incertidumbre de las cifras antiguas. Su argumento tiene tres pasos. Primero, la distribución de víctimas es de cola tan pesada que las estimaciones ingenuas del índice de cola caen por debajo de uno, la región en que una ley de potencia no acotada tendría media infinita. Segundo, como las víctimas no pueden superar la población mundial, la distribución verdadera está acotada y su media existe; proponen transformar la variable a una escala no acotada, aplicar teoría de valores extremos allí y volver, obteniendo lo que llaman una *media sombra*, considerablemente mayor que la media muestral. Tercero, examinan los tiempos entre eventos extremos y concluyen que no puede afirmarse ninguna tendencia clara (Cirillo y Taleb, 2016).
+El argumento más técnico de la polémica se puede contar sin fórmulas. Supón que una guerra de cada cien mata a cincuenta millones de personas y las otras noventa y nueve, a cien mil. El promedio verdadero ronda las 600.000 muertes por guerra. Pero si miras cincuenta guerras seguidas, lo más probable es que no te haya tocado ninguna gigante, y calcularás un promedio de 100.000: seis veces menos. Con esa imagen en la cabeza se entiende lo que sigue.
+
+Cirillo y Taleb trabajan con un catálogo de conflictos armados que abarca cerca de dos milenios, ajustado por población y con atención a la incertidumbre de las cifras antiguas. Su argumento tiene tres pasos. Primero, la distribución de víctimas es de cola tan pesada que las estimaciones ingenuas del índice de cola (el $\alpha$ de la ley de potencia) caen por debajo de uno, la región en que una ley de potencia no acotada tendría media infinita. Segundo, como las víctimas no pueden superar la población mundial, la distribución verdadera está acotada y su media existe; proponen transformar la variable a una escala no acotada, aplicar teoría de valores extremos allí y volver, obteniendo lo que llaman una *media sombra*, considerablemente mayor que la media muestral. Tercero, examinan los tiempos entre eventos extremos y concluyen que no puede afirmarse ninguna tendencia clara (Cirillo y Taleb, 2016).
 
 La implicación es severa. Si la media poblacional es mucho mayor que la observada en ventanas típicas, **la mayoría de las ventanas históricas parecerán más pacíficas que el proceso que las genera**. Un observador situado en 1910, mirando hacia atrás, habría tenido razones estadísticas ingenuas para el optimismo.
 
-Conviene, sin embargo, presentar la defensa. Que un proceso estacionario *pueda* producir la paz posterior a 1945 no demuestra que la *haya* producido. Los partidarios de un cambio pueden aportar información que no está en la serie de tamaños: armas nucleares, caída de las conquistas territoriales reconocidas, tratados, densidad comercial. En términos bayesianos, la serie mueve poco la creencia y la evidencia sobre mecanismos puede moverla más. El desacuerdo se traslada entonces a la calidad de esa evidencia causal, que es un terreno más productivo que la contemplación de la curva.
+Conviene, sin embargo, presentar la defensa. Que un proceso estacionario *pueda* producir la paz posterior a 1945 no demuestra que la *haya* producido. Los partidarios de un cambio pueden aportar información que no está en la serie de tamaños: armas nucleares, caída de las conquistas territoriales reconocidas, tratados, densidad comercial. Dicho en términos bayesianos, es decir, pensando en cuánto debería cambiar lo que ya creías al ver un dato nuevo: la serie de muertos mueve poco la creencia y la evidencia sobre mecanismos puede moverla más. El desacuerdo se traslada entonces a la calidad de esa evidencia causal, que es un terreno más productivo que la contemplación de la curva.
 
-Hay también cautelas internas a la crítica. Ajustar leyes de potencia es notoriamente delicado: la elección del umbral inferior cambia el exponente, y distribuciones alternativas, como la log-normal, pueden ajustar tan bien o mejor en el rango observado. El protocolo de referencia exige estimar por máxima verosimilitud, evaluar la bondad del ajuste y comparar con rivales (Clauset et al., 2009). La tesis de la cola pesada es robusta a muchas de esas decisiones; un valor puntual de $\alpha$ no lo es.
+Hay también cautelas internas a la crítica. Ajustar leyes de potencia es notoriamente delicado: la elección del umbral inferior cambia el exponente, y distribuciones alternativas, como la log-normal, pueden ajustar tan bien o mejor en el rango observado. El protocolo de referencia exige estimar por máxima verosimilitud (escoger el exponente que hace más probables los datos observados), evaluar la bondad del ajuste y comparar con rivales (Clauset et al., 2009). La tesis de la cola pesada es robusta a muchas de esas decisiones; un valor puntual de $\alpha$ no lo es.
 
 ### Medición: denominadores, medicina y selección de muestras
 
@@ -133,17 +135,19 @@ Hay, además, una disputa conceptual. Encarcelamiento masivo, coerción creíble
 
 ### Frontera: qué podría decidir la cuestión
 
-Puesto que la serie de grandes guerras acumulará información con exasperante lentitud —y nadie desea que la acumule—, el progreso vendrá de otros lugares. Primero, de **eventos intermedios**: crisis militarizadas, escaladas, incidentes entre potencias nucleares, mucho más frecuentes que las guerras totales. Un mecanismo pacificador debería verse en la probabilidad de escalamiento condicional a una crisis. Segundo, de **variación transversal en el mecanismo**: díadas con y sin el factor propuesto, con diseños que atiendan a la selección. Tercero, de **modelos con cambio de régimen** estimados de manera bayesiana y con verificación de recuperación de parámetros: antes de aplicar un detector de quiebres a la historia, hay que saber con qué frecuencia encuentra quiebres inexistentes. Cuarto, de **series subnacionales de homicidio** con denominadores y definiciones estables, donde sí hay potencia estadística y donde los mecanismos estatales pueden contrastarse.
+Puesto que la serie de grandes guerras acumulará información con exasperante lentitud —y nadie desea que la acumule—, el progreso vendrá de otros lugares. Primero, de **eventos intermedios**: crisis militarizadas, escaladas, incidentes entre potencias nucleares, mucho más frecuentes que las guerras totales. Un mecanismo pacificador debería verse en la probabilidad de escalamiento condicional a una crisis. Segundo, de **variación transversal en el mecanismo**: comparar díadas (parejas de países) que tienen el factor propuesto, por ejemplo mucho comercio entre sí, con parejas parecidas que no lo tienen, con diseños que atiendan a la selección. Tercero, de **modelos con cambio de régimen** estimados de manera bayesiana y con verificación de recuperación de parámetros: antes de aplicar un detector de quiebres a la historia, hay que saber con qué frecuencia encuentra quiebres inexistentes. Cuarto, de **series subnacionales de homicidio** con denominadores y definiciones estables, donde sí hay potencia estadística y donde los mecanismos estatales pueden contrastarse.
 
 Para la cliodinámica hay una lección adicional. Los modelos estructural-demográficos predicen oscilaciones de la violencia política interna en escalas de décadas a siglos. Una tendencia secular descendente y un ciclo superpuesto son compatibles, y una ventana que empieza en un pico del ciclo y termina en un valle fabricará un declive. Todo manuscrito de tendencia debería mostrar qué ocurre con su pendiente al mover la fecha inicial.
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C119](../../assets/diagramas/clases/C119-ejemplo.svg)
+![Modelo ficticio sin ninguna tendencia: aun así, cerca de una de cada tres ventanas de 75 años pasa sin ninguna guerra gigante](../../assets/diagramas/clases/C119-ejemplo.svg)
+
+Toda la cuenta usa una sola fórmula, así que conviene verla antes. Si algo ocurre sin memoria y, en promedio, $m$ veces en el plazo que miras, la probabilidad de que no ocurra ni una vez es $e^{-m}$, donde $e\approx 2{,}718$ (la tecla $e^x$ de tu calculadora). Si esperas una guerra gigante en ese plazo, te salvas con probabilidad $e^{-1}\approx 37\,\%$; si esperas tres, con $e^{-3}\approx 5\,\%$. Para los pasos que siguen solo tienes que averiguar, cada vez, cuánto vale $m$.
 
 Construyamos un sistema internacional **ficticio** con un modelo didáctico que no debe atribuirse a ninguno de los autores citados. Las guerras comienzan según un proceso de Poisson con tasa de $\lambda=0{,}5$ por año. Cada guerra, independientemente de las demás, alcanza o supera los 5 millones de muertos con probabilidad $q=0{,}03$. Nada cambia nunca: el proceso es estacionario por construcción.
 
-**Paso 1. Tasa de guerras gigantes.** Por la propiedad de adelgazamiento del proceso de Poisson, las guerras gigantes forman a su vez un proceso de Poisson con tasa
+**Paso 1. Tasa de guerras gigantes.** Si empieza una guerra cada dos años y solo 3 de cada 100 son gigantes, entonces las gigantes llegan a un ritmo de 3 % de 0,5 por año (a quedarse con una fracción al azar de los eventos se le llama adelgazar el proceso, y el resultado sigue siendo de Poisson). Así, las guerras gigantes forman a su vez un proceso de Poisson con tasa
 
 $$
 \lambda_g=\lambda q=0{,}5\times 0{,}03=0{,}015 \text{ por año},
@@ -175,7 +179,7 @@ $$
 
 Incluso con **dos siglos de datos y un riesgo verdaderamente reducido a la mitad**, la prueba detectaría el cambio menos de una de cada cuatro veces. Este es el paso que suele faltar en los manuscritos escépticos: la no significación era el resultado más probable también bajo la hipótesis optimista.
 
-**Paso 5. Razón de verosimilitudes.** Para 75 años de paz, la evidencia a favor de la tasa reducida frente a la original es
+**Paso 5. Razón de verosimilitudes.** Si no basta con rechazar o no rechazar, podemos preguntar cuántas veces más probable es lo que vimos en un mundo que en el otro. Para 75 años de paz, la evidencia a favor de la tasa reducida frente a la original es
 
 $$
 \frac{e^{-0{,}0075\cdot 75}}{e^{-0{,}015\cdot 75}}=e^{0{,}5625}\approx 1{,}75.
@@ -235,15 +239,15 @@ Compara ahora con el bloque «frecuencia a la mitad». El porcentaje de siglos q
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** el descenso de largo plazo del homicidio registrado en varias regiones de Europa occidental. Los niveles exactos medievales son inciertos, por problemas de denominador y de registro, pero la magnitud de la caída es grande respecto de esos problemas (Eisner, 2003). Sostiene igualmente la pérdida de legalidad de prácticas como la esclavitud y la tortura judicial, aunque prohibición y desaparición sean cosas distintas.
+De la caída del homicidio registrado en varias regiones de Europa occidental podemos estar bastante seguros, y vale la pena ver por qué. Los niveles medievales exactos son inciertos, hay problemas de denominador y problemas de registro, pero la caída es tan grande que esos errores no alcanzan para borrarla (Eisner, 2003). Con parecida seguridad se puede afirmar que prácticas como la esclavitud y la tortura judicial perdieron su legalidad, teniendo presente que prohibir algo no es hacerlo desaparecer.
 
-**Sostiene de manera moderada** que ciertas medidas de conflicto armado posteriores a la Guerra Fría y de muertes en batalla posteriores a 1945 han estado por debajo de sus máximos del siglo XX durante períodos prolongados. Esto es descriptivo, está afectado por la medicina militar y por la exclusión de muertes indirectas, y se ha visto matizado por repuntes de conflictividad en años recientes.
+Un escalón más abajo está la descripción de la posguerra. Las muertes en batalla después de 1945, y ciertas medidas de conflicto armado después de la Guerra Fría, pasaron largos periodos por debajo de sus máximos del siglo XX. Eso es lo que muestran las series. Antes de leerlo como pacificación hay que descontar la medicina militar, recordar que las muertes indirectas quedan fuera y mirar los repuntes de conflictividad de años recientes.
 
-**Está en disputa** la comparación entre sociedades sin Estado y sociedades estatales. Hay contextos sin Estado con mortalidad violenta muy alta y otros con mortalidad baja; el promedio depende de qué casos entran y de cómo se trata el tamaño de la población.
+La comparación entre sociedades sin Estado y sociedades estatales sigue abierta. Hay contextos sin Estado con mortalidad violenta muy alta y otros con mortalidad baja, así que cualquier promedio depende de qué casos se metieron en la bolsa y de cómo se trató el tamaño de la población.
 
-**No está establecida** una reducción en el riesgo subyacente de guerras interestatales gigantes. Los análisis con modelos de colas pesadas encuentran que las series son compatibles con procesos sin ese cambio (Cirillo y Taleb, 2016; Clauset, 2018). Tampoco está establecida su ausencia: la potencia es baja, y afirmar que «se ha demostrado que nada cambió» excede lo que esos trabajos permiten.
+¿Y la pregunta grande, si ha bajado el riesgo de otra guerra interestatal gigante? No lo sabemos. Los análisis con modelos de colas pesadas encuentran que las series son compatibles con un riesgo que no cambió (Cirillo y Taleb, 2016; Clauset, 2018). Pero esas mismas pruebas tienen poca potencia, de modo que escribir «se ha demostrado que nada cambió» también excede lo que esos trabajos permiten.
 
-**No sostiene** pronósticos tranquilizadores ni apocalípticos para una década determinada, ni autoriza a atribuir el descenso de B a un mecanismo único. Que el homicidio bajara mientras crecían el Estado, el mercado, la alfabetización y muchas otras cosas deja abierta la asignación causal. El dictamen calibrado acepta B y D con reservas menores, pide revisión mayor para A y rechaza la formulación fuerte de C en ambas direcciones.
+De ahí no sale ningún pronóstico para la próxima década, ni tranquilizador ni apocalíptico, y tampoco un culpable único del descenso del homicidio: bajó mientras crecían el Estado, el mercado, la alfabetización y muchas cosas más. Si firmaras el dictamen con las cuatro letras de la clase, aceptarías B y D con reservas menores, pedirías revisión mayor para A y rechazarías la formulación fuerte de C en las dos direcciones.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -257,7 +261,7 @@ Un proyecto viable para estudiantes: construir una serie de homicidio para una p
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): descomponer y arbitrar.** Cada pareja recibe una columna de opinión ficticia de 400 palabras, escrita por el docente, que afirma que «vivimos en la época más segura de la historia». La primera hora se dedica a extraer cada afirmación empírica y clasificarla en A, B, C, D u otra, indicando numerador, denominador, período y fuente que haría falta. La segunda hora se dedica a redactar un dictamen de dos páginas: qué afirmaciones pasan, cuáles requieren revisión, cuáles deben eliminarse, y una reescritura del párrafo inicial de la columna que sea verdadera y siga siendo legible. Se evalúa que la reescritura no sustituya un exceso optimista por uno pesimista.
+**Taller: descomponer y arbitrar.** Busca una columna de opinión, un video o un hilo que defienda que «vivimos en la época más segura de la historia»; si no encuentras uno que te sirva, escribe tú 400 palabras defendiéndolo lo mejor que puedas. Empieza por extraer cada afirmación empírica y clasificarla en A, B, C, D u otra, indicando numerador, denominador, período y fuente que haría falta. Después redacta un dictamen de dos páginas: qué afirmaciones pasan, cuáles requieren revisión, cuáles deben eliminarse, y una reescritura del párrafo inicial de la columna que sea verdadera y siga siendo legible. Al releerla, comprueba que no hayas cambiado un exceso optimista por uno pesimista. Si lo haces con otras personas, dale tu reescritura a alguien que piense lo contrario que tú y pregúntale si la firmaría.
 
 **Ejercicio 1 (básico).** Un conflicto mata a 200.000 personas en un país de 4 millones de habitantes, cuando la población mundial es de 2.500 millones. Calcula la mortalidad como porcentaje de la población nacional y como tasa por 100.000 habitantes del mundo. ¿Qué denominador es correcto?
 
@@ -320,7 +324,7 @@ Primero, la fecha parece elegida o encontrada mirando los datos: el valor $p$ de
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde sin consultar la clase:
+Imagina que te invitan a la radio cinco minutos después de Pinker y diez antes de Taleb. Estas son las preguntas que podría hacerte quien conduce; ensaya las respuestas con tus palabras.
 
 1. ¿Cuáles son las cuatro proposiciones que se esconden bajo «la violencia ha disminuido» y cuál está mejor respaldada?
 2. ¿Por qué la media muestral de muertes en guerra tiende a quedar por debajo de la media verdadera en la mayoría de las ventanas históricas?
