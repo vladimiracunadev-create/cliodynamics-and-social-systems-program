@@ -11,7 +11,7 @@
 > **Bloque:** [B04 · Estadística y causalidad](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — los principios de validación temporal y de prevención de fugas están bien establecidos; su aplicación a series históricas cortas deja márgenes amplios de incertidumbre.
 
-![Mapa de la clase C024](../../assets/diagramas/clases/C024.svg)
+![Validación con ventana expansiva: en cada fila el modelo aprende solo con los años anteriores, pronostica el siguiente y el resto permanece tapado.](../../assets/diagramas/clases/C024.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -41,13 +41,11 @@ Ninguna de las cuatro cosas requiere mala fe, y cada una infla el resultado. War
 
 ## 🎯 Propósito
 
-Relee la pregunta del bloque: ¿*anticipa* el precio del trigo los motines de subsistencia? El verbo es anticipar. Hasta ahora hemos medido asociaciones dentro de una muestra ya cerrada, con todos los años a la vista. Anticipar es otra cosa: significa que alguien situado en otoño de 1764, con la información disponible en otoño de 1764 y ninguna otra, habría podido decir algo útil sobre la primavera de 1765.
+Vuelve a mirar la pregunta que organiza todo el bloque: ¿*anticipa* el precio del trigo los motines de subsistencia? El verbo importante es «anticipar». Hasta ahora medimos asociaciones dentro de una muestra ya cerrada, con todos los años a la vista. Anticipar es otra cosa: significa que alguien situado en el otoño de 1764, con la información que había en el otoño de 1764 y ninguna más, habría podido decir algo útil sobre la primavera de 1765. El sistema del caso de apertura no pasa esa prueba, aunque presuma de un 91 %.
 
-Esta clase convierte esa exigencia en procedimiento. Un modelo se evalúa con años que no vio, en el orden en que ocurrieron, contra un adversario sencillo que cualquiera podría haber usado y con una métrica fijada de antemano. Dicho así parece obvio. En la práctica, el futuro se filtra hacia el pasado por una docena de rendijas, desde un promedio calculado con toda la serie hasta una variable que un cronista escribió después de conocer el desenlace, y el resultado son modelos que predicen admirablemente lo que ya sabían.
+Esta clase convierte esa exigencia en un procedimiento. Evalúas el modelo con años que no vio, en el orden en que ocurrieron, frente a un adversario sencillo que cualquiera habría podido usar y con una métrica fijada de antemano. Dicho así parece obvio, pero en la práctica el futuro se filtra hacia el pasado por una docena de rendijas. Puede ser un promedio calculado con toda la serie, o una variable que un cronista escribió cuando ya conocía el desenlace, y el resultado son modelos que «predicen» admirablemente lo que ya sabían.
 
-La decisión de investigación que la clase habilita es: **cómo diseñar la validación de un modelo sobre una serie histórica de manera que su desempeño informado sea una estimación creíble de su capacidad de anticipación**. Al terminar deberías poder describir la persistencia de una serie, construir líneas de base, ejecutar una validación con ventana expansiva, calcular un puntaje de Brier y su habilidad respecto de la climatología, y auditar un artículo en busca de fugas de información.
-
-Es la última de las seis clases de herramientas generales del bloque. Cierra con el documento que se te pide al final de B04: un análisis preregistrado con baseline, validación temporal y sección de amenazas, cuya primera versión escribirás aquí.
+Al terminar podrás describir cuánto se parece cada año al anterior en una serie (su persistencia), construir líneas de base, ejecutar una validación en la que el modelo solo ve el pasado, y calcular un puntaje de Brier, que mide qué tan buenas son unas probabilidades anunciadas. Podrás también auditar un artículo en busca de fugas de información. Es la última de las seis clases de herramientas generales del bloque, y con ella puedes redactar la primera versión del análisis preregistrado, con línea de base, validación temporal y sección de amenazas, que se te pide para dar el bloque por cerrado.
 
 ## 📋 Resultados de aprendizaje
 
@@ -65,17 +63,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Autocorrelación.** Es la correlación de una serie consigo misma desplazada en el tiempo. *Definición operacional:* $\rho_k=\operatorname{corr}(y_t,y_{t-k})$ para el rezago $k$. *Contraejemplo:* que dos años lejanos tengan el mismo precio por coincidencia no es autocorrelación; esta se refiere al parecido sistemático entre observaciones separadas por $k$ períodos a lo largo de la serie.
+**Autocorrelación.** Si el año pasado fue caro, ¿es más probable que este también lo sea? Cuando la respuesta es sí, la serie tiene autocorrelación: se parece a sí misma desplazada en el tiempo. Se mide como $\rho_k=\operatorname{corr}(y_t,y_{t-k})$, la correlación entre cada año y el que está $k$ años antes. No es lo mismo que una coincidencia entre dos años lejanos que tienen el mismo precio: la autocorrelación es un parecido sistemático a lo largo de toda la serie.
 
-**Estacionariedad.** Es la propiedad de que la distribución de la serie no cambie al desplazarse en el tiempo. *Definición operacional:* en su versión débil, media y varianza constantes y autocovarianzas que dependen solo del rezago. *Contraejemplo:* un precio nominal con inflación secular no es estacionario; su media en 1790 no es su media en 1710.
+**Estacionariedad.** Una serie es estacionaria cuando su comportamiento no depende del momento en que la mires: oscila alrededor de un mismo nivel, con una amplitud parecida. En su versión débil se pide media y varianza constantes, y que las autocovarianzas dependan solo del rezago. Un precio nominal con inflación secular no lo es, porque su media de 1790 no es la de 1710. Importa porque muchas herramientas suponen estacionariedad sin decirlo.
 
-**Línea de base.** Es un método de pronóstico deliberadamente simple contra el cual se mide cualquier otro. *Definición operacional:* la persistencia pronostica el último valor observado; la climatología pronostica la frecuencia o la media histórica conocida hasta la fecha. *Contraejemplo:* comparar un modelo con el lanzamiento de una moneda, cuando el evento ocurre uno de cada diez años, es elegir un adversario inválido.
+**Línea de base.** Antes de aplaudir un modelo, ¿contra qué lo comparas? La línea de base es un método de pronóstico deliberadamente simple que sirve de vara de medir. La persistencia pronostica el último valor observado («mañana como hoy»); la climatología pronostica la frecuencia o la media histórica conocida hasta la fecha. Comparar un modelo con una moneda al aire cuando el evento ocurre uno de cada diez años es elegir un adversario inválido, porque casi cualquier cosa lo supera.
 
-**Validación con origen móvil.** Es la evaluación en la que cada pronóstico se produce usando solo información anterior a la fecha pronosticada, y la fecha de corte avanza. *Definición operacional:* para cada $t$ del tramo de prueba se ajusta con $1,\dots,t-1$ (ventana expansiva) o con los últimos $w$ períodos (ventana móvil) y se pronostica $t$. *Contraejemplo:* partir la serie una vez al azar no es validación con origen móvil, aunque haya un conjunto llamado «prueba».
+**Validación con origen móvil.** Es una evaluación que imita al pronosticador real: para cada año de prueba, ajustas el modelo solo con lo anterior, pronosticas ese año y avanzas el punto de corte. Se puede ajustar con todo lo anterior (ventana expansiva) o con los últimos $w$ períodos (ventana móvil). Partir la serie una vez al azar no cuenta, aunque haya un conjunto llamado «prueba».
 
-**Fuga de información.** Es la presencia, en el entrenamiento o en los predictores, de información que no habría estado disponible en el momento del pronóstico. *Definición operacional:* existe al menos una variable, transformación o decisión cuyo valor para el año $t$ cambia si se alteran datos posteriores a $t$. *Contraejemplo:* usar la cosecha de agosto para pronosticar motines de la primavera siguiente no es fuga, si la cosecha era conocida entonces.
+**Fuga de información.** Es cuando algo que no habría estado disponible en el momento del pronóstico se cuela en el entrenamiento o en los predictores. La señal de que existe es que el valor de alguna variable, transformación o decisión para el año $t$ cambia si alteras datos posteriores a $t$. No es fuga, en cambio, usar la cosecha de agosto para pronosticar los motines de la primavera siguiente, si la cosecha ya era conocida entonces.
 
-**Puntaje de habilidad.** Es la mejora relativa de un método respecto de una línea de base en una métrica de error. *Definición operacional:* $1-E_{\text{modelo}}/E_{\text{base}}$, con 0 para un método igual a la base, 1 para uno perfecto y valores negativos para uno peor. *Contraejemplo:* informar solo el error absoluto del modelo no permite saber si es bueno: depende de cuán difícil era la serie.
+**Puntaje de habilidad.** Dice cuánto mejora un método respecto de la línea de base en alguna métrica de error: $1-E_{\text{modelo}}/E_{\text{base}}$. Vale 0 si iguala a la base, 1 si es perfecto y es negativo si es peor. Informar solo el error del modelo no basta, porque no sabes si la serie era fácil o difícil.
 
 ## 📖 Desarrollo
 
@@ -85,11 +83,11 @@ El análisis moderno de series temporales se consolidó alrededor de la idea de 
 
 En paralelo, la meteorología había resuelto el problema de evaluar pronósticos probabilísticos de manera rutinaria, porque recibía el veredicto todos los días. Glenn Brier propuso en 1950 una medida cuadrática del error para probabilidades anunciadas sobre eventos (Brier, 1950). Es la métrica natural para nuestra pregunta, cuyo resultado es un evento: hubo motín o no lo hubo.
 
-La historia cuantitativa llega a esta tradición con una desventaja estructural. El meteorólogo tiene miles de días. Nosotros tenemos, con suerte, unas decenas de episodios. Y el historiador conoce el final antes de empezar, lo que hace de la disciplina temporal algo que hay que imponerse.
+La historia cuantitativa llega a esta tradición con una desventaja estructural. El meteorólogo tiene miles de días. Nosotros tenemos, con suerte, unas decenas de episodios. Y el historiador conoce el final antes de empezar, de modo que respetar el orden del tiempo es algo que tiene que imponerse a sí mismo.
 
 ### La dinámica de una serie
 
-Antes de validar nada, conviene saber qué clase de serie se tiene. El modelo más simple con memoria es el autorregresivo de orden uno:
+Antes de validar nada, conviene saber qué clase de serie se tiene. El modelo más simple con memoria es el autorregresivo de orden uno, que dice que el valor de hoy es una fracción del de ayer más una sorpresa:
 
 $$
 y_t=c+\phi y_{t-1}+u_t,
@@ -111,17 +109,17 @@ La **evaluación con origen móvil** reproduce la situación del pronosticador. 
 
 ```mermaid
 flowchart TD
-    A[Serie completa ordenada en el tiempo] --> B[Reservar tramo final sin mirar]
-    B --> C[Fijar metrica y lineas de base]
-    C --> D[Origen t: usar solo datos hasta t menos 1]
-    D --> E[Calcular transformaciones solo con esos datos]
-    E --> F[Ajustar modelo y lineas de base]
-    F --> G[Pronosticar t y guardar el pronostico]
-    G --> H{Quedan anos}
-    H -->|Si| I[Avanzar el origen un ano]
+    A["Serie completa ordenada en el tiempo"] --> B["Reservar el tramo final sin mirarlo"]
+    B --> C["Fijar la métrica y las líneas de base"]
+    C --> D["Origen t: usar solo datos hasta t menos 1"]
+    D --> E["Calcular las transformaciones solo con esos datos"]
+    E --> F["Ajustar el modelo y las líneas de base"]
+    F --> G["Pronosticar t y guardar el pronóstico"]
+    G --> H{"¿Quedan años?"}
+    H -->|Sí| I["Avanzar el origen un año"]
     I --> D
-    H -->|No| J[Comparar errores y calcular habilidad]
-    J --> K[Informar por episodio y por subperiodo]
+    H -->|No| J["Comparar errores y calcular la habilidad"]
+    J --> K["Informar por episodio y por subperíodo"]
 ```
 
 El recuadro que más se olvida es el quinto. Medias, desviaciones, umbrales de «año caro», imputaciones y selección de variables deben recalcularse **dentro** de cada origen, con lo conocido hasta entonces.
@@ -154,7 +152,7 @@ descuenta esa facilidad. Y conviene acompañarla de una tabla de calibración: d
 
 ### Catálogo de fugas
 
-Para material histórico, las fugas más frecuentes son siete.
+Para material histórico, las fugas más frecuentes son siete. Léelas como una lista de control: cada una es una pregunta que le harás a tu propio trabajo.
 
 1. **Fuga por transformación.** Normalizar, quitar tendencia o fijar umbrales con la serie completa.
 2. **Fuga por calendario.** Usar un predictor «anual» cuyo valor se determinó en parte después del evento, como el precio máximo o el promedio del año.
@@ -164,7 +162,7 @@ Para material histórico, las fugas más frecuentes son siete.
 6. **Fuga por selección de muestra.** Incluir solo polidades o villas que sobrevivieron, o que llegaron a tener archivo, condiciona por el futuro.
 7. **Fuga por iteración.** Evaluar en el tramo de prueba, no gustar del resultado, cambiar el modelo y volver a evaluar. A la quinta vuelta, el tramo de prueba es tramo de entrenamiento.
 
-Para cada predictor se puede aplicar una prueba simple: *¿qué persona, en qué fecha, podría haber escrito este número en un papel?* Si no hay respuesta, hay fuga.
+Para cada predictor puedes aplicar una prueba simple: *¿qué persona, en qué fecha, podría haber escrito este número en un papel?* Si no hay respuesta, hay fuga.
 
 ### Anticipación y causalidad de Granger
 
@@ -174,13 +172,13 @@ No es causalidad en el sentido de intervención. Si los comerciantes acaparan po
 
 ### Pocos episodios, mucha varianza
 
-Una última dificultad, propia de nuestro material. Aunque la serie tenga ochenta años de prueba, si contiene cuatro episodios de protesta, el desempeño medido depende enormemente de cómo le fue al modelo en esos cuatro años. Un solo acierto puede llevar la habilidad de negativa a muy positiva.
+Queda una última dificultad, propia de nuestro material. Aunque la serie tenga ochenta años de prueba, si contiene cuatro episodios de protesta, el desempeño medido depende enormemente de cómo le fue al modelo en esos cuatro años. Un solo acierto puede llevar la habilidad de negativa a muy positiva.
 
 Por eso el informe de validación histórica debe incluir tres cosas que en otros campos serían opcionales: el número de eventos positivos en el tramo de prueba, la habilidad recalculada dejando fuera cada episodio y la lista de pronósticos individuales, año por año. Con pocos eventos, la tabla completa cabe en media página y es más informativa que cualquier resumen.
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C024](../../assets/diagramas/clases/C024-ejemplo.svg)
+![Seis pronósticos probabilísticos de motín comparados con la base de 0,30: la habilidad de Brier es 0,29 y cae a -0,01 al quitar el año 3.](../../assets/diagramas/clases/C024-ejemplo.svg)
 
 Un modelo **ficticio** ha producido, con origen móvil, probabilidades de motín para seis años de prueba en Trigales, usando en cada caso solo el precio de otoño y la información anterior. La línea de base es la frecuencia climatológica, que en el tramo de entrenamiento era 0,30.
 
@@ -282,17 +280,13 @@ Tres extensiones. Sube $k$ de 2 a 10 y observa cómo cambian ambas evaluaciones.
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que el desempeño dentro de muestra, y el obtenido con particiones que permiten usar información futura, puede exagerar de manera drástica la capacidad de anticipación. Es demostrable por simulación y está documentado en literaturas aplicadas.
+Lo que mejor sabemos es de método. El desempeño dentro de muestra, y el que se obtiene con particiones que dejan usar información futura, puede exagerar de manera drástica la capacidad de anticipar; eso se demuestra por simulación y está documentado en varias literaturas aplicadas. De ahí sale una regla que no admite excepciones: todo desempeño predictivo se informa frente a una línea de base simple y diciendo cuántos eventos se evaluaron.
 
-**Sostiene con firmeza** que todo desempeño predictivo debe informarse respecto de una línea de base simple y con el número de eventos evaluados.
+Con algo menos de firmeza podemos decir que la significación estadística de una variable es una mala guía de su valor predictivo. El trabajo de Ward, Greenhill y Bakke lo muestra con modelos influyentes de guerra civil, aunque el tamaño de la brecha depende del problema.
 
-**Sostiene moderadamente** que la significación estadística de una variable es mala guía de su valor predictivo. El trabajo de Ward, Greenhill y Bakke lo muestra con modelos influyentes de guerra civil; la magnitud de la brecha depende del problema.
+Donde hay discusión es en cuánto vale la predicción fuera de muestra para juzgar explicaciones históricas. Una posición sostiene que una teoría que no anticipa nada no ha mostrado que entienda el fenómeno. Otra responde que muchos mecanismos verdaderos operan sobre sucesos tan contingentes que su capacidad predictiva será baja sin que eso los refute. Las dos tienen casos a favor. El pronóstico estructural-demográfico para Estados Unidos, que se estudia en [C084](../B08-teoria-estructural-demografica/C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md), es un lugar natural para discutirlo.
 
-**Es materia de debate** cuánto valor tiene la predicción fuera de muestra como criterio para juzgar explicaciones históricas. Una posición sostiene que una teoría que no anticipa nada no ha mostrado que entienda el fenómeno. Otra, que muchos mecanismos verdaderos operan sobre eventos tan contingentes que su capacidad predictiva será baja sin que eso los refute. Ambas tienen casos a favor. El pronóstico estructural-demográfico para Estados Unidos, estudiado en [C084](../B08-teoria-estructural-demografica/C084-estados-unidos-y-el-pronostico-de-2010-para-la-decada-de-2020.md), es un lugar natural para discutirlo.
-
-**No sostiene** que superar la validación temporal demuestre causalidad. Un indicador adelantado puede anticipar muy bien y no ser una palanca.
-
-**No sostiene** que un modelo validado en un período siga valiendo en otro. La validación estima desempeño bajo condiciones parecidas a las del tramo de prueba. Un cambio de régimen comercial, fiscal o político puede romper la relación.
+Hay dos conclusiones que estos resultados no autorizan. Superar la validación temporal no demuestra causalidad, porque un indicador adelantado puede anticipar muy bien sin ser una palanca. Y un modelo validado en un período no tiene por qué seguir valiendo en otro: la validación estima el desempeño en condiciones parecidas a las del tramo de prueba, y un cambio de régimen comercial, fiscal o político puede romper la relación.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -306,7 +300,7 @@ Para el período colonial, la fuga por fuente es la dominante. Buena parte de lo
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): el protocolo del bloque, versión uno.** Toma el preregistro de [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md) y la tabla de [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md) y redacta un protocolo de dos páginas para evaluar si el precio de otoño anticipa los motines de la primavera siguiente en un panel sintético de treinta villas. Debe contener: definición del evento; predictores con la fecha en que cada uno era conocible; tramo de desarrollo y tramo de prueba; esquema de origen móvil; dos líneas de base; métrica; análisis dejando fuera cada episodio; y sección de amenazas con las siete fugas del catálogo marcadas como descartada, mitigada o abierta. Intercámbialo con otra pareja, que debe encontrar una fuga que no hayas visto. Volverás a este documento al final del bloque.
+**Taller: el protocolo del bloque, versión uno.** Toma el preregistro de [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md) y la tabla de [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md) y redacta un protocolo de dos páginas para evaluar si el precio de otoño anticipa los motines de la primavera siguiente en un panel sintético de treinta villas. Debe contener: definición del evento; predictores con la fecha en que cada uno era conocible; tramo de desarrollo y tramo de prueba; esquema de origen móvil; dos líneas de base; métrica; análisis dejando fuera cada episodio; y sección de amenazas con las siete fugas del catálogo marcadas como descartada, mitigada o abierta. Déjalo reposar un día y reléelo como si lo hubiera escrito otra persona: busca una fuga que no habías visto. Si lo haces con otras personas, intercámbienlo y que cada una intente encontrar esa fuga en el de la otra. Volverás a este documento al final del bloque.
 
 **Ejercicio 1 (básico).** Los precios observados en cuatro años fueron 20, 24, 23 y 30, y el precio del año anterior al primero fue 19. Calcula el MAE del pronóstico de persistencia. Un modelo pronosticó 21, 22, 25 y 24. ¿Cuál es su habilidad respecto de la persistencia?
 
@@ -369,7 +363,7 @@ Sí pasará: el precio de octubre contiene información sobre la cosecha y mejor
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Si un amigo te muestra con orgullo un modelo que «acierta el 91 %», ¿qué le preguntarías, y por qué en ese orden? Escribe tu respuesta con tus palabras y verifica que cubre estos puntos:
 
 1. ¿Por qué la persistencia es una línea de base exigente para un precio y débil para un evento raro?
 2. ¿Qué información usa indebidamente la validación cruzada aleatoria en una serie con tendencia?

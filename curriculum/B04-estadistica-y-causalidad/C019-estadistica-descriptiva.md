@@ -11,7 +11,7 @@
 > **Bloque:** [B04 · Estadística y causalidad](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — las medidas de resumen son matemática asentada; lo discutible en cada aplicación histórica es qué población se resume, con qué denominador y qué queda oculto al resumir.
 
-![Mapa de la clase C019](../../assets/diagramas/clases/C019.svg)
+![Un valor extremo arrastra la media como un peso lejano en un sube y baja; la mediana no se mueve.](../../assets/diagramas/clases/C019.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -41,13 +41,11 @@ Antes de seguir, escribe tu propio párrafo de tres frases sobre Trigales. Guár
 
 ## 🎯 Propósito
 
-Todo el bloque B04 gira alrededor de una pregunta vieja: **¿anticipa el precio del trigo los motines de subsistencia?** La responderemos diez veces, cada vez con una herramienta más exigente, y varias de esas veces descubriremos que la respuesta anterior estaba mal. Esta primera clase hace lo que hay que hacer antes de cualquier modelo: mirar los datos y describirlos sin mentir.
+Fíjate en lo que acaba de pasar en Trigales: dos personas con los mismos doce números contaron dos historias distintas, y ninguna se equivocó en la cuenta. Ese es el problema de hoy. Resumir una serie parece la parte inocente del trabajo, lo que se hace antes de los modelos «de verdad», y es justo donde más decisiones se toman sin que nadie se entere. Quien escribe «el precio medio del trigo fue de 23 reales por fanega» eligió un período, una plaza, una medida de capacidad, qué hacer con los años sin cotización, un tipo de promedio y si descontaba o no la inflación. Quien escribe «hubo 40 motines en el siglo» decidió qué es un motín, si tres días de disturbios en la misma plaza son uno o tres, y qué territorio cuenta. Ninguna de esas elecciones aparece en la frase, y cualquiera de ellas puede dar vuelta la conclusión.
 
-Describir parece la parte fácil, y es la parte donde se toman más decisiones sin advertirlo. Quien escribe que «el precio medio del trigo fue de 23 reales por fanega» ha elegido un período, una plaza, una unidad de capacidad, una manera de tratar los años sin cotización, un estadístico de centro y un deflactor (o la ausencia de deflactor). Quien escribe que «hubo 40 motines en el siglo» ha elegido qué es un motín, qué es un motín distinto de otro y qué territorio cuenta. Ninguna de esas elecciones aparece en la frase, y cualquiera puede cambiar la conclusión.
+Por eso empezamos aquí. Todo el bloque B04 gira alrededor de una pregunta vieja: **¿anticipa el precio del trigo los motines de subsistencia?** La vas a responder diez veces, cada vez con una herramienta más exigente, y en varias de esas ocasiones descubrirás que la respuesta anterior estaba mal. Antes de la primera respuesta hay que saber, simplemente, qué aspecto tienen las dos series.
 
-La decisión de investigación que esta clase habilita es la siguiente: **cómo construir la primera tabla y la primera figura de un trabajo cliodinámico de modo que un lector escéptico pueda reconstruir qué se resumió, detectar los valores que dominan el resumen y saber qué comparación es legítima**. Al terminar deberías poder recibir una serie histórica desconocida, producir en una hora un informe descriptivo de una página y escribir, al lado, tres cosas que ese informe no permite afirmar.
-
-El material de trabajo es sintético. Las villas, los precios y los motines de este bloque están inventados con fines didácticos, lo que nos da una ventaja que ningún archivo concede: en varios ejercicios conocemos el proceso que generó los datos y podemos comprobar si la herramienta lo recupera.
+Al terminar la clase podrás tomar una serie histórica que nunca habías visto y, en una hora, armar una página que diga qué se resumió, qué valores dominan el resultado y qué comparaciones son legítimas, con tres cosas que esa página no permite afirmar. El material de trabajo es sintético: villas, precios y motines inventados. Eso tiene una ventaja que ningún archivo concede, porque en varios ejercicios sabrás cómo se generaron los datos y podrás comprobar si tu herramienta lo recupera.
 
 ## 📋 Resultados de aprendizaje
 
@@ -65,17 +63,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Unidad de observación.** Es aquello a lo que corresponde una fila de la tabla. *Definición operacional:* se puede completar sin ambigüedad la frase «cada fila es un(a) ___ en ___», por ejemplo «cada fila es una villa en un año agrícola». *Contraejemplo:* una tabla que mezcla filas de villas, filas de provincias que contienen a esas villas y una fila de «total del reino» no tiene unidad de observación, y cualquier promedio sobre ella cuenta a algunas personas tres veces.
+**Unidad de observación.** Abre cualquier planilla: cada fila es *algo*, y ese algo es la unidad de observación. Para saber si la tienes clara, completa la frase «cada fila es un(a) ___ en ___»; «una villa en un año agrícola» funciona. La confusión se nota cuando una tabla mezcla filas de villas, filas de las provincias que las contienen y una fila final de «total del reino»: ahí no hay unidad, y cualquier promedio cuenta a algunas personas tres veces.
 
-**Medida de centro.** Es un número que pretende representar un valor típico. *Definición operacional:* la media es la suma dividida por el número de observaciones; la mediana es el valor que deja la mitad de las observaciones ordenadas a cada lado. *Contraejemplo:* la media de una serie con un año de hambruna puede no parecerse a ningún año efectivamente vivido; presentarla como «un año típico» es falso aunque el cálculo sea correcto.
+**Medida de centro.** Cuando alguien pregunta cuánto costaba «normalmente» el trigo, espera un número que represente a un año corriente. Hay dos candidatos. La media es la suma dividida por el número de observaciones; la mediana es el valor que, con los datos ordenados, deja la mitad a cada lado. Con los precios 12, 14, 13, 15, 14, 13 y 45, la media es 18 y la mediana 14, y solo la segunda se parece a algún año que alguien haya vivido. Se confunden porque en el habla diaria ambas son «el promedio», pero responden preguntas distintas.
 
-**Medida de dispersión.** Es un número que describe cuánto se alejan entre sí las observaciones. *Definición operacional:* la desviación estándar muestral es la raíz del promedio (con divisor $n-1$) de los cuadrados de las desviaciones respecto de la media; el rango intercuartílico es la distancia entre los percentiles 75 y 25; la desviación absoluta mediana (MAD) es la mediana de las distancias a la mediana. *Contraejemplo:* informar «el precio osciló entre 17 y 54» da el rango, que depende por completo de los dos años más raros y crece mecánicamente con la longitud de la serie.
+**Medida de dispersión.** Dos pueblos pueden tener el mismo precio medio y vivir cosas muy distintas: en uno los precios casi no se mueven, en el otro dan saltos. Esa diferencia es la dispersión, y se mide de varias maneras. La desviación estándar muestral es la raíz del promedio de los cuadrados de las distancias a la media (dividiendo por $n-1$). El rango intercuartílico es la distancia entre los percentiles 75 y 25, o sea, el ancho de la mitad central. La desviación absoluta mediana (MAD) es la mediana de las distancias a la mediana. Decir que «el precio osciló entre 17 y 54» no es ninguna de las tres: es el rango, que depende por completo de los dos años más raros y crece solo por alargar la serie.
 
-**Robustez.** Es la propiedad de un estadístico de cambiar poco cuando se altera arbitrariamente una fracción pequeña de los datos. *Definición operacional:* el punto de ruptura es la menor proporción de observaciones contaminadas capaz de llevar el estadístico tan lejos como se quiera; es cercano a cero para la media y cercano a 50 % para la mediana (Huber, 1981). *Contraejemplo:* borrar a mano el año de hambruna y calcular la media del resto no es usar un estadístico robusto; es editar la muestra después de verla.
+**Robustez.** Un estadístico es robusto cuando cambia poco aunque alteres, de cualquier manera, una fracción pequeña de los datos. Se mide con el *punto de ruptura*: la menor proporción de observaciones contaminadas capaz de llevar el estadístico tan lejos como se quiera. Para la media es casi cero (basta un dato), para la mediana es cerca de 50 % (Huber, 1981). No lo confundas con borrar a mano el año de hambruna y promediar el resto: eso no es usar un estadístico robusto, es editar la muestra después de haberla visto.
 
-**Denominador de exposición.** Es la cantidad de oportunidades de que ocurriera el evento contado. *Definición operacional:* para motines, algún producto de unidades por tiempo observado, como años-villa o millones de habitantes-año. *Contraejemplo:* «Londres tuvo más motines que un pueblo de ochocientas personas» compara conteos con exposiciones que difieren en varios órdenes de magnitud.
+**Denominador de exposición.** Un conteo solo significa algo frente a cuántas oportunidades hubo de que ocurriera. Para motines, es el producto de unidades por tiempo observado: años-villa, o millones de habitantes-año. «Londres tuvo más motines que un pueblo de ochocientas personas» compara conteos cuyas exposiciones difieren en varios órdenes de magnitud, y por eso no dice nada sobre cuál de los dos es más propenso.
 
-**Sesgo de agregación.** Es la discrepancia entre lo que muestra un resumen del conjunto y lo que ocurre dentro de sus partes. *Definición operacional:* la comparación entre dos grupos cambia de magnitud o de signo al condicionar por una tercera variable; la inversión de signo se conoce como paradoja de Simpson (Simpson, 1951). *Contraejemplo:* que dos subgrupos tengan tasas distintas entre sí no es por sí solo una paradoja; lo es que la comparación de interés se invierta al agregarlos.
+**Sesgo de agregación.** Es lo que pasa cuando el resumen del conjunto cuenta algo distinto de lo que ocurre dentro de sus partes. Lo reconoces porque la comparación entre dos grupos cambia de tamaño, o incluso de signo, al separar por una tercera variable. Cuando se invierte el signo se habla de paradoja de Simpson (Simpson, 1951). Ojo: que dos subgrupos tengan tasas distintas entre sí no es una paradoja; lo es que la comparación que te importa se dé vuelta al juntarlos.
 
 ## 📖 Desarrollo
 
@@ -111,9 +109,9 @@ $$
 
 contesta: si repartiéramos el total en partes iguales entre las observaciones, ¿cuánto tocaría a cada una? Es el resumen adecuado cuando interesa el total, por ejemplo el gasto en grano de un pósito a lo largo de doce años. La mediana contesta: ¿cuál es el valor que separa la mitad baja de la mitad alta? Es el resumen adecuado cuando interesa la experiencia de un año corriente.
 
-Cuando media y mediana se separan mucho, la distribución es asimétrica o contiene valores aislados, y esa separación es en sí misma información. Una regla práctica: informa ambas siempre; cuesta una línea.
+Cuando media y mediana se separan mucho, la distribución es asimétrica o contiene valores aislados, y esa separación es en sí misma información. Una regla práctica: informa ambas siempre; cuesta una línea. Piénsalo así: la media te dice cuánto habría si todo se repartiera parejo, y la mediana te dice cómo fue un año corriente.
 
-Con la dispersión ocurre lo mismo. La desviación estándar
+Con la dispersión ocurre algo parecido: hay varias maneras de medirla y cada una responde otra pregunta. La desviación estándar
 
 $$
 s=\sqrt{\frac{1}{n-1}\sum_{i=1}^{n}(x_i-\bar{x})^2}
@@ -125,11 +123,11 @@ Hay un uso de la dispersión que aparece una y otra vez en cliodinámica: el **c
 
 ### Escalas: niveles, logaritmos y años base
 
-Un aumento de 10 reales significa cosas distintas si la fanega costaba 10 o si costaba 100. Cuando la pregunta es sobre cambios proporcionales, el logaritmo es la escala natural: la diferencia $\ln p_t - \ln p_{t-1}$ aproxima la tasa de variación para cambios pequeños y es simétrica para duplicaciones y reducciones a la mitad. Muchas series de precios, además, se vuelven aproximadamente simétricas en logaritmos.
+Un aumento de 10 reales significa cosas distintas si la fanega costaba 10 (se duplicó) o si costaba 100 (subió una décima). Cuando la pregunta es sobre cambios proporcionales, el logaritmo es la escala natural: la diferencia $\ln p_t - \ln p_{t-1}$ (el logaritmo natural del precio de un año menos el del anterior) aproxima la tasa de variación para cambios pequeños y es simétrica para duplicaciones y reducciones a la mitad. Muchas series de precios, además, se vuelven aproximadamente simétricas en logaritmos.
 
 La media de los logaritmos, devuelta a la escala original con la exponencial, es la **media geométrica**. Para precios que se multiplican y dividen por factores, la media geométrica describe mejor el centro que la aritmética. Conviene declararla por su nombre, porque siempre es menor o igual que la media aritmética, y la diferencia puede ser grande.
 
-Tres advertencias acompañan a cualquier serie de precios larga. La primera es la **unidad de cuenta**: una serie en moneda nominal mezcla escasez de grano con cambios en el contenido metálico de la moneda o con inflación general. La segunda es la **unidad física**: la fanega no midió lo mismo en todas partes ni en todas las épocas, y un cambio de padrón de medida produce un salto espurio. La tercera es el **año base** de cualquier índice: elegir como base un año de carestía hace que todo el resto parezca barato. Ninguna de las tres se detecta con estadística; se detectan leyendo la documentación de la fuente.
+Tres advertencias acompañan a cualquier serie de precios larga, y ninguna la encontrarás en la tabla de datos. La primera es la **unidad de cuenta**: una serie en moneda nominal mezcla escasez de grano con cambios en el contenido metálico de la moneda o con inflación general. La segunda es la **unidad física**: la fanega no midió lo mismo en todas partes ni en todas las épocas, y un cambio de padrón de medida produce un salto espurio. La tercera es el **año base** de cualquier índice: elegir como base un año de carestía hace que todo el resto parezca barato. Ninguna de las tres se detecta con estadística; se detectan leyendo la documentación de la fuente.
 
 ### Conteos: el motín como variable
 
@@ -161,23 +159,23 @@ Existe también el error inverso. William Robinson mostró que correlaciones cal
 
 ### Qué debe contener la página descriptiva
 
-Todo lo anterior cabe en un flujo de trabajo corto, que conviene seguir en orden porque cada paso puede obligar a volver al anterior.
+Todo lo anterior cabe en un flujo de trabajo corto. Síguelo en orden, porque cada paso puede obligarte a volver al anterior.
 
 ```mermaid
 flowchart TD
-    A[Pregunta: precio y motines] --> B[Definir unidad de observacion]
-    B --> C[Contar unidades observadas y faltantes]
-    C --> D[Graficar cada serie en el tiempo]
-    D --> E{Hay valores aislados o asimetria}
-    E -->|Si| F[Informar mediana, IQR y MAD junto a media y s]
-    E -->|No| G[Informar media y s junto a mediana]
-    F --> H[Construir tasas con denominador de exposicion]
+    A["Pregunta: ¿precio y motines?"] --> B["Definir qué es una fila"]
+    B --> C["Contar años observados y años faltantes"]
+    C --> D["Dibujar cada serie en el tiempo"]
+    D --> E{"¿Hay valores aislados o asimetría?"}
+    E -->|Sí| F["Informar mediana, IQR y MAD junto a media y desviación"]
+    E -->|No| G["Informar media y desviación junto a la mediana"]
+    F --> H["Calcular tasas con denominador de exposición"]
     G --> H
-    H --> I[Desagregar por la variable de composicion mas obvia]
-    I --> J{Cambia la comparacion}
-    J -->|Si| K[Mostrar ambas tablas]
-    J -->|No| L[Mostrar el agregado y decir que se comprobo]
-    K --> M[Nota de alcance: que no se puede afirmar]
+    H --> I["Separar por la variable de composición más obvia"]
+    I --> J{"¿Cambia la comparación?"}
+    J -->|Sí| K["Mostrar ambas tablas"]
+    J -->|No| L["Mostrar el agregado y decir que se comprobó"]
+    K --> M["Nota de alcance: lo que no se puede afirmar"]
     L --> M
 ```
 
@@ -187,7 +185,7 @@ William Cleveland mostró, a partir de estudios sobre percepción gráfica, que 
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C019](../../assets/diagramas/clases/C019-ejemplo.svg)
+![Precios del trigo en doce años ficticios de Trigales, con media 22,67 y mediana 20; tres de los cuatro motines ocurren el año 12.](../../assets/diagramas/clases/C019-ejemplo.svg)
 
 Volvamos a Trigales. Los doce precios **ficticios**, en reales por fanega, y los motines **ficticios** registrados cada año son:
 
@@ -281,17 +279,13 @@ Tres extensiones. Cambia la semilla diez veces y anota el rango de valores que t
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** la parte matemática. Que la media es sensible a valores extremos y la mediana mucho menos, que resúmenes idénticos pueden corresponder a distribuciones distintas y que una comparación agregada puede invertirse al desagregar son hechos demostrables, independientes del material histórico.
+De lo que podemos estar más seguros es de la parte matemática, porque se demuestra y no depende de ningún archivo. La media es sensible a los valores extremos y la mediana mucho menos; resúmenes idénticos pueden corresponder a distribuciones por completo distintas; y una comparación agregada puede invertirse al desagregar. De ahí sale una regla de práctica igual de firme: una tasa sin denominador de exposición y sin el recuento de faltantes no es comparable entre lugares ni entre épocas.
 
-**Sostiene con firmeza** también una regla de práctica: una tasa sin denominador de exposición y sin recuento de faltantes no es comparable entre lugares ni períodos.
+En el plano histórico la confianza baja un escalón. En muchas sociedades europeas preindustriales los episodios de protesta por alimentos se concentraron en años de carestía, y la historiografía lo documenta ampliamente; Rudé, Thompson y Bohstedt son buenos puntos de entrada. Pero esa evidencia es sobre todo descriptiva y de casos: muestra que ambas cosas coinciden, y no cuánto aumenta la probabilidad de motín ni por qué camino.
 
-**Sostiene moderadamente**, en el plano sustantivo, que en muchas sociedades europeas preindustriales los episodios de protesta por alimentos se concentraron en años de carestía. La coincidencia está documentada por una historiografía amplia, de la que Rudé, Thompson y Bohstedt son puntos de entrada. Esa evidencia es en gran medida descriptiva y de casos, y por sí sola no establece cuánto aumenta la probabilidad de motín ni por qué mecanismo.
+Ese «por qué camino» es justamente lo que se discute, y la descripción sola no lo zanja. ¿Importa el nivel del precio, su salto respecto de los años recientes, la salida visible de grano de la comarca o la conducta de las autoridades? En los años críticos todas esas cosas se mueven juntas, así que ninguna tabla separa la lectura mecánica de la economía moral.
 
-**Es materia de debate** qué se debe describir como variable explicativa: el nivel del precio, su salto, la salida visible de grano, la conducta de las autoridades. Las descripciones no deciden entre la lectura mecánica y la de la economía moral, porque en la mayor parte de los años críticos esas variables se mueven juntas.
-
-**No sostiene** que los años sin motín registrado fueran años tranquilos. El registro de la protesta depende de quién tenía interés en anotarla, y un cabildo que acaba de ser reprendido por un desorden tiene incentivos muy distintos de uno que quiere pedir tropas.
-
-**No sostiene** ninguna afirmación causal. Una tabla en que los años caros tienen más motines es compatible con que la guerra encarezca el grano y además cause desórdenes, con que el miedo al motín provoque acaparamiento y suba el precio, o con que los cronistas anoten el precio sobre todo en años conflictivos. Describir bien es condición necesaria para distinguir esas historias y es por completo insuficiente para hacerlo.
+Hay además cosas que estos datos no permiten decir. Un año sin motín registrado no fue por fuerza un año tranquilo, porque el registro de la protesta dependía de quién tenía interés en anotarla: un cabildo recién reprendido por un desorden tiene incentivos muy distintos de uno que quiere pedir tropas. Y una tabla en que los años caros tienen más motines no establece causa alguna. Es compatible con que la guerra encarezca el grano y además cause desórdenes, con que el miedo al motín provoque acaparamiento y suba el precio, o con que los cronistas anoten el precio sobre todo en años conflictivos. Describir bien es condición necesaria para distinguir esas historias, y no basta para hacerlo.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -305,7 +299,7 @@ De ahí sale una regla para cualquier descripción con material latinoamericano:
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la página única.** Ejecuta el programa de la práctica con una semilla elegida por tu pareja y sin mirar la regla generadora durante la primera hora. Produce una página con: definición de unidad y período; unidades-año observadas y faltantes; una figura del precio con los años de motín marcados (puede ser a mano o con caracteres); una tabla de centro y dispersión; tasas con denominador; una desagregación por mitades del siglo; y una nota de alcance con tres cosas que no se pueden afirmar. Intercambia la página con otra pareja. Su tarea es escribir la conclusión más exagerada que tu página permita sin mentir literalmente. Si lo consiguen, falta una línea en tu nota de alcance.
+**Taller: la página única.** Ejecuta el programa de la práctica con una semilla que elijas tú y, mientras armas la página, no mires la regla que generó los datos. Produce una página con: definición de unidad y período; unidades-año observadas y faltantes; una figura del precio con los años de motín marcados (puede ser a mano o con caracteres); una tabla de centro y dispersión; tasas con denominador; una desagregación por mitades del siglo; y una nota de alcance con tres cosas que no se pueden afirmar. Cuando la termines, léela como lector hostil: escribe la conclusión más exagerada que tu propia página permita sin mentir literalmente. Si te sale con facilidad, falta una línea en tu nota de alcance. Si lo haces con otras personas, intercambien las páginas y que cada una intente esa conclusión exagerada con la ajena.
 
 **Ejercicio 1 (básico).** Una villa ficticia registra los siguientes precios en siete años: 12, 14, 13, 15, 14, 13, 45. Calcula media, mediana y MAD. ¿Cuál de los tres cambiaría si el último valor fuese 450 en lugar de 45?
 
@@ -356,7 +350,7 @@ Una posibilidad: la serie 16, 18, 20, 27, 29 tiene media 22 y mediana 20; la ser
 
 **Informar media y desviación estándar por reflejo.** Son los valores por defecto del software y de la costumbre. En series históricas con crisis, suelen describir mal tanto los años corrientes como las crisis. Grafica primero y elige después.
 
-**Eliminar valores extremos porque estorban.** Un precio de 54 reales puede ser un error de transcripción o el año más importante del siglo. La decisión se toma volviendo a la fuente, se documenta y se acompaña del análisis con y sin el valor. En el estudio de la protesta, los extremos suelen ser el fenómeno.
+**Eliminar valores extremos porque estorban.** Un precio de 54 reales puede ser un error de transcripción o puede ser el año más importante del siglo, y desde la tabla no hay cómo saberlo. La decisión se toma volviendo a la fuente, se documenta y se acompaña del análisis con y sin el valor. En el estudio de la protesta, los extremos suelen ser el fenómeno.
 
 **Contar los faltantes como ceros.** Es el error más barato de cometer, porque muchas hojas de cálculo lo hacen solas, y produce décadas pacíficas allí donde se perdió un libro.
 
@@ -368,7 +362,7 @@ Una posibilidad: la serie 16, 18, 20, 27, 29 tiene media 22 y mediana 20; la ser
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Antes de pasar a C020, comprueba que podrías explicarle esto a alguien que no ha visto la clase. Escribe tus respuestas con tus palabras:
 
 1. ¿Qué pregunta contesta la media que no contesta la mediana, y en qué situación histórica preferirías la primera?
 2. ¿Por qué la razón entre la desviación estándar y la MAD escalada sirve como diagnóstico?

@@ -11,7 +11,7 @@
 > **Bloque:** [B04 · Estadística y causalidad](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — mínimos cuadrados es un procedimiento matemáticamente bien caracterizado; la interpretación causal de sus coeficientes depende de supuestos que los datos históricos rara vez garantizan.
 
-![Mapa de la clase C021](../../assets/diagramas/clases/C021.svg)
+![Residuos de una regresión dibujados año por año: se distinguen una carestía sin motín, un motín sin carestía y una racha entera por encima de la recta.](../../assets/diagramas/clases/C021.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,13 +37,11 @@ Tres regresiones, tres historias, los mismos datos. Ninguna cantidad de estrella
 
 ## 🎯 Propósito
 
-La correlación de [C020](../B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md) nos dijo si precio y motines se mueven juntos. No nos dijo *cuánto*. Si un alcalde de Trigales preguntara qué puede esperar cuando la fanega suba diez reales, un coeficiente de 0,45 no le serviría de nada. La regresión lineal contesta esa pregunta: estima una pendiente, con unidades, y deja a la vista lo que la pendiente no logra reproducir.
+Quedémonos un momento con el investigador de las guarniciones: su regresión estaba bien calculada y aun así lo llevó a una conclusión que podía ser exactamente la contraria de la verdad. Esta clase trata de cómo se evita eso. La correlación de [C020](../B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md) nos dijo si precio y motines se mueven juntos, pero no *cuánto*. Si el alcalde de Trigales preguntara qué esperar cuando la fanega suba diez reales, un coeficiente de 0,45 no le serviría de nada. La regresión lineal responde a esa pregunta: ajusta una recta, entrega una pendiente con sus unidades (motines por real) y deja a la vista lo que la recta no consigue reproducir.
 
-Esa segunda parte, los residuos, es la razón de ser de esta clase. La mayoría de los cursos enseña a leer la tabla de coeficientes y trata los residuos como un apéndice de diagnóstico. En trabajo histórico conviene invertir el orden. Los residuos son los años que el modelo no entiende: la carestía sin motín, el motín sin carestía, la década entera en que todo queda por encima de la recta. Ahí suele estar la historia, y ahí están las señales de que el modelo está mal.
+Esa segunda parte, los **residuos**, es la razón de ser de la clase. Casi todos los cursos enseñan a leer la tabla de coeficientes y dejan los residuos como un apéndice de diagnóstico. En trabajo histórico conviene invertir el orden, porque los residuos son los años que el modelo no entiende: la carestía sin motín, el motín sin carestía, la década entera en que todo queda por encima de la recta. Ahí suele estar la historia, y ahí están también las señales de que el modelo está mal.
 
-La decisión de investigación que esta clase habilita es: **cómo ajustar, leer y cuestionar una regresión sobre datos históricos, de modo que la pendiente se informe con sus unidades, su sensibilidad a puntos influyentes, la estructura de sus residuos y las variables omitidas que podrían moverla**. Al terminar deberías poder calcular una recta a mano, derivar la fórmula del sesgo por variable omitida, reconocer autocorrelación en residuos y rechazar con argumentos una regresión con quince controles elegidos sin criterio.
-
-Seguimos con datos sintéticos, lo que permitirá algo imposible en el archivo: esconder a propósito una variable y ver cómo la pendiente miente.
+Al terminar deberías poder calcular una recta a mano y leer la pendiente sin añadirle un contrafactual que no contiene. Deberías poder comprobar cuánto depende de uno o dos años influyentes, reconocer en los residuos señales de curvatura, de rachas o de grupos olvidados, y razonar hacia dónde empuja la pendiente una variable que no pudiste medir. Y deberías poder rechazar con argumentos una regresión con quince controles elegidos sin criterio. Seguimos con datos sintéticos, lo que permite algo imposible en el archivo: esconder a propósito una variable y ver cómo la pendiente miente.
 
 ## 📋 Resultados de aprendizaje
 
@@ -61,17 +59,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Pendiente.** Es el cambio en el valor ajustado de $y$ asociado a una unidad más de $x$. *Definición operacional:* en la recta $\hat{y}=b_0+b_1x$, el número $b_1$, expresado en unidades de $y$ por unidad de $x$. *Contraejemplo:* leer $b_1=0{,}27$ motines por real como «subir el precio un real produciría 0,27 motines» añade un contrafactual que la estimación no contiene.
+**Pendiente.** Es lo que cambia, en promedio, el valor ajustado de $y$ por cada unidad más de $x$: en la recta $\hat{y}=b_0+b_1x$, el número $b_1$, que se lee con las unidades de $y$ por unidad de $x$. Si $b_1=0{,}27$ motines por real, las villas con un real más de precio tienen, en esta muestra y con este modelo, 0,27 motines más. Lo que no dice es que *subirle* el precio a una villa vaya a producir 0,27 motines: eso añade un contrafactual que la estimación no contiene.
 
-**Residuo.** Es la diferencia entre lo observado y lo ajustado. *Definición operacional:* $e_i=y_i-\hat{y}_i$, con signo. *Contraejemplo:* el residuo no es el término de error $\varepsilon_i$ del modelo teórico; el error no se observa, y los residuos están forzados por el ajuste a sumar cero cuando hay intercepto, algo que nada obliga a cumplir a los errores.
+**Residuo.** Es lo que sobra cuando comparas lo observado con lo que la recta predijo: $e_i=y_i-\hat{y}_i$, con signo. Si la recta dice 11 y se observaron 14, el residuo es 3. No lo confundas con el término de error $\varepsilon_i$ del modelo teórico: el error nunca se observa, mientras que los residuos están obligados por el ajuste a sumar cero cuando hay intercepto, algo que nada obliga a cumplir a los errores.
 
-**Coeficiente de determinación.** Es la fracción de la variación muestral de $y$ que los valores ajustados reproducen. *Definición operacional:* $R^2=1-\sum e_i^2/\sum (y_i-\bar{y})^2$. *Contraejemplo:* un $R^2$ de 0,95 entre dos series con tendencia puede acompañar a un modelo sin contenido alguno, como se vio en [C020](../B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md).
+**Coeficiente de determinación.** Se escribe $R^2$ y responde a esta pregunta: de toda la variación que había en $y$, ¿qué fracción reproducen los valores ajustados? Se calcula como $1-\sum e_i^2/\sum (y_i-\bar{y})^2$. Un valor alto parece una buena noticia y no siempre lo es: un $R^2$ de 0,95 entre dos series con tendencia puede acompañar a un modelo vacío, como viste en [C020](../B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md).
 
-**Apalancamiento.** Es la capacidad potencial de una observación para mover la recta por lo inusual de su valor de $x$. *Definición operacional:* en regresión simple, $h_i=1/n+(x_i-\bar{x})^2/\sum_j(x_j-\bar{x})^2$, un número entre $1/n$ y 1. *Contraejemplo:* un año con un número de motines extraordinario pero con precio promedio tiene un residuo grande y poco apalancamiento; no es lo mismo ser raro en $y$ que ser raro en $x$.
+**Apalancamiento.** En una balanza, quien se sienta lejos del centro mueve más el sube y baja. Aquí es lo mismo: una observación con un valor de $x$ muy distinto del resto tira de la recta con más fuerza. En regresión simple se mide con $h_i=1/n+(x_i-\bar{x})^2/\sum_j(x_j-\bar{x})^2$, un número entre $1/n$ y 1. Es una propiedad de $x$, no de $y$: un año con un número de motines extraordinario pero con precio promedio tiene un residuo grande y poco apalancamiento, y no es lo mismo ser raro en $y$ que serlo en $x$.
 
-**Sesgo por variable omitida.** Es la diferencia sistemática entre la pendiente que se estima y la que se estimaría incluyendo una variable relevante ausente. *Definición operacional:* si $y=\beta x+\gamma z+\varepsilon$ y se regresa $y$ solo sobre $x$, la pendiente tiende a $\beta+\gamma\,\delta$, donde $\delta$ es la pendiente de $z$ sobre $x$. *Contraejemplo:* omitir una variable que afecta a $y$ pero no está relacionada con $x$ ($\delta=0$) aumenta el ruido y no sesga la pendiente.
+**Sesgo por variable omitida.** Ocurre cuando dejas fuera del modelo algo que influye en $y$ y que además se relaciona con $x$: entonces la pendiente que estimas no es la que habrías obtenido con esa variable dentro. Si $y=\beta x+\gamma z+\varepsilon$ y regresas $y$ solo sobre $x$, la pendiente tiende a $\beta+\gamma\,\delta$, donde $\delta$ es la pendiente de $z$ sobre $x$. Si $z$ afecta a $y$ pero no tiene relación con $x$ ($\delta=0$), omitirla solo añade ruido y no sesga.
 
-**Mal control.** Es una covariable cuya inclusión introduce o amplifica sesgo. *Definición operacional:* en el diagrama causal, la variable es mediadora del efecto de interés o consecuencia común de la explicativa y de factores que afectan al resultado. *Contraejemplo:* controlar por población, fijada antes de la llegada de la guarnición y relevante para ambas cosas, puede ser un buen control; controlar por arrestos posteriores no lo es.
+**Mal control.** Un control es una variable que añades para comparar villas «iguales» en eso, y es *mal* control cuando incluirla introduce sesgo en lugar de quitarlo. Es lo que ocurre cuando la variable está en el camino entre la causa y el resultado (mediadora), o cuando es consecuencia común de tu explicativa y de algo que afecta al resultado. Controlar por la población, fijada antes de que llegara la guarnición y relevante para ambas cosas, puede ser un buen control; controlar por los arrestos posteriores no lo es.
 
 ## 📖 Desarrollo
 
@@ -91,7 +89,7 @@ $$
 S(b_0,b_1)=\sum_{i=1}^{n}(y_i-b_0-b_1x_i)^2.
 $$
 
-Derivando respecto de $b_0$ e igualando a cero se obtiene $b_0=\bar{y}-b_1\bar{x}$: la recta pasa por el punto de las medias. Sustituyendo y derivando respecto de $b_1$,
+Para hallarla se deriva respecto de cada coeficiente y se iguala a cero (es el cálculo de un mínimo). Derivando respecto de $b_0$ se obtiene $b_0=\bar{y}-b_1\bar{x}$: la recta pasa por el punto de las medias. Sustituyendo y derivando respecto de $b_1$,
 
 $$
 b_1=\frac{\sum_i(x_i-\bar{x})(y_i-\bar{y})}{\sum_i(x_i-\bar{x})^2}=\frac{\operatorname{cov}(x,y)}{\operatorname{Var}(x)}.
@@ -99,7 +97,7 @@ $$
 
 La pendiente es la covarianza dividida por la varianza de la variable explicativa. De ahí se sigue la relación con [C020](../B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md): $b_1=r\,s_y/s_x$. La correlación y la pendiente tienen siempre el mismo signo, y difieren en que la segunda conserva las unidades.
 
-Elevar al cuadrado los residuos es una elección con consecuencias. Un residuo de 6 pesa treinta y seis veces más que uno de 1, de modo que la recta hará grandes concesiones para acercarse a un año excepcional. Minimizar valores absolutos produce otra recta, menos sensible. No hay una opción neutral: hay que saber cuál se está usando.
+Elevar al cuadrado los residuos es una elección con consecuencias. Un residuo de 6 pesa treinta y seis veces más que uno de 1, de modo que la recta hará grandes concesiones, torciéndose, para acercarse a un año excepcional. Minimizar valores absolutos produce otra recta, menos sensible. No hay una opción neutral: hay que saber cuál se está usando.
 
 ### Unidades, logaritmos y conteos
 
@@ -110,7 +108,7 @@ La pendiente solo se entiende con sus unidades. Cuatro formas cubren la mayor pa
 - **Logaritmo sobre nivel**, $\ln y=b_0+b_1x$: un real más se asocia con un cambio aproximado de $100\,b_1$ % en $y$, para $b_1$ pequeño.
 - **Logaritmo sobre logaritmo**, $\ln y=b_0+b_1\ln x$: $b_1$ es una elasticidad, el cambio porcentual en $y$ por cada 1 % en $x$.
 
-Los conteos de motines, con muchos ceros, se llevan mal con el logaritmo, porque $\ln 0$ no existe y el truco de sumar 1 antes de tomar logaritmos introduce resultados que dependen de la unidad. Para conteos existen modelos específicos, como la regresión de Poisson. En esta clase usamos la recta por transparencia y la tratamos como primera aproximación; Gelman y Hill ofrecen una transición ordenada hacia modelos lineales generalizados y multinivel (Gelman y Hill, 2006).
+Los conteos de motines, con muchos ceros, se llevan mal con el logaritmo, porque $\ln 0$ no existe, y el truco de sumar 1 antes de tomar logaritmos da resultados que cambian según la unidad en que cuentes. Para conteos existen modelos específicos, como la regresión de Poisson. En esta clase usamos la recta por transparencia y la tratamos como primera aproximación; Gelman y Hill ofrecen una transición ordenada hacia modelos lineales generalizados y multinivel (Gelman y Hill, 2006).
 
 El intercepto merece una línea. Es el valor ajustado cuando $x=0$, y un precio de cero reales por fanega no existió nunca. Un intercepto de −2,94 motines no es absurdo ni informativo: es una extrapolación. Centrar $x$ en su media o en un valor de referencia convierte el intercepto en algo legible, «motines esperados a un precio de 20 reales».
 
@@ -161,23 +159,23 @@ Aplicación: si las villas con pósitos bien provistos tienen precios más bajos
 
 La reacción natural ante la variable omitida es incluirlo todo. Christopher Achen argumentó contra esa práctica, que llamó regresión de cubo de basura: con muchas covariables y formas funcionales impuestas, los coeficientes pueden salir arbitrariamente mal incluso cuando las variables incluidas son relevantes, y propuso trabajar con modelos pequeños sobre muestras cuya homogeneidad se haya examinado (Achen, 2005). Cinelli, Forney y Pearl ofrecen el complemento constructivo, un catálogo de casos en que añadir un control ayuda, es neutro o perjudica, decidibles a partir del diagrama causal (Cinelli, Forney y Pearl, 2022).
 
-Para el caso de la guarnición, el diagrama es este:
+Para el caso de la guarnición, el diagrama causal (flechas que van de causa a efecto) es este:
 
 ```mermaid
 flowchart TD
-    P[Poblacion de la villa] --> G[Guarnicion]
-    P --> M[Motines]
-    H[Motines anteriores] --> G
+    P["Población de la villa"] --> G["Guarnición"]
+    P --> M["Motines"]
+    H["Motines anteriores"] --> G
     H --> M
-    G -->|efecto de interes| M
-    G --> A[Arrestos]
+    G -->|"efecto de interés"| M
+    G --> A["Arrestos"]
     M --> A
-    G --> R[Probabilidad de registro]
-    R --> O[Motines observados]
+    G --> R["Probabilidad de registro"]
+    R --> O["Motines observados"]
     M --> O
 ```
 
-Población y motines anteriores apuntan a la guarnición y a los motines: son causas comunes y conviene controlarlas. Arrestos recibe flechas de la guarnición y de los motines: es una consecuencia común, y condicionar por ella abre una asociación espuria. La probabilidad de registro es un problema que ningún control resuelve, porque afecta a la medición del resultado; requiere otra fuente.
+Población y motines anteriores apuntan a la guarnición y a los motines: son causas comunes y conviene controlarlas. Arrestos recibe flechas de la guarnición y de los motines: es una consecuencia común, y condicionar por ella abre una asociación falsa entre guarnición y motines. La probabilidad de registro es un problema que ningún control resuelve, porque afecta a la medición del resultado; requiere otra fuente.
 
 La regla breve es: **se controla por lo que ocurrió antes y afecta a ambas variables; no se controla por lo que ocurrió después y depende de ellas**. Tiene excepciones, y por eso se dibuja el diagrama.
 
@@ -189,7 +187,7 @@ Cuando no hay diseño, la regresión sigue siendo útil como **descripción cond
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C021](../../assets/diagramas/clases/C021-ejemplo.svg)
+![Apalancamiento de cinco años ficticios: el año E, con precio 34, pesa 0,92 de 1; al quitarlo la pendiente pasa de 0,27 a 0,45 motines por real.](../../assets/diagramas/clases/C021-ejemplo.svg)
 
 Cinco años **ficticios** de Trigales, con el precio de otoño en reales por fanega y el número de motines del año agrícola:
 
@@ -299,17 +297,13 @@ Tres extensiones. Pon en cero el efecto del abasto sobre el precio (cambia el 3 
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** la álgebra: la forma del estimador, la fórmula del sesgo por variable omitida y el hecho de que condicionar por consecuencias del resultado puede sesgar en cualquier dirección. Son resultados demostrables y verificables por simulación.
+Lo que está fuera de discusión es el álgebra. La forma del estimador, la fórmula del sesgo por variable omitida y el hecho de que condicionar por una consecuencia del resultado puede sesgar en cualquier dirección son resultados demostrables, que además puedes verificar por simulación. También es sólido que los errores estándar convencionales dejan de ser fiables cuando hay heterocedasticidad (la dispersión de los errores cambia con el nivel) o residuos autocorrelacionados, dos rasgos frecuentes en datos históricos.
 
-**Sostiene con firmeza** que los errores estándar convencionales no son fiables con heterocedasticidad o con residuos autocorrelacionados, dos rasgos habituales de los datos históricos.
+Con menos seguridad podemos decir que la regresión es útil en historia como herramienta de descripción condicional y de disciplina argumental, porque obliga a declarar unidades, comparaciones y omisiones. Qué tanto sirva depende de la calidad de la medición tanto o más que de la especificación.
 
-**Sostiene moderadamente** que la regresión es útil en historia como herramienta de descripción condicional y de disciplina argumental: obliga a declarar unidades, comparaciones y omisiones. Su utilidad depende de la calidad de la medición tanto o más que de la especificación.
+Lo que se discute es cuánto se puede avanzar hacia conclusiones causales con controles observados. Una tradición confía en el ajuste cuidadoso acompañado de análisis de sensibilidad. Otra, siguiendo argumentos como los de Freedman, sostiene que sin una fuente de variación creíble el ajuste aporta poco. El bloque toma en serio la segunda objeción, y por eso dedica [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md) a los diseños que la enfrentan.
 
-**Es materia de debate** cuánto puede avanzarse hacia conclusiones causales con regresiones sobre controles observados. Hay una tradición que confía en el ajuste cuidadoso acompañado de análisis de sensibilidad y otra que, siguiendo argumentos como los de Freedman, sostiene que sin una fuente de variación creíble el ajuste aporta poco. El bloque toma en serio la segunda objeción y por eso dedica [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md) a los diseños.
-
-**No sostiene** que un $R^2$ alto valide un modelo ni que uno bajo lo refute. Un efecto causal real puede explicar una fracción pequeña de la varianza, y una relación vacía puede explicar casi toda.
-
-**No sostiene** la extrapolación. Una pendiente estimada con precios entre 16 y 34 reales no informa sobre lo que habría ocurrido a 90. Los episodios extremos, que suelen ser los que motivan la pregunta, son con frecuencia aquellos para los que la recta tiene menos apoyo.
+Hay dos cosas que esta evidencia no permite. Un $R^2$ alto no valida un modelo ni uno bajo lo refuta: un efecto causal real puede explicar una fracción pequeña de la varianza, y una relación vacía puede explicar casi toda. Y tampoco permite extrapolar: una pendiente estimada con precios entre 16 y 34 reales no informa sobre lo que habría pasado a 90, y los episodios extremos, que suelen ser los que motivan la pregunta, son con frecuencia aquellos para los que la recta tiene menos apoyo.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -321,7 +315,7 @@ En Chile, una pregunta análoga de fines del siglo XIX y comienzos del XX vincul
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): el informe de residuos.** Modifica el programa de la práctica para generar ochenta años de una villa con un umbral oculto: la protesta no responde al precio hasta los 26 reales y responde con fuerza después. Entrega los datos (sin la regla) a otra pareja y recibe los suyos. Sobre los datos recibidos: ajusta una recta, grafica residuos contra precio y contra tiempo, calcula Durbin-Watson, identifica los tres puntos de mayor apalancamiento, reajusta sin cada uno y propón una forma funcional. El informe, de una página, debe incluir la frase de resultados y un párrafo titulado «Qué me haría cambiar de modelo».
+**Taller: el informe de residuos.** Modifica el programa de la práctica para generar ochenta años de una villa con un umbral oculto: la protesta no responde al precio hasta los 26 reales y responde con fuerza después. Guarda aparte la regla y trabaja solo con los datos, como si los hubieras recibido de otra persona. Ajusta una recta, grafica residuos contra precio y contra tiempo, calcula Durbin-Watson, identifica los tres puntos de mayor apalancamiento, reajusta sin cada uno y propón una forma funcional. El informe, de una página, debe incluir la frase de resultados y un párrafo titulado «Qué me haría cambiar de modelo». Al final, abre la regla que habías guardado y compara: ¿tu forma funcional se parecía a la verdadera? Si lo haces con otras personas, intercambien los datos sin la regla y comparen sus hallazgos.
 
 **Ejercicio 1 (básico).** Con $x=(1,2,3,4)$ e $y=(2,3,5,6)$, calcula $b_0$, $b_1$ y los cuatro residuos. Verifica que suman cero.
 
@@ -384,7 +378,7 @@ Primera: tomar un año anterior sin envío de tropas, por ejemplo 1740, seleccio
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Si tuvieras que explicarle a una amiga por qué «sale significativo» no basta para creerle a una regresión, ¿qué le dirías? Pon a prueba tu explicación respondiendo con tus palabras:
 
 1. ¿Qué información tiene la pendiente que no tiene la correlación?
 2. ¿Por qué un punto con gran apalancamiento puede tener un residuo pequeño?

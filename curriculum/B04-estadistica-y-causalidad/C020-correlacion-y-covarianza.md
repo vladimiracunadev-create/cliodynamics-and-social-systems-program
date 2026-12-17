@@ -11,7 +11,7 @@
 > **Bloque:** [B04 · Estadística y causalidad](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — las propiedades de la covarianza y de los coeficientes de correlación están demostradas; lo que se discute en cada estudio histórico es qué produce la asociación observada.
 
-![Mapa de la clase C020](../../assets/diagramas/clases/C020.svg)
+![El paso del tiempo hace subir a la vez la estatura de un niño y el precio del pasaje, y produce una correlación alta sin relación entre ambos.](../../assets/diagramas/clases/C020.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,13 +37,11 @@ Ahora una operación mínima. En vez de correlacionar niveles, correlacionamos c
 
 ## 🎯 Propósito
 
-En [C019](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md) miramos doce años de precios y motines en Trigales y nos prohibimos decir más que «coincidieron». Ahora queremos decir algo más preciso: cuánto se mueven juntas dos series. La herramienta es la correlación, probablemente el número más citado y peor leído de las ciencias sociales.
+Mira de nuevo la frase del borrador: «el encarecimiento del pan explica la mayor parte del aumento de la conflictividad». Para escribirla, el autor hizo una sola cosa, calcular un número, y ese número es probablemente el más citado y peor leído de las ciencias sociales. La correlación resume en un valor entre −1 y 1 cuánto se mueven juntas dos series. Hasta ahí, nada que objetar. El problema empieza cuando se lo lee como si dijera *por qué* se mueven juntas.
 
-El problema específico del material histórico es que casi todo crece. La población, los precios nominales, el número de funcionarios, la cantidad de documentos conservados y el número de protestas registradas tienen tendencias de largo plazo. Dos series con tendencia estarán correlacionadas aunque no tengan absolutamente nada que ver, y lo estarán con coeficientes que en otro contexto parecerían espectaculares. Un investigador que correlaciona niveles en un panel secular puede «descubrir» que el precio del trigo explica los motines, la alfabetización, la longitud de las catedrales o cualquier otra cosa que haya subido.
+En historia ese problema es más grave que en otras partes, porque casi todo crece. La población, los precios nominales (los que se pagaban en monedas de la época, sin descontar la inflación), el número de funcionarios, los documentos conservados y las protestas registradas tienen una tendencia de largo plazo. Dos series con tendencia se correlacionan aunque no tengan nada que ver, y con coeficientes que en otro contexto parecerían espectaculares. Con ese método, alguien puede «descubrir» que el precio del trigo explica los motines, la alfabetización o la longitud de las catedrales: cualquier cosa que haya subido durante un siglo.
 
-La decisión de investigación que esta clase habilita es: **cómo decidir si una correlación entre dos series históricas merece una explicación sustantiva o se agota en una tendencia compartida, un tercer factor o un artefacto de selección**. Al terminar deberías poder calcular covarianza, Pearson y Spearman a mano, saber qué supone cada uno, someter una correlación a tres pruebas de resistencia (diferencias, rezagos y placebo) y redactar el resultado sin verbos causales.
-
-El hilo sigue siendo el mismo: datos sintéticos sobre trigo y motines. Verás cómo un coeficiente de 0,91 puede caer a 0,14 con una operación de una línea, y qué se puede y qué no se puede concluir de esa caída.
+En esta clase vas a aprender a calcular a mano la covarianza y los coeficientes de Pearson y de Spearman, y a saber qué supone cada uno. Después vas a aprender lo más útil: someter una correlación a tres pruebas de resistencia (diferencias, rezagos y un placebo) antes de decidir si merece una explicación o si se agota en una tendencia compartida, en un tercer factor o en un artefacto de cómo se conservaron los datos. Y vas a aprender a redactar el resultado sin verbos causales. El hilo sigue siendo el de datos sintéticos de trigo y motines. Verás cómo un 0,91 se convierte en 0,14 con una operación de una línea, y qué se puede y qué no se puede concluir de esa caída.
 
 ## 📋 Resultados de aprendizaje
 
@@ -61,17 +59,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Covarianza.** Mide si dos variables tienden a estar del mismo lado de sus medias al mismo tiempo. *Definición operacional:* el promedio, con divisor $n-1$, de los productos de las desviaciones de cada variable respecto de su media. *Contraejemplo:* afirmar que una covarianza de 9,6 es «grande» carece de sentido, porque si el precio se expresa en maravedís en lugar de reales el número se multiplica por 34 sin que haya cambiado la relación.
+**Covarianza.** Imagina que anotas, año por año, si el precio estuvo por encima o por debajo de su media y lo mismo para los motines. Si casi siempre ambos están del mismo lado, la covarianza sale positiva; si suelen estar en lados opuestos, negativa. Se calcula promediando, con divisor $n-1$, los productos de esas dos desviaciones. Su defecto es que depende de las unidades: decir que una covarianza de 9,6 es «grande» no tiene sentido, porque si expresas el precio en maravedís en lugar de reales el número se multiplica por 34 sin que la relación haya cambiado. Por eso nadie la usa sola para medir fuerza.
 
-**Coeficiente de Pearson.** Es la covarianza reescalada para quedar entre −1 y 1. *Definición operacional:* $r=\operatorname{cov}(x,y)/(s_x s_y)$, definido cuando ambas desviaciones estándar son positivas. Mide asociación **lineal**. *Contraejemplo:* si $y=x^2$ con $x$ simétrico alrededor de cero, la dependencia es perfecta y $r=0$; un $r$ nulo no significa ausencia de relación.
+**Coeficiente de Pearson.** Es la covarianza reescalada para que no dependa de las unidades y quede entre −1 y 1: $r=\operatorname{cov}(x,y)/(s_x s_y)$, siempre que ambas desviaciones estándar sean positivas. Un valor cercano a 1 dice que los puntos se acercan a una recta ascendente; cercano a −1, a una descendente. La palabra clave es *lineal*: si $y=x^2$ con $x$ simétrico alrededor de cero, la dependencia es perfecta y sin embargo $r=0$. Un $r$ nulo no significa ausencia de relación, significa ausencia de relación en línea recta.
 
-**Coeficiente de Spearman.** Es el coeficiente de Pearson calculado sobre los rangos. *Definición operacional:* se reemplaza cada valor por su posición en la muestra ordenada (con rangos promedio en los empates) y se correlacionan las posiciones (Spearman, 1904). Mide asociación **monótona**. *Contraejemplo:* una relación en forma de U, con más motines cuando el pan está muy barato por ruina de productores y cuando está muy caro por hambre de consumidores, puede dar un Spearman cercano a cero.
+**Coeficiente de Spearman.** Se calcula igual que el de Pearson, pero no sobre los valores sino sobre sus posiciones: cada dato se reemplaza por su lugar en la muestra ordenada (con el promedio de lugares si hay empates) y se correlacionan los lugares (Spearman, 1904). Mide si una variable crece cuando la otra crece, sin exigir que lo haga en línea recta, es decir, asociación *monótona*. Sirve cuando el orden es más fiable que la magnitud, o cuando un año extremo está fabricando linealidad. Se queda corto con una relación en U, como la de más motines cuando el pan está muy barato por ruina de los productores y cuando está muy caro por hambre de los consumidores: el coeficiente puede salir cercano a cero.
 
-**Correlación espuria por tendencia.** Es la asociación entre los niveles de dos series que se debe a que ambas tienen tendencia o alta persistencia. *Definición operacional:* la correlación es alta en niveles y colapsa en primeras diferencias o tras retirar la tendencia, y un par de series independientes generadas con la misma persistencia produce coeficientes de magnitud comparable con frecuencia apreciable. *Contraejemplo:* no toda correlación entre series con tendencia es espuria; dos series pueden compartir una tendencia precisamente porque están ligadas, y diferenciar puede borrar esa relación de largo plazo.
+**Correlación espuria por tendencia.** «Espuria» quiere decir falsa en el sentido de que no hay relación entre los fenómenos. Ocurre cuando dos series tienen tendencia o mucha persistencia y por eso sus niveles se correlacionan. Se reconoce porque la correlación es alta en niveles y colapsa en primeras diferencias (los cambios de un periodo al siguiente) o al retirar la tendencia, y porque series independientes generadas con la misma persistencia producen coeficientes parecidos con frecuencia apreciable. No toda correlación entre series con tendencia es espuria: dos series pueden compartir tendencia justamente porque están ligadas, y al diferenciar puedes borrar esa relación de largo plazo.
 
-**Causa común.** Es una variable que influye en ambas series correlacionadas. *Definición operacional:* en un diagrama causal hay flechas desde $Z$ hacia $X$ y hacia $Y$, y la asociación entre $X$ e $Y$ se reduce o desaparece al comparar observaciones con el mismo valor de $Z$. *Contraejemplo:* una variable que está *entre* $X$ e $Y$ (precio que causa hambre que causa motín) no es causa común, es mediadora; condicionar por ella borra un efecto real.
+**Causa común.** Piensa en que sube el nivel del mar y a la vez suben las ventas de helados: ninguno causa al otro, los dos responden al verano. Una causa común es una variable $Z$ con flechas hacia $X$ y hacia $Y$; la señal de que existe es que la asociación entre $X$ e $Y$ se reduce o desaparece al comparar observaciones con el mismo valor de $Z$. No la confundas con una variable intermedia: si el precio causa hambre y el hambre causa motín, el hambre es *mediadora*, y condicionar por ella borra un efecto que sí existe.
 
-**Correlación cruzada con rezago.** Es la correlación entre $x_t$ e $y_{t+k}$ para distintos desfases $k$. *Definición operacional:* se calcula la serie de coeficientes para $k$ en un rango fijado de antemano. *Contraejemplo:* encontrar que el máximo ocurre con $x$ adelantada un año no prueba que $x$ cause $y$: los comerciantes pueden subir el precio hoy porque anticipan los desórdenes del año próximo.
+**Correlación cruzada con rezago.** Es la correlación entre $x_t$ e $y_{t+k}$: comparas el precio de hoy con los motines de $k$ años después, para varios valores de $k$ fijados de antemano. Si el máximo aparece cuando el precio va un año por delante, tienes una pista sobre el orden temporal, pero no una prueba de causa. Los comerciantes pueden subir el precio hoy porque anticipan los desórdenes del año próximo, y entonces la causa va, en la práctica, al revés.
 
 ## 📖 Desarrollo
 
@@ -79,7 +77,7 @@ Al finalizar la clase podrás:
 
 El concepto moderno de correlación se gestó en el entorno de Francis Galton, interesado en cuánto se parecen padres e hijos, y recibió su formulación matemática estándar de Karl Pearson en la década de 1890. Charles Spearman propuso poco después su versión por rangos, pensada para mediciones psicológicas en las que el orden era más fiable que la magnitud (Spearman, 1904), y Maurice Kendall ofrecería más tarde otra medida de concordancia ordinal basada en contar pares ordenados del mismo modo (Kendall, 1938).
 
-El material original importa: eran, en lo esencial, muestras transversales de individuos. Que la altura de una persona sea grande no hace más probable que lo sea la de la siguiente persona en la lista. Cuando la misma herramienta se trasladó a series temporales, esa condición se rompió, y el problema fue advertido muy pronto. George Udny Yule se preguntó en 1926 por qué obtenemos a veces correlaciones disparatadas entre series de tiempo, con ejemplos que incluían la proporción de matrimonios celebrados por la Iglesia de Inglaterra y la mortalidad (Yule, 1926). Su respuesta fue que las observaciones sucesivas de una serie persistente no son independientes, de modo que una serie de cien años puede contener la información de unas pocas observaciones.
+Vale la pena fijarse en el material original: eran, en lo esencial, muestras transversales de individuos, es decir, una foto de muchas personas tomadas en el mismo momento. Que la altura de una persona sea grande no hace más probable que lo sea la de la siguiente persona en la lista. Cuando la misma herramienta se trasladó a series temporales, esa condición se rompió, y el problema fue advertido muy pronto. George Udny Yule se preguntó en 1926 por qué obtenemos a veces correlaciones disparatadas entre series de tiempo, con ejemplos que incluían la proporción de matrimonios celebrados por la Iglesia de Inglaterra y la mortalidad (Yule, 1926). Su respuesta fue que las observaciones sucesivas de una serie persistente no son independientes, de modo que una serie de cien años puede contener la información de unas pocas observaciones.
 
 Medio siglo después, Clive Granger y Paul Newbold mostraron por simulación que la regresión entre dos caminatas aleatorias independientes produce con gran frecuencia ajustes aparentemente buenos y coeficientes aparentemente significativos, acompañados de residuos muy autocorrelacionados (Granger y Newbold, 1974). El artículo cambió la práctica de la econometría. No ha cambiado por completo la de la historia cuantitativa, donde todavía es común presentar correlaciones entre niveles seculares.
 
@@ -97,7 +95,7 @@ $$
 r=\frac{\sum_i (x_i-\bar{x})(y_i-\bar{y})}{\sqrt{\sum_i (x_i-\bar{x})^2}\,\sqrt{\sum_i (y_i-\bar{y})^2}}.
 $$
 
-Geométricamente, $r$ es el coseno del ángulo entre los dos vectores de desviaciones. De ahí se siguen varias propiedades útiles: no cambia si se suma una constante a cualquiera de las variables ni si se la multiplica por un número positivo; cambia de signo si se multiplica una por un número negativo; y vale 1 en valor absoluto solo si los puntos caen sobre una recta.
+Si te sirve una imagen, $r$ es el coseno del ángulo entre los dos vectores formados por las desviaciones (uno por variable): vale 1 si apuntan en la misma dirección, 0 si son perpendiculares y −1 si apuntan en direcciones opuestas. De ahí se siguen varias propiedades útiles: no cambia si se suma una constante a cualquiera de las variables ni si se la multiplica por un número positivo; cambia de signo si se multiplica una por un número negativo; y vale 1 en valor absoluto solo si los puntos caen sobre una recta.
 
 También se siguen varias cosas que $r$ **no** es. No es la pendiente: una relación muy empinada con mucho ruido tiene $r$ bajo y una relación casi plana sin ruido tiene $r$ alto. No es un porcentaje: su cuadrado es la fracción de varianza de $y$ que una recta en $x$ reproduce, y aun esa lectura es descriptiva. No es comparable entre muestras con rangos distintos: si se seleccionan solo los años de crisis, el rango de precios se estrecha y la correlación suele bajar, un efecto conocido como restricción de rango. Y no es robusta: un solo año de hambruna con muchos motines puede llevar $r$ de 0,1 a 0,8.
 
@@ -109,7 +107,7 @@ Considera dos series independientes con tendencia lineal: $x_t=a t+u_t$ e $y_t=b
 
 El caso de las caminatas aleatorias es peor, porque no hay tendencia determinista que retirar. Si $x_t=x_{t-1}+u_t$, la serie vaga, y dos series que vagan durante un siglo tienden a mostrar tramos largos en que suben o bajan juntas por azar. La distribución de $r$ entre caminatas independientes no se concentra alrededor de cero al aumentar $n$: permanece ancha. La práctica en código lo muestra.
 
-Hay tres respuestas habituales, cada una con un supuesto:
+Hay tres respuestas habituales, y cada una descansa en un supuesto distinto:
 
 1. **Diferenciar.** Se correlacionan $\Delta x_t=x_t-x_{t-1}$ y $\Delta y_t$. Es la respuesta natural para caminatas aleatorias. Cambia la pregunta: ahora se examina si los *cambios de corto plazo* se acompañan.
 2. **Retirar una tendencia estimada.** Se ajusta una recta u otra curva a cada serie y se correlacionan los residuos. Es la respuesta natural para tendencias deterministas y depende de acertar con la forma.
@@ -119,27 +117,27 @@ El error frecuente es elegir entre las tres después de ver cuál da el resultad
 
 ### Una correlación, muchas historias
 
-Hans Reichenbach formuló con claridad la idea de que dos sucesos correlacionados, ninguno de los cuales influye en el otro, remiten a una causa común (Reichenbach, 1956). El principio organiza el menú de explicaciones de cualquier correlación observada entre precio $P$ y motines $M$:
+Hans Reichenbach formuló con claridad la idea de que si dos sucesos correlacionados no se influyen entre sí, debe haber una causa común detrás (Reichenbach, 1956). Ese principio ordena el menú de explicaciones posibles para cualquier correlación observada entre precio $P$ y motines $M$, y cada explicación del diagrama deja una huella distinta que puedes ir a buscar:
 
 ```mermaid
 flowchart TD
-    R[Correlacion observada entre precio y motines] --> A[El precio causa motines]
-    R --> B[El temor a motines causa acaparamiento y sube el precio]
-    R --> C[Una guerra encarece el grano y ademas genera desordenes]
-    R --> D[Ambas series tienen tendencia]
-    R --> E[Solo se archivan precios de anos conflictivos]
-    R --> F[Azar en una muestra pequena o entre series persistentes]
-    A --> G[Predice respuesta a malas cosechas exogenas]
-    B --> H[Predice alzas previas a cosechas normales]
-    C --> I[Predice desordenes sin alza en plazas abastecidas]
-    D --> J[Predice colapso al diferenciar]
-    E --> K[Predice huecos de precio en anos tranquilos]
-    F --> L[Predice falla fuera de muestra]
+    R["Correlación observada entre precio y motines"] --> A["El precio causa motines"]
+    R --> B["El temor a motines provoca acaparamiento y sube el precio"]
+    R --> C["Una guerra encarece el grano y además genera desórdenes"]
+    R --> D["Ambas series tienen tendencia"]
+    R --> E["Solo se archivan precios de años conflictivos"]
+    R --> F["Azar en una muestra pequeña o entre series persistentes"]
+    A --> G["Predice respuesta a malas cosechas ajenas al mercado"]
+    B --> H["Predice alzas previas a cosechas normales"]
+    C --> I["Predice desórdenes sin alza en plazas abastecidas"]
+    D --> J["Predice colapso al diferenciar"]
+    E --> K["Predice huecos de precio en años tranquilos"]
+    F --> L["Predice fallo fuera de muestra"]
 ```
 
-La columna inferior es la parte importante. Cada historia deja una huella distinta, y el trabajo empírico consiste en ir a buscar esas huellas. Judea Pearl y Dana Mackenzie han popularizado la formulación general: ninguna cantidad de información sobre la distribución conjunta de $P$ y $M$ decide por sí sola entre estructuras causales que producen esa misma distribución; hacen falta supuestos causales o variación de otro tipo (Pearl y Mackenzie, 2018). Las clases [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md) y [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md) tratan dos maneras de obtener esa variación.
+La fila inferior es la parte importante: el trabajo empírico consiste en ir a buscar esas huellas. Judea Pearl y Dana Mackenzie han popularizado la formulación general: ninguna cantidad de información sobre la distribución conjunta de $P$ y $M$ decide por sí sola entre estructuras causales que producen esa misma distribución; hacen falta supuestos causales o variación de otro tipo (Pearl y Mackenzie, 2018). Las clases [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md) y [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md) tratan dos maneras de obtener esa variación.
 
-Nótese la quinta historia, la de selección. Si la existencia del dato depende de ambas variables, por ejemplo porque los cabildos anotaban el precio con cuidado cuando necesitaban justificar medidas ante un desorden, la correlación en la muestra conservada puede ser fuerte aun cuando en la población de años no exista. Condicionar por «este año tiene documentación» es condicionar por una consecuencia común, y crea asociación donde no la había.
+Fíjate en la quinta historia, la de selección. Si la existencia del dato depende de ambas variables, por ejemplo porque los cabildos anotaban el precio con cuidado cuando necesitaban justificar medidas ante un desorden, la correlación en la muestra conservada puede ser fuerte aun cuando en la población de años no exista. Condicionar por «este año tiene documentación» es condicionar por una consecuencia común, y crea asociación donde no la había.
 
 ### Rezagos: el orden en el tiempo
 
@@ -169,7 +167,7 @@ Es más largo que «el precio explica los motines». También es una frase que o
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C020](../../assets/diagramas/clases/C020-ejemplo.svg)
+![Precio y motines de seis décadas ficticias suben juntos, con r de 0,91, pero sus cambios de década a década apenas se parecen, con r de 0,14.](../../assets/diagramas/clases/C020-ejemplo.svg)
 
 Los seis puntos decenales **ficticios** de la tesis del caso de apertura son:
 
@@ -279,17 +277,13 @@ Tres extensiones. Reduce $n$ de 100 a 30 y observa cómo sube la tasa de coefici
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que correlacionar niveles de series persistentes produce coeficientes altos entre series independientes con frecuencia elevada. Es un resultado analítico y reproducible por simulación, conocido desde Yule y sistematizado por Granger y Newbold.
+Lo más firme de la clase es una advertencia que se puede comprobar con un computador en cinco minutos: si correlacionas los niveles de series persistentes, obtienes coeficientes altos entre series que son independientes, y lo haces con una frecuencia grande. Lo mostró Yule y lo sistematizaron Granger y Newbold. Igual de firme es lo otro: una correlación, por alta que sea, no te dice en qué dirección va la causa, ni descarta una causa común o un problema de selección.
 
-**Sostiene con firmeza** que una correlación, por alta que sea, no identifica por sí sola la dirección causal ni descarta causas comunes o selección.
+En lo sustantivo la confianza es moderada. En economías preindustriales los precios de los alimentos básicos subían con fuerza después de las malas cosechas, y la protesta por subsistencias fue más frecuente en esos episodios; hay historiografías regionales muy diversas que lo respaldan en el corto plazo. Lo que varía mucho es la magnitud, que depende de la fuente, de la región y de qué se llame motín.
 
-**Sostiene moderadamente**, en lo sustantivo, que en economías preindustriales los precios de los alimentos básicos subían con fuerza tras malas cosechas y que la protesta por subsistencias fue más frecuente en esos episodios. La asociación de corto plazo tiene apoyo en historiografías regionales diversas. Su magnitud varía mucho con la fuente, la región y la definición de motín.
+Donde se discute de verdad es en el largo plazo: cuánto de la variación secular de la conflictividad se debe a los precios. Bohstedt, por ejemplo, documenta para Inglaterra que la frecuencia de los motines por alimentos cambió con las condiciones políticas, y que hubo carestías severas con respuestas muy distintas (Bohstedt, 2010). Una correlación secular no puede arbitrar esa discusión, porque es compatible con las dos posturas.
 
-**Es materia de debate** cuánto de la variación de largo plazo en la conflictividad puede atribuirse a precios. Bohstedt, por ejemplo, documenta para Inglaterra que la frecuencia de los motines por alimentos cambió con condiciones políticas y que hubo carestías severas con respuestas muy distintas (Bohstedt, 2010). Una correlación secular no puede arbitrar esa discusión.
-
-**No sostiene** que diferenciar sea siempre lo correcto. Si la relación teórica es entre niveles persistentes, la primera diferencia puede eliminar la señal y aumentar el peso del error de medición, que en series históricas es considerable. Un coeficiente bajo en diferencias, con pocas observaciones ruidosas, es compatible con un efecto real.
-
-**No sostiene** que un rezago positivo pruebe precedencia causal. Los actores anticipan, los archivos fechan con desfase y la agregación desplaza acontecimientos entre años.
+Conviene también no sacar una conclusión demasiado cómoda. Diferenciar no es siempre lo correcto: si la relación teórica es entre niveles persistentes, la primera diferencia puede eliminar la señal y dar más peso al error de medición, que en series históricas es considerable, de modo que un coeficiente bajo en diferencias con pocas observaciones ruidosas es compatible con un efecto real. Y un rezago positivo no prueba precedencia causal, porque los actores anticipan, los archivos fechan con retraso y la agregación por años desplaza hechos de un año al otro.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -303,7 +297,7 @@ Regla práctica para la región: antes de correlacionar dos series que cruzan un
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en tríos): la fábrica de correlaciones.** Una persona genera en secreto cuatro pares de series anuales de ochenta años modificando el programa de la práctica: uno con relación real con rezago de un año, uno con tendencia común, uno con causa común de corto plazo y uno con selección (solo se conservan los años en que la suma de ambas variables supera un umbral). Las otras dos reciben los pares sin etiqueta y deben clasificarlos, usando como máximo correlación en niveles, en diferencias, correlación cruzada y gráficos. Entregan un informe de una página con su clasificación, la evidencia para cada decisión y, sobre todo, qué par no pudieron clasificar y qué dato adicional habrían necesitado.
+**Taller: la fábrica de correlaciones.** Modifica el programa de la práctica para generar cuatro pares de series anuales de ochenta años y guarda sin mirar una lista que diga cuál es cuál: uno con relación real y rezago de un año, uno con tendencia común, uno con causa común de corto plazo y uno con selección (solo se conservan los años en que la suma de ambas variables supera un umbral). Después mezcla los pares, déjalos pasar un día y clasifícalos con lo que ya sabes: correlación en niveles, en diferencias, correlación cruzada y gráficos. Escribe un informe de una página con tu clasificación, la evidencia para cada decisión y, sobre todo, qué par no pudiste clasificar y qué dato adicional habrías necesitado. Si lo haces con otras personas, que una genere los pares en secreto y las demás los clasifiquen.
 
 **Ejercicio 1 (básico).** Tres años ficticios tienen precios 20, 25, 30 y motines 3, 1, 2. Calcula la covarianza y el coeficiente de Pearson. ¿Qué pasa con cada uno si el precio se expresa en maravedís, a 34 maravedís por real?
 
@@ -366,7 +360,7 @@ Las cuatro combinaciones tienen probabilidad 0,25 cada una. La combinación sin 
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que un amigo te muestra un gráfico con dos líneas que suben juntas y te dice «¿ves?, una causa la otra». Antes de seguir con C021, escribe con tus palabras lo que le responderías, apoyándote en estas preguntas:
 
 1. ¿Por qué el valor de la covarianza no informa sobre la fuerza de una relación?
 2. Describe un par de series históricas, de un tema que te interese, que correlacionaría en niveles por tendencia común.

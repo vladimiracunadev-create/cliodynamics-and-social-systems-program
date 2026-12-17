@@ -11,7 +11,7 @@
 > **Bloque:** [B04 · Estadística y causalidad](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — qué eliminan y qué no eliminan los efectos fijos está bien establecido; su uso como garantía de identificación causal en historia comparada es, caso por caso, discutible.
 
-![Mapa de la clase C023](../../assets/diagramas/clases/C023.svg)
+![Un puerto caro y tranquilo y un pueblo barato y levantisco: comparar entre ellos da una respuesta y comparar cada uno consigo mismo da la contraria.](../../assets/diagramas/clases/C023.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -35,13 +35,11 @@ El coeficiente lo produjeron las diferencias permanentes entre dos lugares. La p
 
 ## 🎯 Propósito
 
-Hasta ahora hemos tratado la pregunta del trigo con una sola villa o con villas amontonadas. Pero el material típico de la cliodinámica tiene dos dimensiones: **muchas unidades observadas muchas veces**. Treinta villas durante ochenta años. Cuarenta polidades en ventanas de un siglo. Diecinueve repúblicas durante dos siglos. Esa estructura, el panel, permite hacer algo que ninguna de las dos dimensiones permite por separado: comparar cada unidad consigo misma.
+Puerto Albo y Santa Hoz dejan una enseñanza incómoda: la misma información puede decir «el pan caro apacigua» o «el pan caro enfurece», según con qué se compare. Para ver qué hacer con eso hace falta un cambio de mirada. Hasta ahora trabajamos la pregunta del trigo con una sola villa o con villas amontonadas, pero el material típico de la cliodinámica tiene dos dimensiones: **muchas unidades observadas muchas veces**. Treinta villas durante ochenta años. Cuarenta polidades (sociedades con un gobierno propio) en ventanas de un siglo. Diecinueve repúblicas durante dos siglos. A esa estructura se le llama panel, y permite algo que ninguna de las dos dimensiones permite por separado: comparar cada unidad consigo misma.
 
-El atractivo es enorme. Un puerto amurallado con un pósito bien administrado difiere de un pueblo minero de la sierra en mil cosas que jamás vamos a codificar: geografía, tradición de protesta, calidad del gobierno local, composición social, manera de llevar los libros. Si comparamos el puerto en un año caro con el mismo puerto en un año barato, todas esas diferencias, en la medida en que no cambien, desaparecen de la comparación. Eso hacen los efectos fijos.
+El atractivo es grande. Un puerto amurallado con un pósito (granero público) bien administrado difiere de un pueblo minero de la sierra en mil cosas que jamás vamos a codificar: geografía, tradición de protesta, calidad del gobierno local, composición social, manera de llevar los libros. Si comparas al puerto en un año caro con el mismo puerto en un año barato, todo lo que no cambió entre un año y otro desaparece de la comparación. Eso hacen los efectos fijos.
 
-La decisión de investigación que esta clase habilita es: **cuándo usar efectos fijos de unidad y de tiempo en un panel histórico, cómo leer el coeficiente resultante, qué confusores siguen vivos y cómo calcular una incertidumbre que no sea ficticia**. Al terminar deberías poder estimar a mano un coeficiente intra-unidad, explicar por qué puede tener signo opuesto al de la regresión agrupada, agrupar los errores en el nivel correcto y redactar la lista de amenazas que sobreviven.
-
-Esta es también la primera clase del bloque en que una respuesta anterior resulta estar mal. En la regresión agrupada de un panel sintético, el pan caro parecerá *apaciguar* a la población.
+En esta clase vas a aprender a estimar a mano un coeficiente que compara cada unidad con ella misma y a explicar por qué puede tener signo opuesto al de la regresión que junta todas las filas. Vas a decidir cuándo conviene usar efectos fijos de unidad y de tiempo y qué confusores siguen vivos aun con ellos, y vas a calcular una incertidumbre que no sea ficticia, agrupando los errores donde corresponde. Es la clase en que una respuesta anterior se te cae de verdad: en la regresión agrupada de un panel sintético, el pan caro parecerá *apaciguar* a la población.
 
 ## 📋 Resultados de aprendizaje
 
@@ -59,23 +57,23 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Panel.** Es un conjunto de datos con observaciones de las mismas unidades en varios períodos. *Definición operacional:* cada fila está identificada por un par unidad-período y la clave no se repite. *Contraejemplo:* cien villas observadas en 1750 y otras cien villas distintas observadas en 1800 forman dos cortes transversales, no un panel: no se puede comparar ninguna villa consigo misma.
+**Panel.** Es una tabla donde cada fila es una unidad en un período, y las mismas unidades aparecen en varios períodos, de modo que la clave unidad-período no se repite. La prueba para saber si lo tienes es preguntarte si puedes comparar alguna unidad consigo misma. Cien villas observadas en 1750 y otras cien villas distintas observadas en 1800 forman dos cortes transversales, no un panel: ninguna villa aparece dos veces.
 
-**Variación intra-unidad.** Es la parte de la variación que consiste en desviaciones de cada unidad respecto de su propio promedio. *Definición operacional:* $x_{it}-\bar{x}_i$. *Contraejemplo:* la diferencia entre el precio medio de Puerto Albo y el de Santa Hoz no es variación intra-unidad, por grande que sea.
+**Variación intra-unidad.** Es la parte de la variación que consiste en cuánto se aparta cada unidad de *su propio* promedio: $x_{it}-\bar{x}_i$. Mira el precio de Puerto Albo año a año, respecto de lo que suele costar allí. La diferencia entre el precio medio de Puerto Albo y el de Santa Hoz es otra cosa (variación entre unidades), por grande que sea.
 
-**Efecto fijo de unidad.** Es un intercepto propio de cada unidad, que absorbe todo lo que distingue a esa unidad y no cambia durante el período. *Definición operacional:* el término $\alpha_i$ en $y_{it}=\alpha_i+\beta x_{it}+\varepsilon_{it}$, equivalente a incluir una variable indicadora por unidad. *Contraejemplo:* la llegada de un nuevo corregidor en 1760 no queda absorbida, porque cambia dentro del período.
+**Efecto fijo de unidad.** Es darle a cada unidad su propio nivel de partida, un intercepto $\alpha_i$ en $y_{it}=\alpha_i+\beta x_{it}+\varepsilon_{it}$. Equivale a incluir una variable indicadora por unidad, y absorbe todo lo que distingue a esa unidad y no cambia durante el período: el suelo, la muralla, una vieja tradición de protesta. No absorbe lo que sí cambia: la llegada de un nuevo corregidor en 1760 sigue contaminando la comparación.
 
-**Efecto fijo de tiempo.** Es un intercepto propio de cada período, que absorbe todo lo que afecta por igual a todas las unidades en ese momento. *Definición operacional:* el término $\gamma_t$ en el modelo de dos vías. *Contraejemplo:* una sequía que golpea la sierra y no la costa no queda absorbida, porque no afecta por igual a todas.
+**Efecto fijo de tiempo.** Es lo mismo pero por período: un intercepto $\gamma_t$ para cada año, que absorbe lo que afecta por igual a todas las unidades en ese momento, como una guerra del reino entero. Si una sequía golpea la sierra y no la costa, no queda absorbida, porque no afecta por igual a todas.
 
-**Error agrupado.** Es un error estándar que permite correlación arbitraria entre las observaciones de un mismo grupo. *Definición operacional:* la varianza del estimador se calcula sumando los productos de regresor y residuo dentro de cada grupo antes de elevar al cuadrado. *Contraejemplo:* tener 2.400 filas procedentes de 12 villas no da la seguridad de 2.400 observaciones ni resuelve el problema agrupar, porque 12 grupos son pocos para que la aproximación sea fiable.
+**Error agrupado.** Los residuos de una misma villa en años distintos se parecen, así que no son independientes. Un error estándar agrupado admite una correlación cualquiera entre las observaciones de un mismo grupo; la varianza del estimador se calcula sumando, dentro de cada grupo, los productos de regresor y residuo antes de elevar al cuadrado. Ojo con que 2.400 filas de 12 villas no dan la seguridad de 2.400 observaciones, y con solo 12 grupos la aproximación tampoco es fiable.
 
-**Confusor variable en el tiempo.** Es una causa común de la variable explicativa y del resultado que cambia dentro de las unidades. *Definición operacional:* un factor $z_{it}$ correlacionado con $x_{it}-\bar{x}_i$ y con efecto sobre $y_{it}$. *Contraejemplo:* la altitud de una villa puede ser causa de precios y de protesta, pero no es un confusor variable en el tiempo; los efectos fijos de unidad la eliminan.
+**Confusor variable en el tiempo.** Es una causa común del precio y de los motines que cambia dentro de las unidades. Por ejemplo, una guarnición que llega a una villa en 1760 puede subir el precio local y cambiar la probabilidad de motín al mismo tiempo. La altitud de una villa, en cambio, podría causar precios y protesta, pero no cambia y por eso los efectos fijos de unidad la eliminan.
 
 ## 📖 Desarrollo
 
 ### Origen intelectual: granjas, gerentes y heterogeneidad
 
-La idea se desarrolló en la econometría de mediados del siglo XX ante un problema muy concreto. Para estimar cuánto producto añade un insumo, se comparaban granjas o empresas con distinto uso del insumo. Pero las granjas con mejor suelo o mejor administrador usan más insumos *y* producen más, de modo que la comparación atribuía al insumo el mérito del administrador. Si se observa la misma granja en varios años, y el administrador no cambia, se puede comparar la granja consigo misma.
+La idea se desarrolló en la econometría (la estadística aplicada a la economía) de mediados del siglo XX ante un problema muy concreto. Para estimar cuánto producto añade un insumo, se comparaban granjas o empresas con distinto uso del insumo. Pero las granjas con mejor suelo o mejor administrador usan más insumos *y* producen más, de modo que la comparación atribuía al insumo el mérito del administrador. Si se observa la misma granja en varios años, y el administrador no cambia, se puede comparar la granja consigo misma.
 
 Yair Mundlak dio a esa línea una formulación influyente y mostró la conexión entre el estimador de efectos fijos y un modelo que incluye el promedio de cada unidad como regresor adicional (Mundlak, 1978). El mismo año, Jerry Hausman propuso un contraste general de especificación cuya aplicación más conocida compara efectos fijos con efectos aleatorios: si los efectos de unidad están correlacionados con los regresores, los dos estimadores divergen (Hausman, 1978). El tratamiento de referencia del conjunto es el manual de Jeffrey Wooldridge (Wooldridge, 2010).
 
@@ -89,7 +87,7 @@ $$
 x_{it}=\underbrace{\bar{x}}_{\text{media general}}+\underbrace{(\bar{x}_i-\bar{x})}_{\text{entre unidades}}+\underbrace{(x_{it}-\bar{x}_i)}_{\text{intra-unidad}}.
 $$
 
-Y la suma de cuadrados total se parte, sin término cruzado, en una suma de cuadrados entre unidades y otra intra-unidad. Antes de estimar nada conviene calcular qué fracción de la variación de $x$ está en cada parte. Si el 95 % de la variación del precio es entre villas, un modelo con efectos fijos trabajará con el 5 % restante, que puede contener sobre todo error de transcripción. Si la variable de interés no cambia nunca dentro de la unidad, como la distancia a la costa, su coeficiente sencillamente no se puede estimar con efectos fijos.
+Y la variación total (la suma de cuadrados de las desviaciones) se parte limpiamente en dos: la que hay entre unidades y la que hay dentro de cada una. Antes de estimar nada conviene calcular qué fracción de la variación de $x$ está en cada parte. Si el 95 % de la variación del precio es entre villas, un modelo con efectos fijos trabajará con el 5 % restante, que puede contener sobre todo error de transcripción. Si la variable de interés no cambia nunca dentro de la unidad, como la distancia a la costa, su coeficiente sencillamente no se puede estimar con efectos fijos.
 
 La misma descomposición da tres estimadores. El **agrupado** usa toda la variación. El **entre unidades** regresa los promedios $\bar{y}_i$ sobre los promedios $\bar{x}_i$. El **intra-unidad** regresa $y_{it}-\bar{y}_i$ sobre $x_{it}-\bar{x}_i$. El agrupado es un promedio ponderado de los otros dos, con pesos proporcionales a la variación de $x$ en cada dimensión. Cuando los dos tienen signos opuestos, el agrupado puede tener cualquiera.
 
@@ -119,18 +117,18 @@ y lo mismo con $y$, y se regresa $\tilde{y}$ sobre $\tilde{x}$. Con paneles desb
 
 ### Qué queda vivo
 
-El diagrama resume qué elimina cada componente del modelo y qué sobrevive a ambos.
+El diagrama resume qué elimina cada componente del modelo y qué sobrevive a ambos. Lee primero las tres ramas de arriba (qué tipo de confusor es) y sigue las flechas hasta ver si cae o sigue.
 
 ```mermaid
 flowchart TD
-    A[Confusores posibles] --> B[Constantes por villa: suelo, muralla, tradicion]
-    A --> C[Comunes por ano: clima general, politica de la Corona]
-    A --> D[Variables por villa y ano: nuevo corregidor, guarnicion, peste local]
-    A --> E[Respuesta del precio a la protesta]
-    A --> F[Cambios en el registro dentro de la villa]
-    B --> G[Los elimina el efecto fijo de unidad]
-    C --> H[Los elimina el efecto fijo de tiempo]
-    D --> I[Siguen sesgando]
+    A["Confusores posibles"] --> B["Constantes por villa: suelo, muralla, tradición"]
+    A --> C["Comunes por año: clima general, política de la Corona"]
+    A --> D["Variables por villa y año: nuevo corregidor, guarnición, peste local"]
+    A --> E["Respuesta del precio a la protesta"]
+    A --> F["Cambios en el registro dentro de la villa"]
+    B --> G["Los elimina el efecto fijo de unidad"]
+    C --> H["Los elimina el efecto fijo de tiempo"]
+    D --> I["Siguen sesgando"]
     E --> I
     F --> I
 ```
@@ -155,7 +153,7 @@ El tercero: la velocidad del efecto importa. Si la relación es de acumulación,
 
 ### Modelos dinámicos y paneles cortos
 
-Es natural querer incluir el resultado del período anterior como regresor: la protesta de hoy depende de la de ayer. Combinado con efectos fijos, eso produce un problema conocido. Al centrar, el rezago centrado queda correlacionado mecánicamente con el error centrado, porque el promedio de la unidad contiene a ambos. Stephen Nickell caracterizó el sesgo resultante, que es de orden $1/T$: serio con cinco o diez períodos, menor con cien (Nickell, 1981). Los paneles históricos en ventanas seculares, con $T$ de cinco a diez por polidad, están en la zona peligrosa.
+Es natural querer incluir el resultado del período anterior como una variable más del modelo (un regresor), porque la protesta de hoy depende de la de ayer. Combinado con efectos fijos, eso produce un problema conocido. Al centrar, el rezago centrado queda correlacionado mecánicamente con el error centrado, porque el promedio de la unidad contiene a ambos. Stephen Nickell caracterizó el sesgo resultante, que es de orden $1/T$: serio con cinco o diez períodos, menor con cien (Nickell, 1981). Los paneles históricos en ventanas seculares, con $T$ de cinco a diez por polidad, están en la zona peligrosa.
 
 ### Incertidumbre: agrupar
 
@@ -181,7 +179,7 @@ Ruixue Jia ofrece un ejemplo histórico de cómo se construye un argumento con e
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C023](../../assets/diagramas/clases/C023-ejemplo.svg)
+![Dispersión de seis décadas en dos villas ficticias: la recta agrupada baja con pendiente -0,28 y dentro de cada villa la relación sube con pendiente 0,50.](../../assets/diagramas/clases/C023-ejemplo.svg)
 
 Los seis datos **ficticios** del caso de apertura son:
 
@@ -311,17 +309,13 @@ Tres extensiones. Reduce el número de villas a 6 y observa qué ocurre con la t
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que los efectos fijos de unidad eliminan el sesgo debido a factores aditivos constantes dentro de la unidad, y los de tiempo, el debido a factores aditivos comunes a todas las unidades en un período. Es álgebra.
+Lo más firme es álgebra: los efectos fijos de unidad eliminan el sesgo que producen los factores aditivos constantes dentro de la unidad, y los de tiempo eliminan el de los factores comunes a todas las unidades en un período. Igual de sólido es que ignorar la correlación entre años dentro de una misma unidad puede producir tasas de falsos positivos muy por encima del nivel nominal.
 
-**Sostiene con firmeza** que ignorar la correlación serial dentro de unidades puede producir tasas de falsos positivos muy superiores al nivel nominal.
+Con menos seguridad podemos decir que, en muchas preguntas históricas comparadas, el estimador intra-unidad es más creíble que la comparación transversal. La cláusula importa: lo es cuando los confusores principales son permanentes, cuando hay variación suficiente dentro de cada unidad y cuando el error de medición no domina esa variación.
 
-**Sostiene moderadamente** que, en muchas preguntas históricas comparadas, el estimador intra-unidad es más creíble que la comparación transversal. La cláusula es importante: es más creíble cuando los confusores principales son permanentes, hay variación intra-unidad suficiente y el error de medición no domina esa variación.
+Lo discutible es cómo interpretar los resultados que se desvanecen con efectos fijos. El caso de ingreso y democracia sirve de ejemplo: un coeficiente intra-país cercano a cero puede significar que no hay efecto, que opera en plazos más largos que el panel o que el error de medición lo atenuó. Otros trabajos, como el de Haber y Menaldo sobre recursos naturales y autoritarismo, han usado series largas y comparación dentro de cada país para cuestionar un resultado transversal muy consolidado (Haber y Menaldo, 2011), y esa línea también ha generado réplica.
 
-**Es materia de debate** la interpretación de resultados que desaparecen con efectos fijos. El caso de ingreso y democracia es ilustrativo: un coeficiente intra-país cercano a cero puede leerse como ausencia de efecto, como efecto que opera en plazos más largos que el panel o como señal atenuada por error de medición. Otros trabajos, como el de Haber y Menaldo sobre recursos naturales y autoritarismo, han usado series largas y comparación intrapaís para cuestionar un resultado transversal consolidado (Haber y Menaldo, 2011), y esa línea también ha generado réplica.
-
-**No sostiene** que un modelo de dos vías sea un experimento. Confusores variables por unidad y período, causalidad inversa y cambios en el registro sobreviven intactos.
-
-**No sostiene** que agrupar errores resuelva la inferencia con pocas unidades ni con dependencia entre unidades vecinas.
+Lo que no se puede concluir es que un modelo de dos vías equivalga a un experimento: los confusores que varían por unidad y período, la causalidad inversa y los cambios en el registro sobreviven intactos. Tampoco que agrupar los errores resuelva la inferencia cuando hay pocas unidades o cuando las unidades vecinas dependen unas de otras.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -337,7 +331,7 @@ Para la pregunta del bloque en versión regional, un diseño razonable usaría c
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): la tabla de cuatro columnas.** Retoma el preregistro que escribiste en [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md) y amplíalo a panel. Con el generador de la práctica, produce tu propio mundo cambiando los parámetros, incluido al menos un confusor por villa y año que elijas en secreto. Entrega los datos a otra pareja. Con los datos recibidos, produce la tabla de cuatro columnas con errores agrupados, el porcentaje de variación del precio que es intra-villa y un párrafo de doscientas palabras que termine con la frase «Este resultado sería engañoso si...». Al final, las parejas revelan sus confusores y evalúan si esa frase los anticipó.
+**Taller: la tabla de cuatro columnas.** Retoma el preregistro que escribiste en [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md) y amplíalo a panel. Con el generador de la práctica, produce tu propio mundo cambiando los parámetros, incluido al menos un confusor por villa y año; anota cuál es en un papel aparte y no lo mires mientras analizas. Trabaja solo con los datos: produce la tabla de cuatro columnas con errores agrupados, el porcentaje de variación del precio que es intra-villa y un párrafo de doscientas palabras que termine con la frase «Este resultado sería engañoso si...». Al final abre el papel y evalúa si esa frase anticipó tu confusor. Si lo haces con otras personas, intercambien los datos y revelen los confusores al terminar.
 
 **Ejercicio 1 (básico).** Dos villas ficticias, dos años. Villa A: $(x,y)=(10,4)$ y $(14,6)$. Villa B: $(20,1)$ y $(26,4)$. Calcula el estimador intra-villa.
 
@@ -400,7 +394,7 @@ Si el mecanismo es la escasez para los compradores, la relación debería ser m�
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que debes convencer a una colega, que solo ha usado regresiones con todas las filas juntas, de que mire sus datos de otra forma. Escribe con tus palabras cómo se lo explicarías, y comprueba que tu explicación contesta esto:
 
 1. ¿Por qué desaparece $\alpha_i$ al centrar y qué condición lo permite?
 2. ¿Cómo puede tener la regresión agrupada signo opuesto a la relación que se da dentro de cada unidad?
@@ -416,7 +410,7 @@ La tabla de cuatro columnas del taller se evalúa con esta rúbrica:
 | Estimación | 25 % | Una sola especificación | Cuatro columnas correctas | Añade la descomposición de la varianza |
 | Inferencia | 25 % | Errores ingenuos | Errores agrupados con número de grupos | Discute pocos grupos y dependencia entre villas |
 | Lectura | 20 % | Comenta solo la columna favorable | Explica qué cambia entre columnas | Vincula cada cambio con un confusor concreto |
-| Amenazas | 20 % | Ausentes | Frase «sería engañoso si» pertinente | Anticipa el confusor oculto de la otra pareja |
+| Amenazas | 20 % | Ausentes | Frase «sería engañoso si» pertinente | Anticipa el confusor oculto |
 | Claridad | 10 % | Jerga sin unidades | Coeficientes con unidades | Legible para un historiador no cuantitativo |
 
 <!-- resumen -->

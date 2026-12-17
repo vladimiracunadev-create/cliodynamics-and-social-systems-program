@@ -11,7 +11,7 @@
 > **Bloque:** [B04 · Estadística y causalidad](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — que la dependencia entre unidades vecinas o emparentadas invalida la inferencia convencional está demostrado; qué corrección es adecuada en cada estudio, y cuánto de la literatura de persistencia sobrevive a ella, se discute activamente.
 
-![Mapa de la clase C080](../../assets/diagramas/clases/C080.svg)
+![Tres explicaciones para el mismo mapa de pueblos amotinados: contagio de uno a otro, un choque común que golpea a todos o pueblos que ya eran parecidos.](../../assets/diagramas/clases/C080.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,13 +37,11 @@ Cualquier cosa que distinguiera a ese valle «explicará» los motines con el mi
 
 ## 🎯 Propósito
 
-Esta es la última clase del bloque, y le toca el supuesto que hemos dejado pasar en todas las anteriores. Cuando contamos treinta villas, hicimos como si fueran treinta testimonios. Pero las villas comparten la misma sequía, compran en el mismo mercado, leen los mismos bandos y se enteran en tres días de que en la villa de al lado la gente asaltó la alhóndiga y el cabildo cedió. Si doce villas vecinas se amotinan la misma primavera, ¿hemos observado doce motines o uno que se contagió?
+La helada del valle deja una pregunta que atraviesa todas las clases anteriores sin que la hayamos hecho: ¿hemos observado ocho motines o uno que se contagió? Esta es la última clase del bloque y le toca el supuesto que dejamos pasar cada vez. Cuando contamos treinta villas, hicimos como si fueran treinta testimonios. Pero las villas comparten la misma sequía, compran en el mismo mercado, leen los mismos bandos y se enteran en tres días de que en la villa de al lado la gente asaltó la alhóndiga y el cabildo cedió. Si doce villas vecinas se amotinan la misma primavera, no es obvio que haya doce observaciones.
 
-La pregunta tiene nombre desde fines del siglo XIX: el problema de Galton. Y tiene dos caras. La primera es estadística: con unidades dependientes, hay menos información de la que sugiere el número de filas, y los intervalos, los valores p y las correlaciones «significativas» pueden ser ficticios. La segunda es sustantiva: la dependencia misma puede ser el fenómeno. Que los motines se propaguen es una hipótesis histórica de primer orden, y confundir propagación con respuestas paralelas a un choque común lleva a teorías opuestas.
+La pregunta tiene nombre desde fines del siglo XIX, el problema de Galton, y tiene dos caras. La primera es estadística: con unidades que dependen unas de otras hay menos información de la que sugiere el número de filas, y los intervalos, los valores p y las correlaciones «significativas» pueden ser ficticios. La segunda es sustantiva: la dependencia misma puede ser el fenómeno. Que los motines se propaguen es una hipótesis histórica de primer orden, y confundir propagación con respuestas paralelas a un choque común lleva a teorías opuestas.
 
-La decisión de investigación que esta clase habilita es: **cómo diagnosticar dependencia espacial o genealógica en una muestra histórica, cómo ajustar la incertidumbre por ella y cómo distinguir, hasta donde se pueda, entre contagio, choque común y semejanza previa**. Al terminar deberías poder calcular a mano una I de Moran, contrastarla por permutación, explicar por qué dos mapas sin relación alguna pueden correlacionar con fuerza y escribir la sección de dependencia de un artículo comparado.
-
-Cerramos además la pregunta del trigo, con el documento integrador que el bloque te pide: un análisis preregistrado con línea de base, validación temporal y sección de amenazas.
+Al terminar podrás calcular a mano una I de Moran, que mide cuánto se parecen los vecinos entre sí, y contrastarla por permutación. Sabrás explicar por qué dos mapas sin relación alguna pueden correlacionar con fuerza, y distinguir, hasta donde los datos lo permitan, entre contagio, choque común y semejanza previa. También escribirás la sección de dependencia de un artículo comparado. Con esto cierras la pregunta del trigo, con el documento integrador que el bloque te pide: un análisis preregistrado con línea de base, validación temporal y sección de amenazas.
 
 ## 📋 Resultados de aprendizaje
 
@@ -61,17 +59,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Problema de Galton.** Es la dificultad de hacer inferencia comparativa cuando los casos no son independientes porque están relacionados por proximidad, contacto o ascendencia común. *Definición operacional:* los residuos del modelo de interés están correlacionados entre unidades cercanas en el espacio, en la red o en la genealogía. *Contraejemplo:* dos sociedades que comparten un rasgo por haberlo inventado independientemente bajo condiciones parecidas sí aportan dos testimonios; el parecido por sí solo no es el problema.
+**Problema de Galton.** Es la dificultad de comparar casos para sacar conclusiones generales cuando esos casos no son independientes, porque están emparentados por cercanía, contacto o ascendencia común. Se detecta cuando los residuos de tu modelo se parecen entre unidades cercanas en el espacio, en una red o en una genealogía. Dos sociedades que inventaron un rasgo por separado, en condiciones parecidas, sí aportan dos testimonios: el parecido por sí solo no es el problema, lo es que no sepamos si fue invención independiente.
 
-**Matriz de vecindad.** Es la declaración de quién está relacionado con quién y con qué intensidad. *Definición operacional:* una matriz $W$ cuyo elemento $w_{ij}$ es positivo si $j$ cuenta como vecino de $i$ (por frontera común, distancia, camino o comercio) y cero en caso contrario, con diagonal nula. *Contraejemplo:* usar distancia en línea recta entre dos villas separadas por una cordillera sin paso declara vecinas a dos poblaciones que no se hablaban.
+**Matriz de vecindad.** Antes de medir si los vecinos se parecen, tienes que decir quiénes son vecinos. La matriz de vecindad $W$ lo hace: su elemento $w_{ij}$ es positivo si $j$ cuenta como vecino de $i$ (por frontera común, distancia, camino o comercio) y cero si no, con la diagonal nula. Es una decisión sustantiva: usar la distancia en línea recta entre dos villas separadas por una cordillera sin paso declara vecinas a dos poblaciones que no se hablaban.
 
-**I de Moran.** Es una medida del parecido entre unidades vecinas. *Definición operacional:* la covariación de las desviaciones respecto de la media entre pares de vecinos, normalizada por la varianza total y el número de vínculos (Moran, 1950). *Contraejemplo:* una I alta no dice por qué se parecen los vecinos; contagio, choque común y migración la producen igual.
+**I de Moran.** Es una medida de cuánto se parecen las unidades vecinas, definida como la covariación de las desviaciones respecto de la media entre pares de vecinos, normalizada por la varianza total y el número de vínculos (Moran, 1950). Un valor alto indica manchas, un valor negativo un patrón de damero. No dice *por qué* se parecen los vecinos: contagio, choque común y migración la producen igual.
 
-**Contagio.** Es el efecto del comportamiento de una unidad sobre el de otra. *Definición operacional:* manteniendo constantes las condiciones propias de $i$, intervenir sobre el resultado de $j$ cambiaría el de $i$. *Contraejemplo:* dos villas que se amotinan la misma semana porque la misma pragmática se leyó en ambas el mismo domingo no se han contagiado.
+**Contagio.** Una unidad influye en otra: el comportamiento de $j$ cambia el de $i$, aunque las condiciones propias de $i$ sigan iguales. Si «moviéramos» el resultado de $j$ y el de $i$ cambiara, hay contagio. Dos villas que se amotinan la misma semana porque en ambas se leyó el mismo domingo una misma pragmática no se han contagiado; las dos respondieron a una misma causa.
 
-**Choque común.** Es un factor que afecta simultáneamente a un conjunto de unidades vecinas. *Definición operacional:* una variable espacialmente estructurada que, de ser observada y condicionada, eliminaría la correlación entre los resultados de los vecinos. *Contraejemplo:* un choque que afecta por igual a todas las villas del reino lo absorbe un efecto fijo de año; el problema de esta clase es el que afecta a unas regiones y no a otras.
+**Choque común.** Es un factor que golpea a la vez a un grupo de unidades vecinas, como una helada, un intendente torpe o un alza regional del precio. Lo reconoces porque, si pudieras observarlo y condicionar por él, desaparecería la correlación entre los resultados de los vecinos. Un choque que afecta a todas las villas del reino lo absorbe un efecto fijo de año; el problema de hoy es el que afecta a unas regiones y no a otras.
 
-**Homofilia.** Es la semejanza entre unidades conectadas debida a que se conectaron o se ubicaron juntas por ser semejantes. *Definición operacional:* el parecido en características relevantes precede al vínculo o al período de estudio. *Contraejemplo:* que dos villas mineras estén comunicadas por un camino construido porque ambas eran mineras genera semejanza sin que circule influencia alguna.
+**Homofilia.** Es el parecido entre unidades conectadas que existe *porque* se conectaron o se ubicaron juntas siendo parecidas, y no porque una influyera en la otra. Dos villas mineras unidas por un camino que se construyó justamente porque ambas eran mineras se parecen sin que circule ninguna influencia entre ellas.
 
 ## 📖 Desarrollo
 
@@ -93,7 +91,7 @@ $$
 
 El numerador de la segunda fracción suma, para cada par de vecinos, el producto de sus desviaciones: positivo si ambos están por encima o ambos por debajo de la media, negativo si están en lados opuestos. Es la covarianza de [C020](../B04-estadistica-y-causalidad/C020-correlacion-y-covarianza.md), restringida a los pares que la matriz declara relacionados. Valores positivos altos indican manchas; valores negativos, un patrón de damero. Sin autocorrelación, el valor esperado no es cero sino $-1/(N-1)$, diferencia que importa con pocas unidades.
 
-Para saber si el valor observado es inusual se permuta: se reparten los mismos valores al azar entre las posiciones del mapa miles de veces y se cuenta con qué frecuencia la I simulada alcanza la observada. Es el contraste de [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md), usado ahora para preguntar por el mapa mismo.
+Para saber si el valor observado es inusual, se permuta: se reparten los mismos valores al azar entre las posiciones del mapa miles de veces y se cuenta con qué frecuencia la I simulada alcanza la observada. Es el contraste de [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md), usado ahora para preguntar por el mapa mismo.
 
 Dos cautelas. El resultado depende de $W$, de modo que conviene calcularlo con dos o tres definiciones de vecindad defendibles. Y lo que hay que diagnosticar para juzgar una regresión es la autocorrelación de los **residuos**: que la protesta esté agrupada no es un problema si el modelo incluye la causa agrupada que la explica.
 
@@ -125,21 +123,21 @@ Volvamos a la primavera de 1766. Tres historias producen el mismo mapa de motine
 
 ```mermaid
 flowchart TD
-    A[Motines agrupados en un valle] --> B[Contagio desde la cabecera]
-    A --> C[Choque comun: helada y precio regional]
-    A --> D[Homofilia: villas parecidas desde antes]
-    B --> E[Predice secuencia por caminos y mercados]
-    B --> F[Predice copia del repertorio y de las consignas]
-    C --> G[Predice simultaneidad ajustada a la exposicion]
-    C --> H[Predice alza de precio antes del primer motin en todas]
-    D --> I[Predice agrupamiento tambien en episodios anteriores]
-    D --> J[Predice agrupamiento de otros rasgos previos]
-    E --> K[Evidencia: fechas finas, red de caminos, texto de pasquines]
-    G --> L[Evidencia: clima y precios por villa]
-    I --> M[Evidencia: protesta en decadas previas]
+    A["Motines agrupados en un valle"] --> B["Contagio desde la cabecera"]
+    A --> C["Choque común: helada y precio regional"]
+    A --> D["Homofilia: villas parecidas desde antes"]
+    B --> E["Predice secuencia por caminos y mercados"]
+    B --> F["Predice copia del repertorio y de las consignas"]
+    C --> G["Predice simultaneidad ajustada a la exposición"]
+    C --> H["Predice alza de precio antes del primer motín en todas"]
+    D --> I["Predice agrupamiento también en episodios anteriores"]
+    D --> J["Predice agrupamiento de otros rasgos previos"]
+    E --> K["Evidencia: fechas finas, red de caminos, texto de pasquines"]
+    G --> L["Evidencia: clima y precios por villa"]
+    I --> M["Evidencia: protesta en décadas previas"]
 ```
 
-La columna inferior es un programa de archivo. Las **fechas finas** separan contagio de simultaneidad: con datos anuales, ambas historias son indistinguibles. La **red de comunicación** permite preguntar si la propagación siguió caminos antes que distancias. El **repertorio** ofrece evidencia cualitativa de gran valor: que en la tercera villa se griten las mismas consignas y se exija la misma tasa que en la primera es difícil de explicar por una helada.
+La fila inferior es un programa de archivo, una lista de lo que habría que ir a buscar. Las **fechas finas** separan contagio de simultaneidad: con datos anuales, ambas historias son indistinguibles. La **red de comunicación** permite preguntar si la propagación siguió caminos antes que distancias. El **repertorio** ofrece evidencia cualitativa de gran valor: que en la tercera villa se griten las mismas consignas y se exija la misma tasa que en la primera es difícil de explicar por una helada.
 
 El caso clásico es la oleada inglesa de 1830 conocida como los disturbios de Swing. Aidt, Leon-Ablan y Satchell estudian su difusión con datos de fechas y lugares, y encuentran que la información local sobre disturbios cercanos tuvo un papel importante en su propagación (Aidt, Leon-Ablan y Satchell, 2022). A otra escala, Kurt Weyland analiza cómo las olas de movilización democrática se difundieron entre países de Europa y América Latina desde 1848, y argumenta que la forma de la difusión cambió con la capacidad organizativa de quienes recibían la noticia (Weyland, 2014). Ambos trabajos muestran que la dependencia entre unidades puede ser el objeto de estudio. [C108](../B14-guerra-revolucion-y-colapso/C108-contagio-regional-y-olas-de-protesta.md) retoma el contagio de la protesta con más detalle.
 
@@ -147,7 +145,7 @@ Incluso con buena evidencia, la separación es difícil. Las noticias viajan por
 
 ### Cuántas observaciones hay
 
-Una manera intuitiva de informar el daño es el tamaño muestral efectivo. Si $N$ villas se agrupan en comarcas de $m$ villas cada una, con correlación $r$ entre villas de la misma comarca y nula entre comarcas, la varianza de la media se infla por el factor $1+(m-1)r$, y
+Una manera intuitiva de informar el daño es el tamaño muestral efectivo, la misma idea de C022. Si $N$ villas se agrupan en comarcas de $m$ villas cada una, con correlación $r$ entre villas de la misma comarca y nula entre comarcas, la varianza de la media se infla por el factor $1+(m-1)r$, y
 
 $$
 N_{\text{ef}}=\frac{N}{1+(m-1)r}.
@@ -157,7 +155,7 @@ Con 240 villas en comarcas de 12 y una correlación interna de 0,5, el factor es
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C080](../../assets/diagramas/clases/C080-ejemplo.svg)
+![Seis villas ficticias a lo largo de un río con los mismos valores de motines en dos órdenes: en gradiente la I de Moran es 0,64 y alternados es -0,94.](../../assets/diagramas/clases/C080-ejemplo.svg)
 
 Seis villas **ficticias** se suceden a lo largo de un valle, numeradas de la cabecera a la desembocadura. Cada una es vecina de las contiguas. El número de motines registrados en una década fue:
 
@@ -245,17 +243,13 @@ Ese es el núcleo de la crítica de Kelly, reproducido en cuarenta líneas. Tres
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que la dependencia espacial positiva, ignorada, infla la tasa de falsos positivos en correlaciones y regresiones entre variables espacialmente estructuradas. Es un resultado analítico y de simulación.
+Lo más seguro es que la dependencia espacial positiva, si se ignora, infla la tasa de falsos positivos en correlaciones y regresiones entre variables que tienen estructura espacial; es un resultado analítico y de simulación. La dependencia genealógica plantea exactamente el mismo problema en comparaciones entre sociedades o lenguas emparentadas.
 
-**Sostiene con firmeza** que la dependencia genealógica plantea el mismo problema en comparaciones entre sociedades o lenguas emparentadas.
+Con menos seguridad se puede decir que varias formas de protesta se difunden entre lugares conectados. Hay estudios cuidadosos, con fechas y lugares precisos, como los de los disturbios de Swing, y una historiografía amplia sobre oleadas. Cuánto se debe a contagio y cuánto a exposición común varía según el episodio y según cómo se identifique.
 
-**Sostiene moderadamente** que varias formas de protesta se difunden entre lugares conectados. Hay estudios cuidadosos con fechas y lugares precisos, como los de los disturbios de Swing, y una historiografía amplia de oleadas. La magnitud del componente de contagio frente al de exposición común varía según el episodio y la identificación.
+Hay debates abiertos. Uno metodológico y vivo es cuánto de la literatura de persistencia histórica sobrevive a una inferencia espacial adecuada, qué correcciones bastan y cómo elegir su alcance; incluye respuestas de autores afectados. Otro es la elección de la matriz de vecindad, que en historia debería reflejar los caminos, ríos navegables, circuitos comerciales y jurisdicciones de la época, información a menudo incompleta.
 
-**Es materia de debate** cuánto de la literatura de persistencia histórica sobrevive a la inferencia espacial adecuada, qué correcciones son suficientes y cómo elegir su alcance. Es una discusión metodológica viva, con respuestas de autores afectados.
-
-**Es materia de debate** también la elección de la matriz de vecindad, que en historia debería reflejar caminos, ríos navegables, circuitos comerciales y jurisdicciones de la época, información frecuentemente incompleta.
-
-**No sostiene** que corregir los errores estándar identifique un efecto causal ni que un coeficiente de rezago espacial mida contagio. Ambas lecturas requieren supuestos adicionales sobre choques comunes.
+Hay dos lecturas que estos resultados no autorizan. Corregir los errores estándar no identifica un efecto causal, y un coeficiente de rezago espacial no mide por sí solo contagio. Ambas lecturas requieren supuestos adicionales sobre los choques comunes.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -269,7 +263,7 @@ Chile añade una particularidad geométrica. Es un territorio casi unidimensiona
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): el cierre del bloque.** Termina el protocolo que iniciaste en [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md), ampliaste en [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md) y redactaste en [C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md). Con un panel sintético de treinta villas y sesenta años generado por ti (añade a las villas una posición en una cuadrícula y un componente espacial en la protesta), entrega un análisis de cuatro páginas con: (1) pregunta y preregistro, fechado antes de correr el modelo principal; (2) descripción según [C019](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md); (3) tabla de cuatro columnas según [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md); (4) validación con origen móvil, dos líneas de base y habilidad de Brier según [C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md); (5) tratamiento de villas con pocas carestías según [C077](../B04-estadistica-y-causalidad/C077-inferencia-bayesiana-para-datos-historicos-escasos.md); (6) I de Moran de los residuos y conclusión bajo una corrección espacial; (7) sección de amenazas, incluida la frase sobre qué diseño de [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md) permitiría hablar de causas. Otra pareja actúa como árbitro y devuelve una página.
+**Taller: el cierre del bloque.** Termina el protocolo que iniciaste en [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md), ampliaste en [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md) y redactaste en [C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md). Con un panel sintético de treinta villas y sesenta años generado por ti (añade a las villas una posición en una cuadrícula y un componente espacial en la protesta), entrega un análisis de cuatro páginas con: (1) pregunta y preregistro, fechado antes de correr el modelo principal; (2) descripción según [C019](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md); (3) tabla de cuatro columnas según [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md); (4) validación con origen móvil, dos líneas de base y habilidad de Brier según [C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md); (5) tratamiento de villas con pocas carestías según [C077](../B04-estadistica-y-causalidad/C077-inferencia-bayesiana-para-datos-historicos-escasos.md); (6) I de Moran de los residuos y conclusión bajo una corrección espacial; (7) sección de amenazas, incluida la frase sobre qué diseño de [C078](../B04-estadistica-y-causalidad/C078-disenos-cuasiexperimentales-y-experimentos-naturales.md) permitiría hablar de causas. Cuando lo termines, déjalo reposar y léelo como árbitro: escribe una página de objeciones a tu propio análisis y decide cuáles cambiarían tu conclusión. Si lo haces con otras personas, intercambien los análisis y que cada una arbitre el de la otra.
 
 **Ejercicio 1 (básico).** Cuatro villas en línea tienen protestas 8, 6, 2, 0. Con vecindad por contigüidad, calcula la I de Moran y su valor esperado sin autocorrelación.
 
@@ -332,7 +326,7 @@ El alza común de octubre es evidencia de choque compartido y establece que amba
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Has llegado al final del bloque, y la pregunta con que empezó sigue ahí. Antes de pasar a lo siguiente, escribe con tus palabras lo que le contarías a alguien que no hizo estas diez clases, apoyándote en estas preguntas:
 
 1. ¿Cuál fue la objeción de Galton a Tylor y por qué sigue siendo pertinente?
 2. ¿Qué mide la I de Moran y por qué su valor esperado sin autocorrelación no es cero?

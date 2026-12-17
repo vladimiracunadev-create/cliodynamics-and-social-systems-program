@@ -11,7 +11,7 @@
 > **Bloque:** [B04 · Estadística y causalidad](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — la lógica de diferencias en diferencias, variables instrumentales y discontinuidad está bien desarrollada; la credibilidad de cada aplicación histórica depende de supuestos sustantivos que se discuten caso por caso.
 
-![Mapa de la clase C078](../../assets/diagramas/clases/C078.svg)
+![Escena: dos pueblos gemelos a ambos lados de una sierra; una helada cae sobre uno y no sobre el otro, como si el cielo hubiera sorteado.](../../assets/diagramas/clases/C078.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,13 +37,11 @@ Una segunda objeción es menos cómoda. ¿Por qué esas doce villas recibieron e
 
 ## 🎯 Propósito
 
-Llevamos varias clases repitiendo la misma advertencia. La correlación no identifica dirección, la regresión no elimina confusores omitidos, los efectos fijos no tocan lo que varía por villa y año, la anticipación no es causalidad. Es hora de preguntar qué sí podría sostener una afirmación causal sobre el pasado, donde nadie puede asignar al azar malas cosechas a unas villas y no a otras.
+El caso del camino deja a la vista algo que llevamos varias clases repitiendo con otras palabras. La correlación no identifica dirección, la regresión no elimina los confusores omitidos, los efectos fijos no tocan lo que varía por villa y año, y anticipar no es causar. Toca preguntar qué *sí* podría sostener una afirmación causal sobre el pasado, donde nadie puede asignar al azar las malas cosechas a unas villas y no a otras. El camino de 1760 muestra el problema en pequeño: la caída de los motines es real, pero lo que no sabemos es qué habría pasado sin camino.
 
-La respuesta es buscar situaciones en que algo parecido a una asignación al azar ocurrió por su cuenta. Una helada que cayó de un lado de la sierra y no del otro. Una línea administrativa que separó dos pueblos por lo demás iguales. Una reforma que llegó a unas provincias diez años antes que a otras por razones ajenas a su conflictividad. A esas situaciones se las llama experimentos naturales, y a los procedimientos para explotarlas, diseños cuasiexperimentales.
+La respuesta es buscar situaciones en que algo parecido a una asignación al azar ocurrió por su cuenta. Una helada que cayó de un lado de la sierra y no del otro. Una línea administrativa que separó dos pueblos por lo demás iguales. Una reforma que llegó a unas provincias diez años antes que a otras por razones ajenas a su conflictividad. A esas situaciones se las llama experimentos naturales, y a los procedimientos para aprovecharlas, diseños cuasiexperimentales.
 
-La decisión de investigación que esta clase habilita es: **reconocer cuándo una fuente de variación histórica es lo bastante ajena al resultado como para sostener una inferencia causal, elegir el diseño que le corresponde y someter su supuesto central a pruebas que podría no pasar**. Al terminar deberías poder calcular a mano una estimación de diferencias en diferencias con su placebo, explicar qué exige un instrumento, enunciar qué estima una discontinuidad geográfica y escribir el informe de arbitraje de un artículo de persistencia.
-
-La etiqueta «experimento natural» tiene mucho prestigio, y el prestigio invita a usarla de más. La mitad de la clase es aprender a decir que no.
+Al terminar podrás calcular a mano una estimación de diferencias en diferencias y su placebo (la misma cuenta aplicada a una fecha donde no debería haber efecto), explicar qué le exige uno a un instrumento, decir qué estima una discontinuidad geográfica y a quién se aplica, y escribir el informe de arbitraje de un artículo de persistencia histórica. La etiqueta «experimento natural» tiene mucho prestigio, y el prestigio invita a usarla de más. La mitad de la clase consiste en aprender a decir que no.
 
 ## 📋 Resultados de aprendizaje
 
@@ -61,17 +59,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Resultados potenciales.** Son los valores que tomaría el resultado de una unidad bajo cada condición posible. *Definición operacional:* para la villa $i$, $Y_i(1)$ con camino e $Y_i(0)$ sin él; el efecto es $Y_i(1)-Y_i(0)$ y solo se observa uno de los dos términos. *Contraejemplo:* la diferencia entre la villa antes y después no es su efecto causal, porque la villa de 1750 no es la villa de 1765 sin camino.
+**Resultados potenciales.** Para cada villa existen dos mundos posibles: uno con camino y otro sin él. Los resultados potenciales son los valores que tomaría el resultado en cada uno, $Y_i(1)$ con camino e $Y_i(0)$ sin él, y el efecto sobre la villa es $Y_i(1)-Y_i(0)$. El problema fundamental es que solo ves uno de los dos términos. Comparar a la villa antes y después no resuelve eso, porque la villa de 1750 no es la villa de 1765 sin camino.
 
-**Tendencias paralelas.** Es el supuesto de que, en ausencia del tratamiento, el resultado promedio de tratados y controles habría cambiado lo mismo. *Definición operacional:* $E[Y_1(0)-Y_0(0)\mid \text{tratado}]=E[Y_1(0)-Y_0(0)\mid \text{control}]$. *Contraejemplo:* que ambos grupos tengan el mismo nivel inicial no implica tendencias paralelas, y que tengan niveles distintos no las impide.
+**Tendencias paralelas.** Es el supuesto central de diferencias en diferencias: que, sin el tratamiento, el resultado promedio de tratados y controles habría cambiado lo mismo. En fórmula, $E[Y_1(0)-Y_0(0)\mid \text{tratado}]=E[Y_1(0)-Y_0(0)\mid \text{control}]$. Es una afirmación sobre un mundo que no ocurrió. Que ambos grupos partan del mismo nivel no la garantiza, y que partan de niveles distintos no la impide: lo que importa es la *pendiente*.
 
-**Instrumento.** Es una variable que desplaza la causa de interés y que se relaciona con el resultado solo a través de ella. *Definición operacional:* debe cumplir relevancia (mueve la causa), independencia (es ajena a los confusores) y exclusión (no tiene otro camino hacia el resultado). *Contraejemplo:* la lluvia como instrumento del precio del grano viola la exclusión si la lluvia también impide a la gente reunirse en la plaza.
+**Instrumento.** Es una palanca externa: algo que mueve la causa que te interesa y que afecta al resultado solo a través de ella. Debe cumplir tres condiciones. Relevancia: mueve de verdad la causa. Independencia: es ajeno a los confusores. Exclusión: no tiene otro camino hacia el resultado. La lluvia como instrumento del precio del grano viola la exclusión si la lluvia también impide que la gente se junte en la plaza.
 
-**Discontinuidad.** Es un diseño que compara unidades situadas apenas a un lado y apenas al otro de un umbral que asigna el tratamiento. *Definición operacional:* se estima el salto en el resultado en el punto de corte, bajo el supuesto de que todo lo demás varía de manera continua allí. *Contraejemplo:* comparar la costa con el interior lejano usando una frontera provincial que coincide con una cordillera no es una discontinuidad creíble: en la frontera salta todo.
+**Discontinuidad.** Si un umbral asigna el tratamiento (todas las villas de más de mil vecinos, por ejemplo), las villas que quedaron apenas a un lado y apenas al otro deberían parecerse en todo salvo en el tratamiento. El diseño estima el salto del resultado en el punto de corte, suponiendo que todo lo demás varía de manera continua allí. Si en el umbral salta todo, como cuando una frontera provincial coincide con una cordillera, no es creíble.
 
-**Experimento natural.** Es un episodio en que la asignación de la causa de interés fue, por razones documentables, como si fuera aleatoria. *Definición operacional:* se puede describir el proceso de asignación con fuentes y argumentar que no dependió del resultado ni de sus determinantes, y el argumento genera comprobaciones empíricas (Dunning, 2012). *Contraejemplo:* una reforma adoptada por las provincias que la pidieron no es un experimento natural, aunque sus efectos se hayan estimado con un panel.
+**Experimento natural.** Es un episodio en que la causa fue asignada, por razones que se pueden documentar, como si fuera al azar. Para sostener la etiqueta tienes que describir con fuentes cómo se asignó y argumentar que la asignación no dependió del resultado ni de sus determinantes; ese argumento, además, produce comprobaciones empíricas (Dunning, 2012). Una reforma adoptada por las provincias que la pidieron no lo es, aunque sus efectos se hayan estimado con un panel.
 
-**Prueba de falsación.** Es una comprobación cuyo resultado debería ser nulo si el diseño es válido. *Definición operacional:* aplicar el mismo estimador a una fecha anterior al tratamiento, a un resultado que no debería responder o a unidades que no pudieron ser tratadas. *Contraejemplo:* añadir controles hasta que el coeficiente principal no cambie no es una prueba de falsación.
+**Prueba de falsación.** Es una comprobación que debería salir nula si tu diseño es válido: aplicar el mismo estimador a una fecha anterior al tratamiento, a un resultado que no debería reaccionar, o a unidades que no pudieron ser tratadas. Si da un efecto, algo anda mal. Añadir controles hasta que el coeficiente principal no cambie no es una prueba de falsación.
 
 ## 📖 Desarrollo
 
@@ -83,32 +81,32 @@ En la economía y la ciencia política de fines del siglo XX, esa lógica se sis
 
 ### El problema fundamental
 
-Para la villa $i$, el efecto del camino es $Y_i(1)-Y_i(0)$. Nunca observamos ambos términos. Lo mejor que puede hacerse es estimar un promedio sobre un grupo, sustituyendo el término no observado por el comportamiento de otras unidades. La comparación ingenua entre tratados y controles se descompone así:
+Para la villa $i$, el efecto del camino es $Y_i(1)-Y_i(0)$: lo que le pasó con camino menos lo que le habría pasado sin él. Nunca observamos ambos términos. Lo mejor que puede hacerse es estimar un promedio sobre un grupo, sustituyendo el término no observado por el comportamiento de otras unidades. La comparación ingenua entre tratados y controles se descompone así:
 
 $$
 E[Y\mid T]-E[Y\mid C]=\underbrace{E[Y(1)-Y(0)\mid T]}_{\text{efecto sobre los tratados}}+\underbrace{E[Y(0)\mid T]-E[Y(0)\mid C]}_{\text{sesgo de selección}}.
 $$
 
-El segundo sumando es la diferencia que habría existido entre los grupos sin tratamiento alguno. En un experimento, la aleatorización lo hace cero en esperanza. En historia, cada diseño es una manera distinta de argumentar que ese término es cero, o que puede restarse.
+El segundo sumando, el sesgo de selección, es la diferencia que habría existido entre los grupos aunque ninguno hubiera recibido el camino. En un experimento, la aleatorización lo hace cero en esperanza. En historia, cada diseño es una manera distinta de argumentar que ese término es cero, o que puede restarse.
 
 ### Cuatro diseños
 
 ```mermaid
 flowchart TD
-    A[Pregunta causal sobre el pasado] --> B{Que tipo de variacion existe}
-    B -->|Unas unidades cambian en una fecha y otras no| C[Diferencias en diferencias]
-    B -->|Algo ajeno desplaza la causa| D[Variable instrumental]
-    B -->|Un umbral asigna el tratamiento| E[Discontinuidad]
-    B -->|Un solo caso tratado y varios comparables| F[Control sintetico]
-    C --> G[Supuesto: tendencias paralelas]
-    D --> H[Supuesto: exclusion e independencia]
-    E --> I[Supuesto: continuidad en el umbral]
-    F --> J[Supuesto: la combinacion seguiria ajustando]
-    G --> K[Pruebas de falsacion]
+    A["Pregunta causal sobre el pasado"] --> B{"¿Qué tipo de variación existe?"}
+    B -->|"Unas unidades cambian en una fecha y otras no"| C["Diferencias en diferencias"]
+    B -->|"Algo ajeno desplaza la causa"| D["Variable instrumental"]
+    B -->|"Un umbral asigna el tratamiento"| E["Discontinuidad"]
+    B -->|"Un solo caso tratado y varios comparables"| F["Control sintético"]
+    C --> G["Supuesto: tendencias paralelas"]
+    D --> H["Supuesto: exclusión e independencia"]
+    E --> I["Supuesto: continuidad en el umbral"]
+    F --> J["Supuesto: la combinación seguiría ajustando"]
+    G --> K["Pruebas de falsación"]
     H --> K
     I --> K
     J --> K
-    B -->|Ninguna de estas| L[Describir y no hablar de efectos]
+    B -->|"Ninguna de estas"| L["Describir y no hablar de efectos"]
 ```
 
 El último nodo es parte del método. Muchas preguntas históricas importantes no tienen ninguna de esas variaciones disponibles, y la respuesta correcta es un estudio descriptivo bien hecho.
@@ -129,7 +127,7 @@ Hay tres amenazas adicionales que en historia aparecen todo el tiempo. La **anti
 
 ### Variables instrumentales
 
-Supón que queremos el efecto del **precio** sobre los motines y nos preocupa la causalidad inversa. Si las lluvias de primavera alteran la cosecha, y la cosecha el precio, podemos usar solo la parte de la variación del precio que proviene de la lluvia. Con un instrumento $Z$, una causa $X$ y un resultado $Y$, el estimador simple es
+Supón que queremos el efecto del **precio** sobre los motines y nos preocupa la causalidad inversa. Si las lluvias de primavera alteran la cosecha, y la cosecha el precio, podemos usar solo la parte de la variación del precio que proviene de la lluvia. Con un instrumento $Z$ (la lluvia), una causa $X$ (el precio) y un resultado $Y$ (los motines), el estimador simple es
 
 $$
 \hat{\beta}_{VI}=\frac{\operatorname{cov}(Z,Y)}{\operatorname{cov}(Z,X)},
@@ -151,7 +149,7 @@ La versión geográfica usa una frontera administrativa como umbral. Es la favor
 
 ### Control sintético
 
-A veces hay un solo caso tratado: una ciudad que liberalizó su comercio de granos en 1765 y ninguna otra. El control sintético construye un comparador como promedio ponderado de ciudades no tratadas, con pesos elegidos para que el promedio reproduzca la trayectoria de la ciudad tratada **antes** de la reforma. La brecha posterior entre ambas es la estimación. Abadie, Diamond y Hainmueller desarrollaron el método con el programa californiano de control del tabaco e incorporan una inferencia por placebos: se finge que cada ciudad del grupo de comparación fue la tratada y se pregunta si la brecha real es inusual (Abadie, Diamond y Hainmueller, 2010).
+A veces hay un solo caso tratado: una ciudad que liberalizó su comercio de granos en 1765 y ninguna otra. El control sintético construye un comparador a medida: un promedio ponderado de ciudades no tratadas, con pesos elegidos para que el promedio reproduzca la trayectoria de la ciudad tratada **antes** de la reforma. La brecha posterior entre ambas es la estimación. Abadie, Diamond y Hainmueller desarrollaron el método con el programa californiano de control del tabaco e incorporan una inferencia por placebos: se finge que cada ciudad del grupo de comparación fue la tratada y se pregunta si la brecha real es inusual (Abadie, Diamond y Hainmueller, 2010).
 
 Exige un período previo largo y bien medido, condición exigente en historia preindustrial, y es vulnerable a choques propios del caso tratado que coincidan con la reforma.
 
@@ -168,7 +166,7 @@ Ante cualquier artículo que anuncie un experimento natural, conviene contestar 
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C078](../../assets/diagramas/clases/C078-ejemplo.svg)
+![Diferencias en diferencias con datos ficticios: las villas con camino bajan de 36 a 30 y a 15 por ciento de años con motín, las villas sin camino de 27 a 25 y a 22; el contrafactual es 27.](../../assets/diagramas/clases/C078-ejemplo.svg)
 
 Formalicemos el caso de apertura con sus datos **ficticios**. La tabla da la proporción de años-villa con motín.
 
@@ -276,17 +274,13 @@ No saques de ahí la regla de restar siempre el placebo. Funciona porque program
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que, cuando la asignación es verdaderamente ajena a los determinantes del resultado, estos diseños recuperan efectos causales bien definidos. Es teoría estadística establecida.
+Lo más firme es teórico: cuando la asignación es verdaderamente ajena a los determinantes del resultado, estos diseños recuperan efectos causales bien definidos. Con el mismo grado de firmeza se sabe que varias prácticas frecuentes pueden producir resultados espurios, como los polinomios de orden alto en discontinuidades, las regresiones de dos vías con adopción escalonada y efectos cambiantes, y los instrumentos débiles.
 
-**Sostiene con firmeza** que varias prácticas frecuentes pueden producir resultados espurios: polinomios de orden alto en discontinuidades, regresiones de dos vías con adopción escalonada y efectos cambiantes, instrumentos débiles.
+En lo sustantivo hay una confianza moderada en que los choques económicos negativos aumentan el riesgo de violencia o protesta en economías agrarias. Hay resultados en esa dirección con diseños distintos, entre ellos choques climáticos y de precios. La magnitud varía mucho, y el signo puede depender de si el choque reduce el ingreso del trabajo o aumenta el valor de lo que se puede capturar.
 
-**Sostiene moderadamente** que los choques económicos negativos aumentan el riesgo de violencia o protesta en economías agrarias. Hay resultados en esa dirección con diseños distintos, incluidos choques climáticos y de precios. La magnitud varía mucho, y el signo puede depender de si el choque reduce ingresos del trabajo o aumenta el valor de lo que se puede capturar.
+Donde hay discusión abierta es en buena parte de la literatura de persistencia histórica, la que atribuye resultados actuales a instituciones o episodios de hace siglos mediante instrumentos o fronteras. La controversia sobre los orígenes coloniales del desarrollo se estudia en [C117](../B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md), y la crítica por autocorrelación espacial, en [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md).
 
-**Es materia de debate** una parte importante de la literatura de persistencia histórica, que atribuye resultados actuales a instituciones o episodios de hace siglos mediante instrumentos o fronteras. La controversia sobre los orígenes coloniales del desarrollo se estudia en [C117](../B16-replicaciones-y-controversias/C117-origenes-coloniales-del-desarrollo.md), y la crítica por autocorrelación espacial, en [C080](../B04-estadistica-y-causalidad/C080-autocorrelacion-espacial-y-el-problema-de-galton.md).
-
-**No sostiene** que un diseño limpio identifique el mecanismo. Saber que el camino redujo los motines no dice si lo hizo abaratando el pan, facilitando el paso de tropas o permitiendo emigrar a los descontentos.
-
-**No sostiene** la validez externa automática. Un efecto local, en un umbral o en una provincia, es eso. Su traslado a otro siglo es una hipótesis nueva.
+Hay dos cosas que un diseño limpio no da. No identifica el mecanismo: saber que el camino redujo los motines no dice si lo hizo abaratando el pan, facilitando el paso de tropas o permitiendo emigrar a los descontentos. Y no garantiza validez externa: un efecto local, en un umbral o en una provincia, es eso, y llevarlo a otro siglo es una hipótesis nueva.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -300,7 +294,7 @@ Para Chile hay candidatos a experimento natural que conviene mirar con esceptici
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): el dictamen.** Recibirás el resumen de un manuscrito ficticio: «Usamos la frontera entre dos intendencias para mostrar que la existencia de pósitos municipales redujo los motines de subsistencia en 40 %. La intendencia oriental exigió pósitos desde 1745; la occidental no. Comparamos 300 villas a menos de cien kilómetros de la frontera, con un polinomio de quinto grado en la distancia». La frontera sigue un río navegable. Redacta un dictamen de dos páginas: contesta las seis preguntas de auditoría, ordena tres objeciones por gravedad, solicita tres análisis indicando qué resultado cambiaría tu recomendación y propone, si existe, un diseño alternativo con los mismos archivos.
+**Taller: el dictamen.** Imagina que te llega, como árbitro, el resumen de un manuscrito ficticio: «Usamos la frontera entre dos intendencias para mostrar que la existencia de pósitos municipales redujo los motines de subsistencia en 40 %. La intendencia oriental exigió pósitos desde 1745; la occidental no. Comparamos 300 villas a menos de cien kilómetros de la frontera, con un polinomio de quinto grado en la distancia». La frontera sigue un río navegable. Redacta un dictamen de dos páginas: contesta las seis preguntas de auditoría, ordena tres objeciones por gravedad, solicita tres análisis indicando qué resultado cambiaría tu recomendación y propone, si existe, un diseño alternativo con los mismos archivos.
 
 **Ejercicio 1 (básico).** En villas tratadas, los motines por década pasan de 8 a 5; en villas de control, de 6 a 7. Calcula la estimación de diferencias en diferencias y escribe el contrafactual que supone.
 
@@ -363,7 +357,7 @@ Primera: la helada destruye también viñas y huertas y reduce la demanda de jor
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Alguien te muestra un artículo que anuncia haber encontrado un «experimento natural». Antes de creerle, ¿qué le preguntarías? Escribe con tus palabras las preguntas y tu razón para cada una, y contrasta después con esto:
 
 1. ¿Por qué el efecto causal sobre una villa concreta no es observable?
 2. Enuncia el supuesto de tendencias paralelas sin usar fórmulas y explica por qué no se puede probar.

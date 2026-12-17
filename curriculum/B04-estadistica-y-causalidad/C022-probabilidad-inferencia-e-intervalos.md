@@ -11,7 +11,7 @@
 > **Bloque:** [B04 · Estadística y causalidad](README.md) · **Nivel:** Intermedio · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — la teoría de intervalos y contrastes está bien establecida bajo sus supuestos; en datos históricos la dificultad principal es que esos supuestos, en particular la independencia, suelen fallar.
 
-![Mapa de la clase C022](../../assets/diagramas/clases/C022.svg)
+![Árbol de decisiones de análisis que se bifurcan: de muchas combinaciones posibles, solo una da p igual a 0,03 y es la que se publica.](../../assets/diagramas/clases/C022.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,13 +37,11 @@ La historia cuantitativa es especialmente vulnerable. Los datos existen antes qu
 
 ## 🎯 Propósito
 
-En las tres clases anteriores describimos, correlacionamos y ajustamos una recta. En todas quedó flotando la misma pregunta: **¿podría este resultado haber salido por casualidad?** Diez años de carestía con seis motines suena a mucho. Pero con diez años, ¿cuánto es mucho?
+El resultado de la estudiante, p = 0,03, se ve convincente. Pero fíjate en que la duda que flotaba en las tres clases anteriores sigue sin respuesta: **¿podría esto haber salido por casualidad?** Diez años de carestía con seis motines suena a mucho. Con solo diez años, sin embargo, ¿cuánto es «mucho»? La inferencia estadística existe para contestar eso, y lo hace con una idea peculiar: imagina que tus datos son una realización entre muchas que el mismo proceso podría haber producido, y describe cuánto variarían tus cálculos a lo largo de todas ellas. En un ensayo clínico la imagen es casi literal, porque se puede repetir el experimento. Para el siglo XVIII de una villa, que ocurrió una sola vez, exige pensar con cuidado qué se está suponiendo. Esta clase no esquiva esa incomodidad.
 
-La inferencia estadística contesta esa pregunta con una construcción intelectual peculiar. Imagina que los datos que tenemos son una realización entre muchas que un mismo proceso podría haber producido, y describe cómo variarían nuestros cálculos a través de esas realizaciones. Para un ensayo clínico la imagen es casi literal. Para el siglo XVIII de una villa, que ocurrió una sola vez, exige pensar qué se está suponiendo. Esta clase no esquiva esa incomodidad.
+Vas a aprender qué intervalo adjuntar a una estimación histórica y qué dice exactamente ese intervalo, y aprenderás a calcularlo a mano para una diferencia de proporciones. Verás por qué cien años que se parecen entre sí no equivalen a cien observaciones, y por qué un valor p pequeño puede ser, simplemente, el producto de haber buscado hasta encontrarlo. También harás un contraste por permutación, que se puede explicar a un historiador sin una sola fórmula, y terminarás escribiendo un preregistro, es decir, un plan de análisis anotado antes de mirar la relación de interés.
 
-La decisión de investigación que habilita es: **qué intervalo adjuntar a una estimación histórica, qué significa exactamente ese intervalo, cuándo es demasiado estrecho por dependencia entre observaciones y cuándo un valor p pequeño es producto de haber buscado**. Al terminar deberías poder calcular a mano un intervalo para una diferencia de proporciones, hacer un contraste por permutación, explicar en dos frases por qué cien años autocorrelacionados no son cien observaciones y detectar la multiplicidad en un artículo que no la declara.
-
-Hay además una distinción que recorrerá todo el bloque y todo el programa: la incertidumbre muestral es solo una de las incertidumbres. Ningún intervalo de confianza contiene información sobre un escribano que mentía.
+Detrás de todo eso hay una distinción que atraviesa el bloque y el programa: la incertidumbre muestral (lo que habría cambiado con otra muestra) es solo una de las incertidumbres. Ningún intervalo de confianza contiene información sobre un escribano que mentía.
 
 ## 📋 Resultados de aprendizaje
 
@@ -61,23 +59,23 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Modelo de probabilidad.** Es la descripción de cómo podrían variar los datos si el proceso que los generó se repitiera. *Definición operacional:* una regla explícita, en fórmulas o en código, que produce conjuntos de datos sintéticos comparables con el observado. *Contraejemplo:* decir «los motines tienen un componente aleatorio» sin especificar si los años son independientes no es un modelo de probabilidad, y de esa especificación dependerá el intervalo.
+**Modelo de probabilidad.** Piensa en una máquina de la que podrías sacar muchas versiones del siglo: años buenos y malos, con motines y sin ellos. El modelo de probabilidad es la descripción de esa máquina, es decir, una regla explícita, en fórmulas o en código, que produce conjuntos de datos sintéticos comparables con el observado. Si dices «los motines tienen un componente aleatorio» sin aclarar si los años son independientes entre sí, todavía no tienes modelo, y de esa aclaración dependerá el intervalo.
 
-**Intervalo de confianza.** Es un rango calculado con un procedimiento que contiene el valor verdadero en una fracción fijada de las repeticiones. *Definición operacional:* un procedimiento tiene cobertura del 95 % si, aplicado a muchas muestras generadas por el modelo, el 95 % de los intervalos resultantes contiene el parámetro (Neyman, 1937). *Contraejemplo:* «hay un 95 % de probabilidad de que el efecto esté entre 0,06 y 0,74» no es lo que afirma un intervalo de confianza; esa frase requiere un análisis bayesiano, materia de [C077](../B04-estadistica-y-causalidad/C077-inferencia-bayesiana-para-datos-historicos-escasos.md).
+**Intervalo de confianza.** Es un rango calculado con un procedimiento que, repetido muchas veces sobre muestras nuevas, contiene el valor verdadero en una fracción fijada de ellas, por ejemplo el 95 % (Neyman, 1937). La garantía es del procedimiento, no de un intervalo en particular. Por eso la frase «hay un 95 % de probabilidad de que el efecto esté entre 0,06 y 0,74» no describe un intervalo de confianza: esa lectura requiere un análisis bayesiano, materia de [C077](../B04-estadistica-y-causalidad/C077-inferencia-bayesiana-para-datos-historicos-escasos.md).
 
-**Valor p.** Es la probabilidad, calculada bajo una hipótesis nula y un análisis dados, de obtener un estadístico al menos tan extremo como el observado. *Definición operacional:* se especifican la nula, el estadístico y la dirección, y se computa la fracción de realizaciones nulas que igualan o superan lo observado. *Contraejemplo:* $p=0{,}03$ no significa que haya 3 % de probabilidad de que la nula sea cierta (Wasserstein y Lazar, 2016).
+**Valor p.** Responde a una pregunta muy específica: si no hubiera ninguna relación (la hipótesis nula) y yo hiciera exactamente este análisis, ¿qué tan seguido saldría un resultado al menos tan extremo como el mío? Para calcularlo especificas la nula, el estadístico y la dirección, y cuentas qué fracción de las realizaciones sin relación igualan o superan lo observado. Un $p=0{,}03$ no significa que haya 3 % de probabilidad de que la nula sea cierta (Wasserstein y Lazar, 2016), y es la confusión más extendida.
 
-**Tamaño muestral efectivo.** Es el número de observaciones independientes que darían la misma precisión que la muestra dependiente disponible. *Definición operacional:* para la media de una serie larga con autocorrelación de primer orden $\rho$, aproximadamente $n_{\text{ef}}=n(1-\rho)/(1+\rho)$. *Contraejemplo:* interpolar una serie decenal para obtener valores anuales multiplica por diez las filas y no añade ninguna observación efectiva.
+**Tamaño muestral efectivo.** Si cada año se parece mucho al anterior, un año nuevo te da menos información que uno independiente. El tamaño muestral efectivo es el número de observaciones independientes que darían la misma precisión que tu muestra dependiente. Para la media de una serie larga con autocorrelación de primer orden $\rho$, es aproximadamente $n_{\text{ef}}=n(1-\rho)/(1+\rho)$. Por la misma razón, interpolar una serie decenal para obtener valores anuales multiplica las filas por diez sin añadir una sola observación efectiva.
 
-**Remuestreo.** Es la familia de métodos que aproxima la variabilidad muestral generando nuevas muestras a partir de la observada. *Definición operacional:* el bootstrap extrae con reemplazo observaciones (o bloques de ellas) y recalcula el estadístico muchas veces. *Contraejemplo:* aplicar bootstrap año por año a una serie persistente destruye la dependencia que se quería respetar y produce intervalos estrechos en exceso.
+**Remuestreo.** Cuando no sabes cómo variaría tu estadístico, puedes simularlo: generas muchas muestras nuevas a partir de la que ya tienes y recalculas cada vez. El bootstrap lo hace extrayendo observaciones con reemplazo (o bloques de ellas) y repitiendo el cálculo. Sirve si respetas la estructura de los datos; si lo aplicas año por año a una serie persistente, rompes la dependencia que querías conservar y obtienes intervalos demasiado estrechos.
 
-**Multiplicidad.** Es el aumento de la probabilidad de algún falso positivo al realizar muchos contrastes o permitir muchas versiones de uno. *Definición operacional:* con $m$ contrastes independientes de nulas verdaderas a nivel $\alpha$, la probabilidad de al menos un rechazo es $1-(1-\alpha)^m$. *Contraejemplo:* informar veinte contrastes fijados de antemano, todos, con su corrección, no es el problema; el problema es hacer veinte e informar uno.
+**Multiplicidad.** Cuanto más buscas, más seguro es que encuentres algo. La multiplicidad es el aumento de la probabilidad de al menos un falso positivo cuando haces muchos contrastes o permites muchas versiones de uno. Con $m$ contrastes independientes de nulas verdaderas a nivel $\alpha$, la probabilidad de al menos un rechazo es $1-(1-\alpha)^m$. No hay problema en informar veinte contrastes fijados de antemano, todos y con su corrección; el problema es hacer veinte e informar uno.
 
 ## 📖 Desarrollo
 
 ### Origen intelectual: dos ideas cosidas a la fuerza
 
-Lo que se enseña como «inferencia estadística» es la fusión de dos programas que sus autores consideraban incompatibles. Ronald Fisher desarrolló en los años veinte y treinta el contraste de significación: una hipótesis nula, un valor p como medida continua de la evidencia contra ella y ninguna regla automática de decisión. Jerzy Neyman y Egon Pearson desarrollaron una teoría de decisiones: dos hipótesis, tasas de error fijadas de antemano y un procedimiento cuya virtud es su comportamiento en el largo plazo. Neyman construyó sobre esa base la teoría de los intervalos de confianza (Neyman, 1937).
+Lo que se enseña como «inferencia estadística» es la fusión de dos programas que sus propios autores consideraban incompatibles, y conocer esa pelea ayuda a entender por qué el valor p se lee tan mal. Ronald Fisher desarrolló en los años veinte y treinta el contraste de significación: una hipótesis nula, un valor p como medida continua de la evidencia contra ella y ninguna regla automática de decisión. Jerzy Neyman y Egon Pearson desarrollaron una teoría de decisiones: dos hipótesis, tasas de error fijadas de antemano y un procedimiento cuya virtud es su comportamiento en el largo plazo. Neyman construyó sobre esa base la teoría de los intervalos de confianza (Neyman, 1937).
 
 La práctica posterior combinó el valor p de uno con el umbral de los otros y produjo el ritual de $p<0{,}05$. Las consecuencias han sido lo bastante serias como para que la American Statistical Association publicara en 2016 una declaración sobre qué es y qué no es un valor p (Wasserstein y Lazar, 2016), y Greenland y coautores, una guía con un catálogo de malinterpretaciones frecuentes de valores p, intervalos y potencia (Greenland et al., 2016). Ambos textos son cortos y deberían leerse antes de arbitrar cualquier artículo.
 
@@ -95,7 +93,7 @@ Escribir en el artículo cuál de las tres se está usando mejora el artículo. 
 
 ### Intervalos: qué garantizan
 
-Tomemos el caso básico. En $n_1$ años caros hubo motín en una fracción $\hat{p}_1$ y en $n_0$ años corrientes en una fracción $\hat{p}_0$. La diferencia $\hat{p}_1-\hat{p}_0$ tiene, si los años son independientes, un error estándar aproximado
+Tomemos el caso más sencillo, el de comparar dos proporciones. En $n_1$ años caros hubo motín en una fracción $\hat{p}_1$ y en $n_0$ años corrientes en una fracción $\hat{p}_0$. La diferencia $\hat{p}_1-\hat{p}_0$ tiene, si los años son independientes, un error estándar aproximado
 
 $$
 \widehat{\mathrm{ee}}=\sqrt{\frac{\hat{p}_1(1-\hat{p}_1)}{n_1}+\frac{\hat{p}_0(1-\hat{p}_0)}{n_0}},
@@ -103,7 +101,7 @@ $$
 
 y el intervalo aproximado al 95 % es la diferencia más o menos 1,96 errores estándar. Tres observaciones sobre esta fórmula.
 
-Primero, la precisión crece con la raíz del tamaño muestral: para reducir a la mitad el ancho hay que cuadruplicar los años. Segundo, la manda el grupo pequeño: tener doscientos años corrientes no compensa tener ocho caros, y los años de crisis son siempre pocos. Tercero, la aproximación normal es mala con celdas pequeñas o proporciones cercanas a 0 o 1; con dos motines en un grupo, el intervalo debe calcularse por métodos exactos o de puntaje, y conviene decirlo.
+Primero, la precisión crece con la raíz del tamaño muestral: para reducir a la mitad el ancho hay que cuadruplicar los años. Segundo, la precisión la manda el grupo pequeño: tener doscientos años corrientes no compensa tener ocho caros, y los años de crisis son siempre pocos. Tercero, la aproximación normal es mala con celdas pequeñas o proporciones cercanas a 0 o 1; con dos motines en un grupo, el intervalo debe calcularse por métodos exactos o de puntaje, y conviene decirlo.
 
 Un intervalo ancho es un resultado. «La diferencia está entre 6 y 74 puntos porcentuales» informa de dos cosas a la vez: que probablemente es positiva y que no sabemos si es trivial o enorme. Sustituir esa frase por «la diferencia es significativa» destruye la mitad de la información.
 
@@ -139,21 +137,21 @@ La tercera es **decidir antes**. Un preregistro fija por escrito, antes de mirar
 
 ```mermaid
 flowchart TD
-    A[Pregunta sustantiva] --> B[Separar datos de exploracion y de confirmacion]
-    B --> C[Explorar libremente en la primera parte]
-    C --> D[Escribir preregistro: definiciones, exclusiones, estadistico]
-    D --> E[Aplicar una vez a la parte reservada]
-    E --> F{Observaciones dependientes}
-    F -->|Si| G[Intervalo por bloques o permutacion estructurada]
-    F -->|No| H[Intervalo convencional]
-    G --> I[Informar estimacion, intervalo y desviaciones del plan]
+    A["Pregunta sustantiva"] --> B["Separar datos de exploración y de confirmación"]
+    B --> C["Explorar libremente en la primera parte"]
+    C --> D["Escribir el preregistro: definiciones, exclusiones, estadístico"]
+    D --> E["Aplicarlo una sola vez a la parte reservada"]
+    E --> F{"¿Observaciones dependientes?"}
+    F -->|Sí| G["Intervalo por bloques o permutación estructurada"]
+    F -->|No| H["Intervalo convencional"]
+    G --> I["Informar estimación, intervalo y desviaciones del plan"]
     H --> I
-    I --> J[Discutir error de medicion y de modelo aparte]
+    I --> J["Discutir aparte el error de medición y el de modelo"]
 ```
 
 ### Tres incertidumbres que no hay que sumar en silencio
 
-Termina de calcular tu intervalo y pregúntate qué no contiene.
+Cuando termines de calcular tu intervalo, pregúntate qué no contiene.
 
 **Incertidumbre de medición.** Si el 15 % de los motines no se registró, o se registró más cuando el pan estaba caro, la diferencia estimada está sesgada. Aumentar los años estrecha el intervalo alrededor del valor equivocado. Esta incertidumbre se trata con análisis de sensibilidad: se recalcula el resultado bajo escenarios de subregistro declarados.
 
@@ -165,7 +163,7 @@ Un buen párrafo de resultados tiene, por tanto, dos partes: la estimación con 
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C022](../../assets/diagramas/clases/C022-ejemplo.svg)
+![La misma diferencia de 40 puntos tiene un intervalo de 6 a 74 puntos si los años son independientes y de -18 a 98 si vienen en rachas.](../../assets/diagramas/clases/C022-ejemplo.svg)
 
 Disponemos de cuarenta años **ficticios** de Trigales. La definición de año caro se fijó antes de mirar los motines. El resultado es:
 
@@ -287,17 +285,13 @@ Tres extensiones. Cambia la longitud del bloque a 5 y a 25 y describe el comprom
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que la dependencia positiva entre observaciones, si se ignora, produce intervalos demasiado estrechos y exceso de rechazos. Es un resultado analítico, reproducible con cincuenta líneas de código.
+Lo que podemos afirmar con más firmeza es técnico y se puede comprobar con unas cincuenta líneas de código. Si ignoras que las observaciones dependen unas de otras, tus intervalos salen demasiado estrechos y rechazas la hipótesis nula con demasiada frecuencia. Y si analizas con flexibilidad no declarada, probando versiones hasta que una funcione, la tasa de falsos positivos se infla, de modo que un valor p informado después de buscar ya no vale lo que dice.
 
-**Sostiene con firmeza** que la flexibilidad analítica no declarada infla la tasa de falsos positivos, y que los valores p informados tras una búsqueda no conservan su interpretación nominal.
+Con algo menos de seguridad cabe decir que el preregistro mejora la credibilidad de la investigación confirmatoria. El argumento lógico es sólido. La evidencia sobre su eficacia viene sobre todo de la psicología y la biomedicina, y su traslado a la historia cuantitativa, donde los archivos se conocen de antemano, es solo parcial.
 
-**Sostiene moderadamente** que el preregistro mejora la credibilidad de la investigación confirmatoria. El argumento lógico es sólido; la evidencia sobre su eficacia proviene sobre todo de la psicología y la biomedicina, y su traslado a la historia cuantitativa, con archivos conocidos de antemano, es parcial.
+Hay un debate de fondo sobre el papel de la inferencia frecuentista cuando dispones de todos los casos que existieron, o cuando el «superproceso» (la idea de que el pasado podría haberse repetido de otra manera) es una ficción discutible. Hay posiciones razonables a favor de informar intervalos como medida de fragilidad, y otras a favor de prescindir de ellos en beneficio de análisis de sensibilidad.
 
-**Es materia de debate** el papel de la inferencia frecuentista cuando se dispone de la población completa de casos o cuando el «superproceso» es una ficción discutible. Hay posiciones razonables a favor de reportar intervalos como medida de fragilidad y a favor de prescindir de ellos en favor de análisis de sensibilidad.
-
-**No sostiene** que un resultado no significativo demuestre ausencia de efecto. Con diez años caros, efectos sustantivamente importantes pueden pasar inadvertidos con facilidad.
-
-**No sostiene** que la significación mida importancia. Con suficientes años-villa, una diferencia de medio punto porcentual será significativa e irrelevante para cualquier explicación histórica.
+Hay también dos lecturas que estos resultados no permiten. Que un resultado no sea significativo no demuestra que el efecto no exista: con diez años caros, efectos sustantivamente importantes pasan inadvertidos con facilidad. Y la significación no mide importancia: con suficientes años-villa, una diferencia de medio punto porcentual será significativa y a la vez irrelevante para cualquier explicación histórica.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -309,7 +303,7 @@ Para Chile, la dependencia temporal es el problema dominante en casi cualquier s
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): el preregistro del trigo.** Modifica el generador de [C019](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md) para producir ciento veinte años de precios y motines. Divide la serie en dos tramos de sesenta años. Tienes cuarenta y cinco minutos para explorar el primer tramo con total libertad. Después escribe un preregistro de media página: definición de año caro, rezago, exclusiones, estadístico, tipo de intervalo, predicción y resultado que considerarías contrario a la hipótesis. Entrégalo a tu pareja, que ejecuta tu plan sobre el segundo tramo sin modificarlo. Comparen la estimación exploratoria con la confirmatoria y discutan la diferencia. Guarda el documento: se ampliará en las clases siguientes del bloque.
+**Taller: el preregistro del trigo.** Modifica el generador de [C019](../B04-estadistica-y-causalidad/C019-estadistica-descriptiva.md) para producir ciento veinte años de precios y motines. Divide la serie en dos tramos de sesenta años y explora el primer tramo con total libertad. Después escribe un preregistro de media página: definición de año caro, rezago, exclusiones, estadístico, tipo de intervalo, predicción y resultado que considerarías contrario a la hipótesis. Fecha el documento y, sin modificarlo, ejecuta tu plan sobre el segundo tramo, que hasta ahora no has mirado. Compara la estimación exploratoria con la confirmatoria y escribe qué explica la diferencia. Si lo haces con otras personas, que cada una ejecute el plan de otra sobre el tramo reservado. Guarda el documento: se ampliará en las clases siguientes del bloque.
 
 **Ejercicio 1 (básico).** En 25 años caros hubo motín en 10 y en 75 años corrientes en 15. Calcula la diferencia de proporciones y su intervalo aproximado al 95 % bajo independencia.
 
@@ -372,7 +366,7 @@ Observará $0{,}40\cdot 0{,}90=0{,}36$ en años caros y $0{,}20\cdot 0{,}60=0{,}
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Prueba a explicar con tus palabras, como si se lo contaras a alguien que nunca ha oído hablar de valores p, qué cambió entre la estudiante del caso y alguien que hubiera preregistrado su análisis:
 
 1. Explica qué significa «95 % de confianza» a una persona que no ha estudiado estadística, sin usar la palabra *probabilidad* aplicada al parámetro.
 2. ¿Cuáles son las tres maneras de entender la aleatoriedad en datos de un pasado que ocurrió una vez?

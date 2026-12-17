@@ -11,7 +11,7 @@
 > **Bloque:** [B04 · Estadística y causalidad](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — el tratamiento de duraciones censuradas está bien establecido; las afirmaciones sustantivas sobre envejecimiento de Estados o imperios dependen de cómo se fechan nacimientos y muertes, y siguen en discusión.
 
-![Mapa de la clase C079](../../assets/diagramas/clases/C079.svg)
+![Cinco gobiernos como líneas de vida: dos terminan durante la observación y tres seguían en pie por razones distintas cuando se dejó de mirar.](../../assets/diagramas/clases/C079.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -37,13 +37,11 @@ El problema escala. Imagina la misma operación hecha sobre una lista de Estados
 
 ## 🎯 Propósito
 
-Hay una familia entera de preguntas históricas cuya variable de interés es un tiempo de espera. ¿Cuánto dura un imperio? ¿Son más frágiles los Estados viejos? ¿Caen antes los gobiernos que enfrentan una carestía? ¿Cuántos años pasan entre una reforma fiscal y la siguiente rebelión? ¿Dura más la paz cuando hubo pacto?
+Los tres cálculos de la estudiante muestran que la pregunta «¿cuánto dura?» es más traicionera de lo que parece. Hay una familia entera de preguntas históricas cuya variable de interés es un tiempo de espera. ¿Cuánto dura un imperio? ¿Son más frágiles los Estados viejos? ¿Caen antes los gobiernos que enfrentan una carestía? ¿Cuántos años pasan entre una reforma fiscal y la siguiente rebelión? ¿Dura más la paz cuando hubo pacto?
 
-Estas preguntas tienen una dificultad que ninguna herramienta anterior del bloque trata. Cuando cerramos la observación, **algunos casos todavía no han terminado**. El régimen seguía en pie cuando se acaba la serie, el gobernador seguía en el cargo cuando se interrumpe el archivo, la paz continúa hoy. De esos casos sabemos que duraron *al menos* cierto tiempo. Descartarlos sesga las duraciones hacia abajo, porque eliminamos precisamente a los longevos. Tratarlos como terminados sesga también. El análisis de supervivencia es el conjunto de métodos que usa esa información parcial sin mentir sobre ella.
+Ninguna herramienta anterior del bloque trata la dificultad que tienen en común. Cuando cierras la observación, **algunos casos todavía no han terminado**: el régimen seguía en pie cuando se acaba la serie, el gobernador seguía en el cargo cuando se interrumpe el archivo, la paz continúa hoy. De esos casos sabes que duraron *al menos* cierto tiempo, y nada más. Descartarlos sesga las duraciones hacia abajo, porque eliminas justo a los longevos. Tratarlos como terminados también sesga. El análisis de supervivencia es el conjunto de métodos que aprovecha esa información parcial sin mentir sobre ella.
 
-La decisión de investigación que esta clase habilita es: **cómo estimar y comparar duraciones de unidades políticas u otros episodios históricos con casos censurados, cómo relacionar el riesgo de término con covariables que cambian en el tiempo y cómo detectar los sesgos propios de fechar nacimientos y muertes a posteriori**. Al terminar deberías poder construir a mano una curva de Kaplan-Meier, leer un modelo de Cox, reconocer el sesgo de tiempo inmortal y arbitrar una afirmación del tipo «los imperios duran en promedio tantos años».
-
-Para la pregunta del trigo, el giro será este: además de contar motines, preguntaremos si el intendente de la provincia sintética tiene más probabilidad de ser removido después de un año caro.
+Al terminar podrás construir a mano una curva de Kaplan-Meier, que estima qué fracción sigue «viva» a cada edad aun con casos sin terminar, y leer un modelo de Cox, que relaciona esa duración con circunstancias como un año caro. Reconocerás además el sesgo de tiempo inmortal y podrás arbitrar una afirmación como «los imperios duran en promedio tantos años». Para la pregunta del trigo, el giro es este: además de contar motines, preguntaremos si el intendente tiene más probabilidad de ser removido después de un año caro.
 
 ## 📋 Resultados de aprendizaje
 
@@ -61,17 +59,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Evento.** Es el cambio de estado cuya espera se mide. *Definición operacional:* una regla de codificación que permite a dos personas fechar el mismo término en el mismo año, por ejemplo «pérdida del control de la capital por más de doce meses». *Contraejemplo:* «la caída de Roma» no es un evento operacional mientras no se diga qué hecho, de qué año, cuenta como caída.
+**Evento.** Es el cambio de estado cuya espera quieres medir: la remoción, la caída, la ruptura de la paz. Para que cuente como evento necesitas una regla de codificación que permita a dos personas fechar el mismo término en el mismo año, por ejemplo «pérdida del control de la capital por más de doce meses». «La caída de Roma» no es todavía un evento operacional, porque nadie ha dicho qué hecho, de qué año, cuenta como caída.
 
-**Censura por la derecha.** Ocurre cuando se sabe que el evento no había ocurrido hasta cierta fecha, pero no cuándo ocurrió después. *Definición operacional:* cada unidad lleva dos campos, la duración observada y un indicador de si terminó en evento. *Contraejemplo:* un régimen cuya fecha de término se desconoce dentro de un intervalo de veinte años no está censurado por la derecha; está censurado por intervalo y requiere otro tratamiento.
+**Censura por la derecha.** Ocurre cuando sabes que el evento no había ocurrido hasta cierta fecha, pero no cuándo ocurrió después, o si ocurrió. Cada unidad lleva así dos datos: la duración observada y un indicador de si terminó en evento. Un régimen cuya fecha de término solo se conoce dentro de un intervalo de veinte años es otra cosa: está censurado por intervalo y requiere un tratamiento distinto.
 
-**Función de supervivencia.** Es la probabilidad de que la duración supere un valor dado. *Definición operacional:* $S(t)=P(T>t)$, una función que parte en 1 y no crece. *Contraejemplo:* la proporción de regímenes vivos en 1800 no es $S(t)$; $S(t)$ se indexa por la edad de cada régimen y no por el año calendario.
+**Función de supervivencia.** Responde a la pregunta «¿qué fracción dura más de $t$ años?». Se escribe $S(t)=P(T>t)$, parte en 1 y nunca crece. Se indexa por la edad de cada unidad, no por el año calendario: la proporción de regímenes vivos en 1800 no es $S(t)$.
 
-**Función de riesgo.** Es la tasa de ocurrencia del evento entre quienes han llegado hasta $t$ sin experimentarlo. *Definición operacional:* en tiempo discreto, $h(t)=P(T=t\mid T\ge t)$: eventos en $t$ divididos por unidades en riesgo en $t$. *Contraejemplo:* que la mayoría de los regímenes termine joven no significa que el riesgo sea mayor de jóvenes; con riesgo constante también muere joven la mayoría.
+**Función de riesgo.** Mira la fragilidad en cada momento: entre quienes han llegado hasta $t$ sin que les ocurra el evento, ¿qué fracción lo sufre justo ahora? En tiempo discreto es $h(t)=P(T=t\mid T\ge t)$, eventos en $t$ divididos por unidades en riesgo en $t$. No la confundas con el hecho de que la mayoría termine joven: con riesgo constante, también muere joven la mayoría, simplemente porque hay más gente joven.
 
-**Truncamiento por la izquierda.** Ocurre cuando una unidad solo entra en la base si sobrevivió hasta cierta edad. *Definición operacional:* existe una edad de entrada a la observación mayor que cero, y la unidad no debe contar en los conjuntos en riesgo anteriores. *Contraejemplo:* una base de Estados «que duraron al menos una generación» no es una muestra de Estados; está truncada, y calcular su longevidad media como si no lo estuviera la infla.
+**Truncamiento por la izquierda.** Ocurre cuando una unidad solo entra en tu base si sobrevivió hasta cierta edad. Una base de Estados «que duraron al menos una generación» no es una muestra de Estados: está truncada, y calcular su longevidad como si no lo estuviera la infla. En la práctica, cada unidad tiene una edad de entrada mayor que cero y no debe contar en los conjuntos en riesgo anteriores.
 
-**Sesgo de tiempo inmortal.** Es el error de clasificar a una unidad según algo que le ocurrió después del origen y atribuirle a esa clase todo su tiempo anterior. *Definición operacional:* la pertenencia al grupo «tratado» requiere haber sobrevivido hasta recibir el tratamiento (Suissa, 2008). *Contraejemplo:* comparar regímenes que convocaron un parlamento desde su primer día con regímenes que nunca lo hicieron no tiene este problema; lo tiene comparar «los que alguna vez lo convocaron» con «los que nunca».
+**Sesgo de tiempo inmortal.** Surge cuando clasificas a una unidad según algo que le ocurrió *después* del origen y le atribuyes a esa clase todo el tiempo anterior (Suissa, 2008). Para pertenecer al grupo «los que adoptaron un código» hay que haber sobrevivido hasta adoptarlo. Comparar regímenes que convocaron un parlamento desde el primer día con los que nunca lo hicieron no tiene el problema; sí lo tiene comparar «los que alguna vez lo convocaron» con «los que nunca».
 
 ## 📖 Desarrollo
 
@@ -83,7 +81,7 @@ Ambos artículos nacieron pensando en pacientes y en fiabilidad industrial, y la
 
 ### El estimador de Kaplan-Meier
 
-La idea cabe en una frase: **sobrevivir diez años es sobrevivir el primero, y después el segundo dado que se sobrevivió el primero, y así sucesivamente**. Cada una de esas probabilidades condicionales puede estimarse con las unidades que estaban bajo observación en ese momento, incluidas las que más tarde quedarán censuradas.
+La idea cabe en una frase: **sobrevivir diez años es sobrevivir el primero, y después el segundo dado que se sobrevivió el primero, y así sucesivamente**. Es como cruzar un río por piedras: la probabilidad de llegar a la otra orilla es el producto de las probabilidades de no caer en cada piedra. Cada una de esas probabilidades condicionales puede estimarse con las unidades que estaban bajo observación en ese momento, incluidas las que más tarde quedarán censuradas.
 
 Sean $t_1<t_2<\dots$ los tiempos en que ocurre algún evento, $d_j$ el número de eventos en $t_j$ y $n_j$ el número de unidades en riesgo justo antes, es decir, las que no han tenido el evento ni han sido censuradas todavía. El estimador es
 
@@ -115,7 +113,7 @@ $$
 h(t\mid x)=h_0(t)\exp(\beta x),
 $$
 
-donde $h_0(t)$ es el riesgo basal, sin forma impuesta, y $x$ puede ser, por ejemplo, un indicador de año caro. La cantidad de interés es $\exp(\beta)$, la **razón de riesgos**. Un valor de 2 significa que, entre intendentes con la misma antigüedad en el cargo, el riesgo de remoción en un año caro es el doble que en uno corriente.
+donde $h_0(t)$ es el riesgo basal, sin forma impuesta, y $x$ puede ser, por ejemplo, un indicador de año caro. La cantidad de interés es $\exp(\beta)$, la **razón de riesgos**. Un valor de 2 significa que, entre intendentes con la misma antigüedad en el cargo, el riesgo de remoción en un año caro es el doble que en uno corriente. (El riesgo basal es el que tendría un intendente en un año corriente.)
 
 Tres notas de lectura. Primera: la razón de riesgos es relativa; duplicar un riesgo de 2 % anual y duplicar uno de 20 % son cosas muy distintas, así que conviene informar también el nivel basal. Segunda: el supuesto de **proporcionalidad** exige que esa razón sea la misma a lo largo de la duración; si la carestía es letal para un intendente recién llegado e inocua para uno con diez años de clientelas, el supuesto falla y hay que modelar la interacción con el tiempo. Tercera: las covariables pueden **cambiar en el tiempo**, y en historia casi todas lo hacen. Entonces cada mandato se parte en años-mandato, cada uno con su valor de $x$, lo que conecta directamente con los paneles de [C023](../B04-estadistica-y-causalidad/C023-panel-y-efectos-fijos.md) y con sus advertencias sobre confusores variables.
 
@@ -125,21 +123,21 @@ El diagrama sigue la vida de una unidad política desde que existe hasta que ent
 
 ```mermaid
 flowchart TD
-    A[Unidad politica nace] --> B{Llega a dejar registro}
-    B -->|No| C[Nunca entra: truncamiento]
-    B -->|Si| D{Historiadores le asignan inicio}
-    D -->|Inicio retrospectivo| E[Se cuenta desde que ya era exitosa]
-    D -->|Inicio documentado| F[Entra con edad conocida]
-    E --> G[Observacion de su duracion]
+    A["Nace una unidad política"] --> B{"¿Llega a dejar registro?"}
+    B -->|No| C["Nunca entra: truncamiento"]
+    B -->|Sí| D{"¿Los historiadores le asignan un inicio?"}
+    D -->|"Inicio retrospectivo"| E["Se cuenta desde que ya era exitosa"]
+    D -->|"Inicio documentado"| F["Entra con edad conocida"]
+    E --> G["Observación de su duración"]
     F --> G
-    G --> H{Como sale de la observacion}
-    H -->|Cae| I[Evento]
-    H -->|Fin del estudio| J[Censura no informativa]
-    H -->|Se pierde el archivo por la crisis| K[Censura informativa]
-    H -->|Es absorbida pacificamente| L[Riesgo en competencia]
+    G --> H{"¿Cómo sale de la observación?"}
+    H -->|Cae| I["Evento"]
+    H -->|"Fin del estudio"| J["Censura no informativa"]
+    H -->|"Se pierde el archivo por la crisis"| K["Censura informativa"]
+    H -->|"Es absorbida pacíficamente"| L["Riesgo en competencia"]
 ```
 
-Cinco problemas merecen nombre propio.
+Cinco problemas merecen nombre propio. Fíjate en que cada uno corresponde a una parte del diagrama.
 
 **Truncamiento y fechado retrospectivo.** A menudo se fecha el nacimiento de un imperio en el momento en que ya es reconociblemente un imperio. Los años de precariedad quedan fuera, y también quedan fuera todos los proyectos que murieron en esos años. El resultado puede borrar la mortalidad infantil política y alterar la forma estimada del riesgo en las primeras edades, que es precisamente la zona de interés para la hipótesis de envejecimiento.
 
@@ -157,7 +155,7 @@ Los gobernantes saben que pueden caer y actúan en consecuencia. Bueno de Mesqui
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C079](../../assets/diagramas/clases/C079-ejemplo.svg)
+![Curva de Kaplan-Meier de ocho mandatos ficticios: baja por escalones a 0,875, 0,75, 0,60, 0,40 y 0,20 y cruza la mitad en el año 7.](../../assets/diagramas/clases/C079-ejemplo.svg)
 
 Construyamos la curva de Kaplan-Meier para los ocho mandatos **ficticios** del caso de apertura. Ordenados, con un signo $+$ para los censurados, son:
 
@@ -276,17 +274,13 @@ Tres extensiones. Haz que la censura sea informativa, censurando con probabilida
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** que ignorar la censura sesga las estimaciones de duración y que clasificar unidades por sucesos posteriores al origen produce tiempo inmortal. Ambos resultados son demostrables.
+Lo más seguro es que ignorar la censura sesga las estimaciones de duración y que clasificar unidades por sucesos posteriores al origen produce tiempo inmortal. Ambos resultados se demuestran, y no dependen del material histórico.
 
-**Sostiene moderadamente** que las duraciones de grandes unidades políticas son muy dispersas, con muchas vidas cortas y algunas muy largas, de modo que un «promedio de vida de los imperios» dice poco sobre cualquier imperio concreto.
+Con algo menos de seguridad se puede decir que las duraciones de las grandes unidades políticas son muy dispersas: muchas vidas cortas y algunas larguísimas. Por eso un «promedio de vida de los imperios» dice poco sobre cualquier imperio concreto.
 
-**Es materia de debate** si los Estados envejecen. Los resultados de riesgo aproximadamente constante y los de riesgo creciente en los primeros siglos provienen de muestras, reglas de fechado y unidades distintas. La hipótesis de pérdida de resiliencia es seria y compite con explicaciones por selección, por heterogeneidad y por convenciones de datación.
+Lo que sí se discute es si los Estados envejecen. Los resultados de riesgo más o menos constante y los de riesgo creciente en los primeros siglos vienen de muestras, reglas de fechado y unidades distintas. La hipótesis de pérdida de resiliencia es seria, y compite con explicaciones por selección, por heterogeneidad y por convenciones de datación. Se discute también qué cuenta como muerte de un Estado, y con ello casi cualquier cifra de longevidad: una secuencia de dinastías puede codificarse como una unidad larga o como varias cortas.
 
-**Es materia de debate** también qué cuenta como muerte de un Estado, y con ello casi cualquier cifra de longevidad. Una secuencia de dinastías puede codificarse como una unidad larga o como varias cortas.
-
-**No sostiene** pronósticos sobre la vida restante de un Estado contemporáneo a partir de curvas de Estados premodernos. La extrapolación cruza tecnologías, sistemas internacionales y definiciones de soberanía.
-
-**No sostiene** que una razón de riesgos grande identifique una causa de caída. Las covariables políticas suelen ser respuestas anticipadas al propio riesgo.
+Hay dos conclusiones que estos resultados no respaldan. No sirven para pronosticar la vida restante de un Estado contemporáneo a partir de curvas de Estados premodernos, porque la extrapolación cruza tecnologías, sistemas internacionales y definiciones de soberanía. Y una razón de riesgos grande no identifica una causa de caída, porque las covariables políticas suelen ser respuestas anticipadas al propio riesgo.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -300,7 +294,7 @@ Para el período colonial, los gobiernos de corregidores, intendentes y gobernad
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en tríos): la ficha de fechado.** Elijan una secuencia de gobiernos o regímenes que puedan documentar con dos obras de referencia. Cada integrante escribe por separado reglas operacionales para fechar inicio, término y modo de término, y codifica los mismos doce casos. Después: comparen las tres codificaciones y midan en cuántos casos difieren en más de dos años; construyan la curva de Kaplan-Meier con la codificación más temprana de los términos y con la más tardía; y redacten una ficha de fechado de una página que incluya reglas, casos dudosos y sensibilidad de la mediana. Rotulen como ilustrativo cualquier dato que no hayan verificado en fuente.
+**Taller: la ficha de fechado.** Elige una secuencia de gobiernos o regímenes que puedas documentar con dos obras de referencia. Escribe reglas operacionales para fechar inicio, término y modo de término, y codifica doce casos. Unos días después, sin mirar tu primera versión, vuelve a codificar los mismos casos a partir de las reglas, y mide en cuántos difieren en más de dos años. Construye la curva de Kaplan-Meier con la codificación más temprana de los términos y con la más tardía, y redacta una ficha de fechado de una página que incluya reglas, casos dudosos y sensibilidad de la mediana. Rotula como ilustrativo cualquier dato que no hayas verificado en fuente. Si lo haces con otras personas, que cada una codifique por separado los mismos doce casos y comparen sus codificaciones.
 
 **Ejercicio 1 (básico).** Cinco treguas ficticias duran 1, 4, $4^+$, 6 y $8^+$ años, donde $+$ indica que seguían vigentes al cierre. Calcula $\hat{S}(t)$ en cada tiempo de evento y la mediana.
 
@@ -363,7 +357,7 @@ La incidencia acumulada de golpe es simplemente $30/100=0{,}30$. Si las 30 trans
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Alguien afirma, muy seguro, que «los imperios duran en promedio doscientos años». Antes de contestarle, ordena tus ideas respondiendo con tus palabras a estas preguntas:
 
 1. ¿Qué información aporta a la curva de Kaplan-Meier una unidad censurada a los seis años?
 2. ¿Por qué se suele informar la mediana y no la media?

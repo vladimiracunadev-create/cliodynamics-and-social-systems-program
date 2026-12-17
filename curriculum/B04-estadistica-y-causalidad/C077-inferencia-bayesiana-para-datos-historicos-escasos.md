@@ -11,7 +11,7 @@
 > **Bloque:** [B04 · Estadística y causalidad](README.md) · **Nivel:** Avanzado · **Duración:** 150 min + 120 min de práctica
 > **Estado de la evidencia:** `METODO` — la actualización bayesiana es consecuencia directa de las reglas de la probabilidad; la elección de distribuciones previas y de modelos de datos es un terreno de decisiones que deben declararse y someterse a prueba.
 
-![Mapa de la clase C077](../../assets/diagramas/clases/C077.svg)
+![Tres curvas de probabilidad: lo que creía el historiador antes, lo que sugieren por sí solos tres motines en tres carestías y lo que es razonable creer después.](../../assets/diagramas/clases/C077.svg)
 
 <!-- intro -->
 > ### 👋 Antes de empezar
@@ -39,13 +39,11 @@ Ese razonamiento tiene una estructura precisa: un punto de partida con su incert
 
 ## 🎯 Propósito
 
-La clase [C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md) nos dejó en una situación incómoda. Tenemos un método de evaluación exigente y muy pocos episodios con qué alimentarlo. Este es el estado normal de la investigación histórica: una villa con tres años de carestía documentados, una dinastía con cinco sucesiones, un yacimiento con nueve fechas de radiocarbono. Las herramientas de [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md), pensadas alrededor de lo que ocurriría en muchas repeticiones, tienen poco que ofrecer ahí.
+Ya viste el dilema de Trigales: tres carestías, tres motines, y ninguna de las dos respuestas fáciles convence. Decir «100 %» es creerse una muestra diminuta; decir «con tres años no se puede decir nada» es tirar información que sí existe. Ese dilema es el estado normal de la investigación histórica: una villa con tres años de carestía documentados, una dinastía con cinco sucesiones, un yacimiento con nueve fechas de radiocarbono. En C024 quedamos con un método de evaluación exigente y muy pocos episodios con qué alimentarlo, y las herramientas de [C022](../B04-estadistica-y-causalidad/C022-probabilidad-inferencia-e-intervalos.md), pensadas para lo que ocurriría en muchas repeticiones, tienen poco que ofrecer en este terreno.
 
-A la vez, casi nunca estamos en blanco. Sabemos algo sobre otras villas parecidas, sobre la frecuencia general de los motines, sobre cuánto puede durar un reinado o sobre la estratigrafía del sitio. Un historiador competente usa ese saber todo el tiempo, informalmente. La inferencia bayesiana ofrece una manera de usarlo formalmente: se escribe lo que se creía antes de ver los datos como una distribución de probabilidad, se escribe cómo se generan los datos, y la regla de Bayes devuelve lo que es razonable creer después.
+Lo que sí tenemos casi siempre es algo de saber previo. Conocemos otras villas parecidas, la frecuencia general de los motines, cuánto puede durar un reinado, la estratigrafía del sitio. Un historiador competente usa ese saber todo el tiempo, de manera informal, como hizo el del caso de apertura. La inferencia bayesiana permite usarlo con reglas: escribes lo que creías antes de ver los datos como una distribución de probabilidad, escribes cómo se generan los datos, y la regla de Bayes te devuelve lo que es razonable creer después, con su incertidumbre.
 
-La decisión de investigación que esta clase habilita es: **cómo estimar una cantidad histórica con muy pocas observaciones combinando información previa explícita, cómo informar el resultado con un intervalo de credibilidad y cómo demostrar cuánto de la conclusión viene de los datos y cuánto del supuesto**. Al terminar deberías poder actualizar a mano una proporción con una distribución beta, explicar qué es el agrupamiento parcial entre villas, ejecutar un análisis de sensibilidad a la previa y decir cuándo un resultado bayesiano es, en realidad, la opinión del autor con decimales.
-
-Para la pregunta del trigo, la novedad será poder decir algo sobre una villa con tres años caros sin fingir que sabemos ni que ignoramos.
+Al terminar podrás actualizar a mano una proporción con una distribución beta, entender qué es el agrupamiento parcial entre villas y por qué beneficia más a las que tienen menos datos, y ejecutar un análisis de sensibilidad a la previa. También sabrás decir cuándo un resultado bayesiano es, en el fondo, la opinión del autor con decimales. Con eso, la pregunta del trigo gana una posibilidad nueva: decir algo sobre una villa con tres años caros sin fingir que sabemos todo ni que no sabemos nada.
 
 ## 📋 Resultados de aprendizaje
 
@@ -63,17 +61,17 @@ Al finalizar la clase podrás:
 
 ## 🧩 Conceptos clave
 
-**Distribución previa.** Es la distribución de probabilidad que representa la información sobre un parámetro antes de incorporar los datos del análisis. *Definición operacional:* una distribución explícita, con su justificación y con la comprobación de qué valores del parámetro considera plausibles. *Contraejemplo:* elegir la previa después de ver los datos, de modo que se centre en lo observado, cuenta la misma evidencia dos veces.
+**Distribución previa.** Es tu manera de decir, con una curva, qué valores de un parámetro te parecen plausibles *antes* de ver los datos de este análisis. Si crees que de cada cuatro carestías una acaba en motín, tu previa estará centrada cerca de 0,25 y será más o menos ancha según cuán seguro estés. Debe ir con su justificación y con la comprobación de qué valores del parámetro considera posibles. Si la eliges después de ver los datos, de modo que se centre en lo observado, estás contando la misma evidencia dos veces.
 
-**Verosimilitud.** Es la probabilidad de los datos observados, vista como función del parámetro. *Definición operacional:* para $k$ motines en $n$ años caros independientes con probabilidad $\theta$, es proporcional a $\theta^k(1-\theta)^{n-k}$. *Contraejemplo:* la verosimilitud no es la probabilidad de $\theta$; no tiene por qué integrar uno sobre los valores de $\theta$ hasta que se combina con una previa y se normaliza.
+**Verosimilitud.** Es la probabilidad de los datos que tienes, leída como función del parámetro: para cada valor posible de $\theta$, ¿qué tan probable habría sido ver lo que viste? Para $k$ motines en $n$ años caros independientes con probabilidad $\theta$, es proporcional a $\theta^k(1-\theta)^{n-k}$. Cuidado: no es la probabilidad de $\theta$. No tiene por qué sumar uno sobre los valores de $\theta$ hasta que la combines con una previa y normalices.
 
-**Distribución posterior.** Es la distribución del parámetro después de condicionar por los datos. *Definición operacional:* $p(\theta\mid D)=p(D\mid\theta)\,p(\theta)/p(D)$. *Contraejemplo:* informar solo la media posterior desecha la información sobre la incertidumbre; dos posteriores con media 0,45 pueden autorizar conclusiones muy distintas si una es estrecha y la otra va de 0,05 a 0,95.
+**Distribución posterior.** Es lo que queda de tu creencia después de ver los datos: $p(\theta\mid D)=p(D\mid\theta)\,p(\theta)/p(D)$. Es el resultado completo del análisis. Quedarse solo con su media desecha la incertidumbre, y dos posteriores con media 0,45 autorizan conclusiones muy distintas si una es estrecha y la otra va de 0,05 a 0,95.
 
-**Intervalo de credibilidad.** Es un rango que contiene una masa fijada de la distribución posterior. *Definición operacional:* el intervalo central del 90 % va del percentil 5 al percentil 95 de la posterior. Permite decir «dado el modelo y la previa, la probabilidad de que $\theta$ esté aquí es 0,90». *Contraejemplo:* esa frase no es trasladable a un intervalo de confianza, cuya garantía es sobre el procedimiento en repeticiones (Morey et al., 2016).
+**Intervalo de credibilidad.** Es un rango que contiene una masa fijada de la posterior. El intervalo central del 90 % va del percentil 5 al 95, y permite decir «dado el modelo y la previa, la probabilidad de que $\theta$ esté aquí es 0,90». Esa frase no se puede trasladar a un intervalo de confianza, cuya garantía es sobre el procedimiento en repeticiones (Morey et al., 2016), y por eso conviene no confundirlos aunque a veces coincidan en los números.
 
-**Agrupamiento parcial.** Es la estimación conjunta de parámetros de varias unidades tratándolos como extracciones de una distribución común que también se estima. *Definición operacional:* la estimación de cada unidad queda entre su propio promedio y el promedio general, más cerca del segundo cuanto menos datos propios tenga. *Contraejemplo:* promediar todas las villas e imputar el mismo valor a todas es agrupamiento completo; estimar cada villa ignorando a las demás es ausencia de agrupamiento.
+**Agrupamiento parcial.** Piensa en estimar la propensión al motín de treinta villas. Puedes tratarlas por separado, juntarlas en una sola cifra, o hacer algo intermedio: suponer que son extracciones de una distribución común que también se estima. En ese caso, la estimación de cada villa queda entre su propio promedio y el promedio general, más cerca del segundo cuanto menos datos propios tenga. Promediar todas las villas e imputar el mismo valor a cada una es agrupamiento completo, y estimar cada una ignorando a las demás es no agrupar.
 
-**Sensibilidad a la previa.** Es la variación de las conclusiones al sustituir la previa por otras defendibles. *Definición operacional:* se recalcula la posterior bajo al menos tres previas fijadas de antemano, incluida una que un crítico razonable propondría, y se informa la tabla. *Contraejemplo:* mostrar tres previas casi idénticas y concluir que el resultado es robusto no es un análisis de sensibilidad.
+**Sensibilidad a la previa.** Es la pregunta «¿y si hubiera partido de otra creencia razonable?». Se responde recalculando la posterior con al menos tres previas fijadas de antemano, una de ellas la que propondría un crítico razonable, y mostrando la tabla. Mostrar tres previas casi idénticas y concluir que el resultado es robusto no es un análisis de sensibilidad.
 
 ## 📖 Desarrollo
 
@@ -81,11 +79,11 @@ Al finalizar la clase podrás:
 
 El nombre proviene de Thomas Bayes, cuyo ensayo fue comunicado a la Royal Society por Richard Price tras la muerte del autor y publicado en 1763 (Bayes, 1763). El problema que planteaba es exactamente el de nuestro caso de apertura: dado el número de veces que un suceso desconocido ha ocurrido y ha fallado, encontrar la probabilidad de que su probabilidad de ocurrir esté entre dos límites. Laplace desarrolló la idea con mucha mayor generalidad y la aplicó a astronomía y demografía.
 
-Durante buena parte del siglo XX el enfoque estuvo en minoría, por razones filosóficas (la incomodidad de asignar probabilidades a parámetros) y prácticas (las integrales necesarias eran intratables fuera de casos sencillos). La segunda razón cayó con los métodos de simulación por cadenas de Markov y el abaratamiento del cómputo. La primera se ha atenuado con una práctica que trata la previa como una parte más del modelo, criticable y verificable. Gelman y Shalizi defienden esa visión: el trabajo bayesiano aplicado sano se parece más a construir modelos y ponerlos a prueba que a actualizar creencias de una vez para siempre (Gelman y Shalizi, 2013). El manual de referencia en esa tradición es el de Gelman y coautores (Gelman et al., 2013), y la introducción más amable, con código, la de Richard McElreath (McElreath, 2020).
+Durante buena parte del siglo XX el enfoque estuvo en minoría, por razones filosóficas (la incomodidad de asignar probabilidades a parámetros) y prácticas (las integrales necesarias eran intratables fuera de casos sencillos). La segunda razón cayó con los métodos de simulación por cadenas de Markov, que reemplazan las integrales por muestreos hechos por computador, y con el abaratamiento del cómputo. La primera se ha atenuado con una práctica que trata la previa como una parte más del modelo, criticable y verificable. Gelman y Shalizi defienden esa visión: el trabajo bayesiano aplicado sano se parece más a construir modelos y ponerlos a prueba que a actualizar creencias de una vez para siempre (Gelman y Shalizi, 2013). El manual de referencia en esa tradición es el de Gelman y coautores (Gelman et al., 2013), y la introducción más amable, con código, la de Richard McElreath (McElreath, 2020).
 
 ### La actualización, paso a paso
 
-Sea $\theta$ la probabilidad de motín en un año de carestía en cierta villa. Antes de ver datos, representamos lo que sabemos con una distribución beta:
+Sea $\theta$ la probabilidad de motín en un año de carestía en cierta villa. Antes de ver datos, representamos lo que sabemos con una distribución beta, una familia de curvas sobre el intervalo de 0 a 1 que sirve justamente para describir creencias sobre proporciones:
 
 $$
 p(\theta)\propto\theta^{a-1}(1-\theta)^{b-1},\qquad 0\le\theta\le 1.
@@ -105,7 +103,7 @@ $$
 E[\theta\mid k,n]=\frac{a+k}{a+b+n}=\underbrace{\frac{a+b}{a+b+n}}_{\text{peso de la previa}}\cdot\frac{a}{a+b}+\underbrace{\frac{n}{a+b+n}}_{\text{peso de los datos}}\cdot\frac{k}{n}.
 $$
 
-Esta línea contiene casi toda la intuición bayesiana. La estimación posterior es un promedio ponderado entre lo que se creía y lo que se vio, con pesos proporcionales a cuánta información aporta cada parte. Con $n$ grande, la previa se vuelve irrelevante. Con $n=3$, manda bastante, y por eso hay que discutirla.
+Esta línea contiene casi toda la intuición bayesiana. Léela despacio. La estimación posterior es un promedio ponderado entre lo que se creía y lo que se vio, con pesos proporcionales a cuánta información aporta cada parte. Con $n$ grande, la previa se vuelve irrelevante. Con $n=3$, manda bastante, y por eso hay que discutirla.
 
 ### Elegir una previa sin hacerse trampas
 
@@ -137,16 +135,16 @@ El flujo completo se ve así:
 
 ```mermaid
 flowchart TD
-    A[Conocimiento historiografico] --> B[Previa sobre la distribucion entre villas]
-    B --> C[Propension de cada villa]
-    C --> D[Carestias con y sin motin observadas]
-    E[Proceso de conservacion de libros] --> D
-    D --> F[Posterior por villa con agrupamiento parcial]
-    F --> G[Comprobacion predictiva]
-    G --> H{El modelo reproduce los datos}
-    H -->|No| I[Revisar previa o modelo de datos]
+    A["Conocimiento historiográfico"] --> B["Previa sobre la distribución entre villas"]
+    B --> C["Propensión de cada villa"]
+    C --> D["Carestías con y sin motín observadas"]
+    E["Proceso de conservación de los libros"] --> D
+    D --> F["Posterior por villa con agrupamiento parcial"]
+    F --> G["Comprobación predictiva"]
+    G --> H{"¿El modelo reproduce los datos?"}
+    H -->|No| I["Revisar la previa o el modelo de datos"]
     I --> B
-    H -->|Si| J[Informar intervalos y tabla de sensibilidad]
+    H -->|Sí| J["Informar intervalos y tabla de sensibilidad"]
 ```
 
 El supuesto central del agrupamiento es que las villas sean **intercambiables**: que antes de ver los datos no tengamos razones para esperar que unas sean distintas de otras. Si sabemos que diez son puertos y veinte son pueblos del interior, contraer todas hacia un mismo centro es un error, y el remedio es incluir el tipo de villa en el modelo. Y el nodo del proceso de conservación recuerda algo que ninguna jerarquía resuelve: si se conservan mejor los libros de las carestías conflictivas, todas las posteriores estarán sesgadas hacia arriba, con intervalos perfectamente calculados.
@@ -171,7 +169,7 @@ Un resultado bayesiano publicable en historia cuantitativa trae seis elementos: 
 
 ## 🧮 Ejemplo trabajado
 
-![Ejemplo trabajado de C077](../../assets/diagramas/clases/C077-ejemplo.svg)
+![Con los mismos tres años de carestía con motín, tres creencias iniciales llevan a probabilidades posteriores de 80, 45 y 28 por ciento.](../../assets/diagramas/clases/C077-ejemplo.svg)
 
 Trigales, datos **ficticios**: tres años de carestía documentados, tres con motín. Queremos la probabilidad $\theta$ de motín en un año de carestía.
 
@@ -280,17 +278,13 @@ Tres extensiones. Cambia la distribución verdadera a Beta(0.6, 1.8), que tiene 
 
 ## ⚖️ Qué sostiene la evidencia y qué no
 
-**Sostiene con firmeza** la coherencia matemática del procedimiento: dadas una previa y una verosimilitud, la posterior se sigue de las reglas de la probabilidad.
+Lo más sólido es la coherencia matemática: dadas una previa y una verosimilitud, la posterior se sigue de las reglas de la probabilidad, sin vueltas. También hay buena base, tanto teórica como por simulación y en aplicaciones, para afirmar que estimar a la vez muchas unidades semejantes con pocos datos cada una (agrupamiento parcial) reduce el error total.
 
-**Sostiene con firmeza** que la estimación conjunta con agrupamiento parcial reduce el error total en situaciones con muchas unidades semejantes y pocos datos por unidad. Hay teoría y abundante evidencia por simulación y en aplicaciones.
+Con un poco menos de seguridad se puede decir que los modelos bayesianos de cronología mejoran la datación de secuencias arqueológicas. La mejora es real cuando la información estratigráfica es correcta, y esa dependencia es fuerte: si el orden de las capas está mal interpretado, el modelo devuelve intervalos estrechos y equivocados.
 
-**Sostiene moderadamente** que los modelos bayesianos de cronología mejoran la datación de secuencias arqueológicas. La mejora es real cuando la información estratigráfica es correcta, y la dependencia respecto de ese supuesto es fuerte.
+Lo que se discute es cómo interpretar las previas en historia: si son grados de creencia de quien investiga, resúmenes de evidencia externa o simples recursos de regularización. Se discute también cuándo conviene comparar hipótesis históricas rivales con factores de Bayes, que pueden ser muy sensibles a previas que nadie sabe fijar bien.
 
-**Es materia de debate** la interpretación de las previas en historia: si deben leerse como grados de creencia de un investigador, como resúmenes de evidencia externa o como recursos de regularización. También se discute cuándo comparar hipótesis históricas rivales mediante factores de Bayes, cuyos valores pueden ser muy sensibles a previas que nadie sabe fijar.
-
-**No sostiene** que el enfoque bayesiano resuelva la escasez de datos. Con tres observaciones, la conclusión será en buena parte la previa. La virtud está en que eso se vea.
-
-**No sostiene** que un intervalo de credibilidad incorpore el sesgo de conservación, la mala codificación o un confusor omitido. Incorpora la incertidumbre que se modeló y ninguna otra.
+El enfoque bayesiano no resuelve la escasez de datos: con tres observaciones la conclusión será en buena parte la previa, y su virtud es que eso se vea. Tampoco hace que el intervalo de credibilidad incorpore el sesgo de conservación, una mala codificación o un confusor omitido; recoge la incertidumbre que se modeló y ninguna otra.
 
 ## 🌎 Desde Chile y América Latina
 
@@ -304,7 +298,7 @@ Hay, por último, una pregunta de autoridad. Cuando se elicita una previa sobre 
 
 ## 🛠️ Taller y ejercicios
 
-**Taller (120 minutos, en parejas): elicitar y romper.** Primera media hora: elige una cantidad histórica que puedas formular como proporción (por ejemplo, la fracción de sucesiones disputadas en una monarquía que conozcas) y elicita a tu pareja una previa beta con el procedimiento de cuatro pasos, incluida la comprobación predictiva. Segunda media hora: tu pareja te entrega entre tres y ocho observaciones inventadas y rotuladas como ficticias; calcula la posterior. Tercera: construye la tabla de sensibilidad con tres previas, una de ellas la que propondría tu crítico más severo. Última media hora: escribe el párrafo de resultados con los seis elementos y añade al protocolo de [C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md) una sección sobre qué hacer con las villas que tengan menos de cinco carestías.
+**Taller: elicitar y romper.** Elige una cantidad histórica que puedas formular como proporción (por ejemplo, la fracción de sucesiones disputadas en una monarquía que conozcas) y construye tu previa beta con el procedimiento de cuatro pasos, incluida la comprobación predictiva; anótala con fecha antes de seguir. Luego genera, con un programa o con dados, entre tres y ocho observaciones inventadas y rotuladas como ficticias, y calcula la posterior. Construye la tabla de sensibilidad con tres previas, una de ellas la que propondría tu crítico más severo. Por último, escribe el párrafo de resultados con los seis elementos y añade al protocolo de [C024](../B04-estadistica-y-causalidad/C024-series-temporales-y-validacion.md) una sección sobre qué hacer con las villas que tengan menos de cinco carestías. Si lo haces con otras personas, que una te elicite la previa y otra te entregue las observaciones.
 
 **Ejercicio 1 (básico).** Con previa Beta(3, 7) y 4 motines en 10 carestías, calcula la posterior, su media y el peso de los datos en esa media.
 
@@ -367,7 +361,7 @@ La verosimilitud de 2 en 3 es proporcional a $\theta^2(1-\theta)$: $0{,}01\cdot 
 
 ## ✅ Autoevaluación y rúbrica
 
-Responde por escrito, sin consultar la clase:
+Imagina que una compañera dice «con tres datos no se puede concluir nada» y otro dice «tres de tres es cien por ciento». Escribe qué les contestarías a ambos, con tus palabras, y comprueba que tu respuesta cubre esto:
 
 1. ¿Por qué la frecuencia 3 de 3 no es una buena estimación y por qué tampoco es cierto que no informe nada?
 2. Explica la media posterior de una proporción como promedio ponderado.

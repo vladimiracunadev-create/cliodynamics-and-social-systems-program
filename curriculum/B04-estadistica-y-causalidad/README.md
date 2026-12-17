@@ -67,6 +67,8 @@ Llegas aquí con tres cosas. De B01, la distinción entre explicar y predecir y 
 
 ## 🧭 De dónde viene el problema
 
+![Ocho episodios, de Tylor en 1888 a la declaración sobre el valor p en 2016, muestran cómo cada dificultad del bloque salió de un método que decía algo absurdo.](../../assets/diagramas/bloques/B04-origen.svg)
+
 Casi todas las dificultades de este bloque fueron descubiertas por alguien que estaba mirando datos sociales o históricos y notó que un método respetable le estaba diciendo algo absurdo.
 
 Una de las objeciones más antiguas es la de la dependencia entre casos. En 1888, el antropólogo Edward Tylor presentó en Londres, y publicó al año siguiente, un estudio comparativo sobre reglas de matrimonio y descendencia en cientos de sociedades, buscando asociaciones estadísticas entre instituciones (Tylor, 1889). En la discusión, Francis Galton le preguntó algo devastador: cómo saber cuántas veces había surgido independientemente cada combinación, si las sociedades toman prestadas costumbres unas de otras o las heredan de un tronco común. Cien sociedades que copiaron una institución de la misma fuente no son cien confirmaciones. Desde entonces eso se llama el problema de Galton, y es una de las amenazas centrales de cualquier base comparativa en cliodinámica.
@@ -80,6 +82,8 @@ La historia social aportó la pregunta que da caso al bloque. La relación entre
 Por último, el bloque hereda dos tradiciones que nacieron en otros problemas. Del análisis médico y actuarial de la mortalidad viene el estudio de duraciones, cuya herramienta más influyente es el modelo de riesgos proporcionales de David Cox (Cox, 1972). Y de la econometría aplicada de las últimas décadas viene lo que se ha llamado una revolución de la credibilidad: la insistencia en que una afirmación causal debe apoyarse en una fuente de variación que se parezca a un experimento y en supuestos de identificación expuestos a la vista (Angrist y Pischke, 2009). Aplicada a la historia, esa exigencia ha producido algunos de los trabajos más citados e influyentes, y algunas de las disputas más instructivas.
 
 ## 🏛️ El caso del bloque
+
+![La misma pregunta sobre el trigo y los motines se vuelve más exigente en cada clase: asociarse, anticipar y producir son tres logros distintos.](../../assets/diagramas/bloques/B04-caso.svg)
 
 *¿Predice el precio del trigo los motines de subsistencia?* La pregunta es clásica, los datos con que la trabajarás son sintéticos y ambas cosas son deliberadas.
 
@@ -272,6 +276,8 @@ Lo que cuesta entender es que contagio y exposición común pueden ser muy difí
 Con esta clase el bloque se cierra donde empezó su historia, con Tylor y Galton en 1888. Lo que te llevas a B08, B11 y B16 es la pregunta de Galton como reflejo: antes de admirar un tamaño de muestra, pregunta cuántas veces ocurrió la cosa por separado.
 
 ## ⚖️ Debates abiertos
+
+![Cuatro debates abiertos de la estadística histórica: significación, alcance de la causalidad, previas bayesianas y estabilidad del coeficiente.](../../assets/diagramas/bloques/B04-debate.svg)
 
 El primero es el más práctico: qué hacer con la significación estadística. Una posición propone abandonar el umbral como criterio de decisión y reportar magnitudes, intervalos y sensibilidad, apoyándose en críticas como las recogidas por la American Statistical Association (Wasserstein y Lazar, 2016). Otra responde que sin algún compromiso previo sobre qué contará como evidencia la flexibilidad del analista crece en lugar de disminuir, y que el problema documentado por Simmons, Nelson y Simonsohn se combate con preregistro antes que con vocabulario nuevo (Simmons, Nelson y Simonsohn, 2011). La historia añade una dificultad: los datos suelen ser conocidos antes de formular la hipótesis, de modo que preregistrar en sentido estricto es raro. Qué equivale a atarse las manos cuando el pasado ya se ha leído es una pregunta abierta.
 
